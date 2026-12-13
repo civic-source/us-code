@@ -3,9 +3,9 @@ title: "Section 365 - Executory contracts and unexpired leases"
 usc_title: 11
 usc_section: "365"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 365"
-generated_at: "2026-12-13T22:44:19.211Z"
+generated_at: "2026-12-13T22:45:41.360Z"
 status: "active"
 ---
 

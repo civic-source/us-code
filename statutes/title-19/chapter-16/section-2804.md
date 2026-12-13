@@ -3,9 +3,9 @@ title: "Section 2804 - Actions to reduce or eliminate tariff and nontariff barri
 usc_title: 19
 usc_section: "2804"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2804"
-generated_at: "2026-12-13T22:44:25.943Z"
+generated_at: "2026-12-13T22:45:47.345Z"
 status: "active"
 ---
 

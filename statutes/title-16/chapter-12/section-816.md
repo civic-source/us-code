@@ -3,9 +3,9 @@ title: "Section 816 - Preservation of rights vested prior to June 10, 1920"
 usc_title: 16
 usc_section: "816"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 816"
-generated_at: "2026-12-13T22:44:29.070Z"
+generated_at: "2026-12-13T22:45:50.867Z"
 status: "active"
 ---
 

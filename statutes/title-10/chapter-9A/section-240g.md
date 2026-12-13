@@ -3,9 +3,9 @@ title: "Section 240g - Defense Business Audit Remediation Plan"
 usc_title: 10
 usc_section: "240g"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240g"
-generated_at: "2026-12-13T22:44:16.094Z"
+generated_at: "2026-12-13T22:45:38.469Z"
 status: "active"
 ---
 

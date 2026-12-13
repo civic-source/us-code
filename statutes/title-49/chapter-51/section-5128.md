@@ -3,9 +3,9 @@ title: "Section 5128 - Authorization of appropriations"
 usc_title: 49
 usc_section: "5128"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5128"
-generated_at: "2026-12-13T22:45:05.079Z"
+generated_at: "2026-12-13T22:46:25.098Z"
 status: "active"
 ---
 

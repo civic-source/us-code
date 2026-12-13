@@ -3,9 +3,9 @@ title: "Section 13a - Nonenforcement of rules of government or other violations;
 usc_title: 7
 usc_section: "13a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 13a"
-generated_at: "2026-12-13T22:44:12.639Z"
+generated_at: "2026-12-13T22:45:35.406Z"
 status: "active"
 ---
 

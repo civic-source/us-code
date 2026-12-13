@@ -3,9 +3,9 @@ title: "Section 21 - Multilateral debt relief"
 usc_title: 22
 usc_section: "21"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 21"
-generated_at: "2026-12-13T22:44:34.194Z"
+generated_at: "2026-12-13T22:45:56.759Z"
 status: "active"
 ---
 

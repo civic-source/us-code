@@ -3,9 +3,9 @@ title: "Section 220702 - Organization"
 usc_title: 36
 usc_section: "220702"
 chapter: 2207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220702"
-generated_at: "2026-12-13T22:44:47.354Z"
+generated_at: "2026-12-13T22:46:09.372Z"
 status: "active"
 ---
 

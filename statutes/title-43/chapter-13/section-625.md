@@ -3,9 +3,9 @@ title: "Section 625 - Release of unentered land from lien on noncompletion of ir
 usc_title: 43
 usc_section: "625"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 625"
-generated_at: "2026-12-13T22:44:50.981Z"
+generated_at: "2026-12-13T22:46:13.943Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2205 - Food allergy and anaphylaxis management"
 usc_title: 21
 usc_section: "2205"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2205"
-generated_at: "2026-12-13T22:44:32.874Z"
+generated_at: "2026-12-13T22:45:55.320Z"
 status: "active"
 ---
 

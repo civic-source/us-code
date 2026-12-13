@@ -3,9 +3,9 @@ title: "Section 6034 - United States opposition to Cuban membership in internati
 usc_title: 22
 usc_section: "6034"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6034"
-generated_at: "2026-12-13T22:44:34.633Z"
+generated_at: "2026-12-13T22:45:57.217Z"
 status: "active"
 ---
 

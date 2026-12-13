@@ -3,9 +3,9 @@ title: "Section 1237c - Omitted"
 usc_title: 48
 usc_section: "1237c"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1237c"
-generated_at: "2026-12-13T22:45:05.991Z"
+generated_at: "2026-12-13T22:46:23.109Z"
 status: "omitted"
 ---
 

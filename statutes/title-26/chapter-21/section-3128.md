@@ -3,9 +3,9 @@ title: "Section 3128 - Short title"
 usc_title: 26
 usc_section: "3128"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3128"
-generated_at: "2026-12-13T22:44:41.161Z"
+generated_at: "2026-12-13T22:46:03.537Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7623 - Combating HIV/AIDS, tuberculosis, and malaria by strength
 usc_title: 22
 usc_section: "7623"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7623"
-generated_at: "2026-12-13T22:44:34.693Z"
+generated_at: "2026-12-13T22:45:57.274Z"
 status: "active"
 ---
 

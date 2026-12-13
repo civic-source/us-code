@@ -3,9 +3,9 @@ title: "Section 1066b - Federal insurance for bonds"
 usc_title: 20
 usc_section: "1066b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1066b"
-generated_at: "2026-12-13T22:44:27.057Z"
+generated_at: "2026-12-13T22:45:48.732Z"
 status: "active"
 ---
 

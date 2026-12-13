@@ -3,9 +3,9 @@ title: "Section 7452 - Grants to tribes for education administrative planning, d
 usc_title: 20
 usc_section: "7452"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7452"
-generated_at: "2026-12-13T22:44:27.389Z"
+generated_at: "2026-12-13T22:45:49.060Z"
 status: "active"
 ---
 

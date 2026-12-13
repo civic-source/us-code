@@ -3,9 +3,9 @@ title: "Section 285o - Purpose of Institute"
 usc_title: 42
 usc_section: "285o"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 285o"
-generated_at: "2026-12-13T22:44:57.910Z"
+generated_at: "2026-12-13T22:46:18.629Z"
 status: "active"
 ---
 

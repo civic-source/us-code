@@ -3,9 +3,9 @@ title: "Section 2515A - Repealed. Pub. L. 97–34, title IV, § 403(c)(3)(B), Au
 usc_title: 26
 usc_section: "2515A"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2515A"
-generated_at: "2026-12-13T22:44:41.136Z"
+generated_at: "2026-12-13T22:46:03.513Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1022 - Repealed. Pub. L. 111–312, title III, § 301(a), Dec. 1
 usc_title: 26
 usc_section: "1022"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1022"
-generated_at: "2026-12-13T22:44:41.032Z"
+generated_at: "2026-12-13T22:46:03.406Z"
 status: "repealed"
 ---
 

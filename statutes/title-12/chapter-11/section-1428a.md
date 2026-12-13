@@ -3,9 +3,9 @@ title: "Section 1428a - Repealed. Pub. L. 101–73, title VII, § 718, Aug. 9, 1
 usc_title: 12
 usc_section: "1428a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1428a"
-generated_at: "2026-12-13T22:44:20.280Z"
+generated_at: "2026-12-13T22:45:42.831Z"
 status: "repealed"
 ---
 

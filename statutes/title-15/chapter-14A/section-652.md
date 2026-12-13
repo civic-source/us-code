@@ -3,9 +3,9 @@ title: "Section 652 - Central European Enterprise Development Commission"
 usc_title: 15
 usc_section: "652"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 652"
-generated_at: "2026-12-13T22:44:22.180Z"
+generated_at: "2026-12-13T22:45:44.691Z"
 status: "active"
 ---
 

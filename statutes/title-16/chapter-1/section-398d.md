@@ -3,9 +3,9 @@ title: "Section 398d - Acquisition of lands, waters, and interests therein"
 usc_title: 16
 usc_section: "398d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 398d"
-generated_at: "2026-12-13T22:44:28.762Z"
+generated_at: "2026-12-13T22:45:50.547Z"
 status: "active"
 ---
 

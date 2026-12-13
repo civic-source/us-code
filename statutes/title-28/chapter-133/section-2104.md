@@ -3,9 +3,9 @@ title: "Section 2104 - Reviews of State court decisions"
 usc_title: 28
 usc_section: "2104"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2104"
-generated_at: "2026-12-13T22:44:36.796Z"
+generated_at: "2026-12-13T22:46:00.237Z"
 status: "active"
 ---
 

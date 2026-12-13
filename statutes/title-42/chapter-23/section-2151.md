@@ -3,9 +3,9 @@ title: "Section 2151 - Effect of international arrangements"
 usc_title: 42
 usc_section: "2151"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2151"
-generated_at: "2026-12-13T22:44:59.189Z"
+generated_at: "2026-12-13T22:46:19.899Z"
 status: "active"
 ---
 

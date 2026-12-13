@@ -3,9 +3,9 @@ title: "Section 1717 - Hearings and investigations"
 usc_title: 30
 usc_section: "1717"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1717"
-generated_at: "2026-12-13T22:44:37.162Z"
+generated_at: "2026-12-13T22:45:59.029Z"
 status: "active"
 ---
 

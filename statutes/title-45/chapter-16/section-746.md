@@ -3,9 +3,9 @@ title: "Section 746 - Certificates of value"
 usc_title: 45
 usc_section: "746"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 746"
-generated_at: "2026-12-13T22:44:51.447Z"
+generated_at: "2026-12-13T22:46:21.244Z"
 status: "active"
 ---
 

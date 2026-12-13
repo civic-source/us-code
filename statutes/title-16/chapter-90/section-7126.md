@@ -3,9 +3,9 @@ title: "Section 7126 - Use of project funds"
 usc_title: 16
 usc_section: "7126"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7126"
-generated_at: "2026-12-13T22:44:29.418Z"
+generated_at: "2026-12-13T22:45:51.208Z"
 status: "active"
 ---
 

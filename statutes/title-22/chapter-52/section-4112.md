@@ -3,9 +3,9 @@ title: "Section 4112 - Employees represented"
 usc_title: 22
 usc_section: "4112"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4112"
-generated_at: "2026-12-13T22:44:34.576Z"
+generated_at: "2026-12-13T22:45:57.157Z"
 status: "active"
 ---
 

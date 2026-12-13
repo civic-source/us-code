@@ -3,9 +3,9 @@ title: "Section 14301 - Eligibility for consideration for promotion: general rul
 usc_title: 10
 usc_section: "14301"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14301"
-generated_at: "2026-12-13T22:44:17.198Z"
+generated_at: "2026-12-13T22:45:39.557Z"
 status: "active"
 ---
 

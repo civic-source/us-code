@@ -3,9 +3,9 @@ title: "Section 4950 - Volunteerism policy"
 usc_title: 42
 usc_section: "4950"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4950"
-generated_at: "2026-12-13T22:44:59.409Z"
+generated_at: "2026-12-13T22:46:20.125Z"
 status: "active"
 ---
 

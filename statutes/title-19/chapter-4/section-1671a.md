@@ -3,9 +3,9 @@ title: "Section 1671a - Procedures for initiating a countervailing duty investig
 usc_title: 19
 usc_section: "1671a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1671a"
-generated_at: "2026-12-13T22:44:25.814Z"
+generated_at: "2026-12-13T22:45:47.220Z"
 status: "active"
 ---
 

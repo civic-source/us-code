@@ -3,9 +3,9 @@ title: "Section 852 - Taxation of regulated investment companies and their share
 usc_title: 26
 usc_section: "852"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 852"
-generated_at: "2026-12-13T22:44:40.943Z"
+generated_at: "2026-12-13T22:46:03.318Z"
 status: "active"
 ---
 

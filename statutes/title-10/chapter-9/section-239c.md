@@ -3,9 +3,9 @@ title: "Section 239c - Certain multiyear contracts for acquisition of property: 
 usc_title: 10
 usc_section: "239c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 239c"
-generated_at: "2026-12-13T22:44:16.092Z"
+generated_at: "2026-12-13T22:45:38.467Z"
 status: "active"
 ---
 

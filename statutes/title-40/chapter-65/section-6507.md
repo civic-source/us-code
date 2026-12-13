@@ -3,9 +3,9 @@ title: "Section 6507 - Account in Treasury"
 usc_title: 40
 usc_section: "6507"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6507"
-generated_at: "2026-12-13T22:44:46.848Z"
+generated_at: "2026-12-13T22:46:10.893Z"
 status: "active"
 ---
 

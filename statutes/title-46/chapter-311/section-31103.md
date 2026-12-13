@@ -3,9 +3,9 @@ title: "Section 31103 - Applicable procedure"
 usc_title: 46
 usc_section: "31103"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31103"
-generated_at: "2026-12-13T22:45:02.901Z"
+generated_at: "2026-12-13T22:46:23.765Z"
 status: "active"
 ---
 

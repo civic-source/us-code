@@ -3,9 +3,9 @@ title: "Section 70309 - Records and inspection"
 usc_title: 36
 usc_section: "70309"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70309"
-generated_at: "2026-12-13T22:44:47.272Z"
+generated_at: "2026-12-13T22:46:09.295Z"
 status: "active"
 ---
 

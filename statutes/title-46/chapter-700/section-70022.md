@@ -3,9 +3,9 @@ title: "Section 70022 - Prohibition on entry and operation"
 usc_title: 46
 usc_section: "70022"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70022"
-generated_at: "2026-12-13T22:45:03.006Z"
+generated_at: "2026-12-13T22:46:23.873Z"
 status: "active"
 ---
 

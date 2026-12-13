@@ -3,9 +3,9 @@ title: "Section 68 - Enforcement of customs and immigration laws in Guam and the
 usc_title: 19
 usc_section: "68"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 68"
-generated_at: "2026-12-13T22:44:25.736Z"
+generated_at: "2026-12-13T22:45:47.143Z"
 status: "active"
 ---
 

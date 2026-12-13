@@ -3,9 +3,9 @@ title: "Section 40304 - Powers"
 usc_title: 36
 usc_section: "40304"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40304"
-generated_at: "2026-12-13T22:44:47.257Z"
+generated_at: "2026-12-13T22:46:09.279Z"
 status: "active"
 ---
 

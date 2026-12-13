@@ -3,9 +3,9 @@ title: "Section 4556 - State income tax withholding; definitions"
 usc_title: 2
 usc_section: "4556"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4556"
-generated_at: "2026-12-13T22:44:07.831Z"
+generated_at: "2026-12-13T22:45:32.318Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1456 - Repealed. Pub. L. 86–682, § 12(c), Sept. 2, 1960, 74 S
 usc_title: 8
 usc_section: "1456"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1456"
-generated_at: "2026-12-13T22:44:11.470Z"
+generated_at: "2026-12-13T22:45:34.166Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 133 - Joint Committee during recess of Congress"
 usc_title: 2
 usc_section: "133"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 133"
-generated_at: "2026-12-13T22:44:07.682Z"
+generated_at: "2026-12-13T22:45:32.179Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 424 - Repealed. Pub. L. 107–107, div. A, title XIV, § 1410(a)
 usc_title: 24
 usc_section: "424"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 424"
-generated_at: "2026-12-13T22:44:31.022Z"
+generated_at: "2026-12-13T22:45:53.378Z"
 status: "repealed"
 ---
 

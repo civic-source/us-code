@@ -3,9 +3,9 @@ title: "Section 931g - Art. 131g. Wrongful interference with adverse administrat
 usc_title: 10
 usc_section: "931g"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 931g"
-generated_at: "2026-12-13T22:44:16.255Z"
+generated_at: "2026-12-13T22:45:38.630Z"
 status: "active"
 ---
 

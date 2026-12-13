@@ -3,9 +3,9 @@ title: "Section 261 - Applicability of “area of production” regulations"
 usc_title: 29
 usc_section: "261"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 261"
-generated_at: "2026-12-13T22:44:37.751Z"
+generated_at: "2026-12-13T22:45:59.530Z"
 status: "active"
 ---
 

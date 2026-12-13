@@ -3,9 +3,9 @@ title: "Section 8111 - Intellectual Property Enforcement Coordinator"
 usc_title: 15
 usc_section: "8111"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8111"
-generated_at: "2026-12-13T22:44:22.519Z"
+generated_at: "2026-12-13T22:45:45.009Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - Environmental Protection Agency minor use program"
 usc_title: 7
 usc_section: "6"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:12.676Z"
+generated_at: "2026-12-13T22:45:35.443Z"
 status: "active"
 ---
 

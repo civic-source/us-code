@@ -3,9 +3,9 @@ title: "Section 3709 - Program to accelerate contracting and pricing processes"
 usc_title: 10
 usc_section: "3709"
 chapter: 271
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3709"
-generated_at: "2026-12-13T22:44:16.774Z"
+generated_at: "2026-12-13T22:45:39.145Z"
 status: "active"
 ---
 

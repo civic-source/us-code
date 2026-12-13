@@ -3,9 +3,9 @@ title: "Section 2001 - Hospitals and health facilities transferred to Public Hea
 usc_title: 42
 usc_section: "2001"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2001"
-generated_at: "2026-12-13T22:44:59.167Z"
+generated_at: "2026-12-13T22:46:19.879Z"
 status: "active"
 ---
 

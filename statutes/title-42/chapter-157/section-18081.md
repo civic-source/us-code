@@ -3,9 +3,9 @@ title: "Section 18081 - Procedures for determining eligibility for Exchange part
 usc_title: 42
 usc_section: "18081"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18081"
-generated_at: "2026-12-13T22:45:00.121Z"
+generated_at: "2026-12-13T22:46:20.841Z"
 status: "active"
 ---
 

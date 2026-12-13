@@ -3,9 +3,9 @@ title: "Section 1851 - Prohibitions on proprietary trading and certain relations
 usc_title: 12
 usc_section: "1851"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1851"
-generated_at: "2026-12-13T22:44:20.525Z"
+generated_at: "2026-12-13T22:45:43.067Z"
 status: "active"
 ---
 

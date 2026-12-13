@@ -3,9 +3,9 @@ title: "Section 40909 - Compliance with title IX of Education Amendments of 1972
 usc_title: 51
 usc_section: "40909"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40909"
-generated_at: "2026-12-13T22:45:08.088Z"
+generated_at: "2026-12-13T22:46:28.426Z"
 status: "active"
 ---
 

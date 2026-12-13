@@ -3,9 +3,9 @@ title: "Section 2019 - Redemption of program benefits"
 usc_title: 7
 usc_section: "2019"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2019"
-generated_at: "2026-12-13T22:44:12.959Z"
+generated_at: "2026-12-13T22:45:35.732Z"
 status: "active"
 ---
 

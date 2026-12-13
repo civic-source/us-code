@@ -3,9 +3,9 @@ title: "Section 1813 - Registration determinations"
 usc_title: 29
 usc_section: "1813"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1813"
-generated_at: "2026-12-13T22:44:37.906Z"
+generated_at: "2026-12-13T22:45:59.675Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 576d - Expenditure of Supplemental National Forest Reforestation
 usc_title: 16
 usc_section: "576d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 576d"
-generated_at: "2026-12-13T22:44:28.982Z"
+generated_at: "2026-12-13T22:45:50.776Z"
 status: "active"
 ---
 

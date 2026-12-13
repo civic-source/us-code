@@ -3,9 +3,9 @@ title: "Section 4014 - Testing for human immunodeficiency virus"
 usc_title: 18
 usc_section: "4014"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4014"
-generated_at: "2026-12-13T22:44:25.152Z"
+generated_at: "2026-12-13T22:45:52.086Z"
 status: "active"
 ---
 

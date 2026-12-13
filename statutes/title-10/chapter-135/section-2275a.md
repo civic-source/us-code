@@ -3,9 +3,9 @@ title: "Section 2275a - Requirements for protection of satellites"
 usc_title: 10
 usc_section: "2275a"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2275a"
-generated_at: "2026-12-13T22:44:16.568Z"
+generated_at: "2026-12-13T22:45:38.946Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 30302 - Quality assurance personnel"
 usc_title: 51
 usc_section: "30302"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30302"
-generated_at: "2026-12-13T22:45:08.078Z"
+generated_at: "2026-12-13T22:46:28.415Z"
 status: "active"
 ---
 

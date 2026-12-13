@@ -3,9 +3,9 @@ title: "Section 6 - Feasibility studies; acceleration; advancement of costs by n
 usc_title: 42
 usc_section: "6"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:59.135Z"
+generated_at: "2026-12-13T22:46:19.846Z"
 status: "active"
 ---
 

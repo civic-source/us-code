@@ -3,9 +3,9 @@ title: "Section 324 - Removal of trustee or examiner"
 usc_title: 11
 usc_section: "324"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 324"
-generated_at: "2026-12-13T22:44:19.201Z"
+generated_at: "2026-12-13T22:45:41.350Z"
 status: "active"
 ---
 

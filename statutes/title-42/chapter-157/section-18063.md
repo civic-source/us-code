@@ -3,9 +3,9 @@ title: "Section 18063 - Risk adjustment"
 usc_title: 42
 usc_section: "18063"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18063"
-generated_at: "2026-12-13T22:45:00.120Z"
+generated_at: "2026-12-13T22:46:20.840Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7473 - Disposition of fees"
 usc_title: 26
 usc_section: "7473"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7473"
-generated_at: "2026-12-13T22:44:41.502Z"
+generated_at: "2026-12-13T22:46:03.920Z"
 status: "active"
 ---
 

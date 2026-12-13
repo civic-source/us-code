@@ -3,9 +3,9 @@ title: "Section 722 - Acquisition of lands and water"
 usc_title: 16
 usc_section: "722"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 722"
-generated_at: "2026-12-13T22:44:29.043Z"
+generated_at: "2026-12-13T22:45:50.839Z"
 status: "active"
 ---
 

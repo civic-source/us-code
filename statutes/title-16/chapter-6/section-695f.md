@@ -3,9 +3,9 @@ title: "Section 695f - Construction, etc., authorized by section 695e as not rei
 usc_title: 16
 usc_section: "695f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 695f"
-generated_at: "2026-12-13T22:44:29.028Z"
+generated_at: "2026-12-13T22:45:50.824Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 32308 - General prohibitions, civil penalty, and enforcement"
 usc_title: 49
 usc_section: "32308"
 chapter: 323
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32308"
-generated_at: "2026-12-13T22:45:05.313Z"
+generated_at: "2026-12-13T22:46:25.333Z"
 status: "active"
 ---
 

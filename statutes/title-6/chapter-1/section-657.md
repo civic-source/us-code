@@ -3,9 +3,9 @@ title: "Section 657 - Cyber Security Enhancement Act of 2002"
 usc_title: 6
 usc_section: "657"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 657"
-generated_at: "2026-12-13T22:44:10.938Z"
+generated_at: "2026-12-13T22:45:39.962Z"
 status: "active"
 ---
 

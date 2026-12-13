@@ -3,9 +3,9 @@ title: "Section 399 - Support of political candidates prohibited"
 usc_title: 47
 usc_section: "399"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 399"
-generated_at: "2026-12-13T22:45:02.285Z"
+generated_at: "2026-12-13T22:46:27.015Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 238n - Abortion-related discrimination in governmental activitie
 usc_title: 42
 usc_section: "238n"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 238n"
-generated_at: "2026-12-13T22:44:57.745Z"
+generated_at: "2026-12-13T22:46:18.455Z"
 status: "active"
 ---
 

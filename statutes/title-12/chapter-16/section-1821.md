@@ -3,9 +3,9 @@ title: "Section 1821 - Insurance Funds"
 usc_title: 12
 usc_section: "1821"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1821"
-generated_at: "2026-12-13T22:44:20.473Z"
+generated_at: "2026-12-13T22:45:43.018Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1864 - Hazardous or injurious devices on Federal lands"
 usc_title: 18
 usc_section: "1864"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1864"
-generated_at: "2026-12-13T22:44:25.032Z"
+generated_at: "2026-12-13T22:45:51.965Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6192 - Defense site acceleration completion"
 usc_title: 10
 usc_section: "6192"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6192"
-generated_at: "2026-12-13T22:44:16.906Z"
+generated_at: "2026-12-13T22:45:39.277Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 106 - Printing bills and joint resolutions"
 usc_title: 1
 usc_section: "106"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 106"
-generated_at: "2026-12-13T22:44:07.136Z"
+generated_at: "2026-12-13T22:45:30.132Z"
 status: "active"
 ---
 

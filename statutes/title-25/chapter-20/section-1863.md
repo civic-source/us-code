@@ -3,9 +3,9 @@ title: "Section 1863 - Applicability of other laws"
 usc_title: 25
 usc_section: "1863"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1863"
-generated_at: "2026-12-13T22:44:31.632Z"
+generated_at: "2026-12-13T22:45:54.512Z"
 status: "active"
 ---
 

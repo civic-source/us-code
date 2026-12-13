@@ -3,9 +3,9 @@ title: "Section 2134 - Two-year residual authority to negotiate duties"
 usc_title: 19
 usc_section: "2134"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2134"
-generated_at: "2026-12-13T22:44:25.863Z"
+generated_at: "2026-12-13T22:45:47.267Z"
 status: "active"
 ---
 

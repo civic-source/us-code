@@ -3,9 +3,9 @@ title: "Section 836 - Transportation of fireworks into State prohibiting sale or
 usc_title: 18
 usc_section: "836"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 836"
-generated_at: "2026-12-13T22:44:24.959Z"
+generated_at: "2026-12-13T22:45:51.892Z"
 status: "active"
 ---
 

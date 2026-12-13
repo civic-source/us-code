@@ -3,9 +3,9 @@ title: "Section 80115 - Limitation on use of judicial process to obtain possessi
 usc_title: 49
 usc_section: "80115"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 80115"
-generated_at: "2026-12-13T22:45:05.628Z"
+generated_at: "2026-12-13T22:46:25.658Z"
 status: "active"
 ---
 

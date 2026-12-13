@@ -3,9 +3,9 @@ title: "Section 2021d - Regional compacts for disposal of low-level radioactive 
 usc_title: 42
 usc_section: "2021d"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2021d"
-generated_at: "2026-12-13T22:44:59.176Z"
+generated_at: "2026-12-13T22:46:19.885Z"
 status: "active"
 ---
 

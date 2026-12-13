@@ -3,9 +3,9 @@ title: "Section 127 - Educational assistance programs"
 usc_title: 26
 usc_section: "127"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 127"
-generated_at: "2026-12-13T22:44:40.540Z"
+generated_at: "2026-12-13T22:46:02.923Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7221e - Federal formula allocation during first year and for suc
 usc_title: 20
 usc_section: "7221e"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7221e"
-generated_at: "2026-12-13T22:44:27.376Z"
+generated_at: "2026-12-13T22:45:49.044Z"
 status: "active"
 ---
 

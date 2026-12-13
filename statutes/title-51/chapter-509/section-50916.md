@@ -3,9 +3,9 @@ title: "Section 50916 - Disclosing information"
 usc_title: 51
 usc_section: "50916"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50916"
-generated_at: "2026-12-13T22:45:08.103Z"
+generated_at: "2026-12-13T22:46:28.443Z"
 status: "active"
 ---
 

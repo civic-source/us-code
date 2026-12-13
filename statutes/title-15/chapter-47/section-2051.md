@@ -3,9 +3,9 @@ title: "Section 2051 - Congressional findings and declaration of purpose"
 usc_title: 15
 usc_section: "2051"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2051"
-generated_at: "2026-12-13T22:44:22.355Z"
+generated_at: "2026-12-13T22:45:44.852Z"
 status: "active"
 ---
 

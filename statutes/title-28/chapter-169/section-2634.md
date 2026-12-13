@@ -3,9 +3,9 @@ title: "Section 2634 - Notice"
 usc_title: 28
 usc_section: "2634"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2634"
-generated_at: "2026-12-13T22:44:36.822Z"
+generated_at: "2026-12-13T22:46:00.261Z"
 status: "active"
 ---
 

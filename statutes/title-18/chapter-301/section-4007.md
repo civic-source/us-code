@@ -3,9 +3,9 @@ title: "Section 4007 - Expenses of prisoners"
 usc_title: 18
 usc_section: "4007"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4007"
-generated_at: "2026-12-13T22:44:25.151Z"
+generated_at: "2026-12-13T22:45:52.085Z"
 status: "active"
 ---
 

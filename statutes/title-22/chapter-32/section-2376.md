@@ -3,9 +3,9 @@ title: "Section 2376 - Nuclear non-proliferation policy in South Asia"
 usc_title: 22
 usc_section: "2376"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2376"
-generated_at: "2026-12-13T22:44:34.376Z"
+generated_at: "2026-12-13T22:45:56.932Z"
 status: "active"
 ---
 

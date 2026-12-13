@@ -3,9 +3,9 @@ title: "Section 1609 - Repealed. Pub. L. 94–239, § 3(b)(1), Mar. 23, 1976, 90
 usc_title: 15
 usc_section: "1609"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1609"
-generated_at: "2026-12-13T22:44:22.300Z"
+generated_at: "2026-12-13T22:45:44.798Z"
 status: "repealed"
 ---
 

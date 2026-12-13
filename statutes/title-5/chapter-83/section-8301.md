@@ -3,9 +3,9 @@ title: "Section 8301 - Uniform retirement date"
 usc_title: 5
 usc_section: "8301"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8301"
-generated_at: "2026-12-13T22:44:09.103Z"
+generated_at: "2026-12-13T22:45:31.539Z"
 status: "active"
 ---
 

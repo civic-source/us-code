@@ -3,9 +3,9 @@ title: "Section 2906 - Oath; custody"
 usc_title: 5
 usc_section: "2906"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2906"
-generated_at: "2026-12-13T22:44:08.880Z"
+generated_at: "2026-12-13T22:45:31.305Z"
 status: "active"
 ---
 

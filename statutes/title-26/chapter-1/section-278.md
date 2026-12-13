@@ -3,9 +3,9 @@ title: "Section 278 - Repealed. Pub. L. 99–514, title VIII, § 803(b)(6), Oct.
 usc_title: 26
 usc_section: "278"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 278"
-generated_at: "2026-12-13T22:44:40.698Z"
+generated_at: "2026-12-13T22:46:03.067Z"
 status: "repealed"
 ---
 

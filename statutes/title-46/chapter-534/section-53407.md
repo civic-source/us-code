@@ -3,9 +3,9 @@ title: "Section 53407 - National security requirements"
 usc_title: 46
 usc_section: "53407"
 chapter: 534
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53407"
-generated_at: "2026-12-13T22:45:02.958Z"
+generated_at: "2026-12-13T22:46:23.824Z"
 status: "active"
 ---
 

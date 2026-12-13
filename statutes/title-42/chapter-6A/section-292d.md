@@ -3,9 +3,9 @@ title: "Section 292d - Eligibility of borrowers and terms of insured loans"
 usc_title: 42
 usc_section: "292d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292d"
-generated_at: "2026-12-13T22:44:57.973Z"
+generated_at: "2026-12-13T22:46:18.693Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 773i - Administration and enforcement"
 usc_title: 16
 usc_section: "773i"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 773i"
-generated_at: "2026-12-13T22:44:29.058Z"
+generated_at: "2026-12-13T22:45:50.855Z"
 status: "active"
 ---
 

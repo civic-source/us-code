@@ -3,9 +3,9 @@ title: "Section 221 - Interest on education loans"
 usc_title: 26
 usc_section: "221"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 221"
-generated_at: "2026-12-13T22:44:40.677Z"
+generated_at: "2026-12-13T22:46:03.043Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5581 - Definitions"
 usc_title: 5
 usc_section: "5581"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5581"
-generated_at: "2026-12-13T22:44:09.019Z"
+generated_at: "2026-12-13T22:45:31.450Z"
 status: "active"
 ---
 

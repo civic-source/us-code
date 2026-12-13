@@ -3,9 +3,9 @@ title: "Section 5328 - Repealed. Pub. L. 116–283, div. F, title LXIII, § 6314
 usc_title: 31
 usc_section: "5328"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5328"
-generated_at: "2026-12-13T22:44:43.594Z"
+generated_at: "2026-12-13T22:46:06.691Z"
 status: "repealed"
 ---
 

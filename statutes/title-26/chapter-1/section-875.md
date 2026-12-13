@@ -3,9 +3,9 @@ title: "Section 875 - Partnerships; beneficiaries of estates and trusts"
 usc_title: 26
 usc_section: "875"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 875"
-generated_at: "2026-12-13T22:44:40.973Z"
+generated_at: "2026-12-13T22:46:03.350Z"
 status: "active"
 ---
 

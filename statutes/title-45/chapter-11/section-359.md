@@ -3,9 +3,9 @@ title: "Section 359 - Penalties"
 usc_title: 45
 usc_section: "359"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 359"
-generated_at: "2026-12-13T22:44:51.427Z"
+generated_at: "2026-12-13T22:46:21.224Z"
 status: "active"
 ---
 

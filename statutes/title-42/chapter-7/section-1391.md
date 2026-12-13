@@ -3,9 +3,9 @@ title: "Section 1391 - Authorization of appropriations"
 usc_title: 42
 usc_section: "1391"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1391"
-generated_at: "2026-12-13T22:44:58.499Z"
+generated_at: "2026-12-13T22:46:19.193Z"
 status: "active"
 ---
 

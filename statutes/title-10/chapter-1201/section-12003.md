@@ -3,9 +3,9 @@ title: "Section 12003 - Authorized strengths: commissioned officers in an active
 usc_title: 10
 usc_section: "12003"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12003"
-generated_at: "2026-12-13T22:44:17.159Z"
+generated_at: "2026-12-13T22:45:39.523Z"
 status: "active"
 ---
 

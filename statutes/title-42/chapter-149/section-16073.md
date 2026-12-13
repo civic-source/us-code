@@ -3,9 +3,9 @@ title: "Section 16073 - Authorization of appropriations"
 usc_title: 42
 usc_section: "16073"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16073"
-generated_at: "2026-12-13T22:45:00.035Z"
+generated_at: "2026-12-13T22:46:20.753Z"
 status: "active"
 ---
 

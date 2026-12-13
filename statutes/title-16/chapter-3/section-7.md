@@ -3,9 +3,9 @@ title: "Section 7 - Activities of Foundation and United States Forest Service"
 usc_title: 16
 usc_section: "7"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7"
-generated_at: "2026-12-13T22:44:28.991Z"
+generated_at: "2026-12-13T22:45:50.786Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 839c - Sale of power"
 usc_title: 16
 usc_section: "839c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 839c"
-generated_at: "2026-12-13T22:44:29.102Z"
+generated_at: "2026-12-13T22:45:50.899Z"
 status: "active"
 ---
 

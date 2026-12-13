@@ -3,9 +3,9 @@ title: "Section 1505 - Protection from liability"
 usc_title: 6
 usc_section: "1505"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 1505"
-generated_at: "2026-12-13T22:44:10.975Z"
+generated_at: "2026-12-13T22:45:39.997Z"
 status: "active"
 ---
 

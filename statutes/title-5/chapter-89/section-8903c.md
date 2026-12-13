@@ -3,9 +3,9 @@ title: "Section 8903c - Postal Service Health Benefits Program"
 usc_title: 5
 usc_section: "8903c"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8903c"
-generated_at: "2026-12-13T22:44:09.205Z"
+generated_at: "2026-12-13T22:45:31.635Z"
 status: "active"
 ---
 

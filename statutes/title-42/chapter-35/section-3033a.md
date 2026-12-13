@@ -3,9 +3,9 @@ title: "Section 3033a - Responsibilities of Assistant Secretary"
 usc_title: 42
 usc_section: "3033a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3033a"
-generated_at: "2026-12-13T22:44:59.287Z"
+generated_at: "2026-12-13T22:46:19.999Z"
 status: "active"
 ---
 

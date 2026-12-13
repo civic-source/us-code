@@ -3,9 +3,9 @@ title: "Section 4222 - Registration"
 usc_title: 26
 usc_section: "4222"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4222"
-generated_at: "2026-12-13T22:44:41.225Z"
+generated_at: "2026-12-13T22:46:03.603Z"
 status: "active"
 ---
 

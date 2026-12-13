@@ -3,9 +3,9 @@ title: "Section 5802 - Definitions"
 usc_title: 12
 usc_section: "5802"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5802"
-generated_at: "2026-12-13T22:44:20.702Z"
+generated_at: "2026-12-13T22:45:43.242Z"
 status: "active"
 ---
 

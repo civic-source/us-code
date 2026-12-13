@@ -3,9 +3,9 @@ title: "Section 18083 - Streamlining of procedures for enrollment through an Exc
 usc_title: 42
 usc_section: "18083"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18083"
-generated_at: "2026-12-13T22:45:00.122Z"
+generated_at: "2026-12-13T22:46:20.842Z"
 status: "active"
 ---
 

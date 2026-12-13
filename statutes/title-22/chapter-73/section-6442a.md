@@ -3,9 +3,9 @@ title: "Section 6442a - Non-state actor designations"
 usc_title: 22
 usc_section: "6442a"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6442a"
-generated_at: "2026-12-13T22:44:34.652Z"
+generated_at: "2026-12-13T22:45:57.235Z"
 status: "active"
 ---
 

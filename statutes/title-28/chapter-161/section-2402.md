@@ -3,9 +3,9 @@ title: "Section 2402 - Jury trial in actions against United States"
 usc_title: 28
 usc_section: "2402"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2402"
-generated_at: "2026-12-13T22:44:36.812Z"
+generated_at: "2026-12-13T22:46:00.252Z"
 status: "active"
 ---
 

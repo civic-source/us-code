@@ -3,9 +3,9 @@ title: "Section 202 - Administration and supervision of Service"
 usc_title: 42
 usc_section: "202"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 202"
-generated_at: "2026-12-13T22:44:57.723Z"
+generated_at: "2026-12-13T22:46:18.433Z"
 status: "active"
 ---
 

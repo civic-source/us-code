@@ -3,9 +3,9 @@ title: "Section 7412 - Hazardous air pollutants"
 usc_title: 42
 usc_section: "7412"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7412"
-generated_at: "2026-12-13T22:44:59.658Z"
+generated_at: "2026-12-13T22:46:20.382Z"
 status: "active"
 ---
 

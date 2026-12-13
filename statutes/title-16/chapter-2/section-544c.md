@@ -3,9 +3,9 @@ title: "Section 544c - Columbia River Gorge Commission"
 usc_title: 16
 usc_section: "544c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 544c"
-generated_at: "2026-12-13T22:44:28.970Z"
+generated_at: "2026-12-13T22:45:50.764Z"
 status: "active"
 ---
 

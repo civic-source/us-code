@@ -3,9 +3,9 @@ title: "Section 360ee - Grants and contracts for development of drugs for rare d
 usc_title: 21
 usc_section: "360ee"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360ee"
-generated_at: "2026-12-13T22:44:32.728Z"
+generated_at: "2026-12-13T22:45:55.174Z"
 status: "active"
 ---
 

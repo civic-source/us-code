@@ -3,9 +3,9 @@ title: "Section 3056a - Administration"
 usc_title: 42
 usc_section: "3056a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3056a"
-generated_at: "2026-12-13T22:44:59.290Z"
+generated_at: "2026-12-13T22:46:20.001Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4532 - Establishment of National Dairy Research Endowment Instit
 usc_title: 7
 usc_section: "4532"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4532"
-generated_at: "2026-12-13T22:44:13.067Z"
+generated_at: "2026-12-13T22:45:35.839Z"
 status: "active"
 ---
 

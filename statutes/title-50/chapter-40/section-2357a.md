@@ -3,9 +3,9 @@ title: "Section 2357a - Definitions"
 usc_title: 50
 usc_section: "2357a"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2357a"
-generated_at: "2026-12-13T22:45:03.743Z"
+generated_at: "2026-12-13T22:46:26.456Z"
 status: "active"
 ---
 

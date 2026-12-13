@@ -3,9 +3,9 @@ title: "Section 1772 - Special program to encourage the consumption of fluid mil
 usc_title: 42
 usc_section: "1772"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1772"
-generated_at: "2026-12-13T22:44:59.057Z"
+generated_at: "2026-12-13T22:46:19.788Z"
 status: "active"
 ---
 

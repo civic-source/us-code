@@ -3,9 +3,9 @@ title: "Section 2270a - Office of Inspector General; transfer of forfeiture fund
 usc_title: 7
 usc_section: "2270a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2270a"
-generated_at: "2026-12-13T22:44:13.003Z"
+generated_at: "2026-12-13T22:45:35.779Z"
 status: "active"
 ---
 

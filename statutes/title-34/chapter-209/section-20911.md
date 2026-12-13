@@ -3,9 +3,9 @@ title: "Section 20911 - Relevant definitions, including Amie Zyla expansion of s
 usc_title: 34
 usc_section: "20911"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20911"
-generated_at: "2026-12-13T22:44:44.118Z"
+generated_at: "2026-12-13T22:46:06.117Z"
 status: "active"
 ---
 

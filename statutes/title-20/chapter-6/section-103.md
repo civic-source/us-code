@@ -3,9 +3,9 @@ title: "Section 103 - Publications for National Library for the Blind"
 usc_title: 20
 usc_section: "103"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:26.994Z"
+generated_at: "2026-12-13T22:45:48.665Z"
 status: "active"
 ---
 

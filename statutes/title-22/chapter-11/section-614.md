@@ -3,9 +3,9 @@ title: "Section 614 - Filing and labeling of political propaganda"
 usc_title: 22
 usc_section: "614"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 614"
-generated_at: "2026-12-13T22:44:34.209Z"
+generated_at: "2026-12-13T22:45:56.773Z"
 status: "active"
 ---
 

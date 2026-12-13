@@ -3,9 +3,9 @@ title: "Section 95 - Jurisdiction by the United States; fugitives from justice"
 usc_title: 16
 usc_section: "95"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 95"
-generated_at: "2026-12-13T22:44:28.728Z"
+generated_at: "2026-12-13T22:45:50.510Z"
 status: "active"
 ---
 

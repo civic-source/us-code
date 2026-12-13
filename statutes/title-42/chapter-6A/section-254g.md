@@ -3,9 +3,9 @@ title: "Section 254g - Charges for services by entities using Corps members"
 usc_title: 42
 usc_section: "254g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254g"
-generated_at: "2026-12-13T22:44:57.817Z"
+generated_at: "2026-12-13T22:46:18.532Z"
 status: "active"
 ---
 

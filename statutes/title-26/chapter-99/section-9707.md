@@ -3,9 +3,9 @@ title: "Section 9707 - Failure to pay premium"
 usc_title: 26
 usc_section: "9707"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9707"
-generated_at: "2026-12-13T22:44:41.568Z"
+generated_at: "2026-12-13T22:46:03.989Z"
 status: "active"
 ---
 

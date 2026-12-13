@@ -3,9 +3,9 @@ title: "Section 436 - Funding-based limits on benefits and benefit accruals unde
 usc_title: 26
 usc_section: "436"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 436"
-generated_at: "2026-12-13T22:44:40.831Z"
+generated_at: "2026-12-13T22:46:03.204Z"
 status: "active"
 ---
 

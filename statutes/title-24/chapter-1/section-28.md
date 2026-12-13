@@ -3,9 +3,9 @@ title: "Section 28 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 St
 usc_title: 24
 usc_section: "28"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 28"
-generated_at: "2026-12-13T22:44:31.000Z"
+generated_at: "2026-12-13T22:45:53.363Z"
 status: "repealed"
 ---
 

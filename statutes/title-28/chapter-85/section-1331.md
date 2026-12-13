@@ -3,9 +3,9 @@ title: "Section 1331 - Federal question"
 usc_title: 28
 usc_section: "1331"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1331"
-generated_at: "2026-12-13T22:44:36.748Z"
+generated_at: "2026-12-13T22:46:00.191Z"
 status: "active"
 ---
 

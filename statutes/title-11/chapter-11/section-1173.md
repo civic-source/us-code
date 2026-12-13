@@ -3,9 +3,9 @@ title: "Section 1173 - Confirmation of plan"
 usc_title: 11
 usc_section: "1173"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1173"
-generated_at: "2026-12-13T22:44:19.266Z"
+generated_at: "2026-12-13T22:45:41.413Z"
 status: "active"
 ---
 

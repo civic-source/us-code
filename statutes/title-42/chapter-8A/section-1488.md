@@ -3,9 +3,9 @@ title: "Section 1488 - Repealed. Pub. L. 91–152, title IV, § 413(e)(3), Dec. 
 usc_title: 42
 usc_section: "1488"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1488"
-generated_at: "2026-12-13T22:44:58.998Z"
+generated_at: "2026-12-13T22:46:19.726Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3125c - Repealed. Pub. L. 104–127, title VIII, § 859(a), Apr.
 usc_title: 7
 usc_section: "3125c"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3125c"
-generated_at: "2026-12-13T22:44:13.032Z"
+generated_at: "2026-12-13T22:45:35.805Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18911 - Basic energy sciences program"
 usc_title: 42
 usc_section: "18911"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18911"
-generated_at: "2026-12-13T22:45:00.148Z"
+generated_at: "2026-12-13T22:46:20.865Z"
 status: "active"
 ---
 

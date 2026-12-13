@@ -3,9 +3,9 @@ title: "Section 758e - Central, Western, and South Pacific Ocean fisheries devel
 usc_title: 16
 usc_section: "758e"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 758e"
-generated_at: "2026-12-13T22:44:29.053Z"
+generated_at: "2026-12-13T22:45:50.850Z"
 status: "active"
 ---
 

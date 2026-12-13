@@ -3,9 +3,9 @@ title: "Section 8101 - Findings and purposes"
 usc_title: 16
 usc_section: "8101"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8101"
-generated_at: "2026-12-13T22:44:29.427Z"
+generated_at: "2026-12-13T22:45:51.218Z"
 status: "active"
 ---
 

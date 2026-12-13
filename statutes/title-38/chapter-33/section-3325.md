@@ -3,9 +3,9 @@ title: "Section 3325 - Reporting requirement"
 usc_title: 38
 usc_section: "3325"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3325"
-generated_at: "2026-12-13T22:44:48.359Z"
+generated_at: "2026-12-13T22:46:10.360Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2425 - Use of interstate facilities to transmit information abou
 usc_title: 18
 usc_section: "2425"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2425"
-generated_at: "2026-12-13T22:44:25.076Z"
+generated_at: "2026-12-13T22:45:52.009Z"
 status: "active"
 ---
 

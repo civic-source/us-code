@@ -3,9 +3,9 @@ title: "Section 2152 - Voluntary retirement after twenty years’ service"
 usc_title: 14
 usc_section: "2152"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2152"
-generated_at: "2026-12-13T22:44:18.996Z"
+generated_at: "2026-12-13T22:45:41.801Z"
 status: "active"
 ---
 

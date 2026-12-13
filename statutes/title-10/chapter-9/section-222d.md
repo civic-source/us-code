@@ -3,9 +3,9 @@ title: "Section 222d - Annual report on industrial base constraints for munition
 usc_title: 10
 usc_section: "222d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 222d"
-generated_at: "2026-12-13T22:44:16.088Z"
+generated_at: "2026-12-13T22:45:38.463Z"
 status: "active"
 ---
 

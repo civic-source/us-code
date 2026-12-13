@@ -3,9 +3,9 @@ title: "Section 1482 - Repealed. Pub. L. 98–181, title I [title V, § 509], No
 usc_title: 42
 usc_section: "1482"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1482"
-generated_at: "2026-12-13T22:44:58.992Z"
+generated_at: "2026-12-13T22:46:19.720Z"
 status: "repealed"
 ---
 

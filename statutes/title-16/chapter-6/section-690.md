@@ -3,9 +3,9 @@ title: "Section 690 - Bear River Migratory Bird Refuge; establishment; acquisiti
 usc_title: 16
 usc_section: "690"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 690"
-generated_at: "2026-12-13T22:44:29.027Z"
+generated_at: "2026-12-13T22:45:50.822Z"
 status: "active"
 ---
 

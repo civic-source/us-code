@@ -3,9 +3,9 @@ title: "Section 719 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 1180
 usc_title: 33
 usc_section: "719"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 719"
-generated_at: "2026-12-13T22:44:44.845Z"
+generated_at: "2026-12-13T22:46:07.298Z"
 status: "repealed"
 ---
 

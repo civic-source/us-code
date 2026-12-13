@@ -3,9 +3,9 @@ title: "Section 6373 - Off-highway motor vehicles"
 usc_title: 42
 usc_section: "6373"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6373"
-generated_at: "2026-12-13T22:44:59.564Z"
+generated_at: "2026-12-13T22:46:20.275Z"
 status: "active"
 ---
 

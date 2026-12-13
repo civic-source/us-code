@@ -3,9 +3,9 @@ title: "Section 1039 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(33), N
 usc_title: 26
 usc_section: "1039"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1039"
-generated_at: "2026-12-13T22:44:41.037Z"
+generated_at: "2026-12-13T22:46:03.410Z"
 status: "repealed"
 ---
 

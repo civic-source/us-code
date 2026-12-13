@@ -3,9 +3,9 @@ title: "Section 8111 - Navy: grades above chief warrant officer, W–5"
 usc_title: 10
 usc_section: "8111"
 chapter: 812
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8111"
-generated_at: "2026-12-13T22:44:16.996Z"
+generated_at: "2026-12-13T22:45:39.364Z"
 status: "active"
 ---
 

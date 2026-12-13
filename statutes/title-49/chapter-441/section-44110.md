@@ -3,9 +3,9 @@ title: "Section 44110 - Information about aircraft ownership and rights"
 usc_title: 49
 usc_section: "44110"
 chapter: 441
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44110"
-generated_at: "2026-12-13T22:45:05.417Z"
+generated_at: "2026-12-13T22:46:25.441Z"
 status: "active"
 ---
 

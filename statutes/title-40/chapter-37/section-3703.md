@@ -3,9 +3,9 @@ title: "Section 3703 - Report of violations and withholding of amounts for unpai
 usc_title: 40
 usc_section: "3703"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3703"
-generated_at: "2026-12-13T22:44:46.837Z"
+generated_at: "2026-12-13T22:46:10.883Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 535a - Congressional consent to State agreements with Canada and
 usc_title: 33
 usc_section: "535a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 535a"
-generated_at: "2026-12-13T22:44:44.813Z"
+generated_at: "2026-12-13T22:46:07.265Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12651f - Employees, consultants, and other personnel"
 usc_title: 42
 usc_section: "12651f"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12651f"
-generated_at: "2026-12-13T22:44:59.942Z"
+generated_at: "2026-12-13T22:46:20.662Z"
 status: "active"
 ---
 

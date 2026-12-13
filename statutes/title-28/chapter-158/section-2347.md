@@ -3,9 +3,9 @@ title: "Section 2347 - Petitions to review; proceedings"
 usc_title: 28
 usc_section: "2347"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2347"
-generated_at: "2026-12-13T22:44:36.811Z"
+generated_at: "2026-12-13T22:46:00.251Z"
 status: "active"
 ---
 

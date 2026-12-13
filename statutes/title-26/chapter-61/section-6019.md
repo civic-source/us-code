@@ -3,9 +3,9 @@ title: "Section 6019 - Gift tax returns"
 usc_title: 26
 usc_section: "6019"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6019"
-generated_at: "2026-12-13T22:44:41.330Z"
+generated_at: "2026-12-13T22:46:03.716Z"
 status: "active"
 ---
 

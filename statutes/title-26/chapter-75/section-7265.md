@@ -3,9 +3,9 @@ title: "Section 7265 - Repealed. Pub. L. 94–455, title XIX, § 1904(b)(7)(C)(i
 usc_title: 26
 usc_section: "7265"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7265"
-generated_at: "2026-12-13T22:44:41.483Z"
+generated_at: "2026-12-13T22:46:03.900Z"
 status: "repealed"
 ---
 

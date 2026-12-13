@@ -3,9 +3,9 @@ title: "Section 1763 - Transferred"
 usc_title: 7
 usc_section: "1763"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1763"
-generated_at: "2026-12-13T22:44:12.884Z"
+generated_at: "2026-12-13T22:45:35.657Z"
 status: "transferred"
 ---
 

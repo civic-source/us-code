@@ -3,9 +3,9 @@ title: "Section 2109 - Specially adapted housing destroyed or damaged by natural
 usc_title: 38
 usc_section: "2109"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2109"
-generated_at: "2026-12-13T22:44:48.316Z"
+generated_at: "2026-12-13T22:46:10.321Z"
 status: "active"
 ---
 

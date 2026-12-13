@@ -3,9 +3,9 @@ title: "Section 30113 - General exemptions"
 usc_title: 49
 usc_section: "30113"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30113"
-generated_at: "2026-12-13T22:45:05.255Z"
+generated_at: "2026-12-13T22:46:25.271Z"
 status: "active"
 ---
 

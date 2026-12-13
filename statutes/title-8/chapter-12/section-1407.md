@@ -3,9 +3,9 @@ title: "Section 1407 - Persons living in and born in Guam"
 usc_title: 8
 usc_section: "1407"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1407"
-generated_at: "2026-12-13T22:44:11.459Z"
+generated_at: "2026-12-13T22:45:34.155Z"
 status: "active"
 ---
 

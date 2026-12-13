@@ -3,9 +3,9 @@ title: "Section 30305 - Access to Register information"
 usc_title: 49
 usc_section: "30305"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30305"
-generated_at: "2026-12-13T22:45:05.272Z"
+generated_at: "2026-12-13T22:46:25.291Z"
 status: "active"
 ---
 

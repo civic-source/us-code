@@ -3,9 +3,9 @@ title: "Section 940 - Refinancing of rural development loans"
 usc_title: 7
 usc_section: "940"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 940"
-generated_at: "2026-12-13T22:44:12.751Z"
+generated_at: "2026-12-13T22:45:35.521Z"
 status: "active"
 ---
 

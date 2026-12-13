@@ -3,9 +3,9 @@ title: "Section 7301 - Suspension and repeal of permanent price support authorit
 usc_title: 7
 usc_section: "7301"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7301"
-generated_at: "2026-12-13T22:44:13.137Z"
+generated_at: "2026-12-13T22:45:35.912Z"
 status: "active"
 ---
 

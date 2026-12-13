@@ -3,9 +3,9 @@ title: "Section 1342 - Repealed. Pub. L. 104–127, title IV, § 384, Apr. 4, 19
 usc_title: 44
 usc_section: "1342"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1342"
-generated_at: "2026-12-13T22:44:50.544Z"
+generated_at: "2026-12-13T22:46:21.479Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17 - Same; limit of debate in each House"
 usc_title: 3
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 17"
-generated_at: "2026-12-13T22:44:07.961Z"
+generated_at: "2026-12-13T22:45:30.389Z"
 status: "active"
 ---
 

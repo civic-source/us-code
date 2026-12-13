@@ -3,9 +3,9 @@ title: "Section 8166 - Precedence accorded commanding officers"
 usc_title: 10
 usc_section: "8166"
 chapter: 821
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8166"
-generated_at: "2026-12-13T22:44:16.999Z"
+generated_at: "2026-12-13T22:45:39.368Z"
 status: "active"
 ---
 

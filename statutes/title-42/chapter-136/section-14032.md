@@ -3,9 +3,9 @@ title: "Section 14032 - Transferred"
 usc_title: 42
 usc_section: "14032"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14032"
-generated_at: "2026-12-13T22:45:00.000Z"
+generated_at: "2026-12-13T22:46:20.718Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 670h - Comprehensive plans for conservation and rehabilitation p
 usc_title: 16
 usc_section: "670h"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 670h"
-generated_at: "2026-12-13T22:44:29.021Z"
+generated_at: "2026-12-13T22:45:50.819Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5114 - Engraving and printing currency and security documents"
 usc_title: 31
 usc_section: "5114"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5114"
-generated_at: "2026-12-13T22:44:43.568Z"
+generated_at: "2026-12-13T22:46:06.665Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1823 - Appellate jurisdiction of District Court; procedure; revi
 usc_title: 48
 usc_section: "1823"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1823"
-generated_at: "2026-12-13T22:45:06.036Z"
+generated_at: "2026-12-13T22:46:23.152Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6a - Conduct involving trade or commerce with foreign nations"
 usc_title: 15
 usc_section: "6a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6a"
-generated_at: "2026-12-13T22:44:21.912Z"
+generated_at: "2026-12-13T22:45:44.447Z"
 status: "active"
 ---
 

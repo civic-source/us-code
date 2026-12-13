@@ -3,9 +3,9 @@ title: "Section 1437aaa - Program authority"
 usc_title: 42
 usc_section: "1437aaa"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437aaa"
-generated_at: "2026-12-13T22:44:58.978Z"
+generated_at: "2026-12-13T22:46:19.706Z"
 status: "active"
 ---
 

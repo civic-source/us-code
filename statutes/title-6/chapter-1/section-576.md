@@ -3,9 +3,9 @@ title: "Section 576 - Emergency Communications Preparedness Center"
 usc_title: 6
 usc_section: "576"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 576"
-generated_at: "2026-12-13T22:44:10.925Z"
+generated_at: "2026-12-13T22:45:39.951Z"
 status: "active"
 ---
 

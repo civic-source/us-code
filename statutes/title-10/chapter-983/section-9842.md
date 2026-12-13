@@ -3,9 +3,9 @@ title: "Section 9842 - Settlement of accounts of line officers"
 usc_title: 10
 usc_section: "9842"
 chapter: 983
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9842"
-generated_at: "2026-12-13T22:44:17.145Z"
+generated_at: "2026-12-13T22:45:39.510Z"
 status: "active"
 ---
 

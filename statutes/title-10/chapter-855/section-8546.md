@@ -3,9 +3,9 @@ title: "Section 8546 - Officers of foreign countries: admission"
 usc_title: 10
 usc_section: "8546"
 chapter: 855
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8546"
-generated_at: "2026-12-13T22:44:17.037Z"
+generated_at: "2026-12-13T22:45:39.407Z"
 status: "active"
 ---
 

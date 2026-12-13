@@ -3,9 +3,9 @@ title: "Section 2036 - Grants to support science, technology, engineering, and m
 usc_title: 10
 usc_section: "2036"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2036"
-generated_at: "2026-12-13T22:44:16.505Z"
+generated_at: "2026-12-13T22:45:38.882Z"
 status: "active"
 ---
 

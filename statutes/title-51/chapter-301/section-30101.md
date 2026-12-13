@@ -3,9 +3,9 @@ title: "Section 30101 - Prior authorization of appropriations required"
 usc_title: 51
 usc_section: "30101"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30101"
-generated_at: "2026-12-13T22:45:08.076Z"
+generated_at: "2026-12-13T22:46:28.413Z"
 status: "active"
 ---
 

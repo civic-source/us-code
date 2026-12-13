@@ -3,9 +3,9 @@ title: "Section 701 - Placement of employees in military installations"
 usc_title: 38
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 701"
-generated_at: "2026-12-13T22:44:48.160Z"
+generated_at: "2026-12-13T22:46:10.172Z"
 status: "active"
 ---
 

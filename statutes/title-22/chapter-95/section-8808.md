@@ -3,9 +3,9 @@ title: "Section 8808 - Report on use of certain Iranian seaports by foreign vess
 usc_title: 22
 usc_section: "8808"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8808"
-generated_at: "2026-12-13T22:44:34.734Z"
+generated_at: "2026-12-13T22:45:57.314Z"
 status: "active"
 ---
 

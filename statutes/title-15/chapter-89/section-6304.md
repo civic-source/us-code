@@ -3,9 +3,9 @@ title: "Section 6304 - Safety standards"
 usc_title: 15
 usc_section: "6304"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6304"
-generated_at: "2026-12-13T22:44:22.480Z"
+generated_at: "2026-12-13T22:45:44.972Z"
 status: "active"
 ---
 

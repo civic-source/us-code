@@ -3,9 +3,9 @@ title: "Section 1003 - Leasing procedures"
 usc_title: 30
 usc_section: "1003"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1003"
-generated_at: "2026-12-13T22:44:37.126Z"
+generated_at: "2026-12-13T22:45:58.996Z"
 status: "active"
 ---
 

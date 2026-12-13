@@ -3,9 +3,9 @@ title: "Section 6612 - Subgrants to local educational agencies"
 usc_title: 20
 usc_section: "6612"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6612"
-generated_at: "2026-12-13T22:44:27.358Z"
+generated_at: "2026-12-13T22:45:49.027Z"
 status: "active"
 ---
 

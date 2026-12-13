@@ -3,9 +3,9 @@ title: "Section 34 - Definitions applicable to sections 34 to 36"
 usc_title: 15
 usc_section: "34"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 34"
-generated_at: "2026-12-13T22:44:21.929Z"
+generated_at: "2026-12-13T22:45:44.453Z"
 status: "active"
 ---
 

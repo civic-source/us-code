@@ -3,9 +3,9 @@ title: "Section 1502 - Definitions"
 usc_title: 33
 usc_section: "1502"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1502"
-generated_at: "2026-12-13T22:44:44.944Z"
+generated_at: "2026-12-13T22:46:07.399Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2114d - Foreign export requirements; consultations and negotiati
 usc_title: 19
 usc_section: "2114d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2114d"
-generated_at: "2026-12-13T22:44:25.859Z"
+generated_at: "2026-12-13T22:45:47.265Z"
 status: "active"
 ---
 

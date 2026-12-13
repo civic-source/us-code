@@ -3,9 +3,9 @@ title: "Section 3333 - Integrated English literacy and civics education"
 usc_title: 29
 usc_section: "3333"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3333"
-generated_at: "2026-12-13T22:44:37.958Z"
+generated_at: "2026-12-13T22:45:59.725Z"
 status: "active"
 ---
 

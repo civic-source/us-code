@@ -3,9 +3,9 @@ title: "Section 1328 - Termination"
 usc_title: 41
 usc_section: "1328"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1328"
-generated_at: "2026-12-13T22:44:50.313Z"
+generated_at: "2026-12-13T22:46:12.615Z"
 status: "active"
 ---
 

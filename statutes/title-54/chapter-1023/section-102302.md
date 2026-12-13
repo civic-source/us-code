@@ -3,9 +3,9 @@ title: "Section 102302 - National Capital region arts and cultural affairs"
 usc_title: 54
 usc_section: "102302"
 chapter: 1023
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 102302"
-generated_at: "2026-12-13T22:45:07.636Z"
+generated_at: "2026-12-13T22:46:28.686Z"
 status: "active"
 ---
 

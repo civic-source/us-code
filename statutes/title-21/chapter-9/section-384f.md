@@ -3,9 +3,9 @@ title: "Section 384f - Strengthening FDA and CBP coordination and capacity"
 usc_title: 21
 usc_section: "384f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 384f"
-generated_at: "2026-12-13T22:44:32.789Z"
+generated_at: "2026-12-13T22:45:55.234Z"
 status: "active"
 ---
 

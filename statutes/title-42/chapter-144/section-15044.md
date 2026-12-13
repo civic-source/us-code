@@ -3,9 +3,9 @@ title: "Section 15044 - Administration"
 usc_title: 42
 usc_section: "15044"
 chapter: 144
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15044"
-generated_at: "2026-12-13T22:45:00.014Z"
+generated_at: "2026-12-13T22:46:20.733Z"
 status: "active"
 ---
 

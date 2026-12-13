@@ -3,9 +3,9 @@ title: "Section 3243 - Jurisdiction of State of Kansas over offenses committed b
 usc_title: 18
 usc_section: "3243"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3243"
-generated_at: "2026-12-13T22:44:25.114Z"
+generated_at: "2026-12-13T22:45:52.046Z"
 status: "active"
 ---
 

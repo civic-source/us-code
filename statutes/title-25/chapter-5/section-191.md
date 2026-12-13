@@ -3,9 +3,9 @@ title: "Section 191 - Repealed. Oct. 31, 1951, ch. 654, § 1(51), 65 Stat. 703"
 usc_title: 25
 usc_section: "191"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 191"
-generated_at: "2026-12-13T22:44:31.533Z"
+generated_at: "2026-12-13T22:45:54.413Z"
 status: "repealed"
 ---
 

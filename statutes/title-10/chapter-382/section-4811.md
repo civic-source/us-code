@@ -3,9 +3,9 @@ title: "Section 4811 - National security strategy for national technology and in
 usc_title: 10
 usc_section: "4811"
 chapter: 382
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4811"
-generated_at: "2026-12-13T22:44:16.855Z"
+generated_at: "2026-12-13T22:45:39.221Z"
 status: "active"
 ---
 

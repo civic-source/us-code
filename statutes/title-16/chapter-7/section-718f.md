@@ -3,9 +3,9 @@ title: "Section 718f - Enforcement"
 usc_title: 16
 usc_section: "718f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 718f"
-generated_at: "2026-12-13T22:44:29.041Z"
+generated_at: "2026-12-13T22:45:50.838Z"
 status: "active"
 ---
 

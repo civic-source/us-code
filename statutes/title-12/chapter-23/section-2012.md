@@ -3,9 +3,9 @@ title: "Section 2012 - Board of directors"
 usc_title: 12
 usc_section: "2012"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2012"
-generated_at: "2026-12-13T22:44:20.533Z"
+generated_at: "2026-12-13T22:45:43.075Z"
 status: "active"
 ---
 

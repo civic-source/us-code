@@ -3,9 +3,9 @@ title: "Section 40730 - Surplus property"
 usc_title: 36
 usc_section: "40730"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40730"
-generated_at: "2026-12-13T22:44:47.262Z"
+generated_at: "2026-12-13T22:46:09.284Z"
 status: "active"
 ---
 

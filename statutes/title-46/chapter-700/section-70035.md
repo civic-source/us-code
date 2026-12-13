@@ -3,9 +3,9 @@ title: "Section 70035 - Investigatory powers"
 usc_title: 46
 usc_section: "70035"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70035"
-generated_at: "2026-12-13T22:45:03.007Z"
+generated_at: "2026-12-13T22:46:23.874Z"
 status: "active"
 ---
 

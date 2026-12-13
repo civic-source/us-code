@@ -3,9 +3,9 @@ title: "Section 3310 - Employment of United States Government agency personnel"
 usc_title: 22
 usc_section: "3310"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3310"
-generated_at: "2026-12-13T22:44:34.521Z"
+generated_at: "2026-12-13T22:45:57.092Z"
 status: "active"
 ---
 

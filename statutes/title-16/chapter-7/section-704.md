@@ -3,9 +3,9 @@ title: "Section 704 - Determination as to when and how migratory birds may be ta
 usc_title: 16
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 704"
-generated_at: "2026-12-13T22:44:29.036Z"
+generated_at: "2026-12-13T22:45:50.832Z"
 status: "active"
 ---
 

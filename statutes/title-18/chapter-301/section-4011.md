@@ -3,9 +3,9 @@ title: "Section 4011 - Disposition of cash collections for meals, laundry, etc."
 usc_title: 18
 usc_section: "4011"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4011"
-generated_at: "2026-12-13T22:44:25.151Z"
+generated_at: "2026-12-13T22:45:52.086Z"
 status: "active"
 ---
 

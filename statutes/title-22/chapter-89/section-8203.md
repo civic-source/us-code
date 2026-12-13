@@ -3,9 +3,9 @@ title: "Section 8203 - Definitions"
 usc_title: 22
 usc_section: "8203"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8203"
-generated_at: "2026-12-13T22:44:34.707Z"
+generated_at: "2026-12-13T22:45:57.288Z"
 status: "active"
 ---
 

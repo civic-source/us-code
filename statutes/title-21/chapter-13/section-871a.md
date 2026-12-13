@@ -3,9 +3,9 @@ title: "Section 871a - Semiannual reports to Congress"
 usc_title: 21
 usc_section: "871a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 871a"
-generated_at: "2026-12-13T22:44:32.839Z"
+generated_at: "2026-12-13T22:45:55.286Z"
 status: "active"
 ---
 

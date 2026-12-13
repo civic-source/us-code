@@ -3,9 +3,9 @@ title: "Section 1757 - Definition"
 usc_title: 48
 usc_section: "1757"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1757"
-generated_at: "2026-12-13T22:45:06.025Z"
+generated_at: "2026-12-13T22:46:23.141Z"
 status: "active"
 ---
 

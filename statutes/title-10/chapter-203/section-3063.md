@@ -3,9 +3,9 @@ title: "Section 3063 - Covered agencies"
 usc_title: 10
 usc_section: "3063"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3063"
-generated_at: "2026-12-13T22:44:16.739Z"
+generated_at: "2026-12-13T22:45:39.110Z"
 status: "active"
 ---
 

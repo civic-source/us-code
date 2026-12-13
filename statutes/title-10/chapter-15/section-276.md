@@ -3,9 +3,9 @@ title: "Section 276 - Support not to affect adversely military preparedness"
 usc_title: 10
 usc_section: "276"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 276"
-generated_at: "2026-12-13T22:44:16.099Z"
+generated_at: "2026-12-13T22:45:38.474Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3931 - Board of Examiners"
 usc_title: 22
 usc_section: "3931"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3931"
-generated_at: "2026-12-13T22:44:34.547Z"
+generated_at: "2026-12-13T22:45:57.124Z"
 status: "active"
 ---
 

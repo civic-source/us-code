@@ -3,9 +3,9 @@ title: "Section 8120 - Quarterly report on super construction projects"
 usc_title: 38
 usc_section: "8120"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8120"
-generated_at: "2026-12-13T22:44:48.536Z"
+generated_at: "2026-12-13T22:46:10.526Z"
 status: "active"
 ---
 

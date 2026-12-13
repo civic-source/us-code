@@ -3,9 +3,9 @@ title: "Section 8743 - Employment of aliens"
 usc_title: 10
 usc_section: "8743"
 chapter: 871
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8743"
-generated_at: "2026-12-13T22:44:17.065Z"
+generated_at: "2026-12-13T22:45:39.433Z"
 status: "active"
 ---
 

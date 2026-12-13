@@ -3,9 +3,9 @@ title: "Section 6101 - Advertising requirement for Federal Government purchases 
 usc_title: 41
 usc_section: "6101"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6101"
-generated_at: "2026-12-13T22:44:50.354Z"
+generated_at: "2026-12-13T22:46:12.662Z"
 status: "active"
 ---
 

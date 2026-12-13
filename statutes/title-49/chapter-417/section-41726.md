@@ -3,9 +3,9 @@ title: "Section 41726 - Strollers"
 usc_title: 49
 usc_section: "41726"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41726"
-generated_at: "2026-12-13T22:45:05.400Z"
+generated_at: "2026-12-13T22:46:25.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 776f - Repealed. Pub. L. 99–5, § 13, Mar. 15, 1985, 99 Stat. 
 usc_title: 16
 usc_section: "776f"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 776f"
-generated_at: "2026-12-13T22:44:29.059Z"
+generated_at: "2026-12-13T22:45:50.855Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1538 - Notice of reprogramming"
 usc_title: 15
 usc_section: "1538"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1538"
-generated_at: "2026-12-13T22:44:22.292Z"
+generated_at: "2026-12-13T22:45:44.792Z"
 status: "active"
 ---
 

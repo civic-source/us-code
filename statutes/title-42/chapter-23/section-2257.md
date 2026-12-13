@@ -3,9 +3,9 @@ title: "Section 2257 - Repealed. Aug. 1, 1946, ch. 724, title I, § 302(a), as a
 usc_title: 42
 usc_section: "2257"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2257"
-generated_at: "2026-12-13T22:44:59.215Z"
+generated_at: "2026-12-13T22:46:19.926Z"
 status: "repealed"
 ---
 

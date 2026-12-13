@@ -3,9 +3,9 @@ title: "Section 710 - Sexual risk avoidance education"
 usc_title: 42
 usc_section: "710"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 710"
-generated_at: "2026-12-13T22:44:58.377Z"
+generated_at: "2026-12-13T22:46:19.072Z"
 status: "active"
 ---
 

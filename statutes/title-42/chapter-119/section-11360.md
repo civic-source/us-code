@@ -3,9 +3,9 @@ title: "Section 11360 - Definitions"
 usc_title: 42
 usc_section: "11360"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11360"
-generated_at: "2026-12-13T22:44:59.877Z"
+generated_at: "2026-12-13T22:46:20.599Z"
 status: "active"
 ---
 

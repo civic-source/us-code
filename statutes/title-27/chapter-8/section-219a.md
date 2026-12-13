@@ -3,9 +3,9 @@ title: "Section 219a - Severability"
 usc_title: 27
 usc_section: "219a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 219a"
-generated_at: "2026-12-13T22:44:36.182Z"
+generated_at: "2026-12-13T22:45:58.689Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1505 - Further review"
 usc_title: 10
 usc_section: "1505"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1505"
-generated_at: "2026-12-13T22:44:16.439Z"
+generated_at: "2026-12-13T22:45:38.815Z"
 status: "active"
 ---
 

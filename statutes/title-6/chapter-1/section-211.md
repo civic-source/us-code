@@ -3,9 +3,9 @@ title: "Section 211 - Establishment of U.S. Customs and Border Protection; Commi
 usc_title: 6
 usc_section: "211"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 211"
-generated_at: "2026-12-13T22:44:10.878Z"
+generated_at: "2026-12-13T22:45:39.905Z"
 status: "active"
 ---
 

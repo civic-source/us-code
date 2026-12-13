@@ -3,9 +3,9 @@ title: "Section 8402 - Prohibitions against certain unfair and deceptive Interne
 usc_title: 15
 usc_section: "8402"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8402"
-generated_at: "2026-12-13T22:44:22.524Z"
+generated_at: "2026-12-13T22:45:45.014Z"
 status: "active"
 ---
 

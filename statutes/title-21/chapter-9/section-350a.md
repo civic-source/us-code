@@ -3,9 +3,9 @@ title: "Section 350a - Infant formulas"
 usc_title: 21
 usc_section: "350a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 350a"
-generated_at: "2026-12-13T22:44:32.664Z"
+generated_at: "2026-12-13T22:45:55.114Z"
 status: "active"
 ---
 

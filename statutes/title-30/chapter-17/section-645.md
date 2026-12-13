@@ -3,9 +3,9 @@ title: "Section 645 - Repealed. Pub. L. 93–608, § 1(13), Jan. 2, 1975, 88 Sta
 usc_title: 30
 usc_section: "645"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 645"
-generated_at: "2026-12-13T22:44:37.106Z"
+generated_at: "2026-12-13T22:45:58.974Z"
 status: "repealed"
 ---
 

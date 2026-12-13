@@ -3,9 +3,9 @@ title: "Section 5368 - Regulations"
 usc_title: 12
 usc_section: "5368"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5368"
-generated_at: "2026-12-13T22:44:20.671Z"
+generated_at: "2026-12-13T22:45:43.211Z"
 status: "active"
 ---
 

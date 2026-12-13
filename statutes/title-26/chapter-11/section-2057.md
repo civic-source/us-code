@@ -3,9 +3,9 @@ title: "Section 2057 - Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(
 usc_title: 26
 usc_section: "2057"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2057"
-generated_at: "2026-12-13T22:44:41.129Z"
+generated_at: "2026-12-13T22:46:03.503Z"
 status: "repealed"
 ---
 

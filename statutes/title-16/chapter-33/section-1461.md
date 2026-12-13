@@ -3,9 +3,9 @@ title: "Section 1461 - National Estuarine Research Reserve System"
 usc_title: 16
 usc_section: "1461"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1461"
-generated_at: "2026-12-13T22:44:29.206Z"
+generated_at: "2026-12-13T22:45:51.006Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 414 - Insured status for purposes of old-age and survivors insur
 usc_title: 42
 usc_section: "414"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 414"
-generated_at: "2026-12-13T22:44:58.253Z"
+generated_at: "2026-12-13T22:46:18.949Z"
 status: "active"
 ---
 

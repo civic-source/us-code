@@ -3,9 +3,9 @@ title: "Section 17083 - Public outreach"
 usc_title: 42
 usc_section: "17083"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17083"
-generated_at: "2026-12-13T22:45:00.083Z"
+generated_at: "2026-12-13T22:46:20.801Z"
 status: "active"
 ---
 

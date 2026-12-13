@@ -3,9 +3,9 @@ title: "Section 3174 - Laws subject to stay"
 usc_title: 50
 usc_section: "3174"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3174"
-generated_at: "2026-12-13T22:45:03.826Z"
+generated_at: "2026-12-13T22:46:26.545Z"
 status: "active"
 ---
 

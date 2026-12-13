@@ -3,9 +3,9 @@ title: "Section 4872 - Acquisition of sensitive materials from non-allied foreig
 usc_title: 10
 usc_section: "4872"
 chapter: 385
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4872"
-generated_at: "2026-12-13T22:44:16.878Z"
+generated_at: "2026-12-13T22:45:39.251Z"
 status: "active"
 ---
 

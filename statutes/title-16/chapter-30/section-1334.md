@@ -3,9 +3,9 @@ title: "Section 1334 - Private maintenance; numerical approximation; strays on p
 usc_title: 16
 usc_section: "1334"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1334"
-generated_at: "2026-12-13T22:44:29.173Z"
+generated_at: "2026-12-13T22:45:50.972Z"
 status: "active"
 ---
 

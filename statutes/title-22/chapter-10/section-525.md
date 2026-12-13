@@ -3,9 +3,9 @@ title: "Section 525 - Appropriations and disposition of receipts"
 usc_title: 22
 usc_section: "525"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 525"
-generated_at: "2026-12-13T22:44:34.207Z"
+generated_at: "2026-12-13T22:45:56.772Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 772 - Annuity of the Comptroller General"
 usc_title: 31
 usc_section: "772"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 772"
-generated_at: "2026-12-13T22:44:43.469Z"
+generated_at: "2026-12-13T22:46:06.562Z"
 status: "active"
 ---
 

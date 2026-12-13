@@ -3,9 +3,9 @@ title: "Section 3871f - Critical conservation areas"
 usc_title: 16
 usc_section: "3871f"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3871f"
-generated_at: "2026-12-13T22:44:29.356Z"
+generated_at: "2026-12-13T22:45:51.145Z"
 status: "active"
 ---
 

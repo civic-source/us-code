@@ -3,9 +3,9 @@ title: "Section 308 - Chief Acquisition Officer"
 usc_title: 14
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 308"
-generated_at: "2026-12-13T22:44:18.944Z"
+generated_at: "2026-12-13T22:45:41.756Z"
 status: "active"
 ---
 

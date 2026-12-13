@@ -3,9 +3,9 @@ title: "Section 5315 - Positions at level IV"
 usc_title: 5
 usc_section: "5315"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5315"
-generated_at: "2026-12-13T22:44:08.962Z"
+generated_at: "2026-12-13T22:45:31.390Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12181 - Purpose"
 usc_title: 34
 usc_section: "12181"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12181"
-generated_at: "2026-12-13T22:44:44.076Z"
+generated_at: "2026-12-13T22:46:06.074Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6553 - Continuation of United States Advisory Commission on Publ
 usc_title: 22
 usc_section: "6553"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6553"
-generated_at: "2026-12-13T22:44:34.655Z"
+generated_at: "2026-12-13T22:45:57.238Z"
 status: "active"
 ---
 

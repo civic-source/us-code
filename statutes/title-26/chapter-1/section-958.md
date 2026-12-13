@@ -3,9 +3,9 @@ title: "Section 958 - Rules for determining stock ownership"
 usc_title: 26
 usc_section: "958"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 958"
-generated_at: "2026-12-13T22:44:41.010Z"
+generated_at: "2026-12-13T22:46:03.388Z"
 status: "active"
 ---
 

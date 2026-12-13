@@ -3,9 +3,9 @@ title: "Section 2366 - Conditions of indemnity; purchase of property by Commissi
 usc_title: 42
 usc_section: "2366"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2366"
-generated_at: "2026-12-13T22:44:59.230Z"
+generated_at: "2026-12-13T22:46:19.941Z"
 status: "active"
 ---
 

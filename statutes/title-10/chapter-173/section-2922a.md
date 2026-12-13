@@ -3,9 +3,9 @@ title: "Section 2922a - Contracts for energy or fuel for military installations"
 usc_title: 10
 usc_section: "2922a"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2922a"
-generated_at: "2026-12-13T22:44:16.733Z"
+generated_at: "2026-12-13T22:45:39.102Z"
 status: "active"
 ---
 

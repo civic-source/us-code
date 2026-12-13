@@ -3,9 +3,9 @@ title: "Section 555 - Ancillary matters"
 usc_title: 5
 usc_section: "555"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 555"
-generated_at: "2026-12-13T22:44:08.818Z"
+generated_at: "2026-12-13T22:45:31.246Z"
 status: "active"
 ---
 

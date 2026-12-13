@@ -3,9 +3,9 @@ title: "Section 4358 - Repealed. Pub. L. 105–244, title IX, § 920, Oct. 7, 19
 usc_title: 20
 usc_section: "4358"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4358"
-generated_at: "2026-12-13T22:44:27.313Z"
+generated_at: "2026-12-13T22:45:48.979Z"
 status: "repealed"
 ---
 

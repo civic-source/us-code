@@ -3,9 +3,9 @@ title: "Section 3901 - Definitions and application"
 usc_title: 31
 usc_section: "3901"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3901"
-generated_at: "2026-12-13T22:44:43.555Z"
+generated_at: "2026-12-13T22:46:06.649Z"
 status: "active"
 ---
 

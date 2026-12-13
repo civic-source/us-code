@@ -3,9 +3,9 @@ title: "Section 741 - Recognition and character of gain or loss on sale or excha
 usc_title: 26
 usc_section: "741"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 741"
-generated_at: "2026-12-13T22:44:40.924Z"
+generated_at: "2026-12-13T22:46:03.297Z"
 status: "active"
 ---
 

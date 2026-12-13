@@ -3,9 +3,9 @@ title: "Section 286b - Repealed. Pub. L. 103–43, title XIV, § 1402(b), June 1
 usc_title: 42
 usc_section: "286b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 286b"
-generated_at: "2026-12-13T22:44:57.914Z"
+generated_at: "2026-12-13T22:46:18.634Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2410b - Renumbered § 3845]"
 usc_title: 10
 usc_section: "2410b"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2410b"
-generated_at: "2026-12-13T22:44:16.591Z"
+generated_at: "2026-12-13T22:45:38.969Z"
 status: "renumbered"
 ---
 

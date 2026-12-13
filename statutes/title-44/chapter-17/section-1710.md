@@ -3,9 +3,9 @@ title: "Section 1710 - Index of documents: number and distribution"
 usc_title: 44
 usc_section: "1710"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1710"
-generated_at: "2026-12-13T22:44:50.547Z"
+generated_at: "2026-12-13T22:46:21.482Z"
 status: "active"
 ---
 

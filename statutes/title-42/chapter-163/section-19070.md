@@ -3,9 +3,9 @@ title: "Section 19070 - Research on the impact of inflation"
 usc_title: 42
 usc_section: "19070"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19070"
-generated_at: "2026-12-13T22:45:00.155Z"
+generated_at: "2026-12-13T22:46:20.875Z"
 status: "active"
 ---
 

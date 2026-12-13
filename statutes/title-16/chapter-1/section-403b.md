@@ -3,9 +3,9 @@ title: "Section 403b - Administration, protection, and development; Federal Powe
 usc_title: 16
 usc_section: "403b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 403b"
-generated_at: "2026-12-13T22:44:28.763Z"
+generated_at: "2026-12-13T22:45:50.549Z"
 status: "active"
 ---
 

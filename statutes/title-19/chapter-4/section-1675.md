@@ -3,9 +3,9 @@ title: "Section 1675 - Administrative review of determinations"
 usc_title: 19
 usc_section: "1675"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1675"
-generated_at: "2026-12-13T22:44:25.821Z"
+generated_at: "2026-12-13T22:45:47.229Z"
 status: "active"
 ---
 

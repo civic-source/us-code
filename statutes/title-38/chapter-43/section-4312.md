@@ -3,9 +3,9 @@ title: "Section 4312 - Reemployment rights of persons who serve in the uniformed
 usc_title: 38
 usc_section: "4312"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4312"
-generated_at: "2026-12-13T22:44:48.438Z"
+generated_at: "2026-12-13T22:46:10.435Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 494a - Study of bridges over navigable waters"
 usc_title: 33
 usc_section: "494a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 494a"
-generated_at: "2026-12-13T22:44:44.810Z"
+generated_at: "2026-12-13T22:46:07.261Z"
 status: "active"
 ---
 

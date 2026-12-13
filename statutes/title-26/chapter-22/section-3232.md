@@ -3,9 +3,9 @@ title: "Section 3232 - Court jurisdiction"
 usc_title: 26
 usc_section: "3232"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3232"
-generated_at: "2026-12-13T22:44:41.169Z"
+generated_at: "2026-12-13T22:46:03.547Z"
 status: "active"
 ---
 

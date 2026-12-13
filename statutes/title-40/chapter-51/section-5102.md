@@ -3,9 +3,9 @@ title: "Section 5102 - Legal description and jurisdiction of United States Capit
 usc_title: 40
 usc_section: "5102"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 5102"
-generated_at: "2026-12-13T22:44:46.839Z"
+generated_at: "2026-12-13T22:46:10.884Z"
 status: "active"
 ---
 

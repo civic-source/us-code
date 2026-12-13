@@ -3,9 +3,9 @@ title: "Section 222c - Armed forces: Out-Year Unconstrained Total Munitions Requ
 usc_title: 10
 usc_section: "222c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 222c"
-generated_at: "2026-12-13T22:44:16.088Z"
+generated_at: "2026-12-13T22:45:38.463Z"
 status: "active"
 ---
 

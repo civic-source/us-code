@@ -3,9 +3,9 @@ title: "Section 2643 - Commissary and exchange services: transportation overseas
 usc_title: 10
 usc_section: "2643"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2643"
-generated_at: "2026-12-13T22:44:16.631Z"
+generated_at: "2026-12-13T22:45:39.005Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8341 - Authority to further define terms"
 usc_title: 15
 usc_section: "8341"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8341"
-generated_at: "2026-12-13T22:44:22.524Z"
+generated_at: "2026-12-13T22:45:45.013Z"
 status: "active"
 ---
 

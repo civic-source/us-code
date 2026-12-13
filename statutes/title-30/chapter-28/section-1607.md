@@ -3,9 +3,9 @@ title: "Section 1607 - Critical minerals supply chains and reliability"
 usc_title: 30
 usc_section: "1607"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1607"
-generated_at: "2026-12-13T22:44:37.161Z"
+generated_at: "2026-12-13T22:45:59.028Z"
 status: "active"
 ---
 

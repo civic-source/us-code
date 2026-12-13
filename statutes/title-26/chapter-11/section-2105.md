@@ -3,9 +3,9 @@ title: "Section 2105 - Property without the United States"
 usc_title: 26
 usc_section: "2105"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2105"
-generated_at: "2026-12-13T22:44:41.130Z"
+generated_at: "2026-12-13T22:46:03.506Z"
 status: "active"
 ---
 

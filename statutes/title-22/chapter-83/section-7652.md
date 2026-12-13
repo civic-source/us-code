@@ -3,9 +3,9 @@ title: "Section 7652 - Policy and requirements"
 usc_title: 22
 usc_section: "7652"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7652"
-generated_at: "2026-12-13T22:44:34.694Z"
+generated_at: "2026-12-13T22:45:57.276Z"
 status: "active"
 ---
 

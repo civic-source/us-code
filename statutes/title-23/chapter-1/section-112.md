@@ -3,9 +3,9 @@ title: "Section 112 - Letting of contracts"
 usc_title: 23
 usc_section: "112"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 112"
-generated_at: "2026-12-13T22:44:32.017Z"
+generated_at: "2026-12-13T22:45:53.886Z"
 status: "active"
 ---
 

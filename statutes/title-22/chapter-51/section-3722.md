@@ -3,9 +3,9 @@ title: "Section 3722 - Repealed. Pub. L. 104–66, title II, § 2201(a), Dec. 21
 usc_title: 22
 usc_section: "3722"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3722"
-generated_at: "2026-12-13T22:44:34.536Z"
+generated_at: "2026-12-13T22:45:57.111Z"
 status: "repealed"
 ---
 

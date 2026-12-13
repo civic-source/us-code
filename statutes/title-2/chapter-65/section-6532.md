@@ -3,9 +3,9 @@ title: "Section 6532 - Death, resignation, or disability of Secretary and Assist
 usc_title: 2
 usc_section: "6532"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6532"
-generated_at: "2026-12-13T22:44:07.867Z"
+generated_at: "2026-12-13T22:45:32.355Z"
 status: "active"
 ---
 

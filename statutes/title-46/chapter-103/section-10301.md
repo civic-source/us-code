@@ -3,9 +3,9 @@ title: "Section 10301 - Application"
 usc_title: 46
 usc_section: "10301"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10301"
-generated_at: "2026-12-13T22:45:02.865Z"
+generated_at: "2026-12-13T22:46:23.729Z"
 status: "active"
 ---
 

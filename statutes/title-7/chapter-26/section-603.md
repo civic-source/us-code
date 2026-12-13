@@ -3,9 +3,9 @@ title: "Section 603 - Government owned cotton; transfer to Secretary of Agricult
 usc_title: 7
 usc_section: "603"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 603"
-generated_at: "2026-12-13T22:44:12.728Z"
+generated_at: "2026-12-13T22:45:35.498Z"
 status: "active"
 ---
 

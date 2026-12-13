@@ -3,9 +3,9 @@ title: "Section 18013 - Annual report on self-insured plans"
 usc_title: 42
 usc_section: "18013"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18013"
-generated_at: "2026-12-13T22:45:00.114Z"
+generated_at: "2026-12-13T22:46:20.831Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8681 - Repair or maintenance of naval vessels: handling of hazar
 usc_title: 10
 usc_section: "8681"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8681"
-generated_at: "2026-12-13T22:44:17.051Z"
+generated_at: "2026-12-13T22:45:39.422Z"
 status: "active"
 ---
 

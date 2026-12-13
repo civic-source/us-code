@@ -3,9 +3,9 @@ title: "Section 7273 - Program authorized"
 usc_title: 20
 usc_section: "7273"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7273"
-generated_at: "2026-12-13T22:44:27.380Z"
+generated_at: "2026-12-13T22:45:49.049Z"
 status: "active"
 ---
 

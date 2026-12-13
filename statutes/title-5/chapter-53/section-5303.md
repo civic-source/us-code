@@ -3,9 +3,9 @@ title: "Section 5303 - Annual adjustments to pay schedules"
 usc_title: 5
 usc_section: "5303"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5303"
-generated_at: "2026-12-13T22:44:08.948Z"
+generated_at: "2026-12-13T22:45:31.375Z"
 status: "active"
 ---
 

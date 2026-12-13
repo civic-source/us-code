@@ -3,9 +3,9 @@ title: "Section 161 - Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Sta
 usc_title: 24
 usc_section: "161"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 161"
-generated_at: "2026-12-13T22:44:31.003Z"
+generated_at: "2026-12-13T22:45:53.365Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 783 - Repealed. Pub. L. 87–558, § 1, July 27, 1962, 76 Stat. 
 usc_title: 43
 usc_section: "783"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 783"
-generated_at: "2026-12-13T22:44:50.986Z"
+generated_at: "2026-12-13T22:46:13.948Z"
 status: "repealed"
 ---
 

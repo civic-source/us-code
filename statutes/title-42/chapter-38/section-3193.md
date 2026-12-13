@@ -3,9 +3,9 @@ title: "Section 3193 - Consultation with other persons and agencies"
 usc_title: 42
 usc_section: "3193"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3193"
-generated_at: "2026-12-13T22:44:59.312Z"
+generated_at: "2026-12-13T22:46:20.026Z"
 status: "active"
 ---
 

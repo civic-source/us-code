@@ -3,9 +3,9 @@ title: "Section 604 - Treatment of assets taken over to establish motor vehicle 
 usc_title: 40
 usc_section: "604"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 604"
-generated_at: "2026-12-13T22:44:46.810Z"
+generated_at: "2026-12-13T22:46:10.857Z"
 status: "active"
 ---
 

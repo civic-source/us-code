@@ -3,9 +3,9 @@ title: "Section 3527 - Repealed. Pub. L. 100–504, title I, § 102(e)(2), Oct. 
 usc_title: 42
 usc_section: "3527"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3527"
-generated_at: "2026-12-13T22:44:59.324Z"
+generated_at: "2026-12-13T22:46:20.038Z"
 status: "repealed"
 ---
 

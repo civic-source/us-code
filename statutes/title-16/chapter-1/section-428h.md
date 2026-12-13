@@ -3,9 +3,9 @@ title: "Section 428h - Ascertaining and marking line of battle"
 usc_title: 16
 usc_section: "428h"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 428h"
-generated_at: "2026-12-13T22:44:28.834Z"
+generated_at: "2026-12-13T22:45:50.624Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41c - Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 
 usc_title: 29
 usc_section: "41c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 41c"
-generated_at: "2026-12-13T22:44:37.717Z"
+generated_at: "2026-12-13T22:45:59.499Z"
 status: "repealed"
 ---
 

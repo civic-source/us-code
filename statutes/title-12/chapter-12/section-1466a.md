@@ -3,9 +3,9 @@ title: "Section 1466a - District associations"
 usc_title: 12
 usc_section: "1466a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1466a"
-generated_at: "2026-12-13T22:44:20.306Z"
+generated_at: "2026-12-13T22:45:42.856Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 844 - Repealed. Pub. L. 115–97, title I, § 13511(b)(2)(A), De
 usc_title: 26
 usc_section: "844"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 844"
-generated_at: "2026-12-13T22:44:40.940Z"
+generated_at: "2026-12-13T22:46:03.315Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 797d - Election and treatment of benefits"
 usc_title: 45
 usc_section: "797d"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 797d"
-generated_at: "2026-12-13T22:44:51.450Z"
+generated_at: "2026-12-13T22:46:21.247Z"
 status: "active"
 ---
 

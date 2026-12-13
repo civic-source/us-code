@@ -3,9 +3,9 @@ title: "Section 2466 - Limitations on the performance of depot-level maintenance
 usc_title: 10
 usc_section: "2466"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2466"
-generated_at: "2026-12-13T22:44:16.600Z"
+generated_at: "2026-12-13T22:45:38.978Z"
 status: "active"
 ---
 

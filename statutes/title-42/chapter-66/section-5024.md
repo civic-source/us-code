@@ -3,9 +3,9 @@ title: "Section 5024 - Use of locally generated contributions in National Senior
 usc_title: 42
 usc_section: "5024"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5024"
-generated_at: "2026-12-13T22:44:59.418Z"
+generated_at: "2026-12-13T22:46:20.130Z"
 status: "active"
 ---
 

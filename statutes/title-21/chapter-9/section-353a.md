@@ -3,9 +3,9 @@ title: "Section 353a - Pharmacy compounding"
 usc_title: 21
 usc_section: "353a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 353a"
-generated_at: "2026-12-13T22:44:32.679Z"
+generated_at: "2026-12-13T22:45:55.125Z"
 status: "active"
 ---
 

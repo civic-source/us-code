@@ -3,9 +3,9 @@ title: "Section 102 - Attendance of witnesses"
 usc_title: 43
 usc_section: "102"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:50.918Z"
+generated_at: "2026-12-13T22:46:13.876Z"
 status: "active"
 ---
 

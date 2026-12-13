@@ -3,9 +3,9 @@ title: "Section 10712 - Report by Attorney General"
 usc_title: 42
 usc_section: "10712"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10712"
-generated_at: "2026-12-13T22:44:59.862Z"
+generated_at: "2026-12-13T22:46:20.585Z"
 status: "active"
 ---
 

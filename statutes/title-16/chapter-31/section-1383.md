@@ -3,9 +3,9 @@ title: "Section 1383 - Application to other treaties and conventions"
 usc_title: 16
 usc_section: "1383"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1383"
-generated_at: "2026-12-13T22:44:29.180Z"
+generated_at: "2026-12-13T22:45:50.980Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 838b - Operation and maintenance of Federal transmission system;
 usc_title: 16
 usc_section: "838b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838b"
-generated_at: "2026-12-13T22:44:29.099Z"
+generated_at: "2026-12-13T22:45:50.896Z"
 status: "active"
 ---
 

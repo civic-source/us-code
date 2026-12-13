@@ -3,9 +3,9 @@ title: "Section 5708 - Effect on other statutes"
 usc_title: 5
 usc_section: "5708"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5708"
-generated_at: "2026-12-13T22:44:09.028Z"
+generated_at: "2026-12-13T22:45:31.459Z"
 status: "active"
 ---
 

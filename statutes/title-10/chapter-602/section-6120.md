@@ -3,9 +3,9 @@ title: "Section 6120 - Requirements for specific request for new or modified nuc
 usc_title: 10
 usc_section: "6120"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6120"
-generated_at: "2026-12-13T22:44:16.900Z"
+generated_at: "2026-12-13T22:45:39.271Z"
 status: "active"
 ---
 

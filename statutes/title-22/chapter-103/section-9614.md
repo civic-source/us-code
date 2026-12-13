@@ -3,9 +3,9 @@ title: "Section 9614 - Independent accountability mechanism"
 usc_title: 22
 usc_section: "9614"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9614"
-generated_at: "2026-12-13T22:44:34.767Z"
+generated_at: "2026-12-13T22:45:57.345Z"
 status: "active"
 ---
 

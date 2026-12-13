@@ -3,9 +3,9 @@ title: "Section 11315 - Powers"
 usc_title: 42
 usc_section: "11315"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11315"
-generated_at: "2026-12-13T22:44:59.875Z"
+generated_at: "2026-12-13T22:46:20.598Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9201 - Definitions"
 usc_title: 5
 usc_section: "9201"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9201"
-generated_at: "2026-12-13T22:44:09.217Z"
+generated_at: "2026-12-13T22:45:31.647Z"
 status: "active"
 ---
 

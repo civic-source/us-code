@@ -3,9 +3,9 @@ title: "Section 12522 - Definitions"
 usc_title: 42
 usc_section: "12522"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12522"
-generated_at: "2026-12-13T22:44:59.917Z"
+generated_at: "2026-12-13T22:46:20.638Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 25a - Repealed. Pub. L. 114–255, div. B, title IX, § 9017, De
 usc_title: 42
 usc_section: "25a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 25a"
-generated_at: "2026-12-13T22:44:57.943Z"
+generated_at: "2026-12-13T22:46:18.663Z"
 status: "repealed"
 ---
 

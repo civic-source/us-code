@@ -3,9 +3,9 @@ title: "Section 493 - Reports to Congress on the modification of the force struc
 usc_title: 10
 usc_section: "493"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 493"
-generated_at: "2026-12-13T22:44:16.143Z"
+generated_at: "2026-12-13T22:45:38.517Z"
 status: "active"
 ---
 

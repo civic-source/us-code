@@ -3,9 +3,9 @@ title: "Section 958 - Annual reports to Congress; contents"
 usc_title: 30
 usc_section: "958"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 958"
-generated_at: "2026-12-13T22:44:37.124Z"
+generated_at: "2026-12-13T22:45:58.994Z"
 status: "active"
 ---
 

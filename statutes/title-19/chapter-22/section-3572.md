@@ -3,9 +3,9 @@ title: "Section 3572 - Review of Subsidies Agreement"
 usc_title: 19
 usc_section: "3572"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3572"
-generated_at: "2026-12-13T22:44:25.960Z"
+generated_at: "2026-12-13T22:45:47.364Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1395h - Provisions relating to the administration of part A"
 usc_title: 42
 usc_section: "1395h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395h"
-generated_at: "2026-12-13T22:44:58.519Z"
+generated_at: "2026-12-13T22:46:19.213Z"
 status: "active"
 ---
 

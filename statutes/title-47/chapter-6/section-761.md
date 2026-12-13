@@ -3,9 +3,9 @@ title: "Section 761 - Federal Communications Commission licensing"
 usc_title: 47
 usc_section: "761"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 761"
-generated_at: "2026-12-13T22:45:02.309Z"
+generated_at: "2026-12-13T22:46:27.041Z"
 status: "active"
 ---
 

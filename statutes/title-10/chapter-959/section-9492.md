@@ -3,9 +3,9 @@ title: "Section 9492 - Status as volunteer civilian auxiliary of the Air Force"
 usc_title: 10
 usc_section: "9492"
 chapter: 959
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9492"
-generated_at: "2026-12-13T22:44:17.129Z"
+generated_at: "2026-12-13T22:45:39.495Z"
 status: "active"
 ---
 

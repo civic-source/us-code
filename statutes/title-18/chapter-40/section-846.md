@@ -3,9 +3,9 @@ title: "Section 846 - Additional powers of the Attorney General"
 usc_title: 18
 usc_section: "846"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 846"
-generated_at: "2026-12-13T22:44:24.962Z"
+generated_at: "2026-12-13T22:45:51.895Z"
 status: "active"
 ---
 

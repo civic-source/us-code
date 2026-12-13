@@ -3,9 +3,9 @@ title: "Section 5035 - Detention prior to disposition"
 usc_title: 18
 usc_section: "5035"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5035"
-generated_at: "2026-12-13T22:44:25.169Z"
+generated_at: "2026-12-13T22:45:52.100Z"
 status: "active"
 ---
 

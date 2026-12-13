@@ -3,9 +3,9 @@ title: "Section 2408 - Authorization of appropriations"
 usc_title: 43
 usc_section: "2408"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2408"
-generated_at: "2026-12-13T22:44:51.084Z"
+generated_at: "2026-12-13T22:46:14.047Z"
 status: "active"
 ---
 

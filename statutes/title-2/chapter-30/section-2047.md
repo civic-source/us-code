@@ -3,9 +3,9 @@ title: "Section 2047 - Supersedure of prior provisions for maintenance and opera
 usc_title: 2
 usc_section: "2047"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2047"
-generated_at: "2026-12-13T22:44:07.809Z"
+generated_at: "2026-12-13T22:45:32.295Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1415 - Lump sum payment of certain retired pay"
 usc_title: 10
 usc_section: "1415"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1415"
-generated_at: "2026-12-13T22:44:16.411Z"
+generated_at: "2026-12-13T22:45:38.786Z"
 status: "active"
 ---
 

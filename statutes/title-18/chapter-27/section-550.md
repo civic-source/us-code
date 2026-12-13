@@ -3,9 +3,9 @@ title: "Section 550 - False claim for refund of duties"
 usc_title: 18
 usc_section: "550"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 550"
-generated_at: "2026-12-13T22:44:24.941Z"
+generated_at: "2026-12-13T22:45:51.874Z"
 status: "active"
 ---
 

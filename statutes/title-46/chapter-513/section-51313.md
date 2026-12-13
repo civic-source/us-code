@@ -3,9 +3,9 @@ title: "Section 51313 - Advisory Board"
 usc_title: 46
 usc_section: "51313"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51313"
-generated_at: "2026-12-13T22:45:02.937Z"
+generated_at: "2026-12-13T22:46:23.802Z"
 status: "active"
 ---
 

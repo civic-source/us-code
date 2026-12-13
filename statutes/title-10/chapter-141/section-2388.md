@@ -3,9 +3,9 @@ title: "Section 2388 - Security clearances for facilities of certain companies"
 usc_title: 10
 usc_section: "2388"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2388"
-generated_at: "2026-12-13T22:44:16.587Z"
+generated_at: "2026-12-13T22:45:38.963Z"
 status: "active"
 ---
 

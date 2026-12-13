@@ -3,9 +3,9 @@ title: "Section 9205 - Procedures"
 usc_title: 5
 usc_section: "9205"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9205"
-generated_at: "2026-12-13T22:44:09.217Z"
+generated_at: "2026-12-13T22:45:31.648Z"
 status: "active"
 ---
 

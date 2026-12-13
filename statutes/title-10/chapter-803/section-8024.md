@@ -3,9 +3,9 @@ title: "Section 8024 - Repealed. Pub. L. 118–31, div. A, title IX, § 914, Dec
 usc_title: 10
 usc_section: "8024"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8024"
-generated_at: "2026-12-13T22:44:16.984Z"
+generated_at: "2026-12-13T22:45:39.355Z"
 status: "repealed"
 ---
 

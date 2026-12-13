@@ -3,9 +3,9 @@ title: "Section 1399 - No separate taxable entities for partnerships, corporatio
 usc_title: 26
 usc_section: "1399"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1399"
-generated_at: "2026-12-13T22:44:41.094Z"
+generated_at: "2026-12-13T22:46:03.467Z"
 status: "active"
 ---
 

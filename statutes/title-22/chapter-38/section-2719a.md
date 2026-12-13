@@ -3,9 +3,9 @@ title: "Section 2719a - Foreign affairs training"
 usc_title: 22
 usc_section: "2719a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2719a"
-generated_at: "2026-12-13T22:44:34.467Z"
+generated_at: "2026-12-13T22:45:57.030Z"
 status: "active"
 ---
 

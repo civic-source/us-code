@@ -3,9 +3,9 @@ title: "Section 884 - Art. 84. Breach of medical quarantine"
 usc_title: 10
 usc_section: "884"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 884"
-generated_at: "2026-12-13T22:44:16.239Z"
+generated_at: "2026-12-13T22:45:38.616Z"
 status: "active"
 ---
 

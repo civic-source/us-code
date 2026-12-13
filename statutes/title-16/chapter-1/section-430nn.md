@@ -3,9 +3,9 @@ title: "Section 430nn - Antietam Battlefield site; acquisition of lands, buildin
 usc_title: 16
 usc_section: "430nn"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430nn"
-generated_at: "2026-12-13T22:44:28.842Z"
+generated_at: "2026-12-13T22:45:50.632Z"
 status: "active"
 ---
 

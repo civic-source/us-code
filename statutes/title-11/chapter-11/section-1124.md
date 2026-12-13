@@ -3,9 +3,9 @@ title: "Section 1124 - Impairment of claims or interests"
 usc_title: 11
 usc_section: "1124"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1124"
-generated_at: "2026-12-13T22:44:19.258Z"
+generated_at: "2026-12-13T22:45:41.405Z"
 status: "active"
 ---
 

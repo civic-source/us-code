@@ -3,9 +3,9 @@ title: "Section 11521 - Repealed. Pub. L. 107–347, title II, § 210(h)(1), Dec
 usc_title: 40
 usc_section: "11521"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11521"
-generated_at: "2026-12-13T22:44:46.883Z"
+generated_at: "2026-12-13T22:46:10.921Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7351 - Program authorized"
 usc_title: 20
 usc_section: "7351"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7351"
-generated_at: "2026-12-13T22:44:27.384Z"
+generated_at: "2026-12-13T22:45:49.053Z"
 status: "active"
 ---
 

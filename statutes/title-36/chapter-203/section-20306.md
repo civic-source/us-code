@@ -3,9 +3,9 @@ title: "Section 20306 - Annual report"
 usc_title: 36
 usc_section: "20306"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20306"
-generated_at: "2026-12-13T22:44:47.225Z"
+generated_at: "2026-12-13T22:46:09.250Z"
 status: "active"
 ---
 

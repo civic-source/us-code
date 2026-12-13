@@ -3,9 +3,9 @@ title: "Section 326a - Annual appropriations for Puerto Rico, Virgin Islands, Am
 usc_title: 7
 usc_section: "326a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 326a"
-generated_at: "2026-12-13T22:44:12.704Z"
+generated_at: "2026-12-13T22:45:35.473Z"
 status: "active"
 ---
 

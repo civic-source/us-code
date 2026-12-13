@@ -3,9 +3,9 @@ title: "Section 1443 - Foreign tax-exempt organizations"
 usc_title: 26
 usc_section: "1443"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1443"
-generated_at: "2026-12-13T22:44:41.106Z"
+generated_at: "2026-12-13T22:46:03.481Z"
 status: "active"
 ---
 

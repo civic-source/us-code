@@ -3,9 +3,9 @@ title: "Section 5301 - Policy"
 usc_title: 5
 usc_section: "5301"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5301"
-generated_at: "2026-12-13T22:44:08.946Z"
+generated_at: "2026-12-13T22:45:31.374Z"
 status: "active"
 ---
 

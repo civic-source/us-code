@@ -3,9 +3,9 @@ title: "Section 629 - Removal from a list of officers recommended for promotion"
 usc_title: 10
 usc_section: "629"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 629"
-generated_at: "2026-12-13T22:44:16.180Z"
+generated_at: "2026-12-13T22:45:38.556Z"
 status: "active"
 ---
 

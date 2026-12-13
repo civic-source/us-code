@@ -3,9 +3,9 @@ title: "Section 240105 - Governing body"
 usc_title: 36
 usc_section: "240105"
 chapter: 2401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 240105"
-generated_at: "2026-12-13T22:44:47.360Z"
+generated_at: "2026-12-13T22:46:09.377Z"
 status: "active"
 ---
 

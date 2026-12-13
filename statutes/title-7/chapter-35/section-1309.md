@@ -3,9 +3,9 @@ title: "Section 1309 - Normally planted acreage and target prices"
 usc_title: 7
 usc_section: "1309"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1309"
-generated_at: "2026-12-13T22:44:12.770Z"
+generated_at: "2026-12-13T22:45:35.541Z"
 status: "active"
 ---
 

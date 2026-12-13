@@ -3,9 +3,9 @@ title: "Section 3117 - Notice of counterintelligence assessments and investigati
 usc_title: 50
 usc_section: "3117"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3117"
-generated_at: "2026-12-13T22:45:03.808Z"
+generated_at: "2026-12-13T22:46:26.527Z"
 status: "active"
 ---
 

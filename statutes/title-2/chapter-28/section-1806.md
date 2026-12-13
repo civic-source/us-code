@@ -3,9 +3,9 @@ title: "Section 1806 - Repealed. Pub. L. 110–437, title II, § 202(e)(2), Oct.
 usc_title: 2
 usc_section: "1806"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1806"
-generated_at: "2026-12-13T22:44:07.786Z"
+generated_at: "2026-12-13T22:45:32.271Z"
 status: "repealed"
 ---
 

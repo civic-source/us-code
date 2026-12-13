@@ -3,9 +3,9 @@ title: "Section 572 - Prohibition on buy outs"
 usc_title: 47
 usc_section: "572"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 572"
-generated_at: "2026-12-13T22:45:02.298Z"
+generated_at: "2026-12-13T22:46:27.030Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2162 - Classification and declassification of Restricted Data"
 usc_title: 42
 usc_section: "2162"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2162"
-generated_at: "2026-12-13T22:44:59.197Z"
+generated_at: "2026-12-13T22:46:19.906Z"
 status: "active"
 ---
 

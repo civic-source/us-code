@@ -3,9 +3,9 @@ title: "Section 6943 - Rural Housing and Community Development Service"
 usc_title: 7
 usc_section: "6943"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6943"
-generated_at: "2026-12-13T22:44:13.122Z"
+generated_at: "2026-12-13T22:45:35.896Z"
 status: "active"
 ---
 

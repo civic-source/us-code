@@ -3,9 +3,9 @@ title: "Section 3436 - Consolidation of indictments or informations—(Rule)"
 usc_title: 18
 usc_section: "3436"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3436"
-generated_at: "2026-12-13T22:44:25.119Z"
+generated_at: "2026-12-13T22:45:52.053Z"
 status: "active"
 ---
 

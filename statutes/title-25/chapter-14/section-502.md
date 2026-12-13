@@ -3,9 +3,9 @@ title: "Section 502 - Transferred"
 usc_title: 25
 usc_section: "502"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 502"
-generated_at: "2026-12-13T22:44:31.560Z"
+generated_at: "2026-12-13T22:45:54.439Z"
 status: "transferred"
 ---
 

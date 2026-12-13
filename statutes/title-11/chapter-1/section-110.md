@@ -3,9 +3,9 @@ title: "Section 110 - Penalty for persons who negligently or fraudulently prepar
 usc_title: 11
 usc_section: "110"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 110"
-generated_at: "2026-12-13T22:44:19.198Z"
+generated_at: "2026-12-13T22:45:41.347Z"
 status: "active"
 ---
 

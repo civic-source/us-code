@@ -3,9 +3,9 @@ title: "Section 8286a - Use of factors and data"
 usc_title: 42
 usc_section: "8286a"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8286a"
-generated_at: "2026-12-13T22:44:59.744Z"
+generated_at: "2026-12-13T22:46:20.468Z"
 status: "active"
 ---
 

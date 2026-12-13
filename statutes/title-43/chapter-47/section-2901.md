@@ -3,9 +3,9 @@ title: "Section 2901 - Purpose"
 usc_title: 43
 usc_section: "2901"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2901"
-generated_at: "2026-12-13T22:44:51.089Z"
+generated_at: "2026-12-13T22:46:14.052Z"
 status: "active"
 ---
 

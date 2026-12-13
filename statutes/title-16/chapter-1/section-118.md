@@ -3,9 +3,9 @@ title: "Section 118 - Appropriations; availability for operation of Aileen Nusba
 usc_title: 16
 usc_section: "118"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 118"
-generated_at: "2026-12-13T22:44:28.729Z"
+generated_at: "2026-12-13T22:45:50.512Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1411 - Rules of construction"
 usc_title: 10
 usc_section: "1411"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1411"
-generated_at: "2026-12-13T22:44:16.409Z"
+generated_at: "2026-12-13T22:45:38.785Z"
 status: "active"
 ---
 

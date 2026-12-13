@@ -3,9 +3,9 @@ title: "Section 1087bb - Allocation of funds"
 usc_title: 20
 usc_section: "1087bb"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087bb"
-generated_at: "2026-12-13T22:44:27.128Z"
+generated_at: "2026-12-13T22:45:48.806Z"
 status: "active"
 ---
 

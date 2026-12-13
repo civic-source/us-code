@@ -3,9 +3,9 @@ title: "Section 3702 - Sealed bids"
 usc_title: 41
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3702"
-generated_at: "2026-12-13T22:44:50.339Z"
+generated_at: "2026-12-13T22:46:12.649Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 674 - Payments to States"
 usc_title: 42
 usc_section: "674"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 674"
-generated_at: "2026-12-13T22:44:58.365Z"
+generated_at: "2026-12-13T22:46:19.059Z"
 status: "active"
 ---
 

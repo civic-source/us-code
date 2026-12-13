@@ -3,9 +3,9 @@ title: "Section 1437 - State application and assurances"
 usc_title: 20
 usc_section: "1437"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1437"
-generated_at: "2026-12-13T22:44:27.230Z"
+generated_at: "2026-12-13T22:45:48.911Z"
 status: "active"
 ---
 

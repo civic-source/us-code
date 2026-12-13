@@ -3,9 +3,9 @@ title: "Section 690b - Consent of Utah to acquisition of lands for Bear River Re
 usc_title: 16
 usc_section: "690b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 690b"
-generated_at: "2026-12-13T22:44:29.027Z"
+generated_at: "2026-12-13T22:45:50.822Z"
 status: "active"
 ---
 

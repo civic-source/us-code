@@ -3,9 +3,9 @@ title: "Section 723 - Purposes of refuge; regulations by Secretary of the Interi
 usc_title: 16
 usc_section: "723"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 723"
-generated_at: "2026-12-13T22:44:29.043Z"
+generated_at: "2026-12-13T22:45:50.839Z"
 status: "active"
 ---
 

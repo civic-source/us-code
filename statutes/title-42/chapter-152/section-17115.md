@@ -3,9 +3,9 @@ title: "Section 17115 - Technical assistance program to implement industrial emi
 usc_title: 42
 usc_section: "17115"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17115"
-generated_at: "2026-12-13T22:45:00.087Z"
+generated_at: "2026-12-13T22:46:20.807Z"
 status: "active"
 ---
 

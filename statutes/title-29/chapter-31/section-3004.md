@@ -3,9 +3,9 @@ title: "Section 3004 - Grants for protection and advocacy services related to as
 usc_title: 29
 usc_section: "3004"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3004"
-generated_at: "2026-12-13T22:44:37.925Z"
+generated_at: "2026-12-13T22:45:59.693Z"
 status: "active"
 ---
 

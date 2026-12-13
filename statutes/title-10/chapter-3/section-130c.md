@@ -3,9 +3,9 @@ title: "Section 130c - Nondisclosure of information: certain sensitive informati
 usc_title: 10
 usc_section: "130c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 130c"
-generated_at: "2026-12-13T22:44:16.042Z"
+generated_at: "2026-12-13T22:45:38.413Z"
 status: "active"
 ---
 

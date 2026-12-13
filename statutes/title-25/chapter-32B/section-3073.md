@@ -3,9 +3,9 @@ title: "Section 3073 - Export prohibitions; export certification system; interna
 usc_title: 25
 usc_section: "3073"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3073"
-generated_at: "2026-12-13T22:44:31.671Z"
+generated_at: "2026-12-13T22:45:54.548Z"
 status: "active"
 ---
 

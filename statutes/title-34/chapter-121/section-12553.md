@@ -3,9 +3,9 @@ title: "Section 12553 - Establishment of Office of the Police Corps and Law Enfo
 usc_title: 34
 usc_section: "12553"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12553"
-generated_at: "2026-12-13T22:44:44.092Z"
+generated_at: "2026-12-13T22:46:06.092Z"
 status: "active"
 ---
 

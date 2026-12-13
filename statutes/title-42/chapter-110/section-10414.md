@@ -3,9 +3,9 @@ title: "Section 10414 - Domestic Violence Prevention Enhancement and Leadership 
 usc_title: 42
 usc_section: "10414"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10414"
-generated_at: "2026-12-13T22:44:59.856Z"
+generated_at: "2026-12-13T22:46:20.581Z"
 status: "active"
 ---
 

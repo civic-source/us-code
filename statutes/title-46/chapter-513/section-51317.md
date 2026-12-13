@@ -3,9 +3,9 @@ title: "Section 51317 - Adjunct professors"
 usc_title: 46
 usc_section: "51317"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51317"
-generated_at: "2026-12-13T22:45:02.937Z"
+generated_at: "2026-12-13T22:46:23.803Z"
 status: "active"
 ---
 

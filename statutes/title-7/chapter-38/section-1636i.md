@@ -3,9 +3,9 @@ title: "Section 1636i - Termination of authority"
 usc_title: 7
 usc_section: "1636i"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1636i"
-generated_at: "2026-12-13T22:44:12.855Z"
+generated_at: "2026-12-13T22:45:35.628Z"
 status: "active"
 ---
 

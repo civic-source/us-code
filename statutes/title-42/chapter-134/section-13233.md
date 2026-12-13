@@ -3,9 +3,9 @@ title: "Section 13233 - Data acquisition program"
 usc_title: 42
 usc_section: "13233"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13233"
-generated_at: "2026-12-13T22:44:59.978Z"
+generated_at: "2026-12-13T22:46:20.697Z"
 status: "active"
 ---
 

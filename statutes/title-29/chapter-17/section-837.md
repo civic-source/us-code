@@ -3,9 +3,9 @@ title: "Section 837 - Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 13
 usc_title: 29
 usc_section: "837"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 837"
-generated_at: "2026-12-13T22:44:37.801Z"
+generated_at: "2026-12-13T22:45:59.576Z"
 status: "repealed"
 ---
 

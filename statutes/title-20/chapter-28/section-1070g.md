@@ -3,9 +3,9 @@ title: "Section 1070g - Definitions"
 usc_title: 20
 usc_section: "1070g"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1070g"
-generated_at: "2026-12-13T22:44:27.078Z"
+generated_at: "2026-12-13T22:45:48.756Z"
 status: "active"
 ---
 

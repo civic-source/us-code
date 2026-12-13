@@ -3,9 +3,9 @@ title: "Section 12852 - Assistance for first-time homebuyers"
 usc_title: 42
 usc_section: "12852"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12852"
-generated_at: "2026-12-13T22:44:59.966Z"
+generated_at: "2026-12-13T22:46:20.685Z"
 status: "active"
 ---
 

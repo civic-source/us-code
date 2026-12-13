@@ -3,9 +3,9 @@ title: "Section 288a - Senate Joint Leadership Group"
 usc_title: 2
 usc_section: "288a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 288a"
-generated_at: "2026-12-13T22:44:07.704Z"
+generated_at: "2026-12-13T22:45:32.198Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5465 - Operations of designated financial market utilities"
 usc_title: 12
 usc_section: "5465"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5465"
-generated_at: "2026-12-13T22:44:20.685Z"
+generated_at: "2026-12-13T22:45:43.225Z"
 status: "active"
 ---
 

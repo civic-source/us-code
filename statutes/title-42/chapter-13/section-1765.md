@@ -3,9 +3,9 @@ title: "Section 1765 - Election to receive cash payments"
 usc_title: 42
 usc_section: "1765"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1765"
-generated_at: "2026-12-13T22:44:59.045Z"
+generated_at: "2026-12-13T22:46:19.776Z"
 status: "active"
 ---
 

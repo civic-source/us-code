@@ -3,9 +3,9 @@ title: "Section 941 - Art. 141. Status"
 usc_title: 10
 usc_section: "941"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 941"
-generated_at: "2026-12-13T22:44:16.257Z"
+generated_at: "2026-12-13T22:45:38.632Z"
 status: "active"
 ---
 

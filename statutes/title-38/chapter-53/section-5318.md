@@ -3,9 +3,9 @@ title: "Section 5318 - Review of Social Security Administration death informatio
 usc_title: 38
 usc_section: "5318"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5318"
-generated_at: "2026-12-13T22:44:48.458Z"
+generated_at: "2026-12-13T22:46:10.456Z"
 status: "active"
 ---
 

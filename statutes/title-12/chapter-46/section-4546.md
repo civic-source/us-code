@@ -3,9 +3,9 @@ title: "Section 4546 - Prohibition of public disclosure of proprietary informati
 usc_title: 12
 usc_section: "4546"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4546"
-generated_at: "2026-12-13T22:44:20.627Z"
+generated_at: "2026-12-13T22:45:43.169Z"
 status: "active"
 ---
 

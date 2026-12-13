@@ -3,9 +3,9 @@ title: "Section 9812 - Parity in mental health and substance use disorder benefi
 usc_title: 26
 usc_section: "9812"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9812"
-generated_at: "2026-12-13T22:44:41.570Z"
+generated_at: "2026-12-13T22:46:03.992Z"
 status: "active"
 ---
 

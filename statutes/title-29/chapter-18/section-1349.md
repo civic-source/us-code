@@ -3,9 +3,9 @@ title: "Section 1349 - Repealed. Pub. L. 100–203, title IX, § 9312(a), Dec. 2
 usc_title: 29
 usc_section: "1349"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1349"
-generated_at: "2026-12-13T22:44:37.890Z"
+generated_at: "2026-12-13T22:45:59.660Z"
 status: "repealed"
 ---
 

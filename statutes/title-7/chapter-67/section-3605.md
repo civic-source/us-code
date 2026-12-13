@@ -3,9 +3,9 @@ title: "Section 3605 - Repealed. Pub. L. 105–277, div. G, subdiv. B, title XXI
 usc_title: 7
 usc_section: "3605"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3605"
-generated_at: "2026-12-13T22:44:13.058Z"
+generated_at: "2026-12-13T22:45:35.831Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 19a - Electronic health record reporting program"
 usc_title: 42
 usc_section: "19a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19a"
-generated_at: "2026-12-13T22:44:58.184Z"
+generated_at: "2026-12-13T22:46:18.882Z"
 status: "active"
 ---
 

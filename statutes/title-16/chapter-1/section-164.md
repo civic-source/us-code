@@ -3,9 +3,9 @@ title: "Section 164 - Eliminating private holdings of lands; timber or public la
 usc_title: 16
 usc_section: "164"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 164"
-generated_at: "2026-12-13T22:44:28.733Z"
+generated_at: "2026-12-13T22:45:50.516Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 430v - Monuments and memorials; regulations; historical markers"
 usc_title: 16
 usc_section: "430v"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430v"
-generated_at: "2026-12-13T22:44:28.841Z"
+generated_at: "2026-12-13T22:45:50.630Z"
 status: "active"
 ---
 

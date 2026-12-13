@@ -3,9 +3,9 @@ title: "Section 6353 - Activities at covered nuclear weapons facilities"
 usc_title: 10
 usc_section: "6353"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6353"
-generated_at: "2026-12-13T22:44:16.915Z"
+generated_at: "2026-12-13T22:45:39.286Z"
 status: "active"
 ---
 

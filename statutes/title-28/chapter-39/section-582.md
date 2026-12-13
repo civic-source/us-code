@@ -3,9 +3,9 @@ title: "Section 582 - Assistant United States trustees"
 usc_title: 28
 usc_section: "582"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 582"
-generated_at: "2026-12-13T22:44:36.714Z"
+generated_at: "2026-12-13T22:46:00.159Z"
 status: "active"
 ---
 

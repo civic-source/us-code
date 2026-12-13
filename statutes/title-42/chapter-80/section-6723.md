@@ -3,9 +3,9 @@ title: "Section 6723 - Allocation of amounts"
 usc_title: 42
 usc_section: "6723"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6723"
-generated_at: "2026-12-13T22:44:59.581Z"
+generated_at: "2026-12-13T22:46:20.309Z"
 status: "active"
 ---
 

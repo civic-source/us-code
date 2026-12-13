@@ -3,9 +3,9 @@ title: "Section 7505 - Sale of personal property acquired by the United States"
 usc_title: 26
 usc_section: "7505"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7505"
-generated_at: "2026-12-13T22:44:41.505Z"
+generated_at: "2026-12-13T22:46:03.923Z"
 status: "active"
 ---
 

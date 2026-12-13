@@ -3,9 +3,9 @@ title: "Section 151 - Joint Chiefs of Staff: composition; functions"
 usc_title: 10
 usc_section: "151"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 151"
-generated_at: "2026-12-13T22:44:16.060Z"
+generated_at: "2026-12-13T22:45:38.435Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2892a - Access by tenants to historical maintenance information"
 usc_title: 10
 usc_section: "2892a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2892a"
-generated_at: "2026-12-13T22:44:16.720Z"
+generated_at: "2026-12-13T22:45:39.092Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5624 - Barter of agricultural commodities"
 usc_title: 7
 usc_section: "5624"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5624"
-generated_at: "2026-12-13T22:44:13.083Z"
+generated_at: "2026-12-13T22:45:35.857Z"
 status: "active"
 ---
 

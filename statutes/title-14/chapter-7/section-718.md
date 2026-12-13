@@ -3,9 +3,9 @@ title: "Section 718 - Training; emergency response providers"
 usc_title: 14
 usc_section: "718"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 718"
-generated_at: "2026-12-13T22:44:18.969Z"
+generated_at: "2026-12-13T22:45:41.778Z"
 status: "active"
 ---
 

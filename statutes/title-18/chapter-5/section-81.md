@@ -3,9 +3,9 @@ title: "Section 81 - Arson within special maritime and territorial jurisdiction"
 usc_title: 18
 usc_section: "81"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 81"
-generated_at: "2026-12-13T22:44:24.903Z"
+generated_at: "2026-12-13T22:45:51.844Z"
 status: "active"
 ---
 

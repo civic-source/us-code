@@ -3,9 +3,9 @@ title: "Section 506 - Seals of departments or agencies"
 usc_title: 18
 usc_section: "506"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 506"
-generated_at: "2026-12-13T22:44:24.938Z"
+generated_at: "2026-12-13T22:45:51.871Z"
 status: "active"
 ---
 

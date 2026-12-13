@@ -3,9 +3,9 @@ title: "Section 283z - Proposal of light-capital or intermediate technologies as
 usc_title: 22
 usc_section: "283z"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283z"
-generated_at: "2026-12-13T22:44:34.162Z"
+generated_at: "2026-12-13T22:45:56.727Z"
 status: "active"
 ---
 

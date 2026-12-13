@@ -3,9 +3,9 @@ title: "Section 17a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 16
 usc_section: "17a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 17a"
-generated_at: "2026-12-13T22:44:28.715Z"
+generated_at: "2026-12-13T22:45:50.487Z"
 status: "repealed"
 ---
 

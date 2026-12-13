@@ -3,9 +3,9 @@ title: "Section 1291 - Adjustments in freight rates"
 usc_title: 7
 usc_section: "1291"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1291"
-generated_at: "2026-12-13T22:44:12.764Z"
+generated_at: "2026-12-13T22:45:35.534Z"
 status: "active"
 ---
 

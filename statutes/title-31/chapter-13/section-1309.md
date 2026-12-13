@@ -3,9 +3,9 @@ title: "Section 1309 - Social security tax"
 usc_title: 31
 usc_section: "1309"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1309"
-generated_at: "2026-12-13T22:44:43.491Z"
+generated_at: "2026-12-13T22:46:06.585Z"
 status: "active"
 ---
 

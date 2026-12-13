@@ -3,9 +3,9 @@ title: "Section 1612 - Limited eligibility of qualified aliens for certain Feder
 usc_title: 8
 usc_section: "1612"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1612"
-generated_at: "2026-12-13T22:44:11.481Z"
+generated_at: "2026-12-13T22:45:34.179Z"
 status: "active"
 ---
 

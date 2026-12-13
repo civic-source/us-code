@@ -3,9 +3,9 @@ title: "Section 7104c - Notification to Inspectors General and cooperation with 
 usc_title: 22
 usc_section: "7104c"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7104c"
-generated_at: "2026-12-13T22:44:34.673Z"
+generated_at: "2026-12-13T22:45:57.256Z"
 status: "active"
 ---
 

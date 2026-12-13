@@ -3,9 +3,9 @@ title: "Section 1870 - Repealed. Pub. L. 116–340, § 3(e)(3), Jan. 13, 2021, 1
 usc_title: 16
 usc_section: "1870"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1870"
-generated_at: "2026-12-13T22:44:29.260Z"
+generated_at: "2026-12-13T22:45:51.062Z"
 status: "repealed"
 ---
 

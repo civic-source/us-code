@@ -3,9 +3,9 @@ title: "Section 2513 - Unjust conviction and imprisonment"
 usc_title: 28
 usc_section: "2513"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2513"
-generated_at: "2026-12-13T22:44:36.820Z"
+generated_at: "2026-12-13T22:46:00.259Z"
 status: "active"
 ---
 

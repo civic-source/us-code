@@ -3,9 +3,9 @@ title: "Section 1139h - Repealed. Pub. L. 110–315, title VII, § 708, Aug. 14,
 usc_title: 20
 usc_section: "1139h"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1139h"
-generated_at: "2026-12-13T22:44:27.187Z"
+generated_at: "2026-12-13T22:45:48.869Z"
 status: "repealed"
 ---
 

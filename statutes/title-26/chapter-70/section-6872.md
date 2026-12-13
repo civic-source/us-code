@@ -3,9 +3,9 @@ title: "Section 6872 - Suspension of period on assessment"
 usc_title: 26
 usc_section: "6872"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6872"
-generated_at: "2026-12-13T22:44:41.477Z"
+generated_at: "2026-12-13T22:46:03.894Z"
 status: "active"
 ---
 

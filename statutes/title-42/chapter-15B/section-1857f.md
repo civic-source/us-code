@@ -3,9 +3,9 @@ title: "Section 1857f - Transferred"
 usc_title: 42
 usc_section: "1857f"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1857f"
-generated_at: "2026-12-13T22:44:59.099Z"
+generated_at: "2026-12-13T22:46:19.810Z"
 status: "transferred"
 ---
 

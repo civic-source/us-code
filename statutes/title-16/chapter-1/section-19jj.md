@@ -3,9 +3,9 @@ title: "Section 19jj - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "19jj"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 19jj"
-generated_at: "2026-12-13T22:44:28.717Z"
+generated_at: "2026-12-13T22:45:50.490Z"
 status: "repealed"
 ---
 

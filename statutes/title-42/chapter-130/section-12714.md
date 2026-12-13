@@ -3,9 +3,9 @@ title: "Section 12714 - Repealed. Pub. L. 104–99, title IV, § 404(a), Jan. 26
 usc_title: 42
 usc_section: "12714"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12714"
-generated_at: "2026-12-13T22:44:59.955Z"
+generated_at: "2026-12-13T22:46:20.677Z"
 status: "repealed"
 ---
 

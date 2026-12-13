@@ -3,9 +3,9 @@ title: "Section 8715 - Repealed. Pub. L. 113–79, title I, § 1103(a), Feb. 7, 
 usc_title: 7
 usc_section: "8715"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8715"
-generated_at: "2026-12-13T22:44:13.191Z"
+generated_at: "2026-12-13T22:45:35.966Z"
 status: "repealed"
 ---
 

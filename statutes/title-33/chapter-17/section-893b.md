@@ -3,9 +3,9 @@ title: "Section 893b - NOAA’s contribution to innovation"
 usc_title: 33
 usc_section: "893b"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 893b"
-generated_at: "2026-12-13T22:44:44.858Z"
+generated_at: "2026-12-13T22:46:07.312Z"
 status: "active"
 ---
 

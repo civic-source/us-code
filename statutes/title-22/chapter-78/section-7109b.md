@@ -3,9 +3,9 @@ title: "Section 7109b - Presidential Award for Extraordinary Efforts To Combat T
 usc_title: 22
 usc_section: "7109b"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7109b"
-generated_at: "2026-12-13T22:44:34.680Z"
+generated_at: "2026-12-13T22:45:57.260Z"
 status: "active"
 ---
 

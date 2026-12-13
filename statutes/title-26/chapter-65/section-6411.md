@@ -3,9 +3,9 @@ title: "Section 6411 - Tentative carryback and refund adjustments"
 usc_title: 26
 usc_section: "6411"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6411"
-generated_at: "2026-12-13T22:44:41.409Z"
+generated_at: "2026-12-13T22:46:03.799Z"
 status: "active"
 ---
 

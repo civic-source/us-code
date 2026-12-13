@@ -3,9 +3,9 @@ title: "Section 2576b - Excess personal property: sale or donation to assist fir
 usc_title: 10
 usc_section: "2576b"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2576b"
-generated_at: "2026-12-13T22:44:16.616Z"
+generated_at: "2026-12-13T22:45:38.994Z"
 status: "active"
 ---
 

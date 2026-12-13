@@ -3,9 +3,9 @@ title: "Section 5310 - Formula grants for the enhanced mobility of seniors and i
 usc_title: 49
 usc_section: "5310"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5310"
-generated_at: "2026-12-13T22:45:05.099Z"
+generated_at: "2026-12-13T22:46:25.118Z"
 status: "active"
 ---
 

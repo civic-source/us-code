@@ -3,9 +3,9 @@ title: "Section 190k - Repealed. S. Res. 274, § 2(b), Nov. 14, 1979"
 usc_title: 2
 usc_section: "190k"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 190k"
-generated_at: "2026-12-13T22:44:07.699Z"
+generated_at: "2026-12-13T22:45:32.193Z"
 status: "repealed"
 ---
 

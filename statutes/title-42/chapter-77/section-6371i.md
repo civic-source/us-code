@@ -3,9 +3,9 @@ title: "Section 6371i - Records"
 usc_title: 42
 usc_section: "6371i"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6371i"
-generated_at: "2026-12-13T22:44:59.563Z"
+generated_at: "2026-12-13T22:46:20.274Z"
 status: "active"
 ---
 

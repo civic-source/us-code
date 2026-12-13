@@ -3,9 +3,9 @@ title: "Section 1464 - Studies and evaluations"
 usc_title: 20
 usc_section: "1464"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1464"
-generated_at: "2026-12-13T22:44:27.234Z"
+generated_at: "2026-12-13T22:45:48.916Z"
 status: "active"
 ---
 

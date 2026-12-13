@@ -3,9 +3,9 @@ title: "Section 6307 - Interpretative guidelines and exemptions"
 usc_title: 31
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6307"
-generated_at: "2026-12-13T22:44:43.606Z"
+generated_at: "2026-12-13T22:46:06.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5004 - Substitute check warranties"
 usc_title: 12
 usc_section: "5004"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5004"
-generated_at: "2026-12-13T22:44:20.652Z"
+generated_at: "2026-12-13T22:45:43.194Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1846 - Exemption from assessment and taxation of real property o
 usc_title: 48
 usc_section: "1846"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1846"
-generated_at: "2026-12-13T22:45:06.037Z"
+generated_at: "2026-12-13T22:46:23.154Z"
 status: "active"
 ---
 

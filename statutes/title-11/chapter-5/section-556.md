@@ -3,9 +3,9 @@ title: "Section 556 - Contractual right to liquidate, terminate, or accelerate a
 usc_title: 11
 usc_section: "556"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 556"
-generated_at: "2026-12-13T22:44:19.237Z"
+generated_at: "2026-12-13T22:45:41.385Z"
 status: "active"
 ---
 

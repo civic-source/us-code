@@ -3,9 +3,9 @@ title: "Section 1822 - Competency of interested persons; share of penalties paya
 usc_title: 28
 usc_section: "1822"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1822"
-generated_at: "2026-12-13T22:44:36.780Z"
+generated_at: "2026-12-13T22:46:00.221Z"
 status: "active"
 ---
 

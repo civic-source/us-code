@@ -3,9 +3,9 @@ title: "Section 1344a - Exclusion of 1949 acreage in computation of future allot
 usc_title: 7
 usc_section: "1344a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1344a"
-generated_at: "2026-12-13T22:44:12.779Z"
+generated_at: "2026-12-13T22:45:35.550Z"
 status: "active"
 ---
 

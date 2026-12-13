@@ -3,9 +3,9 @@ title: "Section 24a - Swap data repositories"
 usc_title: 7
 usc_section: "24a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 24a"
-generated_at: "2026-12-13T22:44:12.645Z"
+generated_at: "2026-12-13T22:45:35.412Z"
 status: "active"
 ---
 

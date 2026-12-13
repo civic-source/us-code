@@ -3,9 +3,9 @@ title: "Section 2120 - Definitions"
 usc_title: 10
 usc_section: "2120"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2120"
-generated_at: "2026-12-13T22:44:16.512Z"
+generated_at: "2026-12-13T22:45:38.890Z"
 status: "active"
 ---
 

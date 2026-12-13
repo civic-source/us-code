@@ -3,9 +3,9 @@ title: "Section 1599c - Health care professionals: enhanced appointment and comp
 usc_title: 10
 usc_section: "1599c"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1599c"
-generated_at: "2026-12-13T22:44:16.467Z"
+generated_at: "2026-12-13T22:45:38.843Z"
 status: "active"
 ---
 

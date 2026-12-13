@@ -3,9 +3,9 @@ title: "Section 40502 - Biomedical research grants"
 usc_title: 51
 usc_section: "40502"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40502"
-generated_at: "2026-12-13T22:45:08.086Z"
+generated_at: "2026-12-13T22:46:28.424Z"
 status: "active"
 ---
 

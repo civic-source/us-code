@@ -3,9 +3,9 @@ title: "Section 2829 - Multi-year contracts for supplies and services"
 usc_title: 10
 usc_section: "2829"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2829"
-generated_at: "2026-12-13T22:44:16.705Z"
+generated_at: "2026-12-13T22:45:39.077Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8118 - Rank of line and staff corps officers of the Navy and off
 usc_title: 10
 usc_section: "8118"
 chapter: 812
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8118"
-generated_at: "2026-12-13T22:44:16.997Z"
+generated_at: "2026-12-13T22:45:39.365Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3403 - Liability for tax"
 usc_title: 26
 usc_section: "3403"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3403"
-generated_at: "2026-12-13T22:44:41.197Z"
+generated_at: "2026-12-13T22:46:03.576Z"
 status: "active"
 ---
 

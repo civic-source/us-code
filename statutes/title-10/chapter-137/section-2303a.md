@@ -3,9 +3,9 @@ title: "Section 2303a - Repealed. Pub. L. 98–577, title III, § 302(c)(1), Oct
 usc_title: 10
 usc_section: "2303a"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2303a"
-generated_at: "2026-12-13T22:44:16.573Z"
+generated_at: "2026-12-13T22:45:38.951Z"
 status: "repealed"
 ---
 

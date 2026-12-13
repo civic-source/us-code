@@ -3,9 +3,9 @@ title: "Section 1496 - Examination of baggage"
 usc_title: 19
 usc_section: "1496"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1496"
-generated_at: "2026-12-13T22:44:25.777Z"
+generated_at: "2026-12-13T22:45:47.183Z"
 status: "active"
 ---
 

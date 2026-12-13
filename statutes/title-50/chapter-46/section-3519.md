@@ -3,9 +3,9 @@ title: "Section 3519 - Special rules for disability retirement and death-in-serv
 usc_title: 50
 usc_section: "3519"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3519"
-generated_at: "2026-12-13T22:45:03.867Z"
+generated_at: "2026-12-13T22:46:26.585Z"
 status: "active"
 ---
 

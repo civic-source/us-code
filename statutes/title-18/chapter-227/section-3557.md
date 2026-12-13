@@ -3,9 +3,9 @@ title: "Section 3557 - Review of a sentence"
 usc_title: 18
 usc_section: "3557"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3557"
-generated_at: "2026-12-13T22:44:25.129Z"
+generated_at: "2026-12-13T22:45:52.061Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 348a - Transactions with foreign banks; supervision of Board of 
 usc_title: 12
 usc_section: "348a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 348a"
-generated_at: "2026-12-13T22:44:20.236Z"
+generated_at: "2026-12-13T22:45:42.788Z"
 status: "active"
 ---
 

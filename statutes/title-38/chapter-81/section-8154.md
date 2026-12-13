@@ -3,9 +3,9 @@ title: "Section 8154 - Exchange of medical information"
 usc_title: 38
 usc_section: "8154"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8154"
-generated_at: "2026-12-13T22:44:48.545Z"
+generated_at: "2026-12-13T22:46:10.536Z"
 status: "active"
 ---
 

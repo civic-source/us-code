@@ -3,9 +3,9 @@ title: "Section 2732 - Terminal and tanker oversight and monitoring"
 usc_title: 33
 usc_section: "2732"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2732"
-generated_at: "2026-12-13T22:44:45.015Z"
+generated_at: "2026-12-13T22:46:07.472Z"
 status: "active"
 ---
 

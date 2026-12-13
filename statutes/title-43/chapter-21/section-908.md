@@ -3,9 +3,9 @@ title: "Section 908 - Deposits by railroad companies for costs of surveying and 
 usc_title: 43
 usc_section: "908"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 908"
-generated_at: "2026-12-13T22:44:50.992Z"
+generated_at: "2026-12-13T22:46:13.953Z"
 status: "active"
 ---
 

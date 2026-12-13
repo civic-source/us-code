@@ -3,9 +3,9 @@ title: "Section 22906 - Powers"
 usc_title: 36
 usc_section: "22906"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22906"
-generated_at: "2026-12-13T22:44:47.245Z"
+generated_at: "2026-12-13T22:46:09.269Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5516 - Withholding District of Columbia income taxes"
 usc_title: 5
 usc_section: "5516"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5516"
-generated_at: "2026-12-13T22:44:08.996Z"
+generated_at: "2026-12-13T22:45:31.426Z"
 status: "active"
 ---
 

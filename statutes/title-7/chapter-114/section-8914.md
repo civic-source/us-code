@@ -3,9 +3,9 @@ title: "Section 8914 - Agriculture and food defense"
 usc_title: 7
 usc_section: "8914"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8914"
-generated_at: "2026-12-13T22:44:13.200Z"
+generated_at: "2026-12-13T22:45:35.975Z"
 status: "active"
 ---
 

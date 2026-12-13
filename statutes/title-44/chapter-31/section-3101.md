@@ -3,9 +3,9 @@ title: "Section 3101 - Records management by agency heads; general duties"
 usc_title: 44
 usc_section: "3101"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3101"
-generated_at: "2026-12-13T22:44:50.566Z"
+generated_at: "2026-12-13T22:46:21.504Z"
 status: "active"
 ---
 

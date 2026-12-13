@@ -3,9 +3,9 @@ title: "Section 2118 - Robberies and burglaries involving controlled substances"
 usc_title: 18
 usc_section: "2118"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2118"
-generated_at: "2026-12-13T22:44:25.044Z"
+generated_at: "2026-12-13T22:45:51.976Z"
 status: "active"
 ---
 

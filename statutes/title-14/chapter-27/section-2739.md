@@ -3,9 +3,9 @@ title: "Section 2739 - Coast Guard medal"
 usc_title: 14
 usc_section: "2739"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2739"
-generated_at: "2026-12-13T22:44:19.008Z"
+generated_at: "2026-12-13T22:45:41.815Z"
 status: "active"
 ---
 

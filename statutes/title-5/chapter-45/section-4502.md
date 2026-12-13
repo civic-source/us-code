@@ -3,9 +3,9 @@ title: "Section 4502 - General provisions"
 usc_title: 5
 usc_section: "4502"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4502"
-generated_at: "2026-12-13T22:44:08.934Z"
+generated_at: "2026-12-13T22:45:31.360Z"
 status: "active"
 ---
 

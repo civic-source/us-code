@@ -3,9 +3,9 @@ title: "Section 8336 - Highest grade held satisfactorily: Reserve enlisted membe
 usc_title: 10
 usc_section: "8336"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8336"
-generated_at: "2026-12-13T22:44:17.017Z"
+generated_at: "2026-12-13T22:45:39.389Z"
 status: "active"
 ---
 

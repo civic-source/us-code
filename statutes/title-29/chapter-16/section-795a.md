@@ -3,9 +3,9 @@ title: "Section 795a - Repealed. Pub. L. 113–128, title IV, § 461(1), July 22
 usc_title: 29
 usc_section: "795a"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 795a"
-generated_at: "2026-12-13T22:44:37.794Z"
+generated_at: "2026-12-13T22:45:59.569Z"
 status: "repealed"
 ---
 

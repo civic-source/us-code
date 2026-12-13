@@ -3,9 +3,9 @@ title: "Section 1553 - Removal by Secretary of certain housing of temporary char
 usc_title: 42
 usc_section: "1553"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1553"
-generated_at: "2026-12-13T22:44:59.010Z"
+generated_at: "2026-12-13T22:46:19.739Z"
 status: "active"
 ---
 

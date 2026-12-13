@@ -3,9 +3,9 @@ title: "Section 6906 - Matching requirements"
 usc_title: 15
 usc_section: "6906"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6906"
-generated_at: "2026-12-13T22:44:22.498Z"
+generated_at: "2026-12-13T22:45:44.987Z"
 status: "active"
 ---
 

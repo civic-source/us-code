@@ -3,9 +3,9 @@ title: "Section 1809 - Effect on other programs"
 usc_title: 25
 usc_section: "1809"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1809"
-generated_at: "2026-12-13T22:44:31.629Z"
+generated_at: "2026-12-13T22:45:54.508Z"
 status: "active"
 ---
 

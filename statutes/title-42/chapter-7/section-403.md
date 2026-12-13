@@ -3,9 +3,9 @@ title: "Section 403 - Reduction of insurance benefits"
 usc_title: 42
 usc_section: "403"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 403"
-generated_at: "2026-12-13T22:44:58.220Z"
+generated_at: "2026-12-13T22:46:18.917Z"
 status: "active"
 ---
 

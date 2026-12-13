@@ -3,9 +3,9 @@ title: "Section 10409 - Grants for Indian tribes"
 usc_title: 42
 usc_section: "10409"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10409"
-generated_at: "2026-12-13T22:44:59.855Z"
+generated_at: "2026-12-13T22:46:20.580Z"
 status: "active"
 ---
 

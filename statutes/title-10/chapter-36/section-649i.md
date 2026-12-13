@@ -3,9 +3,9 @@ title: "Section 649i - Continuation on active duty: officers in certain military
 usc_title: 10
 usc_section: "649i"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 649i"
-generated_at: "2026-12-13T22:44:16.185Z"
+generated_at: "2026-12-13T22:45:38.561Z"
 status: "active"
 ---
 

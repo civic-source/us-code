@@ -3,9 +3,9 @@ title: "Section 403 - Transfer of activities of Department of Agriculture to bur
 usc_title: 7
 usc_section: "403"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 403"
-generated_at: "2026-12-13T22:44:12.712Z"
+generated_at: "2026-12-13T22:45:35.481Z"
 status: "active"
 ---
 

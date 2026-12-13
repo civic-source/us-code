@@ -3,9 +3,9 @@ title: "Section 321 - Entry right generally; extent of right to appropriate wate
 usc_title: 43
 usc_section: "321"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 321"
-generated_at: "2026-12-13T22:44:50.932Z"
+generated_at: "2026-12-13T22:46:13.886Z"
 status: "active"
 ---
 

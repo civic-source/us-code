@@ -3,9 +3,9 @@ title: "Section 13388 - Global Climate Change Response Fund"
 usc_title: 42
 usc_section: "13388"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13388"
-generated_at: "2026-12-13T22:44:59.985Z"
+generated_at: "2026-12-13T22:46:20.707Z"
 status: "active"
 ---
 

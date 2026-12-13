@@ -3,9 +3,9 @@ title: "Section 703 - Withdrawal of lands in aid of a governmental unit"
 usc_title: 30
 usc_section: "703"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 703"
-generated_at: "2026-12-13T22:44:37.107Z"
+generated_at: "2026-12-13T22:45:58.975Z"
 status: "active"
 ---
 

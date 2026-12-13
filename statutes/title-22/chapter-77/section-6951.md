@@ -3,9 +3,9 @@ title: "Section 6951 - Report on compliance"
 usc_title: 22
 usc_section: "6951"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6951"
-generated_at: "2026-12-13T22:44:34.667Z"
+generated_at: "2026-12-13T22:45:57.249Z"
 status: "active"
 ---
 

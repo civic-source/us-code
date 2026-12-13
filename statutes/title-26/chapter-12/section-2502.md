@@ -3,9 +3,9 @@ title: "Section 2502 - Rate of tax"
 usc_title: 26
 usc_section: "2502"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2502"
-generated_at: "2026-12-13T22:44:41.134Z"
+generated_at: "2026-12-13T22:46:03.510Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3401 - Congressional findings"
 usc_title: 20
 usc_section: "3401"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3401"
-generated_at: "2026-12-13T22:44:27.285Z"
+generated_at: "2026-12-13T22:45:48.951Z"
 status: "active"
 ---
 

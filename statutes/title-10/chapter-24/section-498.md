@@ -3,9 +3,9 @@ title: "Section 498 - Unilateral change in nuclear weapons stockpile of the Unit
 usc_title: 10
 usc_section: "498"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 498"
-generated_at: "2026-12-13T22:44:16.145Z"
+generated_at: "2026-12-13T22:45:38.519Z"
 status: "active"
 ---
 

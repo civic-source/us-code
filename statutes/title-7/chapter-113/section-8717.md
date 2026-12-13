@@ -3,9 +3,9 @@ title: "Section 8717 - Planting flexibility"
 usc_title: 7
 usc_section: "8717"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8717"
-generated_at: "2026-12-13T22:44:13.191Z"
+generated_at: "2026-12-13T22:45:35.967Z"
 status: "active"
 ---
 

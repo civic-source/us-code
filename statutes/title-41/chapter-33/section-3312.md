@@ -3,9 +3,9 @@ title: "Section 3312 - Database on price trends of items and services under Fede
 usc_title: 41
 usc_section: "3312"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3312"
-generated_at: "2026-12-13T22:44:50.337Z"
+generated_at: "2026-12-13T22:46:12.647Z"
 status: "active"
 ---
 

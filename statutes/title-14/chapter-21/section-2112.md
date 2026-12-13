@@ -3,9 +3,9 @@ title: "Section 2112 - Promotion year; defined"
 usc_title: 14
 usc_section: "2112"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2112"
-generated_at: "2026-12-13T22:44:18.990Z"
+generated_at: "2026-12-13T22:45:41.796Z"
 status: "active"
 ---
 

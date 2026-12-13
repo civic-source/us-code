@@ -3,9 +3,9 @@ title: "Section 6399 - Definitions"
 usc_title: 20
 usc_section: "6399"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6399"
-generated_at: "2026-12-13T22:44:27.352Z"
+generated_at: "2026-12-13T22:45:49.019Z"
 status: "active"
 ---
 

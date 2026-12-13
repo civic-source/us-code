@@ -3,9 +3,9 @@ title: "Section 3314 - Tutorial assistance"
 usc_title: 38
 usc_section: "3314"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3314"
-generated_at: "2026-12-13T22:44:48.354Z"
+generated_at: "2026-12-13T22:46:10.357Z"
 status: "active"
 ---
 

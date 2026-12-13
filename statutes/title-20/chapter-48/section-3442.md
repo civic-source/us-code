@@ -3,9 +3,9 @@ title: "Section 3442 - Repealed. Pub. L. 99–145, title XII, § 1204(a)(1), Nov
 usc_title: 20
 usc_section: "3442"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3442"
-generated_at: "2026-12-13T22:44:27.294Z"
+generated_at: "2026-12-13T22:45:48.962Z"
 status: "repealed"
 ---
 

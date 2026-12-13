@@ -3,9 +3,9 @@ title: "Section 22909 - Records and inspection"
 usc_title: 36
 usc_section: "22909"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22909"
-generated_at: "2026-12-13T22:44:47.246Z"
+generated_at: "2026-12-13T22:46:09.269Z"
 status: "active"
 ---
 

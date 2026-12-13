@@ -3,9 +3,9 @@ title: "Section 1423b - Selection and qualification of members; officers; rules 
 usc_title: 48
 usc_section: "1423b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1423b"
-generated_at: "2026-12-13T22:45:06.007Z"
+generated_at: "2026-12-13T22:46:23.121Z"
 status: "active"
 ---
 

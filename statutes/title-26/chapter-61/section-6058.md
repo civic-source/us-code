@@ -3,9 +3,9 @@ title: "Section 6058 - Information required in connection with certain plans of 
 usc_title: 26
 usc_section: "6058"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6058"
-generated_at: "2026-12-13T22:44:41.356Z"
+generated_at: "2026-12-13T22:46:03.741Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2682 - Facilities for defense agencies"
 usc_title: 10
 usc_section: "2682"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2682"
-generated_at: "2026-12-13T22:44:16.647Z"
+generated_at: "2026-12-13T22:45:39.019Z"
 status: "active"
 ---
 

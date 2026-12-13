@@ -3,9 +3,9 @@ title: "Section 12114 - Recreational endorsement"
 usc_title: 46
 usc_section: "12114"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12114"
-generated_at: "2026-12-13T22:45:02.880Z"
+generated_at: "2026-12-13T22:46:23.741Z"
 status: "active"
 ---
 

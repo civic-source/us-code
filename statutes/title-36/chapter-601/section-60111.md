@@ -3,9 +3,9 @@ title: "Section 60111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "60111"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 60111"
-generated_at: "2026-12-13T22:44:47.266Z"
+generated_at: "2026-12-13T22:46:09.293Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2249b - Display of State, District of Columbia, commonwealth, an
 usc_title: 10
 usc_section: "2249b"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2249b"
-generated_at: "2026-12-13T22:44:16.561Z"
+generated_at: "2026-12-13T22:45:38.939Z"
 status: "active"
 ---
 

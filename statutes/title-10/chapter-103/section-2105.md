@@ -3,9 +3,9 @@ title: "Section 2105 - Advanced training; failure to complete or to accept commi
 usc_title: 10
 usc_section: "2105"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2105"
-generated_at: "2026-12-13T22:44:16.507Z"
+generated_at: "2026-12-13T22:45:38.884Z"
 status: "active"
 ---
 

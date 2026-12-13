@@ -3,9 +3,9 @@ title: "Section 7416 - Retention of State authority"
 usc_title: 42
 usc_section: "7416"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7416"
-generated_at: "2026-12-13T22:44:59.666Z"
+generated_at: "2026-12-13T22:46:20.390Z"
 status: "active"
 ---
 

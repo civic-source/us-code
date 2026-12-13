@@ -3,9 +3,9 @@ title: "Section 12638 - State Commissions on National and Community Service"
 usc_title: 42
 usc_section: "12638"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12638"
-generated_at: "2026-12-13T22:44:59.936Z"
+generated_at: "2026-12-13T22:46:20.656Z"
 status: "active"
 ---
 

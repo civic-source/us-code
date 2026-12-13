@@ -3,9 +3,9 @@ title: "Section 1627c - Local agriculture market program"
 usc_title: 7
 usc_section: "1627c"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1627c"
-generated_at: "2026-12-13T22:44:12.849Z"
+generated_at: "2026-12-13T22:45:35.622Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13401 - Goals"
 usc_title: 42
 usc_section: "13401"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13401"
-generated_at: "2026-12-13T22:44:59.986Z"
+generated_at: "2026-12-13T22:46:20.707Z"
 status: "active"
 ---
 

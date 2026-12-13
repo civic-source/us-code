@@ -3,9 +3,9 @@ title: "Section 8713 - Effect of other statutes"
 usc_title: 5
 usc_section: "8713"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8713"
-generated_at: "2026-12-13T22:44:09.198Z"
+generated_at: "2026-12-13T22:45:31.628Z"
 status: "active"
 ---
 

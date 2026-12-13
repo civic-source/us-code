@@ -3,9 +3,9 @@ title: "Section 2210 - Reimbursement for costs of firefighting on Federal proper
 usc_title: 15
 usc_section: "2210"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2210"
-generated_at: "2026-12-13T22:44:22.378Z"
+generated_at: "2026-12-13T22:45:44.874Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12002 - Definitions"
 usc_title: 42
 usc_section: "12002"
 chapter: 125
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12002"
-generated_at: "2026-12-13T22:44:59.901Z"
+generated_at: "2026-12-13T22:46:20.622Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1747c - Rent schedules"
 usc_title: 12
 usc_section: "1747c"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1747c"
-generated_at: "2026-12-13T22:44:20.417Z"
+generated_at: "2026-12-13T22:45:42.963Z"
 status: "active"
 ---
 

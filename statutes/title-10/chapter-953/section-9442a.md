@@ -3,9 +3,9 @@ title: "Section 9442a - Cadets: nomination in event of death, resignation, or ex
 usc_title: 10
 usc_section: "9442a"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9442a"
-generated_at: "2026-12-13T22:44:17.123Z"
+generated_at: "2026-12-13T22:45:39.489Z"
 status: "active"
 ---
 

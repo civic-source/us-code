@@ -3,9 +3,9 @@ title: "Section 5633 - Under Secretary for Indian Affairs"
 usc_title: 25
 usc_section: "5633"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5633"
-generated_at: "2026-12-13T22:44:31.733Z"
+generated_at: "2026-12-13T22:45:54.611Z"
 status: "active"
 ---
 

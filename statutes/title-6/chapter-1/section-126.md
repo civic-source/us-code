@@ -3,9 +3,9 @@ title: "Section 126 - Department of Homeland Security data framework"
 usc_title: 6
 usc_section: "126"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 126"
-generated_at: "2026-12-13T22:44:10.868Z"
+generated_at: "2026-12-13T22:45:39.896Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5196b - Contributions for personnel and administrative expenses"
 usc_title: 42
 usc_section: "5196b"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5196b"
-generated_at: "2026-12-13T22:44:59.466Z"
+generated_at: "2026-12-13T22:46:20.178Z"
 status: "active"
 ---
 

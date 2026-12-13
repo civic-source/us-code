@@ -3,9 +3,9 @@ title: "Section 18654 - Midscale instrumentation and research equipment program"
 usc_title: 42
 usc_section: "18654"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18654"
-generated_at: "2026-12-13T22:45:00.136Z"
+generated_at: "2026-12-13T22:46:20.854Z"
 status: "active"
 ---
 

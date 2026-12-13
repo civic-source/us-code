@@ -3,9 +3,9 @@ title: "Section 3507 - Transfer of personnel and household goods; delegation of 
 usc_title: 42
 usc_section: "3507"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3507"
-generated_at: "2026-12-13T22:44:59.322Z"
+generated_at: "2026-12-13T22:46:20.036Z"
 status: "active"
 ---
 

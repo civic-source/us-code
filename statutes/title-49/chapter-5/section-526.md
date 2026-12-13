@@ -3,9 +3,9 @@ title: "Section 526 - General criminal penalty when specific penalty not provide
 usc_title: 49
 usc_section: "526"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 526"
-generated_at: "2026-12-13T22:45:05.050Z"
+generated_at: "2026-12-13T22:46:25.068Z"
 status: "active"
 ---
 

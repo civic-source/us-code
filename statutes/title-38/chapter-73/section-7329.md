@@ -3,9 +3,9 @@ title: "Section 7329 - Parkinson’s Disease research, education, and clinical c
 usc_title: 38
 usc_section: "7329"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7329"
-generated_at: "2026-12-13T22:44:48.494Z"
+generated_at: "2026-12-13T22:46:10.489Z"
 status: "active"
 ---
 

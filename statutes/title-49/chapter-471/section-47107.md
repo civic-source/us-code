@@ -3,9 +3,9 @@ title: "Section 47107 - Project grant application approval conditioned on assura
 usc_title: 49
 usc_section: "47107"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47107"
-generated_at: "2026-12-13T22:45:05.546Z"
+generated_at: "2026-12-13T22:46:25.575Z"
 status: "active"
 ---
 

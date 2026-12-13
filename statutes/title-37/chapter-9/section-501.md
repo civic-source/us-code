@@ -3,9 +3,9 @@ title: "Section 501 - Payments for unused accrued leave"
 usc_title: 37
 usc_section: "501"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 501"
-generated_at: "2026-12-13T22:44:48.828Z"
+generated_at: "2026-12-13T22:46:11.210Z"
 status: "active"
 ---
 

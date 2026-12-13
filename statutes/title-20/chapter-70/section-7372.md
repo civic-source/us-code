@@ -3,9 +3,9 @@ title: "Section 7372 - Rule of construction on equalized spending"
 usc_title: 20
 usc_section: "7372"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7372"
-generated_at: "2026-12-13T22:44:27.385Z"
+generated_at: "2026-12-13T22:45:49.054Z"
 status: "active"
 ---
 

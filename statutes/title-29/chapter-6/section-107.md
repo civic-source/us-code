@@ -3,9 +3,9 @@ title: "Section 107 - Issuance of injunctions in labor disputes; hearing; findin
 usc_title: 29
 usc_section: "107"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 107"
-generated_at: "2026-12-13T22:44:37.725Z"
+generated_at: "2026-12-13T22:45:59.507Z"
 status: "active"
 ---
 

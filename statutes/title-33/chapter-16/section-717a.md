@@ -3,9 +3,9 @@ title: "Section 717a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 33
 usc_section: "717a"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 717a"
-generated_at: "2026-12-13T22:44:44.845Z"
+generated_at: "2026-12-13T22:46:07.298Z"
 status: "repealed"
 ---
 

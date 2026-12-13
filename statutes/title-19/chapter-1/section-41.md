@@ -3,9 +3,9 @@ title: "Section 41 - Repealed. Feb. 28, 1933, ch. 131, § 1, 47 Stat. 1349"
 usc_title: 19
 usc_section: "41"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 41"
-generated_at: "2026-12-13T22:44:25.729Z"
+generated_at: "2026-12-13T22:45:47.137Z"
 status: "repealed"
 ---
 

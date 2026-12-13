@@ -3,9 +3,9 @@ title: "Section 165a - Omitted"
 usc_title: 24
 usc_section: "165a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 165a"
-generated_at: "2026-12-13T22:44:31.004Z"
+generated_at: "2026-12-13T22:45:53.366Z"
 status: "omitted"
 ---
 

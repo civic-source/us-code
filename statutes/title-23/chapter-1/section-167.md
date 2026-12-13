@@ -3,9 +3,9 @@ title: "Section 167 - National highway freight program"
 usc_title: 23
 usc_section: "167"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 167"
-generated_at: "2026-12-13T22:44:32.074Z"
+generated_at: "2026-12-13T22:45:53.942Z"
 status: "active"
 ---
 

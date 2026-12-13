@@ -3,9 +3,9 @@ title: "Section 2791 - General provisions"
 usc_title: 22
 usc_section: "2791"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2791"
-generated_at: "2026-12-13T22:44:34.501Z"
+generated_at: "2026-12-13T22:45:57.068Z"
 status: "active"
 ---
 

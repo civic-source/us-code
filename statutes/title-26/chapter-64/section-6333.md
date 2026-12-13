@@ -3,9 +3,9 @@ title: "Section 6333 - Production of books"
 usc_title: 26
 usc_section: "6333"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6333"
-generated_at: "2026-12-13T22:44:41.402Z"
+generated_at: "2026-12-13T22:46:03.792Z"
 status: "active"
 ---
 

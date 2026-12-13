@@ -3,9 +3,9 @@ title: "Section 510 - Subordination"
 usc_title: 11
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 510"
-generated_at: "2026-12-13T22:44:19.223Z"
+generated_at: "2026-12-13T22:45:41.371Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 965 - Treatment of deferred foreign income upon transition to pa
 usc_title: 26
 usc_section: "965"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 965"
-generated_at: "2026-12-13T22:44:41.013Z"
+generated_at: "2026-12-13T22:46:03.390Z"
 status: "active"
 ---
 

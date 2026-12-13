@@ -3,9 +3,9 @@ title: "Section 209 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 45
 usc_section: "209"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 209"
-generated_at: "2026-12-13T22:44:51.403Z"
+generated_at: "2026-12-13T22:46:21.201Z"
 status: "repealed"
 ---
 

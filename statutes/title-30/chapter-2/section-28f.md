@@ -3,9 +3,9 @@ title: "Section 28f - Fee"
 usc_title: 30
 usc_section: "28f"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 28f"
-generated_at: "2026-12-13T22:44:37.075Z"
+generated_at: "2026-12-13T22:45:58.949Z"
 status: "active"
 ---
 

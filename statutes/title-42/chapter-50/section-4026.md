@@ -3,9 +3,9 @@ title: "Section 4026 - Expiration of program"
 usc_title: 42
 usc_section: "4026"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4026"
-generated_at: "2026-12-13T22:44:59.358Z"
+generated_at: "2026-12-13T22:46:20.072Z"
 status: "active"
 ---
 

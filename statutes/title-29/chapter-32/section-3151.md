@@ -3,9 +3,9 @@ title: "Section 3151 - Establishment of one-stop delivery systems"
 usc_title: 29
 usc_section: "3151"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3151"
-generated_at: "2026-12-13T22:44:37.933Z"
+generated_at: "2026-12-13T22:45:59.701Z"
 status: "active"
 ---
 

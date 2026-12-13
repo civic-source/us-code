@@ -3,9 +3,9 @@ title: "Section 3 - Prohibited foreign trade practices by persons other than iss
 usc_title: 15
 usc_section: "3"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:22.028Z"
+generated_at: "2026-12-13T22:45:44.548Z"
 status: "active"
 ---
 

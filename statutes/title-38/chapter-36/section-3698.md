@@ -3,9 +3,9 @@ title: "Section 3698 - Comprehensive policy on providing education information t
 usc_title: 38
 usc_section: "3698"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3698"
-generated_at: "2026-12-13T22:44:48.396Z"
+generated_at: "2026-12-13T22:46:10.396Z"
 status: "active"
 ---
 

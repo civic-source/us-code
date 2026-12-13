@@ -3,9 +3,9 @@ title: "Section 9441 - Stakeholder outreach"
 usc_title: 15
 usc_section: "9441"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9441"
-generated_at: "2026-12-13T22:44:22.560Z"
+generated_at: "2026-12-13T22:45:45.048Z"
 status: "active"
 ---
 

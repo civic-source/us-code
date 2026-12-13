@@ -3,9 +3,9 @@ title: "Section 1627 - Repealed. Pub. L. 100–690, title VII, § 7367(c)(6), No
 usc_title: 19
 usc_section: "1627"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1627"
-generated_at: "2026-12-13T22:44:25.808Z"
+generated_at: "2026-12-13T22:45:47.214Z"
 status: "repealed"
 ---
 

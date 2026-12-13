@@ -3,9 +3,9 @@ title: "Section 518d - Use of assessments as source of funds for payments"
 usc_title: 7
 usc_section: "518d"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 518d"
-generated_at: "2026-12-13T22:44:12.725Z"
+generated_at: "2026-12-13T22:45:35.493Z"
 status: "active"
 ---
 

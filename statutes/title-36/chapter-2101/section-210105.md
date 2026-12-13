@@ -3,9 +3,9 @@ title: "Section 210105 - Powers"
 usc_title: 36
 usc_section: "210105"
 chapter: 2101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 210105"
-generated_at: "2026-12-13T22:44:47.337Z"
+generated_at: "2026-12-13T22:46:09.355Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3504 - Leases, business agreements, and rights-of-way involving 
 usc_title: 25
 usc_section: "3504"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3504"
-generated_at: "2026-12-13T22:44:31.682Z"
+generated_at: "2026-12-13T22:45:54.558Z"
 status: "active"
 ---
 

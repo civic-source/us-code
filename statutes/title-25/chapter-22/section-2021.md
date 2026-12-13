@@ -3,9 +3,9 @@ title: "Section 2021 - Definitions"
 usc_title: 25
 usc_section: "2021"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2021"
-generated_at: "2026-12-13T22:44:31.644Z"
+generated_at: "2026-12-13T22:45:54.521Z"
 status: "active"
 ---
 

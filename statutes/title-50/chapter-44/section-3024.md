@@ -3,9 +3,9 @@ title: "Section 3024 - Responsibilities and authorities of the Director of Natio
 usc_title: 50
 usc_section: "3024"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3024"
-generated_at: "2026-12-13T22:45:03.776Z"
+generated_at: "2026-12-13T22:46:26.495Z"
 status: "active"
 ---
 

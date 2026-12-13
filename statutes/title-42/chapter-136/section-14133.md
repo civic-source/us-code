@@ -3,9 +3,9 @@ title: "Section 14133 - Transferred"
 usc_title: 42
 usc_section: "14133"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14133"
-generated_at: "2026-12-13T22:45:00.002Z"
+generated_at: "2026-12-13T22:46:20.721Z"
 status: "transferred"
 ---
 

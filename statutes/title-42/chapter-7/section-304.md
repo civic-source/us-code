@@ -3,9 +3,9 @@ title: "Section 304 - Stopping payment on deviation from required provisions of 
 usc_title: 42
 usc_section: "304"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 304"
-generated_at: "2026-12-13T22:44:58.198Z"
+generated_at: "2026-12-13T22:46:18.895Z"
 status: "active"
 ---
 

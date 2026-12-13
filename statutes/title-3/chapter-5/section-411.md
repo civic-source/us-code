@@ -3,9 +3,9 @@ title: "Section 411 - Rights and protections under title VII of the Civil Rights
 usc_title: 3
 usc_section: "411"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 411"
-generated_at: "2026-12-13T22:44:07.983Z"
+generated_at: "2026-12-13T22:45:30.405Z"
 status: "active"
 ---
 

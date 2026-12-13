@@ -3,9 +3,9 @@ title: "Section 460ee - Establishment"
 usc_title: 16
 usc_section: "460ee"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460ee"
-generated_at: "2026-12-13T22:44:28.895Z"
+generated_at: "2026-12-13T22:45:50.686Z"
 status: "active"
 ---
 

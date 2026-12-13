@@ -3,9 +3,9 @@ title: "Section 5597 - Separation pay"
 usc_title: 5
 usc_section: "5597"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5597"
-generated_at: "2026-12-13T22:44:09.022Z"
+generated_at: "2026-12-13T22:45:31.453Z"
 status: "active"
 ---
 

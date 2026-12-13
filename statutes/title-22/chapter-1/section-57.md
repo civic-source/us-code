@@ -3,9 +3,9 @@ title: "Section 57 - Repealed. Feb. 23, 1931, ch. 276, § 6, 46 Stat. 1207, eff.
 usc_title: 22
 usc_section: "57"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 57"
-generated_at: "2026-12-13T22:44:34.114Z"
+generated_at: "2026-12-13T22:45:56.688Z"
 status: "repealed"
 ---
 

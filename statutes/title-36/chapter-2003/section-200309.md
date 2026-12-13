@@ -3,9 +3,9 @@ title: "Section 200309 - Records and inspection"
 usc_title: 36
 usc_section: "200309"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 200309"
-generated_at: "2026-12-13T22:44:47.336Z"
+generated_at: "2026-12-13T22:46:09.355Z"
 status: "active"
 ---
 

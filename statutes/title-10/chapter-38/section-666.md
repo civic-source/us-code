@@ -3,9 +3,9 @@ title: "Section 666 - Reserve officers not on the active-duty list"
 usc_title: 10
 usc_section: "666"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 666"
-generated_at: "2026-12-13T22:44:16.190Z"
+generated_at: "2026-12-13T22:45:38.566Z"
 status: "active"
 ---
 

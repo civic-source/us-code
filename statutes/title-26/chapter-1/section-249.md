@@ -3,9 +3,9 @@ title: "Section 249 - Limitation on deduction of bond premium on repurchase"
 usc_title: 26
 usc_section: "249"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 249"
-generated_at: "2026-12-13T22:44:40.685Z"
+generated_at: "2026-12-13T22:46:03.054Z"
 status: "active"
 ---
 

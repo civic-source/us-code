@@ -3,9 +3,9 @@ title: "Section 2223e - “Emergency response personnel” defined"
 usc_title: 15
 usc_section: "2223e"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2223e"
-generated_at: "2026-12-13T22:44:22.381Z"
+generated_at: "2026-12-13T22:45:44.877Z"
 status: "active"
 ---
 

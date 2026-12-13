@@ -3,9 +3,9 @@ title: "Section 1836 - Civil proceedings"
 usc_title: 18
 usc_section: "1836"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1836"
-generated_at: "2026-12-13T22:44:25.030Z"
+generated_at: "2026-12-13T22:45:51.963Z"
 status: "active"
 ---
 

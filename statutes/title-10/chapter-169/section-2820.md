@@ -3,9 +3,9 @@ title: "Section 2820 - Development of infrastructure improvement plan for each m
 usc_title: 10
 usc_section: "2820"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2820"
-generated_at: "2026-12-13T22:44:16.701Z"
+generated_at: "2026-12-13T22:45:39.072Z"
 status: "active"
 ---
 

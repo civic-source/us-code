@@ -3,9 +3,9 @@ title: "Section 53724 - Rights to secured property"
 usc_title: 46
 usc_section: "53724"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53724"
-generated_at: "2026-12-13T22:45:02.972Z"
+generated_at: "2026-12-13T22:46:23.838Z"
 status: "active"
 ---
 

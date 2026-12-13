@@ -3,9 +3,9 @@ title: "Section 941 - Coast Guard Supply Fund"
 usc_title: 14
 usc_section: "941"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 941"
-generated_at: "2026-12-13T22:44:18.974Z"
+generated_at: "2026-12-13T22:45:41.782Z"
 status: "active"
 ---
 

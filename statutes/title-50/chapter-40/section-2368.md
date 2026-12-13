@@ -3,9 +3,9 @@ title: "Section 2368 - Annual reports on the proliferation of missiles and essen
 usc_title: 50
 usc_section: "2368"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2368"
-generated_at: "2026-12-13T22:45:03.745Z"
+generated_at: "2026-12-13T22:46:26.458Z"
 status: "active"
 ---
 

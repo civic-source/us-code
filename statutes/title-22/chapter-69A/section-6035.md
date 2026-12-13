@@ -3,9 +3,9 @@ title: "Section 6035 - United States opposition to termination of suspension of 
 usc_title: 22
 usc_section: "6035"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6035"
-generated_at: "2026-12-13T22:44:34.633Z"
+generated_at: "2026-12-13T22:45:57.217Z"
 status: "active"
 ---
 

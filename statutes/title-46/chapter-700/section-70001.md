@@ -3,9 +3,9 @@ title: "Section 70001 - Vessel traffic services"
 usc_title: 46
 usc_section: "70001"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70001"
-generated_at: "2026-12-13T22:45:03.004Z"
+generated_at: "2026-12-13T22:46:23.871Z"
 status: "active"
 ---
 

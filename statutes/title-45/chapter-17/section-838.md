@@ -3,9 +3,9 @@ title: "Section 838 - Repealed. Pub. L. 105–178, title VII, § 7203(a)(2), Jun
 usc_title: 45
 usc_section: "838"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 838"
-generated_at: "2026-12-13T22:44:51.452Z"
+generated_at: "2026-12-13T22:46:21.249Z"
 status: "repealed"
 ---
 

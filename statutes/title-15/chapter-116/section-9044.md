@@ -3,9 +3,9 @@ title: "Section 9044 - Continuation of certain air service"
 usc_title: 15
 usc_section: "9044"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9044"
-generated_at: "2026-12-13T22:44:22.547Z"
+generated_at: "2026-12-13T22:45:45.036Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1856n - Implementation"
 usc_title: 42
 usc_section: "1856n"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1856n"
-generated_at: "2026-12-13T22:44:59.098Z"
+generated_at: "2026-12-13T22:46:19.809Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8811 - National Quantum Initiative Program"
 usc_title: 15
 usc_section: "8811"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8811"
-generated_at: "2026-12-13T22:44:22.532Z"
+generated_at: "2026-12-13T22:45:45.020Z"
 status: "active"
 ---
 

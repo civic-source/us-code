@@ -3,9 +3,9 @@ title: "Section 9015 - Under Secretary of the Air Force"
 usc_title: 10
 usc_section: "9015"
 chapter: 903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9015"
-generated_at: "2026-12-13T22:44:17.085Z"
+generated_at: "2026-12-13T22:45:39.455Z"
 status: "active"
 ---
 

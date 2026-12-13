@@ -3,9 +3,9 @@ title: "Section 1078 - Repealed. Pub. L. 96–465, title II, § 2205(12), Oct. 1
 usc_title: 22
 usc_section: "1078"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1078"
-generated_at: "2026-12-13T22:44:34.215Z"
+generated_at: "2026-12-13T22:45:56.779Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11243 - Authority to make grants for research, evaluation, demon
 usc_title: 34
 usc_section: "11243"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11243"
-generated_at: "2026-12-13T22:44:44.061Z"
+generated_at: "2026-12-13T22:46:06.061Z"
 status: "active"
 ---
 

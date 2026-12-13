@@ -3,9 +3,9 @@ title: "Section 11502 - Withholding State and local income tax by rail carriers"
 usc_title: 49
 usc_section: "11502"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11502"
-generated_at: "2026-12-13T22:45:05.154Z"
+generated_at: "2026-12-13T22:46:25.173Z"
 status: "active"
 ---
 

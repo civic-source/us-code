@@ -3,9 +3,9 @@ title: "Section 2133 - Licensing of dealers and exhibitors"
 usc_title: 7
 usc_section: "2133"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2133"
-generated_at: "2026-12-13T22:44:12.984Z"
+generated_at: "2026-12-13T22:45:35.760Z"
 status: "active"
 ---
 

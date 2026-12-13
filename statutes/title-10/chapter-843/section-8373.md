@@ -3,9 +3,9 @@ title: "Section 8373 - Navy Reserve and Marine Corps Reserve; officers: eliminat
 usc_title: 10
 usc_section: "8373"
 chapter: 843
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8373"
-generated_at: "2026-12-13T22:44:17.019Z"
+generated_at: "2026-12-13T22:45:39.390Z"
 status: "active"
 ---
 

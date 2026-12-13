@@ -3,9 +3,9 @@ title: "Section 2442 - Repealed. Pub. L. 112–239, div. C, title XXXI, § 3132(
 usc_title: 50
 usc_section: "2442"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2442"
-generated_at: "2026-12-13T22:45:03.752Z"
+generated_at: "2026-12-13T22:46:26.462Z"
 status: "repealed"
 ---
 

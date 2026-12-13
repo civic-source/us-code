@@ -3,9 +3,9 @@ title: "Section 5113 - Detention of vessels"
 usc_title: 46
 usc_section: "5113"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 5113"
-generated_at: "2026-12-13T22:45:02.845Z"
+generated_at: "2026-12-13T22:46:23.704Z"
 status: "active"
 ---
 

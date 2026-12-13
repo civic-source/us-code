@@ -3,9 +3,9 @@ title: "Section 2104 - Authority of Federal officers and agencies unaffected"
 usc_title: 22
 usc_section: "2104"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2104"
-generated_at: "2026-12-13T22:44:34.271Z"
+generated_at: "2026-12-13T22:45:56.832Z"
 status: "active"
 ---
 

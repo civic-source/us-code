@@ -3,9 +3,9 @@ title: "Section 53406 - Payments"
 usc_title: 46
 usc_section: "53406"
 chapter: 534
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53406"
-generated_at: "2026-12-13T22:45:02.958Z"
+generated_at: "2026-12-13T22:46:23.824Z"
 status: "active"
 ---
 

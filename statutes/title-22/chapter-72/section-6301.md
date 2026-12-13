@@ -3,9 +3,9 @@ title: "Section 6301 - Imposition of procurement sanction on persons engaging in
 usc_title: 22
 usc_section: "6301"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6301"
-generated_at: "2026-12-13T22:44:34.643Z"
+generated_at: "2026-12-13T22:45:57.227Z"
 status: "active"
 ---
 

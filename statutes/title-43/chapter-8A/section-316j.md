@@ -3,9 +3,9 @@ title: "Section 316j - Improvements to leasehold"
 usc_title: 43
 usc_section: "316j"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 316j"
-generated_at: "2026-12-13T22:44:50.931Z"
+generated_at: "2026-12-13T22:46:13.886Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3702 - Required cost or pricing data and certification"
 usc_title: 10
 usc_section: "3702"
 chapter: 271
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3702"
-generated_at: "2026-12-13T22:44:16.772Z"
+generated_at: "2026-12-13T22:45:39.143Z"
 status: "active"
 ---
 

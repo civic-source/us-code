@@ -3,9 +3,9 @@ title: "Section 8689 - Requirements for availability of funds relating to advanc
 usc_title: 10
 usc_section: "8689"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8689"
-generated_at: "2026-12-13T22:44:17.053Z"
+generated_at: "2026-12-13T22:45:39.423Z"
 status: "active"
 ---
 

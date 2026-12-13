@@ -3,9 +3,9 @@ title: "Section 7521 - Emission standards for new motor vehicles or new motor ve
 usc_title: 42
 usc_section: "7521"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7521"
-generated_at: "2026-12-13T22:44:59.679Z"
+generated_at: "2026-12-13T22:46:20.406Z"
 status: "active"
 ---
 

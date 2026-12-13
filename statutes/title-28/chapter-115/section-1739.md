@@ -3,9 +3,9 @@ title: "Section 1739 - State and Territorial nonjudicial records; full faith and
 usc_title: 28
 usc_section: "1739"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1739"
-generated_at: "2026-12-13T22:44:36.778Z"
+generated_at: "2026-12-13T22:46:00.219Z"
 status: "active"
 ---
 

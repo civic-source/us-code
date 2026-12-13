@@ -3,9 +3,9 @@ title: "Section 16986 - Transferred"
 usc_title: 42
 usc_section: "16986"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16986"
-generated_at: "2026-12-13T22:45:00.078Z"
+generated_at: "2026-12-13T22:46:20.796Z"
 status: "transferred"
 ---
 

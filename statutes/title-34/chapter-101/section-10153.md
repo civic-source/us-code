@@ -3,9 +3,9 @@ title: "Section 10153 - Applications"
 usc_title: 34
 usc_section: "10153"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10153"
-generated_at: "2026-12-13T22:44:44.003Z"
+generated_at: "2026-12-13T22:46:05.996Z"
 status: "active"
 ---
 

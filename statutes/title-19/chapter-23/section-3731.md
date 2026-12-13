@@ -3,9 +3,9 @@ title: "Section 3731 - Sense of the Congress regarding comprehensive debt relief
 usc_title: 19
 usc_section: "3731"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3731"
-generated_at: "2026-12-13T22:44:25.968Z"
+generated_at: "2026-12-13T22:45:47.370Z"
 status: "active"
 ---
 

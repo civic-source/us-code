@@ -3,9 +3,9 @@ title: "Section 1101 - Acquisition directorate"
 usc_title: 14
 usc_section: "1101"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1101"
-generated_at: "2026-12-13T22:44:18.975Z"
+generated_at: "2026-12-13T22:45:41.784Z"
 status: "active"
 ---
 

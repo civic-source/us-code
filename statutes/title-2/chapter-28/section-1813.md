@@ -3,9 +3,9 @@ title: "Section 1813 - Exterior of Capitol"
 usc_title: 2
 usc_section: "1813"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1813"
-generated_at: "2026-12-13T22:44:07.787Z"
+generated_at: "2026-12-13T22:45:32.272Z"
 status: "active"
 ---
 

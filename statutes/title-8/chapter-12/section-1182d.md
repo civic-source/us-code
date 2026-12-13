@@ -3,9 +3,9 @@ title: "Section 1182d - Denial of visas to confiscators of American property"
 usc_title: 8
 usc_section: "1182d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1182d"
-generated_at: "2026-12-13T22:44:11.390Z"
+generated_at: "2026-12-13T22:45:34.072Z"
 status: "active"
 ---
 

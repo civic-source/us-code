@@ -3,9 +3,9 @@ title: "Section 4018 - Operating costs and allowances; definitions"
 usc_title: 42
 usc_section: "4018"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4018"
-generated_at: "2026-12-13T22:44:59.357Z"
+generated_at: "2026-12-13T22:46:20.070Z"
 status: "active"
 ---
 

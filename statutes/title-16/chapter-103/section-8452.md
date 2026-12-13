@@ -3,9 +3,9 @@ title: "Section 8452 - Broadband internet connectivity at developed recreation s
 usc_title: 16
 usc_section: "8452"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8452"
-generated_at: "2026-12-13T22:44:29.432Z"
+generated_at: "2026-12-13T22:45:51.223Z"
 status: "active"
 ---
 

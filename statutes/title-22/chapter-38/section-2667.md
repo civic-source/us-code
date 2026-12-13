@@ -3,9 +3,9 @@ title: "Section 2667 - Repealed. Pub. L. 99–93, title I, § 125(c), Aug. 16, 1
 usc_title: 22
 usc_section: "2667"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2667"
-generated_at: "2026-12-13T22:44:34.453Z"
+generated_at: "2026-12-13T22:45:57.013Z"
 status: "repealed"
 ---
 

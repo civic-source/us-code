@@ -3,9 +3,9 @@ title: "Section 7484 - Quartermaster and ordnance property: sales"
 usc_title: 10
 usc_section: "7484"
 chapter: 757
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7484"
-generated_at: "2026-12-13T22:44:16.963Z"
+generated_at: "2026-12-13T22:45:39.332Z"
 status: "active"
 ---
 

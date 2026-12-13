@@ -3,9 +3,9 @@ title: "Section 943a - Data base"
 usc_title: 16
 usc_section: "943a"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 943a"
-generated_at: "2026-12-13T22:44:29.109Z"
+generated_at: "2026-12-13T22:45:50.906Z"
 status: "active"
 ---
 

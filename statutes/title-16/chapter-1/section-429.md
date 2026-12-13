@@ -3,9 +3,9 @@ title: "Section 429 - Brices Cross Roads and Tupelo battlefields in Mississippi;
 usc_title: 16
 usc_section: "429"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 429"
-generated_at: "2026-12-13T22:44:28.835Z"
+generated_at: "2026-12-13T22:45:50.625Z"
 status: "active"
 ---
 

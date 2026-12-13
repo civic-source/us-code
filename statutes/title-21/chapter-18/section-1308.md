@@ -3,9 +3,9 @@ title: "Section 1308 - Omitted"
 usc_title: 21
 usc_section: "1308"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1308"
-generated_at: "2026-12-13T22:44:32.857Z"
+generated_at: "2026-12-13T22:45:55.301Z"
 status: "omitted"
 ---
 

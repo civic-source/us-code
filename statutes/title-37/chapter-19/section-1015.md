@@ -3,9 +3,9 @@ title: "Section 1015 - Recordation of installment payment obligations for incent
 usc_title: 37
 usc_section: "1015"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 1015"
-generated_at: "2026-12-13T22:44:48.845Z"
+generated_at: "2026-12-13T22:46:11.224Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9774 - Repealed. Pub. L. 97–214, § 7(1), July 12, 1982, 96 St
 usc_title: 10
 usc_section: "9774"
 chapter: 979
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9774"
-generated_at: "2026-12-13T22:44:17.141Z"
+generated_at: "2026-12-13T22:45:39.504Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 72c - Repealed. Pub. L. 104–186, title II, § 204(13), Aug. 20
 usc_title: 2
 usc_section: "72c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 72c"
-generated_at: "2026-12-13T22:44:07.669Z"
+generated_at: "2026-12-13T22:45:32.172Z"
 status: "repealed"
 ---
 

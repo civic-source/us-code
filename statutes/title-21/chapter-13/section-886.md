@@ -3,9 +3,9 @@ title: "Section 886 - Payments and advances"
 usc_title: 21
 usc_section: "886"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 886"
-generated_at: "2026-12-13T22:44:32.845Z"
+generated_at: "2026-12-13T22:45:55.290Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9705 - Department of the Treasury Forfeiture Fund"
 usc_title: 31
 usc_section: "9705"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9705"
-generated_at: "2026-12-13T22:44:43.628Z"
+generated_at: "2026-12-13T22:46:06.727Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4024 - Technical assistance"
 usc_title: 25
 usc_section: "4024"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4024"
-generated_at: "2026-12-13T22:44:31.690Z"
+generated_at: "2026-12-13T22:45:54.567Z"
 status: "active"
 ---
 

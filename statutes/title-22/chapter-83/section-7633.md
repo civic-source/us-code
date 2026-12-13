@@ -3,9 +3,9 @@ title: "Section 7633 - Assistance to combat malaria"
 usc_title: 22
 usc_section: "7633"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7633"
-generated_at: "2026-12-13T22:44:34.693Z"
+generated_at: "2026-12-13T22:45:57.275Z"
 status: "active"
 ---
 

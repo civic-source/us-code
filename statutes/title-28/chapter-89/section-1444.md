@@ -3,9 +3,9 @@ title: "Section 1444 - Foreclosure action against United States"
 usc_title: 28
 usc_section: "1444"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1444"
-generated_at: "2026-12-13T22:44:36.762Z"
+generated_at: "2026-12-13T22:46:00.204Z"
 status: "active"
 ---
 

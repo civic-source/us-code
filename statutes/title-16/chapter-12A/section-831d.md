@@ -3,9 +3,9 @@ title: "Section 831d - Directors; maintenance and operation of plant for product
 usc_title: 16
 usc_section: "831d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 831d"
-generated_at: "2026-12-13T22:44:29.085Z"
+generated_at: "2026-12-13T22:45:50.882Z"
 status: "active"
 ---
 

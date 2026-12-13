@@ -3,9 +3,9 @@ title: "Section 1719 - Secondary market operations"
 usc_title: 12
 usc_section: "1719"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1719"
-generated_at: "2026-12-13T22:44:20.401Z"
+generated_at: "2026-12-13T22:45:42.946Z"
 status: "active"
 ---
 

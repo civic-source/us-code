@@ -3,9 +3,9 @@ title: "Section 9522 - Report on shelter and basic living needs of chronically m
 usc_title: 42
 usc_section: "9522"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9522"
-generated_at: "2026-12-13T22:44:59.775Z"
+generated_at: "2026-12-13T22:46:20.499Z"
 status: "active"
 ---
 

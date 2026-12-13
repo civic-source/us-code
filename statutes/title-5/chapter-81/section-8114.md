@@ -3,9 +3,9 @@ title: "Section 8114 - Computation of pay"
 usc_title: 5
 usc_section: "8114"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8114"
-generated_at: "2026-12-13T22:44:09.093Z"
+generated_at: "2026-12-13T22:45:31.528Z"
 status: "active"
 ---
 

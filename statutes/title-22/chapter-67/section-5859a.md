@@ -3,9 +3,9 @@ title: "Section 5859a - International nonproliferation initiative"
 usc_title: 22
 usc_section: "5859a"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5859a"
-generated_at: "2026-12-13T22:44:34.626Z"
+generated_at: "2026-12-13T22:45:57.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9634 - Corporate funds"
 usc_title: 22
 usc_section: "9634"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9634"
-generated_at: "2026-12-13T22:44:34.768Z"
+generated_at: "2026-12-13T22:45:57.346Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8287 - United States Marine Band; United States Marine Drum and 
 usc_title: 10
 usc_section: "8287"
 chapter: 835
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8287"
-generated_at: "2026-12-13T22:44:17.008Z"
+generated_at: "2026-12-13T22:45:39.379Z"
 status: "active"
 ---
 

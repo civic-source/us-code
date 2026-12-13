@@ -3,9 +3,9 @@ title: "Section 7688 - Armor-piercing ammunition and components: condition on di
 usc_title: 10
 usc_section: "7688"
 chapter: 773
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7688"
-generated_at: "2026-12-13T22:44:16.972Z"
+generated_at: "2026-12-13T22:45:39.344Z"
 status: "active"
 ---
 

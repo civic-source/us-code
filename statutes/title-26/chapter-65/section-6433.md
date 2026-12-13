@@ -3,9 +3,9 @@ title: "Section 6433 - Saver’s Match"
 usc_title: 26
 usc_section: "6433"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6433"
-generated_at: "2026-12-13T22:44:41.431Z"
+generated_at: "2026-12-13T22:46:03.822Z"
 status: "active"
 ---
 

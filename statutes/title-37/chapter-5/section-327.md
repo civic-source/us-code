@@ -3,9 +3,9 @@ title: "Section 327 - Incentive bonus: transfer between armed forces"
 usc_title: 37
 usc_section: "327"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 327"
-generated_at: "2026-12-13T22:44:48.795Z"
+generated_at: "2026-12-13T22:46:11.180Z"
 status: "active"
 ---
 

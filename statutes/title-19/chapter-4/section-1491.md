@@ -3,9 +3,9 @@ title: "Section 1491 - Unclaimed merchandise; disposition of forfeited distilled
 usc_title: 19
 usc_section: "1491"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1491"
-generated_at: "2026-12-13T22:44:25.776Z"
+generated_at: "2026-12-13T22:45:47.182Z"
 status: "active"
 ---
 

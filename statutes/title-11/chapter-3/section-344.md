@@ -3,9 +3,9 @@ title: "Section 344 - Self-incrimination; immunity"
 usc_title: 11
 usc_section: "344"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 344"
-generated_at: "2026-12-13T22:44:19.204Z"
+generated_at: "2026-12-13T22:45:41.354Z"
 status: "active"
 ---
 

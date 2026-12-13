@@ -3,9 +3,9 @@ title: "Section 5313 - Development of comprehensive plan for National Nutrition 
 usc_title: 7
 usc_section: "5313"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5313"
-generated_at: "2026-12-13T22:44:13.078Z"
+generated_at: "2026-12-13T22:45:35.852Z"
 status: "active"
 ---
 

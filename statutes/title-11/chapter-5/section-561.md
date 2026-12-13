@@ -3,9 +3,9 @@ title: "Section 561 - Contractual right to terminate, liquidate, accelerate, or 
 usc_title: 11
 usc_section: "561"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 561"
-generated_at: "2026-12-13T22:44:19.238Z"
+generated_at: "2026-12-13T22:45:41.386Z"
 status: "active"
 ---
 

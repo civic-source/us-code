@@ -3,9 +3,9 @@ title: "Section 391 - Tax on or with respect to generation or transmission of el
 usc_title: 15
 usc_section: "391"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 391"
-generated_at: "2026-12-13T22:44:22.098Z"
+generated_at: "2026-12-13T22:45:44.615Z"
 status: "active"
 ---
 

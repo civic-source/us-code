@@ -3,9 +3,9 @@ title: "Section 4201 - Statement of purpose"
 usc_title: 16
 usc_section: "4201"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4201"
-generated_at: "2026-12-13T22:44:29.361Z"
+generated_at: "2026-12-13T22:45:51.150Z"
 status: "active"
 ---
 

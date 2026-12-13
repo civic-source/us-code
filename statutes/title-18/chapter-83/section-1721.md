@@ -3,9 +3,9 @@ title: "Section 1721 - Sale or pledge of stamps"
 usc_title: 18
 usc_section: "1721"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1721"
-generated_at: "2026-12-13T22:44:25.026Z"
+generated_at: "2026-12-13T22:45:51.959Z"
 status: "active"
 ---
 

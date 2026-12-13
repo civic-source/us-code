@@ -3,9 +3,9 @@ title: "Section 9833 - Repealed. Pub. L. 87–480, § 1(4), June 8, 1962, 76 Sta
 usc_title: 10
 usc_section: "9833"
 chapter: 983
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9833"
-generated_at: "2026-12-13T22:44:17.144Z"
+generated_at: "2026-12-13T22:45:39.508Z"
 status: "repealed"
 ---
 

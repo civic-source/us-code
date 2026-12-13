@@ -3,9 +3,9 @@ title: "Section 8002 - Definitions"
 usc_title: 15
 usc_section: "8002"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8002"
-generated_at: "2026-12-13T22:44:22.518Z"
+generated_at: "2026-12-13T22:45:45.008Z"
 status: "active"
 ---
 

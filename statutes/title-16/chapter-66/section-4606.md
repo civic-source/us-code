@@ -3,9 +3,9 @@ title: "Section 4606 - Distribution of appropriate items"
 usc_title: 16
 usc_section: "4606"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4606"
-generated_at: "2026-12-13T22:44:29.368Z"
+generated_at: "2026-12-13T22:45:51.157Z"
 status: "active"
 ---
 

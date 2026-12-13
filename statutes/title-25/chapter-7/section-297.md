@@ -3,9 +3,9 @@ title: "Section 297 - Repealed. Pub. L. 99–228, § 3(3), Dec. 28, 1985, 99 Sta
 usc_title: 25
 usc_section: "297"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 297"
-generated_at: "2026-12-13T22:44:31.537Z"
+generated_at: "2026-12-13T22:45:54.417Z"
 status: "repealed"
 ---
 

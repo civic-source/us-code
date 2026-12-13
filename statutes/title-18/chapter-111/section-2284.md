@@ -3,9 +3,9 @@ title: "Section 2284 - Transportation of terrorists"
 usc_title: 18
 usc_section: "2284"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2284"
-generated_at: "2026-12-13T22:44:25.062Z"
+generated_at: "2026-12-13T22:45:51.995Z"
 status: "active"
 ---
 

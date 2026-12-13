@@ -3,9 +3,9 @@ title: "Section 184 - Limitations on leases held, owned or controlled by persons
 usc_title: 30
 usc_section: "184"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 184"
-generated_at: "2026-12-13T22:44:37.082Z"
+generated_at: "2026-12-13T22:45:58.955Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 416 - Appropriations for removal of sunken water craft"
 usc_title: 33
 usc_section: "416"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 416"
-generated_at: "2026-12-13T22:44:44.794Z"
+generated_at: "2026-12-13T22:46:07.244Z"
 status: "active"
 ---
 

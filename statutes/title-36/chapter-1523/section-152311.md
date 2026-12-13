@@ -3,9 +3,9 @@ title: "Section 152311 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "152311"
 chapter: 1523
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152311"
-generated_at: "2026-12-13T22:44:47.314Z"
+generated_at: "2026-12-13T22:46:09.334Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5664 - Repealed. Pub. L. 104–127, title II, § 248, Apr. 4, 19
 usc_title: 7
 usc_section: "5664"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5664"
-generated_at: "2026-12-13T22:44:13.084Z"
+generated_at: "2026-12-13T22:45:35.858Z"
 status: "repealed"
 ---
 

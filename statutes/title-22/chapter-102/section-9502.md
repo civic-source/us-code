@@ -3,9 +3,9 @@ title: "Section 9502 - Sense of Congress"
 usc_title: 22
 usc_section: "9502"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9502"
-generated_at: "2026-12-13T22:44:34.757Z"
+generated_at: "2026-12-13T22:45:57.335Z"
 status: "active"
 ---
 

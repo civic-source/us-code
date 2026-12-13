@@ -3,9 +3,9 @@ title: "Section 2702 - Voluntary disclosure of customer communications or record
 usc_title: 18
 usc_section: "2702"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2702"
-generated_at: "2026-12-13T22:44:25.084Z"
+generated_at: "2026-12-13T22:45:52.019Z"
 status: "active"
 ---
 

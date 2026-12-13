@@ -3,9 +3,9 @@ title: "Section 321 - Repealed. Pub. L. 99–661, div. A, title VI, § 604(f)(2)
 usc_title: 32
 usc_section: "321"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 321"
-generated_at: "2026-12-13T22:44:44.206Z"
+generated_at: "2026-12-13T22:46:05.601Z"
 status: "repealed"
 ---
 

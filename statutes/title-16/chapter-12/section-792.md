@@ -3,9 +3,9 @@ title: "Section 792 - Federal Power Commission; creation; number; appointment; t
 usc_title: 16
 usc_section: "792"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 792"
-generated_at: "2026-12-13T22:44:29.065Z"
+generated_at: "2026-12-13T22:45:50.862Z"
 status: "active"
 ---
 

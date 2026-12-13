@@ -3,9 +3,9 @@ title: "Section 532 - Roads and trails system; Congressional findings and declar
 usc_title: 16
 usc_section: "532"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 532"
-generated_at: "2026-12-13T22:44:28.957Z"
+generated_at: "2026-12-13T22:45:50.750Z"
 status: "active"
 ---
 

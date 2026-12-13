@@ -3,9 +3,9 @@ title: "Section 231v - Computation and certification of account benefit ratios"
 usc_title: 45
 usc_section: "231v"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231v"
-generated_at: "2026-12-13T22:44:51.418Z"
+generated_at: "2026-12-13T22:46:21.216Z"
 status: "active"
 ---
 

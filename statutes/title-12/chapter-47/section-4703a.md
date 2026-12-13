@@ -3,9 +3,9 @@ title: "Section 4703a - Capital investments for neighborhoods disproportionately
 usc_title: 12
 usc_section: "4703a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4703a"
-generated_at: "2026-12-13T22:44:20.640Z"
+generated_at: "2026-12-13T22:45:43.181Z"
 status: "active"
 ---
 

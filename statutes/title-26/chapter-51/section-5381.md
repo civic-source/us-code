@@ -3,9 +3,9 @@ title: "Section 5381 - Natural wine"
 usc_title: 26
 usc_section: "5381"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5381"
-generated_at: "2026-12-13T22:44:41.302Z"
+generated_at: "2026-12-13T22:46:03.686Z"
 status: "active"
 ---
 

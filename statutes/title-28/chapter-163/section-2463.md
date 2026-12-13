@@ -3,9 +3,9 @@ title: "Section 2463 - Property taken under revenue law not re­pleviable"
 usc_title: 28
 usc_section: "2463"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2463"
-generated_at: "2026-12-13T22:44:36.817Z"
+generated_at: "2026-12-13T22:46:00.256Z"
 status: "active"
 ---
 

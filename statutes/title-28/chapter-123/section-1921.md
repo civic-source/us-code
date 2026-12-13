@@ -3,9 +3,9 @@ title: "Section 1921 - United States marshal’s fees"
 usc_title: 28
 usc_section: "1921"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1921"
-generated_at: "2026-12-13T22:44:36.786Z"
+generated_at: "2026-12-13T22:46:00.227Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4 - Reporting requirements"
 usc_title: 21
 usc_section: "4"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 4"
-generated_at: "2026-12-13T22:44:32.755Z"
+generated_at: "2026-12-13T22:45:55.200Z"
 status: "active"
 ---
 

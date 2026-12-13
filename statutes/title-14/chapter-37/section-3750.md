@@ -3,9 +3,9 @@ title: "Section 3750 - Failure of selection for promotion"
 usc_title: 14
 usc_section: "3750"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3750"
-generated_at: "2026-12-13T22:44:19.021Z"
+generated_at: "2026-12-13T22:45:41.826Z"
 status: "active"
 ---
 

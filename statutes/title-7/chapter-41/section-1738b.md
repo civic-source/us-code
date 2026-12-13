@@ -3,9 +3,9 @@ title: "Section 1738b - Eligibility for benefits under Facility"
 usc_title: 7
 usc_section: "1738b"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1738b"
-generated_at: "2026-12-13T22:44:12.881Z"
+generated_at: "2026-12-13T22:45:35.655Z"
 status: "active"
 ---
 

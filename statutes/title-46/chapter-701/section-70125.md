@@ -3,9 +3,9 @@ title: "Section 70125 - Port security training for facility security officers"
 usc_title: 46
 usc_section: "70125"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70125"
-generated_at: "2026-12-13T22:45:03.018Z"
+generated_at: "2026-12-13T22:46:23.885Z"
 status: "active"
 ---
 

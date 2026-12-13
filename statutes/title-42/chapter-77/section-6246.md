@@ -3,9 +3,9 @@ title: "Section 6246 - Authorization of appropriations"
 usc_title: 42
 usc_section: "6246"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6246"
-generated_at: "2026-12-13T22:44:59.529Z"
+generated_at: "2026-12-13T22:46:20.240Z"
 status: "active"
 ---
 

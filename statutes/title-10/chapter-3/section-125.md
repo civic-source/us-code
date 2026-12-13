@@ -3,9 +3,9 @@ title: "Section 125 - Functions, powers, and duties: transfer, reassignment, con
 usc_title: 10
 usc_section: "125"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 125"
-generated_at: "2026-12-13T22:44:16.031Z"
+generated_at: "2026-12-13T22:45:38.406Z"
 status: "active"
 ---
 

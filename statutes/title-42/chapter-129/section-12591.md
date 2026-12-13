@@ -3,9 +3,9 @@ title: "Section 12591 - Description of participants"
 usc_title: 42
 usc_section: "12591"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12591"
-generated_at: "2026-12-13T22:44:59.927Z"
+generated_at: "2026-12-13T22:46:20.647Z"
 status: "active"
 ---
 

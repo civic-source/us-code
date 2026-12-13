@@ -3,9 +3,9 @@ title: "Section 1383d - Outreach program for children"
 usc_title: 42
 usc_section: "1383d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1383d"
-generated_at: "2026-12-13T22:44:58.498Z"
+generated_at: "2026-12-13T22:46:19.193Z"
 status: "active"
 ---
 

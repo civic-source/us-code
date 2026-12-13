@@ -3,9 +3,9 @@ title: "Section 283b - Repealed. Pub. L. 106–525, title I, § 101(b)(2), Nov. 
 usc_title: 42
 usc_section: "283b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 283b"
-generated_at: "2026-12-13T22:44:57.882Z"
+generated_at: "2026-12-13T22:46:18.602Z"
 status: "repealed"
 ---
 

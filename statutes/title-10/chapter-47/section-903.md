@@ -3,9 +3,9 @@ title: "Section 903 - Art. 103. Spies"
 usc_title: 10
 usc_section: "903"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 903"
-generated_at: "2026-12-13T22:44:16.244Z"
+generated_at: "2026-12-13T22:45:38.619Z"
 status: "active"
 ---
 

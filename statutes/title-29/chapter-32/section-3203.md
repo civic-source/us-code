@@ -3,9 +3,9 @@ title: "Section 3203 - Community participation"
 usc_title: 29
 usc_section: "3203"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3203"
-generated_at: "2026-12-13T22:44:37.944Z"
+generated_at: "2026-12-13T22:45:59.711Z"
 status: "active"
 ---
 

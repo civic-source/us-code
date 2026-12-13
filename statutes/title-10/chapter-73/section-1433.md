@@ -3,9 +3,9 @@ title: "Section 1433 - Mental incompetency of member"
 usc_title: 10
 usc_section: "1433"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1433"
-generated_at: "2026-12-13T22:44:16.412Z"
+generated_at: "2026-12-13T22:45:38.788Z"
 status: "active"
 ---
 

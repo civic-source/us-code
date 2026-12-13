@@ -3,9 +3,9 @@ title: "Section 3105 - Electronic charts"
 usc_title: 46
 usc_section: "3105"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3105"
-generated_at: "2026-12-13T22:45:02.815Z"
+generated_at: "2026-12-13T22:46:23.679Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1906 - List of laws inapplicable to procurements of commercial p
 usc_title: 41
 usc_section: "1906"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1906"
-generated_at: "2026-12-13T22:44:50.324Z"
+generated_at: "2026-12-13T22:46:12.634Z"
 status: "active"
 ---
 

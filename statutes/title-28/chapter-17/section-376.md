@@ -3,9 +3,9 @@ title: "Section 376 - Annuities for survivors of certain judicial officials of t
 usc_title: 28
 usc_section: "376"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 376"
-generated_at: "2026-12-13T22:44:36.675Z"
+generated_at: "2026-12-13T22:46:00.122Z"
 status: "active"
 ---
 

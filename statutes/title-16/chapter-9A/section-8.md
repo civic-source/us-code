@@ -3,9 +3,9 @@ title: "Section 8 - West Virginia fish hatchery; authorization of appropriations
 usc_title: 16
 usc_section: "8"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8"
-generated_at: "2026-12-13T22:44:29.054Z"
+generated_at: "2026-12-13T22:45:50.850Z"
 status: "active"
 ---
 

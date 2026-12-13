@@ -3,9 +3,9 @@ title: "Section 7279 - Identification in budget materials of amounts for certain
 usc_title: 42
 usc_section: "7279"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7279"
-generated_at: "2026-12-13T22:44:59.636Z"
+generated_at: "2026-12-13T22:46:20.360Z"
 status: "active"
 ---
 

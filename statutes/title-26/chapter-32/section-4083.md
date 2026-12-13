@@ -3,9 +3,9 @@ title: "Section 4083 - Definitions; special rule; administrative authority"
 usc_title: 26
 usc_section: "4083"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4083"
-generated_at: "2026-12-13T22:44:41.214Z"
+generated_at: "2026-12-13T22:46:03.594Z"
 status: "active"
 ---
 

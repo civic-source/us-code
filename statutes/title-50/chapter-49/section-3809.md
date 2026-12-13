@@ -3,9 +3,9 @@ title: "Section 3809 - Selective Service System"
 usc_title: 50
 usc_section: "3809"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3809"
-generated_at: "2026-12-13T22:45:03.882Z"
+generated_at: "2026-12-13T22:46:26.601Z"
 status: "active"
 ---
 

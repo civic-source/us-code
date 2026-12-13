@@ -3,9 +3,9 @@ title: "Section 7690 - Recyclable munitions materials: sale; use of proceeds"
 usc_title: 10
 usc_section: "7690"
 chapter: 773
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7690"
-generated_at: "2026-12-13T22:44:16.973Z"
+generated_at: "2026-12-13T22:45:39.344Z"
 status: "active"
 ---
 

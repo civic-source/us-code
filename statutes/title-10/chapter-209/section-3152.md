@@ -3,9 +3,9 @@ title: "Section 3152 - Requirements definition matters covered"
 usc_title: 10
 usc_section: "3152"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3152"
-generated_at: "2026-12-13T22:44:16.744Z"
+generated_at: "2026-12-13T22:45:39.115Z"
 status: "active"
 ---
 

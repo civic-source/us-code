@@ -3,9 +3,9 @@ title: "Section 11701 - Identification of excess and surplus computer equipment"
 usc_title: 40
 usc_section: "11701"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11701"
-generated_at: "2026-12-13T22:44:46.883Z"
+generated_at: "2026-12-13T22:46:10.921Z"
 status: "active"
 ---
 

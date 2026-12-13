@@ -3,9 +3,9 @@ title: "Section 11 - Arbitral awards; enforcement; full faith and credit; Federa
 usc_title: 22
 usc_section: "11"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 11"
-generated_at: "2026-12-13T22:44:34.197Z"
+generated_at: "2026-12-13T22:45:56.762Z"
 status: "active"
 ---
 

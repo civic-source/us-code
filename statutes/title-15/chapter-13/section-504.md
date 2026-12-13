@@ -3,9 +3,9 @@ title: "Section 504 - Powers of Foundation"
 usc_title: 15
 usc_section: "504"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 504"
-generated_at: "2026-12-13T22:44:22.099Z"
+generated_at: "2026-12-13T22:45:44.616Z"
 status: "active"
 ---
 

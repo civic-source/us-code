@@ -3,9 +3,9 @@ title: "Section 765 - Disability, Independent Living, and Rehabilitation Researc
 usc_title: 29
 usc_section: "765"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 765"
-generated_at: "2026-12-13T22:44:37.784Z"
+generated_at: "2026-12-13T22:45:59.559Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 529A - Qualified ABLE programs"
 usc_title: 26
 usc_section: "529A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 529A"
-generated_at: "2026-12-13T22:44:40.885Z"
+generated_at: "2026-12-13T22:46:03.257Z"
 status: "active"
 ---
 

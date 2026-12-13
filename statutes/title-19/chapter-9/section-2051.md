@@ -3,9 +3,9 @@ title: "Section 2051 - Implementation of the Agreement; executive designation an
 usc_title: 19
 usc_section: "2051"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2051"
-generated_at: "2026-12-13T22:44:25.843Z"
+generated_at: "2026-12-13T22:45:47.248Z"
 status: "active"
 ---
 

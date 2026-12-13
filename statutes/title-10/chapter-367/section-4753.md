@@ -3,9 +3,9 @@ title: "Section 4753 - Supplies: identification of supplier and sources"
 usc_title: 10
 usc_section: "4753"
 chapter: 367
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4753"
-generated_at: "2026-12-13T22:44:16.853Z"
+generated_at: "2026-12-13T22:45:39.220Z"
 status: "active"
 ---
 

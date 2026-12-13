@@ -3,9 +3,9 @@ title: "Section 788 - Use of commercial standards"
 usc_title: 15
 usc_section: "788"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 788"
-generated_at: "2026-12-13T22:44:22.240Z"
+generated_at: "2026-12-13T22:45:44.741Z"
 status: "active"
 ---
 

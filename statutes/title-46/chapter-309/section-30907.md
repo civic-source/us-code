@@ -3,9 +3,9 @@ title: "Section 30907 - Procedure for hearing and determination"
 usc_title: 46
 usc_section: "30907"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30907"
-generated_at: "2026-12-13T22:45:02.899Z"
+generated_at: "2026-12-13T22:46:23.764Z"
 status: "active"
 ---
 

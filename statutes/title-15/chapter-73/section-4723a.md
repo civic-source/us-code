@@ -3,9 +3,9 @@ title: "Section 4723a - United States Commercial Centers"
 usc_title: 15
 usc_section: "4723a"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4723a"
-generated_at: "2026-12-13T22:44:22.460Z"
+generated_at: "2026-12-13T22:45:44.953Z"
 status: "active"
 ---
 

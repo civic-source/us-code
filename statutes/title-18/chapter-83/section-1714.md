@@ -3,9 +3,9 @@ title: "Section 1714 - Repealed. Pub. L. 101–647, title XII, § 1210(b), Nov. 
 usc_title: 18
 usc_section: "1714"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1714"
-generated_at: "2026-12-13T22:44:25.024Z"
+generated_at: "2026-12-13T22:45:51.957Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 292 - Positions affected"
 usc_title: 2
 usc_section: "292"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 292"
-generated_at: "2026-12-13T22:44:07.705Z"
+generated_at: "2026-12-13T22:45:32.199Z"
 status: "active"
 ---
 

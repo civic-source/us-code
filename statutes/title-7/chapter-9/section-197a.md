@@ -3,9 +3,9 @@ title: "Section 197a - Production contracts"
 usc_title: 7
 usc_section: "197a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 197a"
-generated_at: "2026-12-13T22:44:12.694Z"
+generated_at: "2026-12-13T22:45:35.463Z"
 status: "active"
 ---
 

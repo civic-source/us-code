@@ -3,9 +3,9 @@ title: "Section 120 - Federal share payable"
 usc_title: 23
 usc_section: "120"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 120"
-generated_at: "2026-12-13T22:44:32.024Z"
+generated_at: "2026-12-13T22:45:53.892Z"
 status: "active"
 ---
 

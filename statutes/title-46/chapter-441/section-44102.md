@@ -3,9 +3,9 @@ title: "Section 44102 - Financial responsibility to indemnify passengers for non
 usc_title: 46
 usc_section: "44102"
 chapter: 441
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 44102"
-generated_at: "2026-12-13T22:45:02.922Z"
+generated_at: "2026-12-13T22:46:23.786Z"
 status: "active"
 ---
 

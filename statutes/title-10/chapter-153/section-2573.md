@@ -3,9 +3,9 @@ title: "Section 2573 - Repealed. Pub. L. 96–513, title V, § 511(83)(A), Dec. 
 usc_title: 10
 usc_section: "2573"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2573"
-generated_at: "2026-12-13T22:44:16.614Z"
+generated_at: "2026-12-13T22:45:38.992Z"
 status: "repealed"
 ---
 

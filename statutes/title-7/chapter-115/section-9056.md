@@ -3,9 +3,9 @@ title: "Section 9056 - Dairy margin coverage payments"
 usc_title: 7
 usc_section: "9056"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9056"
-generated_at: "2026-12-13T22:44:13.209Z"
+generated_at: "2026-12-13T22:45:35.984Z"
 status: "active"
 ---
 

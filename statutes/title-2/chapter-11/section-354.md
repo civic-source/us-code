@@ -3,9 +3,9 @@ title: "Section 354 - Use of United States mails"
 usc_title: 2
 usc_section: "354"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 354"
-generated_at: "2026-12-13T22:44:07.707Z"
+generated_at: "2026-12-13T22:45:32.201Z"
 status: "active"
 ---
 

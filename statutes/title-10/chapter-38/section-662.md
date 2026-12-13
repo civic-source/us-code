@@ -3,9 +3,9 @@ title: "Section 662 - Promotion policy objectives for joint officers"
 usc_title: 10
 usc_section: "662"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 662"
-generated_at: "2026-12-13T22:44:16.188Z"
+generated_at: "2026-12-13T22:45:38.564Z"
 status: "active"
 ---
 

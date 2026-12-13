@@ -3,9 +3,9 @@ title: "Section 459b - Cape Cod National Seashore; description of area"
 usc_title: 16
 usc_section: "459b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 459b"
-generated_at: "2026-12-13T22:44:28.861Z"
+generated_at: "2026-12-13T22:45:50.651Z"
 status: "active"
 ---
 

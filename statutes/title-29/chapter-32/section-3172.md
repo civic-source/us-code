@@ -3,9 +3,9 @@ title: "Section 3172 - State allotments"
 usc_title: 29
 usc_section: "3172"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3172"
-generated_at: "2026-12-13T22:44:37.939Z"
+generated_at: "2026-12-13T22:45:59.707Z"
 status: "active"
 ---
 

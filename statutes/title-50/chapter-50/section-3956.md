@@ -3,9 +3,9 @@ title: "Section 3956 - Termination of certain consumer contracts"
 usc_title: 50
 usc_section: "3956"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3956"
-generated_at: "2026-12-13T22:45:03.894Z"
+generated_at: "2026-12-13T22:46:26.610Z"
 status: "active"
 ---
 

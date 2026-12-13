@@ -3,9 +3,9 @@ title: "Section 861a - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 33
 usc_section: "861a"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 861a"
-generated_at: "2026-12-13T22:44:44.852Z"
+generated_at: "2026-12-13T22:46:07.305Z"
 status: "repealed"
 ---
 

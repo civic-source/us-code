@@ -3,9 +3,9 @@ title: "Section 138 - Preservation of parklands"
 usc_title: 23
 usc_section: "138"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 138"
-generated_at: "2026-12-13T22:44:32.050Z"
+generated_at: "2026-12-13T22:45:53.918Z"
 status: "active"
 ---
 

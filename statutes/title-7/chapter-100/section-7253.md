@@ -3,9 +3,9 @@ title: "Section 7253 - Consolidation and reform of Federal milk marketing orders
 usc_title: 7
 usc_section: "7253"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7253"
-generated_at: "2026-12-13T22:44:13.134Z"
+generated_at: "2026-12-13T22:45:35.909Z"
 status: "active"
 ---
 

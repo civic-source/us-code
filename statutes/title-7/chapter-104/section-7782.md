@@ -3,9 +3,9 @@ title: "Section 7782 - Establishment of program"
 usc_title: 7
 usc_section: "7782"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7782"
-generated_at: "2026-12-13T22:44:13.165Z"
+generated_at: "2026-12-13T22:45:35.938Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6126 - Advice to President and Congress regarding safety, securi
 usc_title: 10
 usc_section: "6126"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6126"
-generated_at: "2026-12-13T22:44:16.900Z"
+generated_at: "2026-12-13T22:45:39.272Z"
 status: "active"
 ---
 

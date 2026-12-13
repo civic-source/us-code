@@ -3,9 +3,9 @@ title: "Section 1075 - Limitations on individual federally insured loans and on 
 usc_title: 20
 usc_section: "1075"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1075"
-generated_at: "2026-12-13T22:44:27.082Z"
+generated_at: "2026-12-13T22:45:48.760Z"
 status: "active"
 ---
 

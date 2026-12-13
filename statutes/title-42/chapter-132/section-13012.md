@@ -3,9 +3,9 @@ title: "Section 13012 - Transferred"
 usc_title: 42
 usc_section: "13012"
 chapter: 132
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13012"
-generated_at: "2026-12-13T22:44:59.973Z"
+generated_at: "2026-12-13T22:46:20.692Z"
 status: "transferred"
 ---
 

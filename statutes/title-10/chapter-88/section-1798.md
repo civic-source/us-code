@@ -3,9 +3,9 @@ title: "Section 1798 - Child care services and youth program services for depend
 usc_title: 10
 usc_section: "1798"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1798"
-generated_at: "2026-12-13T22:44:16.497Z"
+generated_at: "2026-12-13T22:45:38.874Z"
 status: "active"
 ---
 

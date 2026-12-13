@@ -3,9 +3,9 @@ title: "Section 289f - Gifts and donations; memorials"
 usc_title: 42
 usc_section: "289f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 289f"
-generated_at: "2026-12-13T22:44:57.922Z"
+generated_at: "2026-12-13T22:46:18.642Z"
 status: "active"
 ---
 

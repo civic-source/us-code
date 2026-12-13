@@ -3,9 +3,9 @@ title: "Section 7110 - Authorizations of appropriations"
 usc_title: 22
 usc_section: "7110"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7110"
-generated_at: "2026-12-13T22:44:34.680Z"
+generated_at: "2026-12-13T22:45:57.260Z"
 status: "active"
 ---
 

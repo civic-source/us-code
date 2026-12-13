@@ -3,9 +3,9 @@ title: "Section 37 - Use of funds; maintenance of financial records; audits"
 usc_title: 16
 usc_section: "37"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 37"
-generated_at: "2026-12-13T22:44:28.780Z"
+generated_at: "2026-12-13T22:45:50.567Z"
 status: "active"
 ---
 

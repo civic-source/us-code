@@ -3,9 +3,9 @@ title: "Section 7341 - Penalty for sales to evade tax"
 usc_title: 26
 usc_section: "7341"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7341"
-generated_at: "2026-12-13T22:44:41.485Z"
+generated_at: "2026-12-13T22:46:03.903Z"
 status: "active"
 ---
 

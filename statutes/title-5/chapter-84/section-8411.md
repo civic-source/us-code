@@ -3,9 +3,9 @@ title: "Section 8411 - Creditable service"
 usc_title: 5
 usc_section: "8411"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8411"
-generated_at: "2026-12-13T22:44:09.158Z"
+generated_at: "2026-12-13T22:45:31.593Z"
 status: "active"
 ---
 

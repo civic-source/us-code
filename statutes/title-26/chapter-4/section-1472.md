@@ -3,9 +3,9 @@ title: "Section 1472 - Withholdable payments to other foreign entities"
 usc_title: 26
 usc_section: "1472"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1472"
-generated_at: "2026-12-13T22:44:41.108Z"
+generated_at: "2026-12-13T22:46:03.484Z"
 status: "active"
 ---
 

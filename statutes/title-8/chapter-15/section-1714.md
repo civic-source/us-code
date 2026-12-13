@@ -3,9 +3,9 @@ title: "Section 1714 - Surcharges related to consular services"
 usc_title: 8
 usc_section: "1714"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1714"
-generated_at: "2026-12-13T22:44:11.487Z"
+generated_at: "2026-12-13T22:45:34.185Z"
 status: "active"
 ---
 

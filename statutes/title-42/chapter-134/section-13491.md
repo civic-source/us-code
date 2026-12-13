@@ -3,9 +3,9 @@ title: "Section 13491 - Purposes and definitions"
 usc_title: 42
 usc_section: "13491"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13491"
-generated_at: "2026-12-13T22:44:59.989Z"
+generated_at: "2026-12-13T22:46:20.710Z"
 status: "active"
 ---
 

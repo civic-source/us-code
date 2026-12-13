@@ -3,9 +3,9 @@ title: "Section 8299 - Repealed. Pub. L. 116–92, div. A, title V, § 582(b)(2)
 usc_title: 10
 usc_section: "8299"
 chapter: 837
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8299"
-generated_at: "2026-12-13T22:44:17.010Z"
+generated_at: "2026-12-13T22:45:39.382Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7516 - Supplying training and training aids on request"
 usc_title: 26
 usc_section: "7516"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7516"
-generated_at: "2026-12-13T22:44:41.507Z"
+generated_at: "2026-12-13T22:46:03.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 939 - Administration by Secretary"
 usc_title: 33
 usc_section: "939"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 939"
-generated_at: "2026-12-13T22:44:44.866Z"
+generated_at: "2026-12-13T22:46:07.323Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 352 - Exemptions"
 usc_title: 47
 usc_section: "352"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 352"
-generated_at: "2026-12-13T22:45:02.274Z"
+generated_at: "2026-12-13T22:46:27.007Z"
 status: "active"
 ---
 

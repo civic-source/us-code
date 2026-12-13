@@ -3,9 +3,9 @@ title: "Section 3100 - Purposes"
 usc_title: 38
 usc_section: "3100"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3100"
-generated_at: "2026-12-13T22:44:48.340Z"
+generated_at: "2026-12-13T22:46:10.341Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2471 - Definitions"
 usc_title: 50
 usc_section: "2471"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2471"
-generated_at: "2026-12-13T22:45:03.755Z"
+generated_at: "2026-12-13T22:46:26.467Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 294b - Continuing educational support for health professionals s
 usc_title: 42
 usc_section: "294b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294b"
-generated_at: "2026-12-13T22:44:57.982Z"
+generated_at: "2026-12-13T22:46:18.703Z"
 status: "active"
 ---
 

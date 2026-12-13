@@ -3,9 +3,9 @@ title: "Section 802 - Coronavirus State fiscal recovery fund"
 usc_title: 42
 usc_section: "802"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 802"
-generated_at: "2026-12-13T22:44:58.387Z"
+generated_at: "2026-12-13T22:46:19.081Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9527 - Sanctions with respect to investment in or facilitation o
 usc_title: 22
 usc_section: "9527"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9527"
-generated_at: "2026-12-13T22:44:34.762Z"
+generated_at: "2026-12-13T22:45:57.340Z"
 status: "active"
 ---
 

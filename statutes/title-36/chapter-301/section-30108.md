@@ -3,9 +3,9 @@ title: "Section 30108 - Principal office"
 usc_title: 36
 usc_section: "30108"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30108"
-generated_at: "2026-12-13T22:44:47.249Z"
+generated_at: "2026-12-13T22:46:09.271Z"
 status: "active"
 ---
 

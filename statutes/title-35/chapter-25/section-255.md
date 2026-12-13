@@ -3,9 +3,9 @@ title: "Section 255 - Certificate of correction of applicant’s mistake"
 usc_title: 35
 usc_section: "255"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 255"
-generated_at: "2026-12-13T22:44:43.076Z"
+generated_at: "2026-12-13T22:46:05.407Z"
 status: "active"
 ---
 

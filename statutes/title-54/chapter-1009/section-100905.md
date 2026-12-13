@@ -3,9 +3,9 @@ title: "Section 100905 - Filming and still photography in System units"
 usc_title: 54
 usc_section: "100905"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100905"
-generated_at: "2026-12-13T22:45:07.624Z"
+generated_at: "2026-12-13T22:46:28.675Z"
 status: "active"
 ---
 

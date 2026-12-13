@@ -3,9 +3,9 @@ title: "Section 8879 - Powers of district court over prize property notwithstand
 usc_title: 10
 usc_section: "8879"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8879"
-generated_at: "2026-12-13T22:44:17.078Z"
+generated_at: "2026-12-13T22:45:39.448Z"
 status: "active"
 ---
 

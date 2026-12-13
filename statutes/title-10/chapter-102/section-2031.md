@@ -3,9 +3,9 @@ title: "Section 2031 - Junior Reserve Officers’ Training Corps"
 usc_title: 10
 usc_section: "2031"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2031"
-generated_at: "2026-12-13T22:44:16.503Z"
+generated_at: "2026-12-13T22:45:38.880Z"
 status: "active"
 ---
 

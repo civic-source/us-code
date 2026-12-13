@@ -3,9 +3,9 @@ title: "Section 2201b - Commission workforce"
 usc_title: 42
 usc_section: "2201b"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2201b"
-generated_at: "2026-12-13T22:44:59.201Z"
+generated_at: "2026-12-13T22:46:19.914Z"
 status: "active"
 ---
 

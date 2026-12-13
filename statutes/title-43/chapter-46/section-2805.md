@@ -3,9 +3,9 @@ title: "Section 2805 - National Geospatial Data Asset data themes"
 usc_title: 43
 usc_section: "2805"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2805"
-generated_at: "2026-12-13T22:44:51.089Z"
+generated_at: "2026-12-13T22:46:14.051Z"
 status: "active"
 ---
 

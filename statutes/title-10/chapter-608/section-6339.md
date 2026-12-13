@@ -3,9 +3,9 @@ title: "Section 6339 - Limitation on establishing an enduring bioassurance progr
 usc_title: 10
 usc_section: "6339"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6339"
-generated_at: "2026-12-13T22:44:16.914Z"
+generated_at: "2026-12-13T22:45:39.286Z"
 status: "active"
 ---
 

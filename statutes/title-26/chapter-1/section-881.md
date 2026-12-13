@@ -3,9 +3,9 @@ title: "Section 881 - Tax on income of foreign corporations not connected with U
 usc_title: 26
 usc_section: "881"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 881"
-generated_at: "2026-12-13T22:44:40.976Z"
+generated_at: "2026-12-13T22:46:03.352Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4511 - Establishment of the Federal Housing Finance Agency"
 usc_title: 12
 usc_section: "4511"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4511"
-generated_at: "2026-12-13T22:44:20.622Z"
+generated_at: "2026-12-13T22:45:43.164Z"
 status: "active"
 ---
 

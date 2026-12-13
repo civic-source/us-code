@@ -3,9 +3,9 @@ title: "Section 1457c - Power of Secretary or designated officer"
 usc_title: 43
 usc_section: "1457c"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1457c"
-generated_at: "2026-12-13T22:44:51.020Z"
+generated_at: "2026-12-13T22:46:13.982Z"
 status: "active"
 ---
 

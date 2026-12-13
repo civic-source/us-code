@@ -3,9 +3,9 @@ title: "Section 2021 - General authority"
 usc_title: 19
 usc_section: "2021"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2021"
-generated_at: "2026-12-13T22:44:25.843Z"
+generated_at: "2026-12-13T22:45:47.247Z"
 status: "active"
 ---
 

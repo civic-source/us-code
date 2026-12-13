@@ -3,9 +3,9 @@ title: "Section 112 - Department of Defense: seal"
 usc_title: 10
 usc_section: "112"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 112"
-generated_at: "2026-12-13T22:44:15.994Z"
+generated_at: "2026-12-13T22:45:38.368Z"
 status: "active"
 ---
 

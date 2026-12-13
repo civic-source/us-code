@@ -3,9 +3,9 @@ title: "Section 7304 - Citizenship or noncitizen nationality notation on merchan
 usc_title: 46
 usc_section: "7304"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 7304"
-generated_at: "2026-12-13T22:45:02.850Z"
+generated_at: "2026-12-13T22:46:23.714Z"
 status: "active"
 ---
 

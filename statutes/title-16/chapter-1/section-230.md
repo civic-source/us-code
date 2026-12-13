@@ -3,9 +3,9 @@ title: "Section 230 - Establishment; description of area"
 usc_title: 16
 usc_section: "230"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 230"
-generated_at: "2026-12-13T22:44:28.739Z"
+generated_at: "2026-12-13T22:45:50.523Z"
 status: "active"
 ---
 

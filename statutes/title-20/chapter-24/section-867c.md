@@ -3,9 +3,9 @@ title: "Section 867c - Omitted"
 usc_title: 20
 usc_section: "867c"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 867c"
-generated_at: "2026-12-13T22:44:27.010Z"
+generated_at: "2026-12-13T22:45:48.685Z"
 status: "omitted"
 ---
 

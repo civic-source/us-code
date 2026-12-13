@@ -3,9 +3,9 @@ title: "Section 1968 - Repealed. Pub. L. 104–127, title VI, § 626, Apr. 4, 19
 usc_title: 7
 usc_section: "1968"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1968"
-generated_at: "2026-12-13T22:44:12.907Z"
+generated_at: "2026-12-13T22:45:35.681Z"
 status: "repealed"
 ---
 

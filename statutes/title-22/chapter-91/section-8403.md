@@ -3,9 +3,9 @@ title: "Section 8403 - Statement of principles"
 usc_title: 22
 usc_section: "8403"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8403"
-generated_at: "2026-12-13T22:44:34.709Z"
+generated_at: "2026-12-13T22:45:57.290Z"
 status: "active"
 ---
 

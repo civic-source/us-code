@@ -3,9 +3,9 @@ title: "Section 568e - Repealed. Pub. L. 95–313, § 16(a)(4), (5), formerly §
 usc_title: 16
 usc_section: "568e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 568e"
-generated_at: "2026-12-13T22:44:28.981Z"
+generated_at: "2026-12-13T22:45:50.775Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1087tt - Discretion of student financial aid administrators"
 usc_title: 20
 usc_section: "1087tt"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087tt"
-generated_at: "2026-12-13T22:44:27.140Z"
+generated_at: "2026-12-13T22:45:48.819Z"
 status: "active"
 ---
 

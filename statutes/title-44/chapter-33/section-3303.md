@@ -3,9 +3,9 @@ title: "Section 3303 - Lists and schedules of records to be submitted to the Arc
 usc_title: 44
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3303"
-generated_at: "2026-12-13T22:44:50.571Z"
+generated_at: "2026-12-13T22:46:21.505Z"
 status: "active"
 ---
 

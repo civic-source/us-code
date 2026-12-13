@@ -3,9 +3,9 @@ title: "Section 111 - Recovery of tax benefit items"
 usc_title: 26
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 111"
-generated_at: "2026-12-13T22:44:40.531Z"
+generated_at: "2026-12-13T22:46:02.914Z"
 status: "active"
 ---
 

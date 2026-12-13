@@ -3,9 +3,9 @@ title: "Section 1178 - System and procedures for tracking separations resulting 
 usc_title: 10
 usc_section: "1178"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1178"
-generated_at: "2026-12-13T22:44:16.383Z"
+generated_at: "2026-12-13T22:45:38.758Z"
 status: "active"
 ---
 

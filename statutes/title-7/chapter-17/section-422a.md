@@ -3,9 +3,9 @@ title: "Section 422a - Omitted"
 usc_title: 7
 usc_section: "422a"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 422a"
-generated_at: "2026-12-13T22:44:12.713Z"
+generated_at: "2026-12-13T22:45:35.482Z"
 status: "omitted"
 ---
 

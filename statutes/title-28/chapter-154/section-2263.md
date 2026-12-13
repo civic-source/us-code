@@ -3,9 +3,9 @@ title: "Section 2263 - Filing of habeas corpus application; time requirements; t
 usc_title: 28
 usc_section: "2263"
 chapter: 154
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2263"
-generated_at: "2026-12-13T22:44:36.808Z"
+generated_at: "2026-12-13T22:46:00.248Z"
 status: "active"
 ---
 

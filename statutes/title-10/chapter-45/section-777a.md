@@ -3,9 +3,9 @@ title: "Section 777a - Wearing of insignia of higher grade before appointment to
 usc_title: 10
 usc_section: "777a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 777a"
-generated_at: "2026-12-13T22:44:16.202Z"
+generated_at: "2026-12-13T22:45:38.579Z"
 status: "active"
 ---
 

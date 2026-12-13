@@ -3,9 +3,9 @@ title: "Section 127 - Transfer of facilities by University or cessation of opera
 usc_title: 20
 usc_section: "127"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 127"
-generated_at: "2026-12-13T22:44:26.998Z"
+generated_at: "2026-12-13T22:45:48.669Z"
 status: "active"
 ---
 

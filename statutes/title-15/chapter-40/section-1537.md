@@ -3,9 +3,9 @@ title: "Section 1537 - Needs assessment for data management, archival, and distr
 usc_title: 15
 usc_section: "1537"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1537"
-generated_at: "2026-12-13T22:44:22.292Z"
+generated_at: "2026-12-13T22:45:44.792Z"
 status: "active"
 ---
 

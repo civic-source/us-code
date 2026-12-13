@@ -3,9 +3,9 @@ title: "Section 862 - Omitted"
 usc_title: 48
 usc_section: "862"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 862"
-generated_at: "2026-12-13T22:45:05.988Z"
+generated_at: "2026-12-13T22:46:23.099Z"
 status: "omitted"
 ---
 

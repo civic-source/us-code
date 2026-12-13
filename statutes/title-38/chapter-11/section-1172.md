@@ -3,9 +3,9 @@ title: "Section 1172 - Annual notice and opportunity for public comment"
 usc_title: 38
 usc_section: "1172"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1172"
-generated_at: "2026-12-13T22:44:48.193Z"
+generated_at: "2026-12-13T22:46:10.203Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2719 - State financial responsibility"
 usc_title: 33
 usc_section: "2719"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2719"
-generated_at: "2026-12-13T22:44:45.015Z"
+generated_at: "2026-12-13T22:46:07.471Z"
 status: "active"
 ---
 

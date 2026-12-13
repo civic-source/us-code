@@ -3,9 +3,9 @@ title: "Section 3727 - Assignments of claims"
 usc_title: 31
 usc_section: "3727"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3727"
-generated_at: "2026-12-13T22:44:43.550Z"
+generated_at: "2026-12-13T22:46:06.643Z"
 status: "active"
 ---
 

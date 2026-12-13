@@ -3,9 +3,9 @@ title: "Section 2494 - Nonappropriated fund instrumentalities: furnishing utilit
 usc_title: 10
 usc_section: "2494"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2494"
-generated_at: "2026-12-13T22:44:16.607Z"
+generated_at: "2026-12-13T22:45:38.985Z"
 status: "active"
 ---
 

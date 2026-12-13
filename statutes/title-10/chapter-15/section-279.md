@@ -3,9 +3,9 @@ title: "Section 279 - Assignment of Coast Guard personnel to naval vessels for l
 usc_title: 10
 usc_section: "279"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 279"
-generated_at: "2026-12-13T22:44:16.099Z"
+generated_at: "2026-12-13T22:45:38.474Z"
 status: "active"
 ---
 

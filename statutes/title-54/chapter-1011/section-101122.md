@@ -3,9 +3,9 @@ title: "Section 101122 - Authorization of appropriations; use of funds"
 usc_title: 54
 usc_section: "101122"
 chapter: 1011
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101122"
-generated_at: "2026-12-13T22:45:07.627Z"
+generated_at: "2026-12-13T22:46:28.677Z"
 status: "active"
 ---
 

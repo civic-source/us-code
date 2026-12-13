@@ -3,9 +3,9 @@ title: "Section 1681r - Unauthorized disclosures by officers or employees"
 usc_title: 15
 usc_section: "1681r"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1681r"
-generated_at: "2026-12-13T22:44:22.332Z"
+generated_at: "2026-12-13T22:45:44.828Z"
 status: "active"
 ---
 

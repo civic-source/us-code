@@ -3,9 +3,9 @@ title: "Section 2767 - Authority of President to enter into cooperative projects
 usc_title: 22
 usc_section: "2767"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2767"
-generated_at: "2026-12-13T22:44:34.488Z"
+generated_at: "2026-12-13T22:45:57.054Z"
 status: "active"
 ---
 

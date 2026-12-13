@@ -3,9 +3,9 @@ title: "Section 9a - Summary and repatriation of unassociated funerary objects, 
 usc_title: 20
 usc_section: "9a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9a"
-generated_at: "2026-12-13T22:44:26.989Z"
+generated_at: "2026-12-13T22:45:48.659Z"
 status: "active"
 ---
 

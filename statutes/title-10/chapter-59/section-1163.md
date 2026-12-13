@@ -3,9 +3,9 @@ title: "Section 1163 - Repealed. Pub. L. 103–337, div. A, title XVI, § 1662(i
 usc_title: 10
 usc_section: "1163"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1163"
-generated_at: "2026-12-13T22:44:16.378Z"
+generated_at: "2026-12-13T22:45:38.753Z"
 status: "repealed"
 ---
 

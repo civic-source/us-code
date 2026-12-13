@@ -3,9 +3,9 @@ title: "Section 121 - Payment to States for construction"
 usc_title: 23
 usc_section: "121"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 121"
-generated_at: "2026-12-13T22:44:32.026Z"
+generated_at: "2026-12-13T22:45:53.895Z"
 status: "active"
 ---
 

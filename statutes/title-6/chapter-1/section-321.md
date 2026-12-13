@@ -3,9 +3,9 @@ title: "Section 321 - The National Infrastructure Simulation and Analysis Center
 usc_title: 6
 usc_section: "321"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 321"
-generated_at: "2026-12-13T22:44:10.897Z"
+generated_at: "2026-12-13T22:45:39.923Z"
 status: "active"
 ---
 

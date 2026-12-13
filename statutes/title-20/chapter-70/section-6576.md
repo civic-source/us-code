@@ -3,9 +3,9 @@ title: "Section 6576 - Rule of construction on equalized spending"
 usc_title: 20
 usc_section: "6576"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6576"
-generated_at: "2026-12-13T22:44:27.357Z"
+generated_at: "2026-12-13T22:45:49.024Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2421 - Application for recognition of plant variety rights"
 usc_title: 7
 usc_section: "2421"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2421"
-generated_at: "2026-12-13T22:44:13.011Z"
+generated_at: "2026-12-13T22:45:35.787Z"
 status: "active"
 ---
 

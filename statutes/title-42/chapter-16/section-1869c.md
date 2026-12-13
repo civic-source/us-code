@@ -3,9 +3,9 @@ title: "Section 1869c - Low-income scholarship program"
 usc_title: 42
 usc_section: "1869c"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1869c"
-generated_at: "2026-12-13T22:44:59.122Z"
+generated_at: "2026-12-13T22:46:19.830Z"
 status: "active"
 ---
 

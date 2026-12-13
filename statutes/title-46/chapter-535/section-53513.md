@@ -3,9 +3,9 @@ title: "Section 53513 - Corporate reorganizations and partnership changes"
 usc_title: 46
 usc_section: "53513"
 chapter: 535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53513"
-generated_at: "2026-12-13T22:45:02.962Z"
+generated_at: "2026-12-13T22:46:23.828Z"
 status: "active"
 ---
 

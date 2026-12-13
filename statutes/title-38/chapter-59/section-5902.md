@@ -3,9 +3,9 @@ title: "Section 5902 - Recognition of representatives of organizations"
 usc_title: 38
 usc_section: "5902"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5902"
-generated_at: "2026-12-13T22:44:48.467Z"
+generated_at: "2026-12-13T22:46:10.462Z"
 status: "active"
 ---
 

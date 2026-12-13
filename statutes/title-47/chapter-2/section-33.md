@@ -3,9 +3,9 @@ title: "Section 33 - Jurisdiction and venue of actions and offenses"
 usc_title: 47
 usc_section: "33"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 33"
-generated_at: "2026-12-13T22:45:02.210Z"
+generated_at: "2026-12-13T22:46:26.952Z"
 status: "active"
 ---
 

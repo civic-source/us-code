@@ -3,9 +3,9 @@ title: "Section 2648 - Emergency authority"
 usc_title: 15
 usc_section: "2648"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2648"
-generated_at: "2026-12-13T22:44:22.406Z"
+generated_at: "2026-12-13T22:45:44.899Z"
 status: "active"
 ---
 

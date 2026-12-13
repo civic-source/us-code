@@ -3,9 +3,9 @@ title: "Section 9221 - Determinations with respect to North Korea as a jurisdict
 usc_title: 22
 usc_section: "9221"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9221"
-generated_at: "2026-12-13T22:44:34.745Z"
+generated_at: "2026-12-13T22:45:57.324Z"
 status: "active"
 ---
 

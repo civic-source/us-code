@@ -3,9 +3,9 @@ title: "Section 372 - Laws operative within judicial district of Arkansas"
 usc_title: 16
 usc_section: "372"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 372"
-generated_at: "2026-12-13T22:44:28.757Z"
+generated_at: "2026-12-13T22:45:50.542Z"
 status: "active"
 ---
 

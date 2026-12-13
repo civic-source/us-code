@@ -3,9 +3,9 @@ title: "Section 226b - Repealed. Aug. 8, 1946, ch. 916, § 14, 60 Stat. 958"
 usc_title: 30
 usc_section: "226b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 226b"
-generated_at: "2026-12-13T22:44:37.093Z"
+generated_at: "2026-12-13T22:45:58.965Z"
 status: "repealed"
 ---
 

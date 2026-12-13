@@ -3,9 +3,9 @@ title: "Section 5107 - Claimant responsibility; benefit of the doubt"
 usc_title: 38
 usc_section: "5107"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5107"
-generated_at: "2026-12-13T22:44:48.448Z"
+generated_at: "2026-12-13T22:46:10.447Z"
 status: "active"
 ---
 

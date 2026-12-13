@@ -3,9 +3,9 @@ title: "Section 8332 - Creditable service"
 usc_title: 5
 usc_section: "8332"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8332"
-generated_at: "2026-12-13T22:44:09.117Z"
+generated_at: "2026-12-13T22:45:31.554Z"
 status: "active"
 ---
 

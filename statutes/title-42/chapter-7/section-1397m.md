@@ -3,9 +3,9 @@ title: "Section 1397m - Enhancement of long-term care"
 usc_title: 42
 usc_section: "1397m"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397m"
-generated_at: "2026-12-13T22:44:58.907Z"
+generated_at: "2026-12-13T22:46:19.631Z"
 status: "active"
 ---
 

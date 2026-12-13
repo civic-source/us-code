@@ -3,9 +3,9 @@ title: "Section 6891 - Exchange of energy information among the States"
 usc_title: 42
 usc_section: "6891"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6891"
-generated_at: "2026-12-13T22:44:59.592Z"
+generated_at: "2026-12-13T22:46:20.317Z"
 status: "active"
 ---
 

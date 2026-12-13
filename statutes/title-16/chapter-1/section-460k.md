@@ -3,9 +3,9 @@ title: "Section 460k - Public recreation use of fish and wildlife conservation a
 usc_title: 16
 usc_section: "460k"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460k"
-generated_at: "2026-12-13T22:44:28.872Z"
+generated_at: "2026-12-13T22:45:50.663Z"
 status: "active"
 ---
 

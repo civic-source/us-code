@@ -3,9 +3,9 @@ title: "Section 11b - Dalecarlia Reservoir; delivery of water to metropolitan Ma
 usc_title: 42
 usc_section: "11b"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11b"
-generated_at: "2026-12-13T22:44:59.135Z"
+generated_at: "2026-12-13T22:46:19.846Z"
 status: "active"
 ---
 

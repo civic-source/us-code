@@ -3,9 +3,9 @@ title: "Section 429 - Benefits in case of members of uniformed services"
 usc_title: 42
 usc_section: "429"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 429"
-generated_at: "2026-12-13T22:44:58.288Z"
+generated_at: "2026-12-13T22:46:18.983Z"
 status: "active"
 ---
 

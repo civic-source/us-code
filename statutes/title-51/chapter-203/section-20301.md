@@ -3,9 +3,9 @@ title: "Section 20301 - General responsibilities"
 usc_title: 51
 usc_section: "20301"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20301"
-generated_at: "2026-12-13T22:45:08.072Z"
+generated_at: "2026-12-13T22:46:28.409Z"
 status: "active"
 ---
 

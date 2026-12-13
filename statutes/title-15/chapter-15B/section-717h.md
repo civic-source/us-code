@@ -3,9 +3,9 @@ title: "Section 717h - Rates of depreciation"
 usc_title: 15
 usc_section: "717h"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 717h"
-generated_at: "2026-12-13T22:44:22.228Z"
+generated_at: "2026-12-13T22:45:44.730Z"
 status: "active"
 ---
 

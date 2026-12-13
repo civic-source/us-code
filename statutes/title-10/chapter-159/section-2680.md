@@ -3,9 +3,9 @@ title: "Section 2680 - Minimum capital investment for facilities sustainment, re
 usc_title: 10
 usc_section: "2680"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2680"
-generated_at: "2026-12-13T22:44:16.647Z"
+generated_at: "2026-12-13T22:45:39.018Z"
 status: "active"
 ---
 

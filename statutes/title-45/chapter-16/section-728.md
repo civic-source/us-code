@@ -3,9 +3,9 @@ title: "Section 728 - Reports to Congress"
 usc_title: 45
 usc_section: "728"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 728"
-generated_at: "2026-12-13T22:44:51.443Z"
+generated_at: "2026-12-13T22:46:21.241Z"
 status: "active"
 ---
 

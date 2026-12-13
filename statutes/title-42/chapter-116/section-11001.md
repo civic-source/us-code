@@ -3,9 +3,9 @@ title: "Section 11001 - Establishment of State commissions, planning districts, 
 usc_title: 42
 usc_section: "11001"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11001"
-generated_at: "2026-12-13T22:44:59.865Z"
+generated_at: "2026-12-13T22:46:20.588Z"
 status: "active"
 ---
 

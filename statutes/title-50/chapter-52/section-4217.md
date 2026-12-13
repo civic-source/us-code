@@ -3,9 +3,9 @@ title: "Section 4217 - Documents relating to the internment"
 usc_title: 50
 usc_section: "4217"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4217"
-generated_at: "2026-12-13T22:45:03.905Z"
+generated_at: "2026-12-13T22:46:26.624Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 395c - Hunting and fishing; general rules and regulations; prote
 usc_title: 16
 usc_section: "395c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 395c"
-generated_at: "2026-12-13T22:44:28.759Z"
+generated_at: "2026-12-13T22:45:50.544Z"
 status: "active"
 ---
 

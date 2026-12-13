@@ -3,9 +3,9 @@ title: "Section 1231 - Abandoned Mine Reclamation Fund"
 usc_title: 30
 usc_section: "1231"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1231"
-generated_at: "2026-12-13T22:44:37.133Z"
+generated_at: "2026-12-13T22:45:59.002Z"
 status: "active"
 ---
 

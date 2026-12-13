@@ -3,9 +3,9 @@ title: "Section 7278 - Medal of honor; distinguished-service cross; distinguishe
 usc_title: 10
 usc_section: "7278"
 chapter: 737
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7278"
-generated_at: "2026-12-13T22:44:16.938Z"
+generated_at: "2026-12-13T22:45:39.309Z"
 status: "active"
 ---
 

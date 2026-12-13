@@ -3,9 +3,9 @@ title: "Section 2108 - Repealed. Pub. L. 109–304, § 15(5), Oct. 6, 2006, 120 
 usc_title: 46
 usc_section: "2108"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 2108"
-generated_at: "2026-12-13T22:45:02.811Z"
+generated_at: "2026-12-13T22:46:23.675Z"
 status: "repealed"
 ---
 

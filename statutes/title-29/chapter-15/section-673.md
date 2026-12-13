@@ -3,9 +3,9 @@ title: "Section 673 - Statistics"
 usc_title: 29
 usc_section: "673"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 673"
-generated_at: "2026-12-13T22:44:37.767Z"
+generated_at: "2026-12-13T22:45:59.545Z"
 status: "active"
 ---
 

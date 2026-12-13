@@ -3,9 +3,9 @@ title: "Section 505 - Extension of wires along parade routes"
 usc_title: 36
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 505"
-generated_at: "2026-12-13T22:44:47.211Z"
+generated_at: "2026-12-13T22:46:09.237Z"
 status: "active"
 ---
 

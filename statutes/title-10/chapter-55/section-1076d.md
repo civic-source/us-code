@@ -3,9 +3,9 @@ title: "Section 1076d - TRICARE program: TRICARE Reserve Select coverage for mem
 usc_title: 10
 usc_section: "1076d"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1076d"
-generated_at: "2026-12-13T22:44:16.335Z"
+generated_at: "2026-12-13T22:45:38.709Z"
 status: "active"
 ---
 

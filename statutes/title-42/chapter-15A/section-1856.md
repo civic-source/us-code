@@ -3,9 +3,9 @@ title: "Section 1856 - Definitions"
 usc_title: 42
 usc_section: "1856"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1856"
-generated_at: "2026-12-13T22:44:59.098Z"
+generated_at: "2026-12-13T22:46:19.808Z"
 status: "active"
 ---
 

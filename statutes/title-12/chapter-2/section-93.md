@@ -3,9 +3,9 @@ title: "Section 93 - Violation of provisions of chapter"
 usc_title: 12
 usc_section: "93"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 93"
-generated_at: "2026-12-13T22:44:20.212Z"
+generated_at: "2026-12-13T22:45:42.765Z"
 status: "active"
 ---
 

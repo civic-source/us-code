@@ -3,9 +3,9 @@ title: "Section 397 - Establishment; boundaries"
 usc_title: 16
 usc_section: "397"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 397"
-generated_at: "2026-12-13T22:44:28.761Z"
+generated_at: "2026-12-13T22:45:50.546Z"
 status: "active"
 ---
 

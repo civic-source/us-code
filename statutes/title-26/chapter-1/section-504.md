@@ -3,9 +3,9 @@ title: "Section 504 - Status after organization ceases to qualify for exemption 
 usc_title: 26
 usc_section: "504"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 504"
-generated_at: "2026-12-13T22:44:40.870Z"
+generated_at: "2026-12-13T22:46:03.244Z"
 status: "active"
 ---
 

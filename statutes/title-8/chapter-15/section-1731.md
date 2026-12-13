@@ -3,9 +3,9 @@ title: "Section 1731 - Implementation of an integrated entry and exit data syste
 usc_title: 8
 usc_section: "1731"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1731"
-generated_at: "2026-12-13T22:44:11.488Z"
+generated_at: "2026-12-13T22:45:34.187Z"
 status: "active"
 ---
 

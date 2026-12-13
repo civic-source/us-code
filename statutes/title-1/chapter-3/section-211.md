@@ -3,9 +3,9 @@ title: "Section 211 - Copies to Members of Congress"
 usc_title: 1
 usc_section: "211"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 211"
-generated_at: "2026-12-13T22:44:07.142Z"
+generated_at: "2026-12-13T22:45:30.140Z"
 status: "active"
 ---
 

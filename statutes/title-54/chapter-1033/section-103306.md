@@ -3,9 +3,9 @@ title: "Section 103306 - Studies"
 usc_title: 54
 usc_section: "103306"
 chapter: 1033
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 103306"
-generated_at: "2026-12-13T22:45:07.646Z"
+generated_at: "2026-12-13T22:46:28.690Z"
 status: "active"
 ---
 

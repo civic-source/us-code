@@ -3,9 +3,9 @@ title: "Section 5531 - Prohibiting unfair, deceptive, or abusive acts or practic
 usc_title: 12
 usc_section: "5531"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5531"
-generated_at: "2026-12-13T22:44:20.692Z"
+generated_at: "2026-12-13T22:45:43.232Z"
 status: "active"
 ---
 

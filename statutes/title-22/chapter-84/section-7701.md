@@ -3,9 +3,9 @@ title: "Section 7701 - Purposes"
 usc_title: 22
 usc_section: "7701"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7701"
-generated_at: "2026-12-13T22:44:34.696Z"
+generated_at: "2026-12-13T22:45:57.277Z"
 status: "active"
 ---
 

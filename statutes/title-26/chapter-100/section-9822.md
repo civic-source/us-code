@@ -3,9 +3,9 @@ title: "Section 9822 - Other patient protections"
 usc_title: 26
 usc_section: "9822"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9822"
-generated_at: "2026-12-13T22:44:41.574Z"
+generated_at: "2026-12-13T22:46:03.996Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 776 - Applicability of chapter"
 usc_title: 10
 usc_section: "776"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 776"
-generated_at: "2026-12-13T22:44:16.202Z"
+generated_at: "2026-12-13T22:45:38.578Z"
 status: "active"
 ---
 

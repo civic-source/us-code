@@ -3,9 +3,9 @@ title: "Section 0 - Additional prohibition on cruel, inhuman, or degrading treat
 usc_title: 42
 usc_section: "0"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 0"
-generated_at: "2026-12-13T22:44:59.161Z"
+generated_at: "2026-12-13T22:46:19.871Z"
 status: "active"
 ---
 

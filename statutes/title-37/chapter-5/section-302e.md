@@ -3,9 +3,9 @@ title: "Section 302e - Special pay: nurse anesthetists"
 usc_title: 37
 usc_section: "302e"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 302e"
-generated_at: "2026-12-13T22:44:48.772Z"
+generated_at: "2026-12-13T22:46:11.156Z"
 status: "active"
 ---
 

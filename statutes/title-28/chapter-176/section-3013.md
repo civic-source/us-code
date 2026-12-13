@@ -3,9 +3,9 @@ title: "Section 3013 - Modification or protective order; supervision of enforcem
 usc_title: 28
 usc_section: "3013"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3013"
-generated_at: "2026-12-13T22:44:36.828Z"
+generated_at: "2026-12-13T22:46:00.270Z"
 status: "active"
 ---
 

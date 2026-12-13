@@ -3,9 +3,9 @@ title: "Section 25 - Fishing vessels; duty to keep nets from cables"
 usc_title: 47
 usc_section: "25"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 25"
-generated_at: "2026-12-13T22:45:02.210Z"
+generated_at: "2026-12-13T22:46:26.952Z"
 status: "active"
 ---
 

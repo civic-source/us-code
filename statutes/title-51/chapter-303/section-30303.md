@@ -3,9 +3,9 @@ title: "Section 30303 - Tracking and data relay satellite services"
 usc_title: 51
 usc_section: "30303"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30303"
-generated_at: "2026-12-13T22:45:08.078Z"
+generated_at: "2026-12-13T22:46:28.415Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40102 - Governmental interest in aeronautics research and develo
 usc_title: 51
 usc_section: "40102"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40102"
-generated_at: "2026-12-13T22:45:08.082Z"
+generated_at: "2026-12-13T22:46:28.419Z"
 status: "active"
 ---
 

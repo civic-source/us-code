@@ -3,9 +3,9 @@ title: "Section 22704 - Transparency; coordination; review"
 usc_title: 49
 usc_section: "22704"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 22704"
-generated_at: "2026-12-13T22:45:05.214Z"
+generated_at: "2026-12-13T22:46:25.230Z"
 status: "active"
 ---
 

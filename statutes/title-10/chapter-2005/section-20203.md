@@ -3,9 +3,9 @@ title: "Section 20203 - Original appointments: service credit"
 usc_title: 10
 usc_section: "20203"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20203"
-generated_at: "2026-12-13T22:44:17.222Z"
+generated_at: "2026-12-13T22:45:39.580Z"
 status: "active"
 ---
 

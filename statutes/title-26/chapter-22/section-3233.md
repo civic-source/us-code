@@ -3,9 +3,9 @@ title: "Section 3233 - Short title"
 usc_title: 26
 usc_section: "3233"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3233"
-generated_at: "2026-12-13T22:44:41.169Z"
+generated_at: "2026-12-13T22:46:03.547Z"
 status: "active"
 ---
 

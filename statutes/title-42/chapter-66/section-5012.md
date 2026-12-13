@@ -3,9 +3,9 @@ title: "Section 5012 - Repealed. Pub. L. 103–82, title III, § 346, Sept. 21, 
 usc_title: 42
 usc_section: "5012"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5012"
-generated_at: "2026-12-13T22:44:59.417Z"
+generated_at: "2026-12-13T22:46:20.130Z"
 status: "repealed"
 ---
 

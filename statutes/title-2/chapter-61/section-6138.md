@@ -3,9 +3,9 @@ title: "Section 6138 - Transfer of funds from appropriations account of Majority
 usc_title: 2
 usc_section: "6138"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6138"
-generated_at: "2026-12-13T22:44:07.857Z"
+generated_at: "2026-12-13T22:45:32.345Z"
 status: "active"
 ---
 

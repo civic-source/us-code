@@ -3,9 +3,9 @@ title: "Section 468 - Withdrawal of notice given and modification of application
 usc_title: 43
 usc_section: "468"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 468"
-generated_at: "2026-12-13T22:44:50.956Z"
+generated_at: "2026-12-13T22:46:13.917Z"
 status: "active"
 ---
 

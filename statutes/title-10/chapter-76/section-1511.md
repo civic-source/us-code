@@ -3,9 +3,9 @@ title: "Section 1511 - Return alive of person declared missing or dead"
 usc_title: 10
 usc_section: "1511"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1511"
-generated_at: "2026-12-13T22:44:16.441Z"
+generated_at: "2026-12-13T22:45:38.816Z"
 status: "active"
 ---
 

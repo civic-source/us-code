@@ -3,9 +3,9 @@ title: "Section 13631 - Requirement to provide service coordinators"
 usc_title: 42
 usc_section: "13631"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13631"
-generated_at: "2026-12-13T22:44:59.996Z"
+generated_at: "2026-12-13T22:46:20.715Z"
 status: "active"
 ---
 

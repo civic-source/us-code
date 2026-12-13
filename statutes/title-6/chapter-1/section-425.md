@@ -3,9 +3,9 @@ title: "Section 425 - Application of certain commercial items authorities to cer
 usc_title: 6
 usc_section: "425"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 425"
-generated_at: "2026-12-13T22:44:10.909Z"
+generated_at: "2026-12-13T22:45:39.934Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 948m - Number of members; excuse of members; absent and addition
 usc_title: 10
 usc_section: "948m"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 948m"
-generated_at: "2026-12-13T22:44:16.261Z"
+generated_at: "2026-12-13T22:45:38.636Z"
 status: "active"
 ---
 

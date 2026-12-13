@@ -3,9 +3,9 @@ title: "Section 1359ee - Reassignment of deficits"
 usc_title: 7
 usc_section: "1359ee"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1359ee"
-generated_at: "2026-12-13T22:44:12.783Z"
+generated_at: "2026-12-13T22:45:35.554Z"
 status: "active"
 ---
 

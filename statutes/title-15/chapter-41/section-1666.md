@@ -3,9 +3,9 @@ title: "Section 1666 - Correction of billing errors"
 usc_title: 15
 usc_section: "1666"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1666"
-generated_at: "2026-12-13T22:44:22.315Z"
+generated_at: "2026-12-13T22:45:44.814Z"
 status: "active"
 ---
 

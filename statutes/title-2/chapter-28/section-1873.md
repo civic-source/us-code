@@ -3,9 +3,9 @@ title: "Section 1873 - Acceptance of travel expenses from non-Federal sources"
 usc_title: 2
 usc_section: "1873"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1873"
-generated_at: "2026-12-13T22:44:07.793Z"
+generated_at: "2026-12-13T22:45:32.280Z"
 status: "active"
 ---
 

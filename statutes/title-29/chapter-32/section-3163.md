@@ -3,9 +3,9 @@ title: "Section 3163 - Within State allocations"
 usc_title: 29
 usc_section: "3163"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3163"
-generated_at: "2026-12-13T22:44:37.935Z"
+generated_at: "2026-12-13T22:45:59.703Z"
 status: "active"
 ---
 

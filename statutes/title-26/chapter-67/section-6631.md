@@ -3,9 +3,9 @@ title: "Section 6631 - Notice requirements"
 usc_title: 26
 usc_section: "6631"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6631"
-generated_at: "2026-12-13T22:44:41.445Z"
+generated_at: "2026-12-13T22:46:03.837Z"
 status: "active"
 ---
 

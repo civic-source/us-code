@@ -3,9 +3,9 @@ title: "Section 2101 - Congressional declaration of policy"
 usc_title: 7
 usc_section: "2101"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2101"
-generated_at: "2026-12-13T22:44:12.981Z"
+generated_at: "2026-12-13T22:45:35.757Z"
 status: "active"
 ---
 

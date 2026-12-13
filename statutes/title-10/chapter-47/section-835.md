@@ -3,9 +3,9 @@ title: "Section 835 - Art. 35. Service of charges; commencement of trial"
 usc_title: 10
 usc_section: "835"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 835"
-generated_at: "2026-12-13T22:44:16.222Z"
+generated_at: "2026-12-13T22:45:38.599Z"
 status: "active"
 ---
 

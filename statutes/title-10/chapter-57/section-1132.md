@@ -3,9 +3,9 @@ title: "Section 1132 - Presentation of decorations: prohibition on entering corr
 usc_title: 10
 usc_section: "1132"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1132"
-generated_at: "2026-12-13T22:44:16.367Z"
+generated_at: "2026-12-13T22:45:38.742Z"
 status: "active"
 ---
 

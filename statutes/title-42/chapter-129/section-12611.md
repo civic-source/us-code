@@ -3,9 +3,9 @@ title: "Section 12611 - Purpose"
 usc_title: 42
 usc_section: "12611"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12611"
-generated_at: "2026-12-13T22:44:59.931Z"
+generated_at: "2026-12-13T22:46:20.651Z"
 status: "active"
 ---
 

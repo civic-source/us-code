@@ -3,9 +3,9 @@ title: "Section 6158 - International agreements on information on radioactive ma
 usc_title: 10
 usc_section: "6158"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6158"
-generated_at: "2026-12-13T22:44:16.904Z"
+generated_at: "2026-12-13T22:45:39.275Z"
 status: "active"
 ---
 

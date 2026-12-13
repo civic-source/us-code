@@ -3,9 +3,9 @@ title: "Section 375b - Extensions of credit to executive officers, directors, an
 usc_title: 12
 usc_section: "375b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 375b"
-generated_at: "2026-12-13T22:44:20.243Z"
+generated_at: "2026-12-13T22:45:42.795Z"
 status: "active"
 ---
 

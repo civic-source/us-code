@@ -3,9 +3,9 @@ title: "Section 1490e - Programs of technical and supervisory assistance for low
 usc_title: 42
 usc_section: "1490e"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490e"
-generated_at: "2026-12-13T22:44:59.000Z"
+generated_at: "2026-12-13T22:46:19.729Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2318 - Trafficking in counterfeit labels, illicit labels, or cou
 usc_title: 18
 usc_section: "2318"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2318"
-generated_at: "2026-12-13T22:44:25.064Z"
+generated_at: "2026-12-13T22:45:51.997Z"
 status: "active"
 ---
 

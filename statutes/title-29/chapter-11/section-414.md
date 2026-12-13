@@ -3,9 +3,9 @@ title: "Section 414 - Right to copies of collective bargaining agreements"
 usc_title: 29
 usc_section: "414"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 414"
-generated_at: "2026-12-13T22:44:37.752Z"
+generated_at: "2026-12-13T22:45:59.531Z"
 status: "active"
 ---
 

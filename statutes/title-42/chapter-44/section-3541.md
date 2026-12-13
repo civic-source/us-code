@@ -3,9 +3,9 @@ title: "Section 3541 - Paperwork reduction"
 usc_title: 42
 usc_section: "3541"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3541"
-generated_at: "2026-12-13T22:44:59.329Z"
+generated_at: "2026-12-13T22:46:20.043Z"
 status: "active"
 ---
 

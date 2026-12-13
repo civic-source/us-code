@@ -3,9 +3,9 @@ title: "Section 197 - Construction of Chinese Garden at the National Arboretum"
 usc_title: 20
 usc_section: "197"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 197"
-generated_at: "2026-12-13T22:44:26.999Z"
+generated_at: "2026-12-13T22:45:48.671Z"
 status: "active"
 ---
 

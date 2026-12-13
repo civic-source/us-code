@@ -3,9 +3,9 @@ title: "Section 18645 - Fusion energy"
 usc_title: 42
 usc_section: "18645"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18645"
-generated_at: "2026-12-13T22:45:00.134Z"
+generated_at: "2026-12-13T22:46:20.851Z"
 status: "active"
 ---
 

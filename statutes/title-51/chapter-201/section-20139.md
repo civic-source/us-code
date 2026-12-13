@@ -3,9 +3,9 @@ title: "Section 20139 - Insurance for experimental aerospace vehicles"
 usc_title: 51
 usc_section: "20139"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20139"
-generated_at: "2026-12-13T22:45:08.068Z"
+generated_at: "2026-12-13T22:46:28.405Z"
 status: "active"
 ---
 

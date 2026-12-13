@@ -3,9 +3,9 @@ title: "Section 1095a - Medical care: members held as captives and their depende
 usc_title: 10
 usc_section: "1095a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1095a"
-generated_at: "2026-12-13T22:44:16.355Z"
+generated_at: "2026-12-13T22:45:38.727Z"
 status: "active"
 ---
 

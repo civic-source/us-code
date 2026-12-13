@@ -3,9 +3,9 @@ title: "Section 391 - Reporting on cyber incidents with respect to networks and 
 usc_title: 10
 usc_section: "391"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 391"
-generated_at: "2026-12-13T22:44:16.119Z"
+generated_at: "2026-12-13T22:45:38.494Z"
 status: "active"
 ---
 

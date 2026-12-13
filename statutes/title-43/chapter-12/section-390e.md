@@ -3,9 +3,9 @@ title: "Section 390e - Rights, acquisition and availability of; obligation for o
 usc_title: 43
 usc_section: "390e"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390e"
-generated_at: "2026-12-13T22:44:50.940Z"
+generated_at: "2026-12-13T22:46:13.899Z"
 status: "active"
 ---
 

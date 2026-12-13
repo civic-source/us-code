@@ -3,9 +3,9 @@ title: "Section 6132 - Sale of articles, signs, and solicitation in Supreme Cour
 usc_title: 40
 usc_section: "6132"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6132"
-generated_at: "2026-12-13T22:44:46.845Z"
+generated_at: "2026-12-13T22:46:10.890Z"
 status: "active"
 ---
 

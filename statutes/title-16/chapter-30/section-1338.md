@@ -3,9 +3,9 @@ title: "Section 1338 - Criminal provisions"
 usc_title: 16
 usc_section: "1338"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1338"
-generated_at: "2026-12-13T22:44:29.173Z"
+generated_at: "2026-12-13T22:45:50.973Z"
 status: "active"
 ---
 

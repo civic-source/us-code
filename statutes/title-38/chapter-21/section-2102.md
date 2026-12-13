@@ -3,9 +3,9 @@ title: "Section 2102 - Limitations on assistance furnished"
 usc_title: 38
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2102"
-generated_at: "2026-12-13T22:44:48.313Z"
+generated_at: "2026-12-13T22:46:10.319Z"
 status: "active"
 ---
 

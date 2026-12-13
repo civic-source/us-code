@@ -3,9 +3,9 @@ title: "Section 390 - Concessions on reservoir sites and other lands in Indian i
 usc_title: 25
 usc_section: "390"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 390"
-generated_at: "2026-12-13T22:44:31.550Z"
+generated_at: "2026-12-13T22:45:54.430Z"
 status: "active"
 ---
 

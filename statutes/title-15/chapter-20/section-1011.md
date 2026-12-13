@@ -3,9 +3,9 @@ title: "Section 1011 - Declaration of policy"
 usc_title: 15
 usc_section: "1011"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1011"
-generated_at: "2026-12-13T22:44:22.243Z"
+generated_at: "2026-12-13T22:45:44.746Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2057a - Banning of butyl nitrite"
 usc_title: 15
 usc_section: "2057a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2057a"
-generated_at: "2026-12-13T22:44:22.363Z"
+generated_at: "2026-12-13T22:45:44.858Z"
 status: "active"
 ---
 

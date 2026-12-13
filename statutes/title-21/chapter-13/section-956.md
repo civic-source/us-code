@@ -3,9 +3,9 @@ title: "Section 956 - Exemption authority"
 usc_title: 21
 usc_section: "956"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 956"
-generated_at: "2026-12-13T22:44:32.848Z"
+generated_at: "2026-12-13T22:45:55.292Z"
 status: "active"
 ---
 

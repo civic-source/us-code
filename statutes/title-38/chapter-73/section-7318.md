@@ -3,9 +3,9 @@ title: "Section 7318 - National Center for Preventive Health"
 usc_title: 38
 usc_section: "7318"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7318"
-generated_at: "2026-12-13T22:44:48.490Z"
+generated_at: "2026-12-13T22:46:10.486Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21c - Section 485 as extending to revised boundaries; lands acqu
 usc_title: 16
 usc_section: "21c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 21c"
-generated_at: "2026-12-13T22:44:28.717Z"
+generated_at: "2026-12-13T22:45:50.491Z"
 status: "active"
 ---
 

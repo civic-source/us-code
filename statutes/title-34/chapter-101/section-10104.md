@@ -3,9 +3,9 @@ title: "Section 10104 - Weed and Seed strategies"
 usc_title: 34
 usc_section: "10104"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10104"
-generated_at: "2026-12-13T22:44:43.994Z"
+generated_at: "2026-12-13T22:46:05.991Z"
 status: "active"
 ---
 

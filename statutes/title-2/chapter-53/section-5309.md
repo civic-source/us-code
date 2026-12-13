@@ -3,9 +3,9 @@ title: "Section 5309 - Disbursement of compensation of House Members by Chief Ad
 usc_title: 2
 usc_section: "5309"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5309"
-generated_at: "2026-12-13T22:44:07.847Z"
+generated_at: "2026-12-13T22:45:32.336Z"
 status: "active"
 ---
 

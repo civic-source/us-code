@@ -3,9 +3,9 @@ title: "Section 53 - False advertisements; injunctions and restraining orders"
 usc_title: 15
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 53"
-generated_at: "2026-12-13T22:44:21.938Z"
+generated_at: "2026-12-13T22:45:44.460Z"
 status: "active"
 ---
 

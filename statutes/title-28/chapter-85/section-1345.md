@@ -3,9 +3,9 @@ title: "Section 1345 - United States as plaintiff"
 usc_title: 28
 usc_section: "1345"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1345"
-generated_at: "2026-12-13T22:44:36.752Z"
+generated_at: "2026-12-13T22:46:00.195Z"
 status: "active"
 ---
 

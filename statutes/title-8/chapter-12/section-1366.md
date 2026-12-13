@@ -3,9 +3,9 @@ title: "Section 1366 - Annual report on criminal aliens"
 usc_title: 8
 usc_section: "1366"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1366"
-generated_at: "2026-12-13T22:44:11.453Z"
+generated_at: "2026-12-13T22:45:34.149Z"
 status: "active"
 ---
 

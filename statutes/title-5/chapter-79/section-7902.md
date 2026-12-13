@@ -3,9 +3,9 @@ title: "Section 7902 - Safety programs"
 usc_title: 5
 usc_section: "7902"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7902"
-generated_at: "2026-12-13T22:44:09.086Z"
+generated_at: "2026-12-13T22:45:31.521Z"
 status: "active"
 ---
 

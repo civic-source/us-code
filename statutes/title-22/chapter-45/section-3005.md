@@ -3,9 +3,9 @@ title: "Section 3005 - Repealed. Pub. L. 117–81, div. E, title LI, § 5114(b)(
 usc_title: 22
 usc_section: "3005"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3005"
-generated_at: "2026-12-13T22:44:34.512Z"
+generated_at: "2026-12-13T22:45:57.082Z"
 status: "repealed"
 ---
 

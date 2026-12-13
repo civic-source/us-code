@@ -3,9 +3,9 @@ title: "Section 3116 - Records of examining magistrate judge; return to clerk of
 usc_title: 18
 usc_section: "3116"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3116"
-generated_at: "2026-12-13T22:44:25.100Z"
+generated_at: "2026-12-13T22:45:52.032Z"
 status: "active"
 ---
 

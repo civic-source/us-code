@@ -3,9 +3,9 @@ title: "Section 205 - Codes and Supplement; where printed; form and style; ancil
 usc_title: 1
 usc_section: "205"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 205"
-generated_at: "2026-12-13T22:44:07.142Z"
+generated_at: "2026-12-13T22:45:30.139Z"
 status: "active"
 ---
 

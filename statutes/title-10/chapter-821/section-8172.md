@@ -3,9 +3,9 @@ title: "Section 8172 - Marine Corps organizations on vessels: authority of offic
 usc_title: 10
 usc_section: "8172"
 chapter: 821
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8172"
-generated_at: "2026-12-13T22:44:17.000Z"
+generated_at: "2026-12-13T22:45:39.369Z"
 status: "active"
 ---
 

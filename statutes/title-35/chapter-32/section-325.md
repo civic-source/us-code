@@ -3,9 +3,9 @@ title: "Section 325 - Relation to other proceedings or actions"
 usc_title: 35
 usc_section: "325"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 325"
-generated_at: "2026-12-13T22:44:43.084Z"
+generated_at: "2026-12-13T22:46:05.420Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9523 - Establishment"
 usc_title: 15
 usc_section: "9523"
 chapter: 120
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9523"
-generated_at: "2026-12-13T22:44:22.562Z"
+generated_at: "2026-12-13T22:45:45.050Z"
 status: "active"
 ---
 

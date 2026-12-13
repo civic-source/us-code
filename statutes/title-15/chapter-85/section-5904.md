@@ -3,9 +3,9 @@ title: "Section 5904 - Definitions"
 usc_title: 15
 usc_section: "5904"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5904"
-generated_at: "2026-12-13T22:44:22.476Z"
+generated_at: "2026-12-13T22:45:44.966Z"
 status: "active"
 ---
 

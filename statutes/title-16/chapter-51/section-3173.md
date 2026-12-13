@@ -3,9 +3,9 @@ title: "Section 3173 - Stikine River region; Presidential study and report to Co
 usc_title: 16
 usc_section: "3173"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3173"
-generated_at: "2026-12-13T22:44:29.293Z"
+generated_at: "2026-12-13T22:45:51.095Z"
 status: "active"
 ---
 

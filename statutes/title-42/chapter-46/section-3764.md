@@ -3,9 +3,9 @@ title: "Section 3764 - Transferred"
 usc_title: 42
 usc_section: "3764"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3764"
-generated_at: "2026-12-13T22:44:59.338Z"
+generated_at: "2026-12-13T22:46:20.055Z"
 status: "transferred"
 ---
 

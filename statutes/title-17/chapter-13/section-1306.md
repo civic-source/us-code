@@ -3,9 +3,9 @@ title: "Section 1306 - Design notice"
 usc_title: 17
 usc_section: "1306"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1306"
-generated_at: "2026-12-13T22:44:24.043Z"
+generated_at: "2026-12-13T22:45:46.584Z"
 status: "active"
 ---
 

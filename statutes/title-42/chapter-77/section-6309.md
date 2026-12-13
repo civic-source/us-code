@@ -3,9 +3,9 @@ title: "Section 6309 - Authorization of appropriations"
 usc_title: 42
 usc_section: "6309"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6309"
-generated_at: "2026-12-13T22:44:59.547Z"
+generated_at: "2026-12-13T22:46:20.261Z"
 status: "active"
 ---
 

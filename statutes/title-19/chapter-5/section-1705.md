@@ -3,9 +3,9 @@ title: "Section 1705 - Destruction of forfeited vessel or vehicle"
 usc_title: 19
 usc_section: "1705"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1705"
-generated_at: "2026-12-13T22:44:25.837Z"
+generated_at: "2026-12-13T22:45:47.242Z"
 status: "active"
 ---
 

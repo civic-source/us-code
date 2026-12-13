@@ -3,9 +3,9 @@ title: "Section 1522 - Acceptance of gifts and bequests for purposes of the Depa
 usc_title: 15
 usc_section: "1522"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1522"
-generated_at: "2026-12-13T22:44:22.291Z"
+generated_at: "2026-12-13T22:45:44.791Z"
 status: "active"
 ---
 

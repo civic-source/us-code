@@ -3,9 +3,9 @@ title: "Section 5566 - Agency determinations"
 usc_title: 5
 usc_section: "5566"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5566"
-generated_at: "2026-12-13T22:44:09.017Z"
+generated_at: "2026-12-13T22:45:31.448Z"
 status: "active"
 ---
 

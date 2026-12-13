@@ -3,9 +3,9 @@ title: "Section 1304 - Tribal jurisdiction over covered crimes"
 usc_title: 25
 usc_section: "1304"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1304"
-generated_at: "2026-12-13T22:44:31.587Z"
+generated_at: "2026-12-13T22:45:54.466Z"
 status: "active"
 ---
 

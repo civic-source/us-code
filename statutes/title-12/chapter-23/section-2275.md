@@ -3,9 +3,9 @@ title: "Section 2275 - Repealed. Pub. L. 115–334, title V, § 5411(36), Dec. 2
 usc_title: 12
 usc_section: "2275"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2275"
-generated_at: "2026-12-13T22:44:20.556Z"
+generated_at: "2026-12-13T22:45:43.097Z"
 status: "repealed"
 ---
 

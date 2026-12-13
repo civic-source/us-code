@@ -3,9 +3,9 @@ title: "Section 17252 - Review of large-scale programs"
 usc_title: 42
 usc_section: "17252"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17252"
-generated_at: "2026-12-13T22:45:00.099Z"
+generated_at: "2026-12-13T22:46:20.816Z"
 status: "active"
 ---
 

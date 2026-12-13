@@ -3,9 +3,9 @@ title: "Section 3352b - Improving the process for security clearances"
 usc_title: 50
 usc_section: "3352b"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3352b"
-generated_at: "2026-12-13T22:45:03.845Z"
+generated_at: "2026-12-13T22:46:26.564Z"
 status: "active"
 ---
 

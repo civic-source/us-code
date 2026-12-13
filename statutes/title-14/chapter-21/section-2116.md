@@ -3,9 +3,9 @@ title: "Section 2116 - Officers to be recommended for promotion"
 usc_title: 14
 usc_section: "2116"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2116"
-generated_at: "2026-12-13T22:44:18.991Z"
+generated_at: "2026-12-13T22:45:41.796Z"
 status: "active"
 ---
 

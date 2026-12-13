@@ -3,9 +3,9 @@ title: "Section 187 - Nonapplicability to certain persons"
 usc_title: 35
 usc_section: "187"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 187"
-generated_at: "2026-12-13T22:44:43.073Z"
+generated_at: "2026-12-13T22:46:05.403Z"
 status: "active"
 ---
 

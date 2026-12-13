@@ -3,9 +3,9 @@ title: "Section 213 - Application for passport; verification by oath of initial 
 usc_title: 22
 usc_section: "213"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 213"
-generated_at: "2026-12-13T22:44:34.117Z"
+generated_at: "2026-12-13T22:45:56.691Z"
 status: "active"
 ---
 

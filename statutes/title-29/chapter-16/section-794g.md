@@ -3,9 +3,9 @@ title: "Section 794g - Limitations on use of subminimum wage"
 usc_title: 29
 usc_section: "794g"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 794g"
-generated_at: "2026-12-13T22:44:37.793Z"
+generated_at: "2026-12-13T22:45:59.568Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3203 - Exclusion of particular source or restriction of solicita
 usc_title: 10
 usc_section: "3203"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3203"
-generated_at: "2026-12-13T22:44:16.746Z"
+generated_at: "2026-12-13T22:45:39.117Z"
 status: "active"
 ---
 

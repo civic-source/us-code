@@ -3,9 +3,9 @@ title: "Section 32102 - Authorization of appropriations"
 usc_title: 49
 usc_section: "32102"
 chapter: 321
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32102"
-generated_at: "2026-12-13T22:45:05.310Z"
+generated_at: "2026-12-13T22:46:25.330Z"
 status: "active"
 ---
 

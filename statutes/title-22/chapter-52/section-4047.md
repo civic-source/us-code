@@ -3,9 +3,9 @@ title: "Section 4047 - Payment of annuity"
 usc_title: 22
 usc_section: "4047"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4047"
-generated_at: "2026-12-13T22:44:34.562Z"
+generated_at: "2026-12-13T22:45:57.141Z"
 status: "active"
 ---
 

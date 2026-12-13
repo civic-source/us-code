@@ -3,9 +3,9 @@ title: "Section 4104a - Notice requirements"
 usc_title: 42
 usc_section: "4104a"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4104a"
-generated_at: "2026-12-13T22:44:59.366Z"
+generated_at: "2026-12-13T22:46:20.080Z"
 status: "active"
 ---
 

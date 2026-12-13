@@ -3,9 +3,9 @@ title: "Section 420 - Information on websites of Offices of Inspectors General"
 usc_title: 5
 usc_section: "420"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 420"
-generated_at: "2026-12-13T22:44:08.801Z"
+generated_at: "2026-12-13T22:45:31.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410 - Special provisions concerning the Nuclear Regulatory Commi
 usc_title: 5
 usc_section: "410"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 410"
-generated_at: "2026-12-13T22:44:08.792Z"
+generated_at: "2026-12-13T22:45:31.219Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4338 - Designation by Senator who is Chairman or Vice Chairman o
 usc_title: 2
 usc_section: "4338"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4338"
-generated_at: "2026-12-13T22:44:07.824Z"
+generated_at: "2026-12-13T22:45:32.310Z"
 status: "active"
 ---
 

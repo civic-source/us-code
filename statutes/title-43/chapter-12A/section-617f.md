@@ -3,9 +3,9 @@ title: "Section 617f - Canals and appurtenant structures; transfer of title; pow
 usc_title: 43
 usc_section: "617f"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 617f"
-generated_at: "2026-12-13T22:44:50.973Z"
+generated_at: "2026-12-13T22:46:13.935Z"
 status: "active"
 ---
 

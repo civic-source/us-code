@@ -3,9 +3,9 @@ title: "Section 6407 - Coral Reef Stewardship Fund"
 usc_title: 16
 usc_section: "6407"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6407"
-generated_at: "2026-12-13T22:44:29.392Z"
+generated_at: "2026-12-13T22:45:51.182Z"
 status: "active"
 ---
 

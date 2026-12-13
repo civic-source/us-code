@@ -3,9 +3,9 @@ title: "Section 736 - Authorization of appropriations"
 usc_title: 31
 usc_section: "736"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 736"
-generated_at: "2026-12-13T22:44:43.467Z"
+generated_at: "2026-12-13T22:46:06.560Z"
 status: "active"
 ---
 

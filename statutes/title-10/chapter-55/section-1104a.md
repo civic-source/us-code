@@ -3,9 +3,9 @@ title: "Section 1104a - Shared medical facilities with Department of Veterans Af
 usc_title: 10
 usc_section: "1104a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1104a"
-generated_at: "2026-12-13T22:44:16.360Z"
+generated_at: "2026-12-13T22:45:38.734Z"
 status: "active"
 ---
 

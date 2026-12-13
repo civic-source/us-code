@@ -3,9 +3,9 @@ title: "Section 33 - Followup monitoring and treatment of other individuals with
 usc_title: 42
 usc_section: "33"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 33"
-generated_at: "2026-12-13T22:44:58.191Z"
+generated_at: "2026-12-13T22:46:18.891Z"
 status: "active"
 ---
 

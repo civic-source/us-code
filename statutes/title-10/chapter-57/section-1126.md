@@ -3,9 +3,9 @@ title: "Section 1126 - Gold star lapel button: eligibility and distribution"
 usc_title: 10
 usc_section: "1126"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1126"
-generated_at: "2026-12-13T22:44:16.365Z"
+generated_at: "2026-12-13T22:45:38.740Z"
 status: "active"
 ---
 

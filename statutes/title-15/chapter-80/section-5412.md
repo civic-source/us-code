@@ -3,9 +3,9 @@ title: "Section 5412 - Repealed. Pub. L. 106–34, § 10, June 8, 1999, 113 Stat
 usc_title: 15
 usc_section: "5412"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5412"
-generated_at: "2026-12-13T22:44:22.471Z"
+generated_at: "2026-12-13T22:45:44.961Z"
 status: "repealed"
 ---
 

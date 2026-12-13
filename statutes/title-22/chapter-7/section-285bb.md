@@ -3,9 +3,9 @@ title: "Section 285bb - Additional contribution to special funds"
 usc_title: 22
 usc_section: "285bb"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285bb"
-generated_at: "2026-12-13T22:44:34.167Z"
+generated_at: "2026-12-13T22:45:56.732Z"
 status: "active"
 ---
 

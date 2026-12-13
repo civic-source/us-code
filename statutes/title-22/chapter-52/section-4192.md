@@ -3,9 +3,9 @@ title: "Section 4192 - Repealed. Pub. L. 101–246, title I, § 123, Feb. 16, 19
 usc_title: 22
 usc_section: "4192"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4192"
-generated_at: "2026-12-13T22:44:34.581Z"
+generated_at: "2026-12-13T22:45:57.165Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5141 - Waiver of administrative conditions"
 usc_title: 42
 usc_section: "5141"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5141"
-generated_at: "2026-12-13T22:44:59.441Z"
+generated_at: "2026-12-13T22:46:20.156Z"
 status: "active"
 ---
 

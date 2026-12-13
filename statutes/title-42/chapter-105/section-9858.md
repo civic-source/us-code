@@ -3,9 +3,9 @@ title: "Section 9858 - Authorization of appropriations"
 usc_title: 42
 usc_section: "9858"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9858"
-generated_at: "2026-12-13T22:44:59.818Z"
+generated_at: "2026-12-13T22:46:20.544Z"
 status: "active"
 ---
 

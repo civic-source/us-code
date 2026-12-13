@@ -3,9 +3,9 @@ title: "Section 1128b - Authorization of appropriations"
 usc_title: 20
 usc_section: "1128b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1128b"
-generated_at: "2026-12-13T22:44:27.177Z"
+generated_at: "2026-12-13T22:45:48.857Z"
 status: "active"
 ---
 

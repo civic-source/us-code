@@ -3,9 +3,9 @@ title: "Section 8624 - Transportation on naval vessels during wartime"
 usc_title: 10
 usc_section: "8624"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8624"
-generated_at: "2026-12-13T22:44:17.044Z"
+generated_at: "2026-12-13T22:45:39.414Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5003 - Custody of State offenders"
 usc_title: 18
 usc_section: "5003"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5003"
-generated_at: "2026-12-13T22:44:25.167Z"
+generated_at: "2026-12-13T22:45:52.099Z"
 status: "active"
 ---
 

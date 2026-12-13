@@ -3,9 +3,9 @@ title: "Section 2314 - Chemical, biological, radiological, nuclear, and high-yie
 usc_title: 50
 usc_section: "2314"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2314"
-generated_at: "2026-12-13T22:45:03.741Z"
+generated_at: "2026-12-13T22:46:26.454Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 959 - Exclusion from gross income of previously taxed earnings a
 usc_title: 26
 usc_section: "959"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 959"
-generated_at: "2026-12-13T22:44:41.010Z"
+generated_at: "2026-12-13T22:46:03.388Z"
 status: "active"
 ---
 

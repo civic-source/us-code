@@ -3,9 +3,9 @@ title: "Section 423h - Report of completion; superintendent of battlefield"
 usc_title: 16
 usc_section: "423h"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 423h"
-generated_at: "2026-12-13T22:44:28.830Z"
+generated_at: "2026-12-13T22:45:50.619Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3506 - Individuals providing companion sitting placement service
 usc_title: 26
 usc_section: "3506"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3506"
-generated_at: "2026-12-13T22:44:41.200Z"
+generated_at: "2026-12-13T22:46:03.579Z"
 status: "active"
 ---
 

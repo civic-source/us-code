@@ -3,9 +3,9 @@ title: "Section 4710 - Repealed. Pub. L. 101–624, title XVI, § 1620(a), Nov. 
 usc_title: 7
 usc_section: "4710"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4710"
-generated_at: "2026-12-13T22:44:13.072Z"
+generated_at: "2026-12-13T22:45:35.845Z"
 status: "repealed"
 ---
 

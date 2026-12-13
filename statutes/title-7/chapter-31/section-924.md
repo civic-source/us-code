@@ -3,9 +3,9 @@ title: "Section 924 - Definition of telephone service and rural area"
 usc_title: 7
 usc_section: "924"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 924"
-generated_at: "2026-12-13T22:44:12.747Z"
+generated_at: "2026-12-13T22:45:35.517Z"
 status: "active"
 ---
 

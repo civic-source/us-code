@@ -3,9 +3,9 @@ title: "Section 49 - Omitted"
 usc_title: 20
 usc_section: "49"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 49"
-generated_at: "2026-12-13T22:44:26.973Z"
+generated_at: "2026-12-13T22:45:48.639Z"
 status: "omitted"
 ---
 

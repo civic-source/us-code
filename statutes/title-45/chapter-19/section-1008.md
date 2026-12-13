@@ -3,9 +3,9 @@ title: "Section 1008 - Repealed. Pub. L. 97–468, title II, § 234(a), Jan. 14,
 usc_title: 45
 usc_section: "1008"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1008"
-generated_at: "2026-12-13T22:44:51.456Z"
+generated_at: "2026-12-13T22:46:21.253Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10555 - Authorization of appropriations"
 usc_title: 34
 usc_section: "10555"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10555"
-generated_at: "2026-12-13T22:44:44.038Z"
+generated_at: "2026-12-13T22:46:06.034Z"
 status: "active"
 ---
 

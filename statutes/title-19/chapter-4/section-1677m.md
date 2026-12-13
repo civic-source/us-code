@@ -3,9 +3,9 @@ title: "Section 1677m - Conduct of investigations and administrative reviews"
 usc_title: 19
 usc_section: "1677m"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1677m"
-generated_at: "2026-12-13T22:44:25.834Z"
+generated_at: "2026-12-13T22:45:47.239Z"
 status: "active"
 ---
 

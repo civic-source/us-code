@@ -3,9 +3,9 @@ title: "Section 2192b - Program on enhancement of preparation of dependents of m
 usc_title: 10
 usc_section: "2192b"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2192b"
-generated_at: "2026-12-13T22:44:16.525Z"
+generated_at: "2026-12-13T22:45:38.902Z"
 status: "active"
 ---
 

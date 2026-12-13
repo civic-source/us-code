@@ -3,9 +3,9 @@ title: "Section 127 - Vehicle weight limitations—Interstate System"
 usc_title: 23
 usc_section: "127"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 127"
-generated_at: "2026-12-13T22:44:32.030Z"
+generated_at: "2026-12-13T22:45:53.901Z"
 status: "active"
 ---
 

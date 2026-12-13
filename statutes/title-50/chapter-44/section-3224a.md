@@ -3,9 +3,9 @@ title: "Section 3224a - Authorization of support by Director of National Intelli
 usc_title: 50
 usc_section: "3224a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3224a"
-generated_at: "2026-12-13T22:45:03.828Z"
+generated_at: "2026-12-13T22:46:26.547Z"
 status: "active"
 ---
 

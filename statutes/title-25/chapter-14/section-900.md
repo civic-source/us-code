@@ -3,9 +3,9 @@ title: "Section 900 - Repealed. Pub. L. 93–197, § 3(b), Dec. 22, 1973, 87 Sta
 usc_title: 25
 usc_section: "900"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 900"
-generated_at: "2026-12-13T22:44:31.576Z"
+generated_at: "2026-12-13T22:45:54.455Z"
 status: "repealed"
 ---
 

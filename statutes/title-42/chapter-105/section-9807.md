@@ -3,9 +3,9 @@ title: "Section 9807 - Financial assistance requirements"
 usc_title: 42
 usc_section: "9807"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9807"
-generated_at: "2026-12-13T22:44:59.800Z"
+generated_at: "2026-12-13T22:46:20.524Z"
 status: "active"
 ---
 

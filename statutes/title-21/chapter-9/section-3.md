@@ -3,9 +3,9 @@ title: "Section 3 - Streamlined hiring authority"
 usc_title: 21
 usc_section: "3"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:32.754Z"
+generated_at: "2026-12-13T22:45:55.200Z"
 status: "active"
 ---
 

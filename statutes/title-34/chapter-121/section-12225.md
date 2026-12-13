@@ -3,9 +3,9 @@ title: "Section 12225 - Award of grants"
 usc_title: 34
 usc_section: "12225"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12225"
-generated_at: "2026-12-13T22:44:44.077Z"
+generated_at: "2026-12-13T22:46:06.075Z"
 status: "active"
 ---
 

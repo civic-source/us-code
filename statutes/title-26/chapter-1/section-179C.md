@@ -3,9 +3,9 @@ title: "Section 179C - Election to expense certain refineries"
 usc_title: 26
 usc_section: "179C"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 179C"
-generated_at: "2026-12-13T22:44:40.658Z"
+generated_at: "2026-12-13T22:46:03.026Z"
 status: "active"
 ---
 

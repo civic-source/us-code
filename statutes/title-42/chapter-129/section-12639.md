@@ -3,9 +3,9 @@ title: "Section 12639 - Evaluation"
 usc_title: 42
 usc_section: "12639"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12639"
-generated_at: "2026-12-13T22:44:59.936Z"
+generated_at: "2026-12-13T22:46:20.657Z"
 status: "active"
 ---
 

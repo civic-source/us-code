@@ -3,9 +3,9 @@ title: "Section 2321d - Considerations in furnishing military assistance"
 usc_title: 22
 usc_section: "2321d"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2321d"
-generated_at: "2026-12-13T22:44:34.350Z"
+generated_at: "2026-12-13T22:45:56.907Z"
 status: "active"
 ---
 

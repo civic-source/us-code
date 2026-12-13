@@ -3,9 +3,9 @@ title: "Section 1875 - Appropriations"
 usc_title: 42
 usc_section: "1875"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1875"
-generated_at: "2026-12-13T22:44:59.124Z"
+generated_at: "2026-12-13T22:46:19.832Z"
 status: "active"
 ---
 

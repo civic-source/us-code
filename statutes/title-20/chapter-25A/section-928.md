@@ -3,9 +3,9 @@ title: "Section 928 - School advisory committees"
 usc_title: 20
 usc_section: "928"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 928"
-generated_at: "2026-12-13T22:44:27.015Z"
+generated_at: "2026-12-13T22:45:48.691Z"
 status: "active"
 ---
 

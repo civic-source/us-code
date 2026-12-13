@@ -3,9 +3,9 @@ title: "Section 2734h - Increased accountability in assignment restrictions and 
 usc_title: 22
 usc_section: "2734h"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2734h"
-generated_at: "2026-12-13T22:44:34.474Z"
+generated_at: "2026-12-13T22:45:57.037Z"
 status: "active"
 ---
 

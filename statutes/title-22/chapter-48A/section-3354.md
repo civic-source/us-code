@@ -3,9 +3,9 @@ title: "Section 3354 - Use of Special Defense Acquisition Fund"
 usc_title: 22
 usc_section: "3354"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3354"
-generated_at: "2026-12-13T22:44:34.523Z"
+generated_at: "2026-12-13T22:45:57.095Z"
 status: "active"
 ---
 

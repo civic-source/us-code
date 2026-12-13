@@ -3,9 +3,9 @@ title: "Section 78 - Use of official grade designations required; false or misle
 usc_title: 7
 usc_section: "78"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 78"
-generated_at: "2026-12-13T22:44:12.651Z"
+generated_at: "2026-12-13T22:45:35.418Z"
 status: "active"
 ---
 

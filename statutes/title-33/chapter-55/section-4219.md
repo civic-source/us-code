@@ -3,9 +3,9 @@ title: "Section 4219 - Transferred"
 usc_title: 33
 usc_section: "4219"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4219"
-generated_at: "2026-12-13T22:44:45.048Z"
+generated_at: "2026-12-13T22:46:07.505Z"
 status: "transferred"
 ---
 

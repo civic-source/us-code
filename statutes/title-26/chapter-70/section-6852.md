@@ -3,9 +3,9 @@ title: "Section 6852 - Termination assessments in case of flagrant political exp
 usc_title: 26
 usc_section: "6852"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6852"
-generated_at: "2026-12-13T22:44:41.476Z"
+generated_at: "2026-12-13T22:46:03.893Z"
 status: "active"
 ---
 

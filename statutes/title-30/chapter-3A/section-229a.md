@@ -3,9 +3,9 @@ title: "Section 229a - Water struck while drilling for oil and gas"
 usc_title: 30
 usc_section: "229a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 229a"
-generated_at: "2026-12-13T22:44:37.093Z"
+generated_at: "2026-12-13T22:45:58.966Z"
 status: "active"
 ---
 

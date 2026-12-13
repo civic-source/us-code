@@ -3,9 +3,9 @@ title: "Section 620 - Relay services for deaf-blind individuals"
 usc_title: 47
 usc_section: "620"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 620"
-generated_at: "2026-12-13T22:45:02.305Z"
+generated_at: "2026-12-13T22:46:27.038Z"
 status: "active"
 ---
 

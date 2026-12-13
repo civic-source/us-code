@@ -3,9 +3,9 @@ title: "Section 810 - Disposition of charges arising from licenses"
 usc_title: 16
 usc_section: "810"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 810"
-generated_at: "2026-12-13T22:44:29.070Z"
+generated_at: "2026-12-13T22:45:50.866Z"
 status: "active"
 ---
 

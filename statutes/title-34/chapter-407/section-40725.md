@@ -3,9 +3,9 @@ title: "Section 40725 - National Forensic Science Commission"
 usc_title: 34
 usc_section: "40725"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40725"
-generated_at: "2026-12-13T22:44:44.143Z"
+generated_at: "2026-12-13T22:46:06.144Z"
 status: "active"
 ---
 

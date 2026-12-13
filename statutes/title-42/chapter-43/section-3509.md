@@ -3,9 +3,9 @@ title: "Section 3509 - Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(C), N
 usc_title: 42
 usc_section: "3509"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3509"
-generated_at: "2026-12-13T22:44:59.322Z"
+generated_at: "2026-12-13T22:46:20.037Z"
 status: "repealed"
 ---
 

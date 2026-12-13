@@ -3,9 +3,9 @@ title: "Section 1604 - Repealed. Pub. L. 104–201, div. A, title XVI, § 1632(a
 usc_title: 10
 usc_section: "1604"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1604"
-generated_at: "2026-12-13T22:44:16.470Z"
+generated_at: "2026-12-13T22:45:38.846Z"
 status: "repealed"
 ---
 

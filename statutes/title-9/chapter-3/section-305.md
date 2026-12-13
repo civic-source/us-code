@@ -3,9 +3,9 @@ title: "Section 305 - Relationship between the Inter-American Convention and the
 usc_title: 9
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 305"
-generated_at: "2026-12-13T22:44:13.246Z"
+generated_at: "2026-12-13T22:45:39.613Z"
 status: "active"
 ---
 

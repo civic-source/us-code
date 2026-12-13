@@ -3,9 +3,9 @@ title: "Section 11502 - Evaluation criteria and plans"
 usc_title: 40
 usc_section: "11502"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11502"
-generated_at: "2026-12-13T22:44:46.882Z"
+generated_at: "2026-12-13T22:46:10.920Z"
 status: "active"
 ---
 

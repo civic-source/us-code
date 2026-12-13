@@ -3,9 +3,9 @@ title: "Section 4537 - Lump sum payment for accrued annual leave of House employ
 usc_title: 2
 usc_section: "4537"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4537"
-generated_at: "2026-12-13T22:44:07.830Z"
+generated_at: "2026-12-13T22:45:32.317Z"
 status: "active"
 ---
 

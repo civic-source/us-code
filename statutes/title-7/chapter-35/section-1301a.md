@@ -3,9 +3,9 @@ title: "Section 1301a - References to parity prices, etc., in other laws after J
 usc_title: 7
 usc_section: "1301a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1301a"
-generated_at: "2026-12-13T22:44:12.765Z"
+generated_at: "2026-12-13T22:45:35.536Z"
 status: "active"
 ---
 

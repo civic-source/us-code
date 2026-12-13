@@ -3,9 +3,9 @@ title: "Section 2502 - Retirement"
 usc_title: 14
 usc_section: "2502"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2502"
-generated_at: "2026-12-13T22:44:19.001Z"
+generated_at: "2026-12-13T22:45:41.806Z"
 status: "active"
 ---
 

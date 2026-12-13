@@ -3,9 +3,9 @@ title: "Section 1556 - Comptroller General: reports on appropriation accounts"
 usc_title: 31
 usc_section: "1556"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1556"
-generated_at: "2026-12-13T22:44:43.504Z"
+generated_at: "2026-12-13T22:46:06.598Z"
 status: "active"
 ---
 

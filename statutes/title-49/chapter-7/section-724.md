@@ -3,9 +3,9 @@ title: "Section 724 - Renumbered §§ 1321 to 1324]"
 usc_title: 49
 usc_section: "724"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 724"
-generated_at: "2026-12-13T22:45:05.050Z"
+generated_at: "2026-12-13T22:46:25.068Z"
 status: "renumbered"
 ---
 

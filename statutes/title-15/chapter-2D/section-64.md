@@ -3,9 +3,9 @@ title: "Section 64 - Preventing compliance with subchapter; liability of control
 usc_title: 15
 usc_section: "64"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 64"
-generated_at: "2026-12-13T22:44:22.056Z"
+generated_at: "2026-12-13T22:45:44.575Z"
 status: "active"
 ---
 

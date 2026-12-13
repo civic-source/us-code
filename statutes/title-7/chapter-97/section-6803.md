@@ -3,9 +3,9 @@ title: "Section 6803 - Issuance of orders"
 usc_title: 7
 usc_section: "6803"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6803"
-generated_at: "2026-12-13T22:44:13.115Z"
+generated_at: "2026-12-13T22:45:35.889Z"
 status: "active"
 ---
 

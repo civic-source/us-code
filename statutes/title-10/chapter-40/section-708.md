@@ -3,9 +3,9 @@ title: "Section 708 - Educational leave of absence"
 usc_title: 10
 usc_section: "708"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 708"
-generated_at: "2026-12-13T22:44:16.196Z"
+generated_at: "2026-12-13T22:45:38.572Z"
 status: "active"
 ---
 

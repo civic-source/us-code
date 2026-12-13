@@ -3,9 +3,9 @@ title: "Section 483 - Notifications related to basing decision-making process"
 usc_title: 10
 usc_section: "483"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 483"
-generated_at: "2026-12-13T22:44:16.138Z"
+generated_at: "2026-12-13T22:45:38.514Z"
 status: "active"
 ---
 

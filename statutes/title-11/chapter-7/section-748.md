@@ -3,9 +3,9 @@ title: "Section 748 - Reduction of securities to money"
 usc_title: 11
 usc_section: "748"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 748"
-generated_at: "2026-12-13T22:44:19.245Z"
+generated_at: "2026-12-13T22:45:41.392Z"
 status: "active"
 ---
 

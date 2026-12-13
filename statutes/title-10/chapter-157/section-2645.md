@@ -3,9 +3,9 @@ title: "Section 2645 - Indemnification of Department of Transportation for losse
 usc_title: 10
 usc_section: "2645"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2645"
-generated_at: "2026-12-13T22:44:16.632Z"
+generated_at: "2026-12-13T22:45:39.005Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 58 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(8), 60 
 usc_title: 22
 usc_section: "58"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 58"
-generated_at: "2026-12-13T22:44:34.114Z"
+generated_at: "2026-12-13T22:45:56.688Z"
 status: "repealed"
 ---
 

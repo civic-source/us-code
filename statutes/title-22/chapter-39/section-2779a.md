@@ -3,9 +3,9 @@ title: "Section 2779a - Prohibition on incentive payments"
 usc_title: 22
 usc_section: "2779a"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2779a"
-generated_at: "2026-12-13T22:44:34.499Z"
+generated_at: "2026-12-13T22:45:57.067Z"
 status: "active"
 ---
 

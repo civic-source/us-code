@@ -3,9 +3,9 @@ title: "Section 7704 - Certain publicly traded partnerships treated as corporati
 usc_title: 26
 usc_section: "7704"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7704"
-generated_at: "2026-12-13T22:44:41.532Z"
+generated_at: "2026-12-13T22:46:03.952Z"
 status: "active"
 ---
 

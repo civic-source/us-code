@@ -3,9 +3,9 @@ title: "Section 1293 - Repealed. Pub. L. 87–189, § 3, Aug. 30, 1961, 75 Stat.
 usc_title: 28
 usc_section: "1293"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1293"
-generated_at: "2026-12-13T22:44:36.746Z"
+generated_at: "2026-12-13T22:46:00.190Z"
 status: "repealed"
 ---
 

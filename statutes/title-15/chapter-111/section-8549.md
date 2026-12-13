@@ -3,9 +3,9 @@ title: "Section 8549 - Hurricane hunter aircraft"
 usc_title: 15
 usc_section: "8549"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8549"
-generated_at: "2026-12-13T22:44:22.528Z"
+generated_at: "2026-12-13T22:45:45.018Z"
 status: "active"
 ---
 

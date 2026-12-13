@@ -3,9 +3,9 @@ title: "Section 950bb - Access to broadband telecommunications services in rural
 usc_title: 7
 usc_section: "950bb"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 950bb"
-generated_at: "2026-12-13T22:44:12.753Z"
+generated_at: "2026-12-13T22:45:35.524Z"
 status: "active"
 ---
 

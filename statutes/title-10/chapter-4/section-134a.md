@@ -3,9 +3,9 @@ title: "Section 134a - Repealed. Pub. L. 111–383, div. A, title IX, § 901(b)(
 usc_title: 10
 usc_section: "134a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 134a"
-generated_at: "2026-12-13T22:44:16.050Z"
+generated_at: "2026-12-13T22:45:38.425Z"
 status: "repealed"
 ---
 

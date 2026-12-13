@@ -3,9 +3,9 @@ title: "Section 100753 - Disposal of timber"
 usc_title: 54
 usc_section: "100753"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100753"
-generated_at: "2026-12-13T22:45:07.622Z"
+generated_at: "2026-12-13T22:46:28.673Z"
 status: "active"
 ---
 

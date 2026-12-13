@@ -3,9 +3,9 @@ title: "Section 2315b - Transparency and accountability in cost sharing for wate
 usc_title: 33
 usc_section: "2315b"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2315b"
-generated_at: "2026-12-13T22:44:44.990Z"
+generated_at: "2026-12-13T22:46:07.446Z"
 status: "active"
 ---
 

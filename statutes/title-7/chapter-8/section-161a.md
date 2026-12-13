@@ -3,9 +3,9 @@ title: "Section 161a - Omitted"
 usc_title: 7
 usc_section: "161a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 161a"
-generated_at: "2026-12-13T22:44:12.690Z"
+generated_at: "2026-12-13T22:45:35.457Z"
 status: "omitted"
 ---
 

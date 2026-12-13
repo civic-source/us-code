@@ -3,9 +3,9 @@ title: "Section 1703E - Center for Innovation for Care and Payment"
 usc_title: 38
 usc_section: "1703E"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1703E"
-generated_at: "2026-12-13T22:44:48.229Z"
+generated_at: "2026-12-13T22:46:10.237Z"
 status: "active"
 ---
 

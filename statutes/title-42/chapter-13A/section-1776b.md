@@ -3,9 +3,9 @@ title: "Section 1776b - Omitted"
 usc_title: 42
 usc_section: "1776b"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1776b"
-generated_at: "2026-12-13T22:44:59.060Z"
+generated_at: "2026-12-13T22:46:19.791Z"
 status: "omitted"
 ---
 

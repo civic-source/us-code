@@ -3,9 +3,9 @@ title: "Section 1641 - Definitions"
 usc_title: 8
 usc_section: "1641"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1641"
-generated_at: "2026-12-13T22:44:11.485Z"
+generated_at: "2026-12-13T22:45:34.183Z"
 status: "active"
 ---
 

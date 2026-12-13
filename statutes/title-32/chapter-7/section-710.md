@@ -3,9 +3,9 @@ title: "Section 710 - Accountability for property issued to the National Guard"
 usc_title: 32
 usc_section: "710"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 710"
-generated_at: "2026-12-13T22:44:44.218Z"
+generated_at: "2026-12-13T22:46:05.610Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153 - National Railroad Adjustment Board"
 usc_title: 45
 usc_section: "153"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 153"
-generated_at: "2026-12-13T22:44:51.395Z"
+generated_at: "2026-12-13T22:46:21.198Z"
 status: "active"
 ---
 

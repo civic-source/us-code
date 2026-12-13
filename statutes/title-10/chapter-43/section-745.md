@@ -3,9 +3,9 @@ title: "Section 745 - Repealed. Pub. L. 102–190, div. A, title XI, § 1114(b),
 usc_title: 10
 usc_section: "745"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 745"
-generated_at: "2026-12-13T22:44:16.200Z"
+generated_at: "2026-12-13T22:45:38.577Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4341 - Cultural experiences grants"
 usc_title: 20
 usc_section: "4341"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4341"
-generated_at: "2026-12-13T22:44:27.311Z"
+generated_at: "2026-12-13T22:45:48.977Z"
 status: "active"
 ---
 

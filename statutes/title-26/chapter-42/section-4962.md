@@ -3,9 +3,9 @@ title: "Section 4962 - Abatement of first tier taxes in certain cases"
 usc_title: 26
 usc_section: "4962"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4962"
-generated_at: "2026-12-13T22:44:41.254Z"
+generated_at: "2026-12-13T22:46:03.636Z"
 status: "active"
 ---
 

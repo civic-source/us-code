@@ -3,9 +3,9 @@ title: "Section 242j - Transferred"
 usc_title: 42
 usc_section: "242j"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 242j"
-generated_at: "2026-12-13T22:44:57.755Z"
+generated_at: "2026-12-13T22:46:18.466Z"
 status: "transferred"
 ---
 

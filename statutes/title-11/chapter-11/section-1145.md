@@ -3,9 +3,9 @@ title: "Section 1145 - Exemption from securities laws"
 usc_title: 11
 usc_section: "1145"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1145"
-generated_at: "2026-12-13T22:44:19.263Z"
+generated_at: "2026-12-13T22:45:41.410Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 506 - Organizations required to notify Secretary of intent to op
 usc_title: 26
 usc_section: "506"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 506"
-generated_at: "2026-12-13T22:44:40.871Z"
+generated_at: "2026-12-13T22:46:03.245Z"
 status: "active"
 ---
 

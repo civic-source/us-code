@@ -3,9 +3,9 @@ title: "Section 6204 - Authorities of Chief Executive Officer"
 usc_title: 22
 usc_section: "6204"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6204"
-generated_at: "2026-12-13T22:44:34.638Z"
+generated_at: "2026-12-13T22:45:57.222Z"
 status: "active"
 ---
 

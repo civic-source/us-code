@@ -3,9 +3,9 @@ title: "Section 111 - Suspension of certain provisions of this title"
 usc_title: 32
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 111"
-generated_at: "2026-12-13T22:44:44.200Z"
+generated_at: "2026-12-13T22:46:05.596Z"
 status: "active"
 ---
 

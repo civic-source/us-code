@@ -3,9 +3,9 @@ title: "Section 1703 - Repealed. Pub. L. 108–136, div. A, title VIII, § 831(a
 usc_title: 10
 usc_section: "1703"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1703"
-generated_at: "2026-12-13T22:44:16.474Z"
+generated_at: "2026-12-13T22:45:38.851Z"
 status: "repealed"
 ---
 

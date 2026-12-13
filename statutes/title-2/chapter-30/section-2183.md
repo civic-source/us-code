@@ -3,9 +3,9 @@ title: "Section 2183 - Protection of buildings and property"
 usc_title: 2
 usc_section: "2183"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2183"
-generated_at: "2026-12-13T22:44:07.817Z"
+generated_at: "2026-12-13T22:45:32.303Z"
 status: "active"
 ---
 

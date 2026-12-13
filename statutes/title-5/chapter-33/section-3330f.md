@@ -3,9 +3,9 @@ title: "Section 3330f - Government policy and supporting position data"
 usc_title: 5
 usc_section: "3330f"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3330f"
-generated_at: "2026-12-13T22:44:08.908Z"
+generated_at: "2026-12-13T22:45:31.335Z"
 status: "active"
 ---
 

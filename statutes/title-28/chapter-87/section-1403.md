@@ -3,9 +3,9 @@ title: "Section 1403 - Eminent domain"
 usc_title: 28
 usc_section: "1403"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1403"
-generated_at: "2026-12-13T22:44:36.760Z"
+generated_at: "2026-12-13T22:46:00.202Z"
 status: "active"
 ---
 

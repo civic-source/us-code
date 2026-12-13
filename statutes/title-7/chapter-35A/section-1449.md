@@ -3,9 +3,9 @@ title: "Section 1449 - Determination of price support level"
 usc_title: 7
 usc_section: "1449"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1449"
-generated_at: "2026-12-13T22:44:12.817Z"
+generated_at: "2026-12-13T22:45:35.589Z"
 status: "active"
 ---
 

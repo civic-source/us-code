@@ -3,9 +3,9 @@ title: "Section 3131 - Availability of appropriations"
 usc_title: 10
 usc_section: "3131"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3131"
-generated_at: "2026-12-13T22:44:16.742Z"
+generated_at: "2026-12-13T22:45:39.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1383a - Penalties for fraud"
 usc_title: 42
 usc_section: "1383a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1383a"
-generated_at: "2026-12-13T22:44:58.497Z"
+generated_at: "2026-12-13T22:46:19.191Z"
 status: "active"
 ---
 

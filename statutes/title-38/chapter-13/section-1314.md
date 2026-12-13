@@ -3,9 +3,9 @@ title: "Section 1314 - Supplemental dependency and indemnity compensation to chi
 usc_title: 38
 usc_section: "1314"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1314"
-generated_at: "2026-12-13T22:44:48.198Z"
+generated_at: "2026-12-13T22:46:10.208Z"
 status: "active"
 ---
 

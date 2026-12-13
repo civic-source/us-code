@@ -3,9 +3,9 @@ title: "Section 150g - Repealed. Pub. L. 106–224, title IV, § 438(a)(8), June
 usc_title: 7
 usc_section: "150g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 150g"
-generated_at: "2026-12-13T22:44:12.690Z"
+generated_at: "2026-12-13T22:45:35.456Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 292 - Suspension or discontinuance of schools"
 usc_title: 25
 usc_section: "292"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 292"
-generated_at: "2026-12-13T22:44:31.536Z"
+generated_at: "2026-12-13T22:45:54.416Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 150705 - Board of directors"
 usc_title: 36
 usc_section: "150705"
 chapter: 1507
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150705"
-generated_at: "2026-12-13T22:44:47.298Z"
+generated_at: "2026-12-13T22:46:09.319Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1644 - Application of the Federal Aviation Act and section 1518(
 usc_title: 19
 usc_section: "1644"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1644"
-generated_at: "2026-12-13T22:44:25.811Z"
+generated_at: "2026-12-13T22:45:47.216Z"
 status: "active"
 ---
 

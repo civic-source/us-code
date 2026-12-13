@@ -3,9 +3,9 @@ title: "Section 3555 - Order of notice to victims"
 usc_title: 18
 usc_section: "3555"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3555"
-generated_at: "2026-12-13T22:44:25.129Z"
+generated_at: "2026-12-13T22:45:52.061Z"
 status: "active"
 ---
 

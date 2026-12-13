@@ -3,9 +3,9 @@ title: "Section 210107 - Nonapplication of audit requirements"
 usc_title: 36
 usc_section: "210107"
 chapter: 2101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 210107"
-generated_at: "2026-12-13T22:44:47.337Z"
+generated_at: "2026-12-13T22:46:09.356Z"
 status: "active"
 ---
 

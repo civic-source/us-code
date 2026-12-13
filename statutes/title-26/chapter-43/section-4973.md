@@ -3,9 +3,9 @@ title: "Section 4973 - Tax on excess contributions to certain tax-favored accoun
 usc_title: 26
 usc_section: "4973"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4973"
-generated_at: "2026-12-13T22:44:41.259Z"
+generated_at: "2026-12-13T22:46:03.639Z"
 status: "active"
 ---
 

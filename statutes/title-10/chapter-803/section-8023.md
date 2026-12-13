@@ -3,9 +3,9 @@ title: "Section 8023 - Office of Naval Research: appropriations; time limit"
 usc_title: 10
 usc_section: "8023"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8023"
-generated_at: "2026-12-13T22:44:16.983Z"
+generated_at: "2026-12-13T22:45:39.355Z"
 status: "active"
 ---
 

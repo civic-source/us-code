@@ -3,9 +3,9 @@ title: "Section 7611 - Restrictions on church tax inquiries and examinations"
 usc_title: 26
 usc_section: "7611"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7611"
-generated_at: "2026-12-13T22:44:41.516Z"
+generated_at: "2026-12-13T22:46:03.935Z"
 status: "active"
 ---
 

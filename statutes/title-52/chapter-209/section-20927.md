@@ -3,9 +3,9 @@ title: "Section 20927 - Annual report"
 usc_title: 52
 usc_section: "20927"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20927"
-generated_at: "2026-12-13T22:45:07.850Z"
+generated_at: "2026-12-13T22:46:28.806Z"
 status: "active"
 ---
 

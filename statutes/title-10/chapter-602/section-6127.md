@@ -3,9 +3,9 @@ title: "Section 6127 - Notification of certain regulations that impact the Natio
 usc_title: 10
 usc_section: "6127"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6127"
-generated_at: "2026-12-13T22:44:16.901Z"
+generated_at: "2026-12-13T22:45:39.272Z"
 status: "active"
 ---
 

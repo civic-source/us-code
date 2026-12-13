@@ -3,9 +3,9 @@ title: "Section 3423b - Office of Non-Public Education"
 usc_title: 20
 usc_section: "3423b"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3423b"
-generated_at: "2026-12-13T22:44:27.293Z"
+generated_at: "2026-12-13T22:45:48.961Z"
 status: "active"
 ---
 

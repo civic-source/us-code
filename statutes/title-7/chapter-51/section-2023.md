@@ -3,9 +3,9 @@ title: "Section 2023 - Administrative and judicial review; restoration of rights
 usc_title: 7
 usc_section: "2023"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2023"
-generated_at: "2026-12-13T22:44:12.966Z"
+generated_at: "2026-12-13T22:45:35.740Z"
 status: "active"
 ---
 

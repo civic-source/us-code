@@ -3,9 +3,9 @@ title: "Section 883h - Employment of public vessels"
 usc_title: 33
 usc_section: "883h"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 883h"
-generated_at: "2026-12-13T22:44:44.855Z"
+generated_at: "2026-12-13T22:46:07.308Z"
 status: "active"
 ---
 

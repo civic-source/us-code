@@ -3,9 +3,9 @@ title: "Section 2926 - Operational energy"
 usc_title: 10
 usc_section: "2926"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2926"
-generated_at: "2026-12-13T22:44:16.736Z"
+generated_at: "2026-12-13T22:45:39.107Z"
 status: "active"
 ---
 

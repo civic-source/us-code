@@ -3,9 +3,9 @@ title: "Section 12 - Deposit of net realized gain of Commodity Credit Corporatio
 usc_title: 15
 usc_section: "12"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 12"
-generated_at: "2026-12-13T22:44:22.218Z"
+generated_at: "2026-12-13T22:45:44.722Z"
 status: "active"
 ---
 

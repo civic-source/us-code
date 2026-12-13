@@ -3,9 +3,9 @@ title: "Section 81m - Permission to others to use zone"
 usc_title: 19
 usc_section: "81m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 81m"
-generated_at: "2026-12-13T22:44:25.738Z"
+generated_at: "2026-12-13T22:45:47.145Z"
 status: "active"
 ---
 

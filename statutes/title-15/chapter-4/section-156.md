@@ -3,9 +3,9 @@ title: "Section 156 - Dissolution of corporation; trustees"
 usc_title: 15
 usc_section: "156"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 156"
-generated_at: "2026-12-13T22:44:22.065Z"
+generated_at: "2026-12-13T22:45:44.584Z"
 status: "active"
 ---
 

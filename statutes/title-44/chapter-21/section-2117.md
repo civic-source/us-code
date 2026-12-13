@@ -3,9 +3,9 @@ title: "Section 2117 - Limitation on liability"
 usc_title: 44
 usc_section: "2117"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2117"
-generated_at: "2026-12-13T22:44:50.559Z"
+generated_at: "2026-12-13T22:46:21.497Z"
 status: "active"
 ---
 

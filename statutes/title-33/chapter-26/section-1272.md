@@ -3,9 +3,9 @@ title: "Section 1272 - Environmental dredging"
 usc_title: 33
 usc_section: "1272"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1272"
-generated_at: "2026-12-13T22:44:44.891Z"
+generated_at: "2026-12-13T22:46:07.346Z"
 status: "active"
 ---
 

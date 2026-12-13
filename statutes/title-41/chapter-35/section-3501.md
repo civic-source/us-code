@@ -3,9 +3,9 @@ title: "Section 3501 - General"
 usc_title: 41
 usc_section: "3501"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3501"
-generated_at: "2026-12-13T22:44:50.337Z"
+generated_at: "2026-12-13T22:46:12.647Z"
 status: "active"
 ---
 

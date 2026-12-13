@@ -3,9 +3,9 @@ title: "Section 2383 - Renumbered § 4508]"
 usc_title: 10
 usc_section: "2383"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2383"
-generated_at: "2026-12-13T22:44:16.586Z"
+generated_at: "2026-12-13T22:45:38.963Z"
 status: "renumbered"
 ---
 

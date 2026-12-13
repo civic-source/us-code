@@ -3,9 +3,9 @@ title: "Section 9545 - Report on Russian Federation influence on elections in Eu
 usc_title: 22
 usc_section: "9545"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9545"
-generated_at: "2026-12-13T22:44:34.763Z"
+generated_at: "2026-12-13T22:45:57.342Z"
 status: "active"
 ---
 

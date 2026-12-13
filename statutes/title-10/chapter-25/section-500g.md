@@ -3,9 +3,9 @@ title: "Section 500g - Integration of electronic warfare into Tier 1 and Tier 2 
 usc_title: 10
 usc_section: "500g"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 500g"
-generated_at: "2026-12-13T22:44:16.147Z"
+generated_at: "2026-12-13T22:45:38.523Z"
 status: "active"
 ---
 

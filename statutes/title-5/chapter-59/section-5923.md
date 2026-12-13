@@ -3,9 +3,9 @@ title: "Section 5923 - Quarters allowances"
 usc_title: 5
 usc_section: "5923"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5923"
-generated_at: "2026-12-13T22:44:09.040Z"
+generated_at: "2026-12-13T22:45:31.471Z"
 status: "active"
 ---
 

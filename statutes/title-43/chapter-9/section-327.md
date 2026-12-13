@@ -3,9 +3,9 @@ title: "Section 327 - Filing irrigation plan; association of entrymen"
 usc_title: 43
 usc_section: "327"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 327"
-generated_at: "2026-12-13T22:44:50.932Z"
+generated_at: "2026-12-13T22:46:13.887Z"
 status: "active"
 ---
 

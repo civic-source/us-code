@@ -3,9 +3,9 @@ title: "Section 6331 - Definitions"
 usc_title: 5
 usc_section: "6331"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6331"
-generated_at: "2026-12-13T22:44:09.060Z"
+generated_at: "2026-12-13T22:45:31.493Z"
 status: "active"
 ---
 

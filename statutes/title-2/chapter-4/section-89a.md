@@ -3,9 +3,9 @@ title: "Section 89a - Transferred"
 usc_title: 2
 usc_section: "89a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 89a"
-generated_at: "2026-12-13T22:44:07.676Z"
+generated_at: "2026-12-13T22:45:32.174Z"
 status: "transferred"
 ---
 

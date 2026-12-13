@@ -3,9 +3,9 @@ title: "Section 934A - Repealed. Pub. L. 99–514, title XII, § 1275(c)(3), Oct
 usc_title: 26
 usc_section: "934A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 934A"
-generated_at: "2026-12-13T22:44:41.001Z"
+generated_at: "2026-12-13T22:46:03.378Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2310 - Renumbered § 4751]"
 usc_title: 10
 usc_section: "2310"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2310"
-generated_at: "2026-12-13T22:44:16.574Z"
+generated_at: "2026-12-13T22:45:38.952Z"
 status: "renumbered"
 ---
 

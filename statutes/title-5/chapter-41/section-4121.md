@@ -3,9 +3,9 @@ title: "Section 4121 - Specific training programs"
 usc_title: 5
 usc_section: "4121"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4121"
-generated_at: "2026-12-13T22:44:08.931Z"
+generated_at: "2026-12-13T22:45:31.357Z"
 status: "active"
 ---
 

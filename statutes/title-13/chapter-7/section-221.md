@@ -3,9 +3,9 @@ title: "Section 221 - Refusal or neglect to answer questions; false answers"
 usc_title: 13
 usc_section: "221"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 221"
-generated_at: "2026-12-13T22:44:18.657Z"
+generated_at: "2026-12-13T22:45:41.488Z"
 status: "active"
 ---
 

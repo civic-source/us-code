@@ -3,9 +3,9 @@ title: "Section 2911 - Energy policy of the Department of Defense"
 usc_title: 10
 usc_section: "2911"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2911"
-generated_at: "2026-12-13T22:44:16.722Z"
+generated_at: "2026-12-13T22:45:39.094Z"
 status: "active"
 ---
 

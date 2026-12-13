@@ -3,9 +3,9 @@ title: "Section 8955 - Information to individuals eligible to enroll"
 usc_title: 5
 usc_section: "8955"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8955"
-generated_at: "2026-12-13T22:44:09.213Z"
+generated_at: "2026-12-13T22:45:31.644Z"
 status: "active"
 ---
 

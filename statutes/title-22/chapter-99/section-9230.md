@@ -3,9 +3,9 @@ title: "Section 9230 - Codification of sanctions with respect to North Korean ac
 usc_title: 22
 usc_section: "9230"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9230"
-generated_at: "2026-12-13T22:44:34.749Z"
+generated_at: "2026-12-13T22:45:57.326Z"
 status: "active"
 ---
 

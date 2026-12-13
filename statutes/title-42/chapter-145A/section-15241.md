@@ -3,9 +3,9 @@ title: "Section 15241 - Transferred"
 usc_title: 42
 usc_section: "15241"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15241"
-generated_at: "2026-12-13T22:45:00.017Z"
+generated_at: "2026-12-13T22:46:20.736Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2632 - Transportation to and from certain places of employment a
 usc_title: 10
 usc_section: "2632"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2632"
-generated_at: "2026-12-13T22:44:16.626Z"
+generated_at: "2026-12-13T22:45:38.999Z"
 status: "active"
 ---
 

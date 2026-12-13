@@ -3,9 +3,9 @@ title: "Section 1741a - Special Envoy for Hostage Affairs"
 usc_title: 22
 usc_section: "1741a"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1741a"
-generated_at: "2026-12-13T22:44:34.249Z"
+generated_at: "2026-12-13T22:45:56.811Z"
 status: "active"
 ---
 

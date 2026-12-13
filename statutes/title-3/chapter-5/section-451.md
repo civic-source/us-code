@@ -3,9 +3,9 @@ title: "Section 451 - Procedure for consideration of alleged violations"
 usc_title: 3
 usc_section: "451"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 451"
-generated_at: "2026-12-13T22:44:07.985Z"
+generated_at: "2026-12-13T22:45:30.407Z"
 status: "active"
 ---
 

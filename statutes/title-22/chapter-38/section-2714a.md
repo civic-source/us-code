@@ -3,9 +3,9 @@ title: "Section 2714a - Revocation or denial of passport in case of certain unpa
 usc_title: 22
 usc_section: "2714a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2714a"
-generated_at: "2026-12-13T22:44:34.466Z"
+generated_at: "2026-12-13T22:45:57.028Z"
 status: "active"
 ---
 

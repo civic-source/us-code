@@ -3,9 +3,9 @@ title: "Section 81k - Agreements as to use of property"
 usc_title: 19
 usc_section: "81k"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 81k"
-generated_at: "2026-12-13T22:44:25.738Z"
+generated_at: "2026-12-13T22:45:47.145Z"
 status: "active"
 ---
 

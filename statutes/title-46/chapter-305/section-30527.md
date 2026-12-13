@@ -3,9 +3,9 @@ title: "Section 30527 - Provisions limiting liability for personal injury or dea
 usc_title: 46
 usc_section: "30527"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30527"
-generated_at: "2026-12-13T22:45:02.896Z"
+generated_at: "2026-12-13T22:46:23.761Z"
 status: "active"
 ---
 

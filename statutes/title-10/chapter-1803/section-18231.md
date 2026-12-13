@@ -3,9 +3,9 @@ title: "Section 18231 - Purpose"
 usc_title: 10
 usc_section: "18231"
 chapter: 1803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18231"
-generated_at: "2026-12-13T22:44:17.216Z"
+generated_at: "2026-12-13T22:45:39.574Z"
 status: "active"
 ---
 

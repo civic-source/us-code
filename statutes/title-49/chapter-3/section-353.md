@@ -3,9 +3,9 @@ title: "Section 353 - Toxicological testing of officers and employees"
 usc_title: 49
 usc_section: "353"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 353"
-generated_at: "2026-12-13T22:45:05.044Z"
+generated_at: "2026-12-13T22:46:25.062Z"
 status: "active"
 ---
 

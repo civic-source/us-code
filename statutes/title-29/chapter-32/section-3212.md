@@ -3,9 +3,9 @@ title: "Section 3212 - Authorization of appropriations"
 usc_title: 29
 usc_section: "3212"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3212"
-generated_at: "2026-12-13T22:44:37.945Z"
+generated_at: "2026-12-13T22:45:59.712Z"
 status: "active"
 ---
 

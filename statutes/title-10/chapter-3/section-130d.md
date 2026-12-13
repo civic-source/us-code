@@ -3,9 +3,9 @@ title: "Section 130d - Treatment under Freedom of Information Act of certain con
 usc_title: 10
 usc_section: "130d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 130d"
-generated_at: "2026-12-13T22:44:16.042Z"
+generated_at: "2026-12-13T22:45:38.413Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff.
 usc_title: 7
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 10"
-generated_at: "2026-12-13T22:44:12.636Z"
+generated_at: "2026-12-13T22:45:35.402Z"
 status: "repealed"
 ---
 

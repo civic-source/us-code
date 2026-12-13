@@ -3,9 +3,9 @@ title: "Section 613 - Establishment of senior level positions"
 usc_title: 2
 usc_section: "613"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 613"
-generated_at: "2026-12-13T22:44:07.721Z"
+generated_at: "2026-12-13T22:45:32.215Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1253 - Interstate cooperation and uniform laws"
 usc_title: 33
 usc_section: "1253"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1253"
-generated_at: "2026-12-13T22:44:44.881Z"
+generated_at: "2026-12-13T22:46:07.336Z"
 status: "active"
 ---
 

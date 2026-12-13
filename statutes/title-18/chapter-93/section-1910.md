@@ -3,9 +3,9 @@ title: "Section 1910 - Nepotism in appointment of receiver or trustee"
 usc_title: 18
 usc_section: "1910"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1910"
-generated_at: "2026-12-13T22:44:25.034Z"
+generated_at: "2026-12-13T22:45:51.966Z"
 status: "active"
 ---
 

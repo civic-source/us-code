@@ -3,9 +3,9 @@ title: "Section 2311 - Agreements with States"
 usc_title: 19
 usc_section: "2311"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2311"
-generated_at: "2026-12-13T22:44:25.886Z"
+generated_at: "2026-12-13T22:45:47.291Z"
 status: "active"
 ---
 

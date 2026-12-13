@@ -3,9 +3,9 @@ title: "Section 6291 - Definitions"
 usc_title: 42
 usc_section: "6291"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6291"
-generated_at: "2026-12-13T22:44:59.533Z"
+generated_at: "2026-12-13T22:46:20.244Z"
 status: "active"
 ---
 

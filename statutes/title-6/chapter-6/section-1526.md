@@ -3,9 +3,9 @@ title: "Section 1526 - Inventory of cryptographic systems; migration to post-qua
 usc_title: 6
 usc_section: "1526"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 1526"
-generated_at: "2026-12-13T22:44:10.977Z"
+generated_at: "2026-12-13T22:45:39.999Z"
 status: "active"
 ---
 

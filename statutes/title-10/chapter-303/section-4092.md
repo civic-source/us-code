@@ -3,9 +3,9 @@ title: "Section 4092 - Personnel management authority to attract experts in scie
 usc_title: 10
 usc_section: "4092"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4092"
-generated_at: "2026-12-13T22:44:16.812Z"
+generated_at: "2026-12-13T22:45:39.179Z"
 status: "active"
 ---
 

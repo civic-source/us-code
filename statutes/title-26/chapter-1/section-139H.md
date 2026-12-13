@@ -3,9 +3,9 @@ title: "Section 139H - Interest received in action to recover property seized by
 usc_title: 26
 usc_section: "139H"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 139H"
-generated_at: "2026-12-13T22:44:40.551Z"
+generated_at: "2026-12-13T22:46:02.933Z"
 status: "active"
 ---
 

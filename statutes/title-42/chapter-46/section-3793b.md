@@ -3,9 +3,9 @@ title: "Section 3793b - Repealed. Pub. L. 98–473, title II, § 609D(b), Oct. 1
 usc_title: 42
 usc_section: "3793b"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3793b"
-generated_at: "2026-12-13T22:44:59.339Z"
+generated_at: "2026-12-13T22:46:20.056Z"
 status: "repealed"
 ---
 

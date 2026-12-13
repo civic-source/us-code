@@ -3,9 +3,9 @@ title: "Section 3605 - Authority to acquire consumption-based solutions"
 usc_title: 10
 usc_section: "3605"
 chapter: 253
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3605"
-generated_at: "2026-12-13T22:44:16.770Z"
+generated_at: "2026-12-13T22:45:39.141Z"
 status: "active"
 ---
 

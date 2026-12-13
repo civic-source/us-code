@@ -3,9 +3,9 @@ title: "Section 2301 - Establishment of Board; membership"
 usc_title: 44
 usc_section: "2301"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2301"
-generated_at: "2026-12-13T22:44:50.562Z"
+generated_at: "2026-12-13T22:46:21.499Z"
 status: "active"
 ---
 

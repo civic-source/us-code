@@ -3,9 +3,9 @@ title: "Section 80509 - Records and inspection"
 usc_title: 36
 usc_section: "80509"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 80509"
-generated_at: "2026-12-13T22:44:47.280Z"
+generated_at: "2026-12-13T22:46:09.302Z"
 status: "active"
 ---
 

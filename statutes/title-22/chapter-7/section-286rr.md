@@ -3,9 +3,9 @@ title: "Section 286rr - Approval to sell a limited amount of the Fund’s gold"
 usc_title: 22
 usc_section: "286rr"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286rr"
-generated_at: "2026-12-13T22:44:34.175Z"
+generated_at: "2026-12-13T22:45:56.739Z"
 status: "active"
 ---
 

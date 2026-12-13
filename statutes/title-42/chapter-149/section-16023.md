@@ -3,9 +3,9 @@ title: "Section 16023 - Project organization"
 usc_title: 42
 usc_section: "16023"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16023"
-generated_at: "2026-12-13T22:45:00.034Z"
+generated_at: "2026-12-13T22:46:20.752Z"
 status: "active"
 ---
 

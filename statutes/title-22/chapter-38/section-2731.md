@@ -3,9 +3,9 @@ title: "Section 2731 - Monitoring and combating anti-Semitism"
 usc_title: 22
 usc_section: "2731"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2731"
-generated_at: "2026-12-13T22:44:34.471Z"
+generated_at: "2026-12-13T22:45:57.032Z"
 status: "active"
 ---
 

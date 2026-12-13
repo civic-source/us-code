@@ -3,9 +3,9 @@ title: "Section 8942 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "8942"
 chapter: 895
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8942"
-generated_at: "2026-12-13T22:44:17.083Z"
+generated_at: "2026-12-13T22:45:39.453Z"
 status: "active"
 ---
 

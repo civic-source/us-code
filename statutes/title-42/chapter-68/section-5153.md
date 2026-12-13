@@ -3,9 +3,9 @@ title: "Section 5153 - Priority to certain applications for public facility and 
 usc_title: 42
 usc_section: "5153"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5153"
-generated_at: "2026-12-13T22:44:59.442Z"
+generated_at: "2026-12-13T22:46:20.157Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1829b - Retention of records by insured depository institutions"
 usc_title: 12
 usc_section: "1829b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1829b"
-generated_at: "2026-12-13T22:44:20.496Z"
+generated_at: "2026-12-13T22:45:43.039Z"
 status: "active"
 ---
 

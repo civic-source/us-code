@@ -3,9 +3,9 @@ title: "Section 3208 - Outreach responsibilities"
 usc_title: 33
 usc_section: "3208"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3208"
-generated_at: "2026-12-13T22:44:45.028Z"
+generated_at: "2026-12-13T22:46:07.485Z"
 status: "active"
 ---
 

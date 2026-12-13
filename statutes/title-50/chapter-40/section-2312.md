@@ -3,9 +3,9 @@ title: "Section 2312 - Repealed. Pub. L. 109–163, div. A, title X, § 1034, Ja
 usc_title: 50
 usc_section: "2312"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2312"
-generated_at: "2026-12-13T22:45:03.741Z"
+generated_at: "2026-12-13T22:46:26.453Z"
 status: "repealed"
 ---
 

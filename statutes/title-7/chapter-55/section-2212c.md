@@ -3,9 +3,9 @@ title: "Section 2212c - Repealed. Pub. L. 103–354, title II, §§ 218(e)(2)–
 usc_title: 7
 usc_section: "2212c"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2212c"
-generated_at: "2026-12-13T22:44:12.997Z"
+generated_at: "2026-12-13T22:45:35.773Z"
 status: "repealed"
 ---
 

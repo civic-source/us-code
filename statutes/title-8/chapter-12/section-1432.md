@@ -3,9 +3,9 @@ title: "Section 1432 - Repealed. Pub. L. 106–395, title I, § 103(a), Oct. 30,
 usc_title: 8
 usc_section: "1432"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1432"
-generated_at: "2026-12-13T22:44:11.462Z"
+generated_at: "2026-12-13T22:45:34.159Z"
 status: "repealed"
 ---
 

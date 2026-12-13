@@ -3,9 +3,9 @@ title: "Section 2592b - Repealed. Pub. L. 103–199, title IV, § 403(a)(1), (b)
 usc_title: 22
 usc_section: "2592b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2592b"
-generated_at: "2026-12-13T22:44:34.423Z"
+generated_at: "2026-12-13T22:45:56.983Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 48 - Information and assistance from departments"
 usc_title: 15
 usc_section: "48"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 48"
-generated_at: "2026-12-13T22:44:21.938Z"
+generated_at: "2026-12-13T22:45:44.460Z"
 status: "active"
 ---
 

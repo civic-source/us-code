@@ -3,9 +3,9 @@ title: "Section 200304 - Statement of estimated requirements"
 usc_title: 54
 usc_section: "200304"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200304"
-generated_at: "2026-12-13T22:45:07.654Z"
+generated_at: "2026-12-13T22:46:28.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1551 - Repealed. Aug. 2, 1954, ch. 649, title VIII, § 802(b), 6
 usc_title: 42
 usc_section: "1551"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1551"
-generated_at: "2026-12-13T22:44:59.010Z"
+generated_at: "2026-12-13T22:46:19.739Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1730i - Repealed. Pub. L. 101–73, title IV, § 407, Aug. 9, 19
 usc_title: 12
 usc_section: "1730i"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1730i"
-generated_at: "2026-12-13T22:44:20.408Z"
+generated_at: "2026-12-13T22:45:42.954Z"
 status: "repealed"
 ---
 

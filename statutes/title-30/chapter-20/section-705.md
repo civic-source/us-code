@@ -3,9 +3,9 @@ title: "Section 705 - Purchase price of conveyed interest; installment payments"
 usc_title: 30
 usc_section: "705"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 705"
-generated_at: "2026-12-13T22:44:37.107Z"
+generated_at: "2026-12-13T22:45:58.975Z"
 status: "active"
 ---
 

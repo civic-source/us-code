@@ -3,9 +3,9 @@ title: "Section 1490q - Disaster assistance"
 usc_title: 42
 usc_section: "1490q"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490q"
-generated_at: "2026-12-13T22:44:59.003Z"
+generated_at: "2026-12-13T22:46:19.735Z"
 status: "active"
 ---
 

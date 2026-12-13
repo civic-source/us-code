@@ -3,9 +3,9 @@ title: "Section 2371 - Repealed. Pub. L. 114–113, div. M, title VII, § 701(d)
 usc_title: 50
 usc_section: "2371"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2371"
-generated_at: "2026-12-13T22:45:03.748Z"
+generated_at: "2026-12-13T22:46:26.458Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40501 - Biomedical research joint working group"
 usc_title: 51
 usc_section: "40501"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40501"
-generated_at: "2026-12-13T22:45:08.086Z"
+generated_at: "2026-12-13T22:46:28.423Z"
 status: "active"
 ---
 

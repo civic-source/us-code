@@ -3,9 +3,9 @@ title: "Section 403i - Secretary of the Interior authorized to purchase necessar
 usc_title: 16
 usc_section: "403i"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 403i"
-generated_at: "2026-12-13T22:44:28.765Z"
+generated_at: "2026-12-13T22:45:50.550Z"
 status: "active"
 ---
 

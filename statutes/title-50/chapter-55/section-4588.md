@@ -3,9 +3,9 @@ title: "Section 4588 - Exemption from disclosure"
 usc_title: 50
 usc_section: "4588"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4588"
-generated_at: "2026-12-13T22:45:03.940Z"
+generated_at: "2026-12-13T22:46:26.659Z"
 status: "active"
 ---
 

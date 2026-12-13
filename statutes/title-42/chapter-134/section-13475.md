@@ -3,9 +3,9 @@ title: "Section 13475 - Fuel cells"
 usc_title: 42
 usc_section: "13475"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13475"
-generated_at: "2026-12-13T22:44:59.989Z"
+generated_at: "2026-12-13T22:46:20.710Z"
 status: "active"
 ---
 

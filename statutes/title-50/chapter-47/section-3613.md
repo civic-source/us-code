@@ -3,9 +3,9 @@ title: "Section 3613 - Misuse of Agency name, initials, or seal"
 usc_title: 50
 usc_section: "3613"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3613"
-generated_at: "2026-12-13T22:45:03.874Z"
+generated_at: "2026-12-13T22:46:26.593Z"
 status: "active"
 ---
 

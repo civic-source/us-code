@@ -3,9 +3,9 @@ title: "Section 42107 - Refusal of clearance and entry"
 usc_title: 46
 usc_section: "42107"
 chapter: 421
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 42107"
-generated_at: "2026-12-13T22:45:02.920Z"
+generated_at: "2026-12-13T22:46:23.785Z"
 status: "active"
 ---
 

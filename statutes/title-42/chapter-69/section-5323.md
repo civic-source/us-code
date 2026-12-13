@@ -3,9 +3,9 @@ title: "Section 5323 - Preservation and reinvestment for community enhancement"
 usc_title: 42
 usc_section: "5323"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5323"
-generated_at: "2026-12-13T22:44:59.491Z"
+generated_at: "2026-12-13T22:46:20.202Z"
 status: "active"
 ---
 

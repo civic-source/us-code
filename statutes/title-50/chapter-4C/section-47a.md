@@ -3,9 +3,9 @@ title: "Section 47a - Information concerning illegal introduction, manufacture, 
 usc_title: 50
 usc_section: "47a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 47a"
-generated_at: "2026-12-13T22:45:03.625Z"
+generated_at: "2026-12-13T22:46:26.339Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9615 - Presidential delegation and assignment of duties or power
 usc_title: 42
 usc_section: "9615"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9615"
-generated_at: "2026-12-13T22:44:59.787Z"
+generated_at: "2026-12-13T22:46:20.513Z"
 status: "active"
 ---
 

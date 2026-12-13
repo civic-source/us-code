@@ -3,9 +3,9 @@ title: "Section 1660f - Community Health Representatives"
 usc_title: 25
 usc_section: "1660f"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1660f"
-generated_at: "2026-12-13T22:44:31.613Z"
+generated_at: "2026-12-13T22:45:54.492Z"
 status: "active"
 ---
 

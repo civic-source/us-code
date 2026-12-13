@@ -3,9 +3,9 @@ title: "Section 402 - No validity or enforceability"
 usc_title: 9
 usc_section: "402"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 402"
-generated_at: "2026-12-13T22:44:13.246Z"
+generated_at: "2026-12-13T22:45:39.613Z"
 status: "active"
 ---
 

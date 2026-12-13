@@ -3,9 +3,9 @@ title: "Section 2867 - Energy monitoring and utility control system specificatio
 usc_title: 10
 usc_section: "2867"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2867"
-generated_at: "2026-12-13T22:44:16.713Z"
+generated_at: "2026-12-13T22:45:39.085Z"
 status: "active"
 ---
 

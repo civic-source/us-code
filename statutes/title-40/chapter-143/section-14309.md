@@ -3,9 +3,9 @@ title: "Section 14309 - Personal financial interests"
 usc_title: 40
 usc_section: "14309"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14309"
-generated_at: "2026-12-13T22:44:46.885Z"
+generated_at: "2026-12-13T22:46:10.923Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 102303 - National Park System Advisory Board"
 usc_title: 54
 usc_section: "102303"
 chapter: 1023
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 102303"
-generated_at: "2026-12-13T22:45:07.636Z"
+generated_at: "2026-12-13T22:46:28.687Z"
 status: "active"
 ---
 

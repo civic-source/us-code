@@ -3,9 +3,9 @@ title: "Section 1535 - Least burdensome option or explanation required"
 usc_title: 2
 usc_section: "1535"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1535"
-generated_at: "2026-12-13T22:44:07.781Z"
+generated_at: "2026-12-13T22:45:32.265Z"
 status: "active"
 ---
 

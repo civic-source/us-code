@@ -3,9 +3,9 @@ title: "Section 286w - Denial of membership or other status in Fund for Palestin
 usc_title: 22
 usc_section: "286w"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286w"
-generated_at: "2026-12-13T22:44:34.173Z"
+generated_at: "2026-12-13T22:45:56.738Z"
 status: "active"
 ---
 

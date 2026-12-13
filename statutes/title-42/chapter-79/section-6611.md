@@ -3,9 +3,9 @@ title: "Section 6611 - Establishment of Office"
 usc_title: 42
 usc_section: "6611"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6611"
-generated_at: "2026-12-13T22:44:59.575Z"
+generated_at: "2026-12-13T22:46:20.298Z"
 status: "active"
 ---
 

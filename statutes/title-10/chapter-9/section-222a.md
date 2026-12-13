@@ -3,9 +3,9 @@ title: "Section 222a - Unfunded priorities of the armed forces and combatant com
 usc_title: 10
 usc_section: "222a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 222a"
-generated_at: "2026-12-13T22:44:16.087Z"
+generated_at: "2026-12-13T22:45:38.462Z"
 status: "active"
 ---
 

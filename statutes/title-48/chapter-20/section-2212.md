@@ -3,9 +3,9 @@ title: "Section 2212 - Position of Revitalization Coordinator"
 usc_title: 48
 usc_section: "2212"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2212"
-generated_at: "2026-12-13T22:45:06.092Z"
+generated_at: "2026-12-13T22:46:23.214Z"
 status: "active"
 ---
 

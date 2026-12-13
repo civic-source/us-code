@@ -3,9 +3,9 @@ title: "Section 1306 - Premium rates"
 usc_title: 29
 usc_section: "1306"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1306"
-generated_at: "2026-12-13T22:44:37.876Z"
+generated_at: "2026-12-13T22:45:59.647Z"
 status: "active"
 ---
 

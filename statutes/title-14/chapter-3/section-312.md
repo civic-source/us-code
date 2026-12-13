@@ -3,9 +3,9 @@ title: "Section 312 - Western Alaska Oil Spill Planning Criteria Program"
 usc_title: 14
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 312"
-generated_at: "2026-12-13T22:44:18.946Z"
+generated_at: "2026-12-13T22:45:41.757Z"
 status: "active"
 ---
 

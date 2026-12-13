@@ -3,9 +3,9 @@ title: "Section 2761 - Oil pollution research and development program"
 usc_title: 33
 usc_section: "2761"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2761"
-generated_at: "2026-12-13T22:44:45.017Z"
+generated_at: "2026-12-13T22:46:07.474Z"
 status: "active"
 ---
 

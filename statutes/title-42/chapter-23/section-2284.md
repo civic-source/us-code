@@ -3,9 +3,9 @@ title: "Section 2284 - Sabotage of nuclear facilities or fuel"
 usc_title: 42
 usc_section: "2284"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2284"
-generated_at: "2026-12-13T22:44:59.218Z"
+generated_at: "2026-12-13T22:46:19.928Z"
 status: "active"
 ---
 

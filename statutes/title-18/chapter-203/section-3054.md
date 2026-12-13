@@ -3,9 +3,9 @@ title: "Section 3054 - Repealed. Pub. L. 97–79, § 9(b)(3), Nov. 16, 1981, 95 
 usc_title: 18
 usc_section: "3054"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3054"
-generated_at: "2026-12-13T22:44:25.095Z"
+generated_at: "2026-12-13T22:45:52.027Z"
 status: "repealed"
 ---
 

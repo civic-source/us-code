@@ -3,9 +3,9 @@ title: "Section 6414 - High-level contacts with nongovernmental organizations"
 usc_title: 22
 usc_section: "6414"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6414"
-generated_at: "2026-12-13T22:44:34.648Z"
+generated_at: "2026-12-13T22:45:57.232Z"
 status: "active"
 ---
 

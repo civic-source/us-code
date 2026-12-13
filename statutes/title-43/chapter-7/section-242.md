@@ -3,9 +3,9 @@ title: "Section 242 - Repealed. Oct. 17, 1940, ch. 888, article V, § 503(3), 54
 usc_title: 43
 usc_section: "242"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 242"
-generated_at: "2026-12-13T22:44:50.922Z"
+generated_at: "2026-12-13T22:46:13.880Z"
 status: "repealed"
 ---
 

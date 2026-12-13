@@ -3,9 +3,9 @@ title: "Section 1761a - Streamlining the Forest Service process for consideratio
 usc_title: 43
 usc_section: "1761a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1761a"
-generated_at: "2026-12-13T22:44:51.067Z"
+generated_at: "2026-12-13T22:46:14.029Z"
 status: "active"
 ---
 

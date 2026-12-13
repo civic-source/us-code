@@ -3,9 +3,9 @@ title: "Section 2a - Reapportionment of Representatives; time and manner; existi
 usc_title: 2
 usc_section: "2a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2a"
-generated_at: "2026-12-13T22:44:07.649Z"
+generated_at: "2026-12-13T22:45:32.153Z"
 status: "active"
 ---
 

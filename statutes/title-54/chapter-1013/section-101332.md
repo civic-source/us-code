@@ -3,9 +3,9 @@ title: "Section 101332 - General authority of Secretary"
 usc_title: 54
 usc_section: "101332"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101332"
-generated_at: "2026-12-13T22:45:07.628Z"
+generated_at: "2026-12-13T22:46:28.679Z"
 status: "active"
 ---
 

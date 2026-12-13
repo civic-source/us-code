@@ -3,9 +3,9 @@ title: "Section 1379e - Assistance in purchase and sale of marketing certificate
 usc_title: 7
 usc_section: "1379e"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1379e"
-generated_at: "2026-12-13T22:44:12.791Z"
+generated_at: "2026-12-13T22:45:35.560Z"
 status: "active"
 ---
 

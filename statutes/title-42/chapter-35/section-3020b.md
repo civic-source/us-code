@@ -3,9 +3,9 @@ title: "Section 3020b - Reduction of paperwork"
 usc_title: 42
 usc_section: "3020b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3020b"
-generated_at: "2026-12-13T22:44:59.266Z"
+generated_at: "2026-12-13T22:46:19.977Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 343 - Misbranded food"
 usc_title: 21
 usc_section: "343"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 343"
-generated_at: "2026-12-13T22:44:32.655Z"
+generated_at: "2026-12-13T22:45:55.102Z"
 status: "active"
 ---
 

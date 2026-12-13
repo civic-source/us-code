@@ -3,9 +3,9 @@ title: "Section 4006 - Other bases for promoting or increasing pay"
 usc_title: 22
 usc_section: "4006"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4006"
-generated_at: "2026-12-13T22:44:34.554Z"
+generated_at: "2026-12-13T22:45:57.132Z"
 status: "active"
 ---
 

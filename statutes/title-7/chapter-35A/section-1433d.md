@@ -3,9 +3,9 @@ title: "Section 1433d - Omitted"
 usc_title: 7
 usc_section: "1433d"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1433d"
-generated_at: "2026-12-13T22:44:12.803Z"
+generated_at: "2026-12-13T22:45:35.574Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1326 - Payments"
 usc_title: 11
 usc_section: "1326"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1326"
-generated_at: "2026-12-13T22:44:19.276Z"
+generated_at: "2026-12-13T22:45:41.422Z"
 status: "active"
 ---
 

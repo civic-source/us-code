@@ -3,9 +3,9 @@ title: "Section 3343 - Transactions requiring services of State licensed apprais
 usc_title: 12
 usc_section: "3343"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3343"
-generated_at: "2026-12-13T22:44:20.594Z"
+generated_at: "2026-12-13T22:45:43.134Z"
 status: "active"
 ---
 

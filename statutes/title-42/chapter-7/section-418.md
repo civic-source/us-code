@@ -3,9 +3,9 @@ title: "Section 418 - Voluntary agreements for coverage of State and local emplo
 usc_title: 42
 usc_section: "418"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 418"
-generated_at: "2026-12-13T22:44:58.268Z"
+generated_at: "2026-12-13T22:46:18.964Z"
 status: "active"
 ---
 

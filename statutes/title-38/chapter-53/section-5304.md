@@ -3,9 +3,9 @@ title: "Section 5304 - Prohibition against duplication of benefits"
 usc_title: 38
 usc_section: "5304"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5304"
-generated_at: "2026-12-13T22:44:48.454Z"
+generated_at: "2026-12-13T22:46:10.453Z"
 status: "active"
 ---
 

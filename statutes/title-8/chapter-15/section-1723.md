@@ -3,9 +3,9 @@ title: "Section 1723 - Commission on Interoperable Data Sharing"
 usc_title: 8
 usc_section: "1723"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1723"
-generated_at: "2026-12-13T22:44:11.488Z"
+generated_at: "2026-12-13T22:45:34.186Z"
 status: "active"
 ---
 

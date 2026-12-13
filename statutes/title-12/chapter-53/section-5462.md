@@ -3,9 +3,9 @@ title: "Section 5462 - Definitions"
 usc_title: 12
 usc_section: "5462"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5462"
-generated_at: "2026-12-13T22:44:20.684Z"
+generated_at: "2026-12-13T22:45:43.224Z"
 status: "active"
 ---
 

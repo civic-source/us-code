@@ -3,9 +3,9 @@ title: "Section 143 - Repealed. Pub. L. 86–533, § 1(14), June 29, 1960, 74 St
 usc_title: 43
 usc_section: "143"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 143"
-generated_at: "2026-12-13T22:44:50.919Z"
+generated_at: "2026-12-13T22:46:13.878Z"
 status: "repealed"
 ---
 

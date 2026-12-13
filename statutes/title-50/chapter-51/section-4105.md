@@ -3,9 +3,9 @@ title: "Section 4105 - Prisoners of war"
 usc_title: 50
 usc_section: "4105"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4105"
-generated_at: "2026-12-13T22:45:03.900Z"
+generated_at: "2026-12-13T22:46:26.619Z"
 status: "active"
 ---
 

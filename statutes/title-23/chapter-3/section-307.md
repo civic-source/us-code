@@ -3,9 +3,9 @@ title: "Section 307 - Repealed. Pub. L. 105–178, title V, § 5119(b), June 9, 
 usc_title: 23
 usc_section: "307"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 307"
-generated_at: "2026-12-13T22:44:32.089Z"
+generated_at: "2026-12-13T22:45:53.957Z"
 status: "repealed"
 ---
 

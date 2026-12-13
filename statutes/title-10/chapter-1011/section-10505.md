@@ -3,9 +3,9 @@ title: "Section 10505 - Vice Chief of the National Guard Bureau"
 usc_title: 10
 usc_section: "10505"
 chapter: 1011
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10505"
-generated_at: "2026-12-13T22:44:17.156Z"
+generated_at: "2026-12-13T22:45:39.521Z"
 status: "active"
 ---
 

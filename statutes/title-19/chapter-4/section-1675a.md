@@ -3,9 +3,9 @@ title: "Section 1675a - Special rules for section 1675(b) and 1675(c) reviews"
 usc_title: 19
 usc_section: "1675a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1675a"
-generated_at: "2026-12-13T22:44:25.822Z"
+generated_at: "2026-12-13T22:45:47.230Z"
 status: "active"
 ---
 

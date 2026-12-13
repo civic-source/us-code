@@ -3,9 +3,9 @@ title: "Section 323 - Transfer and release to State of residence or legal domici
 usc_title: 24
 usc_section: "323"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 323"
-generated_at: "2026-12-13T22:44:31.011Z"
+generated_at: "2026-12-13T22:45:53.372Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1441a - Repealed. Pub. L. 111–203, title III, § 364(b), July 
 usc_title: 12
 usc_section: "1441a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1441a"
-generated_at: "2026-12-13T22:44:20.288Z"
+generated_at: "2026-12-13T22:45:42.838Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 767 - Commodity broker liquidation and forward contract merchant
 usc_title: 11
 usc_section: "767"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 767"
-generated_at: "2026-12-13T22:44:19.248Z"
+generated_at: "2026-12-13T22:45:41.395Z"
 status: "active"
 ---
 

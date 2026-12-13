@@ -3,9 +3,9 @@ title: "Section 2348 - Inventories of supplies not to be increased"
 usc_title: 10
 usc_section: "2348"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2348"
-generated_at: "2026-12-13T22:44:16.578Z"
+generated_at: "2026-12-13T22:45:38.956Z"
 status: "active"
 ---
 

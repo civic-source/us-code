@@ -3,9 +3,9 @@ title: "Section 5603 - United States export controls"
 usc_title: 22
 usc_section: "5603"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5603"
-generated_at: "2026-12-13T22:44:34.613Z"
+generated_at: "2026-12-13T22:45:57.197Z"
 status: "active"
 ---
 

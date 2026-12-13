@@ -3,9 +3,9 @@ title: "Section 5c - Non-Federal public bodies, installment construction payment
 usc_title: 42
 usc_section: "5c"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5c"
-generated_at: "2026-12-13T22:44:59.134Z"
+generated_at: "2026-12-13T22:46:19.845Z"
 status: "active"
 ---
 

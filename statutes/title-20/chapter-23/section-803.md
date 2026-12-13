@@ -3,9 +3,9 @@ title: "Section 803 - Matching grants to States"
 usc_title: 20
 usc_section: "803"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 803"
-generated_at: "2026-12-13T22:44:27.008Z"
+generated_at: "2026-12-13T22:45:48.681Z"
 status: "active"
 ---
 

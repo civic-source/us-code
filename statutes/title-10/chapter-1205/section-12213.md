@@ -3,9 +3,9 @@ title: "Section 12213 - Officers; Army Reserve: transfer from Army National Guar
 usc_title: 10
 usc_section: "12213"
 chapter: 1205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12213"
-generated_at: "2026-12-13T22:44:17.173Z"
+generated_at: "2026-12-13T22:45:39.532Z"
 status: "active"
 ---
 

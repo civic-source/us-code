@@ -3,9 +3,9 @@ title: "Section 2309 - Recall to active duty with consent of member"
 usc_title: 14
 usc_section: "2309"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2309"
-generated_at: "2026-12-13T22:44:18.999Z"
+generated_at: "2026-12-13T22:45:41.804Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1167 - Leases, permits, agreements, and contracts with public or
 usc_title: 16
 usc_section: "1167"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1167"
-generated_at: "2026-12-13T22:44:29.144Z"
+generated_at: "2026-12-13T22:45:50.943Z"
 status: "active"
 ---
 

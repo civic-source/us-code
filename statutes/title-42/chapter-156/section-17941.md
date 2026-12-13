@@ -3,9 +3,9 @@ title: "Section 17941 - Recognition of security practices"
 usc_title: 42
 usc_section: "17941"
 chapter: 156
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17941"
-generated_at: "2026-12-13T22:45:00.111Z"
+generated_at: "2026-12-13T22:46:20.828Z"
 status: "active"
 ---
 

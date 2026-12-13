@@ -3,9 +3,9 @@ title: "Section 4004 - Contract authority for development and demonstration of i
 usc_title: 10
 usc_section: "4004"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4004"
-generated_at: "2026-12-13T22:44:16.805Z"
+generated_at: "2026-12-13T22:45:39.172Z"
 status: "active"
 ---
 

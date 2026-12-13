@@ -3,9 +3,9 @@ title: "Section 8467 - Degree on graduation"
 usc_title: 10
 usc_section: "8467"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8467"
-generated_at: "2026-12-13T22:44:17.031Z"
+generated_at: "2026-12-13T22:45:39.400Z"
 status: "active"
 ---
 

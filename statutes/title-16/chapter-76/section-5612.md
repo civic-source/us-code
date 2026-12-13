@@ -3,9 +3,9 @@ title: "Section 5612 - Repealed. Pub. L. 114–327, title V, § 510, Dec. 16, 20
 usc_title: 16
 usc_section: "5612"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5612"
-generated_at: "2026-12-13T22:44:29.384Z"
+generated_at: "2026-12-13T22:45:51.173Z"
 status: "repealed"
 ---
 

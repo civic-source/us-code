@@ -3,9 +3,9 @@ title: "Section 2910 - Preservation of Freedmen’s Bureau records"
 usc_title: 44
 usc_section: "2910"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2910"
-generated_at: "2026-12-13T22:44:50.566Z"
+generated_at: "2026-12-13T22:46:21.504Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1530 - Coordination of more than 1 foreign proceeding"
 usc_title: 11
 usc_section: "1530"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1530"
-generated_at: "2026-12-13T22:44:19.280Z"
+generated_at: "2026-12-13T22:45:41.426Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12681 - Reserves: discharge authority"
 usc_title: 10
 usc_section: "12681"
 chapter: 1221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12681"
-generated_at: "2026-12-13T22:44:17.189Z"
+generated_at: "2026-12-13T22:45:39.547Z"
 status: "active"
 ---
 

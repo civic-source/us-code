@@ -3,9 +3,9 @@ title: "Section 7468 - Enforcement"
 usc_title: 7
 usc_section: "7468"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7468"
-generated_at: "2026-12-13T22:44:13.145Z"
+generated_at: "2026-12-13T22:45:35.919Z"
 status: "active"
 ---
 

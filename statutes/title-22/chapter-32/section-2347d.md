@@ -3,9 +3,9 @@ title: "Section 2347d - Training in maritime skills"
 usc_title: 22
 usc_section: "2347d"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2347d"
-generated_at: "2026-12-13T22:44:34.360Z"
+generated_at: "2026-12-13T22:45:56.914Z"
 status: "active"
 ---
 

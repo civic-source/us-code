@@ -3,9 +3,9 @@ title: "Section 238 - Transferred"
 usc_title: 8
 usc_section: "238"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 238"
-generated_at: "2026-12-13T22:44:11.333Z"
+generated_at: "2026-12-13T22:45:34.000Z"
 status: "transferred"
 ---
 

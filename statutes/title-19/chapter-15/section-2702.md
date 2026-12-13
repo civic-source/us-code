@@ -3,9 +3,9 @@ title: "Section 2702 - Beneficiary country"
 usc_title: 19
 usc_section: "2702"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2702"
-generated_at: "2026-12-13T22:44:25.932Z"
+generated_at: "2026-12-13T22:45:47.334Z"
 status: "active"
 ---
 

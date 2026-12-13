@@ -3,9 +3,9 @@ title: "Section 4508 - Allocation of funds"
 usc_title: 22
 usc_section: "4508"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4508"
-generated_at: "2026-12-13T22:44:34.590Z"
+generated_at: "2026-12-13T22:45:57.175Z"
 status: "active"
 ---
 

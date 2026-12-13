@@ -3,9 +3,9 @@ title: "Section 4821 - Diplomatic Security Service"
 usc_title: 22
 usc_section: "4821"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4821"
-generated_at: "2026-12-13T22:44:34.595Z"
+generated_at: "2026-12-13T22:45:57.181Z"
 status: "active"
 ---
 

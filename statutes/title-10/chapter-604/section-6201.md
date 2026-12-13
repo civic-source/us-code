@@ -3,9 +3,9 @@ title: "Section 6201 - Safety measures for waste tanks at Hanford Nuclear Reserv
 usc_title: 10
 usc_section: "6201"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6201"
-generated_at: "2026-12-13T22:44:16.906Z"
+generated_at: "2026-12-13T22:45:39.278Z"
 status: "active"
 ---
 

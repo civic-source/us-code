@@ -3,9 +3,9 @@ title: "Section 21a - National mining and minerals policy; “minerals” define
 usc_title: 30
 usc_section: "21a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 21a"
-generated_at: "2026-12-13T22:44:37.074Z"
+generated_at: "2026-12-13T22:45:58.942Z"
 status: "active"
 ---
 

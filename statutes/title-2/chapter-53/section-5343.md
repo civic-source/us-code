@@ -3,9 +3,9 @@ title: "Section 5343 - Staff expenses for House Members attending organizational
 usc_title: 2
 usc_section: "5343"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5343"
-generated_at: "2026-12-13T22:44:07.849Z"
+generated_at: "2026-12-13T22:45:32.337Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 250 - Penalties for civil rights offenses involving sexual misco
 usc_title: 18
 usc_section: "250"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 250"
-generated_at: "2026-12-13T22:44:24.929Z"
+generated_at: "2026-12-13T22:45:51.862Z"
 status: "active"
 ---
 

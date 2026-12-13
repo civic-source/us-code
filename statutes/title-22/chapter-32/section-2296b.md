@@ -3,9 +3,9 @@ title: "Section 2296b - Development of infrastructure"
 usc_title: 22
 usc_section: "2296b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2296b"
-generated_at: "2026-12-13T22:44:34.344Z"
+generated_at: "2026-12-13T22:45:56.902Z"
 status: "active"
 ---
 

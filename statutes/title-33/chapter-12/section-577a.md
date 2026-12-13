@@ -3,9 +3,9 @@ title: "Section 577a - Small-boat navigation projects; charter fishing craft"
 usc_title: 33
 usc_section: "577a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 577a"
-generated_at: "2026-12-13T22:44:44.819Z"
+generated_at: "2026-12-13T22:46:07.271Z"
 status: "active"
 ---
 

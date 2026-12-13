@@ -3,9 +3,9 @@ title: "Section 5724a - Relocation expenses of employees transferred or reemploy
 usc_title: 5
 usc_section: "5724a"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5724a"
-generated_at: "2026-12-13T22:44:09.030Z"
+generated_at: "2026-12-13T22:45:31.462Z"
 status: "active"
 ---
 

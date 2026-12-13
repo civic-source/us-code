@@ -3,9 +3,9 @@ title: "Section 47 - Disqualification of trial judge to hear appeal"
 usc_title: 28
 usc_section: "47"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 47"
-generated_at: "2026-12-13T22:44:36.624Z"
+generated_at: "2026-12-13T22:46:00.081Z"
 status: "active"
 ---
 

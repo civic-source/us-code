@@ -3,9 +3,9 @@ title: "Section 3554 - Africa trade and development policy"
 usc_title: 19
 usc_section: "3554"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3554"
-generated_at: "2026-12-13T22:44:25.959Z"
+generated_at: "2026-12-13T22:45:47.364Z"
 status: "active"
 ---
 

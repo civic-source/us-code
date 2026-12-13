@@ -3,9 +3,9 @@ title: "Section 1307 - Conversion or dismissal"
 usc_title: 11
 usc_section: "1307"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1307"
-generated_at: "2026-12-13T22:44:19.274Z"
+generated_at: "2026-12-13T22:45:41.421Z"
 status: "active"
 ---
 

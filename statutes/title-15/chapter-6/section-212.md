@@ -3,9 +3,9 @@ title: "Section 212 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 15
 usc_section: "212"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 212"
-generated_at: "2026-12-13T22:44:22.073Z"
+generated_at: "2026-12-13T22:45:44.590Z"
 status: "repealed"
 ---
 

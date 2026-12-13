@@ -3,9 +3,9 @@ title: "Section 530 - Definitions"
 usc_title: 30
 usc_section: "530"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 530"
-generated_at: "2026-12-13T22:44:37.099Z"
+generated_at: "2026-12-13T22:45:58.971Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7156a - Repealed. Pub. L. 105–85, div. C, title XXXIV, § 3403
 usc_title: 42
 usc_section: "7156a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7156a"
-generated_at: "2026-12-13T22:44:59.625Z"
+generated_at: "2026-12-13T22:46:20.350Z"
 status: "repealed"
 ---
 

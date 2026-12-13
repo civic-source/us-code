@@ -3,9 +3,9 @@ title: "Section 143 - Highway use tax evasion projects"
 usc_title: 23
 usc_section: "143"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 143"
-generated_at: "2026-12-13T22:44:32.056Z"
+generated_at: "2026-12-13T22:45:53.924Z"
 status: "active"
 ---
 

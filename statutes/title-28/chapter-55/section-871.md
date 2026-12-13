@@ -3,9 +3,9 @@ title: "Section 871 - Clerk, chief deputy clerk, assistant clerk, deputies, assi
 usc_title: 28
 usc_section: "871"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 871"
-generated_at: "2026-12-13T22:44:36.740Z"
+generated_at: "2026-12-13T22:46:00.183Z"
 status: "active"
 ---
 

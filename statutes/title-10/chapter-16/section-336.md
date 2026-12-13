@@ -3,9 +3,9 @@ title: "Section 336 - Repealed. Pub. L. 96–513, title V, § 511(11)(B), Dec. 1
 usc_title: 10
 usc_section: "336"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 336"
-generated_at: "2026-12-13T22:44:16.112Z"
+generated_at: "2026-12-13T22:45:38.485Z"
 status: "repealed"
 ---
 

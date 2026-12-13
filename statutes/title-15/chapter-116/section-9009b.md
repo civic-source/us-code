@@ -3,9 +3,9 @@ title: "Section 9009b - Targeted EIDL advance for small business continuity, ada
 usc_title: 15
 usc_section: "9009b"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9009b"
-generated_at: "2026-12-13T22:44:22.540Z"
+generated_at: "2026-12-13T22:45:45.028Z"
 status: "active"
 ---
 

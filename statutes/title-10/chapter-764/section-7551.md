@@ -3,9 +3,9 @@ title: "Section 7551 - Definitions"
 usc_title: 10
 usc_section: "7551"
 chapter: 764
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7551"
-generated_at: "2026-12-13T22:44:16.965Z"
+generated_at: "2026-12-13T22:45:39.335Z"
 status: "active"
 ---
 

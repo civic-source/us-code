@@ -3,9 +3,9 @@ title: "Section 8325 - Officers: retired grade and pay"
 usc_title: 10
 usc_section: "8325"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8325"
-generated_at: "2026-12-13T22:44:17.013Z"
+generated_at: "2026-12-13T22:45:39.385Z"
 status: "active"
 ---
 

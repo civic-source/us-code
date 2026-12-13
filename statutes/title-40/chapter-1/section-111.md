@@ -3,9 +3,9 @@ title: "Section 111 - Application to division C (except sections 3302, 3501(b), 
 usc_title: 40
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 111"
-generated_at: "2026-12-13T22:44:46.785Z"
+generated_at: "2026-12-13T22:46:10.830Z"
 status: "active"
 ---
 

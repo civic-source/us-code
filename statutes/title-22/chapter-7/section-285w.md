@@ -3,9 +3,9 @@ title: "Section 285w - Contribution to Asian Development Fund; authorization of 
 usc_title: 22
 usc_section: "285w"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285w"
-generated_at: "2026-12-13T22:44:34.167Z"
+generated_at: "2026-12-13T22:45:56.731Z"
 status: "active"
 ---
 

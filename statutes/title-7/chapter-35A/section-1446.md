@@ -3,9 +3,9 @@ title: "Section 1446 - Price support levels for designated nonbasic agricultural
 usc_title: 7
 usc_section: "1446"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1446"
-generated_at: "2026-12-13T22:44:12.814Z"
+generated_at: "2026-12-13T22:45:35.585Z"
 status: "active"
 ---
 

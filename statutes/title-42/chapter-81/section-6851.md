@@ -3,9 +3,9 @@ title: "Section 6851 - Congressional findings and purpose"
 usc_title: 42
 usc_section: "6851"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6851"
-generated_at: "2026-12-13T22:44:59.587Z"
+generated_at: "2026-12-13T22:46:20.312Z"
 status: "active"
 ---
 

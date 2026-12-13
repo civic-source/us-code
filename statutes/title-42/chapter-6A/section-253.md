@@ -3,9 +3,9 @@ title: "Section 253 - Medical services to Coast Guard, National Oceanic and Atmo
 usc_title: 42
 usc_section: "253"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 253"
-generated_at: "2026-12-13T22:44:57.801Z"
+generated_at: "2026-12-13T22:46:18.515Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8266 - Uniforms, accouterments, and equipment: sale at cost"
 usc_title: 10
 usc_section: "8266"
 chapter: 831
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8266"
-generated_at: "2026-12-13T22:44:17.007Z"
+generated_at: "2026-12-13T22:45:39.378Z"
 status: "active"
 ---
 

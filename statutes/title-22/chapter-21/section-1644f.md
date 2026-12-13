@@ -3,9 +3,9 @@ title: "Section 1644f - Consolidated awards"
 usc_title: 22
 usc_section: "1644f"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1644f"
-generated_at: "2026-12-13T22:44:34.246Z"
+generated_at: "2026-12-13T22:45:56.808Z"
 status: "active"
 ---
 

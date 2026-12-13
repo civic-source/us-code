@@ -3,9 +3,9 @@ title: "Section 14335 - Limitations on sale of other mercuric-oxide batteries"
 usc_title: 42
 usc_section: "14335"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14335"
-generated_at: "2026-12-13T22:45:00.004Z"
+generated_at: "2026-12-13T22:46:20.723Z"
 status: "active"
 ---
 

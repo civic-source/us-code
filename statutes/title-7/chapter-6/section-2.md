@@ -3,9 +3,9 @@ title: "Section 2 - Failure by the State to assure enforcement of State pesticid
 usc_title: 7
 usc_section: "2"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-12-13T22:44:12.675Z"
+generated_at: "2026-12-13T22:45:35.443Z"
 status: "active"
 ---
 

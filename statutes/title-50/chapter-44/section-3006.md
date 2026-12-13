@@ -3,9 +3,9 @@ title: "Section 3006 - Transferred"
 usc_title: 50
 usc_section: "3006"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3006"
-generated_at: "2026-12-13T22:45:03.772Z"
+generated_at: "2026-12-13T22:46:26.490Z"
 status: "transferred"
 ---
 

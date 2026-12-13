@@ -3,9 +3,9 @@ title: "Section 1873a - Repealed. Pub. L. 99–159, title I, § 109(f), Nov. 22,
 usc_title: 42
 usc_section: "1873a"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1873a"
-generated_at: "2026-12-13T22:44:59.123Z"
+generated_at: "2026-12-13T22:46:19.832Z"
 status: "repealed"
 ---
 

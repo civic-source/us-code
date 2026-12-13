@@ -3,9 +3,9 @@ title: "Section 1302 - Determination of pay grade"
 usc_title: 38
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1302"
-generated_at: "2026-12-13T22:44:48.194Z"
+generated_at: "2026-12-13T22:46:10.203Z"
 status: "active"
 ---
 

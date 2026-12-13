@@ -3,9 +3,9 @@ title: "Section 2103c - Forest Legacy Program"
 usc_title: 16
 usc_section: "2103c"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2103c"
-generated_at: "2026-12-13T22:44:29.269Z"
+generated_at: "2026-12-13T22:45:51.071Z"
 status: "active"
 ---
 

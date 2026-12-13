@@ -3,9 +3,9 @@ title: "Section 411g - Repealed. Pub. L. 112–81, div. A, title VI, § 631(c), 
 usc_title: 37
 usc_section: "411g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 411g"
-generated_at: "2026-12-13T22:44:48.817Z"
+generated_at: "2026-12-13T22:46:11.197Z"
 status: "repealed"
 ---
 

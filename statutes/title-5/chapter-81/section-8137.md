@@ -3,9 +3,9 @@ title: "Section 8137 - Compensation for noncitizens and nonresidents"
 usc_title: 5
 usc_section: "8137"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8137"
-generated_at: "2026-12-13T22:44:09.098Z"
+generated_at: "2026-12-13T22:45:31.533Z"
 status: "active"
 ---
 

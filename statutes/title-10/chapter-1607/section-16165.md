@@ -3,9 +3,9 @@ title: "Section 16165 - Termination of assistance"
 usc_title: 10
 usc_section: "16165"
 chapter: 1607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 16165"
-generated_at: "2026-12-13T22:44:17.213Z"
+generated_at: "2026-12-13T22:45:39.569Z"
 status: "active"
 ---
 

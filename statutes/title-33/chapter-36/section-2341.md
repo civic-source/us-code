@@ -3,9 +3,9 @@ title: "Section 2341 - Expedited actions for emergency flood damage reduction"
 usc_title: 33
 usc_section: "2341"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2341"
-generated_at: "2026-12-13T22:44:45.000Z"
+generated_at: "2026-12-13T22:46:07.459Z"
 status: "active"
 ---
 

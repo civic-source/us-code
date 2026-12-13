@@ -3,9 +3,9 @@ title: "Section 952 - Subpart F income defined"
 usc_title: 26
 usc_section: "952"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 952"
-generated_at: "2026-12-13T22:44:41.003Z"
+generated_at: "2026-12-13T22:46:03.380Z"
 status: "active"
 ---
 

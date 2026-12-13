@@ -3,9 +3,9 @@ title: "Section 1216a - Determinations of disability: requirements and limitatio
 usc_title: 10
 usc_section: "1216a"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1216a"
-generated_at: "2026-12-13T22:44:16.392Z"
+generated_at: "2026-12-13T22:45:38.767Z"
 status: "active"
 ---
 

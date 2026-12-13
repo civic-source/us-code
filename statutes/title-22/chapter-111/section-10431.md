@@ -3,9 +3,9 @@ title: "Section 10431 - Authorization of sales of Virginia Class submarines to A
 usc_title: 22
 usc_section: "10431"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10431"
-generated_at: "2026-12-13T22:44:34.784Z"
+generated_at: "2026-12-13T22:45:57.361Z"
 status: "active"
 ---
 

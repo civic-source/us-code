@@ -3,9 +3,9 @@ title: "Section 59ee - Portion of Sacramento River Barge Canal declared to not b
 usc_title: 33
 usc_section: "59ee"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59ee"
-generated_at: "2026-12-13T22:44:44.786Z"
+generated_at: "2026-12-13T22:46:07.235Z"
 status: "active"
 ---
 

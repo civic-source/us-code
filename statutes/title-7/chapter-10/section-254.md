@@ -3,9 +3,9 @@ title: "Section 254 - Penalties for noncompliance"
 usc_title: 7
 usc_section: "254"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 254"
-generated_at: "2026-12-13T22:44:12.701Z"
+generated_at: "2026-12-13T22:45:35.469Z"
 status: "active"
 ---
 

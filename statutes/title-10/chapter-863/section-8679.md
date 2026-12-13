@@ -3,9 +3,9 @@ title: "Section 8679 - Construction of vessels in foreign shipyards: prohibition
 usc_title: 10
 usc_section: "8679"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8679"
-generated_at: "2026-12-13T22:44:17.051Z"
+generated_at: "2026-12-13T22:45:39.421Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2797b - Transfers of missile equipment or technology by foreign 
 usc_title: 22
 usc_section: "2797b"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2797b"
-generated_at: "2026-12-13T22:44:34.507Z"
+generated_at: "2026-12-13T22:45:57.073Z"
 status: "active"
 ---
 

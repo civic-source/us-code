@@ -3,9 +3,9 @@ title: "Section 30524 - Limit of liability for personal injury or death"
 usc_title: 46
 usc_section: "30524"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30524"
-generated_at: "2026-12-13T22:45:02.896Z"
+generated_at: "2026-12-13T22:46:23.760Z"
 status: "active"
 ---
 

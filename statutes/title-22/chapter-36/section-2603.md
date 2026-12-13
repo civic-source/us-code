@@ -3,9 +3,9 @@ title: "Section 2603 - Delegation of powers"
 usc_title: 22
 usc_section: "2603"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2603"
-generated_at: "2026-12-13T22:44:34.427Z"
+generated_at: "2026-12-13T22:45:56.988Z"
 status: "active"
 ---
 

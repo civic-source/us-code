@@ -3,9 +3,9 @@ title: "Section 715 - Repealed. Pub. L. 95–473, § 4(b), Oct. 17, 1978, 92 Sta
 usc_title: 45
 usc_section: "715"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 715"
-generated_at: "2026-12-13T22:44:51.439Z"
+generated_at: "2026-12-13T22:46:21.236Z"
 status: "repealed"
 ---
 

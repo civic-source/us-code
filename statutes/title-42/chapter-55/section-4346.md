@@ -3,9 +3,9 @@ title: "Section 4346 - Tenure and compensation of members"
 usc_title: 42
 usc_section: "4346"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4346"
-generated_at: "2026-12-13T22:44:59.384Z"
+generated_at: "2026-12-13T22:46:20.097Z"
 status: "active"
 ---
 

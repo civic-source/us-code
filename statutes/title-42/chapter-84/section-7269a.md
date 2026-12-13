@@ -3,9 +3,9 @@ title: "Section 7269a - Repealed. Pub. L. 109–289, div. B, title II, § 20319,
 usc_title: 42
 usc_section: "7269a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7269a"
-generated_at: "2026-12-13T22:44:59.632Z"
+generated_at: "2026-12-13T22:46:20.357Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50 - Repealed. Pub. L. 106–345, title III, § 301(a), Oct. 20,
 usc_title: 42
 usc_section: "50"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 50"
-generated_at: "2026-12-13T22:44:58.143Z"
+generated_at: "2026-12-13T22:46:18.842Z"
 status: "repealed"
 ---
 

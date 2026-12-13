@@ -3,9 +3,9 @@ title: "Section 711 - Breeding and sale for food supply"
 usc_title: 16
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 711"
-generated_at: "2026-12-13T22:44:29.037Z"
+generated_at: "2026-12-13T22:45:50.833Z"
 status: "active"
 ---
 

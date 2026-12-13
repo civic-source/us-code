@@ -3,9 +3,9 @@ title: "Section 408 - Agency accountability"
 usc_title: 23
 usc_section: "408"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 408"
-generated_at: "2026-12-13T22:44:32.110Z"
+generated_at: "2026-12-13T22:45:53.977Z"
 status: "active"
 ---
 

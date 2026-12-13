@@ -3,9 +3,9 @@ title: "Section 8165 - Services for Office of Personnel Management"
 usc_title: 40
 usc_section: "8165"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8165"
-generated_at: "2026-12-13T22:44:46.860Z"
+generated_at: "2026-12-13T22:46:10.900Z"
 status: "active"
 ---
 

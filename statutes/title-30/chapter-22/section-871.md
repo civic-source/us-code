@@ -3,9 +3,9 @@ title: "Section 871 - Fire protection"
 usc_title: 30
 usc_section: "871"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 871"
-generated_at: "2026-12-13T22:44:37.115Z"
+generated_at: "2026-12-13T22:45:58.986Z"
 status: "active"
 ---
 

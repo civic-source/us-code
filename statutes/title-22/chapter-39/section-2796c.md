@@ -3,9 +3,9 @@ title: "Section 2796c - Applicability of other statutory provisions"
 usc_title: 22
 usc_section: "2796c"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2796c"
-generated_at: "2026-12-13T22:44:34.505Z"
+generated_at: "2026-12-13T22:45:57.071Z"
 status: "active"
 ---
 

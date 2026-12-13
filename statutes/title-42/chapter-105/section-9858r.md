@@ -3,9 +3,9 @@ title: "Section 9858r - Studies on waiting lists"
 usc_title: 42
 usc_section: "9858r"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9858r"
-generated_at: "2026-12-13T22:44:59.828Z"
+generated_at: "2026-12-13T22:46:20.551Z"
 status: "active"
 ---
 

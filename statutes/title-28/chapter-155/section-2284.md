@@ -3,9 +3,9 @@ title: "Section 2284 - Three-judge court; when required; composition; procedure"
 usc_title: 28
 usc_section: "2284"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2284"
-generated_at: "2026-12-13T22:44:36.809Z"
+generated_at: "2026-12-13T22:46:00.249Z"
 status: "active"
 ---
 

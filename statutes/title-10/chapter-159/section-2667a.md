@@ -3,9 +3,9 @@ title: "Section 2667a - Repealed. Pub. L. 110–417, div. B, title XXVIII, § 28
 usc_title: 10
 usc_section: "2667a"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2667a"
-generated_at: "2026-12-13T22:44:16.643Z"
+generated_at: "2026-12-13T22:45:39.014Z"
 status: "repealed"
 ---
 

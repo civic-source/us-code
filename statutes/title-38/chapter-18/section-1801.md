@@ -3,9 +3,9 @@ title: "Section 1801 - Repealed. Pub. L. 106–419, title IV, § 401(c)(1), Nov.
 usc_title: 38
 usc_section: "1801"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1801"
-generated_at: "2026-12-13T22:44:48.281Z"
+generated_at: "2026-12-13T22:46:10.288Z"
 status: "repealed"
 ---
 

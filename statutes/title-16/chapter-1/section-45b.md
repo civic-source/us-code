@@ -3,9 +3,9 @@ title: "Section 45b - Rules and regulations; leases; fish and game"
 usc_title: 16
 usc_section: "45b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 45b"
-generated_at: "2026-12-13T22:44:28.719Z"
+generated_at: "2026-12-13T22:45:50.494Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7543 - Army industrial facilities: sales of manufactured article
 usc_title: 10
 usc_section: "7543"
 chapter: 763
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7543"
-generated_at: "2026-12-13T22:44:16.965Z"
+generated_at: "2026-12-13T22:45:39.334Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 107 - Limitations on exclusive rights: Fair use"
 usc_title: 17
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 107"
-generated_at: "2026-12-13T22:44:23.997Z"
+generated_at: "2026-12-13T22:45:46.540Z"
 status: "active"
 ---
 

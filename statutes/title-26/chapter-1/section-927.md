@@ -3,9 +3,9 @@ title: "Section 927 - Repealed. Pub. L. 106–519, § 2, Nov. 15, 2000, 114 Stat
 usc_title: 26
 usc_section: "927"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 927"
-generated_at: "2026-12-13T22:44:40.999Z"
+generated_at: "2026-12-13T22:46:03.376Z"
 status: "repealed"
 ---
 

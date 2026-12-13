@@ -3,9 +3,9 @@ title: "Section 7802 - Appointment or designation of United States Commissioners
 usc_title: 16
 usc_section: "7802"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7802"
-generated_at: "2026-12-13T22:44:29.424Z"
+generated_at: "2026-12-13T22:45:51.214Z"
 status: "active"
 ---
 

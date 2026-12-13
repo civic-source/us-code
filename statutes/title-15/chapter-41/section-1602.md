@@ -3,9 +3,9 @@ title: "Section 1602 - Definitions and rules of construction"
 usc_title: 15
 usc_section: "1602"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1602"
-generated_at: "2026-12-13T22:44:22.296Z"
+generated_at: "2026-12-13T22:45:44.794Z"
 status: "active"
 ---
 

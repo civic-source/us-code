@@ -3,9 +3,9 @@ title: "Section 60505 - Audit and accountability of grantees"
 usc_title: 34
 usc_section: "60505"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60505"
-generated_at: "2026-12-13T22:44:44.156Z"
+generated_at: "2026-12-13T22:46:06.160Z"
 status: "active"
 ---
 

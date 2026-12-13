@@ -3,9 +3,9 @@ title: "Section 9562 - Statement of policy"
 usc_title: 22
 usc_section: "9562"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9562"
-generated_at: "2026-12-13T22:44:34.764Z"
+generated_at: "2026-12-13T22:45:57.342Z"
 status: "active"
 ---
 

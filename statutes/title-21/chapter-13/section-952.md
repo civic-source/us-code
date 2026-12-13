@@ -3,9 +3,9 @@ title: "Section 952 - Importation of controlled substances"
 usc_title: 21
 usc_section: "952"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 952"
-generated_at: "2026-12-13T22:44:32.847Z"
+generated_at: "2026-12-13T22:45:55.291Z"
 status: "active"
 ---
 

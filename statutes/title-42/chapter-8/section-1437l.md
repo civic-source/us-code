@@ -3,9 +3,9 @@ title: "Section 1437l - Repealed. Pub. L. 105–276, title V, § 522(a), Oct. 21
 usc_title: 42
 usc_section: "1437l"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437l"
-generated_at: "2026-12-13T22:44:58.966Z"
+generated_at: "2026-12-13T22:46:19.693Z"
 status: "repealed"
 ---
 

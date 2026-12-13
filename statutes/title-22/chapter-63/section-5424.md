@@ -3,9 +3,9 @@ title: "Section 5424 - Peace Corps programs in Poland and Hungary"
 usc_title: 22
 usc_section: "5424"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5424"
-generated_at: "2026-12-13T22:44:34.607Z"
+generated_at: "2026-12-13T22:45:57.193Z"
 status: "active"
 ---
 

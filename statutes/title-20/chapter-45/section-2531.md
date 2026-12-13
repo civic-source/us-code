@@ -3,9 +3,9 @@ title: "Section 2531 - Congressional findings"
 usc_title: 20
 usc_section: "2531"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2531"
-generated_at: "2026-12-13T22:44:27.276Z"
+generated_at: "2026-12-13T22:45:48.942Z"
 status: "active"
 ---
 

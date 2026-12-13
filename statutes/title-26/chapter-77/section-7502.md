@@ -3,9 +3,9 @@ title: "Section 7502 - Timely mailing treated as timely filing and paying"
 usc_title: 26
 usc_section: "7502"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7502"
-generated_at: "2026-12-13T22:44:41.504Z"
+generated_at: "2026-12-13T22:46:03.923Z"
 status: "active"
 ---
 

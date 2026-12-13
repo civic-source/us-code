@@ -3,9 +3,9 @@ title: "Section 458 - Relative of justice or judge ineligible to appointment"
 usc_title: 28
 usc_section: "458"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 458"
-generated_at: "2026-12-13T22:44:36.682Z"
+generated_at: "2026-12-13T22:46:00.132Z"
 status: "active"
 ---
 

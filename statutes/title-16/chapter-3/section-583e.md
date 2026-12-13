@@ -3,9 +3,9 @@ title: "Section 583e - Remedies against private owners; jurisdiction; final orde
 usc_title: 16
 usc_section: "583e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 583e"
-generated_at: "2026-12-13T22:44:28.990Z"
+generated_at: "2026-12-13T22:45:50.785Z"
 status: "active"
 ---
 

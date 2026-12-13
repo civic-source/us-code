@@ -3,9 +3,9 @@ title: "Section 32919 - Preemption"
 usc_title: 49
 usc_section: "32919"
 chapter: 329
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32919"
-generated_at: "2026-12-13T22:45:05.332Z"
+generated_at: "2026-12-13T22:46:25.352Z"
 status: "active"
 ---
 

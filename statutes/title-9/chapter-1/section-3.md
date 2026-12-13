@@ -3,9 +3,9 @@ title: "Section 3 - Stay of proceedings where issue therein referable to arbitra
 usc_title: 9
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:13.243Z"
+generated_at: "2026-12-13T22:45:39.611Z"
 status: "active"
 ---
 

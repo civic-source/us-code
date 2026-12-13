@@ -3,9 +3,9 @@ title: "Section 701 - Flood control generally"
 usc_title: 33
 usc_section: "701"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701"
-generated_at: "2026-12-13T22:44:44.830Z"
+generated_at: "2026-12-13T22:46:07.282Z"
 status: "active"
 ---
 

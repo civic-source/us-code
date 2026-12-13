@@ -3,9 +3,9 @@ title: "Section 1122 - Medal for Merit: award"
 usc_title: 10
 usc_section: "1122"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1122"
-generated_at: "2026-12-13T22:44:16.364Z"
+generated_at: "2026-12-13T22:45:38.739Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 824k - Orders requiring interconnection or wheeling"
 usc_title: 16
 usc_section: "824k"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824k"
-generated_at: "2026-12-13T22:44:29.077Z"
+generated_at: "2026-12-13T22:45:50.874Z"
 status: "active"
 ---
 

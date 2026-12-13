@@ -3,9 +3,9 @@ title: "Section 9243 - Report on and imposition of sanctions with respect to ser
 usc_title: 22
 usc_section: "9243"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9243"
-generated_at: "2026-12-13T22:44:34.750Z"
+generated_at: "2026-12-13T22:45:57.329Z"
 status: "active"
 ---
 

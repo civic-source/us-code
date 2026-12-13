@@ -3,9 +3,9 @@ title: "Section 3525 - Office of the Ombudsman for Analytic Objectivity"
 usc_title: 50
 usc_section: "3525"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3525"
-generated_at: "2026-12-13T22:45:03.870Z"
+generated_at: "2026-12-13T22:46:26.588Z"
 status: "active"
 ---
 

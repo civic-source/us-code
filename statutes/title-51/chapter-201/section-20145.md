@@ -3,9 +3,9 @@ title: "Section 20145 - Lease of non-excess property"
 usc_title: 51
 usc_section: "20145"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20145"
-generated_at: "2026-12-13T22:45:08.070Z"
+generated_at: "2026-12-13T22:46:28.407Z"
 status: "active"
 ---
 

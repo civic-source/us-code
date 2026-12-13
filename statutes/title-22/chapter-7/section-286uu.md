@@ -3,9 +3,9 @@ title: "Section 286uu - Acceptance of an amendment to the Articles of Agreement 
 usc_title: 22
 usc_section: "286uu"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286uu"
-generated_at: "2026-12-13T22:44:34.175Z"
+generated_at: "2026-12-13T22:45:56.740Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17272 - Assessment of carbon sequestration and methane and nitro
 usc_title: 42
 usc_section: "17272"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17272"
-generated_at: "2026-12-13T22:45:00.100Z"
+generated_at: "2026-12-13T22:46:20.817Z"
 status: "active"
 ---
 

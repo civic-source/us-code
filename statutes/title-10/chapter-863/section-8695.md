@@ -3,9 +3,9 @@ title: "Section 8695 - Navy battle force ship assessment and requirement reporti
 usc_title: 10
 usc_section: "8695"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8695"
-generated_at: "2026-12-13T22:44:17.054Z"
+generated_at: "2026-12-13T22:45:39.424Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2294 - Authorizations of appropriations for Development Fund for
 usc_title: 22
 usc_section: "2294"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2294"
-generated_at: "2026-12-13T22:44:34.342Z"
+generated_at: "2026-12-13T22:45:56.900Z"
 status: "active"
 ---
 

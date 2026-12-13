@@ -3,9 +3,9 @@ title: "Section 1344 - Bank fraud"
 usc_title: 18
 usc_section: "1344"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1344"
-generated_at: "2026-12-13T22:44:25.005Z"
+generated_at: "2026-12-13T22:45:51.937Z"
 status: "active"
 ---
 

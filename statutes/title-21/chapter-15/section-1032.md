@@ -3,9 +3,9 @@ title: "Section 1032 - Congressional declaration of policy"
 usc_title: 21
 usc_section: "1032"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1032"
-generated_at: "2026-12-13T22:44:32.851Z"
+generated_at: "2026-12-13T22:45:55.296Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 270 - Repealed. Pub. L. 91–172, title II, § 213(b), Dec. 30, 
 usc_title: 26
 usc_section: "270"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 270"
-generated_at: "2026-12-13T22:44:40.694Z"
+generated_at: "2026-12-13T22:46:03.063Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14317 - Officers in transition to and from the active-status lis
 usc_title: 10
 usc_section: "14317"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14317"
-generated_at: "2026-12-13T22:44:17.201Z"
+generated_at: "2026-12-13T22:45:39.560Z"
 status: "active"
 ---
 

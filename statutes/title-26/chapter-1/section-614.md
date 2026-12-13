@@ -3,9 +3,9 @@ title: "Section 614 - Definition of property"
 usc_title: 26
 usc_section: "614"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 614"
-generated_at: "2026-12-13T22:44:40.902Z"
+generated_at: "2026-12-13T22:46:03.277Z"
 status: "active"
 ---
 

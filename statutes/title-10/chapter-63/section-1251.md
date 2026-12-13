@@ -3,9 +3,9 @@ title: "Section 1251 - Age 62: regular commissioned officers in grades below gen
 usc_title: 10
 usc_section: "1251"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1251"
-generated_at: "2026-12-13T22:44:16.393Z"
+generated_at: "2026-12-13T22:45:38.768Z"
 status: "active"
 ---
 

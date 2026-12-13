@@ -3,9 +3,9 @@ title: "Section 1581 - Foreign National Employees Separation Pay Account"
 usc_title: 10
 usc_section: "1581"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1581"
-generated_at: "2026-12-13T22:44:16.462Z"
+generated_at: "2026-12-13T22:45:38.838Z"
 status: "active"
 ---
 

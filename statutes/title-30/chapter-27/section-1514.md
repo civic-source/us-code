@@ -3,9 +3,9 @@ title: "Section 1514 - Program termination"
 usc_title: 30
 usc_section: "1514"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1514"
-generated_at: "2026-12-13T22:44:37.157Z"
+generated_at: "2026-12-13T22:45:59.024Z"
 status: "active"
 ---
 

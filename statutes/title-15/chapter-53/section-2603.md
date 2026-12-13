@@ -3,9 +3,9 @@ title: "Section 2603 - Testing of chemical substances and mixtures"
 usc_title: 15
 usc_section: "2603"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2603"
-generated_at: "2026-12-13T22:44:22.391Z"
+generated_at: "2026-12-13T22:45:44.887Z"
 status: "active"
 ---
 

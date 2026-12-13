@@ -3,9 +3,9 @@ title: "Section 14504 - Repealed. Pub. L. 109–59, title IV, § 4305(a), Aug. 1
 usc_title: 49
 usc_section: "14504"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14504"
-generated_at: "2026-12-13T22:45:05.170Z"
+generated_at: "2026-12-13T22:46:25.189Z"
 status: "repealed"
 ---
 

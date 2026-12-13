@@ -3,9 +3,9 @@ title: "Section 3811 - Effect on other law"
 usc_title: 31
 usc_section: "3811"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3811"
-generated_at: "2026-12-13T22:44:43.555Z"
+generated_at: "2026-12-13T22:46:06.649Z"
 status: "active"
 ---
 

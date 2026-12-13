@@ -3,9 +3,9 @@ title: "Section 664 - Administration; rules and regulations; availability of lan
 usc_title: 16
 usc_section: "664"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 664"
-generated_at: "2026-12-13T22:44:29.006Z"
+generated_at: "2026-12-13T22:45:50.800Z"
 status: "active"
 ---
 

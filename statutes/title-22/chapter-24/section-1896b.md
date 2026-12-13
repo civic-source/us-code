@@ -3,9 +3,9 @@ title: "Section 1896b - Colombo Plan Council for Technical Cooperation; authoriz
 usc_title: 22
 usc_section: "1896b"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1896b"
-generated_at: "2026-12-13T22:44:34.255Z"
+generated_at: "2026-12-13T22:45:56.815Z"
 status: "active"
 ---
 

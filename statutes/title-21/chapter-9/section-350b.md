@@ -3,9 +3,9 @@ title: "Section 350b - New dietary ingredients"
 usc_title: 21
 usc_section: "350b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 350b"
-generated_at: "2026-12-13T22:44:32.666Z"
+generated_at: "2026-12-13T22:45:55.116Z"
 status: "active"
 ---
 

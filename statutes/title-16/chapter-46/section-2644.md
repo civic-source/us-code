@@ -3,9 +3,9 @@ title: "Section 2644 - Relationship to other authority"
 usc_title: 16
 usc_section: "2644"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2644"
-generated_at: "2026-12-13T22:44:29.284Z"
+generated_at: "2026-12-13T22:45:51.086Z"
 status: "active"
 ---
 

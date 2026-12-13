@@ -3,9 +3,9 @@ title: "Section 5891 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(4) [title
 usc_title: 20
 usc_section: "5891"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5891"
-generated_at: "2026-12-13T22:44:27.328Z"
+generated_at: "2026-12-13T22:45:48.997Z"
 status: "repealed"
 ---
 

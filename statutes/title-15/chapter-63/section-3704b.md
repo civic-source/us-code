@@ -3,9 +3,9 @@ title: "Section 3704b - National Technical Information Service"
 usc_title: 15
 usc_section: "3704b"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3704b"
-generated_at: "2026-12-13T22:44:22.433Z"
+generated_at: "2026-12-13T22:45:44.925Z"
 status: "active"
 ---
 

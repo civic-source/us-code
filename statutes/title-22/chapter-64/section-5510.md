@@ -3,9 +3,9 @@ title: "Section 5510 - United States Government compensation for victims of terr
 usc_title: 22
 usc_section: "5510"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5510"
-generated_at: "2026-12-13T22:44:34.612Z"
+generated_at: "2026-12-13T22:45:57.196Z"
 status: "active"
 ---
 

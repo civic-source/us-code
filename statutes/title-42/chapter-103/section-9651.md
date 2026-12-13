@@ -3,9 +3,9 @@ title: "Section 9651 - Reports and studies"
 usc_title: 42
 usc_section: "9651"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9651"
-generated_at: "2026-12-13T22:44:59.795Z"
+generated_at: "2026-12-13T22:46:20.519Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 175a - Assistance to plant, area, and industrywide labor managem
 usc_title: 29
 usc_section: "175a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 175a"
-generated_at: "2026-12-13T22:44:37.730Z"
+generated_at: "2026-12-13T22:45:59.511Z"
 status: "active"
 ---
 

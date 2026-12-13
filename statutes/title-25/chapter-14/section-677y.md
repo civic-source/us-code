@@ -3,9 +3,9 @@ title: "Section 677y - Omitted"
 usc_title: 25
 usc_section: "677y"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 677y"
-generated_at: "2026-12-13T22:44:31.571Z"
+generated_at: "2026-12-13T22:45:54.450Z"
 status: "omitted"
 ---
 

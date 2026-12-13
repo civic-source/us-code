@@ -3,9 +3,9 @@ title: "Section 2466 - Agricultural exports of beneficiary developing countries"
 usc_title: 19
 usc_section: "2466"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2466"
-generated_at: "2026-12-13T22:44:25.914Z"
+generated_at: "2026-12-13T22:45:47.317Z"
 status: "active"
 ---
 

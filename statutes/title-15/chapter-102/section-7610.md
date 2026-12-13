@@ -3,9 +3,9 @@ title: "Section 7610 - Definitions"
 usc_title: 15
 usc_section: "7610"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7610"
-generated_at: "2026-12-13T22:44:22.514Z"
+generated_at: "2026-12-13T22:45:45.005Z"
 status: "active"
 ---
 

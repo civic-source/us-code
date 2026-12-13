@@ -3,9 +3,9 @@ title: "Section 459e - Fire Island National Seashore"
 usc_title: 16
 usc_section: "459e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 459e"
-generated_at: "2026-12-13T22:44:28.863Z"
+generated_at: "2026-12-13T22:45:50.654Z"
 status: "active"
 ---
 

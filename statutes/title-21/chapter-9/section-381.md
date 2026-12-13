@@ -3,9 +3,9 @@ title: "Section 381 - Imports and exports"
 usc_title: 21
 usc_section: "381"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 381"
-generated_at: "2026-12-13T22:44:32.783Z"
+generated_at: "2026-12-13T22:45:55.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1339b - Wheat diversion programs; credits in establishment of St
 usc_title: 7
 usc_section: "1339b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1339b"
-generated_at: "2026-12-13T22:44:12.776Z"
+generated_at: "2026-12-13T22:45:35.547Z"
 status: "active"
 ---
 

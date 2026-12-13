@@ -3,9 +3,9 @@ title: "Section 17761 - Transferred"
 usc_title: 42
 usc_section: "17761"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17761"
-generated_at: "2026-12-13T22:45:00.108Z"
+generated_at: "2026-12-13T22:46:20.825Z"
 status: "transferred"
 ---
 

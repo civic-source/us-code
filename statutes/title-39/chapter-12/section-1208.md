@@ -3,9 +3,9 @@ title: "Section 1208 - Suits"
 usc_title: 39
 usc_section: "1208"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 1208"
-generated_at: "2026-12-13T22:44:46.469Z"
+generated_at: "2026-12-13T22:46:08.862Z"
 status: "active"
 ---
 

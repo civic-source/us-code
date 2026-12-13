@@ -3,9 +3,9 @@ title: "Section 2803 - Comprehensive Coastal Water Quality Monitoring Program"
 usc_title: 33
 usc_section: "2803"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2803"
-generated_at: "2026-12-13T22:44:45.019Z"
+generated_at: "2026-12-13T22:46:07.475Z"
 status: "active"
 ---
 

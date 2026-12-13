@@ -3,9 +3,9 @@ title: "Section 6461 - Exports of certain items used in particularly severe viol
 usc_title: 22
 usc_section: "6461"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6461"
-generated_at: "2026-12-13T22:44:34.653Z"
+generated_at: "2026-12-13T22:45:57.236Z"
 status: "active"
 ---
 

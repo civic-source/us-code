@@ -3,9 +3,9 @@ title: "Section 3508 - Determination of necessity for information; hearing"
 usc_title: 44
 usc_section: "3508"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3508"
-generated_at: "2026-12-13T22:44:50.583Z"
+generated_at: "2026-12-13T22:46:21.516Z"
 status: "active"
 ---
 

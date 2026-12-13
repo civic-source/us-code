@@ -3,9 +3,9 @@ title: "Section 5761 - Civil penalties"
 usc_title: 26
 usc_section: "5761"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5761"
-generated_at: "2026-12-13T22:44:41.317Z"
+generated_at: "2026-12-13T22:46:03.703Z"
 status: "active"
 ---
 

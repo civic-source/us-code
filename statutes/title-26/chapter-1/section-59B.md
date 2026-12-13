@@ -3,9 +3,9 @@ title: "Section 59B - Repealed. Pub. L. 101–234, title I, § 102(a), Dec. 13, 
 usc_title: 26
 usc_section: "59B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 59B"
-generated_at: "2026-12-13T22:44:40.495Z"
+generated_at: "2026-12-13T22:46:02.877Z"
 status: "repealed"
 ---
 

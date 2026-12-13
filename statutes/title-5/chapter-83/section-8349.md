@@ -3,9 +3,9 @@ title: "Section 8349 - Offset relating to certain benefits under the Social Secu
 usc_title: 5
 usc_section: "8349"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8349"
-generated_at: "2026-12-13T22:44:09.153Z"
+generated_at: "2026-12-13T22:45:31.589Z"
 status: "active"
 ---
 

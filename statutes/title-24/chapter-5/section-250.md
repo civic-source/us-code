@@ -3,9 +3,9 @@ title: "Section 250 - Omitted"
 usc_title: 24
 usc_section: "250"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 250"
-generated_at: "2026-12-13T22:44:31.009Z"
+generated_at: "2026-12-13T22:45:53.370Z"
 status: "omitted"
 ---
 

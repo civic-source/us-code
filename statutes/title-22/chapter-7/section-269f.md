@@ -3,9 +3,9 @@ title: "Section 269f - International Bureau for the Protection of Industrial Pro
 usc_title: 22
 usc_section: "269f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 269f"
-generated_at: "2026-12-13T22:44:34.148Z"
+generated_at: "2026-12-13T22:45:56.710Z"
 status: "active"
 ---
 

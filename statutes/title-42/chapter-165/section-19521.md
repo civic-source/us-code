@@ -3,9 +3,9 @@ title: "Section 19521 - Homes are for people, not corporations"
 usc_title: 42
 usc_section: "19521"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19521"
-generated_at: "2026-12-13T22:45:00.172Z"
+generated_at: "2026-12-13T22:46:20.889Z"
 status: "active"
 ---
 

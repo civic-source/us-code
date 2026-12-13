@@ -3,9 +3,9 @@ title: "Section 1781 - California Desert Conservation Area"
 usc_title: 43
 usc_section: "1781"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1781"
-generated_at: "2026-12-13T22:44:51.070Z"
+generated_at: "2026-12-13T22:46:14.032Z"
 status: "active"
 ---
 

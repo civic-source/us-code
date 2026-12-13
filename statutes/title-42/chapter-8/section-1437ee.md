@@ -3,9 +3,9 @@ title: "Section 1437ee - Repealed. Pub. L. 104–330, title V, § 501(a), Oct. 2
 usc_title: 42
 usc_section: "1437ee"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437ee"
-generated_at: "2026-12-13T22:44:58.978Z"
+generated_at: "2026-12-13T22:46:19.706Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1785 - Subpoenas in multiparty, multiforum actions"
 usc_title: 28
 usc_section: "1785"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1785"
-generated_at: "2026-12-13T22:44:36.779Z"
+generated_at: "2026-12-13T22:46:00.221Z"
 status: "active"
 ---
 

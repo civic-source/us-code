@@ -3,9 +3,9 @@ title: "Section 2101 - Definitions"
 usc_title: 41
 usc_section: "2101"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2101"
-generated_at: "2026-12-13T22:44:50.325Z"
+generated_at: "2026-12-13T22:46:12.635Z"
 status: "active"
 ---
 

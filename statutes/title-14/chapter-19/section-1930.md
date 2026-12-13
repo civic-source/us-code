@@ -3,9 +3,9 @@ title: "Section 1930 - Cadets: charges and fees for attendance; limitation"
 usc_title: 14
 usc_section: "1930"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1930"
-generated_at: "2026-12-13T22:44:18.987Z"
+generated_at: "2026-12-13T22:45:41.792Z"
 status: "active"
 ---
 

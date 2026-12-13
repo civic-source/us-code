@@ -3,9 +3,9 @@ title: "Section 1931 - Grants for on or near reservation programs and child welf
 usc_title: 25
 usc_section: "1931"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1931"
-generated_at: "2026-12-13T22:44:31.633Z"
+generated_at: "2026-12-13T22:45:54.514Z"
 status: "active"
 ---
 

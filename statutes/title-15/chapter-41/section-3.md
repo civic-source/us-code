@@ -3,9 +3,9 @@ title: "Section 3 - Affiliate sharing"
 usc_title: 15
 usc_section: "3"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:22.334Z"
+generated_at: "2026-12-13T22:45:44.830Z"
 status: "active"
 ---
 

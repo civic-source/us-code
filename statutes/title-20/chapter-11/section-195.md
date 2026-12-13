@@ -3,9 +3,9 @@ title: "Section 195 - Gifts, bequests, or devises for benefit of National Arbore
 usc_title: 20
 usc_section: "195"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 195"
-generated_at: "2026-12-13T22:44:26.999Z"
+generated_at: "2026-12-13T22:45:48.670Z"
 status: "active"
 ---
 

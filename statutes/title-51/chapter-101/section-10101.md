@@ -3,9 +3,9 @@ title: "Section 10101 - Definitions"
 usc_title: 51
 usc_section: "10101"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 10101"
-generated_at: "2026-12-13T22:45:08.059Z"
+generated_at: "2026-12-13T22:46:28.389Z"
 status: "active"
 ---
 

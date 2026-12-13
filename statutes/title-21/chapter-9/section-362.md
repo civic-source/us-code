@@ -3,9 +3,9 @@ title: "Section 362 - Misbranded cosmetics"
 usc_title: 21
 usc_section: "362"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 362"
-generated_at: "2026-12-13T22:44:32.747Z"
+generated_at: "2026-12-13T22:45:55.193Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3118 - Regulations"
 usc_title: 25
 usc_section: "3118"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3118"
-generated_at: "2026-12-13T22:44:31.675Z"
+generated_at: "2026-12-13T22:45:54.552Z"
 status: "active"
 ---
 

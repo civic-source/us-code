@@ -3,9 +3,9 @@ title: "Section 1463 - Tax paid by recipient of income"
 usc_title: 26
 usc_section: "1463"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1463"
-generated_at: "2026-12-13T22:44:41.107Z"
+generated_at: "2026-12-13T22:46:03.483Z"
 status: "active"
 ---
 

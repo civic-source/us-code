@@ -3,9 +3,9 @@ title: "Section 1709 - Contracting functions performed by Federal personnel"
 usc_title: 41
 usc_section: "1709"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1709"
-generated_at: "2026-12-13T22:44:50.320Z"
+generated_at: "2026-12-13T22:46:12.623Z"
 status: "active"
 ---
 

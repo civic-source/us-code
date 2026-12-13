@@ -3,9 +3,9 @@ title: "Section 7674 - Obligated service"
 usc_title: 38
 usc_section: "7674"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7674"
-generated_at: "2026-12-13T22:44:48.518Z"
+generated_at: "2026-12-13T22:46:10.512Z"
 status: "active"
 ---
 

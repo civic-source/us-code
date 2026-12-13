@@ -3,9 +3,9 @@ title: "Section 8168 - Annual reports"
 usc_title: 38
 usc_section: "8168"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8168"
-generated_at: "2026-12-13T22:44:48.548Z"
+generated_at: "2026-12-13T22:46:10.538Z"
 status: "active"
 ---
 

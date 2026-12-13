@@ -3,9 +3,9 @@ title: "Section 6101 - Basic 40-hour workweek; work schedules; regulations"
 usc_title: 5
 usc_section: "6101"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6101"
-generated_at: "2026-12-13T22:44:09.047Z"
+generated_at: "2026-12-13T22:45:31.479Z"
 status: "active"
 ---
 

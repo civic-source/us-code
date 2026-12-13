@@ -3,9 +3,9 @@ title: "Section 80101 - Vessel stranded on foreign coast"
 usc_title: 46
 usc_section: "80101"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 80101"
-generated_at: "2026-12-13T22:45:03.024Z"
+generated_at: "2026-12-13T22:46:23.888Z"
 status: "active"
 ---
 

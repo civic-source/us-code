@@ -3,9 +3,9 @@ title: "Section 8857 - Duties of commanding officer of capturing vessel"
 usc_title: 10
 usc_section: "8857"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8857"
-generated_at: "2026-12-13T22:44:17.075Z"
+generated_at: "2026-12-13T22:45:39.445Z"
 status: "active"
 ---
 

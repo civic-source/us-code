@@ -3,9 +3,9 @@ title: "Section 2922g - Preference for motor vehicles using electric or hybrid p
 usc_title: 10
 usc_section: "2922g"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2922g"
-generated_at: "2026-12-13T22:44:16.734Z"
+generated_at: "2026-12-13T22:45:39.105Z"
 status: "active"
 ---
 

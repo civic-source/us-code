@@ -3,9 +3,9 @@ title: "Section 9497 - Board of Governors"
 usc_title: 10
 usc_section: "9497"
 chapter: 959
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9497"
-generated_at: "2026-12-13T22:44:17.130Z"
+generated_at: "2026-12-13T22:45:39.496Z"
 status: "active"
 ---
 

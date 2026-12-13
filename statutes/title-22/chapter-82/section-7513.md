@@ -3,9 +3,9 @@ title: "Section 7513 - Authorization of assistance"
 usc_title: 22
 usc_section: "7513"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7513"
-generated_at: "2026-12-13T22:44:34.686Z"
+generated_at: "2026-12-13T22:45:57.268Z"
 status: "active"
 ---
 

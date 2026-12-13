@@ -3,9 +3,9 @@ title: "Section 2060 - Judicial review of consumer product safety rules"
 usc_title: 15
 usc_section: "2060"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2060"
-generated_at: "2026-12-13T22:44:22.364Z"
+generated_at: "2026-12-13T22:45:44.859Z"
 status: "active"
 ---
 

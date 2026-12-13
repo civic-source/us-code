@@ -3,9 +3,9 @@ title: "Section 139L - Interest on loans secured by rural or agricultural real p
 usc_title: 26
 usc_section: "139L"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 139L"
-generated_at: "2026-12-13T22:44:40.552Z"
+generated_at: "2026-12-13T22:46:02.934Z"
 status: "active"
 ---
 

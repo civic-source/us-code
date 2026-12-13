@@ -3,9 +3,9 @@ title: "Section 393 - Leases of restricted allotments"
 usc_title: 25
 usc_section: "393"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 393"
-generated_at: "2026-12-13T22:44:31.551Z"
+generated_at: "2026-12-13T22:45:54.430Z"
 status: "active"
 ---
 

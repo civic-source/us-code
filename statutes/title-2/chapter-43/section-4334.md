@@ -3,9 +3,9 @@ title: "Section 4334 - Availability of funds for franked mail expenses"
 usc_title: 2
 usc_section: "4334"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4334"
-generated_at: "2026-12-13T22:44:07.824Z"
+generated_at: "2026-12-13T22:45:32.310Z"
 status: "active"
 ---
 

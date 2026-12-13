@@ -3,9 +3,9 @@ title: "Section 2001 - Human relations training"
 usc_title: 10
 usc_section: "2001"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2001"
-generated_at: "2026-12-13T22:44:16.497Z"
+generated_at: "2026-12-13T22:45:38.874Z"
 status: "active"
 ---
 

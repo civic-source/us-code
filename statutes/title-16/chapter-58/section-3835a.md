@@ -3,9 +3,9 @@ title: "Section 3835a - Repealed. Pub. L. 113–79, title II, § 2007, Feb. 7, 2
 usc_title: 16
 usc_section: "3835a"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3835a"
-generated_at: "2026-12-13T22:44:29.337Z"
+generated_at: "2026-12-13T22:45:51.126Z"
 status: "repealed"
 ---
 

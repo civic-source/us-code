@@ -3,9 +3,9 @@ title: "Section 6507 - Insurance of office funds of Secretary of Senate and Serg
 usc_title: 2
 usc_section: "6507"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6507"
-generated_at: "2026-12-13T22:44:07.863Z"
+generated_at: "2026-12-13T22:45:32.354Z"
 status: "active"
 ---
 

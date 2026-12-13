@@ -3,9 +3,9 @@ title: "Section 3385 - Benjamin Tallmadge Institute as primary Central Intellige
 usc_title: 50
 usc_section: "3385"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3385"
-generated_at: "2026-12-13T22:45:03.859Z"
+generated_at: "2026-12-13T22:46:26.575Z"
 status: "active"
 ---
 

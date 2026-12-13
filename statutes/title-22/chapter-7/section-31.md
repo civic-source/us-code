@@ -3,9 +3,9 @@ title: "Section 31 - Authorization of appropriations"
 usc_title: 22
 usc_section: "31"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 31"
-generated_at: "2026-12-13T22:44:34.155Z"
+generated_at: "2026-12-13T22:45:56.720Z"
 status: "active"
 ---
 

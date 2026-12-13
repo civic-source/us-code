@@ -3,9 +3,9 @@ title: "Section 30144 - Partial invalidity"
 usc_title: 52
 usc_section: "30144"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30144"
-generated_at: "2026-12-13T22:45:07.869Z"
+generated_at: "2026-12-13T22:46:28.825Z"
 status: "active"
 ---
 

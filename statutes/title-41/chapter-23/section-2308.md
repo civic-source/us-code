@@ -3,9 +3,9 @@ title: "Section 2308 - Modular contracting for information technology"
 usc_title: 41
 usc_section: "2308"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2308"
-generated_at: "2026-12-13T22:44:50.328Z"
+generated_at: "2026-12-13T22:46:12.639Z"
 status: "active"
 ---
 

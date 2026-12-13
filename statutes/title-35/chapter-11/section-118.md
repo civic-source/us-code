@@ -3,9 +3,9 @@ title: "Section 118 - Filing by other than inventor"
 usc_title: 35
 usc_section: "118"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 118"
-generated_at: "2026-12-13T22:44:43.060Z"
+generated_at: "2026-12-13T22:46:05.394Z"
 status: "active"
 ---
 

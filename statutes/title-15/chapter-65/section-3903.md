@@ -3,9 +3,9 @@ title: "Section 3903 - Purchasing groups"
 usc_title: 15
 usc_section: "3903"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3903"
-generated_at: "2026-12-13T22:44:22.445Z"
+generated_at: "2026-12-13T22:45:44.936Z"
 status: "active"
 ---
 

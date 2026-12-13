@@ -3,9 +3,9 @@ title: "Section 7509 - Expenditures incurred by the United States Postal Service
 usc_title: 26
 usc_section: "7509"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7509"
-generated_at: "2026-12-13T22:44:41.507Z"
+generated_at: "2026-12-13T22:46:03.925Z"
 status: "active"
 ---
 

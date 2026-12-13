@@ -3,9 +3,9 @@ title: "Section 7084 - Chief of Veterinary Corps"
 usc_title: 10
 usc_section: "7084"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7084"
-generated_at: "2026-12-13T22:44:16.930Z"
+generated_at: "2026-12-13T22:45:39.300Z"
 status: "active"
 ---
 

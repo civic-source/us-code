@@ -3,9 +3,9 @@ title: "Section 7233 - Commission authority"
 usc_title: 15
 usc_section: "7233"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7233"
-generated_at: "2026-12-13T22:44:22.505Z"
+generated_at: "2026-12-13T22:45:44.994Z"
 status: "active"
 ---
 

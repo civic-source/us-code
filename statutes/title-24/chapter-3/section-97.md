@@ -3,9 +3,9 @@ title: "Section 97 - Omitted"
 usc_title: 24
 usc_section: "97"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 97"
-generated_at: "2026-12-13T22:44:31.002Z"
+generated_at: "2026-12-13T22:45:53.365Z"
 status: "omitted"
 ---
 

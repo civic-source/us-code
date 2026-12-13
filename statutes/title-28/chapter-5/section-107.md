@@ -3,9 +3,9 @@ title: "Section 107 - Nebraska"
 usc_title: 28
 usc_section: "107"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 107"
-generated_at: "2026-12-13T22:44:36.635Z"
+generated_at: "2026-12-13T22:46:00.087Z"
 status: "active"
 ---
 

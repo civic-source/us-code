@@ -3,9 +3,9 @@ title: "Section 4507 - Federal control of education prohibited"
 usc_title: 22
 usc_section: "4507"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4507"
-generated_at: "2026-12-13T22:44:34.589Z"
+generated_at: "2026-12-13T22:45:57.175Z"
 status: "active"
 ---
 

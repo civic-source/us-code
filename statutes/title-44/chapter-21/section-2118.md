@@ -3,9 +3,9 @@ title: "Section 2118 - Records of Congress"
 usc_title: 44
 usc_section: "2118"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2118"
-generated_at: "2026-12-13T22:44:50.560Z"
+generated_at: "2026-12-13T22:46:21.497Z"
 status: "active"
 ---
 

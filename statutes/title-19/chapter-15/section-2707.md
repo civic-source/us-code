@@ -3,9 +3,9 @@ title: "Section 2707 - Center for the Study of Western Hemispheric Trade"
 usc_title: 19
 usc_section: "2707"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2707"
-generated_at: "2026-12-13T22:44:25.942Z"
+generated_at: "2026-12-13T22:45:47.344Z"
 status: "active"
 ---
 

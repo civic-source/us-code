@@ -3,9 +3,9 @@ title: "Section 116 - Repealed. Aug. 9, 1939, ch. 615, § 419, 53 Stat. 1290"
 usc_title: 7
 usc_section: "116"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 116"
-generated_at: "2026-12-13T22:44:12.660Z"
+generated_at: "2026-12-13T22:45:35.428Z"
 status: "repealed"
 ---
 

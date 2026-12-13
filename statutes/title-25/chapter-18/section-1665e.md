@@ -3,9 +3,9 @@ title: "Section 1665e - Licensing requirement for mental health care workers"
 usc_title: 25
 usc_section: "1665e"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1665e"
-generated_at: "2026-12-13T22:44:31.615Z"
+generated_at: "2026-12-13T22:45:54.494Z"
 status: "active"
 ---
 

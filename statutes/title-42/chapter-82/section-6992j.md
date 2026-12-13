@@ -3,9 +3,9 @@ title: "Section 6992j - Effective date"
 usc_title: 42
 usc_section: "6992j"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6992j"
-generated_at: "2026-12-13T22:44:59.616Z"
+generated_at: "2026-12-13T22:46:20.344Z"
 status: "active"
 ---
 

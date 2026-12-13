@@ -3,9 +3,9 @@ title: "Section 12653s - Nonprofit capacity building"
 usc_title: 42
 usc_section: "12653s"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12653s"
-generated_at: "2026-12-13T22:44:59.947Z"
+generated_at: "2026-12-13T22:46:20.666Z"
 status: "active"
 ---
 

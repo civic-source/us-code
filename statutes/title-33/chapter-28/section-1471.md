@@ -3,9 +3,9 @@ title: "Section 1471 - Definitions"
 usc_title: 33
 usc_section: "1471"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1471"
-generated_at: "2026-12-13T22:44:44.942Z"
+generated_at: "2026-12-13T22:46:07.398Z"
 status: "active"
 ---
 

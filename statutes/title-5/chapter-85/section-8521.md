@@ -3,9 +3,9 @@ title: "Section 8521 - Definitions; application"
 usc_title: 5
 usc_section: "8521"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8521"
-generated_at: "2026-12-13T22:44:09.185Z"
+generated_at: "2026-12-13T22:45:31.619Z"
 status: "active"
 ---
 

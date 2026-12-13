@@ -3,9 +3,9 @@ title: "Section 744 - Repealed. Pub. L. 114–328, div. A, title V, § 502(i)(1)
 usc_title: 10
 usc_section: "744"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 744"
-generated_at: "2026-12-13T22:44:16.200Z"
+generated_at: "2026-12-13T22:45:38.577Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70308 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "70308"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70308"
-generated_at: "2026-12-13T22:44:47.272Z"
+generated_at: "2026-12-13T22:46:09.295Z"
 status: "active"
 ---
 

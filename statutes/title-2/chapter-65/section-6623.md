@@ -3,9 +3,9 @@ title: "Section 6623 - Report on telecommunications to Committee on Rules and Ad
 usc_title: 2
 usc_section: "6623"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6623"
-generated_at: "2026-12-13T22:44:07.871Z"
+generated_at: "2026-12-13T22:45:32.360Z"
 status: "active"
 ---
 

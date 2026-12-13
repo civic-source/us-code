@@ -3,9 +3,9 @@ title: "Section 387a - Authorization of appropriations"
 usc_title: 7
 usc_section: "387a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 387a"
-generated_at: "2026-12-13T22:44:12.710Z"
+generated_at: "2026-12-13T22:45:35.479Z"
 status: "active"
 ---
 

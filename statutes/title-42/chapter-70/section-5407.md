@@ -3,9 +3,9 @@ title: "Section 5407 - Research, testing, development, and training by Secretary
 usc_title: 42
 usc_section: "5407"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5407"
-generated_at: "2026-12-13T22:44:59.495Z"
+generated_at: "2026-12-13T22:46:20.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 853 - Foreign tax credit allowed to shareholders"
 usc_title: 26
 usc_section: "853"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 853"
-generated_at: "2026-12-13T22:44:40.946Z"
+generated_at: "2026-12-13T22:46:03.321Z"
 status: "active"
 ---
 

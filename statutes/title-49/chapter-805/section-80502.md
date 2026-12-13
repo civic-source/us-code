@@ -3,9 +3,9 @@ title: "Section 80502 - Transportation of animals"
 usc_title: 49
 usc_section: "80502"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 80502"
-generated_at: "2026-12-13T22:45:05.633Z"
+generated_at: "2026-12-13T22:46:25.660Z"
 status: "active"
 ---
 

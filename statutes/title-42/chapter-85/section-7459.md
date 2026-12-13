@@ -3,9 +3,9 @@ title: "Section 7459 - Repealed. Pub. L. 101–549, title VI, § 601, Nov. 15, 1
 usc_title: 42
 usc_section: "7459"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7459"
-generated_at: "2026-12-13T22:44:59.670Z"
+generated_at: "2026-12-13T22:46:20.395Z"
 status: "repealed"
 ---
 

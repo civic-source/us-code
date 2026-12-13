@@ -3,9 +3,9 @@ title: "Section 242 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(33), Oct
 usc_title: 26
 usc_section: "242"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 242"
-generated_at: "2026-12-13T22:44:40.680Z"
+generated_at: "2026-12-13T22:46:03.047Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20303 - Regional children’s advocacy centers"
 usc_title: 34
 usc_section: "20303"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20303"
-generated_at: "2026-12-13T22:44:44.109Z"
+generated_at: "2026-12-13T22:46:06.108Z"
 status: "active"
 ---
 

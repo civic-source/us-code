@@ -3,9 +3,9 @@ title: "Section 763c - Repealed. Pub. L. 93–222, § 7(b), Dec. 29, 1973, 87 St
 usc_title: 33
 usc_section: "763c"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 763c"
-generated_at: "2026-12-13T22:44:44.847Z"
+generated_at: "2026-12-13T22:46:07.300Z"
 status: "repealed"
 ---
 

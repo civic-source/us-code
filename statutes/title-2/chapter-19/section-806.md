@@ -3,9 +3,9 @@ title: "Section 806 - Powers, functions, and limitations"
 usc_title: 2
 usc_section: "806"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 806"
-generated_at: "2026-12-13T22:44:07.737Z"
+generated_at: "2026-12-13T22:45:32.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1102 - Establishment of plan"
 usc_title: 29
 usc_section: "1102"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1102"
-generated_at: "2026-12-13T22:44:37.843Z"
+generated_at: "2026-12-13T22:45:59.615Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1066 - Use of commissary stores and MWR facilities: certain civi
 usc_title: 10
 usc_section: "1066"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1066"
-generated_at: "2026-12-13T22:44:16.292Z"
+generated_at: "2026-12-13T22:45:38.666Z"
 status: "active"
 ---
 

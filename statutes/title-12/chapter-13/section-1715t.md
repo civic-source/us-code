@@ -3,9 +3,9 @@ title: "Section 1715t - Voluntary termination of insurance"
 usc_title: 12
 usc_section: "1715t"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715t"
-generated_at: "2026-12-13T22:44:20.370Z"
+generated_at: "2026-12-13T22:45:42.919Z"
 status: "active"
 ---
 

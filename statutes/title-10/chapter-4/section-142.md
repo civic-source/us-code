@@ -3,9 +3,9 @@ title: "Section 142 - Chief Information Officer"
 usc_title: 10
 usc_section: "142"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 142"
-generated_at: "2026-12-13T22:44:16.058Z"
+generated_at: "2026-12-13T22:45:38.433Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3242 - Annual reports on certain cyber vulnerabilities procured 
 usc_title: 50
 usc_section: "3242"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3242"
-generated_at: "2026-12-13T22:45:03.832Z"
+generated_at: "2026-12-13T22:46:26.551Z"
 status: "active"
 ---
 

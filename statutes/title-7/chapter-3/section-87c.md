@@ -3,9 +3,9 @@ title: "Section 87c - Criminal penalties"
 usc_title: 7
 usc_section: "87c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 87c"
-generated_at: "2026-12-13T22:44:12.658Z"
+generated_at: "2026-12-13T22:45:35.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 702i - Certain sections applicable to property and rights acquir
 usc_title: 33
 usc_section: "702i"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 702i"
-generated_at: "2026-12-13T22:44:44.843Z"
+generated_at: "2026-12-13T22:46:07.296Z"
 status: "active"
 ---
 

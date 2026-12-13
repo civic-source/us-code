@@ -3,9 +3,9 @@ title: "Section 279d - Repealed. Pub. L. 93–43, § 7(a)(1), (4), (5), (7), Jun
 usc_title: 24
 usc_section: "279d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 279d"
-generated_at: "2026-12-13T22:44:31.009Z"
+generated_at: "2026-12-13T22:45:53.371Z"
 status: "repealed"
 ---
 

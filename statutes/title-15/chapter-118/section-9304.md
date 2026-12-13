@@ -3,9 +3,9 @@ title: "Section 9304 - Partnerships in sustainable chemistry"
 usc_title: 15
 usc_section: "9304"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9304"
-generated_at: "2026-12-13T22:44:22.557Z"
+generated_at: "2026-12-13T22:45:45.045Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1256 - Repealed. Pub. L. 97–164, title I, § 123, Apr. 2, 1982
 usc_title: 28
 usc_section: "1256"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1256"
-generated_at: "2026-12-13T22:44:36.745Z"
+generated_at: "2026-12-13T22:46:00.188Z"
 status: "repealed"
 ---
 

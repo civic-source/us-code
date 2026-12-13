@@ -3,9 +3,9 @@ title: "Section 996 - Repealed. Pub. L. 90–575, title I, § 116(c)(1), Oct. 16
 usc_title: 20
 usc_section: "996"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 996"
-generated_at: "2026-12-13T22:44:27.027Z"
+generated_at: "2026-12-13T22:45:48.700Z"
 status: "repealed"
 ---
 

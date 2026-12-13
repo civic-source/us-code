@@ -3,9 +3,9 @@ title: "Section 2646 - Retrial or rehearing"
 usc_title: 28
 usc_section: "2646"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2646"
-generated_at: "2026-12-13T22:44:36.824Z"
+generated_at: "2026-12-13T22:46:00.263Z"
 status: "active"
 ---
 

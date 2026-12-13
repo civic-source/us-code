@@ -3,9 +3,9 @@ title: "Section 3292 - Partnerships to build capacity in international agricultu
 usc_title: 7
 usc_section: "3292"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3292"
-generated_at: "2026-12-13T22:44:13.048Z"
+generated_at: "2026-12-13T22:45:35.821Z"
 status: "active"
 ---
 

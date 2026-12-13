@@ -3,9 +3,9 @@ title: "Section 14310 - Removal of officers from a list of officers recommended 
 usc_title: 10
 usc_section: "14310"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14310"
-generated_at: "2026-12-13T22:44:17.200Z"
+generated_at: "2026-12-13T22:45:39.558Z"
 status: "active"
 ---
 

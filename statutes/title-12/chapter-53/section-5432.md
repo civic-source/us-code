@@ -3,9 +3,9 @@ title: "Section 5432 - Transfer of employees"
 usc_title: 12
 usc_section: "5432"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5432"
-generated_at: "2026-12-13T22:44:20.682Z"
+generated_at: "2026-12-13T22:45:43.223Z"
 status: "active"
 ---
 

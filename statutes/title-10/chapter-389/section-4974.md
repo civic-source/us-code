@@ -3,9 +3,9 @@ title: "Section 4974 - Fees charged and collected"
 usc_title: 10
 usc_section: "4974"
 chapter: 389
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4974"
-generated_at: "2026-12-13T22:44:16.887Z"
+generated_at: "2026-12-13T22:45:39.259Z"
 status: "active"
 ---
 

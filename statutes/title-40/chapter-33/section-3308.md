@@ -3,9 +3,9 @@ title: "Section 3308 - Architectural or engineering services"
 usc_title: 40
 usc_section: "3308"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3308"
-generated_at: "2026-12-13T22:44:46.833Z"
+generated_at: "2026-12-13T22:46:10.875Z"
 status: "active"
 ---
 

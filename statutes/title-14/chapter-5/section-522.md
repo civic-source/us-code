@@ -3,9 +3,9 @@ title: "Section 522 - Law enforcement"
 usc_title: 14
 usc_section: "522"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 522"
-generated_at: "2026-12-13T22:44:18.962Z"
+generated_at: "2026-12-13T22:45:41.768Z"
 status: "active"
 ---
 

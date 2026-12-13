@@ -3,9 +3,9 @@ title: "Section 6210 - Preservation of American jobs"
 usc_title: 22
 usc_section: "6210"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6210"
-generated_at: "2026-12-13T22:44:34.641Z"
+generated_at: "2026-12-13T22:45:57.226Z"
 status: "active"
 ---
 

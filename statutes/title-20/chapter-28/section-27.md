@@ -3,9 +3,9 @@ title: "Section 27 - Evaluation and report"
 usc_title: 20
 usc_section: "27"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 27"
-generated_at: "2026-12-13T22:44:27.072Z"
+generated_at: "2026-12-13T22:45:48.748Z"
 status: "active"
 ---
 

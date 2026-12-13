@@ -3,9 +3,9 @@ title: "Section 921 - Transferred"
 usc_title: 2
 usc_section: "921"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 921"
-generated_at: "2026-12-13T22:44:07.759Z"
+generated_at: "2026-12-13T22:45:32.246Z"
 status: "transferred"
 ---
 

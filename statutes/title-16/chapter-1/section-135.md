@@ -3,9 +3,9 @@ title: "Section 135 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028"
 usc_title: 16
 usc_section: "135"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 135"
-generated_at: "2026-12-13T22:44:28.730Z"
+generated_at: "2026-12-13T22:45:50.513Z"
 status: "repealed"
 ---
 

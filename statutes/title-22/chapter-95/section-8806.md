@@ -3,9 +3,9 @@ title: "Section 8806 - Imposition of sanctions with respect to foreign financial
 usc_title: 22
 usc_section: "8806"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8806"
-generated_at: "2026-12-13T22:44:34.734Z"
+generated_at: "2026-12-13T22:45:57.314Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 390xx - Validation of contracts entered into prior to October 1,
 usc_title: 43
 usc_section: "390xx"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390xx"
-generated_at: "2026-12-13T22:44:50.947Z"
+generated_at: "2026-12-13T22:46:13.907Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 743 - Rank: Chief of Staff of the Army; Chief of Naval Operation
 usc_title: 10
 usc_section: "743"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 743"
-generated_at: "2026-12-13T22:44:16.200Z"
+generated_at: "2026-12-13T22:45:38.576Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - Fees"
 usc_title: 7
 usc_section: "6"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:12.935Z"
+generated_at: "2026-12-13T22:45:35.709Z"
 status: "active"
 ---
 

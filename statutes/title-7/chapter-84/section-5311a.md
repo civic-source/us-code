@@ -3,9 +3,9 @@ title: "Section 5311a - Joint nutrition monitoring and related research activiti
 usc_title: 7
 usc_section: "5311a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5311a"
-generated_at: "2026-12-13T22:44:13.078Z"
+generated_at: "2026-12-13T22:45:35.852Z"
 status: "active"
 ---
 

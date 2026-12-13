@@ -3,9 +3,9 @@ title: "Section 12651b - Authorities and duties of the Board of Directors"
 usc_title: 42
 usc_section: "12651b"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12651b"
-generated_at: "2026-12-13T22:44:59.940Z"
+generated_at: "2026-12-13T22:46:20.661Z"
 status: "active"
 ---
 

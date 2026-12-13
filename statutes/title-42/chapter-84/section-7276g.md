@@ -3,9 +3,9 @@ title: "Section 7276g - Western Area Power Administration; deposit and availabil
 usc_title: 42
 usc_section: "7276g"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7276g"
-generated_at: "2026-12-13T22:44:59.635Z"
+generated_at: "2026-12-13T22:46:20.360Z"
 status: "active"
 ---
 

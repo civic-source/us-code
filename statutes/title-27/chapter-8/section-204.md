@@ -3,9 +3,9 @@ title: "Section 204 - Permits"
 usc_title: 27
 usc_section: "204"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 204"
-generated_at: "2026-12-13T22:44:36.180Z"
+generated_at: "2026-12-13T22:45:58.687Z"
 status: "active"
 ---
 

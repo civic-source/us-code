@@ -3,9 +3,9 @@ title: "Section 3119 - Rehabilitation research and special projects"
 usc_title: 38
 usc_section: "3119"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3119"
-generated_at: "2026-12-13T22:44:48.346Z"
+generated_at: "2026-12-13T22:46:10.349Z"
 status: "active"
 ---
 

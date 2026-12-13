@@ -3,9 +3,9 @@ title: "Section 6592b - Establishment of fuel breaks in forests and other wildla
 usc_title: 16
 usc_section: "6592b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6592b"
-generated_at: "2026-12-13T22:44:29.402Z"
+generated_at: "2026-12-13T22:45:51.192Z"
 status: "active"
 ---
 

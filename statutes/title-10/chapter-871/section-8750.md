@@ -3,9 +3,9 @@ title: "Section 8750 - Special agents of the Naval Criminal Investigative Servic
 usc_title: 10
 usc_section: "8750"
 chapter: 871
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8750"
-generated_at: "2026-12-13T22:44:17.066Z"
+generated_at: "2026-12-13T22:45:39.434Z"
 status: "active"
 ---
 

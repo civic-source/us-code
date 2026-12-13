@@ -3,9 +3,9 @@ title: "Section 1596b - Foreign language proficiency: National Foreign Language 
 usc_title: 10
 usc_section: "1596b"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1596b"
-generated_at: "2026-12-13T22:44:16.466Z"
+generated_at: "2026-12-13T22:45:38.842Z"
 status: "active"
 ---
 

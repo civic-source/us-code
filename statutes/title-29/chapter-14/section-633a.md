@@ -3,9 +3,9 @@ title: "Section 633a - Nondiscrimination on account of age in Federal Government
 usc_title: 29
 usc_section: "633a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 633a"
-generated_at: "2026-12-13T22:44:37.762Z"
+generated_at: "2026-12-13T22:45:59.540Z"
 status: "active"
 ---
 

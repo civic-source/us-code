@@ -3,9 +3,9 @@ title: "Section 215 - Improvements and preservation of lands and buildings"
 usc_title: 16
 usc_section: "215"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 215"
-generated_at: "2026-12-13T22:44:28.737Z"
+generated_at: "2026-12-13T22:45:50.520Z"
 status: "active"
 ---
 

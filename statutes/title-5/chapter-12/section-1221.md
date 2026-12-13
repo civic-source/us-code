@@ -3,9 +3,9 @@ title: "Section 1221 - Individual right of action in certain reprisal cases"
 usc_title: 5
 usc_section: "1221"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1221"
-generated_at: "2026-12-13T22:44:08.860Z"
+generated_at: "2026-12-13T22:45:31.289Z"
 status: "active"
 ---
 

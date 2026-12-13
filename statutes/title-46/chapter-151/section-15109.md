@@ -3,9 +3,9 @@ title: "Section 15109 - Administration"
 usc_title: 46
 usc_section: "15109"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 15109"
-generated_at: "2026-12-13T22:45:02.893Z"
+generated_at: "2026-12-13T22:46:23.757Z"
 status: "active"
 ---
 

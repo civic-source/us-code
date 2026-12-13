@@ -3,9 +3,9 @@ title: "Section 415a - Lease of lands of deceased Indians for benefit of heirs o
 usc_title: 25
 usc_section: "415a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 415a"
-generated_at: "2026-12-13T22:44:31.555Z"
+generated_at: "2026-12-13T22:45:54.435Z"
 status: "active"
 ---
 

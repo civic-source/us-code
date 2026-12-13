@@ -3,9 +3,9 @@ title: "Section 185 - Joint Safety Council"
 usc_title: 10
 usc_section: "185"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 185"
-generated_at: "2026-12-13T22:44:16.078Z"
+generated_at: "2026-12-13T22:45:38.451Z"
 status: "active"
 ---
 

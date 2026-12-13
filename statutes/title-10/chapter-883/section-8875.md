@@ -3,9 +3,9 @@ title: "Section 8875 - Commissions of auctioneers"
 usc_title: 10
 usc_section: "8875"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8875"
-generated_at: "2026-12-13T22:44:17.078Z"
+generated_at: "2026-12-13T22:45:39.448Z"
 status: "active"
 ---
 

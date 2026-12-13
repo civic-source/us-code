@@ -3,9 +3,9 @@ title: "Section 2260 - Production of sexually explicit depictions of a minor for
 usc_title: 18
 usc_section: "2260"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2260"
-generated_at: "2026-12-13T22:44:25.058Z"
+generated_at: "2026-12-13T22:45:51.991Z"
 status: "active"
 ---
 

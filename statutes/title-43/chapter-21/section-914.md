@@ -3,9 +3,9 @@ title: "Section 914 - Omitted"
 usc_title: 43
 usc_section: "914"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 914"
-generated_at: "2026-12-13T22:44:50.992Z"
+generated_at: "2026-12-13T22:46:13.954Z"
 status: "omitted"
 ---
 

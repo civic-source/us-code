@@ -3,9 +3,9 @@ title: "Section 1738B - Full faith and credit for child support orders"
 usc_title: 28
 usc_section: "1738B"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1738B"
-generated_at: "2026-12-13T22:44:36.777Z"
+generated_at: "2026-12-13T22:46:00.219Z"
 status: "active"
 ---
 

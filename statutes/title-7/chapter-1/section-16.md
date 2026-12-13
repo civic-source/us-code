@@ -3,9 +3,9 @@ title: "Section 16 - Commission operations"
 usc_title: 7
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 16"
-generated_at: "2026-12-13T22:44:12.641Z"
+generated_at: "2026-12-13T22:45:35.408Z"
 status: "active"
 ---
 

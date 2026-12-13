@@ -3,9 +3,9 @@ title: "Section 3407 - Repealed. Pub. L. 104–66, title III, § 3001(a)(1), Dec
 usc_title: 5
 usc_section: "3407"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3407"
-generated_at: "2026-12-13T22:44:08.919Z"
+generated_at: "2026-12-13T22:45:31.345Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1327 - Mines, Bureau of: publications"
 usc_title: 44
 usc_section: "1327"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1327"
-generated_at: "2026-12-13T22:44:50.544Z"
+generated_at: "2026-12-13T22:46:21.478Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 282a - Assessment of emerging technologies requiring research in
 usc_title: 15
 usc_section: "282a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 282a"
-generated_at: "2026-12-13T22:44:22.089Z"
+generated_at: "2026-12-13T22:45:44.607Z"
 status: "active"
 ---
 

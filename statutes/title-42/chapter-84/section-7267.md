@@ -3,9 +3,9 @@ title: "Section 7267 - Annual report"
 usc_title: 42
 usc_section: "7267"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7267"
-generated_at: "2026-12-13T22:44:59.632Z"
+generated_at: "2026-12-13T22:46:20.356Z"
 status: "active"
 ---
 

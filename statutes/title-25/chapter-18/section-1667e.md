@@ -3,9 +3,9 @@ title: "Section 1667e - Indian youth life skills development demonstration progr
 usc_title: 25
 usc_section: "1667e"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1667e"
-generated_at: "2026-12-13T22:44:31.618Z"
+generated_at: "2026-12-13T22:45:54.496Z"
 status: "active"
 ---
 

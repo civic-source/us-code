@@ -3,9 +3,9 @@ title: "Section 10531 - Program authorized"
 usc_title: 34
 usc_section: "10531"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10531"
-generated_at: "2026-12-13T22:44:44.036Z"
+generated_at: "2026-12-13T22:46:06.032Z"
 status: "active"
 ---
 

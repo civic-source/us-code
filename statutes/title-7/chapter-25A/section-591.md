@@ -3,9 +3,9 @@ title: "Section 591 - Standards of export; establishment; shipping without certi
 usc_title: 7
 usc_section: "591"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 591"
-generated_at: "2026-12-13T22:44:12.727Z"
+generated_at: "2026-12-13T22:45:35.495Z"
 status: "active"
 ---
 

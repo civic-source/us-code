@@ -3,9 +3,9 @@ title: "Section 7544 - State grants"
 usc_title: 42
 usc_section: "7544"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7544"
-generated_at: "2026-12-13T22:44:59.685Z"
+generated_at: "2026-12-13T22:46:20.412Z"
 status: "active"
 ---
 

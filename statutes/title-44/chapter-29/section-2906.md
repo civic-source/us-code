@@ -3,9 +3,9 @@ title: "Section 2906 - Inspection of agency records"
 usc_title: 44
 usc_section: "2906"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2906"
-generated_at: "2026-12-13T22:44:50.565Z"
+generated_at: "2026-12-13T22:46:21.503Z"
 status: "active"
 ---
 

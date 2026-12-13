@@ -3,9 +3,9 @@ title: "Section 3111 - Regulations to promote satisfactory conduct and cooperati
 usc_title: 38
 usc_section: "3111"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3111"
-generated_at: "2026-12-13T22:44:48.344Z"
+generated_at: "2026-12-13T22:46:10.345Z"
 status: "active"
 ---
 

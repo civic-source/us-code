@@ -3,9 +3,9 @@ title: "Section 401 - Definitions"
 usc_title: 3
 usc_section: "401"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 401"
-generated_at: "2026-12-13T22:44:07.983Z"
+generated_at: "2026-12-13T22:45:30.404Z"
 status: "active"
 ---
 

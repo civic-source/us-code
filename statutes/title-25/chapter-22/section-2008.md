@@ -3,9 +3,9 @@ title: "Section 2008 - Administrative cost grants"
 usc_title: 25
 usc_section: "2008"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2008"
-generated_at: "2026-12-13T22:44:31.640Z"
+generated_at: "2026-12-13T22:45:54.517Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 499 - Annual assessment of cyber resiliency of nuclear command a
 usc_title: 10
 usc_section: "499"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 499"
-generated_at: "2026-12-13T22:44:16.145Z"
+generated_at: "2026-12-13T22:45:38.519Z"
 status: "active"
 ---
 

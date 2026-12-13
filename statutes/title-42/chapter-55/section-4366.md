@@ -3,9 +3,9 @@ title: "Section 4366 - Identification and coordination of research, development,
 usc_title: 42
 usc_section: "4366"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4366"
-generated_at: "2026-12-13T22:44:59.385Z"
+generated_at: "2026-12-13T22:46:20.098Z"
 status: "active"
 ---
 

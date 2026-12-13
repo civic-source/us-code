@@ -3,9 +3,9 @@ title: "Section 9017 - Agriculture risk coverage"
 usc_title: 7
 usc_section: "9017"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9017"
-generated_at: "2026-12-13T22:44:13.204Z"
+generated_at: "2026-12-13T22:45:35.980Z"
 status: "active"
 ---
 

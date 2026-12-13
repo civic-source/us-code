@@ -3,9 +3,9 @@ title: "Section 2763 - Compensatory absence from duty for military personnel at 
 usc_title: 14
 usc_section: "2763"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2763"
-generated_at: "2026-12-13T22:44:19.009Z"
+generated_at: "2026-12-13T22:45:41.816Z"
 status: "active"
 ---
 

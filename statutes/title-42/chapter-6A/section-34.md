@@ -3,9 +3,9 @@ title: "Section 34 - Competitive grants to States and Indian tribes for the deve
 usc_title: 42
 usc_section: "34"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 34"
-generated_at: "2026-12-13T22:44:58.185Z"
+generated_at: "2026-12-13T22:46:18.883Z"
 status: "active"
 ---
 

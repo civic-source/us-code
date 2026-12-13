@@ -3,9 +3,9 @@ title: "Section 371a - Repealed. Pub. L. 111–203, title VI, § 627(a)(1), July
 usc_title: 12
 usc_section: "371a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 371a"
-generated_at: "2026-12-13T22:44:20.239Z"
+generated_at: "2026-12-13T22:45:42.791Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7417 - Referenda"
 usc_title: 7
 usc_section: "7417"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7417"
-generated_at: "2026-12-13T22:44:13.141Z"
+generated_at: "2026-12-13T22:45:35.916Z"
 status: "active"
 ---
 

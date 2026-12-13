@@ -3,9 +3,9 @@ title: "Section 288b - Studies respecting biomedical and behavioral research per
 usc_title: 42
 usc_section: "288b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 288b"
-generated_at: "2026-12-13T22:44:57.919Z"
+generated_at: "2026-12-13T22:46:18.639Z"
 status: "active"
 ---
 

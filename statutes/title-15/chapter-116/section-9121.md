@@ -3,9 +3,9 @@ title: "Section 9121 - Relief for airports"
 usc_title: 15
 usc_section: "9121"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9121"
-generated_at: "2026-12-13T22:44:22.555Z"
+generated_at: "2026-12-13T22:45:45.043Z"
 status: "active"
 ---
 

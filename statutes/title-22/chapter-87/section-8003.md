@@ -3,9 +3,9 @@ title: "Section 8003 - Waiver authority and congressional approval"
 usc_title: 22
 usc_section: "8003"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8003"
-generated_at: "2026-12-13T22:44:34.703Z"
+generated_at: "2026-12-13T22:45:57.284Z"
 status: "active"
 ---
 

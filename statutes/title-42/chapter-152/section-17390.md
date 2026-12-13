@@ -3,9 +3,9 @@ title: "Section 17390 - Voluntary model pathways"
 usc_title: 42
 usc_section: "17390"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17390"
-generated_at: "2026-12-13T22:45:00.106Z"
+generated_at: "2026-12-13T22:46:20.823Z"
 status: "active"
 ---
 

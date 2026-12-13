@@ -3,9 +3,9 @@ title: "Section 864d - Repealed. Oct. 12, 1949, ch. 681, title V, § 531(b)(31),
 usc_title: 33
 usc_section: "864d"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 864d"
-generated_at: "2026-12-13T22:44:44.852Z"
+generated_at: "2026-12-13T22:46:07.306Z"
 status: "repealed"
 ---
 

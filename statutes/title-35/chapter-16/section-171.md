@@ -3,9 +3,9 @@ title: "Section 171 - Patents for designs"
 usc_title: 35
 usc_section: "171"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 171"
-generated_at: "2026-12-13T22:44:43.071Z"
+generated_at: "2026-12-13T22:46:05.402Z"
 status: "active"
 ---
 

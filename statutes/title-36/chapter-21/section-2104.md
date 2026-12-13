@@ -3,9 +3,9 @@ title: "Section 2104 - Military cemeteries in foreign countries"
 usc_title: 36
 usc_section: "2104"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2104"
-generated_at: "2026-12-13T22:44:47.215Z"
+generated_at: "2026-12-13T22:46:09.240Z"
 status: "active"
 ---
 

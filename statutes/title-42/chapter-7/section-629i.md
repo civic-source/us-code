@@ -3,9 +3,9 @@ title: "Section 629i - State partnership planning and demonstration grants to su
 usc_title: 42
 usc_section: "629i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 629i"
-generated_at: "2026-12-13T22:44:58.327Z"
+generated_at: "2026-12-13T22:46:19.023Z"
 status: "active"
 ---
 

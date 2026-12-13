@@ -3,9 +3,9 @@ title: "Section 4509 - Repealed. Pub. L. 102–138, title II, § 209, Oct. 28, 1
 usc_title: 22
 usc_section: "4509"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4509"
-generated_at: "2026-12-13T22:44:34.590Z"
+generated_at: "2026-12-13T22:45:57.175Z"
 status: "repealed"
 ---
 

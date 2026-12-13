@@ -3,9 +3,9 @@ title: "Section 3037 - Omitted"
 usc_title: 29
 usc_section: "3037"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3037"
-generated_at: "2026-12-13T22:44:37.926Z"
+generated_at: "2026-12-13T22:45:59.695Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8001 - Definitions"
 usc_title: 10
 usc_section: "8001"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8001"
-generated_at: "2026-12-13T22:44:16.978Z"
+generated_at: "2026-12-13T22:45:39.350Z"
 status: "active"
 ---
 

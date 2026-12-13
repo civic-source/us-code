@@ -3,9 +3,9 @@ title: "Section 1071 - Statement of purpose; nondiscrimination; and appropriatio
 usc_title: 20
 usc_section: "1071"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1071"
-generated_at: "2026-12-13T22:44:27.079Z"
+generated_at: "2026-12-13T22:45:48.757Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 109 - Standards"
 usc_title: 23
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 109"
-generated_at: "2026-12-13T22:44:32.014Z"
+generated_at: "2026-12-13T22:45:53.882Z"
 status: "active"
 ---
 

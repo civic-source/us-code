@@ -3,9 +3,9 @@ title: "Section 4028 - John H. Chafee Coastal Barrier Resources System"
 usc_title: 42
 usc_section: "4028"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4028"
-generated_at: "2026-12-13T22:44:59.360Z"
+generated_at: "2026-12-13T22:46:20.073Z"
 status: "active"
 ---
 

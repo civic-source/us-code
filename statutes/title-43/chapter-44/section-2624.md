@@ -3,9 +3,9 @@ title: "Section 2624 - Amount available for administration of Coos Bay Wagon Roa
 usc_title: 43
 usc_section: "2624"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2624"
-generated_at: "2026-12-13T22:44:51.087Z"
+generated_at: "2026-12-13T22:46:14.050Z"
 status: "active"
 ---
 

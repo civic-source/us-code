@@ -3,9 +3,9 @@ title: "Section 1252 - Judicial review of orders of removal"
 usc_title: 8
 usc_section: "1252"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1252"
-generated_at: "2026-12-13T22:44:11.421Z"
+generated_at: "2026-12-13T22:45:34.113Z"
 status: "active"
 ---
 

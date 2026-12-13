@@ -3,9 +3,9 @@ title: "Section 114 - Limitation on State income taxation of certain pension inc
 usc_title: 4
 usc_section: "114"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 114"
-generated_at: "2026-12-13T22:44:08.014Z"
+generated_at: "2026-12-13T22:45:30.224Z"
 status: "active"
 ---
 

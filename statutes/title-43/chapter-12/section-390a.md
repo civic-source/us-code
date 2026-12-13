@@ -3,9 +3,9 @@ title: "Section 390a - Repealed. Pub. L. 105–362, title IX, § 901(e)(2), Nov.
 usc_title: 43
 usc_section: "390a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390a"
-generated_at: "2026-12-13T22:44:50.938Z"
+generated_at: "2026-12-13T22:46:13.898Z"
 status: "repealed"
 ---
 

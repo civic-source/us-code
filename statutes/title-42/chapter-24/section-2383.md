@@ -3,9 +3,9 @@ title: "Section 2383 - Date of transfer"
 usc_title: 42
 usc_section: "2383"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2383"
-generated_at: "2026-12-13T22:44:59.231Z"
+generated_at: "2026-12-13T22:46:19.941Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31107 - Repealed. Pub. L. 114–94, div. A, title V, § 5101(e)(
 usc_title: 49
 usc_section: "31107"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31107"
-generated_at: "2026-12-13T22:45:05.285Z"
+generated_at: "2026-12-13T22:46:25.301Z"
 status: "repealed"
 ---
 

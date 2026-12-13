@@ -3,9 +3,9 @@ title: "Section 5537 - Limitation on Missile Defense Agency production of satell
 usc_title: 10
 usc_section: "5537"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 5537"
-generated_at: "2026-12-13T22:44:16.893Z"
+generated_at: "2026-12-13T22:45:39.264Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2130a - Financial assistance: nurse officer candidates"
 usc_title: 10
 usc_section: "2130a"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2130a"
-generated_at: "2026-12-13T22:44:16.514Z"
+generated_at: "2026-12-13T22:45:38.891Z"
 status: "active"
 ---
 

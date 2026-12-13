@@ -3,9 +3,9 @@ title: "Section 3355 - Multi-year plan to fulfill defensive requirements of mili
 usc_title: 22
 usc_section: "3355"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3355"
-generated_at: "2026-12-13T22:44:34.523Z"
+generated_at: "2026-12-13T22:45:57.095Z"
 status: "active"
 ---
 

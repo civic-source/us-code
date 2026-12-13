@@ -3,9 +3,9 @@ title: "Section 76 - President of bank as member of board; chairman of board"
 usc_title: 12
 usc_section: "76"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 76"
-generated_at: "2026-12-13T22:44:20.209Z"
+generated_at: "2026-12-13T22:45:42.762Z"
 status: "active"
 ---
 

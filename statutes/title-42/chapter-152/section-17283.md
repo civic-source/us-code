@@ -3,9 +3,9 @@ title: "Section 17283 - Repealed. Pub. L. 113–76, div. D, title III, § 314, J
 usc_title: 42
 usc_section: "17283"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17283"
-generated_at: "2026-12-13T22:45:00.100Z"
+generated_at: "2026-12-13T22:46:20.817Z"
 status: "repealed"
 ---
 

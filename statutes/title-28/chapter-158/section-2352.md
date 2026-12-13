@@ -3,9 +3,9 @@ title: "Section 2352 - Repealed. Pub. L. 89–773, § 4, Nov. 6, 1966, 80 Stat. 
 usc_title: 28
 usc_section: "2352"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2352"
-generated_at: "2026-12-13T22:44:36.812Z"
+generated_at: "2026-12-13T22:46:00.252Z"
 status: "repealed"
 ---
 

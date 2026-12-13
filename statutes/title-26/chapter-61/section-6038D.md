@@ -3,9 +3,9 @@ title: "Section 6038D - Information with respect to foreign financial assets"
 usc_title: 26
 usc_section: "6038D"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6038D"
-generated_at: "2026-12-13T22:44:41.336Z"
+generated_at: "2026-12-13T22:46:03.722Z"
 status: "active"
 ---
 

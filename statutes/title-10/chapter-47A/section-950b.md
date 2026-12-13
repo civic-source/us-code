@@ -3,9 +3,9 @@ title: "Section 950b - Review by the convening authority"
 usc_title: 10
 usc_section: "950b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 950b"
-generated_at: "2026-12-13T22:44:16.264Z"
+generated_at: "2026-12-13T22:45:38.639Z"
 status: "active"
 ---
 

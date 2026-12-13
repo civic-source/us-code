@@ -3,9 +3,9 @@ title: "Section 2833 - Family housing support"
 usc_title: 10
 usc_section: "2833"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2833"
-generated_at: "2026-12-13T22:44:16.706Z"
+generated_at: "2026-12-13T22:45:39.077Z"
 status: "active"
 ---
 

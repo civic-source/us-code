@@ -3,9 +3,9 @@ title: "Section 908 - Reserves and retired members: acceptance of employment, pa
 usc_title: 37
 usc_section: "908"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 908"
-generated_at: "2026-12-13T22:44:48.840Z"
+generated_at: "2026-12-13T22:46:11.218Z"
 status: "active"
 ---
 

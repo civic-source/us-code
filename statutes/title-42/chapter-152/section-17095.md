@@ -3,9 +3,9 @@ title: "Section 17095 - Cost-effective technology acceleration program"
 usc_title: 42
 usc_section: "17095"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17095"
-generated_at: "2026-12-13T22:45:00.084Z"
+generated_at: "2026-12-13T22:46:20.804Z"
 status: "active"
 ---
 

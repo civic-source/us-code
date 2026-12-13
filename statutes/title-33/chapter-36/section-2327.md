@@ -3,9 +3,9 @@ title: "Section 2327 - Definition of rehabilitation for inland waterway projects
 usc_title: 33
 usc_section: "2327"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2327"
-generated_at: "2026-12-13T22:44:44.996Z"
+generated_at: "2026-12-13T22:46:07.452Z"
 status: "active"
 ---
 

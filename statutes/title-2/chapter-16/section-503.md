@@ -3,9 +3,9 @@ title: "Section 503 - Official mail of persons entitled to use congressional fra
 usc_title: 2
 usc_section: "503"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 503"
-generated_at: "2026-12-13T22:44:07.718Z"
+generated_at: "2026-12-13T22:45:32.212Z"
 status: "active"
 ---
 

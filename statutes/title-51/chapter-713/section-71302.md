@@ -3,9 +3,9 @@ title: "Section 71302 - Information sharing to avoid physical or radio-frequency
 usc_title: 51
 usc_section: "71302"
 chapter: 713
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 71302"
-generated_at: "2026-12-13T22:45:08.120Z"
+generated_at: "2026-12-13T22:46:28.459Z"
 status: "active"
 ---
 

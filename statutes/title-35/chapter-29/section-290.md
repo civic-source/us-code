@@ -3,9 +3,9 @@ title: "Section 290 - Notice of patent suits"
 usc_title: 35
 usc_section: "290"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 290"
-generated_at: "2026-12-13T22:44:43.080Z"
+generated_at: "2026-12-13T22:46:05.415Z"
 status: "active"
 ---
 

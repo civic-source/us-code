@@ -3,9 +3,9 @@ title: "Section 285c - Law Revision Counsel"
 usc_title: 2
 usc_section: "285c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 285c"
-generated_at: "2026-12-13T22:44:07.702Z"
+generated_at: "2026-12-13T22:45:32.197Z"
 status: "active"
 ---
 

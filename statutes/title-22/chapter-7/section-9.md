@@ -3,9 +3,9 @@ title: "Section 9 - Capital increase"
 usc_title: 22
 usc_section: "9"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9"
-generated_at: "2026-12-13T22:44:34.198Z"
+generated_at: "2026-12-13T22:45:56.763Z"
 status: "active"
 ---
 

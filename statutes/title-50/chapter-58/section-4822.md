@@ -3,9 +3,9 @@ title: "Section 4822 - Review of interagency dispute resolution process"
 usc_title: 50
 usc_section: "4822"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4822"
-generated_at: "2026-12-13T22:45:03.950Z"
+generated_at: "2026-12-13T22:46:26.669Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5551 - Relation to State law"
 usc_title: 12
 usc_section: "5551"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5551"
-generated_at: "2026-12-13T22:44:20.693Z"
+generated_at: "2026-12-13T22:45:43.234Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3743 - Liability on loans"
 usc_title: 38
 usc_section: "3743"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3743"
-generated_at: "2026-12-13T22:44:48.416Z"
+generated_at: "2026-12-13T22:46:10.417Z"
 status: "active"
 ---
 

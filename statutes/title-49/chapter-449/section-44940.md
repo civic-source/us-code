@@ -3,9 +3,9 @@ title: "Section 44940 - Security service fee"
 usc_title: 49
 usc_section: "44940"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44940"
-generated_at: "2026-12-13T22:45:05.517Z"
+generated_at: "2026-12-13T22:46:25.546Z"
 status: "active"
 ---
 

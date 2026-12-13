@@ -3,9 +3,9 @@ title: "Section 546 - Jurisdiction of district court for enforcement of this sub
 usc_title: 43
 usc_section: "546"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 546"
-generated_at: "2026-12-13T22:44:50.967Z"
+generated_at: "2026-12-13T22:46:13.924Z"
 status: "active"
 ---
 

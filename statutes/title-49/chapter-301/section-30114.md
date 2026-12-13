@@ -3,9 +3,9 @@ title: "Section 30114 - Special exemptions"
 usc_title: 49
 usc_section: "30114"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30114"
-generated_at: "2026-12-13T22:45:05.256Z"
+generated_at: "2026-12-13T22:46:25.272Z"
 status: "active"
 ---
 

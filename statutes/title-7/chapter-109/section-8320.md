@@ -3,9 +3,9 @@ title: "Section 8320 - Expansion of Animal and Plant Health Inspection Service a
 usc_title: 7
 usc_section: "8320"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8320"
-generated_at: "2026-12-13T22:44:13.185Z"
+generated_at: "2026-12-13T22:45:35.961Z"
 status: "active"
 ---
 

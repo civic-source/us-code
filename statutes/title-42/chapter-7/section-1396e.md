@@ -3,9 +3,9 @@ title: "Section 1396e - Enrollment of individuals under group health plans"
 usc_title: 42
 usc_section: "1396e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396e"
-generated_at: "2026-12-13T22:44:58.853Z"
+generated_at: "2026-12-13T22:46:19.573Z"
 status: "active"
 ---
 

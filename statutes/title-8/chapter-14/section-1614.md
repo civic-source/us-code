@@ -3,9 +3,9 @@ title: "Section 1614 - Notification and information reporting"
 usc_title: 8
 usc_section: "1614"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1614"
-generated_at: "2026-12-13T22:44:11.483Z"
+generated_at: "2026-12-13T22:45:34.181Z"
 status: "active"
 ---
 

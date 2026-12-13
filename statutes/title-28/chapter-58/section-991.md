@@ -3,9 +3,9 @@ title: "Section 991 - United States Sentencing Commission; establishment and pur
 usc_title: 28
 usc_section: "991"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 991"
-generated_at: "2026-12-13T22:44:36.741Z"
+generated_at: "2026-12-13T22:46:00.185Z"
 status: "active"
 ---
 

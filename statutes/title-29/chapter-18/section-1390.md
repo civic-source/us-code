@@ -3,9 +3,9 @@ title: "Section 1390 - Nonapplicability of withdrawal liability for certain temp
 usc_title: 29
 usc_section: "1390"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1390"
-generated_at: "2026-12-13T22:44:37.895Z"
+generated_at: "2026-12-13T22:45:59.665Z"
 status: "active"
 ---
 

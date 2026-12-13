@@ -3,9 +3,9 @@ title: "Section 191a - Repealed. Pub. L. 86–571, § 10(a), July 5, 1960, 74 St
 usc_title: 24
 usc_section: "191a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 191a"
-generated_at: "2026-12-13T22:44:31.005Z"
+generated_at: "2026-12-13T22:45:53.367Z"
 status: "repealed"
 ---
 

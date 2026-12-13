@@ -3,9 +3,9 @@ title: "Section 698w - Special management requirements for Federal lands recentl
 usc_title: 16
 usc_section: "698w"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 698w"
-generated_at: "2026-12-13T22:44:29.034Z"
+generated_at: "2026-12-13T22:45:50.830Z"
 status: "active"
 ---
 

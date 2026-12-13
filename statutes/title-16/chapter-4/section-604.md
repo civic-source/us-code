@@ -3,9 +3,9 @@ title: "Section 604 - Cutting timber on certain mineral lands; permits to corpor
 usc_title: 16
 usc_section: "604"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 604"
-generated_at: "2026-12-13T22:44:29.000Z"
+generated_at: "2026-12-13T22:45:50.794Z"
 status: "active"
 ---
 

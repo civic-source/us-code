@@ -3,9 +3,9 @@ title: "Section 16162 - Technology transfer"
 usc_title: 42
 usc_section: "16162"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16162"
-generated_at: "2026-12-13T22:45:00.041Z"
+generated_at: "2026-12-13T22:46:20.759Z"
 status: "active"
 ---
 

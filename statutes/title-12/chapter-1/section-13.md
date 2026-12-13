@@ -3,9 +3,9 @@ title: "Section 13 - Rooms for Currency Bureau"
 usc_title: 12
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 13"
-generated_at: "2026-12-13T22:44:20.200Z"
+generated_at: "2026-12-13T22:45:42.754Z"
 status: "active"
 ---
 

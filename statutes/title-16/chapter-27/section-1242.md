@@ -3,9 +3,9 @@ title: "Section 1242 - National trails system"
 usc_title: 16
 usc_section: "1242"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1242"
-generated_at: "2026-12-13T22:44:29.147Z"
+generated_at: "2026-12-13T22:45:50.946Z"
 status: "active"
 ---
 

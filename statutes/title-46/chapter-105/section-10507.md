@@ -3,9 +3,9 @@ title: "Section 10507 - Repealed. Pub. L. 103–206, title IV, § 415(a), Dec. 2
 usc_title: 46
 usc_section: "10507"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10507"
-generated_at: "2026-12-13T22:45:02.868Z"
+generated_at: "2026-12-13T22:46:23.732Z"
 status: "repealed"
 ---
 

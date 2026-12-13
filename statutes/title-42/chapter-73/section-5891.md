@@ -3,9 +3,9 @@ title: "Section 5891 - Sex discrimination prohibited"
 usc_title: 42
 usc_section: "5891"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5891"
-generated_at: "2026-12-13T22:44:59.511Z"
+generated_at: "2026-12-13T22:46:20.225Z"
 status: "active"
 ---
 

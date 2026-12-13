@@ -3,9 +3,9 @@ title: "Section 53705 - Pledge of United States Government"
 usc_title: 46
 usc_section: "53705"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53705"
-generated_at: "2026-12-13T22:45:02.965Z"
+generated_at: "2026-12-13T22:46:23.831Z"
 status: "active"
 ---
 

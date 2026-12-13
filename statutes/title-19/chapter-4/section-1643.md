@@ -3,9 +3,9 @@ title: "Section 1643 - Application of customs reorganization act"
 usc_title: 19
 usc_section: "1643"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1643"
-generated_at: "2026-12-13T22:44:25.811Z"
+generated_at: "2026-12-13T22:45:47.216Z"
 status: "active"
 ---
 

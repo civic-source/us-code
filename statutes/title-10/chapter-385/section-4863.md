@@ -3,9 +3,9 @@ title: "Section 4863 - Requirement to buy strategic materials critical to nation
 usc_title: 10
 usc_section: "4863"
 chapter: 385
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4863"
-generated_at: "2026-12-13T22:44:16.874Z"
+generated_at: "2026-12-13T22:45:39.247Z"
 status: "active"
 ---
 

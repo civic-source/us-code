@@ -3,9 +3,9 @@ title: "Section 4509 - Petition and review"
 usc_title: 7
 usc_section: "4509"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4509"
-generated_at: "2026-12-13T22:44:13.067Z"
+generated_at: "2026-12-13T22:45:35.838Z"
 status: "active"
 ---
 

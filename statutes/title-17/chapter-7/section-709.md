@@ -3,9 +3,9 @@ title: "Section 709 - Delay in delivery caused by disruption of postal or other 
 usc_title: 17
 usc_section: "709"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 709"
-generated_at: "2026-12-13T22:44:24.035Z"
+generated_at: "2026-12-13T22:45:46.576Z"
 status: "active"
 ---
 

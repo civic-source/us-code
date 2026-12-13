@@ -3,9 +3,9 @@ title: "Section 308h - Special pay: bonus for reenlistment, enlistment, or volun
 usc_title: 37
 usc_section: "308h"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 308h"
-generated_at: "2026-12-13T22:44:48.786Z"
+generated_at: "2026-12-13T22:46:11.168Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 862 - Roof support"
 usc_title: 30
 usc_section: "862"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 862"
-generated_at: "2026-12-13T22:44:37.114Z"
+generated_at: "2026-12-13T22:45:58.984Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 250 - Independence of financial regulatory agencies"
 usc_title: 12
 usc_section: "250"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 250"
-generated_at: "2026-12-13T22:44:20.228Z"
+generated_at: "2026-12-13T22:45:42.781Z"
 status: "active"
 ---
 

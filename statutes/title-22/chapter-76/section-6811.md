@@ -3,9 +3,9 @@ title: "Section 6811 - Coordinated donor strategy for support and education of o
 usc_title: 22
 usc_section: "6811"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6811"
-generated_at: "2026-12-13T22:44:34.661Z"
+generated_at: "2026-12-13T22:45:57.244Z"
 status: "active"
 ---
 

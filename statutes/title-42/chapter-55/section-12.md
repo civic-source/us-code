@@ -3,9 +3,9 @@ title: "Section 12 - Repealed. Pub. L. 117–58, div. G, title VIII, § 70801(h)
 usc_title: 42
 usc_section: "12"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12"
-generated_at: "2026-12-13T22:44:59.391Z"
+generated_at: "2026-12-13T22:46:20.104Z"
 status: "repealed"
 ---
 

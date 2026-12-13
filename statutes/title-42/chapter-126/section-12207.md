@@ -3,9 +3,9 @@ title: "Section 12207 - Federal wilderness areas"
 usc_title: 42
 usc_section: "12207"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12207"
-generated_at: "2026-12-13T22:44:59.908Z"
+generated_at: "2026-12-13T22:46:20.630Z"
 status: "active"
 ---
 

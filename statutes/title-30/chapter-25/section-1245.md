@@ -3,9 +3,9 @@ title: "Section 1245 - Abandoned hardrock mine reclamation"
 usc_title: 30
 usc_section: "1245"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1245"
-generated_at: "2026-12-13T22:44:37.141Z"
+generated_at: "2026-12-13T22:45:59.007Z"
 status: "active"
 ---
 

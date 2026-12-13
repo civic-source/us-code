@@ -3,9 +3,9 @@ title: "Section 1268a - Great Lakes restoration activities report"
 usc_title: 33
 usc_section: "1268a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1268a"
-generated_at: "2026-12-13T22:44:44.888Z"
+generated_at: "2026-12-13T22:46:07.343Z"
 status: "active"
 ---
 

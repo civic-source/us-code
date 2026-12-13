@@ -3,9 +3,9 @@ title: "Section 664 - Repealed. Pub. L. 109–58, title X, § 1009(a)(1)(C), Aug
 usc_title: 30
 usc_section: "664"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 664"
-generated_at: "2026-12-13T22:44:37.106Z"
+generated_at: "2026-12-13T22:45:58.974Z"
 status: "repealed"
 ---
 

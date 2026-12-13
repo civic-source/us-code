@@ -3,9 +3,9 @@ title: "Section 347 - International engagement authorities for service academies
 usc_title: 10
 usc_section: "347"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 347"
-generated_at: "2026-12-13T22:44:16.115Z"
+generated_at: "2026-12-13T22:45:38.490Z"
 status: "active"
 ---
 

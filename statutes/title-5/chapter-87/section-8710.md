@@ -3,9 +3,9 @@ title: "Section 8710 - Reinsurance"
 usc_title: 5
 usc_section: "8710"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8710"
-generated_at: "2026-12-13T22:44:09.197Z"
+generated_at: "2026-12-13T22:45:31.628Z"
 status: "active"
 ---
 

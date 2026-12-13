@@ -3,9 +3,9 @@ title: "Section 4618 - Notice of classification and enforcement action"
 usc_title: 12
 usc_section: "4618"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4618"
-generated_at: "2026-12-13T22:44:20.636Z"
+generated_at: "2026-12-13T22:45:43.178Z"
 status: "active"
 ---
 

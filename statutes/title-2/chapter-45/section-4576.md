@@ -3,9 +3,9 @@ title: "Section 4576 - Availability of appropriated funds for payment to an indi
 usc_title: 2
 usc_section: "4576"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4576"
-generated_at: "2026-12-13T22:44:07.839Z"
+generated_at: "2026-12-13T22:45:32.327Z"
 status: "active"
 ---
 

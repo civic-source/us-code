@@ -3,9 +3,9 @@ title: "Section 1236 - Dealers in securities"
 usc_title: 26
 usc_section: "1236"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1236"
-generated_at: "2026-12-13T22:44:41.052Z"
+generated_at: "2026-12-13T22:46:03.425Z"
 status: "active"
 ---
 

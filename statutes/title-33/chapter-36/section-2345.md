@@ -3,9 +3,9 @@ title: "Section 2345 - Electronic submission and tracking of permit applications
 usc_title: 33
 usc_section: "2345"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2345"
-generated_at: "2026-12-13T22:44:45.004Z"
+generated_at: "2026-12-13T22:46:07.460Z"
 status: "active"
 ---
 

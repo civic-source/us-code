@@ -3,9 +3,9 @@ title: "Section 2905 - Youth sponsorship initiatives"
 usc_title: 14
 usc_section: "2905"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2905"
-generated_at: "2026-12-13T22:44:19.012Z"
+generated_at: "2026-12-13T22:45:41.819Z"
 status: "active"
 ---
 

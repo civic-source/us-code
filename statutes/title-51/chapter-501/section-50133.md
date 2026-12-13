@@ -3,9 +3,9 @@ title: "Section 50133 - Repealed. Pub. L. 115–10, title IV, § 416(c), Mar. 21
 usc_title: 51
 usc_section: "50133"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50133"
-generated_at: "2026-12-13T22:45:08.095Z"
+generated_at: "2026-12-13T22:46:28.428Z"
 status: "repealed"
 ---
 

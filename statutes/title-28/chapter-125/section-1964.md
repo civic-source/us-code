@@ -3,9 +3,9 @@ title: "Section 1964 - Constructive notice of pending actions"
 usc_title: 28
 usc_section: "1964"
 chapter: 125
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1964"
-generated_at: "2026-12-13T22:44:36.790Z"
+generated_at: "2026-12-13T22:46:00.233Z"
 status: "active"
 ---
 

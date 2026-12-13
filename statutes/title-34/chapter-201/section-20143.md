@@ -3,9 +3,9 @@ title: "Section 20143 - Grants for young witness assistance"
 usc_title: 34
 usc_section: "20143"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20143"
-generated_at: "2026-12-13T22:44:44.107Z"
+generated_at: "2026-12-13T22:46:06.106Z"
 status: "active"
 ---
 

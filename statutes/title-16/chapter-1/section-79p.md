@@ -3,9 +3,9 @@ title: "Section 79p - Community services and employment opportunities of Redwood
 usc_title: 16
 usc_section: "79p"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79p"
-generated_at: "2026-12-13T22:44:28.724Z"
+generated_at: "2026-12-13T22:45:50.503Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1631g - Payment of debts"
 usc_title: 22
 usc_section: "1631g"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1631g"
-generated_at: "2026-12-13T22:44:34.242Z"
+generated_at: "2026-12-13T22:45:56.804Z"
 status: "active"
 ---
 

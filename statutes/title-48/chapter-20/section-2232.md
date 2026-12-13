@@ -3,9 +3,9 @@ title: "Section 2232 - Applicable law"
 usc_title: 48
 usc_section: "2232"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2232"
-generated_at: "2026-12-13T22:45:06.093Z"
+generated_at: "2026-12-13T22:46:23.215Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 161 - Investigatory powers of Board"
 usc_title: 29
 usc_section: "161"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 161"
-generated_at: "2026-12-13T22:44:37.729Z"
+generated_at: "2026-12-13T22:45:59.510Z"
 status: "active"
 ---
 

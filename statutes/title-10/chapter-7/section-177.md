@@ -3,9 +3,9 @@ title: "Section 177 - American Registry of Pathology"
 usc_title: 10
 usc_section: "177"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 177"
-generated_at: "2026-12-13T22:44:16.074Z"
+generated_at: "2026-12-13T22:45:38.447Z"
 status: "active"
 ---
 

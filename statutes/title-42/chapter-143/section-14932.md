@@ -3,9 +3,9 @@ title: "Section 14932 - Adoptions of children emigrating from the United States"
 usc_title: 42
 usc_section: "14932"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14932"
-generated_at: "2026-12-13T22:45:00.009Z"
+generated_at: "2026-12-13T22:46:20.727Z"
 status: "active"
 ---
 

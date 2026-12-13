@@ -3,9 +3,9 @@ title: "Section 5672 - Development of plans to alleviate adverse impact of embar
 usc_title: 7
 usc_section: "5672"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5672"
-generated_at: "2026-12-13T22:44:13.084Z"
+generated_at: "2026-12-13T22:45:35.858Z"
 status: "active"
 ---
 

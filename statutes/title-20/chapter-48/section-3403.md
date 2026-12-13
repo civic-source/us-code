@@ -3,9 +3,9 @@ title: "Section 3403 - Relationship with States"
 usc_title: 20
 usc_section: "3403"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3403"
-generated_at: "2026-12-13T22:44:27.289Z"
+generated_at: "2026-12-13T22:45:48.955Z"
 status: "active"
 ---
 

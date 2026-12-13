@@ -3,9 +3,9 @@ title: "Section 205 - Confidentiality"
 usc_title: 35
 usc_section: "205"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 205"
-generated_at: "2026-12-13T22:44:43.074Z"
+generated_at: "2026-12-13T22:46:05.405Z"
 status: "active"
 ---
 

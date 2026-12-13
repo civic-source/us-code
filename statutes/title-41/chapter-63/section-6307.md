@@ -3,9 +3,9 @@ title: "Section 6307 - Contracts with Federal Government-owned establishments an
 usc_title: 41
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6307"
-generated_at: "2026-12-13T22:44:50.356Z"
+generated_at: "2026-12-13T22:46:12.664Z"
 status: "active"
 ---
 

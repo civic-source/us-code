@@ -3,9 +3,9 @@ title: "Section 1831m - Early identification of needed improvements in financial
 usc_title: 12
 usc_section: "1831m"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1831m"
-generated_at: "2026-12-13T22:44:20.501Z"
+generated_at: "2026-12-13T22:45:43.044Z"
 status: "active"
 ---
 

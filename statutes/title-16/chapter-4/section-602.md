@@ -3,9 +3,9 @@ title: "Section 602 - Seizure of timber cut"
 usc_title: 16
 usc_section: "602"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 602"
-generated_at: "2026-12-13T22:44:29.000Z"
+generated_at: "2026-12-13T22:45:50.794Z"
 status: "active"
 ---
 

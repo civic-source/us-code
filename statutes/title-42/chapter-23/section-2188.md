@@ -3,9 +3,9 @@ title: "Section 2188 - Monopolistic use of patents"
 usc_title: 42
 usc_section: "2188"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2188"
-generated_at: "2026-12-13T22:44:59.200Z"
+generated_at: "2026-12-13T22:46:19.910Z"
 status: "active"
 ---
 

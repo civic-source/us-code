@@ -3,9 +3,9 @@ title: "Section 6251 - Executive management training in Department of Energy"
 usc_title: 10
 usc_section: "6251"
 chapter: 606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6251"
-generated_at: "2026-12-13T22:44:16.909Z"
+generated_at: "2026-12-13T22:45:39.281Z"
 status: "active"
 ---
 

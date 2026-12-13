@@ -3,9 +3,9 @@ title: "Section 6039J - Information reporting with respect to Commodity Credit C
 usc_title: 26
 usc_section: "6039J"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6039J"
-generated_at: "2026-12-13T22:44:41.338Z"
+generated_at: "2026-12-13T22:46:03.725Z"
 status: "active"
 ---
 

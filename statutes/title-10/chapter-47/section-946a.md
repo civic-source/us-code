@@ -3,9 +3,9 @@ title: "Section 946a - Art. 146a. Annual reports"
 usc_title: 10
 usc_section: "946a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 946a"
-generated_at: "2026-12-13T22:44:16.260Z"
+generated_at: "2026-12-13T22:45:38.634Z"
 status: "active"
 ---
 

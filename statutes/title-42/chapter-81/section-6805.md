@@ -3,9 +3,9 @@ title: "Section 6805 - Grants for State consumer protection offices by Secretary
 usc_title: 42
 usc_section: "6805"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6805"
-generated_at: "2026-12-13T22:44:59.583Z"
+generated_at: "2026-12-13T22:46:20.310Z"
 status: "active"
 ---
 

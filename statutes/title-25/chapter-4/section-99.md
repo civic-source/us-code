@@ -3,9 +3,9 @@ title: "Section 99 - Contracts for supplies in advance of appropriations"
 usc_title: 25
 usc_section: "99"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 99"
-generated_at: "2026-12-13T22:44:31.523Z"
+generated_at: "2026-12-13T22:45:54.404Z"
 status: "active"
 ---
 

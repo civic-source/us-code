@@ -3,9 +3,9 @@ title: "Section 4852 - Assistant Secretaries of Commerce"
 usc_title: 50
 usc_section: "4852"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4852"
-generated_at: "2026-12-13T22:45:03.952Z"
+generated_at: "2026-12-13T22:46:26.670Z"
 status: "active"
 ---
 

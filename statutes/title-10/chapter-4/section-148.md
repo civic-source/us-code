@@ -3,9 +3,9 @@ title: "Section 148 - Joint Energetics Transition Office"
 usc_title: 10
 usc_section: "148"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 148"
-generated_at: "2026-12-13T22:44:16.059Z"
+generated_at: "2026-12-13T22:45:38.434Z"
 status: "active"
 ---
 

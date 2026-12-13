@@ -3,9 +3,9 @@ title: "Section 262o - Negotiations concerning replenishment or increase in capi
 usc_title: 22
 usc_section: "262o"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262o"
-generated_at: "2026-12-13T22:44:34.133Z"
+generated_at: "2026-12-13T22:45:56.701Z"
 status: "active"
 ---
 

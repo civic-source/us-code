@@ -3,9 +3,9 @@ title: "Section 16012 - Prohibition on assumption by United States Government of
 usc_title: 42
 usc_section: "16012"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16012"
-generated_at: "2026-12-13T22:45:00.033Z"
+generated_at: "2026-12-13T22:46:20.751Z"
 status: "active"
 ---
 

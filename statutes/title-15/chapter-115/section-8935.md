@@ -3,9 +3,9 @@ title: "Section 8935 - Collaboration"
 usc_title: 15
 usc_section: "8935"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8935"
-generated_at: "2026-12-13T22:44:22.535Z"
+generated_at: "2026-12-13T22:45:45.023Z"
 status: "active"
 ---
 

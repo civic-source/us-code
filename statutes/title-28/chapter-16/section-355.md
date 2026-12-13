@@ -3,9 +3,9 @@ title: "Section 355 - Action by Judicial Conference"
 usc_title: 28
 usc_section: "355"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 355"
-generated_at: "2026-12-13T22:44:36.672Z"
+generated_at: "2026-12-13T22:46:00.119Z"
 status: "active"
 ---
 

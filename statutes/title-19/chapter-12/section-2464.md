@@ -3,9 +3,9 @@ title: "Section 2464 - Review and report to Congress"
 usc_title: 19
 usc_section: "2464"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2464"
-generated_at: "2026-12-13T22:44:25.913Z"
+generated_at: "2026-12-13T22:45:47.316Z"
 status: "active"
 ---
 

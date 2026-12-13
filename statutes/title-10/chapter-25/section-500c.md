@@ -3,9 +3,9 @@ title: "Section 500c - Annual assessment of budget with respect to electromagnet
 usc_title: 10
 usc_section: "500c"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 500c"
-generated_at: "2026-12-13T22:44:16.147Z"
+generated_at: "2026-12-13T22:45:38.522Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153 - Use of safety belts and motorcycle helmets"
 usc_title: 23
 usc_section: "153"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 153"
-generated_at: "2026-12-13T22:44:32.069Z"
+generated_at: "2026-12-13T22:45:53.936Z"
 status: "active"
 ---
 

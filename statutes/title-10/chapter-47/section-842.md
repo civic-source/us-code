@@ -3,9 +3,9 @@ title: "Section 842 - Art. 42. Oaths"
 usc_title: 10
 usc_section: "842"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 842"
-generated_at: "2026-12-13T22:44:16.224Z"
+generated_at: "2026-12-13T22:45:38.601Z"
 status: "active"
 ---
 

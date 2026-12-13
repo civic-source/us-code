@@ -3,9 +3,9 @@ title: "Section 5706 - Reports"
 usc_title: 12
 usc_section: "5706"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5706"
-generated_at: "2026-12-13T22:44:20.701Z"
+generated_at: "2026-12-13T22:45:43.242Z"
 status: "active"
 ---
 

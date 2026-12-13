@@ -3,9 +3,9 @@ title: "Section 4636b - Criminal penalty"
 usc_title: 12
 usc_section: "4636b"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4636b"
-generated_at: "2026-12-13T22:44:20.639Z"
+generated_at: "2026-12-13T22:45:43.180Z"
 status: "active"
 ---
 

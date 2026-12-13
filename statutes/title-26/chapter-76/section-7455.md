@@ -3,9 +3,9 @@ title: "Section 7455 - Service of process"
 usc_title: 26
 usc_section: "7455"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7455"
-generated_at: "2026-12-13T22:44:41.499Z"
+generated_at: "2026-12-13T22:46:03.917Z"
 status: "active"
 ---
 

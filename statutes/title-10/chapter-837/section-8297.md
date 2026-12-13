@@ -3,9 +3,9 @@ title: "Section 8297 - Additional awards"
 usc_title: 10
 usc_section: "8297"
 chapter: 837
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8297"
-generated_at: "2026-12-13T22:44:17.010Z"
+generated_at: "2026-12-13T22:45:39.381Z"
 status: "active"
 ---
 

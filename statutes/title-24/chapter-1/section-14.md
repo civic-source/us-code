@@ -3,9 +3,9 @@ title: "Section 14 - Establishment of Navy hospitals"
 usc_title: 24
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 14"
-generated_at: "2026-12-13T22:44:31.000Z"
+generated_at: "2026-12-13T22:45:53.362Z"
 status: "active"
 ---
 

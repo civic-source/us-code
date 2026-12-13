@@ -3,9 +3,9 @@ title: "Section 1373 - Suspension of Philippine Trade Act of 1946"
 usc_title: 22
 usc_section: "1373"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1373"
-generated_at: "2026-12-13T22:44:34.222Z"
+generated_at: "2026-12-13T22:45:56.783Z"
 status: "active"
 ---
 

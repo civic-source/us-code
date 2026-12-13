@@ -3,9 +3,9 @@ title: "Section 539o - Ancient Bristlecone Pine Forest"
 usc_title: 16
 usc_section: "539o"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539o"
-generated_at: "2026-12-13T22:44:28.965Z"
+generated_at: "2026-12-13T22:45:50.758Z"
 status: "active"
 ---
 

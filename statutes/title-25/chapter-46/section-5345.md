@@ -3,9 +3,9 @@ title: "Section 5345 - Contracts for education in public schools; submission of 
 usc_title: 25
 usc_section: "5345"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5345"
-generated_at: "2026-12-13T22:44:31.722Z"
+generated_at: "2026-12-13T22:45:54.598Z"
 status: "active"
 ---
 

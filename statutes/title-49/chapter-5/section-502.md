@@ -3,9 +3,9 @@ title: "Section 502 - General authority"
 usc_title: 49
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 502"
-generated_at: "2026-12-13T22:45:05.044Z"
+generated_at: "2026-12-13T22:46:25.063Z"
 status: "active"
 ---
 

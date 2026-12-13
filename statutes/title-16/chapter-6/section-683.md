@@ -3,9 +3,9 @@ title: "Section 683 - Areas set aside for protection of game and fish; unlawfull
 usc_title: 16
 usc_section: "683"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 683"
-generated_at: "2026-12-13T22:44:29.026Z"
+generated_at: "2026-12-13T22:45:50.822Z"
 status: "active"
 ---
 

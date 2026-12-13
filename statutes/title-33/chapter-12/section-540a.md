@@ -3,9 +3,9 @@ title: "Section 540a - Availability of appropriations for attendance by military
 usc_title: 33
 usc_section: "540a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 540a"
-generated_at: "2026-12-13T22:44:44.814Z"
+generated_at: "2026-12-13T22:46:07.266Z"
 status: "active"
 ---
 

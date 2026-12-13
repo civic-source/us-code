@@ -3,9 +3,9 @@ title: "Section 3242 - Supplies: economic order quantities"
 usc_title: 10
 usc_section: "3242"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3242"
-generated_at: "2026-12-13T22:44:16.751Z"
+generated_at: "2026-12-13T22:45:39.122Z"
 status: "active"
 ---
 

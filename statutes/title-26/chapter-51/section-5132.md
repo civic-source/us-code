@@ -3,9 +3,9 @@ title: "Section 5132 - Prohibited purchases by dealers"
 usc_title: 26
 usc_section: "5132"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5132"
-generated_at: "2026-12-13T22:44:41.290Z"
+generated_at: "2026-12-13T22:46:03.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1270 - Examinations and investigations"
 usc_title: 15
 usc_section: "1270"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1270"
-generated_at: "2026-12-13T22:44:22.274Z"
+generated_at: "2026-12-13T22:45:44.773Z"
 status: "active"
 ---
 

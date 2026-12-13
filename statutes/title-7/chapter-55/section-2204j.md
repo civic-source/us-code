@@ -3,9 +3,9 @@ title: "Section 2204j - National agriculture imagery program"
 usc_title: 7
 usc_section: "2204j"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2204j"
-generated_at: "2026-12-13T22:44:12.994Z"
+generated_at: "2026-12-13T22:45:35.768Z"
 status: "active"
 ---
 

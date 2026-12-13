@@ -3,9 +3,9 @@ title: "Section 128 - Forfeitures or seizures of guns, traps, teams, etc., for v
 usc_title: 16
 usc_section: "128"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 128"
-generated_at: "2026-12-13T22:44:28.730Z"
+generated_at: "2026-12-13T22:45:50.513Z"
 status: "active"
 ---
 

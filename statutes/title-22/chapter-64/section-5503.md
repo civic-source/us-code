@@ -3,9 +3,9 @@ title: "Section 5503 - Department of State notification of families of victims"
 usc_title: 22
 usc_section: "5503"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5503"
-generated_at: "2026-12-13T22:44:34.612Z"
+generated_at: "2026-12-13T22:45:57.195Z"
 status: "active"
 ---
 

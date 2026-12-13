@@ -3,9 +3,9 @@ title: "Section 1022c - Accountability and evaluation"
 usc_title: 20
 usc_section: "1022c"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1022c"
-generated_at: "2026-12-13T22:44:27.044Z"
+generated_at: "2026-12-13T22:45:48.721Z"
 status: "active"
 ---
 

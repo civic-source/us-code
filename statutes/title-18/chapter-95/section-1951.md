@@ -3,9 +3,9 @@ title: "Section 1951 - Interference with commerce by threats or violence"
 usc_title: 18
 usc_section: "1951"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1951"
-generated_at: "2026-12-13T22:44:25.035Z"
+generated_at: "2026-12-13T22:45:51.968Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4101 - Authority of officers of Congress over Congressional empl
 usc_title: 2
 usc_section: "4101"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4101"
-generated_at: "2026-12-13T22:44:07.819Z"
+generated_at: "2026-12-13T22:45:32.305Z"
 status: "active"
 ---
 

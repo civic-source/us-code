@@ -3,9 +3,9 @@ title: "Section 2151 - Application of Federal Employees’ Retirement System to 
 usc_title: 50
 usc_section: "2151"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2151"
-generated_at: "2026-12-13T22:45:03.738Z"
+generated_at: "2026-12-13T22:46:26.451Z"
 status: "active"
 ---
 

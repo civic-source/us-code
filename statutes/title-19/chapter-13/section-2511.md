@@ -3,9 +3,9 @@ title: "Section 2511 - General authority to modify discriminatory purchasing req
 usc_title: 19
 usc_section: "2511"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2511"
-generated_at: "2026-12-13T22:44:25.921Z"
+generated_at: "2026-12-13T22:45:47.325Z"
 status: "active"
 ---
 

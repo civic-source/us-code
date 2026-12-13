@@ -3,9 +3,9 @@ title: "Section 958 - Federal Council on the Arts and the Humanities"
 usc_title: 20
 usc_section: "958"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 958"
-generated_at: "2026-12-13T22:44:27.024Z"
+generated_at: "2026-12-13T22:45:48.697Z"
 status: "active"
 ---
 

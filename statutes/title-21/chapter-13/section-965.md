@@ -3,9 +3,9 @@ title: "Section 965 - Applicability of part E of subchapter I"
 usc_title: 21
 usc_section: "965"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 965"
-generated_at: "2026-12-13T22:44:32.850Z"
+generated_at: "2026-12-13T22:45:55.294Z"
 status: "active"
 ---
 

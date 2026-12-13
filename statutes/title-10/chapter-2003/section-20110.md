@@ -3,9 +3,9 @@ title: "Section 20110 - Strength in grade: Space Force general officers in a Spa
 usc_title: 10
 usc_section: "20110"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20110"
-generated_at: "2026-12-13T22:44:17.222Z"
+generated_at: "2026-12-13T22:45:39.580Z"
 status: "active"
 ---
 

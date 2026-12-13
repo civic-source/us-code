@@ -3,9 +3,9 @@ title: "Section 1255 - Repealed. Pub. L. 90–130, § 1(6), Nov. 8, 1967, 81 Sta
 usc_title: 10
 usc_section: "1255"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1255"
-generated_at: "2026-12-13T22:44:16.393Z"
+generated_at: "2026-12-13T22:45:38.768Z"
 status: "repealed"
 ---
 

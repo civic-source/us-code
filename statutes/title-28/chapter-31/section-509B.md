@@ -3,9 +3,9 @@ title: "Section 509B - Section to enforce human rights laws"
 usc_title: 28
 usc_section: "509B"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 509B"
-generated_at: "2026-12-13T22:44:36.695Z"
+generated_at: "2026-12-13T22:46:00.141Z"
 status: "active"
 ---
 

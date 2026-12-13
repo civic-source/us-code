@@ -3,9 +3,9 @@ title: "Section 5202 - Supervision of operations"
 usc_title: 26
 usc_section: "5202"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5202"
-generated_at: "2026-12-13T22:44:41.294Z"
+generated_at: "2026-12-13T22:46:03.675Z"
 status: "active"
 ---
 

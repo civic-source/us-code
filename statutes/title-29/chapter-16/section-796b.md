@@ -3,9 +3,9 @@ title: "Section 796b - Eligibility for receipt of services"
 usc_title: 29
 usc_section: "796b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 796b"
-generated_at: "2026-12-13T22:44:37.796Z"
+generated_at: "2026-12-13T22:45:59.571Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 954 - National Endowment for the Arts"
 usc_title: 20
 usc_section: "954"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 954"
-generated_at: "2026-12-13T22:44:27.016Z"
+generated_at: "2026-12-13T22:45:48.693Z"
 status: "active"
 ---
 

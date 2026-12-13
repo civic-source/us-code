@@ -3,9 +3,9 @@ title: "Section 7 - Library"
 usc_title: 35
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 7"
-generated_at: "2026-12-13T22:44:43.049Z"
+generated_at: "2026-12-13T22:46:05.383Z"
 status: "active"
 ---
 

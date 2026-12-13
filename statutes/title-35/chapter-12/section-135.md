@@ -3,9 +3,9 @@ title: "Section 135 - Derivation proceedings"
 usc_title: 35
 usc_section: "135"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 135"
-generated_at: "2026-12-13T22:44:43.062Z"
+generated_at: "2026-12-13T22:46:05.397Z"
 status: "active"
 ---
 

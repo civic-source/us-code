@@ -3,9 +3,9 @@ title: "Section 488 - Establishment of exterior boundaries of national forests"
 usc_title: 16
 usc_section: "488"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 488"
-generated_at: "2026-12-13T22:44:28.948Z"
+generated_at: "2026-12-13T22:45:50.741Z"
 status: "active"
 ---
 

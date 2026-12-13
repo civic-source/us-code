@@ -3,9 +3,9 @@ title: "Section 7433 - Civil damages for certain unauthorized collection actions
 usc_title: 26
 usc_section: "7433"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7433"
-generated_at: "2026-12-13T22:44:41.493Z"
+generated_at: "2026-12-13T22:46:03.909Z"
 status: "active"
 ---
 

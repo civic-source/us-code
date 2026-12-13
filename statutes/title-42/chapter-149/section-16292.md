@@ -3,9 +3,9 @@ title: "Section 16292 - Carbon capture technology program"
 usc_title: 42
 usc_section: "16292"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16292"
-generated_at: "2026-12-13T22:45:00.054Z"
+generated_at: "2026-12-13T22:46:20.775Z"
 status: "active"
 ---
 

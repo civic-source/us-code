@@ -3,9 +3,9 @@ title: "Section 8506 - Role of brown tree snake Technical Working Group"
 usc_title: 7
 usc_section: "8506"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8506"
-generated_at: "2026-12-13T22:44:13.189Z"
+generated_at: "2026-12-13T22:45:35.964Z"
 status: "active"
 ---
 

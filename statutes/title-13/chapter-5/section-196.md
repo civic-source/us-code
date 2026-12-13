@@ -3,9 +3,9 @@ title: "Section 196 - Special censuses"
 usc_title: 13
 usc_section: "196"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 196"
-generated_at: "2026-12-13T22:44:18.656Z"
+generated_at: "2026-12-13T22:45:41.487Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1452b - Repealed. Pub. L. 101–625, title II, § 289(b), Nov. 2
 usc_title: 42
 usc_section: "1452b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1452b"
-generated_at: "2026-12-13T22:44:58.984Z"
+generated_at: "2026-12-13T22:46:19.712Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2701 - Unlawful access to stored communications"
 usc_title: 18
 usc_section: "2701"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2701"
-generated_at: "2026-12-13T22:44:25.084Z"
+generated_at: "2026-12-13T22:45:52.019Z"
 status: "active"
 ---
 

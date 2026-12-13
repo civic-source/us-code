@@ -3,9 +3,9 @@ title: "Section 3364 - Repealed. Pub. L. 94–183, § 2(6), Dec. 31, 1975, 89 St
 usc_title: 5
 usc_section: "3364"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3364"
-generated_at: "2026-12-13T22:44:08.914Z"
+generated_at: "2026-12-13T22:45:31.340Z"
 status: "repealed"
 ---
 

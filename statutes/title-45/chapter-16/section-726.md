@@ -3,9 +3,9 @@ title: "Section 726 - Debentures and series A preferred stock"
 usc_title: 45
 usc_section: "726"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 726"
-generated_at: "2026-12-13T22:44:51.442Z"
+generated_at: "2026-12-13T22:46:21.239Z"
 status: "active"
 ---
 

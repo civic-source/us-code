@@ -3,9 +3,9 @@ title: "Section 2149 - Applications for educational assistance"
 usc_title: 10
 usc_section: "2149"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2149"
-generated_at: "2026-12-13T22:44:16.516Z"
+generated_at: "2026-12-13T22:45:38.893Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1181 - Increased portability through limitation on preexisting c
 usc_title: 29
 usc_section: "1181"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1181"
-generated_at: "2026-12-13T22:44:37.862Z"
+generated_at: "2026-12-13T22:45:59.633Z"
 status: "active"
 ---
 

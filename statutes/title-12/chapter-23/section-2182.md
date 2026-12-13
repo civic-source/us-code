@@ -3,9 +3,9 @@ title: "Section 2182 - Repealed. Pub. L. 100–233, title IV, § 418(a)(2), (3),
 usc_title: 12
 usc_section: "2182"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2182"
-generated_at: "2026-12-13T22:44:20.544Z"
+generated_at: "2026-12-13T22:45:43.087Z"
 status: "repealed"
 ---
 

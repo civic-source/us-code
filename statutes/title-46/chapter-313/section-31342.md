@@ -3,9 +3,9 @@ title: "Section 31342 - Establishing maritime liens"
 usc_title: 46
 usc_section: "31342"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31342"
-generated_at: "2026-12-13T22:45:02.906Z"
+generated_at: "2026-12-13T22:46:23.771Z"
 status: "active"
 ---
 

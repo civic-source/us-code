@@ -3,9 +3,9 @@ title: "Section 3315a - Availability of competitive grant funds"
 usc_title: 7
 usc_section: "3315a"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3315a"
-generated_at: "2026-12-13T22:44:13.051Z"
+generated_at: "2026-12-13T22:45:35.823Z"
 status: "active"
 ---
 

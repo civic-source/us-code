@@ -3,9 +3,9 @@ title: "Section 1738A - Full faith and credit given to child custody determinati
 usc_title: 28
 usc_section: "1738A"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1738A"
-generated_at: "2026-12-13T22:44:36.776Z"
+generated_at: "2026-12-13T22:46:00.218Z"
 status: "active"
 ---
 

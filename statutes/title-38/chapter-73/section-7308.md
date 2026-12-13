@@ -3,9 +3,9 @@ title: "Section 7308 - Office of Rural Health"
 usc_title: 38
 usc_section: "7308"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7308"
-generated_at: "2026-12-13T22:44:48.486Z"
+generated_at: "2026-12-13T22:46:10.482Z"
 status: "active"
 ---
 

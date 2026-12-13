@@ -3,9 +3,9 @@ title: "Section 774 - Reports and recommendations"
 usc_title: 15
 usc_section: "774"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 774"
-generated_at: "2026-12-13T22:44:22.238Z"
+generated_at: "2026-12-13T22:45:44.739Z"
 status: "active"
 ---
 

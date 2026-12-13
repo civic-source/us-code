@@ -3,9 +3,9 @@ title: "Section 9306 - Surety corporations acting outside area of incorporation 
 usc_title: 31
 usc_section: "9306"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9306"
-generated_at: "2026-12-13T22:44:43.626Z"
+generated_at: "2026-12-13T22:46:06.723Z"
 status: "active"
 ---
 

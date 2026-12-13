@@ -3,9 +3,9 @@ title: "Section 200306 - Allocation of Fund amounts for Federal purposes"
 usc_title: 54
 usc_section: "200306"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200306"
-generated_at: "2026-12-13T22:45:07.655Z"
+generated_at: "2026-12-13T22:46:28.705Z"
 status: "active"
 ---
 

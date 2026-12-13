@@ -3,9 +3,9 @@ title: "Section 9841 - Payment of small amounts to public creditors"
 usc_title: 10
 usc_section: "9841"
 chapter: 983
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9841"
-generated_at: "2026-12-13T22:44:17.145Z"
+generated_at: "2026-12-13T22:45:39.509Z"
 status: "active"
 ---
 

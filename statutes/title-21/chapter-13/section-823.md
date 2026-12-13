@@ -3,9 +3,9 @@ title: "Section 823 - Registration requirements"
 usc_title: 21
 usc_section: "823"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 823"
-generated_at: "2026-12-13T22:44:32.825Z"
+generated_at: "2026-12-13T22:45:55.269Z"
 status: "active"
 ---
 

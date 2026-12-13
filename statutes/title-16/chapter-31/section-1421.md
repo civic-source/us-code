@@ -3,9 +3,9 @@ title: "Section 1421 - Establishment of Program"
 usc_title: 16
 usc_section: "1421"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1421"
-generated_at: "2026-12-13T22:44:29.187Z"
+generated_at: "2026-12-13T22:45:50.988Z"
 status: "active"
 ---
 

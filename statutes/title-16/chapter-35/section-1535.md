@@ -3,9 +3,9 @@ title: "Section 1535 - Cooperation with States"
 usc_title: 16
 usc_section: "1535"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1535"
-generated_at: "2026-12-13T22:44:29.211Z"
+generated_at: "2026-12-13T22:45:51.012Z"
 status: "active"
 ---
 

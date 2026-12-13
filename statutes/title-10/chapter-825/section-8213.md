@@ -3,9 +3,9 @@ title: "Section 8213 - Enlisted grades and ratings: authority to establish"
 usc_title: 10
 usc_section: "8213"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8213"
-generated_at: "2026-12-13T22:44:17.002Z"
+generated_at: "2026-12-13T22:45:39.373Z"
 status: "active"
 ---
 

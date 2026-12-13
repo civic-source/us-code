@@ -3,9 +3,9 @@ title: "Section 2005 - Reports and studies for Congress"
 usc_title: 30
 usc_section: "2005"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 2005"
-generated_at: "2026-12-13T22:44:37.167Z"
+generated_at: "2026-12-13T22:45:59.034Z"
 status: "active"
 ---
 

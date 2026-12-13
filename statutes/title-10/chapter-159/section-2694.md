@@ -3,9 +3,9 @@ title: "Section 2694 - Conservation and cultural activities"
 usc_title: 10
 usc_section: "2694"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2694"
-generated_at: "2026-12-13T22:44:16.666Z"
+generated_at: "2026-12-13T22:45:39.036Z"
 status: "active"
 ---
 

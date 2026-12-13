@@ -3,9 +3,9 @@ title: "Section 13603 - Establishment of criteria for occupancy"
 usc_title: 42
 usc_section: "13603"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13603"
-generated_at: "2026-12-13T22:44:59.995Z"
+generated_at: "2026-12-13T22:46:20.714Z"
 status: "active"
 ---
 

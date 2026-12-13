@@ -3,9 +3,9 @@ title: "Section 2105 - Placement"
 usc_title: 48
 usc_section: "2105"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2105"
-generated_at: "2026-12-13T22:45:06.086Z"
+generated_at: "2026-12-13T22:46:23.208Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1358 - Local jurisdiction over immigrant stations"
 usc_title: 8
 usc_section: "1358"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1358"
-generated_at: "2026-12-13T22:44:11.450Z"
+generated_at: "2026-12-13T22:45:34.145Z"
 status: "active"
 ---
 

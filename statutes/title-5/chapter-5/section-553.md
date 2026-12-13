@@ -3,9 +3,9 @@ title: "Section 553 - Rule making"
 usc_title: 5
 usc_section: "553"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 553"
-generated_at: "2026-12-13T22:44:08.817Z"
+generated_at: "2026-12-13T22:45:31.245Z"
 status: "active"
 ---
 

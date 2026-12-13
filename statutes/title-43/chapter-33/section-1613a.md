@@ -3,9 +3,9 @@ title: "Section 1613a - ANCSA amendment"
 usc_title: 43
 usc_section: "1613a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1613a"
-generated_at: "2026-12-13T22:44:51.044Z"
+generated_at: "2026-12-13T22:46:14.006Z"
 status: "active"
 ---
 

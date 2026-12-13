@@ -3,9 +3,9 @@ title: "Section 1584 - Removal of all dwelling structures on land under Secretar
 usc_title: 42
 usc_section: "1584"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1584"
-generated_at: "2026-12-13T22:44:59.011Z"
+generated_at: "2026-12-13T22:46:19.741Z"
 status: "active"
 ---
 

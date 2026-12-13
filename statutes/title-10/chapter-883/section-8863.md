@@ -3,9 +3,9 @@ title: "Section 8863 - Prize property appropriated for the use of the United Sta
 usc_title: 10
 usc_section: "8863"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8863"
-generated_at: "2026-12-13T22:44:17.076Z"
+generated_at: "2026-12-13T22:45:39.446Z"
 status: "active"
 ---
 

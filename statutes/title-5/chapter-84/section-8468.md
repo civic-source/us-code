@@ -3,9 +3,9 @@ title: "Section 8468 - Annuities and pay on reemployment"
 usc_title: 5
 usc_section: "8468"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8468"
-generated_at: "2026-12-13T22:44:09.177Z"
+generated_at: "2026-12-13T22:45:31.613Z"
 status: "active"
 ---
 

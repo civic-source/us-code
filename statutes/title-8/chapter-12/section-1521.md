@@ -3,9 +3,9 @@ title: "Section 1521 - Office of Refugee Resettlement; establishment; appointmen
 usc_title: 8
 usc_section: "1521"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1521"
-generated_at: "2026-12-13T22:44:11.472Z"
+generated_at: "2026-12-13T22:45:34.167Z"
 status: "active"
 ---
 

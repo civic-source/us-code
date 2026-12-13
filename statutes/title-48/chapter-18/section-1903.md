@@ -3,9 +3,9 @@ title: "Section 1903 - Agreements with and other provisions related to Marshall 
 usc_title: 48
 usc_section: "1903"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1903"
-generated_at: "2026-12-13T22:45:06.046Z"
+generated_at: "2026-12-13T22:46:23.163Z"
 status: "active"
 ---
 

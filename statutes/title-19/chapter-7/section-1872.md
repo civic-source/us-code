@@ -3,9 +3,9 @@ title: "Section 1872 - Interagency trade organization"
 usc_title: 19
 usc_section: "1872"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1872"
-generated_at: "2026-12-13T22:44:25.840Z"
+generated_at: "2026-12-13T22:45:47.244Z"
 status: "active"
 ---
 

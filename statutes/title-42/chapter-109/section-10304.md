@@ -3,9 +3,9 @@ title: "Section 10304 - Research concerning water resource-related problems deem
 usc_title: 42
 usc_section: "10304"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10304"
-generated_at: "2026-12-13T22:44:59.849Z"
+generated_at: "2026-12-13T22:46:20.572Z"
 status: "active"
 ---
 

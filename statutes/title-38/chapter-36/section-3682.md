@@ -3,9 +3,9 @@ title: "Section 3682 - Control by agencies of the United States"
 usc_title: 38
 usc_section: "3682"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3682"
-generated_at: "2026-12-13T22:44:48.386Z"
+generated_at: "2026-12-13T22:46:10.388Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2651 - Generation assignment"
 usc_title: 26
 usc_section: "2651"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2651"
-generated_at: "2026-12-13T22:44:41.141Z"
+generated_at: "2026-12-13T22:46:03.518Z"
 status: "active"
 ---
 

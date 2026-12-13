@@ -3,9 +3,9 @@ title: "Section 195 - Start-up expenditures"
 usc_title: 26
 usc_section: "195"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 195"
-generated_at: "2026-12-13T22:44:40.662Z"
+generated_at: "2026-12-13T22:46:03.031Z"
 status: "active"
 ---
 

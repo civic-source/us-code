@@ -3,9 +3,9 @@ title: "Section 4141b - Report to Congress"
 usc_title: 22
 usc_section: "4141b"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4141b"
-generated_at: "2026-12-13T22:44:34.579Z"
+generated_at: "2026-12-13T22:45:57.163Z"
 status: "active"
 ---
 

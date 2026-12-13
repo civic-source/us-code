@@ -3,9 +3,9 @@ title: "Section 6107 - Establishment of Center for Security Technology, Analysis
 usc_title: 10
 usc_section: "6107"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6107"
-generated_at: "2026-12-13T22:44:16.898Z"
+generated_at: "2026-12-13T22:45:39.268Z"
 status: "active"
 ---
 

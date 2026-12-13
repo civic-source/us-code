@@ -3,9 +3,9 @@ title: "Section 20113 - Powers of the Administration in performance of functions
 usc_title: 51
 usc_section: "20113"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20113"
-generated_at: "2026-12-13T22:45:08.065Z"
+generated_at: "2026-12-13T22:46:28.401Z"
 status: "active"
 ---
 

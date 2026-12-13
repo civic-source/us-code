@@ -3,9 +3,9 @@ title: "Section 1525 - Repealed. Pub. L. 103–236, title I, § 162(m)(3), Apr. 
 usc_title: 8
 usc_section: "1525"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1525"
-generated_at: "2026-12-13T22:44:11.477Z"
+generated_at: "2026-12-13T22:45:34.172Z"
 status: "repealed"
 ---
 

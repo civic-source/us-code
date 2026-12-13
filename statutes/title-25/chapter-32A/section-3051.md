@@ -3,9 +3,9 @@ title: "Section 3051 - Purposes"
 usc_title: 25
 usc_section: "3051"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3051"
-generated_at: "2026-12-13T22:44:31.668Z"
+generated_at: "2026-12-13T22:45:54.547Z"
 status: "active"
 ---
 

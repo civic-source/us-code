@@ -3,9 +3,9 @@ title: "Section 2116 - Military nursing research"
 usc_title: 10
 usc_section: "2116"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2116"
-generated_at: "2026-12-13T22:44:16.512Z"
+generated_at: "2026-12-13T22:45:38.889Z"
 status: "active"
 ---
 

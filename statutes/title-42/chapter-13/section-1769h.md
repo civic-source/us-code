@@ -3,9 +3,9 @@ title: "Section 1769h - Repealed. Pub. L. 111–296, title IV, § 441(a)(14), De
 usc_title: 42
 usc_section: "1769h"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1769h"
-generated_at: "2026-12-13T22:44:59.056Z"
+generated_at: "2026-12-13T22:46:19.787Z"
 status: "repealed"
 ---
 

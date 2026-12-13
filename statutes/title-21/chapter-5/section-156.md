@@ -3,9 +3,9 @@ title: "Section 156 - Licenses conditioned on permitting inspection; suspension 
 usc_title: 21
 usc_section: "156"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 156"
-generated_at: "2026-12-13T22:44:32.639Z"
+generated_at: "2026-12-13T22:45:55.086Z"
 status: "active"
 ---
 

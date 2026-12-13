@@ -3,9 +3,9 @@ title: "Section 55118 - Foreign railroads whose road enters by ferry, tugboat, o
 usc_title: 46
 usc_section: "55118"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55118"
-generated_at: "2026-12-13T22:45:02.981Z"
+generated_at: "2026-12-13T22:46:23.847Z"
 status: "active"
 ---
 

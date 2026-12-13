@@ -3,9 +3,9 @@ title: "Section 48D - Advanced manufacturing investment credit"
 usc_title: 26
 usc_section: "48D"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 48D"
-generated_at: "2026-12-13T22:44:40.473Z"
+generated_at: "2026-12-13T22:46:02.854Z"
 status: "active"
 ---
 

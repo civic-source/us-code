@@ -3,9 +3,9 @@ title: "Section 1191 - Preemption; State flexibility; construction"
 usc_title: 29
 usc_section: "1191"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1191"
-generated_at: "2026-12-13T22:44:37.870Z"
+generated_at: "2026-12-13T22:45:59.641Z"
 status: "active"
 ---
 

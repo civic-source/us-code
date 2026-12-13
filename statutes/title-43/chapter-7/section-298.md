@@ -3,9 +3,9 @@ title: "Section 298 - Repealed. Pub. L. 94–579, title VII, § 702, Oct. 21, 19
 usc_title: 43
 usc_section: "298"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 298"
-generated_at: "2026-12-13T22:44:50.928Z"
+generated_at: "2026-12-13T22:46:13.882Z"
 status: "repealed"
 ---
 

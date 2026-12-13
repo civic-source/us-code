@@ -3,9 +3,9 @@ title: "Section 665 - Investigations as to effect of sewage, industrial wastes; 
 usc_title: 16
 usc_section: "665"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 665"
-generated_at: "2026-12-13T22:44:29.006Z"
+generated_at: "2026-12-13T22:45:50.801Z"
 status: "active"
 ---
 

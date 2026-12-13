@@ -3,9 +3,9 @@ title: "Section 3511 - Approval and entry into force of Uruguay Round Agreements
 usc_title: 19
 usc_section: "3511"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3511"
-generated_at: "2026-12-13T22:44:25.954Z"
+generated_at: "2026-12-13T22:45:47.358Z"
 status: "active"
 ---
 

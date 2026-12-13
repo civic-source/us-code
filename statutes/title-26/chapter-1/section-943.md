@@ -3,9 +3,9 @@ title: "Section 943 - Repealed. Pub. L. 108–357, title I, § 101(b)(1), Oct. 2
 usc_title: 26
 usc_section: "943"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 943"
-generated_at: "2026-12-13T22:44:41.001Z"
+generated_at: "2026-12-13T22:46:03.379Z"
 status: "repealed"
 ---
 

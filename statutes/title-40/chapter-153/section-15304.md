@@ -3,9 +3,9 @@ title: "Section 15304 - Administrative powers and expenses"
 usc_title: 40
 usc_section: "15304"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 15304"
-generated_at: "2026-12-13T22:44:46.893Z"
+generated_at: "2026-12-13T22:46:10.930Z"
 status: "active"
 ---
 

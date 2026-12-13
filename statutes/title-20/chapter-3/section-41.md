@@ -3,9 +3,9 @@ title: "Section 41 - Incorporation of institution"
 usc_title: 20
 usc_section: "41"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 41"
-generated_at: "2026-12-13T22:44:26.973Z"
+generated_at: "2026-12-13T22:45:48.638Z"
 status: "active"
 ---
 

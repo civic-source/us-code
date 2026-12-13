@@ -3,9 +3,9 @@ title: "Section 508 - Enforcement"
 usc_title: 36
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 508"
-generated_at: "2026-12-13T22:44:47.212Z"
+generated_at: "2026-12-13T22:46:09.237Z"
 status: "active"
 ---
 

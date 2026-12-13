@@ -3,9 +3,9 @@ title: "Section 101917 - Franchise fees"
 usc_title: 54
 usc_section: "101917"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101917"
-generated_at: "2026-12-13T22:45:07.633Z"
+generated_at: "2026-12-13T22:46:28.684Z"
 status: "active"
 ---
 

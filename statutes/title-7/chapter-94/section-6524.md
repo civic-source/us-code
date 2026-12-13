@@ -3,9 +3,9 @@ title: "Section 6524 - Organically produced food"
 usc_title: 7
 usc_section: "6524"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6524"
-generated_at: "2026-12-13T22:44:13.111Z"
+generated_at: "2026-12-13T22:45:35.886Z"
 status: "active"
 ---
 

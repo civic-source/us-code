@@ -3,9 +3,9 @@ title: "Section 6939c - Mixed waste inventory reports and plan"
 usc_title: 42
 usc_section: "6939c"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6939c"
-generated_at: "2026-12-13T22:44:59.601Z"
+generated_at: "2026-12-13T22:46:20.326Z"
 status: "active"
 ---
 

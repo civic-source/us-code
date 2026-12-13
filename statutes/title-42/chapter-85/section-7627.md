@@ -3,9 +3,9 @@ title: "Section 7627 - Air pollution from Outer Continental Shelf activities"
 usc_title: 42
 usc_section: "7627"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7627"
-generated_at: "2026-12-13T22:44:59.704Z"
+generated_at: "2026-12-13T22:46:20.429Z"
 status: "active"
 ---
 

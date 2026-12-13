@@ -3,9 +3,9 @@ title: "Section 4841 - Manufacturing Technology Program"
 usc_title: 10
 usc_section: "4841"
 chapter: 384
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4841"
-generated_at: "2026-12-13T22:44:16.869Z"
+generated_at: "2026-12-13T22:45:39.241Z"
 status: "active"
 ---
 

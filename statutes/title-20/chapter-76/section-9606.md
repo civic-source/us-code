@@ -3,9 +3,9 @@ title: "Section 9606 - Priorities"
 usc_title: 20
 usc_section: "9606"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9606"
-generated_at: "2026-12-13T22:44:27.436Z"
+generated_at: "2026-12-13T22:45:49.106Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5601 - Sergeant at Arms of House; additional compensation"
 usc_title: 2
 usc_section: "5601"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5601"
-generated_at: "2026-12-13T22:44:07.855Z"
+generated_at: "2026-12-13T22:45:32.342Z"
 status: "active"
 ---
 

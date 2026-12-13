@@ -3,9 +3,9 @@ title: "Section 2304 - Claims for reimbursement"
 usc_title: 38
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2304"
-generated_at: "2026-12-13T22:44:48.317Z"
+generated_at: "2026-12-13T22:46:10.323Z"
 status: "active"
 ---
 

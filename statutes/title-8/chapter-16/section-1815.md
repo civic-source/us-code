@@ -3,9 +3,9 @@ title: "Section 1815 - Inadmissible alien apprehension fee"
 usc_title: 8
 usc_section: "1815"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1815"
-generated_at: "2026-12-13T22:44:11.493Z"
+generated_at: "2026-12-13T22:45:34.191Z"
 status: "active"
 ---
 

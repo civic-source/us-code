@@ -3,9 +3,9 @@ title: "Section 171 - Forfeitures and seizures of guns, traps, teams, etc."
 usc_title: 16
 usc_section: "171"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 171"
-generated_at: "2026-12-13T22:44:28.734Z"
+generated_at: "2026-12-13T22:45:50.517Z"
 status: "active"
 ---
 

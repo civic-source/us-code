@@ -3,9 +3,9 @@ title: "Section 2005 - Advanced education assistance: active duty agreement; rei
 usc_title: 10
 usc_section: "2005"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2005"
-generated_at: "2026-12-13T22:44:16.499Z"
+generated_at: "2026-12-13T22:45:38.876Z"
 status: "active"
 ---
 

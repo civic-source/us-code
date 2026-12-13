@@ -3,9 +3,9 @@ title: "Section 14302 - Promotion zones"
 usc_title: 10
 usc_section: "14302"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14302"
-generated_at: "2026-12-13T22:44:17.199Z"
+generated_at: "2026-12-13T22:45:39.557Z"
 status: "active"
 ---
 

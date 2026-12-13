@@ -3,9 +3,9 @@ title: "Section 6355 - Department of Energy energy parks program"
 usc_title: 10
 usc_section: "6355"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6355"
-generated_at: "2026-12-13T22:44:16.915Z"
+generated_at: "2026-12-13T22:45:39.287Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 230301 - Organization"
 usc_title: 36
 usc_section: "230301"
 chapter: 2303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 230301"
-generated_at: "2026-12-13T22:44:47.356Z"
+generated_at: "2026-12-13T22:46:09.374Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1839 - Definitions"
 usc_title: 18
 usc_section: "1839"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1839"
-generated_at: "2026-12-13T22:44:25.031Z"
+generated_at: "2026-12-13T22:45:51.963Z"
 status: "active"
 ---
 

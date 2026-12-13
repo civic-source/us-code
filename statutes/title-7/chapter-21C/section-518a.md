@@ -3,9 +3,9 @@ title: "Section 518a - Contract payments to tobacco quota holders"
 usc_title: 7
 usc_section: "518a"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 518a"
-generated_at: "2026-12-13T22:44:12.725Z"
+generated_at: "2026-12-13T22:45:35.492Z"
 status: "active"
 ---
 

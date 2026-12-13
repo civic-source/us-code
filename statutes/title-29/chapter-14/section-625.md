@@ -3,9 +3,9 @@ title: "Section 625 - Administration"
 usc_title: 29
 usc_section: "625"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 625"
-generated_at: "2026-12-13T22:44:37.760Z"
+generated_at: "2026-12-13T22:45:59.539Z"
 status: "active"
 ---
 

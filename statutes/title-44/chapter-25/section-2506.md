@@ -3,9 +3,9 @@ title: "Section 2506 - Records to be kept by grantees"
 usc_title: 44
 usc_section: "2506"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2506"
-generated_at: "2026-12-13T22:44:50.563Z"
+generated_at: "2026-12-13T22:46:21.501Z"
 status: "active"
 ---
 

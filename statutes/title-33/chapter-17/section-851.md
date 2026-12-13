@@ -3,9 +3,9 @@ title: "Section 851 - Omitted"
 usc_title: 33
 usc_section: "851"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 851"
-generated_at: "2026-12-13T22:44:44.848Z"
+generated_at: "2026-12-13T22:46:07.301Z"
 status: "omitted"
 ---
 

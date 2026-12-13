@@ -3,9 +3,9 @@ title: "Section 50919 - Relationship to other executive agencies, laws, and inte
 usc_title: 51
 usc_section: "50919"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50919"
-generated_at: "2026-12-13T22:45:08.104Z"
+generated_at: "2026-12-13T22:46:28.444Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3304 - Limitation on construction of facilities to be used prima
 usc_title: 50
 usc_section: "3304"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3304"
-generated_at: "2026-12-13T22:45:03.832Z"
+generated_at: "2026-12-13T22:46:26.552Z"
 status: "active"
 ---
 

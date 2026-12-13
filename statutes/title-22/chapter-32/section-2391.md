@@ -3,9 +3,9 @@ title: "Section 2391 - Missions and staffs abroad"
 usc_title: 22
 usc_section: "2391"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2391"
-generated_at: "2026-12-13T22:44:34.383Z"
+generated_at: "2026-12-13T22:45:56.939Z"
 status: "active"
 ---
 

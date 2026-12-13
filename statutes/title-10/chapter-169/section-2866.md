@@ -3,9 +3,9 @@ title: "Section 2866 - Water conservation at military installations"
 usc_title: 10
 usc_section: "2866"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2866"
-generated_at: "2026-12-13T22:44:16.712Z"
+generated_at: "2026-12-13T22:45:39.084Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1075a - TRICARE Prime: cost sharing"
 usc_title: 10
 usc_section: "1075a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1075a"
-generated_at: "2026-12-13T22:44:16.331Z"
+generated_at: "2026-12-13T22:45:38.706Z"
 status: "active"
 ---
 

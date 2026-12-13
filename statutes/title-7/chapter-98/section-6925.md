@@ -3,9 +3,9 @@ title: "Section 6925 - Food Access Liaison"
 usc_title: 7
 usc_section: "6925"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6925"
-generated_at: "2026-12-13T22:44:13.119Z"
+generated_at: "2026-12-13T22:45:35.893Z"
 status: "active"
 ---
 

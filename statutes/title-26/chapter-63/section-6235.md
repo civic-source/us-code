@@ -3,9 +3,9 @@ title: "Section 6235 - Period of limitations on making adjustments"
 usc_title: 26
 usc_section: "6235"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6235"
-generated_at: "2026-12-13T22:44:41.393Z"
+generated_at: "2026-12-13T22:46:03.780Z"
 status: "active"
 ---
 

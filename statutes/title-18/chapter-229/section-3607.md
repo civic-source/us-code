@@ -3,9 +3,9 @@ title: "Section 3607 - Special probation and expungement procedures for drug pos
 usc_title: 18
 usc_section: "3607"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3607"
-generated_at: "2026-12-13T22:44:25.137Z"
+generated_at: "2026-12-13T22:45:52.069Z"
 status: "active"
 ---
 

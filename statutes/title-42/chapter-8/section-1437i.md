@@ -3,9 +3,9 @@ title: "Section 1437i - Obligations of public housing agencies; contestability; 
 usc_title: 42
 usc_section: "1437i"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437i"
-generated_at: "2026-12-13T22:44:58.965Z"
+generated_at: "2026-12-13T22:46:19.692Z"
 status: "active"
 ---
 

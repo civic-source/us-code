@@ -3,9 +3,9 @@ title: "Section 231o - Private pensions"
 usc_title: 45
 usc_section: "231o"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231o"
-generated_at: "2026-12-13T22:44:51.417Z"
+generated_at: "2026-12-13T22:46:21.215Z"
 status: "active"
 ---
 

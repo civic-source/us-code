@@ -3,9 +3,9 @@ title: "Section 2562 - Repealed. Pub. L. 113–66, div. C, title XXXI, § 3146(d
 usc_title: 50
 usc_section: "2562"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2562"
-generated_at: "2026-12-13T22:45:03.757Z"
+generated_at: "2026-12-13T22:46:26.470Z"
 status: "repealed"
 ---
 

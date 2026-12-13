@@ -3,9 +3,9 @@ title: "Section 705 - Rest and recuperation absence: qualified members extending
 usc_title: 10
 usc_section: "705"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 705"
-generated_at: "2026-12-13T22:44:16.195Z"
+generated_at: "2026-12-13T22:45:38.571Z"
 status: "active"
 ---
 

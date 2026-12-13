@@ -3,9 +3,9 @@ title: "Section 4e - Repealed. Pub. L. 109–416, § 3(b)(4), Dec. 19, 2006, 120
 usc_title: 42
 usc_section: "4e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4e"
-generated_at: "2026-12-13T22:44:57.768Z"
+generated_at: "2026-12-13T22:46:18.479Z"
 status: "repealed"
 ---
 

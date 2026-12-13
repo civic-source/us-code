@@ -3,9 +3,9 @@ title: "Section 809 - Art. 9. Imposition of restraint"
 usc_title: 10
 usc_section: "809"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 809"
-generated_at: "2026-12-13T22:44:16.214Z"
+generated_at: "2026-12-13T22:45:38.589Z"
 status: "active"
 ---
 

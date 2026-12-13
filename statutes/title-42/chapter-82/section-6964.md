@@ -3,9 +3,9 @@ title: "Section 6964 - Applicability of solid waste disposal guidelines to Execu
 usc_title: 42
 usc_section: "6964"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6964"
-generated_at: "2026-12-13T22:44:59.607Z"
+generated_at: "2026-12-13T22:46:20.332Z"
 status: "active"
 ---
 

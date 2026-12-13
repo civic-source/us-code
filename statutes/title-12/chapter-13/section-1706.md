@@ -3,9 +3,9 @@ title: "Section 1706 - Repealed. Aug. 2, 1954, ch. 649, title VIII, § 802(b), 6
 usc_title: 12
 usc_section: "1706"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1706"
-generated_at: "2026-12-13T22:44:20.342Z"
+generated_at: "2026-12-13T22:45:42.890Z"
 status: "repealed"
 ---
 

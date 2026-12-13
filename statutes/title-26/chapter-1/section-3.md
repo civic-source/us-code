@@ -3,9 +3,9 @@ title: "Section 3 - Repealed. Pub. L. 115–141, div. U, title IV, § 401(d)(6)(
 usc_title: 26
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:41.095Z"
+generated_at: "2026-12-13T22:46:03.468Z"
 status: "repealed"
 ---
 

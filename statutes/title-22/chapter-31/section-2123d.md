@@ -3,9 +3,9 @@ title: "Section 2123d - Repealed. Pub. L. 104–288, § 9(a), Oct. 11, 1996, 110
 usc_title: 22
 usc_section: "2123d"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2123d"
-generated_at: "2026-12-13T22:44:34.272Z"
+generated_at: "2026-12-13T22:45:56.833Z"
 status: "repealed"
 ---
 

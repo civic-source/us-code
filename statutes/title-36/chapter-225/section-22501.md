@@ -3,9 +3,9 @@ title: "Section 22501 - Organization"
 usc_title: 36
 usc_section: "22501"
 chapter: 225
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22501"
-generated_at: "2026-12-13T22:44:47.242Z"
+generated_at: "2026-12-13T22:46:09.265Z"
 status: "active"
 ---
 

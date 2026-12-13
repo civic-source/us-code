@@ -3,9 +3,9 @@ title: "Section 6393 - Administrative procedure and judicial review"
 usc_title: 42
 usc_section: "6393"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6393"
-generated_at: "2026-12-13T22:44:59.566Z"
+generated_at: "2026-12-13T22:46:20.277Z"
 status: "active"
 ---
 

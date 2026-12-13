@@ -3,9 +3,9 @@ title: "Section 1824 - Repealed. Pub. L. 89–321, title VI, § 601, Nov. 3, 196
 usc_title: 7
 usc_section: "1824"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1824"
-generated_at: "2026-12-13T22:44:12.886Z"
+generated_at: "2026-12-13T22:45:35.659Z"
 status: "repealed"
 ---
 

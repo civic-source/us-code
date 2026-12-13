@@ -3,9 +3,9 @@ title: "Section 327 - Notification to committing court of discharge or condition
 usc_title: 24
 usc_section: "327"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 327"
-generated_at: "2026-12-13T22:44:31.011Z"
+generated_at: "2026-12-13T22:45:53.372Z"
 status: "active"
 ---
 

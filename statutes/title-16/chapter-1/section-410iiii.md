@@ -3,9 +3,9 @@ title: "Section 410iiii - Definitions"
 usc_title: 16
 usc_section: "410iiii"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410iiii"
-generated_at: "2026-12-13T22:44:28.826Z"
+generated_at: "2026-12-13T22:45:50.615Z"
 status: "active"
 ---
 

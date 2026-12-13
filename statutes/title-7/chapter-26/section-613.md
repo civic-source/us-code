@@ -3,9 +3,9 @@ title: "Section 613 - Termination date; investigations and reports"
 usc_title: 7
 usc_section: "613"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 613"
-generated_at: "2026-12-13T22:44:12.740Z"
+generated_at: "2026-12-13T22:45:35.510Z"
 status: "active"
 ---
 

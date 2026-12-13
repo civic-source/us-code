@@ -3,9 +3,9 @@ title: "Section 2041 - House of Representatives restaurant, cafeteria, and food 
 usc_title: 2
 usc_section: "2041"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2041"
-generated_at: "2026-12-13T22:44:07.808Z"
+generated_at: "2026-12-13T22:45:32.294Z"
 status: "active"
 ---
 

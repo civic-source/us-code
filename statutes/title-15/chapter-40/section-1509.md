@@ -3,9 +3,9 @@ title: "Section 1509 - Designation of officer to sign routine papers"
 usc_title: 15
 usc_section: "1509"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1509"
-generated_at: "2026-12-13T22:44:22.286Z"
+generated_at: "2026-12-13T22:45:44.786Z"
 status: "active"
 ---
 

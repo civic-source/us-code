@@ -3,9 +3,9 @@ title: "Section 300w - Authorization of appropriations"
 usc_title: 42
 usc_section: "300w"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300w"
-generated_at: "2026-12-13T22:44:58.096Z"
+generated_at: "2026-12-13T22:46:18.794Z"
 status: "active"
 ---
 

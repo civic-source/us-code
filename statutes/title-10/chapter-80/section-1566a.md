@@ -3,9 +3,9 @@ title: "Section 1566a - Voting assistance: voter assistance offices"
 usc_title: 10
 usc_section: "1566a"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1566a"
-generated_at: "2026-12-13T22:44:16.461Z"
+generated_at: "2026-12-13T22:45:38.837Z"
 status: "active"
 ---
 

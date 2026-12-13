@@ -3,9 +3,9 @@ title: "Section 581 - Selective retirement"
 usc_title: 10
 usc_section: "581"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 581"
-generated_at: "2026-12-13T22:44:16.165Z"
+generated_at: "2026-12-13T22:45:38.541Z"
 status: "active"
 ---
 

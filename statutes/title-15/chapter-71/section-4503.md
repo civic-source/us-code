@@ -3,9 +3,9 @@ title: "Section 4503 - Deposit of remainder of excess amount into Treasury as in
 usc_title: 15
 usc_section: "4503"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4503"
-generated_at: "2026-12-13T22:44:22.453Z"
+generated_at: "2026-12-13T22:45:44.946Z"
 status: "active"
 ---
 

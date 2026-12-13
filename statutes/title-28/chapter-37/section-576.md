@@ -3,9 +3,9 @@ title: "Section 576 - Renumbered §§ 568, 569]"
 usc_title: 28
 usc_section: "576"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 576"
-generated_at: "2026-12-13T22:44:36.713Z"
+generated_at: "2026-12-13T22:46:00.158Z"
 status: "renumbered"
 ---
 

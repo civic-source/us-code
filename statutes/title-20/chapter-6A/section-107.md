@@ -3,9 +3,9 @@ title: "Section 107 - Operation of vending facilities"
 usc_title: 20
 usc_section: "107"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 107"
-generated_at: "2026-12-13T22:44:26.994Z"
+generated_at: "2026-12-13T22:45:48.665Z"
 status: "active"
 ---
 

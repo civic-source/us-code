@@ -3,9 +3,9 @@ title: "Section 3603 - Integrated Coastal and Ocean Observing System"
 usc_title: 33
 usc_section: "3603"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3603"
-generated_at: "2026-12-13T22:44:45.034Z"
+generated_at: "2026-12-13T22:46:07.493Z"
 status: "active"
 ---
 

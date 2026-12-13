@@ -3,9 +3,9 @@ title: "Section 12574 - Scholarships"
 usc_title: 34
 usc_section: "12574"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12574"
-generated_at: "2026-12-13T22:44:44.093Z"
+generated_at: "2026-12-13T22:46:06.094Z"
 status: "active"
 ---
 

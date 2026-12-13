@@ -3,9 +3,9 @@ title: "Section 254m - Obligated service under contract"
 usc_title: 42
 usc_section: "254m"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254m"
-generated_at: "2026-12-13T22:44:57.820Z"
+generated_at: "2026-12-13T22:46:18.536Z"
 status: "active"
 ---
 

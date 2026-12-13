@@ -3,9 +3,9 @@ title: "Section 9592 - Radiograms and telegrams: forwarding charges due connecti
 usc_title: 10
 usc_section: "9592"
 chapter: 967
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9592"
-generated_at: "2026-12-13T22:44:17.133Z"
+generated_at: "2026-12-13T22:45:39.499Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1404 - National security restrictions on use of funds and auctio
 usc_title: 47
 usc_section: "1404"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1404"
-generated_at: "2026-12-13T22:45:02.329Z"
+generated_at: "2026-12-13T22:46:27.061Z"
 status: "active"
 ---
 

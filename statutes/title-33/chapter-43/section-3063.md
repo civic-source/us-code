@@ -3,9 +3,9 @@ title: "Section 3063 - Rules and regulations when cooperating with military depa
 usc_title: 33
 usc_section: "3063"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3063"
-generated_at: "2026-12-13T22:44:45.024Z"
+generated_at: "2026-12-13T22:46:07.481Z"
 status: "active"
 ---
 

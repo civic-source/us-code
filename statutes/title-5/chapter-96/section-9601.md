@@ -3,9 +3,9 @@ title: "Section 9601 - Definitions"
 usc_title: 5
 usc_section: "9601"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9601"
-generated_at: "2026-12-13T22:44:09.218Z"
+generated_at: "2026-12-13T22:45:31.649Z"
 status: "active"
 ---
 

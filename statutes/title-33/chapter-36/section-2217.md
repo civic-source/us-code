@@ -3,9 +3,9 @@ title: "Section 2217 - Limitation on applicability of certain provisions in repo
 usc_title: 33
 usc_section: "2217"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2217"
-generated_at: "2026-12-13T22:44:44.967Z"
+generated_at: "2026-12-13T22:46:07.425Z"
 status: "active"
 ---
 

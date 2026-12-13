@@ -3,9 +3,9 @@ title: "Section 1823 - Waiver of limitation on decrease in duty and negotiation 
 usc_title: 19
 usc_section: "1823"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1823"
-generated_at: "2026-12-13T22:44:25.838Z"
+generated_at: "2026-12-13T22:45:47.243Z"
 status: "active"
 ---
 

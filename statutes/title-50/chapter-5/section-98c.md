@@ -3,9 +3,9 @@ title: "Section 98c - Materials constituting the National Defense Stockpile"
 usc_title: 50
 usc_section: "98c"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 98c"
-generated_at: "2026-12-13T22:45:03.628Z"
+generated_at: "2026-12-13T22:46:26.342Z"
 status: "active"
 ---
 

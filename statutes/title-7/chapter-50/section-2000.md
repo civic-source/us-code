@@ -3,9 +3,9 @@ title: "Section 2000 - Homestead protection"
 usc_title: 7
 usc_section: "2000"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2000"
-generated_at: "2026-12-13T22:44:12.918Z"
+generated_at: "2026-12-13T22:45:35.692Z"
 status: "active"
 ---
 

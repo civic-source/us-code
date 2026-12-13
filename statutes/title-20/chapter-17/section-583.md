@@ -3,9 +3,9 @@ title: "Section 583 - Repealed. Pub. L. 91–230, title IV, § 401(h)(1), Apr. 1
 usc_title: 20
 usc_section: "583"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 583"
-generated_at: "2026-12-13T22:44:27.006Z"
+generated_at: "2026-12-13T22:45:48.678Z"
 status: "repealed"
 ---
 

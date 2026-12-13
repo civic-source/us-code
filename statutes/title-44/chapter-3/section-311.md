@@ -3,9 +3,9 @@ title: "Section 311 - Purchases exempt from subtitle I of title 40 and division 
 usc_title: 44
 usc_section: "311"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 311"
-generated_at: "2026-12-13T22:44:50.527Z"
+generated_at: "2026-12-13T22:46:21.468Z"
 status: "active"
 ---
 

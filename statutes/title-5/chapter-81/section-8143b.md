@@ -3,9 +3,9 @@ title: "Section 8143b - Employees in fire protection activities"
 usc_title: 5
 usc_section: "8143b"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8143b"
-generated_at: "2026-12-13T22:44:09.100Z"
+generated_at: "2026-12-13T22:45:31.535Z"
 status: "active"
 ---
 

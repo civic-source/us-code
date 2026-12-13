@@ -3,9 +3,9 @@ title: "Section 1621 - Perjury generally"
 usc_title: 18
 usc_section: "1621"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1621"
-generated_at: "2026-12-13T22:44:25.019Z"
+generated_at: "2026-12-13T22:45:51.953Z"
 status: "active"
 ---
 

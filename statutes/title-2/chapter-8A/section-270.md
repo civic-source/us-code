@@ -3,9 +3,9 @@ title: "Section 270 - Repealed. Pub. L. 104–65, § 11(a), Dec. 19, 1995, 109 S
 usc_title: 2
 usc_section: "270"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 270"
-generated_at: "2026-12-13T22:44:07.700Z"
+generated_at: "2026-12-13T22:45:32.195Z"
 status: "repealed"
 ---
 

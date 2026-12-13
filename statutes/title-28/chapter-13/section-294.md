@@ -3,9 +3,9 @@ title: "Section 294 - Assignment of retired Justices or judges to active duty"
 usc_title: 28
 usc_section: "294"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 294"
-generated_at: "2026-12-13T22:44:36.669Z"
+generated_at: "2026-12-13T22:46:00.116Z"
 status: "active"
 ---
 

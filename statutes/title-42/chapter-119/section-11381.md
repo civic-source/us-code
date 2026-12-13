@@ -3,9 +3,9 @@ title: "Section 11381 - Purposes"
 usc_title: 42
 usc_section: "11381"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11381"
-generated_at: "2026-12-13T22:44:59.881Z"
+generated_at: "2026-12-13T22:46:20.603Z"
 status: "active"
 ---
 

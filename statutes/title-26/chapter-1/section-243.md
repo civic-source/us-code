@@ -3,9 +3,9 @@ title: "Section 243 - Dividends received by corporations"
 usc_title: 26
 usc_section: "243"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 243"
-generated_at: "2026-12-13T22:44:40.680Z"
+generated_at: "2026-12-13T22:46:03.047Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 331 - Centers of expertise for Coast Guard prevention and respon
 usc_title: 14
 usc_section: "331"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 331"
-generated_at: "2026-12-13T22:44:18.947Z"
+generated_at: "2026-12-13T22:45:41.758Z"
 status: "active"
 ---
 

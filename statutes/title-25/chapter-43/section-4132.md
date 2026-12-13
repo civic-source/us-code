@@ -3,9 +3,9 @@ title: "Section 4132 - Eligible affordable housing activities"
 usc_title: 25
 usc_section: "4132"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4132"
-generated_at: "2026-12-13T22:44:31.694Z"
+generated_at: "2026-12-13T22:45:54.571Z"
 status: "active"
 ---
 

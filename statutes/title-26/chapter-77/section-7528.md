@@ -3,9 +3,9 @@ title: "Section 7528 - Internal Revenue Service user fees"
 usc_title: 26
 usc_section: "7528"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7528"
-generated_at: "2026-12-13T22:44:41.511Z"
+generated_at: "2026-12-13T22:46:03.930Z"
 status: "active"
 ---
 

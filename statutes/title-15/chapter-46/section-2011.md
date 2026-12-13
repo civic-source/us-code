@@ -3,9 +3,9 @@ title: "Section 2011 - Repealed. Pub. L. 103–429, § 11(b), Oct. 31, 1994, 108
 usc_title: 15
 usc_section: "2011"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2011"
-generated_at: "2026-12-13T22:44:22.354Z"
+generated_at: "2026-12-13T22:45:44.852Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 109 - Public property in and belonging to the Executive Residenc
 usc_title: 3
 usc_section: "109"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 109"
-generated_at: "2026-12-13T22:44:07.970Z"
+generated_at: "2026-12-13T22:45:30.396Z"
 status: "active"
 ---
 

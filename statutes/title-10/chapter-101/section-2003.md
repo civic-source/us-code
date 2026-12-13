@@ -3,9 +3,9 @@ title: "Section 2003 - Aeronautical rating as pilot: qualifications"
 usc_title: 10
 usc_section: "2003"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2003"
-generated_at: "2026-12-13T22:44:16.498Z"
+generated_at: "2026-12-13T22:45:38.875Z"
 status: "active"
 ---
 

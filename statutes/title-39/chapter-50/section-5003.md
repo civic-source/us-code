@@ -3,9 +3,9 @@ title: "Section 5003 - Establishment of post roads"
 usc_title: 39
 usc_section: "5003"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 5003"
-generated_at: "2026-12-13T22:44:46.496Z"
+generated_at: "2026-12-13T22:46:08.880Z"
 status: "active"
 ---
 

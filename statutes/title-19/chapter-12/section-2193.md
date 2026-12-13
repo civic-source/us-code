@@ -3,9 +3,9 @@ title: "Section 2193 - Resolutions relating to extension of waiver authority und
 usc_title: 19
 usc_section: "2193"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2193"
-generated_at: "2026-12-13T22:44:25.870Z"
+generated_at: "2026-12-13T22:45:47.274Z"
 status: "active"
 ---
 

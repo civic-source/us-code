@@ -3,9 +3,9 @@ title: "Section 5951 - Findings on cooperative threat reduction"
 usc_title: 22
 usc_section: "5951"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5951"
-generated_at: "2026-12-13T22:44:34.628Z"
+generated_at: "2026-12-13T22:45:57.213Z"
 status: "active"
 ---
 

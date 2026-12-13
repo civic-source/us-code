@@ -3,9 +3,9 @@ title: "Section 3330d - Appointment of military and Department of Defense, Depar
 usc_title: 5
 usc_section: "3330d"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3330d"
-generated_at: "2026-12-13T22:44:08.907Z"
+generated_at: "2026-12-13T22:45:31.333Z"
 status: "active"
 ---
 

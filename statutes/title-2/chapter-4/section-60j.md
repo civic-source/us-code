@@ -3,9 +3,9 @@ title: "Section 60j - Transferred"
 usc_title: 2
 usc_section: "60j"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 60j"
-generated_at: "2026-12-13T22:44:07.663Z"
+generated_at: "2026-12-13T22:45:32.162Z"
 status: "transferred"
 ---
 

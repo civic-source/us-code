@@ -3,9 +3,9 @@ title: "Section 2292q - Repealed. Pub. L. 112–74, div. I, title VII, § 7034(l
 usc_title: 22
 usc_section: "2292q"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2292q"
-generated_at: "2026-12-13T22:44:34.340Z"
+generated_at: "2026-12-13T22:45:56.897Z"
 status: "repealed"
 ---
 

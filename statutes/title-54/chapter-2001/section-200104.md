@@ -3,9 +3,9 @@ title: "Section 200104 - Federal interagency council on outdoor recreation 1 1 S
 usc_title: 54
 usc_section: "200104"
 chapter: 2001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200104"
-generated_at: "2026-12-13T22:45:07.652Z"
+generated_at: "2026-12-13T22:46:28.697Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6410 - Relation to other programs"
 usc_title: 15
 usc_section: "6410"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6410"
-generated_at: "2026-12-13T22:44:22.483Z"
+generated_at: "2026-12-13T22:45:44.974Z"
 status: "active"
 ---
 

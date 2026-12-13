@@ -3,9 +3,9 @@ title: "Section 3533 - Special Victim Investigator"
 usc_title: 50
 usc_section: "3533"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3533"
-generated_at: "2026-12-13T22:45:03.872Z"
+generated_at: "2026-12-13T22:46:26.591Z"
 status: "active"
 ---
 

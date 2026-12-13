@@ -3,9 +3,9 @@ title: "Section 2431 - Exception of products of certain countries or areas"
 usc_title: 19
 usc_section: "2431"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2431"
-generated_at: "2026-12-13T22:44:25.906Z"
+generated_at: "2026-12-13T22:45:47.309Z"
 status: "active"
 ---
 

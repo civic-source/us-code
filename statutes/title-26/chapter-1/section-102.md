@@ -3,9 +3,9 @@ title: "Section 102 - Gifts and inheritances"
 usc_title: 26
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:40.519Z"
+generated_at: "2026-12-13T22:46:02.902Z"
 status: "active"
 ---
 

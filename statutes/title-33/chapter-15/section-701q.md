@@ -3,9 +3,9 @@ title: "Section 701q - Repair and protection of highways, railroads, and utiliti
 usc_title: 33
 usc_section: "701q"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701q"
-generated_at: "2026-12-13T22:44:44.840Z"
+generated_at: "2026-12-13T22:46:07.293Z"
 status: "active"
 ---
 

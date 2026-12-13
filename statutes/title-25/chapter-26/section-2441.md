@@ -3,9 +3,9 @@ title: "Section 2441 - Review of programs"
 usc_title: 25
 usc_section: "2441"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2441"
-generated_at: "2026-12-13T22:44:31.655Z"
+generated_at: "2026-12-13T22:45:54.532Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2728 - Crimes committed by diplomats"
 usc_title: 22
 usc_section: "2728"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2728"
-generated_at: "2026-12-13T22:44:34.471Z"
+generated_at: "2026-12-13T22:45:57.032Z"
 status: "active"
 ---
 

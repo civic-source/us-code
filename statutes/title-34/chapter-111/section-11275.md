@@ -3,9 +3,9 @@ title: "Section 11275 - Restrictions on disclosure and transfer"
 usc_title: 34
 usc_section: "11275"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11275"
-generated_at: "2026-12-13T22:44:44.063Z"
+generated_at: "2026-12-13T22:46:06.062Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 286e - Payment of subscriptions to Fund and Bank by United State
 usc_title: 22
 usc_section: "286e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286e"
-generated_at: "2026-12-13T22:44:34.168Z"
+generated_at: "2026-12-13T22:45:56.733Z"
 status: "active"
 ---
 

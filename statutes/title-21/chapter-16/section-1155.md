@@ -3,9 +3,9 @@ title: "Section 1155 - Repealed. Pub. L. 92–255, title I, § 104, Mar. 21, 197
 usc_title: 21
 usc_section: "1155"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1155"
-generated_at: "2026-12-13T22:44:32.856Z"
+generated_at: "2026-12-13T22:45:55.300Z"
 status: "repealed"
 ---
 

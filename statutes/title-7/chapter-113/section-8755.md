@@ -3,9 +3,9 @@ title: "Section 8755 - Producer agreement required as condition on provision of 
 usc_title: 7
 usc_section: "8755"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8755"
-generated_at: "2026-12-13T22:44:13.196Z"
+generated_at: "2026-12-13T22:45:35.970Z"
 status: "active"
 ---
 

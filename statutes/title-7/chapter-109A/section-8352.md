@@ -3,9 +3,9 @@ title: "Section 8352 - Authorization of expenditures for the eradication and con
 usc_title: 7
 usc_section: "8352"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8352"
-generated_at: "2026-12-13T22:44:13.186Z"
+generated_at: "2026-12-13T22:45:35.962Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1701 - Economic assistance and food security"
 usc_title: 7
 usc_section: "1701"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1701"
-generated_at: "2026-12-13T22:44:12.862Z"
+generated_at: "2026-12-13T22:45:35.635Z"
 status: "active"
 ---
 

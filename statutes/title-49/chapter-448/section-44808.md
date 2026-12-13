@@ -3,9 +3,9 @@ title: "Section 44808 - Carriage of property by small unmanned aircraft systems 
 usc_title: 49
 usc_section: "44808"
 chapter: 448
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44808"
-generated_at: "2026-12-13T22:45:05.486Z"
+generated_at: "2026-12-13T22:46:25.514Z"
 status: "active"
 ---
 

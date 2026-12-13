@@ -3,9 +3,9 @@ title: "Section 15104 - Opportunities for consideration for promotion"
 usc_title: 10
 usc_section: "15104"
 chapter: 1413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 15104"
-generated_at: "2026-12-13T22:44:17.206Z"
+generated_at: "2026-12-13T22:45:39.565Z"
 status: "active"
 ---
 

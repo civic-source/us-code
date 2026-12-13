@@ -3,9 +3,9 @@ title: "Section 8101 - Prescribed number; vacancies"
 usc_title: 10
 usc_section: "8101"
 chapter: 811
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8101"
-generated_at: "2026-12-13T22:44:16.995Z"
+generated_at: "2026-12-13T22:45:39.364Z"
 status: "active"
 ---
 

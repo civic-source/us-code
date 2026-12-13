@@ -3,9 +3,9 @@ title: "Section 1395nn - Limitation on certain physician referrals"
 usc_title: 42
 usc_section: "1395nn"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395nn"
-generated_at: "2026-12-13T22:44:58.721Z"
+generated_at: "2026-12-13T22:46:19.437Z"
 status: "active"
 ---
 

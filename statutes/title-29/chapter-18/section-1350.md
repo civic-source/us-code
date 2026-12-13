@@ -3,9 +3,9 @@ title: "Section 1350 - Missing participants"
 usc_title: 29
 usc_section: "1350"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1350"
-generated_at: "2026-12-13T22:44:37.890Z"
+generated_at: "2026-12-13T22:45:59.660Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1701 - Management policies"
 usc_title: 10
 usc_section: "1701"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1701"
-generated_at: "2026-12-13T22:44:16.472Z"
+generated_at: "2026-12-13T22:45:38.849Z"
 status: "active"
 ---
 

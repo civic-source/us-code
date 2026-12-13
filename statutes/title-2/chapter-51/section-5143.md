@@ -3,9 +3,9 @@ title: "Section 5143 - Compensation of certain House minority employees"
 usc_title: 2
 usc_section: "5143"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5143"
-generated_at: "2026-12-13T22:44:07.846Z"
+generated_at: "2026-12-13T22:45:32.334Z"
 status: "active"
 ---
 

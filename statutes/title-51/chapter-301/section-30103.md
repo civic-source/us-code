@@ -3,9 +3,9 @@ title: "Section 30103 - Budgets"
 usc_title: 51
 usc_section: "30103"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30103"
-generated_at: "2026-12-13T22:45:08.077Z"
+generated_at: "2026-12-13T22:46:28.414Z"
 status: "active"
 ---
 

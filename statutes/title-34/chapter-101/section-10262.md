@@ -3,9 +3,9 @@ title: "Section 10262 - State and local governments to consider courts"
 usc_title: 34
 usc_section: "10262"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10262"
-generated_at: "2026-12-13T22:44:44.012Z"
+generated_at: "2026-12-13T22:46:06.005Z"
 status: "active"
 ---
 

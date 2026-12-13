@@ -3,9 +3,9 @@ title: "Section 2274 - Firearm authority of employees engaged in animal quaranti
 usc_title: 7
 usc_section: "2274"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2274"
-generated_at: "2026-12-13T22:44:13.004Z"
+generated_at: "2026-12-13T22:45:35.780Z"
 status: "active"
 ---
 

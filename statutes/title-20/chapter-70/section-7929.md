@@ -3,9 +3,9 @@ title: "Section 7929 - Analysis and periodic review of departmental guidance"
 usc_title: 20
 usc_section: "7929"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7929"
-generated_at: "2026-12-13T22:44:27.415Z"
+generated_at: "2026-12-13T22:45:49.084Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2008d - Recordkeeping of loans by borrower’s gender"
 usc_title: 7
 usc_section: "2008d"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2008d"
-generated_at: "2026-12-13T22:44:12.922Z"
+generated_at: "2026-12-13T22:45:35.696Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 988a - Waiver of collection of charges or tolls"
 usc_title: 33
 usc_section: "988a"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 988a"
-generated_at: "2026-12-13T22:44:44.872Z"
+generated_at: "2026-12-13T22:46:07.326Z"
 status: "active"
 ---
 

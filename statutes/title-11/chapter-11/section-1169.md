@@ -3,9 +3,9 @@ title: "Section 1169 - Effect of rejection of lease of railroad line"
 usc_title: 11
 usc_section: "1169"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1169"
-generated_at: "2026-12-13T22:44:19.265Z"
+generated_at: "2026-12-13T22:45:41.412Z"
 status: "active"
 ---
 

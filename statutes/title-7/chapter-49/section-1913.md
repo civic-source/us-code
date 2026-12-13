@@ -3,9 +3,9 @@ title: "Section 1913 - Authority of Secretary of Agriculture under other provisi
 usc_title: 7
 usc_section: "1913"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1913"
-generated_at: "2026-12-13T22:44:12.889Z"
+generated_at: "2026-12-13T22:45:35.662Z"
 status: "active"
 ---
 

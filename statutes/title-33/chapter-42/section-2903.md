@@ -3,9 +3,9 @@ title: "Section 2903 - Estuary habitat restoration program"
 usc_title: 33
 usc_section: "2903"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2903"
-generated_at: "2026-12-13T22:44:45.020Z"
+generated_at: "2026-12-13T22:46:07.476Z"
 status: "active"
 ---
 

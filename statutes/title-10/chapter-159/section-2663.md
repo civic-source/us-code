@@ -3,9 +3,9 @@ title: "Section 2663 - Land acquisition authorities"
 usc_title: 10
 usc_section: "2663"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2663"
-generated_at: "2026-12-13T22:44:16.639Z"
+generated_at: "2026-12-13T22:45:39.010Z"
 status: "active"
 ---
 

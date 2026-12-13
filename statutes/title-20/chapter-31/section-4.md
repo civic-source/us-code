@@ -3,9 +3,9 @@ title: "Section 4 - Educational impact statement"
 usc_title: 20
 usc_section: "4"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4"
-generated_at: "2026-12-13T22:44:27.205Z"
+generated_at: "2026-12-13T22:45:48.886Z"
 status: "active"
 ---
 

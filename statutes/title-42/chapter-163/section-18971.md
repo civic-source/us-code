@@ -3,9 +3,9 @@ title: "Section 18971 - Expanding opportunities through the Manufacturing USA Pr
 usc_title: 42
 usc_section: "18971"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18971"
-generated_at: "2026-12-13T22:45:00.150Z"
+generated_at: "2026-12-13T22:46:20.870Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1645i - Award payment procedures"
 usc_title: 22
 usc_section: "1645i"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1645i"
-generated_at: "2026-12-13T22:44:34.247Z"
+generated_at: "2026-12-13T22:45:56.809Z"
 status: "active"
 ---
 

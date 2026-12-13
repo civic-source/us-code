@@ -3,9 +3,9 @@ title: "Section 1092d - Scholarship fraud assessment and awareness activities"
 usc_title: 20
 usc_section: "1092d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1092d"
-generated_at: "2026-12-13T22:44:27.160Z"
+generated_at: "2026-12-13T22:45:48.839Z"
 status: "active"
 ---
 

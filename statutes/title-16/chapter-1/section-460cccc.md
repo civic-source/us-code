@@ -3,9 +3,9 @@ title: "Section 460cccc - John Wesley Powell National Conservation Area"
 usc_title: 16
 usc_section: "460cccc"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460cccc"
-generated_at: "2026-12-13T22:44:28.934Z"
+generated_at: "2026-12-13T22:45:50.726Z"
 status: "active"
 ---
 

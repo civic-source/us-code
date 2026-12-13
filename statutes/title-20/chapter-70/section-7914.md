@@ -3,9 +3,9 @@ title: "Section 7914 - Civil rights"
 usc_title: 20
 usc_section: "7914"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7914"
-generated_at: "2026-12-13T22:44:27.413Z"
+generated_at: "2026-12-13T22:45:49.083Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3197 - Job Corps centers"
 usc_title: 29
 usc_section: "3197"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3197"
-generated_at: "2026-12-13T22:44:37.943Z"
+generated_at: "2026-12-13T22:45:59.710Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10904 - Refusal to proceed"
 usc_title: 46
 usc_section: "10904"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10904"
-generated_at: "2026-12-13T22:45:02.870Z"
+generated_at: "2026-12-13T22:46:23.734Z"
 status: "active"
 ---
 

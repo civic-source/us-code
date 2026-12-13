@@ -3,9 +3,9 @@ title: "Section 1801 - Definitions"
 usc_title: 25
 usc_section: "1801"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1801"
-generated_at: "2026-12-13T22:44:31.628Z"
+generated_at: "2026-12-13T22:45:54.506Z"
 status: "active"
 ---
 

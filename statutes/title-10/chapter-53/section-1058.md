@@ -3,9 +3,9 @@ title: "Section 1058 - Responsibilities of military law enforcement officials at
 usc_title: 10
 usc_section: "1058"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1058"
-generated_at: "2026-12-13T22:44:16.289Z"
+generated_at: "2026-12-13T22:45:38.662Z"
 status: "active"
 ---
 

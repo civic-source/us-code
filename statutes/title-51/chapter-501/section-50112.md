@@ -3,9 +3,9 @@ title: "Section 50112 - Promotion of United States Global Positioning System sta
 usc_title: 51
 usc_section: "50112"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50112"
-generated_at: "2026-12-13T22:45:08.094Z"
+generated_at: "2026-12-13T22:46:28.427Z"
 status: "active"
 ---
 

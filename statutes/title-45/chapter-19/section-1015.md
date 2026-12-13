@@ -3,9 +3,9 @@ title: "Section 1015 - Repealed. Pub. L. 104–88, title III, § 329(2), Dec. 29
 usc_title: 45
 usc_section: "1015"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1015"
-generated_at: "2026-12-13T22:44:51.456Z"
+generated_at: "2026-12-13T22:46:21.253Z"
 status: "repealed"
 ---
 

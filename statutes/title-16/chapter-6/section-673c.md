@@ -3,9 +3,9 @@ title: "Section 673c - Conservation of elk in Wyoming"
 usc_title: 16
 usc_section: "673c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 673c"
-generated_at: "2026-12-13T22:44:29.025Z"
+generated_at: "2026-12-13T22:45:50.820Z"
 status: "active"
 ---
 

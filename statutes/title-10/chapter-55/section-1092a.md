@@ -3,9 +3,9 @@ title: "Section 1092a - Persons entering the armed forces: baseline health data"
 usc_title: 10
 usc_section: "1092a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1092a"
-generated_at: "2026-12-13T22:44:16.353Z"
+generated_at: "2026-12-13T22:45:38.725Z"
 status: "active"
 ---
 

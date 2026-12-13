@@ -3,9 +3,9 @@ title: "Section 116 - Maintenance"
 usc_title: 23
 usc_section: "116"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 116"
-generated_at: "2026-12-13T22:44:32.020Z"
+generated_at: "2026-12-13T22:45:53.888Z"
 status: "active"
 ---
 

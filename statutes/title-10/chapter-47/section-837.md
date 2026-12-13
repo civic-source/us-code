@@ -3,9 +3,9 @@ title: "Section 837 - Art. 37. Command influence"
 usc_title: 10
 usc_section: "837"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 837"
-generated_at: "2026-12-13T22:44:16.223Z"
+generated_at: "2026-12-13T22:45:38.600Z"
 status: "active"
 ---
 

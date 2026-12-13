@@ -3,9 +3,9 @@ title: "Section 838m - Power marketing administration transmission borrowing aut
 usc_title: 16
 usc_section: "838m"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838m"
-generated_at: "2026-12-13T22:44:29.100Z"
+generated_at: "2026-12-13T22:45:50.897Z"
 status: "active"
 ---
 

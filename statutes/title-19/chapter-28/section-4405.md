@@ -3,9 +3,9 @@ title: "Section 4405 - Trade Enforcement Trust Fund"
 usc_title: 19
 usc_section: "4405"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 4405"
-generated_at: "2026-12-13T22:44:26.030Z"
+generated_at: "2026-12-13T22:45:47.445Z"
 status: "active"
 ---
 

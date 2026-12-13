@@ -3,9 +3,9 @@ title: "Section 3165 - District plans—generally"
 usc_title: 18
 usc_section: "3165"
 chapter: 208
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3165"
-generated_at: "2026-12-13T22:44:25.106Z"
+generated_at: "2026-12-13T22:45:52.038Z"
 status: "active"
 ---
 

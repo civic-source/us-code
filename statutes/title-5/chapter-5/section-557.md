@@ -3,9 +3,9 @@ title: "Section 557 - Initial decisions; conclusiveness; review by agency; submi
 usc_title: 5
 usc_section: "557"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 557"
-generated_at: "2026-12-13T22:44:08.818Z"
+generated_at: "2026-12-13T22:45:31.247Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1068d - Assistance to institutions under other programs"
 usc_title: 20
 usc_section: "1068d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1068d"
-generated_at: "2026-12-13T22:44:27.062Z"
+generated_at: "2026-12-13T22:45:48.737Z"
 status: "active"
 ---
 

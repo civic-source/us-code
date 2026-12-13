@@ -3,9 +3,9 @@ title: "Section 4985 - Stock compensation of insiders in expatriated corporation
 usc_title: 26
 usc_section: "4985"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4985"
-generated_at: "2026-12-13T22:44:41.273Z"
+generated_at: "2026-12-13T22:46:03.656Z"
 status: "active"
 ---
 

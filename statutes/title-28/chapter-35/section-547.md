@@ -3,9 +3,9 @@ title: "Section 547 - Duties"
 usc_title: 28
 usc_section: "547"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 547"
-generated_at: "2026-12-13T22:44:36.710Z"
+generated_at: "2026-12-13T22:46:00.155Z"
 status: "active"
 ---
 

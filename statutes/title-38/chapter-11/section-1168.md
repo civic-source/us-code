@@ -3,9 +3,9 @@ title: "Section 1168 - Medical nexus examinations for toxic exposure risk activi
 usc_title: 38
 usc_section: "1168"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1168"
-generated_at: "2026-12-13T22:44:48.192Z"
+generated_at: "2026-12-13T22:46:10.202Z"
 status: "active"
 ---
 

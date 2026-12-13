@@ -3,9 +3,9 @@ title: "Section 284j - Expropriation of United States property; loan restriction
 usc_title: 22
 usc_section: "284j"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 284j"
-generated_at: "2026-12-13T22:44:34.164Z"
+generated_at: "2026-12-13T22:45:56.729Z"
 status: "active"
 ---
 

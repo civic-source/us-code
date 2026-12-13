@@ -3,9 +3,9 @@ title: "Section 782 - Compensation of National Council members"
 usc_title: 29
 usc_section: "782"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 782"
-generated_at: "2026-12-13T22:44:37.787Z"
+generated_at: "2026-12-13T22:45:59.562Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8705 - Assessments"
 usc_title: 15
 usc_section: "8705"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8705"
-generated_at: "2026-12-13T22:44:22.529Z"
+generated_at: "2026-12-13T22:45:45.019Z"
 status: "active"
 ---
 

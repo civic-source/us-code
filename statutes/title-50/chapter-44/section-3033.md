@@ -3,9 +3,9 @@ title: "Section 3033 - Inspector General of the Intelligence Community"
 usc_title: 50
 usc_section: "3033"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3033"
-generated_at: "2026-12-13T22:45:03.788Z"
+generated_at: "2026-12-13T22:46:26.504Z"
 status: "active"
 ---
 

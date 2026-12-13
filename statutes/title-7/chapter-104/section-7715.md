@@ -3,9 +3,9 @@ title: "Section 7715 - Declaration of extraordinary emergency and resulting auth
 usc_title: 7
 usc_section: "7715"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7715"
-generated_at: "2026-12-13T22:44:13.159Z"
+generated_at: "2026-12-13T22:45:35.934Z"
 status: "active"
 ---
 

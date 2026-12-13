@@ -3,9 +3,9 @@ title: "Section 2026 - Research, demonstration, and evaluations"
 usc_title: 7
 usc_section: "2026"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2026"
-generated_at: "2026-12-13T22:44:12.972Z"
+generated_at: "2026-12-13T22:45:35.747Z"
 status: "active"
 ---
 

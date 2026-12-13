@@ -3,9 +3,9 @@ title: "Section 60911 - Definitions"
 usc_title: 34
 usc_section: "60911"
 chapter: 609
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60911"
-generated_at: "2026-12-13T22:44:44.159Z"
+generated_at: "2026-12-13T22:46:06.162Z"
 status: "active"
 ---
 

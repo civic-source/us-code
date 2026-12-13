@@ -3,9 +3,9 @@ title: "Section 1204 - Congressional veto of flammability regulations"
 usc_title: 15
 usc_section: "1204"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1204"
-generated_at: "2026-12-13T22:44:22.269Z"
+generated_at: "2026-12-13T22:45:44.769Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 838 - Congressional findings; authority and duties of Secretary 
 usc_title: 16
 usc_section: "838"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838"
-generated_at: "2026-12-13T22:44:29.098Z"
+generated_at: "2026-12-13T22:45:50.895Z"
 status: "active"
 ---
 

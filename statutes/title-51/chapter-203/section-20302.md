@@ -3,9 +3,9 @@ title: "Section 20302 - Vision for space exploration"
 usc_title: 51
 usc_section: "20302"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20302"
-generated_at: "2026-12-13T22:45:08.074Z"
+generated_at: "2026-12-13T22:46:28.411Z"
 status: "active"
 ---
 

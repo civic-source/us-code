@@ -3,9 +3,9 @@ title: "Section 6136 - Earned value management and technology readiness levels f
 usc_title: 10
 usc_section: "6136"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6136"
-generated_at: "2026-12-13T22:44:16.902Z"
+generated_at: "2026-12-13T22:45:39.273Z"
 status: "active"
 ---
 

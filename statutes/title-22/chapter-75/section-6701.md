@@ -3,9 +3,9 @@ title: "Section 6701 - Definitions"
 usc_title: 22
 usc_section: "6701"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6701"
-generated_at: "2026-12-13T22:44:34.657Z"
+generated_at: "2026-12-13T22:45:57.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 552 - Pay and allowances; continuance while in a missing status;
 usc_title: 37
 usc_section: "552"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 552"
-generated_at: "2026-12-13T22:44:48.831Z"
+generated_at: "2026-12-13T22:46:11.212Z"
 status: "active"
 ---
 

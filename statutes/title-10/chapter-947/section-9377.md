@@ -3,9 +3,9 @@ title: "Section 9377 - Civilian special agents of the Office of Special Investig
 usc_title: 10
 usc_section: "9377"
 chapter: 947
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9377"
-generated_at: "2026-12-13T22:44:17.116Z"
+generated_at: "2026-12-13T22:45:39.482Z"
 status: "active"
 ---
 

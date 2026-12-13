@@ -3,9 +3,9 @@ title: "Section 6001 - Establishment of program"
 usc_title: 15
 usc_section: "6001"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6001"
-generated_at: "2026-12-13T22:44:22.477Z"
+generated_at: "2026-12-13T22:45:44.967Z"
 status: "active"
 ---
 

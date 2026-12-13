@@ -3,9 +3,9 @@ title: "Section 3072 - Eligibility for veterans benefits and other rights, privi
 usc_title: 33
 usc_section: "3072"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3072"
-generated_at: "2026-12-13T22:44:45.025Z"
+generated_at: "2026-12-13T22:46:07.481Z"
 status: "active"
 ---
 

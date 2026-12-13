@@ -3,9 +3,9 @@ title: "Section 4626 - Repealed. Pub. L. 100–297, title I, § 1003(e), Apr. 28
 usc_title: 20
 usc_section: "4626"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4626"
-generated_at: "2026-12-13T22:44:27.319Z"
+generated_at: "2026-12-13T22:45:48.986Z"
 status: "repealed"
 ---
 

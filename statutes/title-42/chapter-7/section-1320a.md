@@ -3,9 +3,9 @@ title: "Section 1320a - Uniform reporting systems for health services facilities
 usc_title: 42
 usc_section: "1320a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1320a"
-generated_at: "2026-12-13T22:44:58.422Z"
+generated_at: "2026-12-13T22:46:19.117Z"
 status: "active"
 ---
 

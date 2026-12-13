@@ -3,9 +3,9 @@ title: "Section 869 - Art. 69. Review by Judge Advocate General"
 usc_title: 10
 usc_section: "869"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 869"
-generated_at: "2026-12-13T22:44:16.236Z"
+generated_at: "2026-12-13T22:45:38.613Z"
 status: "active"
 ---
 

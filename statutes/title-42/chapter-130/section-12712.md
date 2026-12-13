@@ -3,9 +3,9 @@ title: "Section 12712 - 5-year energy efficiency plan"
 usc_title: 42
 usc_section: "12712"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12712"
-generated_at: "2026-12-13T22:44:59.954Z"
+generated_at: "2026-12-13T22:46:20.676Z"
 status: "active"
 ---
 

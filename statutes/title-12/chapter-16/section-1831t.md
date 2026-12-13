@@ -3,9 +3,9 @@ title: "Section 1831t - Depository institutions lacking Federal deposit insuranc
 usc_title: 12
 usc_section: "1831t"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1831t"
-generated_at: "2026-12-13T22:44:20.508Z"
+generated_at: "2026-12-13T22:45:43.052Z"
 status: "active"
 ---
 

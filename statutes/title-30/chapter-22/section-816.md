@@ -3,9 +3,9 @@ title: "Section 816 - Judicial review of Commission orders"
 usc_title: 30
 usc_section: "816"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 816"
-generated_at: "2026-12-13T22:44:37.110Z"
+generated_at: "2026-12-13T22:45:58.978Z"
 status: "active"
 ---
 

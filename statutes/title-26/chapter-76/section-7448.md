@@ -3,9 +3,9 @@ title: "Section 7448 - Annuities to surviving spouses and dependent children of 
 usc_title: 26
 usc_section: "7448"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7448"
-generated_at: "2026-12-13T22:44:41.497Z"
+generated_at: "2026-12-13T22:46:03.915Z"
 status: "active"
 ---
 

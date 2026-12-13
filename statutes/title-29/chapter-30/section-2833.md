@@ -3,9 +3,9 @@ title: "Section 2833 - Repealed. Pub. L. 113–128, title V, § 511(a), July 22,
 usc_title: 29
 usc_section: "2833"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2833"
-generated_at: "2026-12-13T22:44:37.921Z"
+generated_at: "2026-12-13T22:45:59.687Z"
 status: "repealed"
 ---
 

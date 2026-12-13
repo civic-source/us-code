@@ -3,9 +3,9 @@ title: "Section 57 - Additional funds to conduct community service work-study pr
 usc_title: 20
 usc_section: "57"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 57"
-generated_at: "2026-12-13T22:44:27.117Z"
+generated_at: "2026-12-13T22:45:48.797Z"
 status: "active"
 ---
 

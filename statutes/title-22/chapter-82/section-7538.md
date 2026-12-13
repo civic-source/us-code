@@ -3,9 +3,9 @@ title: "Section 7538 - Omitted"
 usc_title: 22
 usc_section: "7538"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7538"
-generated_at: "2026-12-13T22:44:34.688Z"
+generated_at: "2026-12-13T22:45:57.270Z"
 status: "omitted"
 ---
 

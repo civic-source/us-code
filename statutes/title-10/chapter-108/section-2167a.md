@@ -3,9 +3,9 @@ title: "Section 2167a - Defense Cyber Investigations Training Academy: admission
 usc_title: 10
 usc_section: "2167a"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2167a"
-generated_at: "2026-12-13T22:44:16.524Z"
+generated_at: "2026-12-13T22:45:38.899Z"
 status: "active"
 ---
 

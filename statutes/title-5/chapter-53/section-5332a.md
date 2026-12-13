@@ -3,9 +3,9 @@ title: "Section 5332a - Special base rates of pay for wildland firefighters"
 usc_title: 5
 usc_section: "5332a"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5332a"
-generated_at: "2026-12-13T22:44:08.980Z"
+generated_at: "2026-12-13T22:45:31.410Z"
 status: "active"
 ---
 

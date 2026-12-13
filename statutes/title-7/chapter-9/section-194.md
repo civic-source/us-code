@@ -3,9 +3,9 @@ title: "Section 194 - Conclusiveness of order; appeal and review"
 usc_title: 7
 usc_section: "194"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 194"
-generated_at: "2026-12-13T22:44:12.694Z"
+generated_at: "2026-12-13T22:45:35.462Z"
 status: "active"
 ---
 

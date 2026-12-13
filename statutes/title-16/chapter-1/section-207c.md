@@ -3,9 +3,9 @@ title: "Section 207c - Additional lands from Lassen National Forest; authorizati
 usc_title: 16
 usc_section: "207c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 207c"
-generated_at: "2026-12-13T22:44:28.737Z"
+generated_at: "2026-12-13T22:45:50.520Z"
 status: "active"
 ---
 

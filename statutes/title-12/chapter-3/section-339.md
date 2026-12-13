@@ -3,9 +3,9 @@ title: "Section 339 - Participation by State member banks in lotteries and relat
 usc_title: 12
 usc_section: "339"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 339"
-generated_at: "2026-12-13T22:44:20.233Z"
+generated_at: "2026-12-13T22:45:42.786Z"
 status: "active"
 ---
 

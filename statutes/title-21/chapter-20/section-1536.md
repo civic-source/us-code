@@ -3,9 +3,9 @@ title: "Section 1536 - Community-based coalition enhancement grants to address l
 usc_title: 21
 usc_section: "1536"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1536"
-generated_at: "2026-12-13T22:44:32.861Z"
+generated_at: "2026-12-13T22:45:55.305Z"
 status: "active"
 ---
 

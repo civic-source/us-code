@@ -3,9 +3,9 @@ title: "Section 1 - Rights of way in Alaska; railroad rights of way; reservation
 usc_title: 43
 usc_section: "1"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:50.993Z"
+generated_at: "2026-12-13T22:46:13.955Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2854a - Conveyance of damaged or deteriorated military family ho
 usc_title: 10
 usc_section: "2854a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2854a"
-generated_at: "2026-12-13T22:44:16.709Z"
+generated_at: "2026-12-13T22:45:39.080Z"
 status: "active"
 ---
 

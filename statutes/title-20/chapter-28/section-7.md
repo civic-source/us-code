@@ -3,9 +3,9 @@ title: "Section 7 - Authorization of appropriations"
 usc_title: 20
 usc_section: "7"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7"
-generated_at: "2026-12-13T22:44:27.196Z"
+generated_at: "2026-12-13T22:45:48.877Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2353 - Comprehensive preparedness program"
 usc_title: 50
 usc_section: "2353"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2353"
-generated_at: "2026-12-13T22:45:03.743Z"
+generated_at: "2026-12-13T22:46:26.456Z"
 status: "active"
 ---
 

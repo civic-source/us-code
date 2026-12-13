@@ -3,9 +3,9 @@ title: "Section 907 - Repealed. Pub. L. 103–296, title I, § 108(a)(2), Aug. 1
 usc_title: 42
 usc_section: "907"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 907"
-generated_at: "2026-12-13T22:44:58.392Z"
+generated_at: "2026-12-13T22:46:19.086Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 690 - Retired members ordered to active duty: limitation on numb
 usc_title: 10
 usc_section: "690"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 690"
-generated_at: "2026-12-13T22:44:16.192Z"
+generated_at: "2026-12-13T22:45:38.568Z"
 status: "active"
 ---
 

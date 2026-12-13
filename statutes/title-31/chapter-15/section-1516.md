@@ -3,9 +3,9 @@ title: "Section 1516 - Exemptions"
 usc_title: 31
 usc_section: "1516"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1516"
-generated_at: "2026-12-13T22:44:43.500Z"
+generated_at: "2026-12-13T22:46:06.594Z"
 status: "active"
 ---
 

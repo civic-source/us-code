@@ -3,9 +3,9 @@ title: "Section 1111 - Repealed. Pub. L. 105–134, title IV, § 408, Dec. 2, 19
 usc_title: 45
 usc_section: "1111"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1111"
-generated_at: "2026-12-13T22:44:51.458Z"
+generated_at: "2026-12-13T22:46:21.255Z"
 status: "repealed"
 ---
 

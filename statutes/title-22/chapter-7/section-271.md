@@ -3,9 +3,9 @@ title: "Section 271 - International Labor Organization; membership"
 usc_title: 22
 usc_section: "271"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 271"
-generated_at: "2026-12-13T22:44:34.148Z"
+generated_at: "2026-12-13T22:45:56.711Z"
 status: "active"
 ---
 

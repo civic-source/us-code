@@ -3,9 +3,9 @@ title: "Section 1667c - Consumer lease advertising; liability of advertising med
 usc_title: 15
 usc_section: "1667c"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1667c"
-generated_at: "2026-12-13T22:44:22.317Z"
+generated_at: "2026-12-13T22:45:44.816Z"
 status: "active"
 ---
 

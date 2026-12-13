@@ -3,9 +3,9 @@ title: "Section 21711 - Supporting Federal cases involving elder justice"
 usc_title: 34
 usc_section: "21711"
 chapter: 217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21711"
-generated_at: "2026-12-13T22:44:44.126Z"
+generated_at: "2026-12-13T22:46:06.129Z"
 status: "active"
 ---
 

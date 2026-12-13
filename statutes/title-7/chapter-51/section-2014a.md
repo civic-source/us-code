@@ -3,9 +3,9 @@ title: "Section 2014a - Notice of change in State of residence of certified hous
 usc_title: 7
 usc_section: "2014a"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2014a"
-generated_at: "2026-12-13T22:44:12.948Z"
+generated_at: "2026-12-13T22:45:35.722Z"
 status: "active"
 ---
 

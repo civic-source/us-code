@@ -3,9 +3,9 @@ title: "Section 5631 - Transferred"
 usc_title: 42
 usc_section: "5631"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5631"
-generated_at: "2026-12-13T22:44:59.501Z"
+generated_at: "2026-12-13T22:46:20.212Z"
 status: "transferred"
 ---
 

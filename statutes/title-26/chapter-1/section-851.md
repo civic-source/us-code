@@ -3,9 +3,9 @@ title: "Section 851 - Definition of regulated investment company"
 usc_title: 26
 usc_section: "851"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 851"
-generated_at: "2026-12-13T22:44:40.941Z"
+generated_at: "2026-12-13T22:46:03.317Z"
 status: "active"
 ---
 

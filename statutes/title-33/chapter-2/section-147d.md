@@ -3,9 +3,9 @@ title: "Section 147d - Repealed. Pub. L. 88–131, § 3, Sept. 24, 1963, 77 Stat
 usc_title: 33
 usc_section: "147d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 147d"
-generated_at: "2026-12-13T22:44:44.788Z"
+generated_at: "2026-12-13T22:46:07.238Z"
 status: "repealed"
 ---
 

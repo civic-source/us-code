@@ -3,9 +3,9 @@ title: "Section 2003 - Congressional policy and declaration of purpose"
 usc_title: 16
 usc_section: "2003"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2003"
-generated_at: "2026-12-13T22:44:29.266Z"
+generated_at: "2026-12-13T22:45:51.068Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2265 - Columbia River/Arkansas River Basin transfers"
 usc_title: 33
 usc_section: "2265"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2265"
-generated_at: "2026-12-13T22:44:44.978Z"
+generated_at: "2026-12-13T22:46:07.434Z"
 status: "active"
 ---
 

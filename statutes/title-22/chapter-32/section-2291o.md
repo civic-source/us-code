@@ -3,9 +3,9 @@ title: "Section 2291o - Fentanyl reporting and authorities"
 usc_title: 22
 usc_section: "2291o"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2291o"
-generated_at: "2026-12-13T22:44:34.339Z"
+generated_at: "2026-12-13T22:45:56.896Z"
 status: "active"
 ---
 

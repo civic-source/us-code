@@ -3,9 +3,9 @@ title: "Section 1044e - Special Victims’ Counsel for victims of sex-related of
 usc_title: 10
 usc_section: "1044e"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1044e"
-generated_at: "2026-12-13T22:44:16.284Z"
+generated_at: "2026-12-13T22:45:38.656Z"
 status: "active"
 ---
 

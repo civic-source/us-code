@@ -3,9 +3,9 @@ title: "Section 10203 - Technical assistance to non-nuclear weapon states in fie
 usc_title: 42
 usc_section: "10203"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10203"
-generated_at: "2026-12-13T22:44:59.844Z"
+generated_at: "2026-12-13T22:46:20.567Z"
 status: "active"
 ---
 

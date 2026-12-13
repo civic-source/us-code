@@ -3,9 +3,9 @@ title: "Section 3318 - Availability of Federal building project information"
 usc_title: 40
 usc_section: "3318"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3318"
-generated_at: "2026-12-13T22:44:46.836Z"
+generated_at: "2026-12-13T22:46:10.881Z"
 status: "active"
 ---
 

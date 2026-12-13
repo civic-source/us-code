@@ -3,9 +3,9 @@ title: "Section 2709 - Contribution"
 usc_title: 33
 usc_section: "2709"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2709"
-generated_at: "2026-12-13T22:44:45.012Z"
+generated_at: "2026-12-13T22:46:07.469Z"
 status: "active"
 ---
 

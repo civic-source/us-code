@@ -3,9 +3,9 @@ title: "Section 8627 - Foreign naval vessels and aircraft: supplies and services
 usc_title: 10
 usc_section: "8627"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8627"
-generated_at: "2026-12-13T22:44:17.044Z"
+generated_at: "2026-12-13T22:45:39.415Z"
 status: "active"
 ---
 

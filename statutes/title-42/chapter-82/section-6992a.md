@@ -3,9 +3,9 @@ title: "Section 6992a - Listing of medical wastes"
 usc_title: 42
 usc_section: "6992a"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6992a"
-generated_at: "2026-12-13T22:44:59.615Z"
+generated_at: "2026-12-13T22:46:20.343Z"
 status: "active"
 ---
 

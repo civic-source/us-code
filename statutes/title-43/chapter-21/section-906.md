@@ -3,9 +3,9 @@ title: "Section 906 - Purchase by bona fide purchasers from grantees; removal of
 usc_title: 43
 usc_section: "906"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 906"
-generated_at: "2026-12-13T22:44:50.991Z"
+generated_at: "2026-12-13T22:46:13.953Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1658 - Limitation on contract authority"
 usc_title: 25
 usc_section: "1658"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1658"
-generated_at: "2026-12-13T22:44:31.613Z"
+generated_at: "2026-12-13T22:45:54.491Z"
 status: "active"
 ---
 

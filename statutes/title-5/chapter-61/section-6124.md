@@ -3,9 +3,9 @@ title: "Section 6124 - Flexible schedules; holidays"
 usc_title: 5
 usc_section: "6124"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6124"
-generated_at: "2026-12-13T22:44:09.051Z"
+generated_at: "2026-12-13T22:45:31.484Z"
 status: "active"
 ---
 

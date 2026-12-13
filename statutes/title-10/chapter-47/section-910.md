@@ -3,9 +3,9 @@ title: "Section 910 - Art. 110. Improper hazarding of vessel or aircraft"
 usc_title: 10
 usc_section: "910"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 910"
-generated_at: "2026-12-13T22:44:16.246Z"
+generated_at: "2026-12-13T22:45:38.621Z"
 status: "active"
 ---
 

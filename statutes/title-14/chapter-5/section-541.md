@@ -3,9 +3,9 @@ title: "Section 541 - Aids to navigation authorized"
 usc_title: 14
 usc_section: "541"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 541"
-generated_at: "2026-12-13T22:44:18.964Z"
+generated_at: "2026-12-13T22:45:41.769Z"
 status: "active"
 ---
 

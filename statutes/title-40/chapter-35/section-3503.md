@@ -3,9 +3,9 @@ title: "Section 3503 - Revolving fund"
 usc_title: 40
 usc_section: "3503"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3503"
-generated_at: "2026-12-13T22:44:46.836Z"
+generated_at: "2026-12-13T22:46:10.882Z"
 status: "active"
 ---
 

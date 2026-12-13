@@ -3,9 +3,9 @@ title: "Section 12573 - Types of national service positions eligible for approva
 usc_title: 42
 usc_section: "12573"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12573"
-generated_at: "2026-12-13T22:44:59.921Z"
+generated_at: "2026-12-13T22:46:20.645Z"
 status: "active"
 ---
 

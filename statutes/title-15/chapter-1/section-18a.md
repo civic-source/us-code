@@ -3,9 +3,9 @@ title: "Section 18a - Premerger notification and waiting period"
 usc_title: 15
 usc_section: "18a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 18a"
-generated_at: "2026-12-13T22:44:21.918Z"
+generated_at: "2026-12-13T22:45:44.450Z"
 status: "active"
 ---
 

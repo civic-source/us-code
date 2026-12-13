@@ -3,9 +3,9 @@ title: "Section 2262 - Survey of potential for use of certain facilities as hydr
 usc_title: 33
 usc_section: "2262"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2262"
-generated_at: "2026-12-13T22:44:44.977Z"
+generated_at: "2026-12-13T22:46:07.433Z"
 status: "active"
 ---
 

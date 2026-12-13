@@ -3,9 +3,9 @@ title: "Section 1673 - Antidumping duties imposed"
 usc_title: 19
 usc_section: "1673"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1673"
-generated_at: "2026-12-13T22:44:25.818Z"
+generated_at: "2026-12-13T22:45:47.225Z"
 status: "active"
 ---
 

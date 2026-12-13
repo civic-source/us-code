@@ -3,9 +3,9 @@ title: "Section 2271 - Management of space programs: joint program offices and o
 usc_title: 10
 usc_section: "2271"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2271"
-generated_at: "2026-12-13T22:44:16.563Z"
+generated_at: "2026-12-13T22:45:38.941Z"
 status: "active"
 ---
 

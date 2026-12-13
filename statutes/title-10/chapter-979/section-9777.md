@@ -3,9 +3,9 @@ title: "Section 9777 - Permits: military reservations; landing ferries, erecting
 usc_title: 10
 usc_section: "9777"
 chapter: 979
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9777"
-generated_at: "2026-12-13T22:44:17.142Z"
+generated_at: "2026-12-13T22:45:39.504Z"
 status: "active"
 ---
 

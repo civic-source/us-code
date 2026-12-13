@@ -3,9 +3,9 @@ title: "Section 704b - Nonavailability of allotments after close of fiscal year"
 usc_title: 42
 usc_section: "704b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 704b"
-generated_at: "2026-12-13T22:44:58.375Z"
+generated_at: "2026-12-13T22:46:19.070Z"
 status: "active"
 ---
 

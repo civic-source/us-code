@@ -3,9 +3,9 @@ title: "Section 26 - Transportation by contract"
 usc_title: 13
 usc_section: "26"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 26"
-generated_at: "2026-12-13T22:44:18.650Z"
+generated_at: "2026-12-13T22:45:41.484Z"
 status: "active"
 ---
 

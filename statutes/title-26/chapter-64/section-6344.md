@@ -3,9 +3,9 @@ title: "Section 6344 - Cross references"
 usc_title: 26
 usc_section: "6344"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6344"
-generated_at: "2026-12-13T22:44:41.405Z"
+generated_at: "2026-12-13T22:46:03.795Z"
 status: "active"
 ---
 

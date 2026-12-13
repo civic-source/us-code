@@ -3,9 +3,9 @@ title: "Section 7810 - Revolving fund for redemption of real property"
 usc_title: 26
 usc_section: "7810"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7810"
-generated_at: "2026-12-13T22:44:41.540Z"
+generated_at: "2026-12-13T22:46:03.960Z"
 status: "active"
 ---
 

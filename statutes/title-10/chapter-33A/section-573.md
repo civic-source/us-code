@@ -3,9 +3,9 @@ title: "Section 573 - Convening of selection boards"
 usc_title: 10
 usc_section: "573"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 573"
-generated_at: "2026-12-13T22:44:16.164Z"
+generated_at: "2026-12-13T22:45:38.539Z"
 status: "active"
 ---
 

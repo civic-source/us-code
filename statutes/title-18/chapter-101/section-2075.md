@@ -3,9 +3,9 @@ title: "Section 2075 - Officer failing to make returns or reports"
 usc_title: 18
 usc_section: "2075"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2075"
-generated_at: "2026-12-13T22:44:25.042Z"
+generated_at: "2026-12-13T22:45:51.975Z"
 status: "active"
 ---
 

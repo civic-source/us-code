@@ -3,9 +3,9 @@ title: "Section 5101 - Qualifying States"
 usc_title: 7
 usc_section: "5101"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5101"
-generated_at: "2026-12-13T22:44:13.076Z"
+generated_at: "2026-12-13T22:45:35.850Z"
 status: "active"
 ---
 

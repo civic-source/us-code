@@ -3,9 +3,9 @@ title: "Section 1060a - Special supplemental food program"
 usc_title: 10
 usc_section: "1060a"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1060a"
-generated_at: "2026-12-13T22:44:16.290Z"
+generated_at: "2026-12-13T22:45:38.664Z"
 status: "active"
 ---
 

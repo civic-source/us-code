@@ -3,9 +3,9 @@ title: "Section 8302 - American materials required for public use"
 usc_title: 41
 usc_section: "8302"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8302"
-generated_at: "2026-12-13T22:44:50.368Z"
+generated_at: "2026-12-13T22:46:12.681Z"
 status: "active"
 ---
 

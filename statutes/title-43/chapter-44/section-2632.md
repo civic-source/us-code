@@ -3,9 +3,9 @@ title: "Section 2632 - Exchange of jurisdiction between Secretaries; conditions;
 usc_title: 43
 usc_section: "2632"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2632"
-generated_at: "2026-12-13T22:44:51.087Z"
+generated_at: "2026-12-13T22:46:14.050Z"
 status: "active"
 ---
 

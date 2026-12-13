@@ -3,9 +3,9 @@ title: "Section 1605 - General exceptions to the jurisdictional immunity of a fo
 usc_title: 28
 usc_section: "1605"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1605"
-generated_at: "2026-12-13T22:44:36.769Z"
+generated_at: "2026-12-13T22:46:00.211Z"
 status: "active"
 ---
 

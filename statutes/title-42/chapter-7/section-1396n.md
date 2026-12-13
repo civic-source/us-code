@@ -3,9 +3,9 @@ title: "Section 1396n - Compliance with State plan and payment provisions"
 usc_title: 42
 usc_section: "1396n"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396n"
-generated_at: "2026-12-13T22:44:58.856Z"
+generated_at: "2026-12-13T22:46:19.576Z"
 status: "active"
 ---
 

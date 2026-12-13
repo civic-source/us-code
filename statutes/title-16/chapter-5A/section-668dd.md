@@ -3,9 +3,9 @@ title: "Section 668dd - National Wildlife Refuge System"
 usc_title: 16
 usc_section: "668dd"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 668dd"
-generated_at: "2026-12-13T22:44:29.009Z"
+generated_at: "2026-12-13T22:45:50.804Z"
 status: "active"
 ---
 

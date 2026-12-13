@@ -3,9 +3,9 @@ title: "Section 6182 - Public statement of environmental liabilities"
 usc_title: 10
 usc_section: "6182"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6182"
-generated_at: "2026-12-13T22:44:16.906Z"
+generated_at: "2026-12-13T22:45:39.277Z"
 status: "active"
 ---
 

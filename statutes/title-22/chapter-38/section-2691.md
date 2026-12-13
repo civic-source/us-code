@@ -3,9 +3,9 @@ title: "Section 2691 - Repealed. Pub. L. 101–649, title VI, § 603(a)(18), Nov
 usc_title: 22
 usc_section: "2691"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2691"
-generated_at: "2026-12-13T22:44:34.459Z"
+generated_at: "2026-12-13T22:45:57.020Z"
 status: "repealed"
 ---
 

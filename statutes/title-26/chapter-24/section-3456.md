@@ -3,9 +3,9 @@ title: "Section 3456 - Repealed. Pub. L. 98–67, title I, § 102(a), Aug. 5, 19
 usc_title: 26
 usc_section: "3456"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3456"
-generated_at: "2026-12-13T22:44:41.199Z"
+generated_at: "2026-12-13T22:46:03.579Z"
 status: "repealed"
 ---
 

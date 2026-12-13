@@ -3,9 +3,9 @@ title: "Section 53106 - Payments"
 usc_title: 46
 usc_section: "53106"
 chapter: 531
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53106"
-generated_at: "2026-12-13T22:45:02.953Z"
+generated_at: "2026-12-13T22:46:23.816Z"
 status: "active"
 ---
 

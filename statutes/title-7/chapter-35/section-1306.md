@@ -3,9 +3,9 @@ title: "Section 1306 - Projected yields; determination; base period"
 usc_title: 7
 usc_section: "1306"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1306"
-generated_at: "2026-12-13T22:44:12.766Z"
+generated_at: "2026-12-13T22:45:35.537Z"
 status: "active"
 ---
 

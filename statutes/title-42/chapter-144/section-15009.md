@@ -3,9 +3,9 @@ title: "Section 15009 - Rights of individuals with developmental disabilities"
 usc_title: 42
 usc_section: "15009"
 chapter: 144
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15009"
-generated_at: "2026-12-13T22:45:00.012Z"
+generated_at: "2026-12-13T22:46:20.730Z"
 status: "active"
 ---
 

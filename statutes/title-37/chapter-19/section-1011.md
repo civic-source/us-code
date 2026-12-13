@@ -3,9 +3,9 @@ title: "Section 1011 - Mess operation: reimbursement of expenses"
 usc_title: 37
 usc_section: "1011"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 1011"
-generated_at: "2026-12-13T22:44:48.845Z"
+generated_at: "2026-12-13T22:46:11.223Z"
 status: "active"
 ---
 

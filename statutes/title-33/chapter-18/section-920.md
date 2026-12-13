@@ -3,9 +3,9 @@ title: "Section 920 - Presumptions"
 usc_title: 33
 usc_section: "920"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 920"
-generated_at: "2026-12-13T22:44:44.864Z"
+generated_at: "2026-12-13T22:46:07.318Z"
 status: "active"
 ---
 

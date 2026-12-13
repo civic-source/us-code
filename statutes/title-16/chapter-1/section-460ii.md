@@ -3,9 +3,9 @@ title: "Section 460ii - Establishment; boundaries; publication in Federal Regist
 usc_title: 16
 usc_section: "460ii"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460ii"
-generated_at: "2026-12-13T22:44:28.898Z"
+generated_at: "2026-12-13T22:45:50.689Z"
 status: "active"
 ---
 

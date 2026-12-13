@@ -3,9 +3,9 @@ title: "Section 6050AA - Returns relating to applicable passenger vehicle loan i
 usc_title: 26
 usc_section: "6050AA"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6050AA"
-generated_at: "2026-12-13T22:44:41.351Z"
+generated_at: "2026-12-13T22:46:03.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8911 - Comprehensive study of projected impact on atmospheric le
 usc_title: 42
 usc_section: "8911"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8911"
-generated_at: "2026-12-13T22:44:59.767Z"
+generated_at: "2026-12-13T22:46:20.491Z"
 status: "active"
 ---
 

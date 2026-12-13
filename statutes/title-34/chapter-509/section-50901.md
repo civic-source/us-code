@@ -3,9 +3,9 @@ title: "Section 50901 - Confidentiality of peer support communications"
 usc_title: 34
 usc_section: "50901"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 50901"
-generated_at: "2026-12-13T22:44:44.153Z"
+generated_at: "2026-12-13T22:46:06.157Z"
 status: "active"
 ---
 

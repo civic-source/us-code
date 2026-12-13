@@ -3,9 +3,9 @@ title: "Section 3217 - Correspondence of members of diplomatic corps and consuls
 usc_title: 39
 usc_section: "3217"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3217"
-generated_at: "2026-12-13T22:44:46.489Z"
+generated_at: "2026-12-13T22:46:08.873Z"
 status: "active"
 ---
 

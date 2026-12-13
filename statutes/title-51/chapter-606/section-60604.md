@@ -3,9 +3,9 @@ title: "Section 60604 - Research activities"
 usc_title: 51
 usc_section: "60604"
 chapter: 606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60604"
-generated_at: "2026-12-13T22:45:08.114Z"
+generated_at: "2026-12-13T22:46:28.453Z"
 status: "active"
 ---
 

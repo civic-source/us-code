@@ -3,9 +3,9 @@ title: "Section 1165 - Choice of sex of medical examiner for certain disabilitie
 usc_title: 38
 usc_section: "1165"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1165"
-generated_at: "2026-12-13T22:44:48.192Z"
+generated_at: "2026-12-13T22:46:10.202Z"
 status: "active"
 ---
 

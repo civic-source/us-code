@@ -3,9 +3,9 @@ title: "Section 417 - Uniform allowance: officers; general provisions"
 usc_title: 37
 usc_section: "417"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 417"
-generated_at: "2026-12-13T22:44:48.819Z"
+generated_at: "2026-12-13T22:46:11.199Z"
 status: "active"
 ---
 

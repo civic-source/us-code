@@ -3,9 +3,9 @@ title: "Section 205 - Repealed. Pub. L. 91–217, § 1(7), Mar. 19, 1970, 84 Sta
 usc_title: 3
 usc_section: "205"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 205"
-generated_at: "2026-12-13T22:44:07.972Z"
+generated_at: "2026-12-13T22:45:30.398Z"
 status: "repealed"
 ---
 

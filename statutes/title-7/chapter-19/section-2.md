@@ -3,9 +3,9 @@ title: "Section 2 - Penalties for offenses relating to sampling of cotton"
 usc_title: 7
 usc_section: "2"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-12-13T22:44:12.716Z"
+generated_at: "2026-12-13T22:45:35.485Z"
 status: "active"
 ---
 

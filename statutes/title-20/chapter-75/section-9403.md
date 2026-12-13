@@ -3,9 +3,9 @@ title: "Section 9403 - Prohibitions"
 usc_title: 20
 usc_section: "9403"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9403"
-generated_at: "2026-12-13T22:44:27.427Z"
+generated_at: "2026-12-13T22:45:49.099Z"
 status: "active"
 ---
 

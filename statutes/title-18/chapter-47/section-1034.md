@@ -3,9 +3,9 @@ title: "Section 1034 - Civil penalties and injunctions for violations of section
 usc_title: 18
 usc_section: "1034"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1034"
-generated_at: "2026-12-13T22:44:24.994Z"
+generated_at: "2026-12-13T22:45:51.927Z"
 status: "active"
 ---
 

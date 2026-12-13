@@ -3,9 +3,9 @@ title: "Section 9212 - General provisions"
 usc_title: 42
 usc_section: "9212"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9212"
-generated_at: "2026-12-13T22:44:59.773Z"
+generated_at: "2026-12-13T22:46:20.496Z"
 status: "active"
 ---
 

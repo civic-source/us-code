@@ -3,9 +3,9 @@ title: "Section 1790 - Military personnel citizenship processing"
 usc_title: 10
 usc_section: "1790"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1790"
-generated_at: "2026-12-13T22:44:16.494Z"
+generated_at: "2026-12-13T22:45:38.871Z"
 status: "active"
 ---
 

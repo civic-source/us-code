@@ -3,9 +3,9 @@ title: "Section 256 - Acceptance of land ceded by State of Washington; assumptio
 usc_title: 16
 usc_section: "256"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 256"
-generated_at: "2026-12-13T22:44:28.743Z"
+generated_at: "2026-12-13T22:45:50.528Z"
 status: "active"
 ---
 

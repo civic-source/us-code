@@ -3,9 +3,9 @@ title: "Section 2279 - Foreign commercial satellite services and foreign launche
 usc_title: 10
 usc_section: "2279"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2279"
-generated_at: "2026-12-13T22:44:16.569Z"
+generated_at: "2026-12-13T22:45:38.947Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 215 - Labeling requirement"
 usc_title: 27
 usc_section: "215"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 215"
-generated_at: "2026-12-13T22:44:36.182Z"
+generated_at: "2026-12-13T22:45:58.689Z"
 status: "active"
 ---
 

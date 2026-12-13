@@ -3,9 +3,9 @@ title: "Section 9812 - Annual leave enhancements"
 usc_title: 5
 usc_section: "9812"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9812"
-generated_at: "2026-12-13T22:44:09.220Z"
+generated_at: "2026-12-13T22:45:31.651Z"
 status: "active"
 ---
 

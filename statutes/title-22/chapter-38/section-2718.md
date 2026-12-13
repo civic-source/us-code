@@ -3,9 +3,9 @@ title: "Section 2718 - Fees received for use of Blair House"
 usc_title: 22
 usc_section: "2718"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2718"
-generated_at: "2026-12-13T22:44:34.467Z"
+generated_at: "2026-12-13T22:45:57.029Z"
 status: "active"
 ---
 

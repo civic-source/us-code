@@ -3,9 +3,9 @@ title: "Section 6213 - Repealed. Pub. L. 113–291, div. B, title XXX, § 3024(k
 usc_title: 16
 usc_section: "6213"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6213"
-generated_at: "2026-12-13T22:44:29.387Z"
+generated_at: "2026-12-13T22:45:51.177Z"
 status: "repealed"
 ---
 

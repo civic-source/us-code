@@ -3,9 +3,9 @@ title: "Section 9842 - Records and audits"
 usc_title: 42
 usc_section: "9842"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9842"
-generated_at: "2026-12-13T22:44:59.814Z"
+generated_at: "2026-12-13T22:46:20.537Z"
 status: "active"
 ---
 

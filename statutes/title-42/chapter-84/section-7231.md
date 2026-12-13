@@ -3,9 +3,9 @@ title: "Section 7231 - Officers and employees"
 usc_title: 42
 usc_section: "7231"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7231"
-generated_at: "2026-12-13T22:44:59.628Z"
+generated_at: "2026-12-13T22:46:20.352Z"
 status: "active"
 ---
 

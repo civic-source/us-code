@@ -3,9 +3,9 @@ title: "Section 1615 - Withdrawal and selection of public lands; funds in lieu o
 usc_title: 43
 usc_section: "1615"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1615"
-generated_at: "2026-12-13T22:44:51.045Z"
+generated_at: "2026-12-13T22:46:14.007Z"
 status: "active"
 ---
 

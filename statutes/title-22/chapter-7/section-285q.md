@@ -3,9 +3,9 @@ title: "Section 285q - Subscription to additional shares; authorization of appro
 usc_title: 22
 usc_section: "285q"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285q"
-generated_at: "2026-12-13T22:44:34.166Z"
+generated_at: "2026-12-13T22:45:56.731Z"
 status: "active"
 ---
 

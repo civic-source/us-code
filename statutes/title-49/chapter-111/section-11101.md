@@ -3,9 +3,9 @@ title: "Section 11101 - Common carrier transportation, service, and rates"
 usc_title: 49
 usc_section: "11101"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11101"
-generated_at: "2026-12-13T22:45:05.151Z"
+generated_at: "2026-12-13T22:46:25.170Z"
 status: "active"
 ---
 

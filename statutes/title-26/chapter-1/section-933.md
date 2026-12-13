@@ -3,9 +3,9 @@ title: "Section 933 - Income from sources within Puerto Rico"
 usc_title: 26
 usc_section: "933"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 933"
-generated_at: "2026-12-13T22:44:41.000Z"
+generated_at: "2026-12-13T22:46:03.378Z"
 status: "active"
 ---
 

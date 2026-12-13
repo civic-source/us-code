@@ -3,9 +3,9 @@ title: "Section 1605B - Responsibility of foreign states for international terro
 usc_title: 28
 usc_section: "1605B"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1605B"
-generated_at: "2026-12-13T22:44:36.772Z"
+generated_at: "2026-12-13T22:46:00.214Z"
 status: "active"
 ---
 

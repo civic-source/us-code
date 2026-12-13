@@ -3,9 +3,9 @@ title: "Section 333 - Prohibition of misuse of Department of the Treasury names,
 usc_title: 31
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 333"
-generated_at: "2026-12-13T22:44:43.448Z"
+generated_at: "2026-12-13T22:46:06.535Z"
 status: "active"
 ---
 

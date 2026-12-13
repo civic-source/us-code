@@ -3,9 +3,9 @@ title: "Section 2271a - Space Contractor Responsibility Watch List"
 usc_title: 10
 usc_section: "2271a"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2271a"
-generated_at: "2026-12-13T22:44:16.565Z"
+generated_at: "2026-12-13T22:45:38.943Z"
 status: "active"
 ---
 

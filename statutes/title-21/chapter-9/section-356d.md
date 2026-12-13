@@ -3,9 +3,9 @@ title: "Section 356d - Coordination; task force and strategic plan"
 usc_title: 21
 usc_section: "356d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 356d"
-generated_at: "2026-12-13T22:44:32.703Z"
+generated_at: "2026-12-13T22:45:55.151Z"
 status: "active"
 ---
 

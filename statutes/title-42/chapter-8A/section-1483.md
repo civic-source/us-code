@@ -3,9 +3,9 @@ title: "Section 1483 - Program levels and authorizations"
 usc_title: 42
 usc_section: "1483"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1483"
-generated_at: "2026-12-13T22:44:58.992Z"
+generated_at: "2026-12-13T22:46:19.720Z"
 status: "active"
 ---
 

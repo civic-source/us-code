@@ -3,9 +3,9 @@ title: "Section 103 - Department in which the Coast Guard operates"
 usc_title: 14
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:18.934Z"
+generated_at: "2026-12-13T22:45:41.752Z"
 status: "active"
 ---
 

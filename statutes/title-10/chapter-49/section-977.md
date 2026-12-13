@@ -3,9 +3,9 @@ title: "Section 977 - Conversion of military medical and dental positions to civ
 usc_title: 10
 usc_section: "977"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 977"
-generated_at: "2026-12-13T22:44:16.268Z"
+generated_at: "2026-12-13T22:45:38.643Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7 - Implementation and transition provisions for whistleblower p
 usc_title: 15
 usc_section: "7"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7"
-generated_at: "2026-12-13T22:44:22.023Z"
+generated_at: "2026-12-13T22:45:44.543Z"
 status: "active"
 ---
 

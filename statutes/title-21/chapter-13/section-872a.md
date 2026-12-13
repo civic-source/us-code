@@ -3,9 +3,9 @@ title: "Section 872a - Public-private education program"
 usc_title: 21
 usc_section: "872a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 872a"
-generated_at: "2026-12-13T22:44:32.840Z"
+generated_at: "2026-12-13T22:45:55.287Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5774 - Repealed. Pub. L. 100–690, title VII, § 7286, Nov. 18,
 usc_title: 42
 usc_section: "5774"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5774"
-generated_at: "2026-12-13T22:44:59.503Z"
+generated_at: "2026-12-13T22:46:20.215Z"
 status: "repealed"
 ---
 

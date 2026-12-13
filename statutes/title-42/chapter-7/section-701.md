@@ -3,9 +3,9 @@ title: "Section 701 - Authorization of appropriations; purposes; definitions"
 usc_title: 42
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 701"
-generated_at: "2026-12-13T22:44:58.372Z"
+generated_at: "2026-12-13T22:46:19.067Z"
 status: "active"
 ---
 

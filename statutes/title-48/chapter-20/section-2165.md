@@ -3,9 +3,9 @@ title: "Section 2165 - Limitation on jurisdiction and powers of court"
 usc_title: 48
 usc_section: "2165"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2165"
-generated_at: "2026-12-13T22:45:06.089Z"
+generated_at: "2026-12-13T22:46:23.211Z"
 status: "active"
 ---
 

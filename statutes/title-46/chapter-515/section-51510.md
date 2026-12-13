@@ -3,9 +3,9 @@ title: "Section 51510 - Deferment of service obligation under student incentive 
 usc_title: 46
 usc_section: "51510"
 chapter: 515
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51510"
-generated_at: "2026-12-13T22:45:02.943Z"
+generated_at: "2026-12-13T22:46:23.808Z"
 status: "active"
 ---
 

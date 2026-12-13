@@ -3,9 +3,9 @@ title: "Section 8866 - Mode of making sale"
 usc_title: 10
 usc_section: "8866"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8866"
-generated_at: "2026-12-13T22:44:17.076Z"
+generated_at: "2026-12-13T22:45:39.446Z"
 status: "active"
 ---
 

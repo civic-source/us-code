@@ -3,9 +3,9 @@ title: "Section 20239 - Promotions: how made"
 usc_title: 10
 usc_section: "20239"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20239"
-generated_at: "2026-12-13T22:44:17.225Z"
+generated_at: "2026-12-13T22:45:39.581Z"
 status: "active"
 ---
 

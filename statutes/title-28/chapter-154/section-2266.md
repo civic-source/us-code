@@ -3,9 +3,9 @@ title: "Section 2266 - Limitation periods for determining applications and motio
 usc_title: 28
 usc_section: "2266"
 chapter: 154
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2266"
-generated_at: "2026-12-13T22:44:36.808Z"
+generated_at: "2026-12-13T22:46:00.248Z"
 status: "active"
 ---
 

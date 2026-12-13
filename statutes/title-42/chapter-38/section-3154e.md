@@ -3,9 +3,9 @@ title: "Section 3154e - Workforce training grants"
 usc_title: 42
 usc_section: "3154e"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3154e"
-generated_at: "2026-12-13T22:44:59.310Z"
+generated_at: "2026-12-13T22:46:20.024Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 58c - Fees for certain customs services"
 usc_title: 19
 usc_section: "58c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 58c"
-generated_at: "2026-12-13T22:44:25.730Z"
+generated_at: "2026-12-13T22:45:47.137Z"
 status: "active"
 ---
 

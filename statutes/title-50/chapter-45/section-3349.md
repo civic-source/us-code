@@ -3,9 +3,9 @@ title: "Section 3349 - Notification regarding the authorized public disclosure o
 usc_title: 50
 usc_section: "3349"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3349"
-generated_at: "2026-12-13T22:45:03.844Z"
+generated_at: "2026-12-13T22:46:26.563Z"
 status: "active"
 ---
 

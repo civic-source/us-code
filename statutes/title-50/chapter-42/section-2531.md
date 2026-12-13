@@ -3,9 +3,9 @@ title: "Section 2531 - Repealed. Pub. L. 112–239, div. C, title XXXI, § 3131(
 usc_title: 50
 usc_section: "2531"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2531"
-generated_at: "2026-12-13T22:45:03.756Z"
+generated_at: "2026-12-13T22:46:26.469Z"
 status: "repealed"
 ---
 

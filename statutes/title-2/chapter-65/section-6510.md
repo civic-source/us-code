@@ -3,9 +3,9 @@ title: "Section 6510 - Materials, supplies, and fuel payments from Senate contin
 usc_title: 2
 usc_section: "6510"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6510"
-generated_at: "2026-12-13T22:44:07.864Z"
+generated_at: "2026-12-13T22:45:32.354Z"
 status: "active"
 ---
 

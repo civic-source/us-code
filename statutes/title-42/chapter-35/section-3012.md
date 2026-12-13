@@ -3,9 +3,9 @@ title: "Section 3012 - Functions of Assistant Secretary"
 usc_title: 42
 usc_section: "3012"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3012"
-generated_at: "2026-12-13T22:44:59.261Z"
+generated_at: "2026-12-13T22:46:19.972Z"
 status: "active"
 ---
 

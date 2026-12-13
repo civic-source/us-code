@@ -3,9 +3,9 @@ title: "Section 48A - Qualifying advanced coal project credit"
 usc_title: 26
 usc_section: "48A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 48A"
-generated_at: "2026-12-13T22:44:40.471Z"
+generated_at: "2026-12-13T22:46:02.852Z"
 status: "active"
 ---
 

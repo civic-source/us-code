@@ -3,9 +3,9 @@ title: "Section 6152 - Completion of material protection, control, and accountin
 usc_title: 10
 usc_section: "6152"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6152"
-generated_at: "2026-12-13T22:44:16.902Z"
+generated_at: "2026-12-13T22:45:39.274Z"
 status: "active"
 ---
 

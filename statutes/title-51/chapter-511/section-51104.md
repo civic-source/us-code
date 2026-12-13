@@ -3,9 +3,9 @@ title: "Section 51104 - Environmental requirements"
 usc_title: 51
 usc_section: "51104"
 chapter: 511
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 51104"
-generated_at: "2026-12-13T22:45:08.106Z"
+generated_at: "2026-12-13T22:46:28.446Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3406 - Backup withholding"
 usc_title: 26
 usc_section: "3406"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3406"
-generated_at: "2026-12-13T22:44:41.198Z"
+generated_at: "2026-12-13T22:46:03.577Z"
 status: "active"
 ---
 

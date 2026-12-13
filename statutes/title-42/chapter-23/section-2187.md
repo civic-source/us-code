@@ -3,9 +3,9 @@ title: "Section 2187 - Compensation, awards, and royalties"
 usc_title: 42
 usc_section: "2187"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2187"
-generated_at: "2026-12-13T22:44:59.199Z"
+generated_at: "2026-12-13T22:46:19.909Z"
 status: "active"
 ---
 

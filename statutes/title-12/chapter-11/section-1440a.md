@@ -3,9 +3,9 @@ title: "Section 1440a - Sharing of information among Federal Home Loan Banks"
 usc_title: 12
 usc_section: "1440a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1440a"
-generated_at: "2026-12-13T22:44:20.286Z"
+generated_at: "2026-12-13T22:45:42.836Z"
 status: "active"
 ---
 

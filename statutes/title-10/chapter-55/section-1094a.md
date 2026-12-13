@@ -3,9 +3,9 @@ title: "Section 1094a - Continuing medical education requirements: system for mo
 usc_title: 10
 usc_section: "1094a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1094a"
-generated_at: "2026-12-13T22:44:16.354Z"
+generated_at: "2026-12-13T22:45:38.726Z"
 status: "active"
 ---
 

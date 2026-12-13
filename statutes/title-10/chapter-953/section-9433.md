@@ -3,9 +3,9 @@ title: "Section 9433 - Superintendent; faculty: appointment and detail"
 usc_title: 10
 usc_section: "9433"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9433"
-generated_at: "2026-12-13T22:44:17.120Z"
+generated_at: "2026-12-13T22:45:39.486Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10222 - Imposition of sanctions with respect to human rights abu
 usc_title: 22
 usc_section: "10222"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10222"
-generated_at: "2026-12-13T22:44:34.778Z"
+generated_at: "2026-12-13T22:45:57.355Z"
 status: "active"
 ---
 

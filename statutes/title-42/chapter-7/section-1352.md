@@ -3,9 +3,9 @@ title: "Section 1352 - State plans for aid to permanently and totally disabled"
 usc_title: 42
 usc_section: "1352"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1352"
-generated_at: "2026-12-13T22:44:58.470Z"
+generated_at: "2026-12-13T22:46:19.165Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2350 - Corrosion prevention"
 usc_title: 33
 usc_section: "2350"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2350"
-generated_at: "2026-12-13T22:44:45.006Z"
+generated_at: "2026-12-13T22:46:07.462Z"
 status: "active"
 ---
 

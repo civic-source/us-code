@@ -3,9 +3,9 @@ title: "Section 1683d - Reconciliation"
 usc_title: 19
 usc_section: "1683d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1683d"
-generated_at: "2026-12-13T22:44:25.836Z"
+generated_at: "2026-12-13T22:45:47.241Z"
 status: "active"
 ---
 

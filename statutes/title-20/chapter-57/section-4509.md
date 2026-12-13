@@ -3,9 +3,9 @@ title: "Section 4509 - Fellowship conditions"
 usc_title: 20
 usc_section: "4509"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4509"
-generated_at: "2026-12-13T22:44:27.318Z"
+generated_at: "2026-12-13T22:45:48.984Z"
 status: "active"
 ---
 

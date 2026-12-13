@@ -3,9 +3,9 @@ title: "Section 1918 - Disloyalty and asserting the right to strike against the 
 usc_title: 18
 usc_section: "1918"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1918"
-generated_at: "2026-12-13T22:44:25.034Z"
+generated_at: "2026-12-13T22:45:51.967Z"
 status: "active"
 ---
 

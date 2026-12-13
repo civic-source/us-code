@@ -3,9 +3,9 @@ title: "Section 746 - Public lands and buildings; reservations; rights prior to 
 usc_title: 48
 usc_section: "746"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 746"
-generated_at: "2026-12-13T22:45:05.986Z"
+generated_at: "2026-12-13T22:46:23.097Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 393 - Amendments of complaint and adjournments"
 usc_title: 33
 usc_section: "393"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 393"
-generated_at: "2026-12-13T22:44:44.791Z"
+generated_at: "2026-12-13T22:46:07.241Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2703 - Certain rights and restrictions disregarded"
 usc_title: 26
 usc_section: "2703"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2703"
-generated_at: "2026-12-13T22:44:41.144Z"
+generated_at: "2026-12-13T22:46:03.521Z"
 status: "active"
 ---
 

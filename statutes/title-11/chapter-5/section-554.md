@@ -3,9 +3,9 @@ title: "Section 554 - Abandonment of property of the estate"
 usc_title: 11
 usc_section: "554"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 554"
-generated_at: "2026-12-13T22:44:19.237Z"
+generated_at: "2026-12-13T22:45:41.384Z"
 status: "active"
 ---
 

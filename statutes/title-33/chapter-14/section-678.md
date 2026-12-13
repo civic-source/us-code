@@ -3,9 +3,9 @@ title: "Section 678 - Modification and revocation of permit to mine"
 usc_title: 33
 usc_section: "678"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 678"
-generated_at: "2026-12-13T22:44:44.830Z"
+generated_at: "2026-12-13T22:46:07.281Z"
 status: "active"
 ---
 

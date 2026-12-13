@@ -3,9 +3,9 @@ title: "Section 6063 - Coordination of assistance program; implementation and re
 usc_title: 22
 usc_section: "6063"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6063"
-generated_at: "2026-12-13T22:44:34.634Z"
+generated_at: "2026-12-13T22:45:57.219Z"
 status: "active"
 ---
 

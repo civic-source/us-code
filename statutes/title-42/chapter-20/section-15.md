@@ -3,9 +3,9 @@ title: "Section 15 - Repealed. Pub. L. 99–410, title II, § 203, Aug. 28, 1986
 usc_title: 42
 usc_section: "15"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-12-13T22:44:59.141Z"
+generated_at: "2026-12-13T22:46:19.849Z"
 status: "repealed"
 ---
 

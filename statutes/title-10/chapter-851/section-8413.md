@@ -3,9 +3,9 @@ title: "Section 8413 - Aviation cadets: appointment as reserve officers"
 usc_title: 10
 usc_section: "8413"
 chapter: 851
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8413"
-generated_at: "2026-12-13T22:44:17.023Z"
+generated_at: "2026-12-13T22:45:39.394Z"
 status: "active"
 ---
 

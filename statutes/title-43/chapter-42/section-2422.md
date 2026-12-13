@@ -3,9 +3,9 @@ title: "Section 2422 - Project eligibility"
 usc_title: 43
 usc_section: "2422"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2422"
-generated_at: "2026-12-13T22:44:51.085Z"
+generated_at: "2026-12-13T22:46:14.047Z"
 status: "active"
 ---
 

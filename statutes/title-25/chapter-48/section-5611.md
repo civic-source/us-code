@@ -3,9 +3,9 @@ title: "Section 5611 - Definitions"
 usc_title: 25
 usc_section: "5611"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5611"
-generated_at: "2026-12-13T22:44:31.732Z"
+generated_at: "2026-12-13T22:45:54.610Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 135 - Air ambulance services"
 usc_title: 42
 usc_section: "135"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 135"
-generated_at: "2026-12-13T22:44:58.172Z"
+generated_at: "2026-12-13T22:46:18.871Z"
 status: "active"
 ---
 

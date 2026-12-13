@@ -3,9 +3,9 @@ title: "Section 10412 - Designation of senior official for Department of Defense
 usc_title: 22
 usc_section: "10412"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10412"
-generated_at: "2026-12-13T22:44:34.783Z"
+generated_at: "2026-12-13T22:45:57.358Z"
 status: "active"
 ---
 

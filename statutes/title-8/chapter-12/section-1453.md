@@ -3,9 +3,9 @@ title: "Section 1453 - Cancellation of certificates issued by Attorney General, 
 usc_title: 8
 usc_section: "1453"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1453"
-generated_at: "2026-12-13T22:44:11.470Z"
+generated_at: "2026-12-13T22:45:34.165Z"
 status: "active"
 ---
 

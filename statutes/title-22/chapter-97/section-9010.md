@@ -3,9 +3,9 @@ title: "Section 9010 - Interagency coordinating group"
 usc_title: 22
 usc_section: "9010"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9010"
-generated_at: "2026-12-13T22:44:34.741Z"
+generated_at: "2026-12-13T22:45:57.320Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5302 - Waiver of recovery of claims by the United States"
 usc_title: 38
 usc_section: "5302"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5302"
-generated_at: "2026-12-13T22:44:48.452Z"
+generated_at: "2026-12-13T22:46:10.451Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 665g - State and Local Cybersecurity Grant Program"
 usc_title: 6
 usc_section: "665g"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 665g"
-generated_at: "2026-12-13T22:44:10.945Z"
+generated_at: "2026-12-13T22:45:39.968Z"
 status: "active"
 ---
 

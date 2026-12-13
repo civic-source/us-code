@@ -3,9 +3,9 @@ title: "Section 3742 - Adjustment of threshold amount of covered contract"
 usc_title: 10
 usc_section: "3742"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3742"
-generated_at: "2026-12-13T22:44:16.775Z"
+generated_at: "2026-12-13T22:45:39.146Z"
 status: "active"
 ---
 

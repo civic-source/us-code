@@ -3,9 +3,9 @@ title: "Section 8783 - Applicability to certain natural gas projects"
 usc_title: 22
 usc_section: "8783"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8783"
-generated_at: "2026-12-13T22:44:34.731Z"
+generated_at: "2026-12-13T22:45:57.310Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4701 - Subletting duties of employees of Senate or House"
 usc_title: 2
 usc_section: "4701"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4701"
-generated_at: "2026-12-13T22:44:07.841Z"
+generated_at: "2026-12-13T22:45:32.329Z"
 status: "active"
 ---
 

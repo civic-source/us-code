@@ -3,9 +3,9 @@ title: "Section 423 - Employee stock purchase plans"
 usc_title: 26
 usc_section: "423"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 423"
-generated_at: "2026-12-13T22:44:40.818Z"
+generated_at: "2026-12-13T22:46:03.189Z"
 status: "active"
 ---
 

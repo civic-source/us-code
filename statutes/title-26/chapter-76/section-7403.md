@@ -3,9 +3,9 @@ title: "Section 7403 - Action to enforce lien or to subject property to payment 
 usc_title: 26
 usc_section: "7403"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7403"
-generated_at: "2026-12-13T22:44:41.485Z"
+generated_at: "2026-12-13T22:46:03.903Z"
 status: "active"
 ---
 

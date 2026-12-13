@@ -3,9 +3,9 @@ title: "Section 4011 - Findings and purpose"
 usc_title: 20
 usc_section: "4011"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4011"
-generated_at: "2026-12-13T22:44:27.306Z"
+generated_at: "2026-12-13T22:45:48.972Z"
 status: "active"
 ---
 

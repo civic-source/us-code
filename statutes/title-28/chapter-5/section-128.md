@@ -3,9 +3,9 @@ title: "Section 128 - Washington"
 usc_title: 28
 usc_section: "128"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 128"
-generated_at: "2026-12-13T22:44:36.640Z"
+generated_at: "2026-12-13T22:46:00.090Z"
 status: "active"
 ---
 

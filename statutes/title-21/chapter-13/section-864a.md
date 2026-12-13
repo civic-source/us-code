@@ -3,9 +3,9 @@ title: "Section 864a - Grants to reduce production of methamphetamines from anhy
 usc_title: 21
 usc_section: "864a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 864a"
-generated_at: "2026-12-13T22:44:32.839Z"
+generated_at: "2026-12-13T22:45:55.286Z"
 status: "active"
 ---
 

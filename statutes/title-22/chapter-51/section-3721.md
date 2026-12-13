@@ -3,9 +3,9 @@ title: "Section 3721 - Accounting policies"
 usc_title: 22
 usc_section: "3721"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3721"
-generated_at: "2026-12-13T22:44:34.536Z"
+generated_at: "2026-12-13T22:45:57.111Z"
 status: "active"
 ---
 

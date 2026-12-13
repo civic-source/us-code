@@ -3,9 +3,9 @@ title: "Section 1148 - Relocation assistance for personnel overseas"
 usc_title: 10
 usc_section: "1148"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1148"
-generated_at: "2026-12-13T22:44:16.376Z"
+generated_at: "2026-12-13T22:45:38.750Z"
 status: "active"
 ---
 

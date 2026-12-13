@@ -3,9 +3,9 @@ title: "Section 726 - Distribution of property of the estate"
 usc_title: 11
 usc_section: "726"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 726"
-generated_at: "2026-12-13T22:44:19.242Z"
+generated_at: "2026-12-13T22:45:41.389Z"
 status: "active"
 ---
 

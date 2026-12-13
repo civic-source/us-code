@@ -3,9 +3,9 @@ title: "Section 34 - American-Mexican Boundary Treaty, authorization for carryin
 usc_title: 22
 usc_section: "34"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 34"
-generated_at: "2026-12-13T22:44:34.155Z"
+generated_at: "2026-12-13T22:45:56.720Z"
 status: "active"
 ---
 

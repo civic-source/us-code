@@ -3,9 +3,9 @@ title: "Section 157 - Application for withdrawal, reservation, or restriction; s
 usc_title: 43
 usc_section: "157"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 157"
-generated_at: "2026-12-13T22:44:50.920Z"
+generated_at: "2026-12-13T22:46:13.879Z"
 status: "active"
 ---
 

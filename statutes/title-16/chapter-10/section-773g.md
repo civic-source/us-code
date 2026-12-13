@@ -3,9 +3,9 @@ title: "Section 773g - Crimes and criminal penalties"
 usc_title: 16
 usc_section: "773g"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 773g"
-generated_at: "2026-12-13T22:44:29.056Z"
+generated_at: "2026-12-13T22:45:50.854Z"
 status: "active"
 ---
 

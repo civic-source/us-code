@@ -3,9 +3,9 @@ title: "Section 541d - Acquisition of property within the scenic-research area; 
 usc_title: 16
 usc_section: "541d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 541d"
-generated_at: "2026-12-13T22:44:28.968Z"
+generated_at: "2026-12-13T22:45:50.762Z"
 status: "active"
 ---
 

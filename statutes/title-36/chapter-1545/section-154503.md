@@ -3,9 +3,9 @@ title: "Section 154503 - Purposes"
 usc_title: 36
 usc_section: "154503"
 chapter: 1545
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154503"
-generated_at: "2026-12-13T22:44:47.325Z"
+generated_at: "2026-12-13T22:46:09.345Z"
 status: "active"
 ---
 

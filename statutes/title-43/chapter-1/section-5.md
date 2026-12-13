@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat.
 usc_title: 43
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:50.908Z"
+generated_at: "2026-12-13T22:46:13.861Z"
 status: "repealed"
 ---
 

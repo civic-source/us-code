@@ -3,9 +3,9 @@ title: "Section 5313 - Limitation on payment of compensation and dependency and 
 usc_title: 38
 usc_section: "5313"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5313"
-generated_at: "2026-12-13T22:44:48.456Z"
+generated_at: "2026-12-13T22:46:10.455Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1574 - Reports to Congress"
 usc_title: 8
 usc_section: "1574"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1574"
-generated_at: "2026-12-13T22:44:11.480Z"
+generated_at: "2026-12-13T22:45:34.178Z"
 status: "active"
 ---
 

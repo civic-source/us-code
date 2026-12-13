@@ -3,9 +3,9 @@ title: "Section 628b - National random sample study of child welfare"
 usc_title: 42
 usc_section: "628b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 628b"
-generated_at: "2026-12-13T22:44:58.320Z"
+generated_at: "2026-12-13T22:46:19.016Z"
 status: "active"
 ---
 

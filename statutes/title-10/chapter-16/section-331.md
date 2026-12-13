@@ -3,9 +3,9 @@ title: "Section 331 - Friendly foreign countries: authority to provide support f
 usc_title: 10
 usc_section: "331"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 331"
-generated_at: "2026-12-13T22:44:16.108Z"
+generated_at: "2026-12-13T22:45:38.481Z"
 status: "active"
 ---
 

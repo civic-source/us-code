@@ -3,9 +3,9 @@ title: "Section 2809 - Reports to tribes"
 usc_title: 25
 usc_section: "2809"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2809"
-generated_at: "2026-12-13T22:44:31.664Z"
+generated_at: "2026-12-13T22:45:54.542Z"
 status: "active"
 ---
 

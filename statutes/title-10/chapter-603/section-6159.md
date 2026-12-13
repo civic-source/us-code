@@ -3,9 +3,9 @@ title: "Section 6159 - Defense nuclear nonproliferation management plan"
 usc_title: 10
 usc_section: "6159"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6159"
-generated_at: "2026-12-13T22:44:16.904Z"
+generated_at: "2026-12-13T22:45:39.275Z"
 status: "active"
 ---
 

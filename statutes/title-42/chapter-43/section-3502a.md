@@ -3,9 +3,9 @@ title: "Section 3502a - Administrator of Social and Rehabilitation Service; appo
 usc_title: 42
 usc_section: "3502a"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3502a"
-generated_at: "2026-12-13T22:44:59.321Z"
+generated_at: "2026-12-13T22:46:20.036Z"
 status: "active"
 ---
 

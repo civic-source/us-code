@@ -3,9 +3,9 @@ title: "Section 256 - Repealed. Pub. L. 90–628, § 1(a), Oct. 22, 1968, 82 Sta
 usc_title: 15
 usc_section: "256"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 256"
-generated_at: "2026-12-13T22:44:22.074Z"
+generated_at: "2026-12-13T22:45:44.590Z"
 status: "repealed"
 ---
 

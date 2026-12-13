@@ -3,9 +3,9 @@ title: "Section 2208 - Payments in lieu of taxes"
 usc_title: 42
 usc_section: "2208"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2208"
-generated_at: "2026-12-13T22:44:59.203Z"
+generated_at: "2026-12-13T22:46:19.915Z"
 status: "active"
 ---
 

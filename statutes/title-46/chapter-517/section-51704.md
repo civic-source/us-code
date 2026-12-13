@@ -3,9 +3,9 @@ title: "Section 51704 - Training for maritime oil pollution prevention, response
 usc_title: 46
 usc_section: "51704"
 chapter: 517
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51704"
-generated_at: "2026-12-13T22:45:02.943Z"
+generated_at: "2026-12-13T22:46:23.809Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 360c - Classification of devices intended for human use"
 usc_title: 21
 usc_section: "360c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360c"
-generated_at: "2026-12-13T22:44:32.715Z"
+generated_at: "2026-12-13T22:45:55.161Z"
 status: "active"
 ---
 

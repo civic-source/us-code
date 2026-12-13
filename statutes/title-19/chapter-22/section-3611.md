@@ -3,9 +3,9 @@ title: "Section 3611 - Repealed. Pub. L. 104–127, title II, § 201(b), Apr. 4,
 usc_title: 19
 usc_section: "3611"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3611"
-generated_at: "2026-12-13T22:44:25.964Z"
+generated_at: "2026-12-13T22:45:47.366Z"
 status: "repealed"
 ---
 

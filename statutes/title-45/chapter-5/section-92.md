@@ -3,9 +3,9 @@ title: "Section 92 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 Sta
 usc_title: 45
 usc_section: "92"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 92"
-generated_at: "2026-12-13T22:44:51.393Z"
+generated_at: "2026-12-13T22:46:21.191Z"
 status: "repealed"
 ---
 

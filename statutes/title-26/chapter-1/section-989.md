@@ -3,9 +3,9 @@ title: "Section 989 - Other definitions and special rules"
 usc_title: 26
 usc_section: "989"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 989"
-generated_at: "2026-12-13T22:44:41.018Z"
+generated_at: "2026-12-13T22:46:03.394Z"
 status: "active"
 ---
 

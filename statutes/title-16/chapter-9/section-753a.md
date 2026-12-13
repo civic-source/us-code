@@ -3,9 +3,9 @@ title: "Section 753a - Cooperative research and training programs for fish and w
 usc_title: 16
 usc_section: "753a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 753a"
-generated_at: "2026-12-13T22:44:29.051Z"
+generated_at: "2026-12-13T22:45:50.847Z"
 status: "active"
 ---
 

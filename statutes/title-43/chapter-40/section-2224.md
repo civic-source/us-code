@@ -3,9 +3,9 @@ title: "Section 2224 - Recommendations"
 usc_title: 43
 usc_section: "2224"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2224"
-generated_at: "2026-12-13T22:44:51.081Z"
+generated_at: "2026-12-13T22:46:14.044Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1675 - Confidentiality of medical quality assurance records; qua
 usc_title: 25
 usc_section: "1675"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1675"
-generated_at: "2026-12-13T22:44:31.619Z"
+generated_at: "2026-12-13T22:45:54.497Z"
 status: "active"
 ---
 

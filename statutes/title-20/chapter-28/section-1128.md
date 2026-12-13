@@ -3,9 +3,9 @@ title: "Section 1128 - Equitable distribution of certain funds"
 usc_title: 20
 usc_section: "1128"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1128"
-generated_at: "2026-12-13T22:44:27.177Z"
+generated_at: "2026-12-13T22:45:48.857Z"
 status: "active"
 ---
 

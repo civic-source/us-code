@@ -3,9 +3,9 @@ title: "Section 7902 - Prohibition regarding State aid"
 usc_title: 20
 usc_section: "7902"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7902"
-generated_at: "2026-12-13T22:44:27.412Z"
+generated_at: "2026-12-13T22:45:49.081Z"
 status: "active"
 ---
 

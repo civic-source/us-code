@@ -3,9 +3,9 @@ title: "Section 8302 - Definitions"
 usc_title: 7
 usc_section: "8302"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8302"
-generated_at: "2026-12-13T22:44:13.182Z"
+generated_at: "2026-12-13T22:45:35.957Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47505 - Airport noise compatibility planning grants"
 usc_title: 49
 usc_section: "47505"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47505"
-generated_at: "2026-12-13T22:45:05.580Z"
+generated_at: "2026-12-13T22:46:25.611Z"
 status: "active"
 ---
 

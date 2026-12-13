@@ -3,9 +3,9 @@ title: "Section 4577 - Availability of appropriations during first three months 
 usc_title: 2
 usc_section: "4577"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4577"
-generated_at: "2026-12-13T22:44:07.839Z"
+generated_at: "2026-12-13T22:45:32.327Z"
 status: "active"
 ---
 

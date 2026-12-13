@@ -3,9 +3,9 @@ title: "Section 144 - Cooperation of departments and agencies"
 usc_title: 4
 usc_section: "144"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 144"
-generated_at: "2026-12-13T22:44:08.016Z"
+generated_at: "2026-12-13T22:45:30.227Z"
 status: "active"
 ---
 

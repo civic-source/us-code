@@ -3,9 +3,9 @@ title: "Section 385e - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [
 usc_title: 20
 usc_section: "385e"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 385e"
-generated_at: "2026-12-13T22:44:27.004Z"
+generated_at: "2026-12-13T22:45:48.676Z"
 status: "repealed"
 ---
 

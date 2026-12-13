@@ -3,9 +3,9 @@ title: "Section 9031 - Short title"
 usc_title: 26
 usc_section: "9031"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9031"
-generated_at: "2026-12-13T22:44:41.548Z"
+generated_at: "2026-12-13T22:46:03.969Z"
 status: "active"
 ---
 

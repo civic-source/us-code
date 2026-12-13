@@ -3,9 +3,9 @@ title: "Section 1501 - Cost Accounting Standards Board"
 usc_title: 41
 usc_section: "1501"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1501"
-generated_at: "2026-12-13T22:44:50.313Z"
+generated_at: "2026-12-13T22:46:12.616Z"
 status: "active"
 ---
 

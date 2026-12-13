@@ -3,9 +3,9 @@ title: "Section 1342 - Exemption from liability"
 usc_title: 45
 usc_section: "1342"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1342"
-generated_at: "2026-12-13T22:44:51.463Z"
+generated_at: "2026-12-13T22:46:21.260Z"
 status: "active"
 ---
 

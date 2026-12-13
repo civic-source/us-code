@@ -3,9 +3,9 @@ title: "Section 2354 - Local application for career and technical education prog
 usc_title: 20
 usc_section: "2354"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2354"
-generated_at: "2026-12-13T22:44:27.272Z"
+generated_at: "2026-12-13T22:45:48.938Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3079 - Student pre-commissioning education assistance program"
 usc_title: 33
 usc_section: "3079"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3079"
-generated_at: "2026-12-13T22:44:45.025Z"
+generated_at: "2026-12-13T22:46:07.482Z"
 status: "active"
 ---
 

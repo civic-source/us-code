@@ -3,9 +3,9 @@ title: "Section 2603 - Leasing of lands for grazing; disposition of moneys; rule
 usc_title: 43
 usc_section: "2603"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2603"
-generated_at: "2026-12-13T22:44:51.086Z"
+generated_at: "2026-12-13T22:46:14.049Z"
 status: "active"
 ---
 

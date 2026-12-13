@@ -3,9 +3,9 @@ title: "Section 1306 - Effect on rights of owner of coal in Alaska to conduct su
 usc_title: 30
 usc_section: "1306"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1306"
-generated_at: "2026-12-13T22:44:37.151Z"
+generated_at: "2026-12-13T22:45:59.018Z"
 status: "active"
 ---
 

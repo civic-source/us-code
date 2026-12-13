@@ -3,9 +3,9 @@ title: "Section 702 - Repealed. Pub. L. 99–145, title VI, § 683(b)(1), Nov. 8
 usc_title: 37
 usc_section: "702"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 702"
-generated_at: "2026-12-13T22:44:48.837Z"
+generated_at: "2026-12-13T22:46:11.216Z"
 status: "repealed"
 ---
 

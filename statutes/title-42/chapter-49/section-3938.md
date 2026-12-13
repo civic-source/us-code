@@ -3,9 +3,9 @@ title: "Section 3938 - Annual report of corporation; audit of accounts"
 usc_title: 42
 usc_section: "3938"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3938"
-generated_at: "2026-12-13T22:44:59.348Z"
+generated_at: "2026-12-13T22:46:20.062Z"
 status: "active"
 ---
 

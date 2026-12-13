@@ -3,9 +3,9 @@ title: "Section 133 - Executive agency"
 usc_title: 41
 usc_section: "133"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 133"
-generated_at: "2026-12-13T22:44:50.299Z"
+generated_at: "2026-12-13T22:46:12.604Z"
 status: "active"
 ---
 

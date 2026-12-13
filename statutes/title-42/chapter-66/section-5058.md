@@ -3,9 +3,9 @@ title: "Section 5058 - Eligibility for other benefits"
 usc_title: 42
 usc_section: "5058"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5058"
-generated_at: "2026-12-13T22:44:59.421Z"
+generated_at: "2026-12-13T22:46:20.134Z"
 status: "active"
 ---
 

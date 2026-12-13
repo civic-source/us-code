@@ -3,9 +3,9 @@ title: "Section 8504 - Establishment of quarantine protocols to control the intr
 usc_title: 7
 usc_section: "8504"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8504"
-generated_at: "2026-12-13T22:44:13.189Z"
+generated_at: "2026-12-13T22:45:35.964Z"
 status: "active"
 ---
 

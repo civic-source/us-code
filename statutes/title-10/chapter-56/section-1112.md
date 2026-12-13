@@ -3,9 +3,9 @@ title: "Section 1112 - Assets of Fund"
 usc_title: 10
 usc_section: "1112"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1112"
-generated_at: "2026-12-13T22:44:16.363Z"
+generated_at: "2026-12-13T22:45:38.738Z"
 status: "active"
 ---
 

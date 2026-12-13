@@ -3,9 +3,9 @@ title: "Section 921 - Office of Rail Public Counsel"
 usc_title: 45
 usc_section: "921"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 921"
-generated_at: "2026-12-13T22:44:51.455Z"
+generated_at: "2026-12-13T22:46:21.252Z"
 status: "active"
 ---
 

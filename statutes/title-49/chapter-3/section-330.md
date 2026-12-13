@@ -3,9 +3,9 @@ title: "Section 330 - Research activities"
 usc_title: 49
 usc_section: "330"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 330"
-generated_at: "2026-12-13T22:45:05.041Z"
+generated_at: "2026-12-13T22:46:25.060Z"
 status: "active"
 ---
 

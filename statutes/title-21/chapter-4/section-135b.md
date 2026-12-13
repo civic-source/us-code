@@ -3,9 +3,9 @@ title: "Section 135b - Repealed. Pub. L. 107–171, title X, § 10418(a)(17), (1
 usc_title: 21
 usc_section: "135b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 135b"
-generated_at: "2026-12-13T22:44:32.631Z"
+generated_at: "2026-12-13T22:45:55.084Z"
 status: "repealed"
 ---
 

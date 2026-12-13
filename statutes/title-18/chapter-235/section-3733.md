@@ -3,9 +3,9 @@ title: "Section 3733 - Assignment of errors—(Rule)"
 usc_title: 18
 usc_section: "3733"
 chapter: 235
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3733"
-generated_at: "2026-12-13T22:44:25.147Z"
+generated_at: "2026-12-13T22:45:52.079Z"
 status: "active"
 ---
 

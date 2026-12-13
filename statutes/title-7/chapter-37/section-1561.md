@@ -3,9 +3,9 @@ title: "Section 1561 - Definition of terms"
 usc_title: 7
 usc_section: "1561"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1561"
-generated_at: "2026-12-13T22:44:12.841Z"
+generated_at: "2026-12-13T22:45:35.613Z"
 status: "active"
 ---
 

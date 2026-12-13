@@ -3,9 +3,9 @@ title: "Section 430pp - Fort Necessity National Battlefield; acquisition of land
 usc_title: 16
 usc_section: "430pp"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430pp"
-generated_at: "2026-12-13T22:44:28.842Z"
+generated_at: "2026-12-13T22:45:50.632Z"
 status: "active"
 ---
 

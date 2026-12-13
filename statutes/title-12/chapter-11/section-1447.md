@@ -3,9 +3,9 @@ title: "Section 1447 - Repealed. Pub. L. 106–102, title VI, § 606(c), Nov. 12
 usc_title: 12
 usc_section: "1447"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1447"
-generated_at: "2026-12-13T22:44:20.291Z"
+generated_at: "2026-12-13T22:45:42.841Z"
 status: "repealed"
 ---
 

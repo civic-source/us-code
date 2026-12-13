@@ -3,9 +3,9 @@ title: "Section 1 - Top water bank"
 usc_title: 43
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:50.980Z"
+generated_at: "2026-12-13T22:46:13.942Z"
 status: "active"
 ---
 

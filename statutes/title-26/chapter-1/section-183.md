@@ -3,9 +3,9 @@ title: "Section 183 - Activities not engaged in for profit"
 usc_title: 26
 usc_section: "183"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 183"
-generated_at: "2026-12-13T22:44:40.660Z"
+generated_at: "2026-12-13T22:46:03.029Z"
 status: "active"
 ---
 

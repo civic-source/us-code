@@ -3,9 +3,9 @@ title: "Section 608 - Prohibitions; requirements"
 usc_title: 42
 usc_section: "608"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 608"
-generated_at: "2026-12-13T22:44:58.306Z"
+generated_at: "2026-12-13T22:46:19.001Z"
 status: "active"
 ---
 

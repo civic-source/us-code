@@ -3,9 +3,9 @@ title: "Section 4050 - Discontinued service retirement"
 usc_title: 22
 usc_section: "4050"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4050"
-generated_at: "2026-12-13T22:44:34.562Z"
+generated_at: "2026-12-13T22:45:57.143Z"
 status: "active"
 ---
 

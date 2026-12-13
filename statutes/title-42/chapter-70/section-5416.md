@@ -3,9 +3,9 @@ title: "Section 5416 - Consumer’s manual; contents"
 usc_title: 42
 usc_section: "5416"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5416"
-generated_at: "2026-12-13T22:44:59.497Z"
+generated_at: "2026-12-13T22:46:20.208Z"
 status: "active"
 ---
 

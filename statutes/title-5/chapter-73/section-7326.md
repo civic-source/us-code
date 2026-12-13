@@ -3,9 +3,9 @@ title: "Section 7326 - Penalties"
 usc_title: 5
 usc_section: "7326"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7326"
-generated_at: "2026-12-13T22:44:09.078Z"
+generated_at: "2026-12-13T22:45:31.511Z"
 status: "active"
 ---
 

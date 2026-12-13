@@ -3,9 +3,9 @@ title: "Section 7470 - Administration"
 usc_title: 26
 usc_section: "7470"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7470"
-generated_at: "2026-12-13T22:44:41.501Z"
+generated_at: "2026-12-13T22:46:03.919Z"
 status: "active"
 ---
 

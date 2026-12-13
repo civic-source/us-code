@@ -3,9 +3,9 @@ title: "Section 7362 - Alcohol abuse and alcoholism"
 usc_title: 5
 usc_section: "7362"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7362"
-generated_at: "2026-12-13T22:44:09.082Z"
+generated_at: "2026-12-13T22:45:31.516Z"
 status: "active"
 ---
 

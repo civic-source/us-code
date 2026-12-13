@@ -3,9 +3,9 @@ title: "Section 2707 - Commission staffing"
 usc_title: 25
 usc_section: "2707"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2707"
-generated_at: "2026-12-13T22:44:31.660Z"
+generated_at: "2026-12-13T22:45:54.537Z"
 status: "active"
 ---
 

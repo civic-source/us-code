@@ -3,9 +3,9 @@ title: "Section 6202 - Definitions"
 usc_title: 7
 usc_section: "6202"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6202"
-generated_at: "2026-12-13T22:44:13.102Z"
+generated_at: "2026-12-13T22:45:35.876Z"
 status: "active"
 ---
 

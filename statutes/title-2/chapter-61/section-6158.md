@@ -3,9 +3,9 @@ title: "Section 6158 - Utilization of funds for specialized training of professi
 usc_title: 2
 usc_section: "6158"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6158"
-generated_at: "2026-12-13T22:44:07.859Z"
+generated_at: "2026-12-13T22:45:32.346Z"
 status: "active"
 ---
 

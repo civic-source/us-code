@@ -3,9 +3,9 @@ title: "Section 13b - Cooperative association; return of net earnings or surplus
 usc_title: 15
 usc_section: "13b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 13b"
-generated_at: "2026-12-13T22:44:21.915Z"
+generated_at: "2026-12-13T22:45:44.448Z"
 status: "active"
 ---
 

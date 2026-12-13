@@ -3,9 +3,9 @@ title: "Section 801 - Transfer of license; obligations of transferee"
 usc_title: 16
 usc_section: "801"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 801"
-generated_at: "2026-12-13T22:44:29.068Z"
+generated_at: "2026-12-13T22:45:50.865Z"
 status: "active"
 ---
 

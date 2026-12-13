@@ -3,9 +3,9 @@ title: "Section 2156 - Production of defective national-defense material, nation
 usc_title: 18
 usc_section: "2156"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2156"
-generated_at: "2026-12-13T22:44:25.045Z"
+generated_at: "2026-12-13T22:45:51.977Z"
 status: "active"
 ---
 

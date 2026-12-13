@@ -3,9 +3,9 @@ title: "Section 1070 - Appeals to Trademark Trial and Appeal Board from decision
 usc_title: 15
 usc_section: "1070"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1070"
-generated_at: "2026-12-13T22:44:22.253Z"
+generated_at: "2026-12-13T22:45:44.756Z"
 status: "active"
 ---
 

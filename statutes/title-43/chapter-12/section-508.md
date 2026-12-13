@@ -3,9 +3,9 @@ title: "Section 508 - Costs incurred in the modification of structures"
 usc_title: 43
 usc_section: "508"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 508"
-generated_at: "2026-12-13T22:44:50.961Z"
+generated_at: "2026-12-13T22:46:13.922Z"
 status: "active"
 ---
 

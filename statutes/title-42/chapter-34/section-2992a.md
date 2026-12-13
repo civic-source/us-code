@@ -3,9 +3,9 @@ title: "Section 2992a - Labor standards"
 usc_title: 42
 usc_section: "2992a"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2992a"
-generated_at: "2026-12-13T22:44:59.252Z"
+generated_at: "2026-12-13T22:46:19.962Z"
 status: "active"
 ---
 

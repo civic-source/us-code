@@ -3,9 +3,9 @@ title: "Section 6322 - State energy conservation plans"
 usc_title: 42
 usc_section: "6322"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6322"
-generated_at: "2026-12-13T22:44:59.556Z"
+generated_at: "2026-12-13T22:46:20.267Z"
 status: "active"
 ---
 

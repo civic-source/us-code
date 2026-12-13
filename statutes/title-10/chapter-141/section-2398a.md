@@ -3,9 +3,9 @@ title: "Section 2398a - Renumbered § 2922d]"
 usc_title: 10
 usc_section: "2398a"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2398a"
-generated_at: "2026-12-13T22:44:16.591Z"
+generated_at: "2026-12-13T22:45:38.969Z"
 status: "renumbered"
 ---
 

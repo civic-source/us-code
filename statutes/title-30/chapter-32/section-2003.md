@@ -3,9 +3,9 @@ title: "Section 2003 - Methane hydrate research and development program"
 usc_title: 30
 usc_section: "2003"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 2003"
-generated_at: "2026-12-13T22:44:37.167Z"
+generated_at: "2026-12-13T22:45:59.034Z"
 status: "active"
 ---
 

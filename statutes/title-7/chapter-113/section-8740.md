@@ -3,9 +3,9 @@ title: "Section 8740 - Adjustments of loans"
 usc_title: 7
 usc_section: "8740"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8740"
-generated_at: "2026-12-13T22:44:13.195Z"
+generated_at: "2026-12-13T22:45:35.969Z"
 status: "active"
 ---
 

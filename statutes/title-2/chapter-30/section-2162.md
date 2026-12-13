@@ -3,9 +3,9 @@ title: "Section 2162 - Capitol Power Plant"
 usc_title: 2
 usc_section: "2162"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2162"
-generated_at: "2026-12-13T22:44:07.815Z"
+generated_at: "2026-12-13T22:45:32.301Z"
 status: "active"
 ---
 

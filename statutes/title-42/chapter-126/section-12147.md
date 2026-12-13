@@ -3,9 +3,9 @@ title: "Section 12147 - Alterations of existing facilities"
 usc_title: 42
 usc_section: "12147"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12147"
-generated_at: "2026-12-13T22:44:59.905Z"
+generated_at: "2026-12-13T22:46:20.626Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8506 - Notice of sale"
 usc_title: 38
 usc_section: "8506"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8506"
-generated_at: "2026-12-13T22:44:48.552Z"
+generated_at: "2026-12-13T22:46:10.542Z"
 status: "active"
 ---
 

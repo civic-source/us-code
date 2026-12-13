@@ -3,9 +3,9 @@ title: "Section 24 - Customer property with respect to commodity broker debtors;
 usc_title: 7
 usc_section: "24"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 24"
-generated_at: "2026-12-13T22:44:12.645Z"
+generated_at: "2026-12-13T22:45:35.411Z"
 status: "active"
 ---
 

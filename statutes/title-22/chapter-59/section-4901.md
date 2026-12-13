@@ -3,9 +3,9 @@ title: "Section 4901 - Fellowship program for temporary service at United States
 usc_title: 22
 usc_section: "4901"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4901"
-generated_at: "2026-12-13T22:44:34.601Z"
+generated_at: "2026-12-13T22:45:57.187Z"
 status: "active"
 ---
 

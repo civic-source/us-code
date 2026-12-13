@@ -3,9 +3,9 @@ title: "Section 31502 - Maintenance of facilities"
 usc_title: 51
 usc_section: "31502"
 chapter: 315
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 31502"
-generated_at: "2026-12-13T22:45:08.082Z"
+generated_at: "2026-12-13T22:46:28.419Z"
 status: "active"
 ---
 

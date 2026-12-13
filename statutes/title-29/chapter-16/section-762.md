@@ -3,9 +3,9 @@ title: "Section 762 - National Institute on Disability, Independent Living, and 
 usc_title: 29
 usc_section: "762"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 762"
-generated_at: "2026-12-13T22:44:37.781Z"
+generated_at: "2026-12-13T22:45:59.554Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1916 - Designation of libraries of accredited law schools as dep
 usc_title: 44
 usc_section: "1916"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1916"
-generated_at: "2026-12-13T22:44:50.549Z"
+generated_at: "2026-12-13T22:46:21.484Z"
 status: "active"
 ---
 

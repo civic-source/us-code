@@ -3,9 +3,9 @@ title: "Section 6064 - Contraceptive devices"
 usc_title: 20
 usc_section: "6064"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6064"
-generated_at: "2026-12-13T22:44:27.332Z"
+generated_at: "2026-12-13T22:45:49.001Z"
 status: "active"
 ---
 

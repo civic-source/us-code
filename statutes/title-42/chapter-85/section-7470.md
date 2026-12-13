@@ -3,9 +3,9 @@ title: "Section 7470 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "7470"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7470"
-generated_at: "2026-12-13T22:44:59.670Z"
+generated_at: "2026-12-13T22:46:20.395Z"
 status: "active"
 ---
 

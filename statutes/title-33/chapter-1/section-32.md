@@ -3,9 +3,9 @@ title: "Section 32 - Lake George, Mississippi"
 usc_title: 33
 usc_section: "32"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 32"
-generated_at: "2026-12-13T22:44:44.782Z"
+generated_at: "2026-12-13T22:46:07.231Z"
 status: "active"
 ---
 

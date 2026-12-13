@@ -3,9 +3,9 @@ title: "Section 793 - Authorization of appropriations"
 usc_title: 31
 usc_section: "793"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 793"
-generated_at: "2026-12-13T22:44:43.472Z"
+generated_at: "2026-12-13T22:46:06.565Z"
 status: "active"
 ---
 

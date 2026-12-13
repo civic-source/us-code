@@ -3,9 +3,9 @@ title: "Section 1092 - Publication; not subject to opposition; cancellation"
 usc_title: 15
 usc_section: "1092"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1092"
-generated_at: "2026-12-13T22:44:22.255Z"
+generated_at: "2026-12-13T22:45:44.757Z"
 status: "active"
 ---
 

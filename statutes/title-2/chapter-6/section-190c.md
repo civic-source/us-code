@@ -3,9 +3,9 @@ title: "Section 190c - Repealed. S. Res. 274, § 2(a), Nov. 14, 1979"
 usc_title: 2
 usc_section: "190c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 190c"
-generated_at: "2026-12-13T22:44:07.698Z"
+generated_at: "2026-12-13T22:45:32.192Z"
 status: "repealed"
 ---
 

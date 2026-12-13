@@ -3,9 +3,9 @@ title: "Section 8831 - Municipal waste energy development plan"
 usc_title: 42
 usc_section: "8831"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8831"
-generated_at: "2026-12-13T22:44:59.765Z"
+generated_at: "2026-12-13T22:46:20.489Z"
 status: "active"
 ---
 

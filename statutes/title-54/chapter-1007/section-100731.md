@@ -3,9 +3,9 @@ title: "Section 100731 - Findings and declaration"
 usc_title: 54
 usc_section: "100731"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100731"
-generated_at: "2026-12-13T22:45:07.621Z"
+generated_at: "2026-12-13T22:46:28.672Z"
 status: "active"
 ---
 

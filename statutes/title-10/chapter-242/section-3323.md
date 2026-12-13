@@ -3,9 +3,9 @@ title: "Section 3323 - Cost-plus contracting prohibited for military constructio
 usc_title: 10
 usc_section: "3323"
 chapter: 242
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3323"
-generated_at: "2026-12-13T22:44:16.756Z"
+generated_at: "2026-12-13T22:45:39.127Z"
 status: "active"
 ---
 

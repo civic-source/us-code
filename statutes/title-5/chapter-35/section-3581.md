@@ -3,9 +3,9 @@ title: "Section 3581 - Definitions"
 usc_title: 5
 usc_section: "3581"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3581"
-generated_at: "2026-12-13T22:44:08.922Z"
+generated_at: "2026-12-13T22:45:31.348Z"
 status: "active"
 ---
 

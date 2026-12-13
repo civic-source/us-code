@@ -3,9 +3,9 @@ title: "Section 283 - Situations involving bombings of places of public use, Gov
 usc_title: 10
 usc_section: "283"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 283"
-generated_at: "2026-12-13T22:44:16.100Z"
+generated_at: "2026-12-13T22:45:38.475Z"
 status: "active"
 ---
 

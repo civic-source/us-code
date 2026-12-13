@@ -3,9 +3,9 @@ title: "Section 1388 - Workplace climate surveys of employing offices"
 usc_title: 2
 usc_section: "1388"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1388"
-generated_at: "2026-12-13T22:44:07.775Z"
+generated_at: "2026-12-13T22:45:32.259Z"
 status: "active"
 ---
 

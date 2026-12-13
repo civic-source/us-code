@@ -3,9 +3,9 @@ title: "Section 5 - Applicability to certain uranium employees"
 usc_title: 42
 usc_section: "5"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:59.645Z"
+generated_at: "2026-12-13T22:46:20.372Z"
 status: "active"
 ---
 

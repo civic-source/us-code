@@ -3,9 +3,9 @@ title: "Section 4100 - Scope and limitation of chapter"
 usc_title: 18
 usc_section: "4100"
 chapter: 306
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4100"
-generated_at: "2026-12-13T22:44:25.156Z"
+generated_at: "2026-12-13T22:45:52.090Z"
 status: "active"
 ---
 

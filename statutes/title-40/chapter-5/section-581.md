@@ -3,9 +3,9 @@ title: "Section 581 - General authority of Administrator of General Services"
 usc_title: 40
 usc_section: "581"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 581"
-generated_at: "2026-12-13T22:44:46.803Z"
+generated_at: "2026-12-13T22:46:10.851Z"
 status: "active"
 ---
 

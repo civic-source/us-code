@@ -3,9 +3,9 @@ title: "Section 1272 - Congressional declaration of purpose"
 usc_title: 16
 usc_section: "1272"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1272"
-generated_at: "2026-12-13T22:44:29.154Z"
+generated_at: "2026-12-13T22:45:50.953Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15909 - Gas hydrate production incentive"
 usc_title: 42
 usc_section: "15909"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15909"
-generated_at: "2026-12-13T22:45:00.025Z"
+generated_at: "2026-12-13T22:46:20.746Z"
 status: "active"
 ---
 

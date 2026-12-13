@@ -3,9 +3,9 @@ title: "Section 250 - Foreign-derived deduction eligible income and net CFC test
 usc_title: 26
 usc_section: "250"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 250"
-generated_at: "2026-12-13T22:44:40.685Z"
+generated_at: "2026-12-13T22:46:03.054Z"
 status: "active"
 ---
 

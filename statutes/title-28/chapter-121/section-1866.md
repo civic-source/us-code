@@ -3,9 +3,9 @@ title: "Section 1866 - Selection and summoning of jury panels"
 usc_title: 28
 usc_section: "1866"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1866"
-generated_at: "2026-12-13T22:44:36.782Z"
+generated_at: "2026-12-13T22:46:00.224Z"
 status: "active"
 ---
 

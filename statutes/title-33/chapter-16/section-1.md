@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], �
 usc_title: 33
 usc_section: "1"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:44.847Z"
+generated_at: "2026-12-13T22:46:07.300Z"
 status: "repealed"
 ---
 

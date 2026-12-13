@@ -3,9 +3,9 @@ title: "Section 156 - Establishment; boundaries"
 usc_title: 16
 usc_section: "156"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 156"
-generated_at: "2026-12-13T22:44:28.731Z"
+generated_at: "2026-12-13T22:45:50.514Z"
 status: "active"
 ---
 

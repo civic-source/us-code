@@ -3,9 +3,9 @@ title: "Section 18c - Transferred"
 usc_title: 29
 usc_section: "18c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 18c"
-generated_at: "2026-12-13T22:44:37.717Z"
+generated_at: "2026-12-13T22:45:59.499Z"
 status: "transferred"
 ---
 

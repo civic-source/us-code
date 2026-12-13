@@ -3,9 +3,9 @@ title: "Section 2614 - Repealed. Pub. L. 97–35, title V, § 587(a)(4), Aug. 13
 usc_title: 20
 usc_section: "2614"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2614"
-generated_at: "2026-12-13T22:44:27.278Z"
+generated_at: "2026-12-13T22:45:48.943Z"
 status: "repealed"
 ---
 

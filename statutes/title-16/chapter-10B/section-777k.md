@@ -3,9 +3,9 @@ title: "Section 777k - Payments of funds to and cooperation with Puerto Rico, th
 usc_title: 16
 usc_section: "777k"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777k"
-generated_at: "2026-12-13T22:44:29.064Z"
+generated_at: "2026-12-13T22:45:50.860Z"
 status: "active"
 ---
 

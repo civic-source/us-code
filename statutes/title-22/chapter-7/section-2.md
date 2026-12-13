@@ -3,9 +3,9 @@ title: "Section 2 - Applicability of certain provisions of Bretton Woods Agreeme
 usc_title: 22
 usc_section: "2"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2"
-generated_at: "2026-12-13T22:44:34.200Z"
+generated_at: "2026-12-13T22:45:56.765Z"
 status: "active"
 ---
 

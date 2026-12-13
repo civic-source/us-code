@@ -3,9 +3,9 @@ title: "Section 105 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(12), 6
 usc_title: 22
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 105"
-generated_at: "2026-12-13T22:44:34.114Z"
+generated_at: "2026-12-13T22:45:56.689Z"
 status: "repealed"
 ---
 

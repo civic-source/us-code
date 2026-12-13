@@ -3,9 +3,9 @@ title: "Section 1440 - Naturalization through active-duty service in the Armed F
 usc_title: 8
 usc_section: "1440"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1440"
-generated_at: "2026-12-13T22:44:11.464Z"
+generated_at: "2026-12-13T22:45:34.160Z"
 status: "active"
 ---
 

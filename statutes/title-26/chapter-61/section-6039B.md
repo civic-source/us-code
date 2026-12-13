@@ -3,9 +3,9 @@ title: "Section 6039B - Repealed. Pub. L. 99–514, title XIII, § 1303(b)(5), O
 usc_title: 26
 usc_section: "6039B"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6039B"
-generated_at: "2026-12-13T22:44:41.336Z"
+generated_at: "2026-12-13T22:46:03.723Z"
 status: "repealed"
 ---
 

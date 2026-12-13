@@ -3,9 +3,9 @@ title: "Section 407c - Repealed. Pub. L. 88–249, § 5, Dec. 30, 1963, 77 Stat.
 usc_title: 16
 usc_section: "407c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 407c"
-generated_at: "2026-12-13T22:44:28.767Z"
+generated_at: "2026-12-13T22:45:50.553Z"
 status: "repealed"
 ---
 

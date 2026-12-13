@@ -3,9 +3,9 @@ title: "Section 3576 - Designated statistical agencies"
 usc_title: 44
 usc_section: "3576"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3576"
-generated_at: "2026-12-13T22:44:50.590Z"
+generated_at: "2026-12-13T22:46:21.523Z"
 status: "active"
 ---
 

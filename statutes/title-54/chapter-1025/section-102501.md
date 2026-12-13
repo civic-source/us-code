@@ -3,9 +3,9 @@ title: "Section 102501 - Purpose"
 usc_title: 54
 usc_section: "102501"
 chapter: 1025
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 102501"
-generated_at: "2026-12-13T22:45:07.637Z"
+generated_at: "2026-12-13T22:46:28.687Z"
 status: "active"
 ---
 

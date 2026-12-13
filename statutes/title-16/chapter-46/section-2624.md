@@ -3,9 +3,9 @@ title: "Section 2624 - Lifeline rates"
 usc_title: 16
 usc_section: "2624"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2624"
-generated_at: "2026-12-13T22:44:29.283Z"
+generated_at: "2026-12-13T22:45:51.084Z"
 status: "active"
 ---
 

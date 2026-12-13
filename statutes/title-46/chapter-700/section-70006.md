@@ -3,9 +3,9 @@ title: "Section 70006 - Establishment by Secretary of the department in which th
 usc_title: 46
 usc_section: "70006"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70006"
-generated_at: "2026-12-13T22:45:03.005Z"
+generated_at: "2026-12-13T22:46:23.872Z"
 status: "active"
 ---
 

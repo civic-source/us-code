@@ -3,9 +3,9 @@ title: "Section 3861 - Research and development contracts: indemnification provi
 usc_title: 10
 usc_section: "3861"
 chapter: 281
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3861"
-generated_at: "2026-12-13T22:44:16.786Z"
+generated_at: "2026-12-13T22:45:39.156Z"
 status: "active"
 ---
 

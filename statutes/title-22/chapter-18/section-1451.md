@@ -3,9 +3,9 @@ title: "Section 1451 - Assignment of Government employees to requesting countrie
 usc_title: 22
 usc_section: "1451"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1451"
-generated_at: "2026-12-13T22:44:34.225Z"
+generated_at: "2026-12-13T22:45:56.788Z"
 status: "active"
 ---
 

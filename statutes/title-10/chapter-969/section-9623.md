@@ -3,9 +3,9 @@ title: "Section 9623 - Repealed. Pub. L. 105–261, div. A, title III, § 366(a)
 usc_title: 10
 usc_section: "9623"
 chapter: 969
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9623"
-generated_at: "2026-12-13T22:44:17.137Z"
+generated_at: "2026-12-13T22:45:39.500Z"
 status: "repealed"
 ---
 

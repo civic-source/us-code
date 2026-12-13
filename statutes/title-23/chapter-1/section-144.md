@@ -3,9 +3,9 @@ title: "Section 144 - National bridge and tunnel inventory and inspection standa
 usc_title: 23
 usc_section: "144"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 144"
-generated_at: "2026-12-13T22:44:32.056Z"
+generated_at: "2026-12-13T22:45:53.924Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 971e - Violations"
 usc_title: 16
 usc_section: "971e"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 971e"
-generated_at: "2026-12-13T22:44:29.112Z"
+generated_at: "2026-12-13T22:45:50.910Z"
 status: "active"
 ---
 

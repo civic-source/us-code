@@ -3,9 +3,9 @@ title: "Section 78e - Transactions on unregistered exchanges"
 usc_title: 15
 usc_section: "78e"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78e"
-generated_at: "2026-12-13T22:44:21.983Z"
+generated_at: "2026-12-13T22:45:44.502Z"
 status: "active"
 ---
 

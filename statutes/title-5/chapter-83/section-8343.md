@@ -3,9 +3,9 @@ title: "Section 8343 - Additional annuities; voluntary contributions"
 usc_title: 5
 usc_section: "8343"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8343"
-generated_at: "2026-12-13T22:44:09.143Z"
+generated_at: "2026-12-13T22:45:31.578Z"
 status: "active"
 ---
 

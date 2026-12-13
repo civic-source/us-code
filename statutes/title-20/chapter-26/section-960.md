@@ -3,9 +3,9 @@ title: "Section 960 - Authorization of appropriations"
 usc_title: 20
 usc_section: "960"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 960"
-generated_at: "2026-12-13T22:44:27.025Z"
+generated_at: "2026-12-13T22:45:48.698Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 381 - Consolidated budget"
 usc_title: 10
 usc_section: "381"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 381"
-generated_at: "2026-12-13T22:44:16.117Z"
+generated_at: "2026-12-13T22:45:38.492Z"
 status: "active"
 ---
 

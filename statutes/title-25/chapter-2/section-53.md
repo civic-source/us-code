@@ -3,9 +3,9 @@ title: "Section 53 - Disbursing officers; acting clerks"
 usc_title: 25
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 53"
-generated_at: "2026-12-13T22:44:31.521Z"
+generated_at: "2026-12-13T22:45:54.401Z"
 status: "active"
 ---
 

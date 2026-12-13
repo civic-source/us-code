@@ -3,9 +3,9 @@ title: "Section 927 - Art. 127. Extortion"
 usc_title: 10
 usc_section: "927"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 927"
-generated_at: "2026-12-13T22:44:16.254Z"
+generated_at: "2026-12-13T22:45:38.628Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2414 - Congressional intent in construction of laws"
 usc_title: 25
 usc_section: "2414"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2414"
-generated_at: "2026-12-13T22:44:31.653Z"
+generated_at: "2026-12-13T22:45:54.531Z"
 status: "active"
 ---
 

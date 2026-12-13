@@ -3,9 +3,9 @@ title: "Section 6327 - Repealed. Pub. L. 101–440, § 4(c)(1), Oct. 18, 1990, 1
 usc_title: 42
 usc_section: "6327"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6327"
-generated_at: "2026-12-13T22:44:59.558Z"
+generated_at: "2026-12-13T22:46:20.269Z"
 status: "repealed"
 ---
 

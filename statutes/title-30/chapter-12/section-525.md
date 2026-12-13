@@ -3,9 +3,9 @@ title: "Section 525 - Future location of claims on mineral lands"
 usc_title: 30
 usc_section: "525"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 525"
-generated_at: "2026-12-13T22:44:37.099Z"
+generated_at: "2026-12-13T22:45:58.971Z"
 status: "active"
 ---
 

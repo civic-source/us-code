@@ -3,9 +3,9 @@ title: "Section 207 - Conditions of lease"
 usc_title: 30
 usc_section: "207"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 207"
-generated_at: "2026-12-13T22:44:37.089Z"
+generated_at: "2026-12-13T22:45:58.962Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2702 - Elements of liability"
 usc_title: 33
 usc_section: "2702"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2702"
-generated_at: "2026-12-13T22:44:45.010Z"
+generated_at: "2026-12-13T22:46:07.467Z"
 status: "active"
 ---
 

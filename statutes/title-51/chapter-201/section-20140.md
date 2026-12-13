@@ -3,9 +3,9 @@ title: "Section 20140 - Appropriations"
 usc_title: 51
 usc_section: "20140"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20140"
-generated_at: "2026-12-13T22:45:08.069Z"
+generated_at: "2026-12-13T22:46:28.405Z"
 status: "active"
 ---
 

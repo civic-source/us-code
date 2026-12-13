@@ -3,9 +3,9 @@ title: "Section 947 - Repealed. Pub. L. 98–426, § 25, Sept. 28, 1984, 98 Stat
 usc_title: 33
 usc_section: "947"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 947"
-generated_at: "2026-12-13T22:44:44.870Z"
+generated_at: "2026-12-13T22:46:07.324Z"
 status: "repealed"
 ---
 

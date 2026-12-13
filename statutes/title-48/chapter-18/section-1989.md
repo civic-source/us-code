@@ -3,9 +3,9 @@ title: "Section 1989 - Additional authorities"
 usc_title: 48
 usc_section: "1989"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1989"
-generated_at: "2026-12-13T22:45:06.085Z"
+generated_at: "2026-12-13T22:46:23.206Z"
 status: "active"
 ---
 

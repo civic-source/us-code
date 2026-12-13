@@ -3,9 +3,9 @@ title: "Section 49d - Miners’ regulations for recording notices in Alaska; cer
 usc_title: 30
 usc_section: "49d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 49d"
-generated_at: "2026-12-13T22:44:37.078Z"
+generated_at: "2026-12-13T22:45:58.952Z"
 status: "active"
 ---
 

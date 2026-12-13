@@ -3,9 +3,9 @@ title: "Section 1278 - Restrictions on water resources projects"
 usc_title: 16
 usc_section: "1278"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1278"
-generated_at: "2026-12-13T22:44:29.170Z"
+generated_at: "2026-12-13T22:45:50.970Z"
 status: "active"
 ---
 

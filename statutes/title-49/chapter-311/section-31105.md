@@ -3,9 +3,9 @@ title: "Section 31105 - Employee protections"
 usc_title: 49
 usc_section: "31105"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31105"
-generated_at: "2026-12-13T22:45:05.283Z"
+generated_at: "2026-12-13T22:46:25.300Z"
 status: "active"
 ---
 

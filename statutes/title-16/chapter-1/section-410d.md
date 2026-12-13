@@ -3,9 +3,9 @@ title: "Section 410d - Acceptance and protection of property pending establishme
 usc_title: 16
 usc_section: "410d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410d"
-generated_at: "2026-12-13T22:44:28.772Z"
+generated_at: "2026-12-13T22:45:50.558Z"
 status: "active"
 ---
 

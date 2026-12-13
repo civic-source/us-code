@@ -3,9 +3,9 @@ title: "Section 416 - Laws applicable to withdrawn lands; restoration to entry"
 usc_title: 43
 usc_section: "416"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 416"
-generated_at: "2026-12-13T22:44:50.950Z"
+generated_at: "2026-12-13T22:46:13.910Z"
 status: "active"
 ---
 

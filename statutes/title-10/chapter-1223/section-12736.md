@@ -3,9 +3,9 @@ title: "Section 12736 - Service credited for retired pay benefits not excluded f
 usc_title: 10
 usc_section: "12736"
 chapter: 1223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12736"
-generated_at: "2026-12-13T22:44:17.194Z"
+generated_at: "2026-12-13T22:45:39.553Z"
 status: "active"
 ---
 

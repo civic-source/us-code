@@ -3,9 +3,9 @@ title: "Section 14103 - Oath of members"
 usc_title: 10
 usc_section: "14103"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14103"
-generated_at: "2026-12-13T22:44:17.197Z"
+generated_at: "2026-12-13T22:45:39.555Z"
 status: "active"
 ---
 

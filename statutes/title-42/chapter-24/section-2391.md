@@ -3,9 +3,9 @@ title: "Section 2391 - Assistance to governmental entities"
 usc_title: 42
 usc_section: "2391"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2391"
-generated_at: "2026-12-13T22:44:59.231Z"
+generated_at: "2026-12-13T22:46:19.941Z"
 status: "active"
 ---
 

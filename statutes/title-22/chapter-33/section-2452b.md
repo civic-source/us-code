@@ -3,9 +3,9 @@ title: "Section 2452b - Repealed. Pub. L. 119–60, div. E, title IV, § 5405, D
 usc_title: 22
 usc_section: "2452b"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2452b"
-generated_at: "2026-12-13T22:44:34.404Z"
+generated_at: "2026-12-13T22:45:56.960Z"
 status: "repealed"
 ---
 

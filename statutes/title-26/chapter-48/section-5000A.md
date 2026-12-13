@@ -3,9 +3,9 @@ title: "Section 5000A - Requirement to maintain minimum essential coverage"
 usc_title: 26
 usc_section: "5000A"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5000A"
-generated_at: "2026-12-13T22:44:41.274Z"
+generated_at: "2026-12-13T22:46:03.657Z"
 status: "active"
 ---
 

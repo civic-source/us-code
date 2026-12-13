@@ -3,9 +3,9 @@ title: "Section 2306 - Openness of meetings"
 usc_title: 41
 usc_section: "2306"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2306"
-generated_at: "2026-12-13T22:44:50.328Z"
+generated_at: "2026-12-13T22:46:12.638Z"
 status: "active"
 ---
 

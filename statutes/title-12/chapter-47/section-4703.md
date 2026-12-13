@@ -3,9 +3,9 @@ title: "Section 4703 - Establishment of national Fund for community development 
 usc_title: 12
 usc_section: "4703"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4703"
-generated_at: "2026-12-13T22:44:20.640Z"
+generated_at: "2026-12-13T22:45:43.181Z"
 status: "active"
 ---
 

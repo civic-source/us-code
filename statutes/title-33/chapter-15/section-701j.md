@@ -3,9 +3,9 @@ title: "Section 701j - Installation in dams of facilities for future development
 usc_title: 33
 usc_section: "701j"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701j"
-generated_at: "2026-12-13T22:44:44.837Z"
+generated_at: "2026-12-13T22:46:07.290Z"
 status: "active"
 ---
 

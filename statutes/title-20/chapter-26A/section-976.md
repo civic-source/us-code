@@ -3,9 +3,9 @@ title: "Section 976 - Authorization of appropriations"
 usc_title: 20
 usc_section: "976"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 976"
-generated_at: "2026-12-13T22:44:27.027Z"
+generated_at: "2026-12-13T22:45:48.700Z"
 status: "active"
 ---
 

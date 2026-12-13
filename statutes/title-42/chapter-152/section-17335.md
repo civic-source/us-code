@@ -3,9 +3,9 @@ title: "Section 17335 - Actions by United States Trade and Development Agency"
 usc_title: 42
 usc_section: "17335"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17335"
-generated_at: "2026-12-13T22:45:00.101Z"
+generated_at: "2026-12-13T22:46:20.819Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 520 - Review of findings and orders"
 usc_title: 33
 usc_section: "520"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 520"
-generated_at: "2026-12-13T22:44:44.812Z"
+generated_at: "2026-12-13T22:46:07.264Z"
 status: "active"
 ---
 

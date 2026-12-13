@@ -3,9 +3,9 @@ title: "Section 127a - Operations for which funds are not provided in advance: f
 usc_title: 10
 usc_section: "127a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 127a"
-generated_at: "2026-12-13T22:44:16.032Z"
+generated_at: "2026-12-13T22:45:38.408Z"
 status: "active"
 ---
 

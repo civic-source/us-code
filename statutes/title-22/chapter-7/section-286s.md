@@ -3,9 +3,9 @@ title: "Section 286s - Consideration of basic human needs in economic adjustment
 usc_title: 22
 usc_section: "286s"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286s"
-generated_at: "2026-12-13T22:44:34.172Z"
+generated_at: "2026-12-13T22:45:56.737Z"
 status: "active"
 ---
 

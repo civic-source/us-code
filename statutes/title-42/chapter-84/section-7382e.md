@@ -3,9 +3,9 @@ title: "Section 7382e - Waste management education research consortium (WERC)"
 usc_title: 42
 usc_section: "7382e"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7382e"
-generated_at: "2026-12-13T22:44:59.640Z"
+generated_at: "2026-12-13T22:46:20.365Z"
 status: "active"
 ---
 

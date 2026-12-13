@@ -3,9 +3,9 @@ title: "Section 70507 - Restrictions"
 usc_title: 36
 usc_section: "70507"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70507"
-generated_at: "2026-12-13T22:44:47.274Z"
+generated_at: "2026-12-13T22:46:09.296Z"
 status: "active"
 ---
 

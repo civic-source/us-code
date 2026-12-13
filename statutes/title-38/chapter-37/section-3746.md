@@ -3,9 +3,9 @@ title: "Section 3746 - Maturity of loans"
 usc_title: 38
 usc_section: "3746"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3746"
-generated_at: "2026-12-13T22:44:48.416Z"
+generated_at: "2026-12-13T22:46:10.417Z"
 status: "active"
 ---
 

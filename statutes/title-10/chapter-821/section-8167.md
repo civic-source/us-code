@@ -3,9 +3,9 @@ title: "Section 8167 - Requirement of exemplary conduct"
 usc_title: 10
 usc_section: "8167"
 chapter: 821
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8167"
-generated_at: "2026-12-13T22:44:17.000Z"
+generated_at: "2026-12-13T22:45:39.368Z"
 status: "active"
 ---
 

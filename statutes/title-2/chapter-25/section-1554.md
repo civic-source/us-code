@@ -3,9 +3,9 @@ title: "Section 1554 - Annual report to Congress regarding Federal court rulings
 usc_title: 2
 usc_section: "1554"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1554"
-generated_at: "2026-12-13T22:44:07.781Z"
+generated_at: "2026-12-13T22:45:32.265Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8123 - Procurement of prosthetic appliances"
 usc_title: 38
 usc_section: "8123"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8123"
-generated_at: "2026-12-13T22:44:48.539Z"
+generated_at: "2026-12-13T22:46:10.530Z"
 status: "active"
 ---
 

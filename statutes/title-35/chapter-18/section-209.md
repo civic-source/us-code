@@ -3,9 +3,9 @@ title: "Section 209 - Licensing federally owned inventions"
 usc_title: 35
 usc_section: "209"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 209"
-generated_at: "2026-12-13T22:44:43.075Z"
+generated_at: "2026-12-13T22:46:05.405Z"
 status: "active"
 ---
 

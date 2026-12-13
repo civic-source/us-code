@@ -3,9 +3,9 @@ title: "Section 3227d - National Intelligence University acceptance of grants"
 usc_title: 50
 usc_section: "3227d"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3227d"
-generated_at: "2026-12-13T22:45:03.828Z"
+generated_at: "2026-12-13T22:46:26.547Z"
 status: "active"
 ---
 

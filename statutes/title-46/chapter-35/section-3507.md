@@ -3,9 +3,9 @@ title: "Section 3507 - Passenger vessel security and safety requirements"
 usc_title: 46
 usc_section: "3507"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3507"
-generated_at: "2026-12-13T22:45:02.825Z"
+generated_at: "2026-12-13T22:46:23.689Z"
 status: "active"
 ---
 

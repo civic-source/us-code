@@ -3,9 +3,9 @@ title: "Section 5 - Voluntary public access and habitat incentive program"
 usc_title: 16
 usc_section: "5"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:29.346Z"
+generated_at: "2026-12-13T22:45:51.135Z"
 status: "active"
 ---
 

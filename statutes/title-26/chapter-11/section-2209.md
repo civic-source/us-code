@@ -3,9 +3,9 @@ title: "Section 2209 - Certain residents of possessions considered nonresidents 
 usc_title: 26
 usc_section: "2209"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2209"
-generated_at: "2026-12-13T22:44:41.133Z"
+generated_at: "2026-12-13T22:46:03.509Z"
 status: "active"
 ---
 

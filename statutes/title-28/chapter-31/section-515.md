@@ -3,9 +3,9 @@ title: "Section 515 - Authority for legal proceedings; commission, oath, and sal
 usc_title: 28
 usc_section: "515"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 515"
-generated_at: "2026-12-13T22:44:36.696Z"
+generated_at: "2026-12-13T22:46:00.141Z"
 status: "active"
 ---
 

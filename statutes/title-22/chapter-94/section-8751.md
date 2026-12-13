@@ -3,9 +3,9 @@ title: "Section 8751 - Codification of sanctions with respect to grave human rig
 usc_title: 22
 usc_section: "8751"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8751"
-generated_at: "2026-12-13T22:44:34.729Z"
+generated_at: "2026-12-13T22:45:57.309Z"
 status: "active"
 ---
 

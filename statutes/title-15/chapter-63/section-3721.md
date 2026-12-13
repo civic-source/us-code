@@ -3,9 +3,9 @@ title: "Section 3721 - Federal loan guarantees for innovative technologies in ma
 usc_title: 15
 usc_section: "3721"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3721"
-generated_at: "2026-12-13T22:44:22.440Z"
+generated_at: "2026-12-13T22:45:44.931Z"
 status: "active"
 ---
 

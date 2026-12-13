@@ -3,9 +3,9 @@ title: "Section 10174 - Consideration in siting facilities"
 usc_title: 42
 usc_section: "10174"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10174"
-generated_at: "2026-12-13T22:44:59.843Z"
+generated_at: "2026-12-13T22:46:20.565Z"
 status: "active"
 ---
 

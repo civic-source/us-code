@@ -3,9 +3,9 @@ title: "Section 1056 - Form and payment of benefits"
 usc_title: 29
 usc_section: "1056"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1056"
-generated_at: "2026-12-13T22:44:37.828Z"
+generated_at: "2026-12-13T22:45:59.601Z"
 status: "active"
 ---
 

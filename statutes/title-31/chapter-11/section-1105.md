@@ -3,9 +3,9 @@ title: "Section 1105 - Budget contents and submission to Congress"
 usc_title: 31
 usc_section: "1105"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1105"
-generated_at: "2026-12-13T22:44:43.474Z"
+generated_at: "2026-12-13T22:46:06.567Z"
 status: "active"
 ---
 

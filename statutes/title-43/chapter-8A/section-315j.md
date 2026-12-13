@@ -3,9 +3,9 @@ title: "Section 315j - Appropriation of moneys received; application of public-l
 usc_title: 43
 usc_section: "315j"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315j"
-generated_at: "2026-12-13T22:44:50.930Z"
+generated_at: "2026-12-13T22:46:13.884Z"
 status: "active"
 ---
 

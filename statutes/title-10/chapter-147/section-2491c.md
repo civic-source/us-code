@@ -3,9 +3,9 @@ title: "Section 2491c - Retention of morale, welfare, and recreation funds by mi
 usc_title: 10
 usc_section: "2491c"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2491c"
-generated_at: "2026-12-13T22:44:16.606Z"
+generated_at: "2026-12-13T22:45:38.984Z"
 status: "active"
 ---
 

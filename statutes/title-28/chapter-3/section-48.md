@@ -3,9 +3,9 @@ title: "Section 48 - Terms of court"
 usc_title: 28
 usc_section: "48"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 48"
-generated_at: "2026-12-13T22:44:36.624Z"
+generated_at: "2026-12-13T22:46:00.081Z"
 status: "active"
 ---
 

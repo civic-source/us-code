@@ -3,9 +3,9 @@ title: "Section 54 - Soda Springs Desert Study Center"
 usc_title: 16
 usc_section: "54"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 54"
-generated_at: "2026-12-13T22:44:28.800Z"
+generated_at: "2026-12-13T22:45:50.588Z"
 status: "active"
 ---
 

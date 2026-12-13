@@ -3,9 +3,9 @@ title: "Section 3621 - Tribal justice systems"
 usc_title: 25
 usc_section: "3621"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3621"
-generated_at: "2026-12-13T22:44:31.684Z"
+generated_at: "2026-12-13T22:45:54.561Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80501 - Definition"
 usc_title: 36
 usc_section: "80501"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 80501"
-generated_at: "2026-12-13T22:44:47.279Z"
+generated_at: "2026-12-13T22:46:09.302Z"
 status: "active"
 ---
 

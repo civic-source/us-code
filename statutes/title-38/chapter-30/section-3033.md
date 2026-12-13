@@ -3,9 +3,9 @@ title: "Section 3033 - Bar to duplication of educational assistance benefits"
 usc_title: 38
 usc_section: "3033"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3033"
-generated_at: "2026-12-13T22:44:48.339Z"
+generated_at: "2026-12-13T22:46:10.340Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5301 - Policies and purposes"
 usc_title: 49
 usc_section: "5301"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5301"
-generated_at: "2026-12-13T22:45:05.080Z"
+generated_at: "2026-12-13T22:46:25.099Z"
 status: "active"
 ---
 

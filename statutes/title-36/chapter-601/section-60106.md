@@ -3,9 +3,9 @@ title: "Section 60106 - Powers"
 usc_title: 36
 usc_section: "60106"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 60106"
-generated_at: "2026-12-13T22:44:47.265Z"
+generated_at: "2026-12-13T22:46:09.292Z"
 status: "active"
 ---
 

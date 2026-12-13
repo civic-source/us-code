@@ -3,9 +3,9 @@ title: "Section 605 - Repealed. Aug. 23, 1935, ch. 614, title III, § 329, 49 St
 usc_title: 12
 usc_section: "605"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 605"
-generated_at: "2026-12-13T22:44:20.252Z"
+generated_at: "2026-12-13T22:45:42.804Z"
 status: "repealed"
 ---
 

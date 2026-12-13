@@ -3,9 +3,9 @@ title: "Section 1001 - Appointment and status"
 usc_title: 39
 usc_section: "1001"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 1001"
-generated_at: "2026-12-13T22:44:46.464Z"
+generated_at: "2026-12-13T22:46:08.859Z"
 status: "active"
 ---
 

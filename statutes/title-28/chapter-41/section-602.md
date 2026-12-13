@@ -3,9 +3,9 @@ title: "Section 602 - Employees"
 usc_title: 28
 usc_section: "602"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 602"
-generated_at: "2026-12-13T22:44:36.723Z"
+generated_at: "2026-12-13T22:46:00.168Z"
 status: "active"
 ---
 

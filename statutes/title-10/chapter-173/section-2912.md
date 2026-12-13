@@ -3,9 +3,9 @@ title: "Section 2912 - Availability and use of energy cost savings"
 usc_title: 10
 usc_section: "2912"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2912"
-generated_at: "2026-12-13T22:44:16.729Z"
+generated_at: "2026-12-13T22:45:39.099Z"
 status: "active"
 ---
 

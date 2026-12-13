@@ -3,9 +3,9 @@ title: "Section 767 - Transitional and savings provisions"
 usc_title: 15
 usc_section: "767"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 767"
-generated_at: "2026-12-13T22:44:22.238Z"
+generated_at: "2026-12-13T22:45:44.739Z"
 status: "active"
 ---
 

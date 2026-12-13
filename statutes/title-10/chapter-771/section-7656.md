@@ -3,9 +3,9 @@ title: "Section 7656 - Aircraft and equipment: civilian aviation schools"
 usc_title: 10
 usc_section: "7656"
 chapter: 771
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7656"
-generated_at: "2026-12-13T22:44:16.971Z"
+generated_at: "2026-12-13T22:45:39.342Z"
 status: "active"
 ---
 

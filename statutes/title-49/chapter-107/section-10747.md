@@ -3,9 +3,9 @@ title: "Section 10747 - Designation of certain routes by shippers"
 usc_title: 49
 usc_section: "10747"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 10747"
-generated_at: "2026-12-13T22:45:05.149Z"
+generated_at: "2026-12-13T22:46:25.165Z"
 status: "active"
 ---
 

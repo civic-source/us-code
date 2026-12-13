@@ -3,9 +3,9 @@ title: "Section 16298e - Carbon dioxide removal task force and report"
 usc_title: 42
 usc_section: "16298e"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16298e"
-generated_at: "2026-12-13T22:45:00.058Z"
+generated_at: "2026-12-13T22:46:20.778Z"
 status: "active"
 ---
 

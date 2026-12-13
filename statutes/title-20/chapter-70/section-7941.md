@@ -3,9 +3,9 @@ title: "Section 7941 - Short title"
 usc_title: 20
 usc_section: "7941"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7941"
-generated_at: "2026-12-13T22:44:27.415Z"
+generated_at: "2026-12-13T22:45:49.085Z"
 status: "active"
 ---
 

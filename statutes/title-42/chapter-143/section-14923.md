@@ -3,9 +3,9 @@ title: "Section 14923 - Standards and procedures for providing accreditation or 
 usc_title: 42
 usc_section: "14923"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14923"
-generated_at: "2026-12-13T22:45:00.008Z"
+generated_at: "2026-12-13T22:46:20.726Z"
 status: "active"
 ---
 

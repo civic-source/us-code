@@ -3,9 +3,9 @@ title: "Section 4338 - Divestment of estates, trusts, insurance policies, annuit
 usc_title: 50
 usc_section: "4338"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4338"
-generated_at: "2026-12-13T22:45:03.915Z"
+generated_at: "2026-12-13T22:46:26.634Z"
 status: "active"
 ---
 

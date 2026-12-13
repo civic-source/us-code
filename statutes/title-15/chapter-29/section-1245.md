@@ -3,9 +3,9 @@ title: "Section 1245 - Ballistic knives"
 usc_title: 15
 usc_section: "1245"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1245"
-generated_at: "2026-12-13T22:44:22.271Z"
+generated_at: "2026-12-13T22:45:44.770Z"
 status: "active"
 ---
 

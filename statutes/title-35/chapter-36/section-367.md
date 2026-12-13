@@ -3,9 +3,9 @@ title: "Section 367 - Actions of other authorities: Review"
 usc_title: 35
 usc_section: "367"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 367"
-generated_at: "2026-12-13T22:44:43.086Z"
+generated_at: "2026-12-13T22:46:05.422Z"
 status: "active"
 ---
 

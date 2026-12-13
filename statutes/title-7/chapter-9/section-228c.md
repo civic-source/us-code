@@ -3,9 +3,9 @@ title: "Section 228c - Federal preemption of State and local requirements"
 usc_title: 7
 usc_section: "228c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 228c"
-generated_at: "2026-12-13T22:44:12.699Z"
+generated_at: "2026-12-13T22:45:35.467Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1010 - Other administrative provisions"
 usc_title: 42
 usc_section: "1010"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1010"
-generated_at: "2026-12-13T22:44:58.395Z"
+generated_at: "2026-12-13T22:46:19.090Z"
 status: "active"
 ---
 

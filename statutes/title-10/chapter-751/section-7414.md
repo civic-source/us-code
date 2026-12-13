@@ -3,9 +3,9 @@ title: "Section 7414 - Degree granting authority for United States Army Command 
 usc_title: 10
 usc_section: "7414"
 chapter: 751
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7414"
-generated_at: "2026-12-13T22:44:16.948Z"
+generated_at: "2026-12-13T22:45:39.319Z"
 status: "active"
 ---
 

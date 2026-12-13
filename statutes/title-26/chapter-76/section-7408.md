@@ -3,9 +3,9 @@ title: "Section 7408 - Actions to enjoin specified conduct related to tax shelte
 usc_title: 26
 usc_section: "7408"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7408"
-generated_at: "2026-12-13T22:44:41.486Z"
+generated_at: "2026-12-13T22:46:03.904Z"
 status: "active"
 ---
 

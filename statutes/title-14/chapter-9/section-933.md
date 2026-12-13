@@ -3,9 +3,9 @@ title: "Section 933 - Coast Guard ensigns and pennants"
 usc_title: 14
 usc_section: "933"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 933"
-generated_at: "2026-12-13T22:44:18.972Z"
+generated_at: "2026-12-13T22:45:41.781Z"
 status: "active"
 ---
 

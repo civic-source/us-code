@@ -3,9 +3,9 @@ title: "Section 16391 - Improved technology transfer of energy technologies"
 usc_title: 42
 usc_section: "16391"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16391"
-generated_at: "2026-12-13T22:45:00.066Z"
+generated_at: "2026-12-13T22:46:20.783Z"
 status: "active"
 ---
 

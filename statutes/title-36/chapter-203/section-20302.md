@@ -3,9 +3,9 @@ title: "Section 20302 - Purpose"
 usc_title: 36
 usc_section: "20302"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20302"
-generated_at: "2026-12-13T22:44:47.224Z"
+generated_at: "2026-12-13T22:46:09.249Z"
 status: "active"
 ---
 

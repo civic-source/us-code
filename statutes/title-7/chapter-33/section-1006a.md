@@ -3,9 +3,9 @@ title: "Section 1006a - Loans to homestead or desertland entrymen and purchasers
 usc_title: 7
 usc_section: "1006a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1006a"
-generated_at: "2026-12-13T22:44:12.760Z"
+generated_at: "2026-12-13T22:45:35.529Z"
 status: "active"
 ---
 

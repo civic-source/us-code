@@ -3,9 +3,9 @@ title: "Section 715h - Operation of State game laws"
 usc_title: 16
 usc_section: "715h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 715h"
-generated_at: "2026-12-13T22:44:29.038Z"
+generated_at: "2026-12-13T22:45:50.834Z"
 status: "active"
 ---
 

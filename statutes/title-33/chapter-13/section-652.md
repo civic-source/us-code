@@ -3,9 +3,9 @@ title: "Section 652 - Upper Mississippi River Management"
 usc_title: 33
 usc_section: "652"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 652"
-generated_at: "2026-12-13T22:44:44.827Z"
+generated_at: "2026-12-13T22:46:07.279Z"
 status: "active"
 ---
 

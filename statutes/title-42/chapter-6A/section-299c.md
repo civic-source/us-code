@@ -3,9 +3,9 @@ title: "Section 299c - Advisory Council for Healthcare Research and Quality"
 usc_title: 42
 usc_section: "299c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 299c"
-generated_at: "2026-12-13T22:44:58.012Z"
+generated_at: "2026-12-13T22:46:18.732Z"
 status: "active"
 ---
 

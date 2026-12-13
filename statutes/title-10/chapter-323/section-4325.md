@@ -3,9 +3,9 @@ title: "Section 4325 - Major weapon systems: assessment, management, and control
 usc_title: 10
 usc_section: "4325"
 chapter: 323
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4325"
-generated_at: "2026-12-13T22:44:16.836Z"
+generated_at: "2026-12-13T22:45:39.203Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 314 - Institution of inter partes review"
 usc_title: 35
 usc_section: "314"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 314"
-generated_at: "2026-12-13T22:44:43.082Z"
+generated_at: "2026-12-13T22:46:05.418Z"
 status: "active"
 ---
 

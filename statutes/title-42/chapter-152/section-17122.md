@@ -3,9 +3,9 @@ title: "Section 17122 - Research and development"
 usc_title: 42
 usc_section: "17122"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17122"
-generated_at: "2026-12-13T22:45:00.088Z"
+generated_at: "2026-12-13T22:46:20.808Z"
 status: "active"
 ---
 

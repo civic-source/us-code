@@ -3,9 +3,9 @@ title: "Section 2002 - Prohibitions on lie detector use"
 usc_title: 29
 usc_section: "2002"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2002"
-generated_at: "2026-12-13T22:44:37.910Z"
+generated_at: "2026-12-13T22:45:59.679Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 423 - Disability insurance benefit payments"
 usc_title: 42
 usc_section: "423"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 423"
-generated_at: "2026-12-13T22:44:58.278Z"
+generated_at: "2026-12-13T22:46:18.974Z"
 status: "active"
 ---
 

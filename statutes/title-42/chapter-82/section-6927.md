@@ -3,9 +3,9 @@ title: "Section 6927 - Inspections"
 usc_title: 42
 usc_section: "6927"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6927"
-generated_at: "2026-12-13T22:44:59.599Z"
+generated_at: "2026-12-13T22:46:20.324Z"
 status: "active"
 ---
 

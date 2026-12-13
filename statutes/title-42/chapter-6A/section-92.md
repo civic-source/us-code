@@ -3,9 +3,9 @@ title: "Section 92 - Regulations"
 usc_title: 42
 usc_section: "92"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 92"
-generated_at: "2026-12-13T22:44:58.166Z"
+generated_at: "2026-12-13T22:46:18.864Z"
 status: "active"
 ---
 

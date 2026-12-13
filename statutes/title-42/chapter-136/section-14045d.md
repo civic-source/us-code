@@ -3,9 +3,9 @@ title: "Section 14045d - Transferred"
 usc_title: 42
 usc_section: "14045d"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14045d"
-generated_at: "2026-12-13T22:45:00.001Z"
+generated_at: "2026-12-13T22:46:20.720Z"
 status: "transferred"
 ---
 

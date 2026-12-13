@@ -3,9 +3,9 @@ title: "Section 1365 - Repealed. Pub. L. 87–794, title II, § 257(e)(1), Oct. 
 usc_title: 19
 usc_section: "1365"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1365"
-generated_at: "2026-12-13T22:44:25.761Z"
+generated_at: "2026-12-13T22:45:47.168Z"
 status: "repealed"
 ---
 

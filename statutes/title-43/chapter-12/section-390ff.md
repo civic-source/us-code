@@ -3,9 +3,9 @@ title: "Section 390ff - Certification of compliance"
 usc_title: 43
 usc_section: "390ff"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390ff"
-generated_at: "2026-12-13T22:44:50.946Z"
+generated_at: "2026-12-13T22:46:13.906Z"
 status: "active"
 ---
 

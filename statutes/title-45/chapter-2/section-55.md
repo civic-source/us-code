@@ -3,9 +3,9 @@ title: "Section 55 - Contract, rule, regulation, or device exempting from liabil
 usc_title: 45
 usc_section: "55"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 55"
-generated_at: "2026-12-13T22:44:51.392Z"
+generated_at: "2026-12-13T22:46:21.190Z"
 status: "active"
 ---
 

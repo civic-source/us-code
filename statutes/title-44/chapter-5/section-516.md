@@ -3,9 +3,9 @@ title: "Section 516 - Liability of defaulting contractor"
 usc_title: 44
 usc_section: "516"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 516"
-generated_at: "2026-12-13T22:44:50.535Z"
+generated_at: "2026-12-13T22:46:21.470Z"
 status: "active"
 ---
 

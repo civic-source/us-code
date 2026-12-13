@@ -3,9 +3,9 @@ title: "Section 30C - Alternative fuel vehicle refueling property credit"
 usc_title: 26
 usc_section: "30C"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 30C"
-generated_at: "2026-12-13T22:44:40.399Z"
+generated_at: "2026-12-13T22:46:02.765Z"
 status: "active"
 ---
 

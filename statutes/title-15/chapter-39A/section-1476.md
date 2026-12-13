@@ -3,9 +3,9 @@ title: "Section 1476 - Preemption of Federal standards"
 usc_title: 15
 usc_section: "1476"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1476"
-generated_at: "2026-12-13T22:44:22.284Z"
+generated_at: "2026-12-13T22:45:44.785Z"
 status: "active"
 ---
 

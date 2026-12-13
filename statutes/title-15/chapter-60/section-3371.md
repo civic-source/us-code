@@ -3,9 +3,9 @@ title: "Section 3371 - Authorization of certain sales and transportation"
 usc_title: 15
 usc_section: "3371"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3371"
-generated_at: "2026-12-13T22:44:22.424Z"
+generated_at: "2026-12-13T22:45:44.918Z"
 status: "active"
 ---
 

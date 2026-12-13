@@ -3,9 +3,9 @@ title: "Section 526a - Repealed. Pub. L. 100–17, title I, § 135(f), Apr. 2, 1
 usc_title: 33
 usc_section: "526a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 526a"
-generated_at: "2026-12-13T22:44:44.813Z"
+generated_at: "2026-12-13T22:46:07.264Z"
 status: "repealed"
 ---
 

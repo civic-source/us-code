@@ -3,9 +3,9 @@ title: "Section 6324 - Definitions"
 usc_title: 22
 usc_section: "6324"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6324"
-generated_at: "2026-12-13T22:44:34.646Z"
+generated_at: "2026-12-13T22:45:57.228Z"
 status: "active"
 ---
 

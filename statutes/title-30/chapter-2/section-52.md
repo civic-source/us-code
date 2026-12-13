@@ -3,9 +3,9 @@ title: "Section 52 - Patents or homesteads subject to vested and accrued water r
 usc_title: 30
 usc_section: "52"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 52"
-generated_at: "2026-12-13T22:44:37.079Z"
+generated_at: "2026-12-13T22:45:58.952Z"
 status: "active"
 ---
 

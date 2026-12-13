@@ -3,9 +3,9 @@ title: "Section 20156 - Railroad safety risk reduction program"
 usc_title: 49
 usc_section: "20156"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20156"
-generated_at: "2026-12-13T22:45:05.193Z"
+generated_at: "2026-12-13T22:46:25.212Z"
 status: "active"
 ---
 

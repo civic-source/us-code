@@ -3,9 +3,9 @@ title: "Section 2421 - Plantations and farms: operation, maintenance, and improv
 usc_title: 10
 usc_section: "2421"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2421"
-generated_at: "2026-12-13T22:44:16.592Z"
+generated_at: "2026-12-13T22:45:38.970Z"
 status: "active"
 ---
 

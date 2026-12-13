@@ -3,9 +3,9 @@ title: "Section 6244 - Repealed. Pub. L. 106–469, title I, § 103(16), Nov. 9,
 usc_title: 42
 usc_section: "6244"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6244"
-generated_at: "2026-12-13T22:44:59.529Z"
+generated_at: "2026-12-13T22:46:20.239Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3204 - Use of procedures other than competitive procedures"
 usc_title: 10
 usc_section: "3204"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3204"
-generated_at: "2026-12-13T22:44:16.746Z"
+generated_at: "2026-12-13T22:45:39.117Z"
 status: "active"
 ---
 

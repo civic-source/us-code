@@ -3,9 +3,9 @@ title: "Section 4115 - Longitudinal study of job counseling, training, and place
 usc_title: 38
 usc_section: "4115"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4115"
-generated_at: "2026-12-13T22:44:48.432Z"
+generated_at: "2026-12-13T22:46:10.430Z"
 status: "active"
 ---
 

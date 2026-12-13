@@ -3,9 +3,9 @@ title: "Section 8106 - Regulations"
 usc_title: 41
 usc_section: "8106"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8106"
-generated_at: "2026-12-13T22:44:50.364Z"
+generated_at: "2026-12-13T22:46:12.676Z"
 status: "active"
 ---
 

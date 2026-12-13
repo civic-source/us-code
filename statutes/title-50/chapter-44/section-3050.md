@@ -3,9 +3,9 @@ title: "Section 3050 - Annual report on hiring and retention of minority employe
 usc_title: 50
 usc_section: "3050"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3050"
-generated_at: "2026-12-13T22:45:03.796Z"
+generated_at: "2026-12-13T22:46:26.514Z"
 status: "active"
 ---
 

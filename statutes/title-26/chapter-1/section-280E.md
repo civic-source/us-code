@@ -3,9 +3,9 @@ title: "Section 280E - Expenditures in connection with the illegal sale of drugs
 usc_title: 26
 usc_section: "280E"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 280E"
-generated_at: "2026-12-13T22:44:40.701Z"
+generated_at: "2026-12-13T22:46:03.071Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4904 - Notice and hearings"
 usc_title: 7
 usc_section: "4904"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4904"
-generated_at: "2026-12-13T22:44:13.075Z"
+generated_at: "2026-12-13T22:45:35.848Z"
 status: "active"
 ---
 

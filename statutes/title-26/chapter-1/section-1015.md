@@ -3,9 +3,9 @@ title: "Section 1015 - Basis of property acquired by gifts and transfers in trus
 usc_title: 26
 usc_section: "1015"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1015"
-generated_at: "2026-12-13T22:44:41.027Z"
+generated_at: "2026-12-13T22:46:03.400Z"
 status: "active"
 ---
 

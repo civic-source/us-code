@@ -3,9 +3,9 @@ title: "Section 286nn - Approval of contributions for debt reductions for the po
 usc_title: 22
 usc_section: "286nn"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286nn"
-generated_at: "2026-12-13T22:44:34.175Z"
+generated_at: "2026-12-13T22:45:56.739Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7453 - Native American and Alaska Native language immersion scho
 usc_title: 20
 usc_section: "7453"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7453"
-generated_at: "2026-12-13T22:44:27.390Z"
+generated_at: "2026-12-13T22:45:49.060Z"
 status: "active"
 ---
 

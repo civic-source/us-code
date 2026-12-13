@@ -3,9 +3,9 @@ title: "Section 577e - Approval by National Forest Reservation Commission for ac
 usc_title: 16
 usc_section: "577e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 577e"
-generated_at: "2026-12-13T22:44:28.982Z"
+generated_at: "2026-12-13T22:45:50.777Z"
 status: "active"
 ---
 

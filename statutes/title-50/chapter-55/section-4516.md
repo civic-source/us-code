@@ -3,9 +3,9 @@ title: "Section 4516 - Designation of energy as a strategic and critical materia
 usc_title: 50
 usc_section: "4516"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4516"
-generated_at: "2026-12-13T22:45:03.919Z"
+generated_at: "2026-12-13T22:46:26.638Z"
 status: "active"
 ---
 

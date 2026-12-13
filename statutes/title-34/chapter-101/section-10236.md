@@ -3,9 +3,9 @@ title: "Section 10236 - District of Columbia matching fund source"
 usc_title: 34
 usc_section: "10236"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10236"
-generated_at: "2026-12-13T22:44:44.009Z"
+generated_at: "2026-12-13T22:46:06.003Z"
 status: "active"
 ---
 

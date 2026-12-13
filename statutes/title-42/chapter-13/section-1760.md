@@ -3,9 +3,9 @@ title: "Section 1760 - Miscellaneous provisions"
 usc_title: 42
 usc_section: "1760"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1760"
-generated_at: "2026-12-13T22:44:59.035Z"
+generated_at: "2026-12-13T22:46:19.765Z"
 status: "active"
 ---
 

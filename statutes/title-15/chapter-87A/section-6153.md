@@ -3,9 +3,9 @@ title: "Section 6153 - Federal Communications Commission do-not-call regulations
 usc_title: 15
 usc_section: "6153"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6153"
-generated_at: "2026-12-13T22:44:22.479Z"
+generated_at: "2026-12-13T22:45:44.968Z"
 status: "active"
 ---
 

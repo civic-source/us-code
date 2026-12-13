@@ -3,9 +3,9 @@ title: "Section 244 - Repealed. Pub. L. 103–382, title III, § 331(b), Oct. 20
 usc_title: 20
 usc_section: "244"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 244"
-generated_at: "2026-12-13T22:44:27.002Z"
+generated_at: "2026-12-13T22:45:48.673Z"
 status: "repealed"
 ---
 

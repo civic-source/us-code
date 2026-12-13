@@ -3,9 +3,9 @@ title: "Section 2039 - Annuities"
 usc_title: 26
 usc_section: "2039"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2039"
-generated_at: "2026-12-13T22:44:41.120Z"
+generated_at: "2026-12-13T22:46:03.497Z"
 status: "active"
 ---
 

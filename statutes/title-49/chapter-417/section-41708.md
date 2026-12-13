@@ -3,9 +3,9 @@ title: "Section 41708 - Reports"
 usc_title: 49
 usc_section: "41708"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41708"
-generated_at: "2026-12-13T22:45:05.395Z"
+generated_at: "2026-12-13T22:46:25.415Z"
 status: "active"
 ---
 

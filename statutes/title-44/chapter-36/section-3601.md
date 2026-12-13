@@ -3,9 +3,9 @@ title: "Section 3601 - Definitions"
 usc_title: 44
 usc_section: "3601"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3601"
-generated_at: "2026-12-13T22:44:50.591Z"
+generated_at: "2026-12-13T22:46:21.524Z"
 status: "active"
 ---
 

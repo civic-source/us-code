@@ -3,9 +3,9 @@ title: "Section 141 - Inspector General"
 usc_title: 10
 usc_section: "141"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 141"
-generated_at: "2026-12-13T22:44:16.058Z"
+generated_at: "2026-12-13T22:45:38.433Z"
 status: "active"
 ---
 

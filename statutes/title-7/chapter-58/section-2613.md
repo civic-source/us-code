@@ -3,9 +3,9 @@ title: "Section 2613 - Authority for issuance and amendment of plan"
 usc_title: 7
 usc_section: "2613"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2613"
-generated_at: "2026-12-13T22:44:13.014Z"
+generated_at: "2026-12-13T22:45:35.791Z"
 status: "active"
 ---
 

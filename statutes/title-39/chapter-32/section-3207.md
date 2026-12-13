@@ -3,9 +3,9 @@ title: "Section 3207 - Limit of weight of penalty mail; postage on overweight ma
 usc_title: 39
 usc_section: "3207"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3207"
-generated_at: "2026-12-13T22:44:46.487Z"
+generated_at: "2026-12-13T22:46:08.871Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7034 - Vice Chief of Staff"
 usc_title: 10
 usc_section: "7034"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7034"
-generated_at: "2026-12-13T22:44:16.922Z"
+generated_at: "2026-12-13T22:45:39.294Z"
 status: "active"
 ---
 

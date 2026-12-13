@@ -3,9 +3,9 @@ title: "Section 3373a - Repealed. Pub. L. 119–60, div. A, title XVI, § 1672(a
 usc_title: 50
 usc_section: "3373a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3373a"
-generated_at: "2026-12-13T22:45:03.857Z"
+generated_at: "2026-12-13T22:46:26.573Z"
 status: "repealed"
 ---
 

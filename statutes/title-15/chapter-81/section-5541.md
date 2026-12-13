@@ -3,9 +3,9 @@ title: "Section 5541 - Definitions"
 usc_title: 15
 usc_section: "5541"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5541"
-generated_at: "2026-12-13T22:44:22.474Z"
+generated_at: "2026-12-13T22:45:44.964Z"
 status: "active"
 ---
 

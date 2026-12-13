@@ -3,9 +3,9 @@ title: "Section 111 - Executive department; mission"
 usc_title: 6
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 111"
-generated_at: "2026-12-13T22:44:10.846Z"
+generated_at: "2026-12-13T22:45:39.884Z"
 status: "active"
 ---
 

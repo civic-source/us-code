@@ -3,9 +3,9 @@ title: "Section 1145 - Health benefits"
 usc_title: 10
 usc_section: "1145"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1145"
-generated_at: "2026-12-13T22:44:16.374Z"
+generated_at: "2026-12-13T22:45:38.748Z"
 status: "active"
 ---
 

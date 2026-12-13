@@ -3,9 +3,9 @@ title: "Section 18 - Omitted"
 usc_title: 25
 usc_section: "18"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 18"
-generated_at: "2026-12-13T22:44:31.569Z"
+generated_at: "2026-12-13T22:45:54.447Z"
 status: "omitted"
 ---
 

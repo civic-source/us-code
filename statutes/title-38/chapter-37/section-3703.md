@@ -3,9 +3,9 @@ title: "Section 3703 - Basic provisions relating to loan guaranty and insurance"
 usc_title: 38
 usc_section: "3703"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3703"
-generated_at: "2026-12-13T22:44:48.400Z"
+generated_at: "2026-12-13T22:46:10.399Z"
 status: "active"
 ---
 

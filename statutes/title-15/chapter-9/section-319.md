@@ -3,9 +3,9 @@ title: "Section 319 - Omitted"
 usc_title: 15
 usc_section: "319"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 319"
-generated_at: "2026-12-13T22:44:22.094Z"
+generated_at: "2026-12-13T22:45:44.611Z"
 status: "omitted"
 ---
 

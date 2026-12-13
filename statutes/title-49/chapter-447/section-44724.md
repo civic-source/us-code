@@ -3,9 +3,9 @@ title: "Section 44724 - Manipulation of flight controls"
 usc_title: 49
 usc_section: "44724"
 chapter: 447
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44724"
-generated_at: "2026-12-13T22:45:05.471Z"
+generated_at: "2026-12-13T22:46:25.498Z"
 status: "active"
 ---
 

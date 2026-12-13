@@ -3,9 +3,9 @@ title: "Section 304 - Class A and class B directors; selection"
 usc_title: 12
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 304"
-generated_at: "2026-12-13T22:44:20.230Z"
+generated_at: "2026-12-13T22:45:42.783Z"
 status: "active"
 ---
 

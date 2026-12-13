@@ -3,9 +3,9 @@ title: "Section 40706 - Exceptions"
 usc_title: 46
 usc_section: "40706"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 40706"
-generated_at: "2026-12-13T22:45:02.911Z"
+generated_at: "2026-12-13T22:46:23.776Z"
 status: "active"
 ---
 

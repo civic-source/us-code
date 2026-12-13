@@ -3,9 +3,9 @@ title: "Section 394 - Federal reserve banks as depositaries for and fiscal agent
 usc_title: 12
 usc_section: "394"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 394"
-generated_at: "2026-12-13T22:44:20.244Z"
+generated_at: "2026-12-13T22:45:42.796Z"
 status: "active"
 ---
 

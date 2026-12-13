@@ -3,9 +3,9 @@ title: "Section 461 - Determination of construction charges generally"
 usc_title: 43
 usc_section: "461"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 461"
-generated_at: "2026-12-13T22:44:50.956Z"
+generated_at: "2026-12-13T22:46:13.916Z"
 status: "active"
 ---
 

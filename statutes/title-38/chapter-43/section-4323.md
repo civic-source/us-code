@@ -3,9 +3,9 @@ title: "Section 4323 - Enforcement of rights with respect to a State or private 
 usc_title: 38
 usc_section: "4323"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4323"
-generated_at: "2026-12-13T22:44:48.440Z"
+generated_at: "2026-12-13T22:46:10.437Z"
 status: "active"
 ---
 

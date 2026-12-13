@@ -3,9 +3,9 @@ title: "Section 28 - Repealed. Aug. 2, 1956, ch. 887, § 4(a)(12)–(14), 70 Sta
 usc_title: 19
 usc_section: "28"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 28"
-generated_at: "2026-12-13T22:44:25.729Z"
+generated_at: "2026-12-13T22:45:47.136Z"
 status: "repealed"
 ---
 

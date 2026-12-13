@@ -3,9 +3,9 @@ title: "Section 3519a - Separation pay program for voluntary separation from ser
 usc_title: 50
 usc_section: "3519a"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3519a"
-generated_at: "2026-12-13T22:45:03.867Z"
+generated_at: "2026-12-13T22:46:26.586Z"
 status: "active"
 ---
 

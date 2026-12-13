@@ -3,9 +3,9 @@ title: "Section 12181 - Definitions"
 usc_title: 42
 usc_section: "12181"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12181"
-generated_at: "2026-12-13T22:44:59.906Z"
+generated_at: "2026-12-13T22:46:20.627Z"
 status: "active"
 ---
 

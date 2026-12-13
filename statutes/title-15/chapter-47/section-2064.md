@@ -3,9 +3,9 @@ title: "Section 2064 - Substantial product hazards"
 usc_title: 15
 usc_section: "2064"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2064"
-generated_at: "2026-12-13T22:44:22.366Z"
+generated_at: "2026-12-13T22:45:44.861Z"
 status: "active"
 ---
 

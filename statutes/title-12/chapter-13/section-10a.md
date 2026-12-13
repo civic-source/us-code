@@ -3,9 +3,9 @@ title: "Section 10a - Biennial survey of economic and housing market conditions"
 usc_title: 12
 usc_section: "10a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 10a"
-generated_at: "2026-12-13T22:44:20.334Z"
+generated_at: "2026-12-13T22:45:42.884Z"
 status: "active"
 ---
 

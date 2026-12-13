@@ -3,9 +3,9 @@ title: "Section 16359 - Competitive award of management contracts"
 usc_title: 42
 usc_section: "16359"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16359"
-generated_at: "2026-12-13T22:45:00.064Z"
+generated_at: "2026-12-13T22:46:20.781Z"
 status: "active"
 ---
 

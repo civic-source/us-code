@@ -3,9 +3,9 @@ title: "Section 176 - Promoting Resilient Operations for Transformative, Efficie
 usc_title: 23
 usc_section: "176"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 176"
-generated_at: "2026-12-13T22:44:32.077Z"
+generated_at: "2026-12-13T22:45:53.945Z"
 status: "active"
 ---
 

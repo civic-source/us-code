@@ -3,9 +3,9 @@ title: "Section 763b - Repealed. Pub. L. 109–34, § 2, July 12, 2005, 119 Stat
 usc_title: 47
 usc_section: "763b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 763b"
-generated_at: "2026-12-13T22:45:02.309Z"
+generated_at: "2026-12-13T22:46:27.042Z"
 status: "repealed"
 ---
 

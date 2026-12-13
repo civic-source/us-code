@@ -3,9 +3,9 @@ title: "Section 51a - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(2), (7
 usc_title: 22
 usc_section: "51a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 51a"
-generated_at: "2026-12-13T22:44:34.113Z"
+generated_at: "2026-12-13T22:45:56.688Z"
 status: "repealed"
 ---
 

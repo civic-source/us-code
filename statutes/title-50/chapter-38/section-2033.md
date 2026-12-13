@@ -3,9 +3,9 @@ title: "Section 2033 - Election of survivor benefits for certain former spouses 
 usc_title: 50
 usc_section: "2033"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2033"
-generated_at: "2026-12-13T22:45:03.733Z"
+generated_at: "2026-12-13T22:46:26.445Z"
 status: "active"
 ---
 

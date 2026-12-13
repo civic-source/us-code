@@ -3,9 +3,9 @@ title: "Section 441p - Transferred"
 usc_title: 50
 usc_section: "441p"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 441p"
-generated_at: "2026-12-13T22:45:03.650Z"
+generated_at: "2026-12-13T22:46:26.363Z"
 status: "transferred"
 ---
 

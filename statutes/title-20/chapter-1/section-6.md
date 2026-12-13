@@ -3,9 +3,9 @@ title: "Section 6 - Repealed. Pub. L. 91–230, title IV, § 401(d)(3), Apr. 13,
 usc_title: 20
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:26.971Z"
+generated_at: "2026-12-13T22:45:48.635Z"
 status: "repealed"
 ---
 

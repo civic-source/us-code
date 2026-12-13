@@ -3,9 +3,9 @@ title: "Section 9202 - Definitions"
 usc_title: 22
 usc_section: "9202"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9202"
-generated_at: "2026-12-13T22:44:34.743Z"
+generated_at: "2026-12-13T22:45:57.322Z"
 status: "active"
 ---
 

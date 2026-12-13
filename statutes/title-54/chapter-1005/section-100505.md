@@ -3,9 +3,9 @@ title: "Section 100505 - Periodic review of System"
 usc_title: 54
 usc_section: "100505"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100505"
-generated_at: "2026-12-13T22:45:07.619Z"
+generated_at: "2026-12-13T22:46:28.670Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5873 - Director of Office of Management and Budget; power to mak
 usc_title: 42
 usc_section: "5873"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5873"
-generated_at: "2026-12-13T22:44:59.511Z"
+generated_at: "2026-12-13T22:46:20.225Z"
 status: "active"
 ---
 

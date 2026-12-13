@@ -3,9 +3,9 @@ title: "Section 8908 - Coverage of restored employees and survivor or disability
 usc_title: 5
 usc_section: "8908"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8908"
-generated_at: "2026-12-13T22:44:09.210Z"
+generated_at: "2026-12-13T22:45:31.640Z"
 status: "active"
 ---
 

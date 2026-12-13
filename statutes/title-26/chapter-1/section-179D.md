@@ -3,9 +3,9 @@ title: "Section 179D - Energy efficient commercial buildings deduction"
 usc_title: 26
 usc_section: "179D"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 179D"
-generated_at: "2026-12-13T22:44:40.658Z"
+generated_at: "2026-12-13T22:46:03.026Z"
 status: "active"
 ---
 

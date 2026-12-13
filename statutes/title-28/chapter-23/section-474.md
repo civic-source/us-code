@@ -3,9 +3,9 @@ title: "Section 474 - Review of district court action"
 usc_title: 28
 usc_section: "474"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 474"
-generated_at: "2026-12-13T22:44:36.687Z"
+generated_at: "2026-12-13T22:46:00.134Z"
 status: "active"
 ---
 

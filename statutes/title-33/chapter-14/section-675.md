@@ -3,9 +3,9 @@ title: "Section 675 - Conditions precedent for commencement of mining operations
 usc_title: 33
 usc_section: "675"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 675"
-generated_at: "2026-12-13T22:44:44.829Z"
+generated_at: "2026-12-13T22:46:07.281Z"
 status: "active"
 ---
 

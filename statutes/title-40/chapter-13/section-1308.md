@@ -3,9 +3,9 @@ title: "Section 1308 - Disposition of unfit horses and mules"
 usc_title: 40
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 1308"
-generated_at: "2026-12-13T22:44:46.822Z"
+generated_at: "2026-12-13T22:46:10.865Z"
 status: "active"
 ---
 

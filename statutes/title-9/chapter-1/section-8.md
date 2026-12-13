@@ -3,9 +3,9 @@ title: "Section 8 - Proceedings begun by libel in admiralty and seizure of vesse
 usc_title: 9
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 8"
-generated_at: "2026-12-13T22:44:13.244Z"
+generated_at: "2026-12-13T22:45:39.611Z"
 status: "active"
 ---
 

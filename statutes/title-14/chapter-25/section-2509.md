@@ -3,9 +3,9 @@ title: "Section 2509 - Prohibition of certain involuntary administrative separat
 usc_title: 14
 usc_section: "2509"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2509"
-generated_at: "2026-12-13T22:44:19.002Z"
+generated_at: "2026-12-13T22:45:41.807Z"
 status: "active"
 ---
 

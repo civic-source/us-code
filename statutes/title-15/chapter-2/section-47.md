@@ -3,9 +3,9 @@ title: "Section 47 - Reference of suits under antitrust statutes to Commission"
 usc_title: 15
 usc_section: "47"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 47"
-generated_at: "2026-12-13T22:44:21.937Z"
+generated_at: "2026-12-13T22:45:44.460Z"
 status: "active"
 ---
 

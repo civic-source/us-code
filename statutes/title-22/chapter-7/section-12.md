@@ -3,9 +3,9 @@ title: "Section 12 - Seventh capital increase"
 usc_title: 22
 usc_section: "12"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 12"
-generated_at: "2026-12-13T22:44:34.196Z"
+generated_at: "2026-12-13T22:45:56.761Z"
 status: "active"
 ---
 

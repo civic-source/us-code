@@ -3,9 +3,9 @@ title: "Section 310 - Special pay: duty subject to hostile fire or imminent dang
 usc_title: 37
 usc_section: "310"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 310"
-generated_at: "2026-12-13T22:44:48.788Z"
+generated_at: "2026-12-13T22:46:11.170Z"
 status: "active"
 ---
 

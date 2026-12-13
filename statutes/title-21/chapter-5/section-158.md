@@ -3,9 +3,9 @@ title: "Section 158 - Offenses; punishment"
 usc_title: 21
 usc_section: "158"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 158"
-generated_at: "2026-12-13T22:44:32.640Z"
+generated_at: "2026-12-13T22:45:55.087Z"
 status: "active"
 ---
 

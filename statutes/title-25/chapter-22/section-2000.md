@@ -3,9 +3,9 @@ title: "Section 2000 - Declaration of policy"
 usc_title: 25
 usc_section: "2000"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2000"
-generated_at: "2026-12-13T22:44:31.634Z"
+generated_at: "2026-12-13T22:45:54.514Z"
 status: "active"
 ---
 

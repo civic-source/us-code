@@ -3,9 +3,9 @@ title: "Section 1259 - Constructive sales treatment for appreciated financial po
 usc_title: 26
 usc_section: "1259"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1259"
-generated_at: "2026-12-13T22:44:41.064Z"
+generated_at: "2026-12-13T22:46:03.436Z"
 status: "active"
 ---
 

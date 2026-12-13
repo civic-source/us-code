@@ -3,9 +3,9 @@ title: "Section 1561 - Complaints of sexual harassment: independent investigatio
 usc_title: 10
 usc_section: "1561"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1561"
-generated_at: "2026-12-13T22:44:16.446Z"
+generated_at: "2026-12-13T22:45:38.822Z"
 status: "active"
 ---
 

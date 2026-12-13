@@ -3,9 +3,9 @@ title: "Section 312 - Special pay: nuclear-qualified officers extending period o
 usc_title: 37
 usc_section: "312"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 312"
-generated_at: "2026-12-13T22:44:48.789Z"
+generated_at: "2026-12-13T22:46:11.171Z"
 status: "active"
 ---
 

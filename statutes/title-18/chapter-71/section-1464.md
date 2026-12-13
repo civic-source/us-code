@@ -3,9 +3,9 @@ title: "Section 1464 - Broadcasting obscene language"
 usc_title: 18
 usc_section: "1464"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1464"
-generated_at: "2026-12-13T22:44:25.010Z"
+generated_at: "2026-12-13T22:45:51.943Z"
 status: "active"
 ---
 

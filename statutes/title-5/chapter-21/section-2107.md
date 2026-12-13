@@ -3,9 +3,9 @@ title: "Section 2107 - Congressional employee"
 usc_title: 5
 usc_section: "2107"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2107"
-generated_at: "2026-12-13T22:44:08.873Z"
+generated_at: "2026-12-13T22:45:31.298Z"
 status: "active"
 ---
 

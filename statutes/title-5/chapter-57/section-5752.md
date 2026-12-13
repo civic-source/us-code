@@ -3,9 +3,9 @@ title: "Section 5752 - Travel expenses of Senior Executive Service candidates"
 usc_title: 5
 usc_section: "5752"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5752"
-generated_at: "2026-12-13T22:44:09.036Z"
+generated_at: "2026-12-13T22:45:31.467Z"
 status: "active"
 ---
 

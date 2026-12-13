@@ -3,9 +3,9 @@ title: "Section 1121 - Progress reviews and use of performance information"
 usc_title: 31
 usc_section: "1121"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1121"
-generated_at: "2026-12-13T22:44:43.487Z"
+generated_at: "2026-12-13T22:46:06.578Z"
 status: "active"
 ---
 

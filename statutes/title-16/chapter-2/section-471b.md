@@ -3,9 +3,9 @@ title: "Section 471b - Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21
 usc_title: 16
 usc_section: "471b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 471b"
-generated_at: "2026-12-13T22:44:28.942Z"
+generated_at: "2026-12-13T22:45:50.735Z"
 status: "repealed"
 ---
 

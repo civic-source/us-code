@@ -3,9 +3,9 @@ title: "Section 604a - Services provided by charitable, religious, or private or
 usc_title: 42
 usc_section: "604a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 604a"
-generated_at: "2026-12-13T22:44:58.304Z"
+generated_at: "2026-12-13T22:46:18.999Z"
 status: "active"
 ---
 

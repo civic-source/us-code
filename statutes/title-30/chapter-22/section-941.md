@@ -3,9 +3,9 @@ title: "Section 941 - Penalty for false statements or representations"
 usc_title: 30
 usc_section: "941"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 941"
-generated_at: "2026-12-13T22:44:37.122Z"
+generated_at: "2026-12-13T22:45:58.992Z"
 status: "active"
 ---
 

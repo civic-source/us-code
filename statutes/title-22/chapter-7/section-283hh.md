@@ -3,9 +3,9 @@ title: "Section 283hh - Effectiveness of agreement"
 usc_title: 22
 usc_section: "283hh"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283hh"
-generated_at: "2026-12-13T22:44:34.163Z"
+generated_at: "2026-12-13T22:45:56.728Z"
 status: "active"
 ---
 

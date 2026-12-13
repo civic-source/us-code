@@ -3,9 +3,9 @@ title: "Section 829 - Prescriptions"
 usc_title: 21
 usc_section: "829"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 829"
-generated_at: "2026-12-13T22:44:32.829Z"
+generated_at: "2026-12-13T22:45:55.274Z"
 status: "active"
 ---
 

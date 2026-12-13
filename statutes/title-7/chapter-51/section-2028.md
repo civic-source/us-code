@@ -3,9 +3,9 @@ title: "Section 2028 - Consolidated block grants for Puerto Rico and American Sa
 usc_title: 7
 usc_section: "2028"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2028"
-generated_at: "2026-12-13T22:44:12.975Z"
+generated_at: "2026-12-13T22:45:35.751Z"
 status: "active"
 ---
 

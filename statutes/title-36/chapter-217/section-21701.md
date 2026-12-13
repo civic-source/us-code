@@ -3,9 +3,9 @@ title: "Section 21701 - Organization"
 usc_title: 36
 usc_section: "21701"
 chapter: 217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21701"
-generated_at: "2026-12-13T22:44:47.237Z"
+generated_at: "2026-12-13T22:46:09.261Z"
 status: "active"
 ---
 

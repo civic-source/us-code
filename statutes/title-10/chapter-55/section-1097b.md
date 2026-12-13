@@ -3,9 +3,9 @@ title: "Section 1097b - TRICARE program: financial management"
 usc_title: 10
 usc_section: "1097b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1097b"
-generated_at: "2026-12-13T22:44:16.358Z"
+generated_at: "2026-12-13T22:45:38.732Z"
 status: "active"
 ---
 

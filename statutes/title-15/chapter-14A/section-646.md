@@ -3,9 +3,9 @@ title: "Section 646 - Liens"
 usc_title: 15
 usc_section: "646"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 646"
-generated_at: "2026-12-13T22:44:22.173Z"
+generated_at: "2026-12-13T22:45:44.684Z"
 status: "active"
 ---
 

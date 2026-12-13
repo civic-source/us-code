@@ -3,9 +3,9 @@ title: "Section 530A - Authorization of appropriations for travel and related ex
 usc_title: 28
 usc_section: "530A"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 530A"
-generated_at: "2026-12-13T22:44:36.702Z"
+generated_at: "2026-12-13T22:46:00.147Z"
 status: "active"
 ---
 

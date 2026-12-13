@@ -3,9 +3,9 @@ title: "Section 1931 - Disposition of filing fees"
 usc_title: 28
 usc_section: "1931"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1931"
-generated_at: "2026-12-13T22:44:36.789Z"
+generated_at: "2026-12-13T22:46:00.230Z"
 status: "active"
 ---
 

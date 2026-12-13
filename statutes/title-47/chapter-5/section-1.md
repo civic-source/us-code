@@ -3,9 +3,9 @@ title: "Section 1 - Duty to provide 9–1–1 and enhanced 9–1–1 service"
 usc_title: 47
 usc_section: "1"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1"
-generated_at: "2026-12-13T22:45:02.303Z"
+generated_at: "2026-12-13T22:46:27.036Z"
 status: "active"
 ---
 

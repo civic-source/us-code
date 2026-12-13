@@ -3,9 +3,9 @@ title: "Section 912 - Office of Rural Health Policy"
 usc_title: 42
 usc_section: "912"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 912"
-generated_at: "2026-12-13T22:44:58.393Z"
+generated_at: "2026-12-13T22:46:19.087Z"
 status: "active"
 ---
 

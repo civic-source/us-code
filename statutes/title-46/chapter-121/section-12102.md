@@ -3,9 +3,9 @@ title: "Section 12102 - Vessels requiring documentation"
 usc_title: 46
 usc_section: "12102"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12102"
-generated_at: "2026-12-13T22:45:02.874Z"
+generated_at: "2026-12-13T22:46:23.738Z"
 status: "active"
 ---
 

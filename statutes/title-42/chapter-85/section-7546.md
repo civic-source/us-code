@@ -3,9 +3,9 @@ title: "Section 7546 - Renewable fuel"
 usc_title: 42
 usc_section: "7546"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7546"
-generated_at: "2026-12-13T22:44:59.693Z"
+generated_at: "2026-12-13T22:46:20.418Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7173 - Initiation of rulemaking procedures before Commission"
 usc_title: 42
 usc_section: "7173"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7173"
-generated_at: "2026-12-13T22:44:59.626Z"
+generated_at: "2026-12-13T22:46:20.351Z"
 status: "active"
 ---
 

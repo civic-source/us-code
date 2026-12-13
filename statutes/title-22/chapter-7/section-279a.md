@@ -3,9 +3,9 @@ title: "Section 279a - Authorization of appropriations for payment of United Sta
 usc_title: 22
 usc_section: "279a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 279a"
-generated_at: "2026-12-13T22:44:34.157Z"
+generated_at: "2026-12-13T22:45:56.723Z"
 status: "active"
 ---
 

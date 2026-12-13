@@ -3,9 +3,9 @@ title: "Section 723 - Rights of partnership trustee against general partners"
 usc_title: 11
 usc_section: "723"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 723"
-generated_at: "2026-12-13T22:44:19.241Z"
+generated_at: "2026-12-13T22:45:41.389Z"
 status: "active"
 ---
 

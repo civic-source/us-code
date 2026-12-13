@@ -3,9 +3,9 @@ title: "Section 8573 - Report on Iranian petroleum and petroleum products export
 usc_title: 22
 usc_section: "8573"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8573"
-generated_at: "2026-12-13T22:44:34.721Z"
+generated_at: "2026-12-13T22:45:57.302Z"
 status: "active"
 ---
 

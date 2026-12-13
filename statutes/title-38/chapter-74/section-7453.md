@@ -3,9 +3,9 @@ title: "Section 7453 - Nurses: additional pay"
 usc_title: 38
 usc_section: "7453"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7453"
-generated_at: "2026-12-13T22:44:48.511Z"
+generated_at: "2026-12-13T22:46:10.503Z"
 status: "active"
 ---
 

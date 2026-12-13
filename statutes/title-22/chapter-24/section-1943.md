@@ -3,9 +3,9 @@ title: "Section 1943 - Authorization of appropriations; restrictions; reports to
 usc_title: 22
 usc_section: "1943"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1943"
-generated_at: "2026-12-13T22:44:34.263Z"
+generated_at: "2026-12-13T22:45:56.825Z"
 status: "active"
 ---
 

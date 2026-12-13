@@ -3,9 +3,9 @@ title: "Section 1 - Wildfire technology modernization"
 usc_title: 43
 usc_section: "1"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:51.065Z"
+generated_at: "2026-12-13T22:46:14.027Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1a - Recovery of expenditures under certain conditions"
 usc_title: 42
 usc_section: "1a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1a"
-generated_at: "2026-12-13T22:44:58.085Z"
+generated_at: "2026-12-13T22:46:18.784Z"
 status: "active"
 ---
 

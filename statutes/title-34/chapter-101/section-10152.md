@@ -3,9 +3,9 @@ title: "Section 10152 - Description"
 usc_title: 34
 usc_section: "10152"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10152"
-generated_at: "2026-12-13T22:44:44.002Z"
+generated_at: "2026-12-13T22:46:05.996Z"
 status: "active"
 ---
 
@@ -31,7 +31,7 @@ status: "active"
         - **(III)** pre-deprivation and post-deprivation heightened evidentiary standards and proof which mean not less than the protections afforded to a similarly situated litigant in Federal court or promulgated by the State’s evidentiary body, and sufficient to ensure the full protections of the Constitution of the United States, including but not limited to the Bill of Rights, and the substantive and procedural due process rights guaranteed under the Fifth and Fourteenth Amendments to the Constitution of the United States, as applied to the States, and as interpreted by State courts and United States courts (including the Supreme Court of the United States). The heightened evidentiary standards and proof under such programs must, at all appropriate phases to prevent any violation of any constitutional right, at minimum, prevent reliance upon evidence that is unsworn or unaffirmed, irrelevant, based on inadmissible hearsay, unreliable, vague, speculative, and lacking a foundation; and
         - **(IV)** penalties for abuse of the program.
     - **(J)** Programs to purchase and operate unmanned aircraft systems (as defined in section 44801 of title 49) to benefit public safety.
-    - **(K)** Programs to purchase and operate counter-UAS systems (as defined in section 44801 of title 49) included on the list of technologies established by subsection (d)(2)(A)(iii) section 124n(d)(2)(A)(iii) of title 6 to exercise the authority granted under subsection (a)(2) of such section.
+    - **(K)** Programs to purchase and operate counter-UAS systems (as defined in section 44801 of title 49) included on the list of technologies established by subsection (d)(2)(A)(iii) section 1 1 So in original. Probably should be preceded by “of”. 124n of title 6 to exercise the authority granted under subsection (a)(2) of such section.
   - **(2)** Rule of construction Paragraph (1) shall be construed to ensure that a grant under that paragraph may be used for any purpose for which a grant was authorized to be used under either or both of the programs specified in section 10151(b) of this title, as those programs were in effect immediately before January 5, 2006.
 - **(b)** Contracts and subawards A State or unit of local government may, in using a grant under this part for purposes authorized by subsection (a), use all or a portion of that grant to contract with or make one or more subawards to one or more—
   - **(1)** neighborhood or community-based organizations that are private and nonprofit; or
@@ -62,6 +62,7 @@ status: "active"
 
 ## Notes
 
+1 So in original. Probably should be preceded by “of”.
 Editorial Notes
 References in Text This Act, referred to in subsec. (d), is Pub. L. 90–351, June 19, 1968, 82 Stat. 197, known as the Omnibus Crime Control and Safe Streets Act of 1968. For complete classification of this Act to the Code, see Short Title note set out under section 10101 of this title and Tables.
 Codification Section was formerly classified to section 3751 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 3132 - Availability of appropriations for procurement of technic
 usc_title: 10
 usc_section: "3132"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3132"
-generated_at: "2026-12-13T22:44:16.742Z"
+generated_at: "2026-12-13T22:45:39.114Z"
 status: "active"
 ---
 

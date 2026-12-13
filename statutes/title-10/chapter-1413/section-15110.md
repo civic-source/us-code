@@ -3,9 +3,9 @@ title: "Section 15110 - Regulations"
 usc_title: 10
 usc_section: "15110"
 chapter: 1413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 15110"
-generated_at: "2026-12-13T22:44:17.207Z"
+generated_at: "2026-12-13T22:45:39.565Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7375 - Production of supplies and munitions: hours and pay of la
 usc_title: 10
 usc_section: "7375"
 chapter: 747
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7375"
-generated_at: "2026-12-13T22:44:16.946Z"
+generated_at: "2026-12-13T22:45:39.318Z"
 status: "active"
 ---
 

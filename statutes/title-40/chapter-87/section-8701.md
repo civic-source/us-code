@@ -3,9 +3,9 @@ title: "Section 8701 - Findings and purposes"
 usc_title: 40
 usc_section: "8701"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8701"
-generated_at: "2026-12-13T22:44:46.861Z"
+generated_at: "2026-12-13T22:46:10.901Z"
 status: "active"
 ---
 

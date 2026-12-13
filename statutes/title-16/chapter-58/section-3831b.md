@@ -3,9 +3,9 @@ title: "Section 3831b - Farmable wetland program"
 usc_title: 16
 usc_section: "3831b"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3831b"
-generated_at: "2026-12-13T22:44:29.334Z"
+generated_at: "2026-12-13T22:45:51.123Z"
 status: "active"
 ---
 

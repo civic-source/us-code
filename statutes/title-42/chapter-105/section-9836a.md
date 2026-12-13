@@ -3,9 +3,9 @@ title: "Section 9836a - Standards; monitoring of Head Start agencies and program
 usc_title: 42
 usc_section: "9836a"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9836a"
-generated_at: "2026-12-13T22:44:59.808Z"
+generated_at: "2026-12-13T22:46:20.531Z"
 status: "active"
 ---
 

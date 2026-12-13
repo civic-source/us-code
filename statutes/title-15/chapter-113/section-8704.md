@@ -3,9 +3,9 @@ title: "Section 8704 - Required terms in orders"
 usc_title: 15
 usc_section: "8704"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8704"
-generated_at: "2026-12-13T22:44:22.529Z"
+generated_at: "2026-12-13T22:45:45.018Z"
 status: "active"
 ---
 

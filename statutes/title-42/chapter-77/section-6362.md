@@ -3,9 +3,9 @@ title: "Section 6362 - Energy conservation policies and practices"
 usc_title: 42
 usc_section: "6362"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6362"
-generated_at: "2026-12-13T22:44:59.560Z"
+generated_at: "2026-12-13T22:46:20.271Z"
 status: "active"
 ---
 

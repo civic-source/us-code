@@ -3,9 +3,9 @@ title: "Section 1468 - Regulations"
 usc_title: 30
 usc_section: "1468"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1468"
-generated_at: "2026-12-13T22:44:37.156Z"
+generated_at: "2026-12-13T22:45:59.023Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5119c - Transferred"
 usc_title: 42
 usc_section: "5119c"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5119c"
-generated_at: "2026-12-13T22:44:59.437Z"
+generated_at: "2026-12-13T22:46:20.149Z"
 status: "transferred"
 ---
 

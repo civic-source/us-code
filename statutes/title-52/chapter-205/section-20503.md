@@ -3,9 +3,9 @@ title: "Section 20503 - National procedures for voter registration for elections
 usc_title: 52
 usc_section: "20503"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20503"
-generated_at: "2026-12-13T22:45:07.847Z"
+generated_at: "2026-12-13T22:46:28.803Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2632 - Commencement of a civil action"
 usc_title: 28
 usc_section: "2632"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2632"
-generated_at: "2026-12-13T22:44:36.822Z"
+generated_at: "2026-12-13T22:46:00.261Z"
 status: "active"
 ---
 

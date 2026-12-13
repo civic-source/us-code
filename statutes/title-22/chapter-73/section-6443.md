@@ -3,9 +3,9 @@ title: "Section 6443 - Consultations"
 usc_title: 22
 usc_section: "6443"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6443"
-generated_at: "2026-12-13T22:44:34.652Z"
+generated_at: "2026-12-13T22:45:57.235Z"
 status: "active"
 ---
 

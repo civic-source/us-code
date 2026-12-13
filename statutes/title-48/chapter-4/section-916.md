@@ -3,9 +3,9 @@ title: "Section 916 - Ratification of previous legislation"
 usc_title: 48
 usc_section: "916"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 916"
-generated_at: "2026-12-13T22:45:05.990Z"
+generated_at: "2026-12-13T22:46:23.102Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2327 - Plant Variety Protection Board"
 usc_title: 7
 usc_section: "2327"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2327"
-generated_at: "2026-12-13T22:44:13.009Z"
+generated_at: "2026-12-13T22:45:35.786Z"
 status: "active"
 ---
 

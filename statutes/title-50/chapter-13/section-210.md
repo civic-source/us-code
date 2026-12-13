@@ -3,9 +3,9 @@ title: "Section 210 - Penalties for unauthorized trading, etc.; jurisdiction of 
 usc_title: 50
 usc_section: "210"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 210"
-generated_at: "2026-12-13T22:45:03.644Z"
+generated_at: "2026-12-13T22:46:26.352Z"
 status: "active"
 ---
 

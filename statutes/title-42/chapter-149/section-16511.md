@@ -3,9 +3,9 @@ title: "Section 16511 - Definitions"
 usc_title: 42
 usc_section: "16511"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16511"
-generated_at: "2026-12-13T22:45:00.071Z"
+generated_at: "2026-12-13T22:46:20.788Z"
 status: "active"
 ---
 

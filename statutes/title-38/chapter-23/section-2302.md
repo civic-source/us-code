@@ -3,9 +3,9 @@ title: "Section 2302 - Repealed. Pub. L. 116–315, title II, § 2202(a)(2), Jan
 usc_title: 38
 usc_section: "2302"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2302"
-generated_at: "2026-12-13T22:44:48.316Z"
+generated_at: "2026-12-13T22:46:10.322Z"
 status: "repealed"
 ---
 

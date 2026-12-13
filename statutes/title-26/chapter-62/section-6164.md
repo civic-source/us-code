@@ -3,9 +3,9 @@ title: "Section 6164 - Extension of time for payment of taxes by corporations ex
 usc_title: 26
 usc_section: "6164"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6164"
-generated_at: "2026-12-13T22:44:41.380Z"
+generated_at: "2026-12-13T22:46:03.769Z"
 status: "active"
 ---
 

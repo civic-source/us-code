@@ -3,9 +3,9 @@ title: "Section 1098h - Procedure and requirements for requesting tax return inf
 usc_title: 20
 usc_section: "1098h"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1098h"
-generated_at: "2026-12-13T22:44:27.167Z"
+generated_at: "2026-12-13T22:45:48.846Z"
 status: "active"
 ---
 

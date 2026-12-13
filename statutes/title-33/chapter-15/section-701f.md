@@ -3,9 +3,9 @@ title: "Section 701f - Authorization of appropriations"
 usc_title: 33
 usc_section: "701f"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701f"
-generated_at: "2026-12-13T22:44:44.833Z"
+generated_at: "2026-12-13T22:46:07.289Z"
 status: "active"
 ---
 

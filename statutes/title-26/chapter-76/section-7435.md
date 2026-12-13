@@ -3,9 +3,9 @@ title: "Section 7435 - Civil damages for unauthorized enticement of information 
 usc_title: 26
 usc_section: "7435"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7435"
-generated_at: "2026-12-13T22:44:41.493Z"
+generated_at: "2026-12-13T22:46:03.909Z"
 status: "active"
 ---
 

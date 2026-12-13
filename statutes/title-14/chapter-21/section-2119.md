@@ -3,9 +3,9 @@ title: "Section 2119 - Failure of selection for promotion"
 usc_title: 14
 usc_section: "2119"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2119"
-generated_at: "2026-12-13T22:44:18.991Z"
+generated_at: "2026-12-13T22:45:41.797Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 151a - General purposes"
 usc_title: 45
 usc_section: "151a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 151a"
-generated_at: "2026-12-13T22:44:51.394Z"
+generated_at: "2026-12-13T22:46:21.197Z"
 status: "active"
 ---
 

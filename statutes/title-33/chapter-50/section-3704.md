@@ -3,9 +3,9 @@ title: "Section 3704 - Strategic research plan"
 usc_title: 33
 usc_section: "3704"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3704"
-generated_at: "2026-12-13T22:44:45.039Z"
+generated_at: "2026-12-13T22:46:07.496Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31708 - Repealed. Pub. L. 105–178, title IV, § 4013, June 9, 
 usc_title: 49
 usc_section: "31708"
 chapter: 317
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31708"
-generated_at: "2026-12-13T22:45:05.310Z"
+generated_at: "2026-12-13T22:46:25.330Z"
 status: "repealed"
 ---
 

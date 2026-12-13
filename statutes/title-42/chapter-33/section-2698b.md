@@ -3,9 +3,9 @@ title: "Section 2698b - Repealed. Pub. L. 91–230, title VI, § 662(4), Apr. 13
 usc_title: 42
 usc_section: "2698b"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2698b"
-generated_at: "2026-12-13T22:44:59.239Z"
+generated_at: "2026-12-13T22:46:19.953Z"
 status: "repealed"
 ---
 

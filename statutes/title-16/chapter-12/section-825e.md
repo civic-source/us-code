@@ -3,9 +3,9 @@ title: "Section 825e - Complaints"
 usc_title: 16
 usc_section: "825e"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 825e"
-generated_at: "2026-12-13T22:44:29.080Z"
+generated_at: "2026-12-13T22:45:50.878Z"
 status: "active"
 ---
 

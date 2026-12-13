@@ -3,9 +3,9 @@ title: "Section 608f - Repealed. Pub. L. 89–106, § 9, Aug. 4, 1965, 79 Stat. 
 usc_title: 7
 usc_section: "608f"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 608f"
-generated_at: "2026-12-13T22:44:12.733Z"
+generated_at: "2026-12-13T22:45:35.503Z"
 status: "repealed"
 ---
 

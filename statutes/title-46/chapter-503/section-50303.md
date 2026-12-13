@@ -3,9 +3,9 @@ title: "Section 50303 - Operating property and extending term of notes"
 usc_title: 46
 usc_section: "50303"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50303"
-generated_at: "2026-12-13T22:45:02.928Z"
+generated_at: "2026-12-13T22:46:23.793Z"
 status: "active"
 ---
 

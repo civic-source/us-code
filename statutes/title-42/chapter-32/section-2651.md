@@ -3,9 +3,9 @@ title: "Section 2651 - Recovery by United States"
 usc_title: 42
 usc_section: "2651"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2651"
-generated_at: "2026-12-13T22:44:59.236Z"
+generated_at: "2026-12-13T22:46:19.950Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1136 - Legal educational opportunity program"
 usc_title: 20
 usc_section: "1136"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1136"
-generated_at: "2026-12-13T22:44:27.184Z"
+generated_at: "2026-12-13T22:45:48.866Z"
 status: "active"
 ---
 

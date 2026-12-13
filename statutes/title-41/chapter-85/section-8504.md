@@ -3,9 +3,9 @@ title: "Section 8504 - Procurement requirements for the Federal Government"
 usc_title: 41
 usc_section: "8504"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8504"
-generated_at: "2026-12-13T22:44:50.371Z"
+generated_at: "2026-12-13T22:46:12.683Z"
 status: "active"
 ---
 

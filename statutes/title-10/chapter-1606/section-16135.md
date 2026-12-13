@@ -3,9 +3,9 @@ title: "Section 16135 - Failure to participate satisfactorily; penalties"
 usc_title: 10
 usc_section: "16135"
 chapter: 1606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 16135"
-generated_at: "2026-12-13T22:44:17.211Z"
+generated_at: "2026-12-13T22:45:39.568Z"
 status: "active"
 ---
 

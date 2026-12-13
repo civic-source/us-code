@@ -3,9 +3,9 @@ title: "Section 294k - Training demonstration program"
 usc_title: 42
 usc_section: "294k"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294k"
-generated_at: "2026-12-13T22:44:57.985Z"
+generated_at: "2026-12-13T22:46:18.706Z"
 status: "active"
 ---
 

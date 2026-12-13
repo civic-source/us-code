@@ -3,9 +3,9 @@ title: "Section 907 - The baseline"
 usc_title: 2
 usc_section: "907"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 907"
-generated_at: "2026-12-13T22:44:07.754Z"
+generated_at: "2026-12-13T22:45:32.245Z"
 status: "active"
 ---
 

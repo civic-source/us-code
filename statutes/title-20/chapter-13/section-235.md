@@ -3,9 +3,9 @@ title: "Section 235 - Omitted"
 usc_title: 20
 usc_section: "235"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 235"
-generated_at: "2026-12-13T22:44:27.000Z"
+generated_at: "2026-12-13T22:45:48.671Z"
 status: "omitted"
 ---
 

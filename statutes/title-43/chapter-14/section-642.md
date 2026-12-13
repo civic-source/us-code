@@ -3,9 +3,9 @@ title: "Section 642 - Liens for expenses of reclamation"
 usc_title: 43
 usc_section: "642"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 642"
-generated_at: "2026-12-13T22:44:50.982Z"
+generated_at: "2026-12-13T22:46:13.943Z"
 status: "active"
 ---
 

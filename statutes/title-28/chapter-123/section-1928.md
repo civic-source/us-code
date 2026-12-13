@@ -3,9 +3,9 @@ title: "Section 1928 - Patent infringement action; disclaimer not filed"
 usc_title: 28
 usc_section: "1928"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1928"
-generated_at: "2026-12-13T22:44:36.787Z"
+generated_at: "2026-12-13T22:46:00.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6247b - Purchase of oil from marginal wells"
 usc_title: 42
 usc_section: "6247b"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6247b"
-generated_at: "2026-12-13T22:44:59.530Z"
+generated_at: "2026-12-13T22:46:20.240Z"
 status: "active"
 ---
 

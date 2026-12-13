@@ -3,9 +3,9 @@ title: "Section 2612 - Leave requirement"
 usc_title: 29
 usc_section: "2612"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2612"
-generated_at: "2026-12-13T22:44:37.917Z"
+generated_at: "2026-12-13T22:45:59.683Z"
 status: "active"
 ---
 

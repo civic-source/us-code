@@ -3,9 +3,9 @@ title: "Section 117 - Nationally significant multimodal freight and highway proj
 usc_title: 23
 usc_section: "117"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:32.021Z"
+generated_at: "2026-12-13T22:45:53.889Z"
 status: "active"
 ---
 

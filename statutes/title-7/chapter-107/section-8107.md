@@ -3,9 +3,9 @@ title: "Section 8107 - Rural Energy for America Program"
 usc_title: 7
 usc_section: "8107"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8107"
-generated_at: "2026-12-13T22:44:13.177Z"
+generated_at: "2026-12-13T22:45:35.952Z"
 status: "active"
 ---
 

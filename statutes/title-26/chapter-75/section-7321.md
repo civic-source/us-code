@@ -3,9 +3,9 @@ title: "Section 7321 - Authority to seize property subject to forfeiture"
 usc_title: 26
 usc_section: "7321"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7321"
-generated_at: "2026-12-13T22:44:41.484Z"
+generated_at: "2026-12-13T22:46:03.902Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9231 - Sense of Congress on trilateral cooperation between the U
 usc_title: 22
 usc_section: "9231"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9231"
-generated_at: "2026-12-13T22:44:34.750Z"
+generated_at: "2026-12-13T22:45:57.326Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2701 - Advisory Committee on the Records of Congress"
 usc_title: 44
 usc_section: "2701"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2701"
-generated_at: "2026-12-13T22:44:50.563Z"
+generated_at: "2026-12-13T22:46:21.501Z"
 status: "active"
 ---
 

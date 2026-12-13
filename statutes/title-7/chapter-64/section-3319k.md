@@ -3,9 +3,9 @@ title: "Section 3319k - Agriculture Advanced Research and Development Authority 
 usc_title: 7
 usc_section: "3319k"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3319k"
-generated_at: "2026-12-13T22:44:13.053Z"
+generated_at: "2026-12-13T22:45:35.826Z"
 status: "active"
 ---
 

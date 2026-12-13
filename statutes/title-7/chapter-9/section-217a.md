@@ -3,9 +3,9 @@ title: "Section 217a - Fees for inspection of brands or marks"
 usc_title: 7
 usc_section: "217a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 217a"
-generated_at: "2026-12-13T22:44:12.696Z"
+generated_at: "2026-12-13T22:45:35.465Z"
 status: "active"
 ---
 

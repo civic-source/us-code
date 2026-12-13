@@ -3,9 +3,9 @@ title: "Section 2769f - Repealed. Pub. L. 93–203, title VI, § 614, Dec. 28, 1
 usc_title: 42
 usc_section: "2769f"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2769f"
-generated_at: "2026-12-13T22:44:59.244Z"
+generated_at: "2026-12-13T22:46:19.955Z"
 status: "repealed"
 ---
 

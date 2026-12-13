@@ -3,9 +3,9 @@ title: "Section 356a - Omitted"
 usc_title: 2
 usc_section: "356a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 356a"
-generated_at: "2026-12-13T22:44:07.708Z"
+generated_at: "2026-12-13T22:45:32.202Z"
 status: "omitted"
 ---
 

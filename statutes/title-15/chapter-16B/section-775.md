@@ -3,9 +3,9 @@ title: "Section 775 - Sex discrimination; enforcement; other legal remedies"
 usc_title: 15
 usc_section: "775"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 775"
-generated_at: "2026-12-13T22:44:22.239Z"
+generated_at: "2026-12-13T22:45:44.740Z"
 status: "active"
 ---
 

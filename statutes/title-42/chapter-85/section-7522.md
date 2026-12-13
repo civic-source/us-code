@@ -3,9 +3,9 @@ title: "Section 7522 - Prohibited acts"
 usc_title: 42
 usc_section: "7522"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7522"
-generated_at: "2026-12-13T22:44:59.682Z"
+generated_at: "2026-12-13T22:46:20.409Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 474 - Director of Office of Technology Assessment"
 usc_title: 2
 usc_section: "474"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 474"
-generated_at: "2026-12-13T22:44:07.714Z"
+generated_at: "2026-12-13T22:45:32.211Z"
 status: "active"
 ---
 

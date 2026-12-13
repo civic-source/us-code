@@ -3,9 +3,9 @@ title: "Section 1221 - Capital asset defined"
 usc_title: 26
 usc_section: "1221"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1221"
-generated_at: "2026-12-13T22:44:41.048Z"
+generated_at: "2026-12-13T22:46:03.421Z"
 status: "active"
 ---
 

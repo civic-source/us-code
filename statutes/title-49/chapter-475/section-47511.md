@@ -3,9 +3,9 @@ title: "Section 47511 - CLEEN engine and airframe technology partnership"
 usc_title: 49
 usc_section: "47511"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47511"
-generated_at: "2026-12-13T22:45:05.581Z"
+generated_at: "2026-12-13T22:46:25.612Z"
 status: "active"
 ---
 

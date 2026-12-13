@@ -3,9 +3,9 @@ title: "Section 1308 - Annual report by the corporation"
 usc_title: 29
 usc_section: "1308"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1308"
-generated_at: "2026-12-13T22:44:37.882Z"
+generated_at: "2026-12-13T22:45:59.650Z"
 status: "active"
 ---
 

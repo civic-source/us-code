@@ -3,9 +3,9 @@ title: "Section 40113 - Airspace systems research"
 usc_title: 51
 usc_section: "40113"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40113"
-generated_at: "2026-12-13T22:45:08.084Z"
+generated_at: "2026-12-13T22:46:28.421Z"
 status: "active"
 ---
 

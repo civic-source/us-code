@@ -3,9 +3,9 @@ title: "Section 403 - Appointments"
 usc_title: 5
 usc_section: "403"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 403"
-generated_at: "2026-12-13T22:44:08.783Z"
+generated_at: "2026-12-13T22:45:31.209Z"
 status: "active"
 ---
 

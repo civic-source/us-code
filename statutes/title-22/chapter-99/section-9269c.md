@@ -3,9 +3,9 @@ title: "Section 9269c - Procedures for review of classified and certain other in
 usc_title: 22
 usc_section: "9269c"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9269c"
-generated_at: "2026-12-13T22:44:34.751Z"
+generated_at: "2026-12-13T22:45:57.330Z"
 status: "active"
 ---
 

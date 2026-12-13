@@ -3,9 +3,9 @@ title: "Section 2501 - Acceptance of voluntary services and money or property"
 usc_title: 36
 usc_section: "2501"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2501"
-generated_at: "2026-12-13T22:44:47.219Z"
+generated_at: "2026-12-13T22:46:09.244Z"
 status: "active"
 ---
 

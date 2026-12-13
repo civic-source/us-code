@@ -3,9 +3,9 @@ title: "Section 3040a - Prohibition on collection and maintenance of information
 usc_title: 50
 usc_section: "3040a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3040a"
-generated_at: "2026-12-13T22:45:03.792Z"
+generated_at: "2026-12-13T22:46:26.511Z"
 status: "active"
 ---
 

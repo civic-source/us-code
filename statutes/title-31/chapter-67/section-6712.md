@@ -3,9 +3,9 @@ title: "Section 6712 - Discrimination proceedings"
 usc_title: 31
 usc_section: "6712"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6712"
-generated_at: "2026-12-13T22:44:43.612Z"
+generated_at: "2026-12-13T22:46:06.710Z"
 status: "active"
 ---
 

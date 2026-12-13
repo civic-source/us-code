@@ -3,9 +3,9 @@ title: "Section 524 - Enforcement of coastwise trade laws"
 usc_title: 14
 usc_section: "524"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 524"
-generated_at: "2026-12-13T22:44:18.963Z"
+generated_at: "2026-12-13T22:45:41.768Z"
 status: "active"
 ---
 

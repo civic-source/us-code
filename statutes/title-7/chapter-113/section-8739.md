@@ -3,9 +3,9 @@ title: "Section 8739 - Availability of recourse loans for high moisture feed gra
 usc_title: 7
 usc_section: "8739"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8739"
-generated_at: "2026-12-13T22:44:13.195Z"
+generated_at: "2026-12-13T22:45:35.969Z"
 status: "active"
 ---
 

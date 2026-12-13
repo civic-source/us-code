@@ -3,9 +3,9 @@ title: "Section 2015c - Partnership program with institutions of higher educatio
 usc_title: 42
 usc_section: "2015c"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2015c"
-generated_at: "2026-12-13T22:44:59.170Z"
+generated_at: "2026-12-13T22:46:19.883Z"
 status: "active"
 ---
 

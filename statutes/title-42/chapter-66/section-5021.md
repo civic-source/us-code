@@ -3,9 +3,9 @@ title: "Section 5021 - Promotion of National Senior Service Corps"
 usc_title: 42
 usc_section: "5021"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5021"
-generated_at: "2026-12-13T22:44:59.418Z"
+generated_at: "2026-12-13T22:46:20.130Z"
 status: "active"
 ---
 

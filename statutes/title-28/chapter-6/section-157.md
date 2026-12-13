@@ -3,9 +3,9 @@ title: "Section 157 - Procedures"
 usc_title: 28
 usc_section: "157"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 157"
-generated_at: "2026-12-13T22:44:36.663Z"
+generated_at: "2026-12-13T22:46:00.111Z"
 status: "active"
 ---
 

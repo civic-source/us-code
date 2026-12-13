@@ -3,9 +3,9 @@ title: "Section 1795d - Capital stock"
 usc_title: 12
 usc_section: "1795d"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1795d"
-generated_at: "2026-12-13T22:44:20.451Z"
+generated_at: "2026-12-13T22:45:42.995Z"
 status: "active"
 ---
 

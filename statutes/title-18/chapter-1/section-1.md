@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 98–473, title II, § 218(a)(1), Oct. 12,
 usc_title: 18
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:24.895Z"
+generated_at: "2026-12-13T22:45:51.832Z"
 status: "repealed"
 ---
 

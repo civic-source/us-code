@@ -3,9 +3,9 @@ title: "Section 1212 - Applicability of other laws"
 usc_title: 45
 usc_section: "1212"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1212"
-generated_at: "2026-12-13T22:44:51.461Z"
+generated_at: "2026-12-13T22:46:21.258Z"
 status: "active"
 ---
 

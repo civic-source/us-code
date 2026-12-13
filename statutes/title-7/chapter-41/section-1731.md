@@ -3,9 +3,9 @@ title: "Section 1731 - Commodity determinations"
 usc_title: 7
 usc_section: "1731"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1731"
-generated_at: "2026-12-13T22:44:12.871Z"
+generated_at: "2026-12-13T22:45:35.645Z"
 status: "active"
 ---
 

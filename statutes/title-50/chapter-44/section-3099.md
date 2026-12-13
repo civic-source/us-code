@@ -3,9 +3,9 @@ title: "Section 3099 - Vulnerability assessments of major systems"
 usc_title: 50
 usc_section: "3099"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3099"
-generated_at: "2026-12-13T22:45:03.804Z"
+generated_at: "2026-12-13T22:46:26.523Z"
 status: "active"
 ---
 

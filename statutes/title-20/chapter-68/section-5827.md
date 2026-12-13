@@ -3,9 +3,9 @@ title: "Section 5827 - Repealed. Pub. L. 107–110, title X, § 1011(4)(A), Jan.
 usc_title: 20
 usc_section: "5827"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5827"
-generated_at: "2026-12-13T22:44:27.328Z"
+generated_at: "2026-12-13T22:45:48.997Z"
 status: "repealed"
 ---
 

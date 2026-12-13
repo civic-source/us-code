@@ -3,9 +3,9 @@ title: "Section 9504 - Sport Fish Restoration and Boating Trust Fund"
 usc_title: 26
 usc_section: "9504"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9504"
-generated_at: "2026-12-13T22:44:41.560Z"
+generated_at: "2026-12-13T22:46:03.982Z"
 status: "active"
 ---
 

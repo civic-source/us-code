@@ -3,9 +3,9 @@ title: "Section 7202 - Marital status"
 usc_title: 5
 usc_section: "7202"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7202"
-generated_at: "2026-12-13T22:44:09.072Z"
+generated_at: "2026-12-13T22:45:31.506Z"
 status: "active"
 ---
 

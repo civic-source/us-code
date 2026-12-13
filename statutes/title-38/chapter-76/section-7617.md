@@ -3,9 +3,9 @@ title: "Section 7617 - Breach of agreement: liability"
 usc_title: 38
 usc_section: "7617"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7617"
-generated_at: "2026-12-13T22:44:48.516Z"
+generated_at: "2026-12-13T22:46:10.508Z"
 status: "active"
 ---
 

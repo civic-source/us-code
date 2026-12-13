@@ -3,9 +3,9 @@ title: "Section 1435b - Repealed. Pub. L. 103–182, title VI, § 690(c)(6), Dec
 usc_title: 19
 usc_section: "1435b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1435b"
-generated_at: "2026-12-13T22:44:25.767Z"
+generated_at: "2026-12-13T22:45:47.174Z"
 status: "repealed"
 ---
 

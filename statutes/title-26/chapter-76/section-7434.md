@@ -3,9 +3,9 @@ title: "Section 7434 - Civil damages for fraudulent filing of information return
 usc_title: 26
 usc_section: "7434"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7434"
-generated_at: "2026-12-13T22:44:41.493Z"
+generated_at: "2026-12-13T22:46:03.909Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6665 - Applicable rules"
 usc_title: 26
 usc_section: "6665"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6665"
-generated_at: "2026-12-13T22:44:41.461Z"
+generated_at: "2026-12-13T22:46:03.876Z"
 status: "active"
 ---
 

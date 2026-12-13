@@ -3,9 +3,9 @@ title: "Section 2504 - Extent of foregoing provisions"
 usc_title: 43
 usc_section: "2504"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2504"
-generated_at: "2026-12-13T22:44:51.086Z"
+generated_at: "2026-12-13T22:46:14.048Z"
 status: "active"
 ---
 

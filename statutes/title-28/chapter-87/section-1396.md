@@ -3,9 +3,9 @@ title: "Section 1396 - Internal revenue taxes"
 usc_title: 28
 usc_section: "1396"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1396"
-generated_at: "2026-12-13T22:44:36.759Z"
+generated_at: "2026-12-13T22:46:00.201Z"
 status: "active"
 ---
 

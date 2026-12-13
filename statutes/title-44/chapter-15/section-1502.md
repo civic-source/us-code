@@ -3,9 +3,9 @@ title: "Section 1502 - Custody and publishing of Federal documents; appointment 
 usc_title: 44
 usc_section: "1502"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1502"
-generated_at: "2026-12-13T22:44:50.545Z"
+generated_at: "2026-12-13T22:46:21.479Z"
 status: "active"
 ---
 

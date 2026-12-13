@@ -3,9 +3,9 @@ title: "Section 9776 - Emergency construction: fortifications"
 usc_title: 10
 usc_section: "9776"
 chapter: 979
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9776"
-generated_at: "2026-12-13T22:44:17.141Z"
+generated_at: "2026-12-13T22:45:39.504Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12804 - Rehabilitation loans"
 usc_title: 42
 usc_section: "12804"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12804"
-generated_at: "2026-12-13T22:44:59.964Z"
+generated_at: "2026-12-13T22:46:20.683Z"
 status: "active"
 ---
 

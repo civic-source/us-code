@@ -3,9 +3,9 @@ title: "Section 1446 - Withholding of tax on foreign partners’ share of effect
 usc_title: 26
 usc_section: "1446"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1446"
-generated_at: "2026-12-13T22:44:41.107Z"
+generated_at: "2026-12-13T22:46:03.482Z"
 status: "active"
 ---
 

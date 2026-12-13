@@ -3,9 +3,9 @@ title: "Section 8858 - Duties of prize master"
 usc_title: 10
 usc_section: "8858"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8858"
-generated_at: "2026-12-13T22:44:17.075Z"
+generated_at: "2026-12-13T22:45:39.445Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 520c - Recruiting functions: provision of meals and refreshments
 usc_title: 10
 usc_section: "520c"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 520c"
-generated_at: "2026-12-13T22:44:16.155Z"
+generated_at: "2026-12-13T22:45:38.531Z"
 status: "active"
 ---
 

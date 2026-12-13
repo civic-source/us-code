@@ -3,9 +3,9 @@ title: "Section 888 - Selection by railroads of lands in lieu of lands entered s
 usc_title: 43
 usc_section: "888"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 888"
-generated_at: "2026-12-13T22:44:50.991Z"
+generated_at: "2026-12-13T22:46:13.952Z"
 status: "active"
 ---
 

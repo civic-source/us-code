@@ -3,9 +3,9 @@ title: "Section 472a - Timber sales on National Forest System lands"
 usc_title: 16
 usc_section: "472a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 472a"
-generated_at: "2026-12-13T22:44:28.943Z"
+generated_at: "2026-12-13T22:45:50.737Z"
 status: "active"
 ---
 

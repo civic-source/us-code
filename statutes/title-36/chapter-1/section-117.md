@@ -3,9 +3,9 @@ title: "Section 117 - Mother’s Day"
 usc_title: 36
 usc_section: "117"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:47.207Z"
+generated_at: "2026-12-13T22:46:09.232Z"
 status: "active"
 ---
 

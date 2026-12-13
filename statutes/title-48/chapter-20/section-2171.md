@@ -3,9 +3,9 @@ title: "Section 2171 - Leases"
 usc_title: 48
 usc_section: "2171"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2171"
-generated_at: "2026-12-13T22:45:06.090Z"
+generated_at: "2026-12-13T22:46:23.211Z"
 status: "active"
 ---
 

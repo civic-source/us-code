@@ -3,9 +3,9 @@ title: "Section 697f - Prepayment of development company debentures"
 usc_title: 15
 usc_section: "697f"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 697f"
-generated_at: "2026-12-13T22:44:22.215Z"
+generated_at: "2026-12-13T22:45:44.719Z"
 status: "active"
 ---
 

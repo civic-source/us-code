@@ -3,9 +3,9 @@ title: "Section 51306 - Cadet commitment agreements"
 usc_title: 46
 usc_section: "51306"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51306"
-generated_at: "2026-12-13T22:45:02.935Z"
+generated_at: "2026-12-13T22:46:23.800Z"
 status: "active"
 ---
 

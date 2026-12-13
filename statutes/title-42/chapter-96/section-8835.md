@@ -3,9 +3,9 @@ title: "Section 8835 - General requirements regarding financial assistance"
 usc_title: 42
 usc_section: "8835"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8835"
-generated_at: "2026-12-13T22:44:59.766Z"
+generated_at: "2026-12-13T22:46:20.489Z"
 status: "active"
 ---
 

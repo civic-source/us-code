@@ -3,9 +3,9 @@ title: "Section 2576 - Surplus military equipment: sale to State and local law e
 usc_title: 10
 usc_section: "2576"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2576"
-generated_at: "2026-12-13T22:44:16.614Z"
+generated_at: "2026-12-13T22:45:38.993Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 276 - Vacant military posts or barracks for schools; detail of A
 usc_title: 25
 usc_section: "276"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 276"
-generated_at: "2026-12-13T22:44:31.536Z"
+generated_at: "2026-12-13T22:45:54.415Z"
 status: "active"
 ---
 

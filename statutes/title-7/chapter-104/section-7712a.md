@@ -3,9 +3,9 @@ title: "Section 7712a - Reduction in backlog of agricultural export petitions"
 usc_title: 7
 usc_section: "7712a"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7712a"
-generated_at: "2026-12-13T22:44:13.158Z"
+generated_at: "2026-12-13T22:45:35.933Z"
 status: "active"
 ---
 

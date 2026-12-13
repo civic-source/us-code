@@ -3,9 +3,9 @@ title: "Section 5063 - Reduction of paperwork"
 usc_title: 42
 usc_section: "5063"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5063"
-generated_at: "2026-12-13T22:44:59.422Z"
+generated_at: "2026-12-13T22:46:20.135Z"
 status: "active"
 ---
 

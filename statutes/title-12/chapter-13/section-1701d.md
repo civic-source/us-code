@@ -3,9 +3,9 @@ title: "Section 1701d - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 S
 usc_title: 12
 usc_section: "1701d"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701d"
-generated_at: "2026-12-13T22:44:20.316Z"
+generated_at: "2026-12-13T22:45:42.865Z"
 status: "repealed"
 ---
 

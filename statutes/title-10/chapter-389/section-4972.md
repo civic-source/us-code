@@ -3,9 +3,9 @@ title: "Section 4972 - Transferability"
 usc_title: 10
 usc_section: "4972"
 chapter: 389
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4972"
-generated_at: "2026-12-13T22:44:16.887Z"
+generated_at: "2026-12-13T22:45:39.259Z"
 status: "active"
 ---
 

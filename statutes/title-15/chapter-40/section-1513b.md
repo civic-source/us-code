@@ -3,9 +3,9 @@ title: "Section 1513b - Cost estimates for National Institute of Standards and T
 usc_title: 15
 usc_section: "1513b"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1513b"
-generated_at: "2026-12-13T22:44:22.289Z"
+generated_at: "2026-12-13T22:45:44.790Z"
 status: "active"
 ---
 

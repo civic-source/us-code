@@ -3,9 +3,9 @@ title: "Section 636b - Disaster loan interest rates"
 usc_title: 15
 usc_section: "636b"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 636b"
-generated_at: "2026-12-13T22:44:22.138Z"
+generated_at: "2026-12-13T22:45:44.652Z"
 status: "active"
 ---
 

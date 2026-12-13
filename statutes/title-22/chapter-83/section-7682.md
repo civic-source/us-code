@@ -3,9 +3,9 @@ title: "Section 7682 - Authorization of appropriations"
 usc_title: 22
 usc_section: "7682"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7682"
-generated_at: "2026-12-13T22:44:34.696Z"
+generated_at: "2026-12-13T22:45:57.277Z"
 status: "active"
 ---
 

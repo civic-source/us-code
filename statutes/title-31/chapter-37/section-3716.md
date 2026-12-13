@@ -3,9 +3,9 @@ title: "Section 3716 - Administrative offset"
 usc_title: 31
 usc_section: "3716"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3716"
-generated_at: "2026-12-13T22:44:43.541Z"
+generated_at: "2026-12-13T22:46:06.637Z"
 status: "active"
 ---
 

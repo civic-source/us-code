@@ -3,9 +3,9 @@ title: "Section 8905 - Election of coverage"
 usc_title: 5
 usc_section: "8905"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8905"
-generated_at: "2026-12-13T22:44:09.206Z"
+generated_at: "2026-12-13T22:45:31.637Z"
 status: "active"
 ---
 

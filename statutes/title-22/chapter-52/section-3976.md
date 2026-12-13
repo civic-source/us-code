@@ -3,9 +3,9 @@ title: "Section 3976 - Survivors’ and dependents’ educational assistance"
 usc_title: 22
 usc_section: "3976"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3976"
-generated_at: "2026-12-13T22:44:34.552Z"
+generated_at: "2026-12-13T22:45:57.130Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12183 - New construction and alterations in public accommodation
 usc_title: 42
 usc_section: "12183"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12183"
-generated_at: "2026-12-13T22:44:59.907Z"
+generated_at: "2026-12-13T22:46:20.628Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9008 - United States Treasury program management authority"
 usc_title: 15
 usc_section: "9008"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9008"
-generated_at: "2026-12-13T22:44:22.538Z"
+generated_at: "2026-12-13T22:45:45.025Z"
 status: "active"
 ---
 

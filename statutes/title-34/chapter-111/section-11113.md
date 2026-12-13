@@ -3,9 +3,9 @@ title: "Section 11113 - Voluntary and uncompensated services"
 usc_title: 34
 usc_section: "11113"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11113"
-generated_at: "2026-12-13T22:44:44.050Z"
+generated_at: "2026-12-13T22:46:06.046Z"
 status: "active"
 ---
 

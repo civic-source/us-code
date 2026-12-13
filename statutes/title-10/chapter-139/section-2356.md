@@ -3,9 +3,9 @@ title: "Section 2356 - Repealed. Pub. L. 104–106, div. A, title VIII, § 802(a
 usc_title: 10
 usc_section: "2356"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2356"
-generated_at: "2026-12-13T22:44:16.585Z"
+generated_at: "2026-12-13T22:45:38.962Z"
 status: "repealed"
 ---
 

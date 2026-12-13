@@ -3,9 +3,9 @@ title: "Section 131 - Omitted"
 usc_title: 8
 usc_section: "131"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 131"
-generated_at: "2026-12-13T22:44:11.331Z"
+generated_at: "2026-12-13T22:45:33.998Z"
 status: "omitted"
 ---
 

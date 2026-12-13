@@ -3,9 +3,9 @@ title: "Section 287c - Compensation"
 usc_title: 2
 usc_section: "287c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 287c"
-generated_at: "2026-12-13T22:44:07.703Z"
+generated_at: "2026-12-13T22:45:32.197Z"
 status: "active"
 ---
 

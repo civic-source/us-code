@@ -3,9 +3,9 @@ title: "Section 272b - Loyalty check on United States personnel"
 usc_title: 22
 usc_section: "272b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 272b"
-generated_at: "2026-12-13T22:44:34.149Z"
+generated_at: "2026-12-13T22:45:56.711Z"
 status: "active"
 ---
 

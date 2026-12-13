@@ -3,9 +3,9 @@ title: "Section 8901 - Composition"
 usc_title: 10
 usc_section: "8901"
 chapter: 887
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8901"
-generated_at: "2026-12-13T22:44:17.080Z"
+generated_at: "2026-12-13T22:45:39.450Z"
 status: "active"
 ---
 

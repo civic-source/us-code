@@ -3,9 +3,9 @@ title: "Section 1091b - Institutional refunds"
 usc_title: 20
 usc_section: "1091b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1091b"
-generated_at: "2026-12-13T22:44:27.150Z"
+generated_at: "2026-12-13T22:45:48.831Z"
 status: "active"
 ---
 

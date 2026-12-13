@@ -3,9 +3,9 @@ title: "Section 6031 - Return of partnership income"
 usc_title: 26
 usc_section: "6031"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6031"
-generated_at: "2026-12-13T22:44:41.330Z"
+generated_at: "2026-12-13T22:46:03.717Z"
 status: "active"
 ---
 

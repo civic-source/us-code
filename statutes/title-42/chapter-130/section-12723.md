@@ -3,9 +3,9 @@ title: "Section 12723 - Coordinated Federal support for housing strategies"
 usc_title: 42
 usc_section: "12723"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12723"
-generated_at: "2026-12-13T22:44:59.955Z"
+generated_at: "2026-12-13T22:46:20.677Z"
 status: "active"
 ---
 

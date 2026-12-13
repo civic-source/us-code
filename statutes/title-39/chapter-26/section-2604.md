@@ -3,9 +3,9 @@ title: "Section 2604 - Delivery of stolen money to owner"
 usc_title: 39
 usc_section: "2604"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2604"
-generated_at: "2026-12-13T22:44:46.474Z"
+generated_at: "2026-12-13T22:46:08.865Z"
 status: "active"
 ---
 

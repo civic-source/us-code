@@ -3,9 +3,9 @@ title: "Section 302j - Special pay: accession bonus for pharmacy officers"
 usc_title: 37
 usc_section: "302j"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 302j"
-generated_at: "2026-12-13T22:44:48.775Z"
+generated_at: "2026-12-13T22:46:11.158Z"
 status: "active"
 ---
 

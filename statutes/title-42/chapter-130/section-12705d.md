@@ -3,9 +3,9 @@ title: "Section 12705d - Repealed. Pub. L. 119–101, title I, § 107(c)(2), Jul
 usc_title: 42
 usc_section: "12705d"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12705d"
-generated_at: "2026-12-13T22:44:59.953Z"
+generated_at: "2026-12-13T22:46:20.675Z"
 status: "repealed"
 ---
 

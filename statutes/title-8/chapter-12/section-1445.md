@@ -3,9 +3,9 @@ title: "Section 1445 - Application for naturalization; declaration of intention"
 usc_title: 8
 usc_section: "1445"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1445"
-generated_at: "2026-12-13T22:44:11.467Z"
+generated_at: "2026-12-13T22:45:34.162Z"
 status: "active"
 ---
 

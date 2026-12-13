@@ -3,9 +3,9 @@ title: "Section 590 - Authorization of appropriations"
 usc_title: 7
 usc_section: "590"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 590"
-generated_at: "2026-12-13T22:44:12.727Z"
+generated_at: "2026-12-13T22:45:35.494Z"
 status: "active"
 ---
 

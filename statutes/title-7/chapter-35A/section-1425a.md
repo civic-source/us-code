@@ -3,9 +3,9 @@ title: "Section 1425a - Producers of honey; loan obligations and liabilities"
 usc_title: 7
 usc_section: "1425a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1425a"
-generated_at: "2026-12-13T22:44:12.797Z"
+generated_at: "2026-12-13T22:45:35.567Z"
 status: "active"
 ---
 

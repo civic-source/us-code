@@ -3,9 +3,9 @@ title: "Section 456 - Civil actions barred"
 usc_title: 10
 usc_section: "456"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 456"
-generated_at: "2026-12-13T22:44:16.136Z"
+generated_at: "2026-12-13T22:45:38.511Z"
 status: "active"
 ---
 

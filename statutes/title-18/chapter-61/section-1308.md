@@ -3,9 +3,9 @@ title: "Section 1308 - Limitation of applicability"
 usc_title: 18
 usc_section: "1308"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1308"
-generated_at: "2026-12-13T22:44:25.004Z"
+generated_at: "2026-12-13T22:45:51.937Z"
 status: "active"
 ---
 

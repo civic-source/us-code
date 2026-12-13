@@ -3,9 +3,9 @@ title: "Section 353 - Sections inapplicable to certain tribes"
 usc_title: 25
 usc_section: "353"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 353"
-generated_at: "2026-12-13T22:44:31.547Z"
+generated_at: "2026-12-13T22:45:54.427Z"
 status: "active"
 ---
 

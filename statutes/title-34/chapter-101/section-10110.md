@@ -3,9 +3,9 @@ title: "Section 10110 - Office of Justice Programs grants, cooperative agreement
 usc_title: 34
 usc_section: "10110"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10110"
-generated_at: "2026-12-13T22:44:43.995Z"
+generated_at: "2026-12-13T22:46:05.992Z"
 status: "active"
 ---
 

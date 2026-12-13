@@ -3,9 +3,9 @@ title: "Section 15q - Repealed. Pub. L. 90–576, title I, § 103, Oct. 16, 1968
 usc_title: 20
 usc_section: "15q"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 15q"
-generated_at: "2026-12-13T22:44:26.972Z"
+generated_at: "2026-12-13T22:45:48.636Z"
 status: "repealed"
 ---
 

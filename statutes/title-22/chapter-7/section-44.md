@@ -3,9 +3,9 @@ title: "Section 44 - Actions to be taken by the Commission and the Administrator
 usc_title: 22
 usc_section: "44"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 44"
-generated_at: "2026-12-13T22:44:34.156Z"
+generated_at: "2026-12-13T22:45:56.721Z"
 status: "active"
 ---
 

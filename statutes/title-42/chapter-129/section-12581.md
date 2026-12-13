@@ -3,9 +3,9 @@ title: "Section 12581 - Provision of assistance and approved national service po
 usc_title: 42
 usc_section: "12581"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12581"
-generated_at: "2026-12-13T22:44:59.922Z"
+generated_at: "2026-12-13T22:46:20.646Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 994 - Inter-company pricing rules"
 usc_title: 26
 usc_section: "994"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 994"
-generated_at: "2026-12-13T22:44:41.023Z"
+generated_at: "2026-12-13T22:46:03.396Z"
 status: "active"
 ---
 

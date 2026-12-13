@@ -3,9 +3,9 @@ title: "Section 167a - Exchange of lands and other property"
 usc_title: 16
 usc_section: "167a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 167a"
-generated_at: "2026-12-13T22:44:28.733Z"
+generated_at: "2026-12-13T22:45:50.516Z"
 status: "active"
 ---
 

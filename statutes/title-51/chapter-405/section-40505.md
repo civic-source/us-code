@@ -3,9 +3,9 @@ title: "Section 40505 - Establishment of emergency medical service telemedicine 
 usc_title: 51
 usc_section: "40505"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40505"
-generated_at: "2026-12-13T22:45:08.087Z"
+generated_at: "2026-12-13T22:46:28.424Z"
 status: "active"
 ---
 

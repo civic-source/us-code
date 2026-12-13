@@ -3,9 +3,9 @@ title: "Section 6654 - Payment of expenses of the Chaplain of the Senate from th
 usc_title: 2
 usc_section: "6654"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6654"
-generated_at: "2026-12-13T22:44:07.873Z"
+generated_at: "2026-12-13T22:45:32.362Z"
 status: "active"
 ---
 

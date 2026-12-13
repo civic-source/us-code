@@ -3,9 +3,9 @@ title: "Section 71101 - Reaffirmation of policy"
 usc_title: 51
 usc_section: "71101"
 chapter: 711
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 71101"
-generated_at: "2026-12-13T22:45:08.119Z"
+generated_at: "2026-12-13T22:46:28.458Z"
 status: "active"
 ---
 

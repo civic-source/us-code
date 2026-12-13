@@ -3,9 +3,9 @@ title: "Section 1704 - Registration of subdivisions"
 usc_title: 15
 usc_section: "1704"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1704"
-generated_at: "2026-12-13T22:44:22.348Z"
+generated_at: "2026-12-13T22:45:44.845Z"
 status: "active"
 ---
 

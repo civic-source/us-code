@@ -3,9 +3,9 @@ title: "Section 5551 - General provisions relating to bonds"
 usc_title: 26
 usc_section: "5551"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5551"
-generated_at: "2026-12-13T22:44:41.306Z"
+generated_at: "2026-12-13T22:46:03.690Z"
 status: "active"
 ---
 

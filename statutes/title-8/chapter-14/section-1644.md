@@ -3,9 +3,9 @@ title: "Section 1644 - Communication between State and local government agencies
 usc_title: 8
 usc_section: "1644"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1644"
-generated_at: "2026-12-13T22:44:11.486Z"
+generated_at: "2026-12-13T22:45:34.184Z"
 status: "active"
 ---
 

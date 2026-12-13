@@ -3,9 +3,9 @@ title: "Section 176 - Mass Book Deacidification Facility; operation by Librarian
 usc_title: 2
 usc_section: "176"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 176"
-generated_at: "2026-12-13T22:44:07.693Z"
+generated_at: "2026-12-13T22:45:32.188Z"
 status: "active"
 ---
 

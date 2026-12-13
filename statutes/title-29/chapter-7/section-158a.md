@@ -3,9 +3,9 @@ title: "Section 158a - Providing facilities for operations of Federal Credit Uni
 usc_title: 29
 usc_section: "158a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 158a"
-generated_at: "2026-12-13T22:44:37.728Z"
+generated_at: "2026-12-13T22:45:59.509Z"
 status: "active"
 ---
 

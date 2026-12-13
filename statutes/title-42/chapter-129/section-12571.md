@@ -3,9 +3,9 @@ title: "Section 12571 - Authority to provide assistance and approved national se
 usc_title: 42
 usc_section: "12571"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12571"
-generated_at: "2026-12-13T22:44:59.919Z"
+generated_at: "2026-12-13T22:46:20.643Z"
 status: "active"
 ---
 

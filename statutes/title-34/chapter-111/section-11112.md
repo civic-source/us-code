@@ -3,9 +3,9 @@ title: "Section 11112 - Personnel"
 usc_title: 34
 usc_section: "11112"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11112"
-generated_at: "2026-12-13T22:44:44.050Z"
+generated_at: "2026-12-13T22:46:06.046Z"
 status: "active"
 ---
 

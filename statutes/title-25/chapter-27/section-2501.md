@@ -3,9 +3,9 @@ title: "Section 2501 - Declaration of policy"
 usc_title: 25
 usc_section: "2501"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2501"
-generated_at: "2026-12-13T22:44:31.656Z"
+generated_at: "2026-12-13T22:45:54.533Z"
 status: "active"
 ---
 

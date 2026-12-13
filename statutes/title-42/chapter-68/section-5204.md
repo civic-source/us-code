@@ -3,9 +3,9 @@ title: "Section 5204 - Insular areas disaster survival and recovery; definitions
 usc_title: 42
 usc_section: "5204"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5204"
-generated_at: "2026-12-13T22:44:59.469Z"
+generated_at: "2026-12-13T22:46:20.180Z"
 status: "active"
 ---
 

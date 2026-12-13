@@ -3,9 +3,9 @@ title: "Section 611 - “Basic agricultural commodity” defined; exclusion of c
 usc_title: 7
 usc_section: "611"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 611"
-generated_at: "2026-12-13T22:44:12.735Z"
+generated_at: "2026-12-13T22:45:35.504Z"
 status: "active"
 ---
 

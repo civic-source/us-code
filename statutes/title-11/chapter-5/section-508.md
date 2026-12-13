@@ -3,9 +3,9 @@ title: "Section 508 - Effect of distribution other than under this title"
 usc_title: 11
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 508"
-generated_at: "2026-12-13T22:44:19.223Z"
+generated_at: "2026-12-13T22:45:41.371Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 107f - Authorization of appropriations"
 usc_title: 20
 usc_section: "107f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 107f"
-generated_at: "2026-12-13T22:44:26.997Z"
+generated_at: "2026-12-13T22:45:48.668Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3311 - Short title"
 usc_title: 26
 usc_section: "3311"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3311"
-generated_at: "2026-12-13T22:44:41.191Z"
+generated_at: "2026-12-13T22:46:03.568Z"
 status: "active"
 ---
 

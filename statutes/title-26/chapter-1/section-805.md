@@ -3,9 +3,9 @@ title: "Section 805 - General deductions"
 usc_title: 26
 usc_section: "805"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 805"
-generated_at: "2026-12-13T22:44:40.928Z"
+generated_at: "2026-12-13T22:46:03.303Z"
 status: "active"
 ---
 

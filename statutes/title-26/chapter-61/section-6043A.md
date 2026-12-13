@@ -3,9 +3,9 @@ title: "Section 6043A - Returns relating to taxable mergers and acquisitions"
 usc_title: 26
 usc_section: "6043A"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6043A"
-generated_at: "2026-12-13T22:44:41.341Z"
+generated_at: "2026-12-13T22:46:03.727Z"
 status: "active"
 ---
 

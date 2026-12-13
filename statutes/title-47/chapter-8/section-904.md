@@ -3,9 +3,9 @@ title: "Section 904 - General administrative provisions"
 usc_title: 47
 usc_section: "904"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 904"
-generated_at: "2026-12-13T22:45:02.317Z"
+generated_at: "2026-12-13T22:46:27.046Z"
 status: "active"
 ---
 

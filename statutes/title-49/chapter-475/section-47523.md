@@ -3,9 +3,9 @@ title: "Section 47523 - National aviation noise policy"
 usc_title: 49
 usc_section: "47523"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47523"
-generated_at: "2026-12-13T22:45:05.581Z"
+generated_at: "2026-12-13T22:46:25.612Z"
 status: "active"
 ---
 

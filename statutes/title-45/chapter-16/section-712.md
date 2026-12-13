@@ -3,9 +3,9 @@ title: "Section 712 - Functions of Association"
 usc_title: 45
 usc_section: "712"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 712"
-generated_at: "2026-12-13T22:44:51.438Z"
+generated_at: "2026-12-13T22:46:21.235Z"
 status: "active"
 ---
 

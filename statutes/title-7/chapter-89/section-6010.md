@@ -3,9 +3,9 @@ title: "Section 6010 - Investigations and power to subpoena"
 usc_title: 7
 usc_section: "6010"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6010"
-generated_at: "2026-12-13T22:44:13.100Z"
+generated_at: "2026-12-13T22:45:35.872Z"
 status: "active"
 ---
 

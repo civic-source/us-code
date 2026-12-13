@@ -3,9 +3,9 @@ title: "Section 4228 - Repealed. Pub. L. 102–555, § 4, Oct. 28, 1992, 106 Sta
 usc_title: 15
 usc_section: "4228"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4228"
-generated_at: "2026-12-13T22:44:22.450Z"
+generated_at: "2026-12-13T22:45:44.943Z"
 status: "repealed"
 ---
 

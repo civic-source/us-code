@@ -3,9 +3,9 @@ title: "Section 1466 - Omitted"
 usc_title: 42
 usc_section: "1466"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1466"
-generated_at: "2026-12-13T22:44:58.985Z"
+generated_at: "2026-12-13T22:46:19.713Z"
 status: "omitted"
 ---
 

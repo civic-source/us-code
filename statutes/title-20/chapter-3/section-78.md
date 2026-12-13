@@ -3,9 +3,9 @@ title: "Section 78 - Cooperation of Smithsonian Institution with State instituti
 usc_title: 20
 usc_section: "78"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 78"
-generated_at: "2026-12-13T22:44:26.981Z"
+generated_at: "2026-12-13T22:45:48.655Z"
 status: "active"
 ---
 

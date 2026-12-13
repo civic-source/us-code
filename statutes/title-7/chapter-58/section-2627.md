@@ -3,9 +3,9 @@ title: "Section 2627 - Authorization"
 usc_title: 7
 usc_section: "2627"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2627"
-generated_at: "2026-12-13T22:44:13.016Z"
+generated_at: "2026-12-13T22:45:35.792Z"
 status: "active"
 ---
 

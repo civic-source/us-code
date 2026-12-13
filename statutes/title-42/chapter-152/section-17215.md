@@ -3,9 +3,9 @@ title: "Section 17215 - National Marine Energy Centers"
 usc_title: 42
 usc_section: "17215"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17215"
-generated_at: "2026-12-13T22:45:00.095Z"
+generated_at: "2026-12-13T22:46:20.813Z"
 status: "active"
 ---
 

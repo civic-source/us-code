@@ -3,9 +3,9 @@ title: "Section 722 - Basis of contributing partner’s interest"
 usc_title: 26
 usc_section: "722"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 722"
-generated_at: "2026-12-13T22:44:40.922Z"
+generated_at: "2026-12-13T22:46:03.295Z"
 status: "active"
 ---
 

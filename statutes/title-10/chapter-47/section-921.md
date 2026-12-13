@@ -3,9 +3,9 @@ title: "Section 921 - Art. 121. Larceny and wrongful appropriation"
 usc_title: 10
 usc_section: "921"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 921"
-generated_at: "2026-12-13T22:44:16.251Z"
+generated_at: "2026-12-13T22:45:38.627Z"
 status: "active"
 ---
 

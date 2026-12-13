@@ -3,9 +3,9 @@ title: "Section 1092a - Combined payment plan"
 usc_title: 20
 usc_section: "1092a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1092a"
-generated_at: "2026-12-13T22:44:27.158Z"
+generated_at: "2026-12-13T22:45:48.838Z"
 status: "active"
 ---
 

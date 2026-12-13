@@ -3,9 +3,9 @@ title: "Section 7443A - Special trial judges"
 usc_title: 26
 usc_section: "7443A"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7443A"
-generated_at: "2026-12-13T22:44:41.495Z"
+generated_at: "2026-12-13T22:46:03.913Z"
 status: "active"
 ---
 

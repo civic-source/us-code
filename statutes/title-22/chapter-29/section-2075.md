@@ -3,9 +3,9 @@ title: "Section 2075 - Center for Cultural and Technical Interchange Between Nor
 usc_title: 22
 usc_section: "2075"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2075"
-generated_at: "2026-12-13T22:44:34.269Z"
+generated_at: "2026-12-13T22:45:56.830Z"
 status: "active"
 ---
 

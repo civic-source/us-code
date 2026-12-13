@@ -3,9 +3,9 @@ title: "Section 9810 - Rule of construction"
 usc_title: 22
 usc_section: "9810"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9810"
-generated_at: "2026-12-13T22:44:34.774Z"
+generated_at: "2026-12-13T22:45:57.352Z"
 status: "active"
 ---
 

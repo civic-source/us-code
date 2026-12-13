@@ -3,9 +3,9 @@ title: "Section 4535 - Regulations"
 usc_title: 19
 usc_section: "4535"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 4535"
-generated_at: "2026-12-13T22:44:26.039Z"
+generated_at: "2026-12-13T22:45:47.452Z"
 status: "active"
 ---
 

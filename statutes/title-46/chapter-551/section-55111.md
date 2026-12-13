@@ -3,9 +3,9 @@ title: "Section 55111 - Towing"
 usc_title: 46
 usc_section: "55111"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55111"
-generated_at: "2026-12-13T22:45:02.979Z"
+generated_at: "2026-12-13T22:46:23.845Z"
 status: "active"
 ---
 

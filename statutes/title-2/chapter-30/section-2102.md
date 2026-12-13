@@ -3,9 +3,9 @@ title: "Section 2102 - Duties of Commission"
 usc_title: 2
 usc_section: "2102"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2102"
-generated_at: "2026-12-13T22:44:07.812Z"
+generated_at: "2026-12-13T22:45:32.298Z"
 status: "active"
 ---
 

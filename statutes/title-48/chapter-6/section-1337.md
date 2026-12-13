@@ -3,9 +3,9 @@ title: "Section 1337 - Repealed. Pub. L. 87–845, § 26(b), Oct. 18, 1962, 76A 
 usc_title: 48
 usc_section: "1337"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1337"
-generated_at: "2026-12-13T22:45:05.998Z"
+generated_at: "2026-12-13T22:46:23.111Z"
 status: "repealed"
 ---
 

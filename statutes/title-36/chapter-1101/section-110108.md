@@ -3,9 +3,9 @@ title: "Section 110108 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "110108"
 chapter: 1101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 110108"
-generated_at: "2026-12-13T22:44:47.283Z"
+generated_at: "2026-12-13T22:46:09.305Z"
 status: "active"
 ---
 

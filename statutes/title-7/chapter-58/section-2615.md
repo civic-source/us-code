@@ -3,9 +3,9 @@ title: "Section 2615 - Finding and issuance of plan"
 usc_title: 7
 usc_section: "2615"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2615"
-generated_at: "2026-12-13T22:44:13.014Z"
+generated_at: "2026-12-13T22:45:35.791Z"
 status: "active"
 ---
 

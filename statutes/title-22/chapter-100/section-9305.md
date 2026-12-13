@@ -3,9 +3,9 @@ title: "Section 9305 - Assistance to implement the Global Food Security Strategy
 usc_title: 22
 usc_section: "9305"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9305"
-generated_at: "2026-12-13T22:44:34.753Z"
+generated_at: "2026-12-13T22:45:57.332Z"
 status: "active"
 ---
 

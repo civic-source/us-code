@@ -3,9 +3,9 @@ title: "Section 3001 - Commission on Security and Cooperation in Europe; establi
 usc_title: 22
 usc_section: "3001"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3001"
-generated_at: "2026-12-13T22:44:34.512Z"
+generated_at: "2026-12-13T22:45:57.081Z"
 status: "active"
 ---
 

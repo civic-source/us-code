@@ -3,9 +3,9 @@ title: "Section 151301 - Organization"
 usc_title: 36
 usc_section: "151301"
 chapter: 1513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 151301"
-generated_at: "2026-12-13T22:44:47.301Z"
+generated_at: "2026-12-13T22:46:09.322Z"
 status: "active"
 ---
 

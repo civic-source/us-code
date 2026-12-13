@@ -3,9 +3,9 @@ title: "Section 60301 - User fees"
 usc_title: 49
 usc_section: "60301"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 60301"
-generated_at: "2026-12-13T22:45:05.622Z"
+generated_at: "2026-12-13T22:46:25.653Z"
 status: "active"
 ---
 

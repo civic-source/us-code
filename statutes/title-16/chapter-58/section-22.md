@@ -3,9 +3,9 @@ title: "Section 22 - Conservation stewardship program"
 usc_title: 16
 usc_section: "22"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 22"
-generated_at: "2026-12-13T22:44:29.342Z"
+generated_at: "2026-12-13T22:45:51.133Z"
 status: "active"
 ---
 

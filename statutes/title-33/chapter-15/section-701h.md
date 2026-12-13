@@ -3,9 +3,9 @@ title: "Section 701h - Contributions by States, political subdivisions, and othe
 usc_title: 33
 usc_section: "701h"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701h"
-generated_at: "2026-12-13T22:44:44.837Z"
+generated_at: "2026-12-13T22:46:07.290Z"
 status: "active"
 ---
 

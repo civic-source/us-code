@@ -3,9 +3,9 @@ title: "Section 4422 - Weapon system component or technology prototype projects:
 usc_title: 10
 usc_section: "4422"
 chapter: 327
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4422"
-generated_at: "2026-12-13T22:44:16.843Z"
+generated_at: "2026-12-13T22:45:39.210Z"
 status: "active"
 ---
 

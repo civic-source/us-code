@@ -3,9 +3,9 @@ title: "Section 147 - Other requirements applicable to certain private activity 
 usc_title: 26
 usc_section: "147"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 147"
-generated_at: "2026-12-13T22:44:40.572Z"
+generated_at: "2026-12-13T22:46:02.956Z"
 status: "active"
 ---
 

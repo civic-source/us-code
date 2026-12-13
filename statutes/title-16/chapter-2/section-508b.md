@@ -3,9 +3,9 @@ title: "Section 508b - National forests in Minnesota; authority to prospect, dev
 usc_title: 16
 usc_section: "508b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 508b"
-generated_at: "2026-12-13T22:44:28.952Z"
+generated_at: "2026-12-13T22:45:50.745Z"
 status: "active"
 ---
 

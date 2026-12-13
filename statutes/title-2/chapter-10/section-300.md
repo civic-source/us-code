@@ -3,9 +3,9 @@ title: "Section 300 - Establishment of positions; payment from applicable accoun
 usc_title: 2
 usc_section: "300"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 300"
-generated_at: "2026-12-13T22:44:07.706Z"
+generated_at: "2026-12-13T22:45:32.200Z"
 status: "active"
 ---
 

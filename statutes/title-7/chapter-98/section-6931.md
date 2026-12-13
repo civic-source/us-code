@@ -3,9 +3,9 @@ title: "Section 6931 - Under Secretary of Agriculture for Farm Production and Co
 usc_title: 7
 usc_section: "6931"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6931"
-generated_at: "2026-12-13T22:44:13.119Z"
+generated_at: "2026-12-13T22:45:35.894Z"
 status: "active"
 ---
 

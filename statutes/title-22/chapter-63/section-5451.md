@@ -3,9 +3,9 @@ title: "Section 5451 - Assistance in support of democratic institutions in Polan
 usc_title: 22
 usc_section: "5451"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5451"
-generated_at: "2026-12-13T22:44:34.608Z"
+generated_at: "2026-12-13T22:45:57.194Z"
 status: "active"
 ---
 

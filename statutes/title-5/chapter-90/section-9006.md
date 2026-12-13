@@ -3,9 +3,9 @@ title: "Section 9006 - Studies, reports, and audits"
 usc_title: 5
 usc_section: "9006"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9006"
-generated_at: "2026-12-13T22:44:09.216Z"
+generated_at: "2026-12-13T22:45:31.646Z"
 status: "active"
 ---
 

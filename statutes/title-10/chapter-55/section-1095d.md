@@ -3,9 +3,9 @@ title: "Section 1095d - TRICARE program: waiver of certain deductibles"
 usc_title: 10
 usc_section: "1095d"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1095d"
-generated_at: "2026-12-13T22:44:16.355Z"
+generated_at: "2026-12-13T22:45:38.728Z"
 status: "active"
 ---
 

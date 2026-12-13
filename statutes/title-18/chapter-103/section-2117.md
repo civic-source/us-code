@@ -3,9 +3,9 @@ title: "Section 2117 - Breaking or entering carrier facilities"
 usc_title: 18
 usc_section: "2117"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2117"
-generated_at: "2026-12-13T22:44:25.043Z"
+generated_at: "2026-12-13T22:45:51.976Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1811 - Federal Deposit Insurance Corporation"
 usc_title: 12
 usc_section: "1811"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1811"
-generated_at: "2026-12-13T22:44:20.452Z"
+generated_at: "2026-12-13T22:45:42.996Z"
 status: "active"
 ---
 

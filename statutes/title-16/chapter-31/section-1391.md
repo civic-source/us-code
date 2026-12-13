@@ -3,9 +3,9 @@ title: "Section 1391 - Near real-time monitoring and mitigation program for larg
 usc_title: 16
 usc_section: "1391"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1391"
-generated_at: "2026-12-13T22:44:29.184Z"
+generated_at: "2026-12-13T22:45:50.985Z"
 status: "active"
 ---
 

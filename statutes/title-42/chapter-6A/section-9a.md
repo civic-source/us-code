@@ -3,9 +3,9 @@ title: "Section 9a - Better diabetes care"
 usc_title: 42
 usc_section: "9a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9a"
-generated_at: "2026-12-13T22:44:57.770Z"
+generated_at: "2026-12-13T22:46:18.481Z"
 status: "active"
 ---
 

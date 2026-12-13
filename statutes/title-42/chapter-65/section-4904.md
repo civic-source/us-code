@@ -3,9 +3,9 @@ title: "Section 4904 - Identification of major noise sources"
 usc_title: 42
 usc_section: "4904"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4904"
-generated_at: "2026-12-13T22:44:59.407Z"
+generated_at: "2026-12-13T22:46:20.123Z"
 status: "active"
 ---
 

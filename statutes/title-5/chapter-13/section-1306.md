@@ -3,9 +3,9 @@ title: "Section 1306 - Oaths to witnesses"
 usc_title: 5
 usc_section: "1306"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1306"
-generated_at: "2026-12-13T22:44:08.866Z"
+generated_at: "2026-12-13T22:45:31.294Z"
 status: "active"
 ---
 

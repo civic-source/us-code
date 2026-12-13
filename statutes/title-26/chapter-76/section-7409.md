@@ -3,9 +3,9 @@ title: "Section 7409 - Action to enjoin flagrant political expenditures of secti
 usc_title: 26
 usc_section: "7409"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7409"
-generated_at: "2026-12-13T22:44:41.486Z"
+generated_at: "2026-12-13T22:46:03.904Z"
 status: "active"
 ---
 

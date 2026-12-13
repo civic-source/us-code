@@ -3,9 +3,9 @@ title: "Section 5925e - Repealed. Pub. L. 113–79, title VII, § 7212(a), Feb. 
 usc_title: 7
 usc_section: "5925e"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5925e"
-generated_at: "2026-12-13T22:44:13.093Z"
+generated_at: "2026-12-13T22:45:35.867Z"
 status: "repealed"
 ---
 

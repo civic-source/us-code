@@ -3,9 +3,9 @@ title: "Section 18373 - Decadal Survey missions implementation for Earth observa
 usc_title: 42
 usc_section: "18373"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18373"
-generated_at: "2026-12-13T22:45:00.129Z"
+generated_at: "2026-12-13T22:46:20.846Z"
 status: "active"
 ---
 

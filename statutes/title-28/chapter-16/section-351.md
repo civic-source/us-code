@@ -3,9 +3,9 @@ title: "Section 351 - Complaints; judge defined"
 usc_title: 28
 usc_section: "351"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 351"
-generated_at: "2026-12-13T22:44:36.672Z"
+generated_at: "2026-12-13T22:46:00.119Z"
 status: "active"
 ---
 

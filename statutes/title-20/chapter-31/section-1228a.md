@@ -3,9 +3,9 @@ title: "Section 1228a - Equity for students, teachers, and other program benefic
 usc_title: 20
 usc_section: "1228a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1228a"
-generated_at: "2026-12-13T22:44:27.207Z"
+generated_at: "2026-12-13T22:45:48.888Z"
 status: "active"
 ---
 

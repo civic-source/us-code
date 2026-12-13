@@ -3,9 +3,9 @@ title: "Section 20982 - Study, report, and recommendations on best practices for
 usc_title: 52
 usc_section: "20982"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20982"
-generated_at: "2026-12-13T22:45:07.852Z"
+generated_at: "2026-12-13T22:46:28.807Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 130506 - Exclusive right to name and emblems"
 usc_title: 36
 usc_section: "130506"
 chapter: 1305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130506"
-generated_at: "2026-12-13T22:44:47.289Z"
+generated_at: "2026-12-13T22:46:09.310Z"
 status: "active"
 ---
 

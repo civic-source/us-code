@@ -3,9 +3,9 @@ title: "Section 5121 - Recordkeeping by wholesale dealers"
 usc_title: 26
 usc_section: "5121"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5121"
-generated_at: "2026-12-13T22:44:41.289Z"
+generated_at: "2026-12-13T22:46:03.671Z"
 status: "active"
 ---
 

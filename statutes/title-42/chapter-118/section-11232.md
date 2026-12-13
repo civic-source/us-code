@@ -3,9 +3,9 @@ title: "Section 11232 - Repealed. Pub. L. 100–607, title I, § 142(c)(1)(A), N
 usc_title: 42
 usc_section: "11232"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11232"
-generated_at: "2026-12-13T22:44:59.871Z"
+generated_at: "2026-12-13T22:46:20.593Z"
 status: "repealed"
 ---
 

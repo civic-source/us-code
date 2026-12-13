@@ -3,9 +3,9 @@ title: "Section 112 - Applicability of certain policies, procedures, and directi
 usc_title: 40
 usc_section: "112"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 112"
-generated_at: "2026-12-13T22:44:46.785Z"
+generated_at: "2026-12-13T22:46:10.830Z"
 status: "active"
 ---
 

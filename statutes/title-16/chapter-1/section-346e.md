@@ -3,9 +3,9 @@ title: "Section 346e - Authorization for park facilities to be located outside t
 usc_title: 16
 usc_section: "346e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 346e"
-generated_at: "2026-12-13T22:44:28.755Z"
+generated_at: "2026-12-13T22:45:50.540Z"
 status: "active"
 ---
 

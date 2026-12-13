@@ -3,9 +3,9 @@ title: "Section 1814 - Transfer or assignment; expiration; renewal"
 usc_title: 29
 usc_section: "1814"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1814"
-generated_at: "2026-12-13T22:44:37.906Z"
+generated_at: "2026-12-13T22:45:59.675Z"
 status: "active"
 ---
 

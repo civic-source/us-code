@@ -3,9 +3,9 @@ title: "Section 60 - Penalty for suppression of voluntary information incident t
 usc_title: 45
 usc_section: "60"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 60"
-generated_at: "2026-12-13T22:44:51.393Z"
+generated_at: "2026-12-13T22:46:21.190Z"
 status: "active"
 ---
 

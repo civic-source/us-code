@@ -3,9 +3,9 @@ title: "Section 6 - Time and occasions for display"
 usc_title: 4
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:08.009Z"
+generated_at: "2026-12-13T22:45:30.220Z"
 status: "active"
 ---
 

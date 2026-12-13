@@ -3,9 +3,9 @@ title: "Section 5603 - Penalty relating to records, returns, and reports"
 usc_title: 26
 usc_section: "5603"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5603"
-generated_at: "2026-12-13T22:44:41.307Z"
+generated_at: "2026-12-13T22:46:03.692Z"
 status: "active"
 ---
 

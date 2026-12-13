@@ -3,9 +3,9 @@ title: "Section 2203 - Review of contracting policies"
 usc_title: 33
 usc_section: "2203"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2203"
-generated_at: "2026-12-13T22:44:44.964Z"
+generated_at: "2026-12-13T22:46:07.420Z"
 status: "active"
 ---
 

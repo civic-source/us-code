@@ -3,9 +3,9 @@ title: "Section 102101 - General provisions"
 usc_title: 54
 usc_section: "102101"
 chapter: 1021
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 102101"
-generated_at: "2026-12-13T22:45:07.635Z"
+generated_at: "2026-12-13T22:46:28.686Z"
 status: "active"
 ---
 

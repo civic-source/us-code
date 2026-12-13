@@ -3,9 +3,9 @@ title: "Section 211 - Relationship to antitrust laws"
 usc_title: 35
 usc_section: "211"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 211"
-generated_at: "2026-12-13T22:44:43.075Z"
+generated_at: "2026-12-13T22:46:05.406Z"
 status: "active"
 ---
 

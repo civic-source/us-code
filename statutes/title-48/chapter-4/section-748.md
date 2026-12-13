@@ -3,9 +3,9 @@ title: "Section 748 - Conveyance by President to people of lands, buildings, etc
 usc_title: 48
 usc_section: "748"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 748"
-generated_at: "2026-12-13T22:45:05.986Z"
+generated_at: "2026-12-13T22:46:23.097Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10302 - Army Reserve Forces Policy Committee"
 usc_title: 10
 usc_section: "10302"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10302"
-generated_at: "2026-12-13T22:44:17.154Z"
+generated_at: "2026-12-13T22:45:39.519Z"
 status: "active"
 ---
 

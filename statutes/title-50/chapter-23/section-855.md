@@ -3,9 +3,9 @@ title: "Section 855 - Violations; penalties; deportation"
 usc_title: 50
 usc_section: "855"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 855"
-generated_at: "2026-12-13T22:45:03.655Z"
+generated_at: "2026-12-13T22:46:26.368Z"
 status: "active"
 ---
 

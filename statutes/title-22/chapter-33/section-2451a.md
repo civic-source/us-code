@@ -3,9 +3,9 @@ title: "Section 2451a - Repealed. Pub. L. 91–269, § 7, May 27, 1970, 84 Stat.
 usc_title: 22
 usc_section: "2451a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2451a"
-generated_at: "2026-12-13T22:44:34.403Z"
+generated_at: "2026-12-13T22:45:56.959Z"
 status: "repealed"
 ---
 

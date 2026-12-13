@@ -3,9 +3,9 @@ title: "Section 4020 - Dissemination of flood insurance information"
 usc_title: 42
 usc_section: "4020"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4020"
-generated_at: "2026-12-13T22:44:59.357Z"
+generated_at: "2026-12-13T22:46:20.071Z"
 status: "active"
 ---
 

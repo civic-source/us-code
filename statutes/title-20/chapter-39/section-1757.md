@@ -3,9 +3,9 @@ title: "Section 1757 - Prohibition of forced busing during school year"
 usc_title: 20
 usc_section: "1757"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1757"
-generated_at: "2026-12-13T22:44:27.241Z"
+generated_at: "2026-12-13T22:45:48.922Z"
 status: "active"
 ---
 

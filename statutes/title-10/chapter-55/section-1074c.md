@@ -3,9 +3,9 @@ title: "Section 1074c - Medical care: authority to provide a wig"
 usc_title: 10
 usc_section: "1074c"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1074c"
-generated_at: "2026-12-13T22:44:16.324Z"
+generated_at: "2026-12-13T22:45:38.699Z"
 status: "active"
 ---
 

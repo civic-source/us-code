@@ -3,9 +3,9 @@ title: "Section 2501 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "2501"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2501"
-generated_at: "2026-12-13T22:44:20.571Z"
+generated_at: "2026-12-13T22:45:43.112Z"
 status: "active"
 ---
 

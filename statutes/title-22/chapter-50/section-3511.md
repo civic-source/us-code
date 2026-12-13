@@ -3,9 +3,9 @@ title: "Section 3511 - Repealed. Pub. L. 98–164, title X, § 1011(a)(6), Nov. 
 usc_title: 22
 usc_section: "3511"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3511"
-generated_at: "2026-12-13T22:44:34.527Z"
+generated_at: "2026-12-13T22:45:57.100Z"
 status: "repealed"
 ---
 

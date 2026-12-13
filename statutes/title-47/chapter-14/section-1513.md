@@ -3,9 +3,9 @@ title: "Section 1513 - No additional funds authorized"
 usc_title: 47
 usc_section: "1513"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1513"
-generated_at: "2026-12-13T22:45:02.335Z"
+generated_at: "2026-12-13T22:46:27.067Z"
 status: "active"
 ---
 

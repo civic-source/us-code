@@ -3,9 +3,9 @@ title: "Section 6023 - Repealed. Pub. L. 103–230, title II, § 204, Apr. 6, 19
 usc_title: 42
 usc_section: "6023"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6023"
-generated_at: "2026-12-13T22:44:59.519Z"
+generated_at: "2026-12-13T22:46:20.230Z"
 status: "repealed"
 ---
 

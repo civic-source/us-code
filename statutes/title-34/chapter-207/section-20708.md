@@ -3,9 +3,9 @@ title: "Section 20708 - Grants for specialized human trafficking training and te
 usc_title: 34
 usc_section: "20708"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20708"
-generated_at: "2026-12-13T22:44:44.116Z"
+generated_at: "2026-12-13T22:46:06.115Z"
 status: "active"
 ---
 

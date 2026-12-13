@@ -3,9 +3,9 @@ title: "Section 1609 - Repeals"
 usc_title: 7
 usc_section: "1609"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1609"
-generated_at: "2026-12-13T22:44:12.844Z"
+generated_at: "2026-12-13T22:45:35.617Z"
 status: "active"
 ---
 

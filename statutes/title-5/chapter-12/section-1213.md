@@ -3,9 +3,9 @@ title: "Section 1213 - Provisions relating to disclosures of violations of law, 
 usc_title: 5
 usc_section: "1213"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1213"
-generated_at: "2026-12-13T22:44:08.857Z"
+generated_at: "2026-12-13T22:45:31.287Z"
 status: "active"
 ---
 

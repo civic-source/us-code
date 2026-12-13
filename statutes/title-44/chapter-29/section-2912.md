@@ -3,9 +3,9 @@ title: "Section 2912 - Preservation of electronic messages and other records"
 usc_title: 44
 usc_section: "2912"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2912"
-generated_at: "2026-12-13T22:44:50.566Z"
+generated_at: "2026-12-13T22:46:21.504Z"
 status: "active"
 ---
 

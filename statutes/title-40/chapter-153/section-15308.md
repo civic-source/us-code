@@ -3,9 +3,9 @@ title: "Section 15308 - Transfer of funds among Federal agencies"
 usc_title: 40
 usc_section: "15308"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 15308"
-generated_at: "2026-12-13T22:44:46.893Z"
+generated_at: "2026-12-13T22:46:10.931Z"
 status: "active"
 ---
 

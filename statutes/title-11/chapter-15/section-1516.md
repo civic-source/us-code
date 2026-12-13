@@ -3,9 +3,9 @@ title: "Section 1516 - Presumptions concerning recognition"
 usc_title: 11
 usc_section: "1516"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1516"
-generated_at: "2026-12-13T22:44:19.279Z"
+generated_at: "2026-12-13T22:45:41.425Z"
 status: "active"
 ---
 

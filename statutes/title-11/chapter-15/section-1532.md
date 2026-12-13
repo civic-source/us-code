@@ -3,9 +3,9 @@ title: "Section 1532 - Rule of payment in concurrent proceedings"
 usc_title: 11
 usc_section: "1532"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1532"
-generated_at: "2026-12-13T22:44:19.280Z"
+generated_at: "2026-12-13T22:45:41.426Z"
 status: "active"
 ---
 

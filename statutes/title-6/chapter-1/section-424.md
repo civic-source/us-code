@@ -3,9 +3,9 @@ title: "Section 424 - Increased micro-purchase threshold for certain procurement
 usc_title: 6
 usc_section: "424"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 424"
-generated_at: "2026-12-13T22:44:10.909Z"
+generated_at: "2026-12-13T22:45:39.934Z"
 status: "active"
 ---
 

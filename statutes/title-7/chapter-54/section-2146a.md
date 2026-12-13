@@ -3,9 +3,9 @@ title: "Section 2146a - Searchable database requirements"
 usc_title: 7
 usc_section: "2146a"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2146a"
-generated_at: "2026-12-13T22:44:12.986Z"
+generated_at: "2026-12-13T22:45:35.762Z"
 status: "active"
 ---
 

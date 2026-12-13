@@ -3,9 +3,9 @@ title: "Section 13362 - Innovative clean coal technology transfer program"
 usc_title: 42
 usc_section: "13362"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13362"
-generated_at: "2026-12-13T22:44:59.983Z"
+generated_at: "2026-12-13T22:46:20.702Z"
 status: "active"
 ---
 

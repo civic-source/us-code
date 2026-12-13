@@ -3,9 +3,9 @@ title: "Section 2286j - Procurement of inspector general services"
 usc_title: 42
 usc_section: "2286j"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2286j"
-generated_at: "2026-12-13T22:44:59.221Z"
+generated_at: "2026-12-13T22:46:19.931Z"
 status: "active"
 ---
 

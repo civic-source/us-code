@@ -3,9 +3,9 @@ title: "Section 904 - Homeland defense duty"
 usc_title: 32
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 904"
-generated_at: "2026-12-13T22:44:44.221Z"
+generated_at: "2026-12-13T22:46:05.612Z"
 status: "active"
 ---
 

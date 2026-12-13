@@ -3,9 +3,9 @@ title: "Section 543 - Employment of civil engineers on western and northwestern 
 usc_title: 33
 usc_section: "543"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 543"
-generated_at: "2026-12-13T22:44:44.815Z"
+generated_at: "2026-12-13T22:46:07.266Z"
 status: "active"
 ---
 

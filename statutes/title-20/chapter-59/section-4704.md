@@ -3,9 +3,9 @@ title: "Section 4704 - Barry Goldwater scholarship and excellence in education a
 usc_title: 20
 usc_section: "4704"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4704"
-generated_at: "2026-12-13T22:44:27.320Z"
+generated_at: "2026-12-13T22:45:48.986Z"
 status: "active"
 ---
 

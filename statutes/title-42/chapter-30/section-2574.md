@@ -3,9 +3,9 @@ title: "Section 2574 - Repealed. Pub. L. 93–203, title VII, § 714, formerly t
 usc_title: 42
 usc_section: "2574"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2574"
-generated_at: "2026-12-13T22:44:59.235Z"
+generated_at: "2026-12-13T22:46:19.949Z"
 status: "repealed"
 ---
 

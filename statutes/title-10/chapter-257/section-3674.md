@@ -3,9 +3,9 @@ title: "Section 3674 - Long-term lease or charter defined; substantial terminati
 usc_title: 10
 usc_section: "3674"
 chapter: 257
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3674"
-generated_at: "2026-12-13T22:44:16.771Z"
+generated_at: "2026-12-13T22:45:39.142Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6971 - Employee protection"
 usc_title: 42
 usc_section: "6971"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6971"
-generated_at: "2026-12-13T22:44:59.608Z"
+generated_at: "2026-12-13T22:46:20.333Z"
 status: "active"
 ---
 

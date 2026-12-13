@@ -3,9 +3,9 @@ title: "Section 561 - United States Marshals Service"
 usc_title: 28
 usc_section: "561"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 561"
-generated_at: "2026-12-13T22:44:36.711Z"
+generated_at: "2026-12-13T22:46:00.156Z"
 status: "active"
 ---
 

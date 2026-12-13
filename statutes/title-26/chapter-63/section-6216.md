@@ -3,9 +3,9 @@ title: "Section 6216 - Cross references"
 usc_title: 26
 usc_section: "6216"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6216"
-generated_at: "2026-12-13T22:44:41.390Z"
+generated_at: "2026-12-13T22:46:03.777Z"
 status: "active"
 ---
 

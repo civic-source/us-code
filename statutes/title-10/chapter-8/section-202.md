@@ -3,9 +3,9 @@ title: "Section 202 - Repealed. Pub. L. 105–107, title V, § 503(c), Nov. 20, 
 usc_title: 10
 usc_section: "202"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 202"
-generated_at: "2026-12-13T22:44:16.083Z"
+generated_at: "2026-12-13T22:45:38.458Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1718 - Rules, regulations, and orders"
 usc_title: 15
 usc_section: "1718"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1718"
-generated_at: "2026-12-13T22:44:22.350Z"
+generated_at: "2026-12-13T22:45:44.847Z"
 status: "active"
 ---
 

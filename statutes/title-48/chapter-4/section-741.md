@@ -3,9 +3,9 @@ title: "Section 741 - Export duties, taxes, etc.; bonds to anticipate revenues"
 usc_title: 48
 usc_section: "741"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 741"
-generated_at: "2026-12-13T22:45:05.985Z"
+generated_at: "2026-12-13T22:46:23.096Z"
 status: "active"
 ---
 

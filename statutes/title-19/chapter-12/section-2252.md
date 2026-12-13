@@ -3,9 +3,9 @@ title: "Section 2252 - Investigations, determinations, and recommendations by Co
 usc_title: 19
 usc_section: "2252"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2252"
-generated_at: "2026-12-13T22:44:25.873Z"
+generated_at: "2026-12-13T22:45:47.277Z"
 status: "active"
 ---
 

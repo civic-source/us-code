@@ -3,9 +3,9 @@ title: "Section 361h - Relation of college or university to State unaffected; di
 usc_title: 7
 usc_section: "361h"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 361h"
-generated_at: "2026-12-13T22:44:12.709Z"
+generated_at: "2026-12-13T22:45:35.478Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 559 - Rented quarters"
 usc_title: 29
 usc_section: "559"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 559"
-generated_at: "2026-12-13T22:44:37.756Z"
+generated_at: "2026-12-13T22:45:59.535Z"
 status: "active"
 ---
 

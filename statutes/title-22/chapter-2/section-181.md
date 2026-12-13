@@ -3,9 +3,9 @@ title: "Section 181 - Repealed. Aug. 1, 1956, ch. 807, 70 Stat. 774"
 usc_title: 22
 usc_section: "181"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 181"
-generated_at: "2026-12-13T22:44:34.115Z"
+generated_at: "2026-12-13T22:45:56.690Z"
 status: "repealed"
 ---
 

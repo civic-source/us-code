@@ -3,9 +3,9 @@ title: "Section 747 - Command: when different commands of Army, Navy, Air Force,
 usc_title: 10
 usc_section: "747"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 747"
-generated_at: "2026-12-13T22:44:16.200Z"
+generated_at: "2026-12-13T22:45:38.577Z"
 status: "active"
 ---
 

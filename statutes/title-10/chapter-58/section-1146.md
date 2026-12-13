@@ -3,9 +3,9 @@ title: "Section 1146 - Commissary and exchange benefits"
 usc_title: 10
 usc_section: "1146"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1146"
-generated_at: "2026-12-13T22:44:16.375Z"
+generated_at: "2026-12-13T22:45:38.750Z"
 status: "active"
 ---
 

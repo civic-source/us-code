@@ -3,9 +3,9 @@ title: "Section 4901 - Definitions"
 usc_title: 12
 usc_section: "4901"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4901"
-generated_at: "2026-12-13T22:44:20.650Z"
+generated_at: "2026-12-13T22:45:43.191Z"
 status: "active"
 ---
 

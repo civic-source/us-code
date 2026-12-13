@@ -3,9 +3,9 @@ title: "Section 6919 - Military Veterans Agricultural Liaison"
 usc_title: 7
 usc_section: "6919"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6919"
-generated_at: "2026-12-13T22:44:13.118Z"
+generated_at: "2026-12-13T22:45:35.892Z"
 status: "active"
 ---
 

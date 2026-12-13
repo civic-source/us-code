@@ -3,9 +3,9 @@ title: "Section 4553 - Repealed. Pub. L. 98–24, § 2(c)(1), Apr. 26, 1983, 97 
 usc_title: 42
 usc_section: "4553"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4553"
-generated_at: "2026-12-13T22:44:59.395Z"
+generated_at: "2026-12-13T22:46:20.108Z"
 status: "repealed"
 ---
 

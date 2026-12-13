@@ -3,9 +3,9 @@ title: "Section 6j - Restrictions on dual trading in security futures products o
 usc_title: 7
 usc_section: "6j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6j"
-generated_at: "2026-12-13T22:44:12.628Z"
+generated_at: "2026-12-13T22:45:35.394Z"
 status: "active"
 ---
 

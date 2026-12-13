@@ -3,9 +3,9 @@ title: "Section 198 - Transferred"
 usc_title: 50
 usc_section: "198"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 198"
-generated_at: "2026-12-13T22:45:03.644Z"
+generated_at: "2026-12-13T22:46:26.352Z"
 status: "transferred"
 ---
 

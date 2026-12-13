@@ -3,9 +3,9 @@ title: "Section 9813 - Coverage of dependent students on medically necessary lea
 usc_title: 26
 usc_section: "9813"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9813"
-generated_at: "2026-12-13T22:44:41.571Z"
+generated_at: "2026-12-13T22:46:03.993Z"
 status: "active"
 ---
 

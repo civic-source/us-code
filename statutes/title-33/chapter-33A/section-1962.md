@@ -3,9 +3,9 @@ title: "Section 1962 - Board of Directors of the Foundation"
 usc_title: 33
 usc_section: "1962"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1962"
-generated_at: "2026-12-13T22:44:44.956Z"
+generated_at: "2026-12-13T22:46:07.412Z"
 status: "active"
 ---
 

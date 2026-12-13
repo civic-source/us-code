@@ -3,9 +3,9 @@ title: "Section 70902 - Allocation of International Space Station research budge
 usc_title: 51
 usc_section: "70902"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70902"
-generated_at: "2026-12-13T22:45:08.118Z"
+generated_at: "2026-12-13T22:46:28.458Z"
 status: "active"
 ---
 

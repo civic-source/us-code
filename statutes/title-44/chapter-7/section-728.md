@@ -3,9 +3,9 @@ title: "Section 728 - United States Statutes at Large: distribution"
 usc_title: 44
 usc_section: "728"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 728"
-generated_at: "2026-12-13T22:44:50.538Z"
+generated_at: "2026-12-13T22:46:21.472Z"
 status: "active"
 ---
 

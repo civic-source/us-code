@@ -3,9 +3,9 @@ title: "Section 3806 - Deferments and exemptions from training and service"
 usc_title: 50
 usc_section: "3806"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3806"
-generated_at: "2026-12-13T22:45:03.880Z"
+generated_at: "2026-12-13T22:46:26.598Z"
 status: "active"
 ---
 

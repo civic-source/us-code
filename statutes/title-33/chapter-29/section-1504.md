@@ -3,9 +3,9 @@ title: "Section 1504 - Procedure"
 usc_title: 33
 usc_section: "1504"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1504"
-generated_at: "2026-12-13T22:44:44.945Z"
+generated_at: "2026-12-13T22:46:07.401Z"
 status: "active"
 ---
 

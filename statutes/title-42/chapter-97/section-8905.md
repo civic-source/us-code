@@ -3,9 +3,9 @@ title: "Section 8905 - Authorization of appropriations"
 usc_title: 42
 usc_section: "8905"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8905"
-generated_at: "2026-12-13T22:44:59.767Z"
+generated_at: "2026-12-13T22:46:20.491Z"
 status: "active"
 ---
 

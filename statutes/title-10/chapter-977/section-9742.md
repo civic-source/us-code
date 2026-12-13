@@ -3,9 +3,9 @@ title: "Section 9742 - Repealed. Pub. L. 104–201, div. A, title IX, § 906(c),
 usc_title: 10
 usc_section: "9742"
 chapter: 977
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9742"
-generated_at: "2026-12-13T22:44:17.140Z"
+generated_at: "2026-12-13T22:45:39.503Z"
 status: "repealed"
 ---
 

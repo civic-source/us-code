@@ -3,9 +3,9 @@ title: "Section 3504 - Cost or pricing data on below-threshold contracts"
 usc_title: 41
 usc_section: "3504"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3504"
-generated_at: "2026-12-13T22:44:50.338Z"
+generated_at: "2026-12-13T22:46:12.648Z"
 status: "active"
 ---
 

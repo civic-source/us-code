@@ -3,9 +3,9 @@ title: "Section 2463 - Guidelines and procedures for use of civilian employees t
 usc_title: 10
 usc_section: "2463"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2463"
-generated_at: "2026-12-13T22:44:16.598Z"
+generated_at: "2026-12-13T22:45:38.976Z"
 status: "active"
 ---
 

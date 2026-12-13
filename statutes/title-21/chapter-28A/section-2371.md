@@ -3,9 +3,9 @@ title: "Section 2371 - Exception relating to importation of goods"
 usc_title: 21
 usc_section: "2371"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2371"
-generated_at: "2026-12-13T22:44:32.881Z"
+generated_at: "2026-12-13T22:45:55.325Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 241c - Additional extension of lands"
 usc_title: 16
 usc_section: "241c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 241c"
-generated_at: "2026-12-13T22:44:28.741Z"
+generated_at: "2026-12-13T22:45:50.525Z"
 status: "active"
 ---
 

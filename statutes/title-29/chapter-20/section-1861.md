@@ -3,9 +3,9 @@ title: "Section 1861 - Rules and regulations"
 usc_title: 29
 usc_section: "1861"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1861"
-generated_at: "2026-12-13T22:44:37.908Z"
+generated_at: "2026-12-13T22:45:59.677Z"
 status: "active"
 ---
 

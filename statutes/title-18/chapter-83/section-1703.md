@@ -3,9 +3,9 @@ title: "Section 1703 - Delay or destruction of mail or newspapers"
 usc_title: 18
 usc_section: "1703"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1703"
-generated_at: "2026-12-13T22:44:25.023Z"
+generated_at: "2026-12-13T22:45:51.955Z"
 status: "active"
 ---
 

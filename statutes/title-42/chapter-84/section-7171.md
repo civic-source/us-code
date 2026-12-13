@@ -3,9 +3,9 @@ title: "Section 7171 - Appointment and administration"
 usc_title: 42
 usc_section: "7171"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7171"
-generated_at: "2026-12-13T22:44:59.625Z"
+generated_at: "2026-12-13T22:46:20.350Z"
 status: "active"
 ---
 

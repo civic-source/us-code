@@ -3,9 +3,9 @@ title: "Section 475 - Transnational Criminal Investigative Units"
 usc_title: 6
 usc_section: "475"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 475"
-generated_at: "2026-12-13T22:44:10.915Z"
+generated_at: "2026-12-13T22:45:39.940Z"
 status: "active"
 ---
 

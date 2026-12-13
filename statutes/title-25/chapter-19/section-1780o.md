@@ -3,9 +3,9 @@ title: "Section 1780o - Omitted"
 usc_title: 25
 usc_section: "1780o"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1780o"
-generated_at: "2026-12-13T22:44:31.628Z"
+generated_at: "2026-12-13T22:45:54.506Z"
 status: "omitted"
 ---
 

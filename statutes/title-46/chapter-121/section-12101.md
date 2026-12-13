@@ -3,9 +3,9 @@ title: "Section 12101 - Definitions"
 usc_title: 46
 usc_section: "12101"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12101"
-generated_at: "2026-12-13T22:45:02.874Z"
+generated_at: "2026-12-13T22:46:23.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 672 - Omitted"
 usc_title: 16
 usc_section: "672"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 672"
-generated_at: "2026-12-13T22:44:29.024Z"
+generated_at: "2026-12-13T22:45:50.820Z"
 status: "omitted"
 ---
 

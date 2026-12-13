@@ -3,9 +3,9 @@ title: "Section 1621d - Other authority for provision of services"
 usc_title: 25
 usc_section: "1621d"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1621d"
-generated_at: "2026-12-13T22:44:31.599Z"
+generated_at: "2026-12-13T22:45:54.481Z"
 status: "active"
 ---
 

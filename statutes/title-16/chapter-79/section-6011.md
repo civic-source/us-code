@@ -3,9 +3,9 @@ title: "Section 6011 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "6011"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6011"
-generated_at: "2026-12-13T22:44:29.386Z"
+generated_at: "2026-12-13T22:45:51.176Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 994 - Duties of the Commission"
 usc_title: 28
 usc_section: "994"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 994"
-generated_at: "2026-12-13T22:44:36.742Z"
+generated_at: "2026-12-13T22:46:00.185Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12353 - Establishment of National Center on Family Resource and 
 usc_title: 42
 usc_section: "12353"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12353"
-generated_at: "2026-12-13T22:44:59.912Z"
+generated_at: "2026-12-13T22:46:20.633Z"
 status: "active"
 ---
 

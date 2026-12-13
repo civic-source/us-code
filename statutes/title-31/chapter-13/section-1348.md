@@ -3,9 +3,9 @@ title: "Section 1348 - Telephone installation and charges"
 usc_title: 31
 usc_section: "1348"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1348"
-generated_at: "2026-12-13T22:44:43.496Z"
+generated_at: "2026-12-13T22:46:06.590Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - Transfer of contracts"
 usc_title: 42
 usc_section: "6"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:59.225Z"
+generated_at: "2026-12-13T22:46:19.935Z"
 status: "active"
 ---
 

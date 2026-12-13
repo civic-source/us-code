@@ -3,9 +3,9 @@ title: "Section 2343 - Waiver of applicability of certain laws"
 usc_title: 10
 usc_section: "2343"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2343"
-generated_at: "2026-12-13T22:44:16.577Z"
+generated_at: "2026-12-13T22:45:38.955Z"
 status: "active"
 ---
 

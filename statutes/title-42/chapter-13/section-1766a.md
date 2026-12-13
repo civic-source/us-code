@@ -3,9 +3,9 @@ title: "Section 1766a - Meal supplements for children in afterschool care"
 usc_title: 42
 usc_section: "1766a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1766a"
-generated_at: "2026-12-13T22:44:59.050Z"
+generated_at: "2026-12-13T22:46:19.781Z"
 status: "active"
 ---
 

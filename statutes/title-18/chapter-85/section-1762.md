@@ -3,9 +3,9 @@ title: "Section 1762 - Marking packages"
 usc_title: 18
 usc_section: "1762"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1762"
-generated_at: "2026-12-13T22:44:25.029Z"
+generated_at: "2026-12-13T22:45:51.961Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6002 - Immunity generally"
 usc_title: 18
 usc_section: "6002"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 6002"
-generated_at: "2026-12-13T22:44:25.170Z"
+generated_at: "2026-12-13T22:45:52.102Z"
 status: "active"
 ---
 

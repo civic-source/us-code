@@ -3,9 +3,9 @@ title: "Section 2514 - Expansion of the coverage of the Agreement"
 usc_title: 19
 usc_section: "2514"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2514"
-generated_at: "2026-12-13T22:44:25.922Z"
+generated_at: "2026-12-13T22:45:47.326Z"
 status: "active"
 ---
 

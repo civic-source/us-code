@@ -3,9 +3,9 @@ title: "Section 2348c - Administrative authorities"
 usc_title: 22
 usc_section: "2348c"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2348c"
-generated_at: "2026-12-13T22:44:34.361Z"
+generated_at: "2026-12-13T22:45:56.915Z"
 status: "active"
 ---
 

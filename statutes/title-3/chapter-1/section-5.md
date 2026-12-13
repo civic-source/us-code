@@ -3,9 +3,9 @@ title: "Section 5 - Certificate of ascertainment of appointment of electors"
 usc_title: 3
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:07.959Z"
+generated_at: "2026-12-13T22:45:30.387Z"
 status: "active"
 ---
 

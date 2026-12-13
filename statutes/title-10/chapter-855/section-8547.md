@@ -3,9 +3,9 @@ title: "Section 8547 - Students at institutions of higher education: admission"
 usc_title: 10
 usc_section: "8547"
 chapter: 855
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8547"
-generated_at: "2026-12-13T22:44:17.037Z"
+generated_at: "2026-12-13T22:45:39.407Z"
 status: "active"
 ---
 

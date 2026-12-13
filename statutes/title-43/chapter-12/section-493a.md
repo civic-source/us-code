@@ -3,9 +3,9 @@ title: "Section 493a - Omitted"
 usc_title: 43
 usc_section: "493a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 493a"
-generated_at: "2026-12-13T22:44:50.959Z"
+generated_at: "2026-12-13T22:46:13.920Z"
 status: "omitted"
 ---
 

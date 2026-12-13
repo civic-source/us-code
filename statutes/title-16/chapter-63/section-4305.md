@@ -3,9 +3,9 @@ title: "Section 4305 - Collection and removal from Federal caves"
 usc_title: 16
 usc_section: "4305"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4305"
-generated_at: "2026-12-13T22:44:29.364Z"
+generated_at: "2026-12-13T22:45:51.153Z"
 status: "active"
 ---
 

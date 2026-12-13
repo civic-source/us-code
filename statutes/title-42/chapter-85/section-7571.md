@@ -3,9 +3,9 @@ title: "Section 7571 - Establishment of standards"
 usc_title: 42
 usc_section: "7571"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7571"
-generated_at: "2026-12-13T22:44:59.695Z"
+generated_at: "2026-12-13T22:46:20.419Z"
 status: "active"
 ---
 

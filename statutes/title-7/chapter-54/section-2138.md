@@ -3,9 +3,9 @@ title: "Section 2138 - Purchase of dogs or cats by United States Government faci
 usc_title: 7
 usc_section: "2138"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2138"
-generated_at: "2026-12-13T22:44:12.985Z"
+generated_at: "2026-12-13T22:45:35.760Z"
 status: "active"
 ---
 

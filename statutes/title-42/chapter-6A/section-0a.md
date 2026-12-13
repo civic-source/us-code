@@ -3,9 +3,9 @@ title: "Section 0a - Behavioral health crisis coordinating office"
 usc_title: 42
 usc_section: "0a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 0a"
-generated_at: "2026-12-13T22:44:57.933Z"
+generated_at: "2026-12-13T22:46:18.653Z"
 status: "active"
 ---
 

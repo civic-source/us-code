@@ -3,9 +3,9 @@ title: "Section 7012 - Repealed. Pub. L. 114–95, title III, § 3001(5)(B), Dec
 usc_title: 20
 usc_section: "7012"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7012"
-generated_at: "2026-12-13T22:44:27.369Z"
+generated_at: "2026-12-13T22:45:49.037Z"
 status: "repealed"
 ---
 

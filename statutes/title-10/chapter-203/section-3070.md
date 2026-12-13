@@ -3,9 +3,9 @@ title: "Section 3070 - Repealed. Pub. L. 119–60, div. A, title VIII, § 811(a)
 usc_title: 10
 usc_section: "3070"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3070"
-generated_at: "2026-12-13T22:44:16.740Z"
+generated_at: "2026-12-13T22:45:39.112Z"
 status: "repealed"
 ---
 

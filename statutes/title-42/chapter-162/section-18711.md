@@ -3,9 +3,9 @@ title: "Section 18711 - Preventing outages and enhancing the resilience of the e
 usc_title: 42
 usc_section: "18711"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18711"
-generated_at: "2026-12-13T22:45:00.137Z"
+generated_at: "2026-12-13T22:46:20.854Z"
 status: "active"
 ---
 

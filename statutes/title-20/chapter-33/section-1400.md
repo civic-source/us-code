@@ -3,9 +3,9 @@ title: "Section 1400 - Short title; findings; purposes"
 usc_title: 20
 usc_section: "1400"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1400"
-generated_at: "2026-12-13T22:44:27.216Z"
+generated_at: "2026-12-13T22:45:48.899Z"
 status: "active"
 ---
 

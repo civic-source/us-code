@@ -3,9 +3,9 @@ title: "Section 1812 - Care and superintendence of Capitol"
 usc_title: 2
 usc_section: "1812"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1812"
-generated_at: "2026-12-13T22:44:07.787Z"
+generated_at: "2026-12-13T22:45:32.271Z"
 status: "active"
 ---
 

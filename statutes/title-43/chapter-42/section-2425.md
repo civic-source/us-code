@@ -3,9 +3,9 @@ title: "Section 2425 - Operations, maintenance, and replacement costs"
 usc_title: 43
 usc_section: "2425"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2425"
-generated_at: "2026-12-13T22:44:51.085Z"
+generated_at: "2026-12-13T22:46:14.048Z"
 status: "active"
 ---
 

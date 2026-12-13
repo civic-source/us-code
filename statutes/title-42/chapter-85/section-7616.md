@@ -3,9 +3,9 @@ title: "Section 7616 - Sewage treatment grants"
 usc_title: 42
 usc_section: "7616"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7616"
-generated_at: "2026-12-13T22:44:59.702Z"
+generated_at: "2026-12-13T22:46:20.427Z"
 status: "active"
 ---
 

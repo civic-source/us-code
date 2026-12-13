@@ -3,9 +3,9 @@ title: "Section 1 - Marine Mammal Rescue and Response Grant Program and Rapid Re
 usc_title: 16
 usc_section: "1"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:29.189Z"
+generated_at: "2026-12-13T22:45:50.989Z"
 status: "active"
 ---
 

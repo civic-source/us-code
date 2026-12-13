@@ -3,9 +3,9 @@ title: "Section 499f - Complaints, written notifications, and investigations"
 usc_title: 7
 usc_section: "499f"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 499f"
-generated_at: "2026-12-13T22:44:12.719Z"
+generated_at: "2026-12-13T22:45:35.488Z"
 status: "active"
 ---
 

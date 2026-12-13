@@ -3,9 +3,9 @@ title: "Section 1155 - Penalties"
 usc_title: 49
 usc_section: "1155"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 1155"
-generated_at: "2026-12-13T22:45:05.060Z"
+generated_at: "2026-12-13T22:46:25.079Z"
 status: "active"
 ---
 

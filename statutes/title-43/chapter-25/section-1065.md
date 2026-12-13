@@ -3,9 +3,9 @@ title: "Section 1065 - Summary removal of inclosures"
 usc_title: 43
 usc_section: "1065"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1065"
-generated_at: "2026-12-13T22:44:51.001Z"
+generated_at: "2026-12-13T22:46:13.960Z"
 status: "active"
 ---
 

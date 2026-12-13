@@ -3,9 +3,9 @@ title: "Section 1190 - Contents of plan"
 usc_title: 11
 usc_section: "1190"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1190"
-generated_at: "2026-12-13T22:44:19.267Z"
+generated_at: "2026-12-13T22:45:41.414Z"
 status: "active"
 ---
 

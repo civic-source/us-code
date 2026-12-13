@@ -3,9 +3,9 @@ title: "Section 77 - Commodity credit loans"
 usc_title: 26
 usc_section: "77"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 77"
-generated_at: "2026-12-13T22:44:40.511Z"
+generated_at: "2026-12-13T22:46:02.893Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1254 - Gain from disposition of interest in oil, gas, geothermal
 usc_title: 26
 usc_section: "1254"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1254"
-generated_at: "2026-12-13T22:44:41.061Z"
+generated_at: "2026-12-13T22:46:03.433Z"
 status: "active"
 ---
 

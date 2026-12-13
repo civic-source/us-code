@@ -3,9 +3,9 @@ title: "Section 1693 - Place of arrest in civil action"
 usc_title: 28
 usc_section: "1693"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1693"
-generated_at: "2026-12-13T22:44:36.775Z"
+generated_at: "2026-12-13T22:46:00.217Z"
 status: "active"
 ---
 

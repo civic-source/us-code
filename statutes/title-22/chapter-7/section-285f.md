@@ -3,9 +3,9 @@ title: "Section 285f - Jurisdiction and venue of actions"
 usc_title: 22
 usc_section: "285f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285f"
-generated_at: "2026-12-13T22:44:34.166Z"
+generated_at: "2026-12-13T22:45:56.730Z"
 status: "active"
 ---
 

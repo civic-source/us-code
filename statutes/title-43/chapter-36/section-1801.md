@@ -3,9 +3,9 @@ title: "Section 1801 - Congressional findings"
 usc_title: 43
 usc_section: "1801"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1801"
-generated_at: "2026-12-13T22:44:51.075Z"
+generated_at: "2026-12-13T22:46:14.035Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1125 - Recipients of Federal grants or assistance"
 usc_title: 41
 usc_section: "1125"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1125"
-generated_at: "2026-12-13T22:44:50.303Z"
+generated_at: "2026-12-13T22:46:12.609Z"
 status: "active"
 ---
 

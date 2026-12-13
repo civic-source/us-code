@@ -3,9 +3,9 @@ title: "Section 1325 - Liability for action on registration fraudulently obtaine
 usc_title: 17
 usc_section: "1325"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1325"
-generated_at: "2026-12-13T22:44:24.044Z"
+generated_at: "2026-12-13T22:45:46.585Z"
 status: "active"
 ---
 

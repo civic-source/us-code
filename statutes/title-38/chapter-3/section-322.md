@@ -3,9 +3,9 @@ title: "Section 322 - Office of National Veterans Sports Programs and Special Ev
 usc_title: 38
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 322"
-generated_at: "2026-12-13T22:44:48.144Z"
+generated_at: "2026-12-13T22:46:10.162Z"
 status: "active"
 ---
 

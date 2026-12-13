@@ -3,9 +3,9 @@ title: "Section 5843 - Advisory council"
 usc_title: 7
 usc_section: "5843"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5843"
-generated_at: "2026-12-13T22:44:13.088Z"
+generated_at: "2026-12-13T22:45:35.862Z"
 status: "active"
 ---
 

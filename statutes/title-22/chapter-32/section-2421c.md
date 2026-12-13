@@ -3,9 +3,9 @@ title: "Section 2421c - Coordination"
 usc_title: 22
 usc_section: "2421c"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2421c"
-generated_at: "2026-12-13T22:44:34.397Z"
+generated_at: "2026-12-13T22:45:56.952Z"
 status: "active"
 ---
 

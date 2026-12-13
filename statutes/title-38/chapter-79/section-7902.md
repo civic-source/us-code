@@ -3,9 +3,9 @@ title: "Section 7902 - Scholarship program"
 usc_title: 38
 usc_section: "7902"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7902"
-generated_at: "2026-12-13T22:44:48.523Z"
+generated_at: "2026-12-13T22:46:10.516Z"
 status: "active"
 ---
 

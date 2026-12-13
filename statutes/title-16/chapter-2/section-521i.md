@@ -3,9 +3,9 @@ title: "Section 521i - Unaffected lands"
 usc_title: 16
 usc_section: "521i"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 521i"
-generated_at: "2026-12-13T22:44:28.956Z"
+generated_at: "2026-12-13T22:45:50.749Z"
 status: "active"
 ---
 

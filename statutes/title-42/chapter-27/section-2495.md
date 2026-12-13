@@ -3,9 +3,9 @@ title: "Section 2495 - National Advisory Committee on Education of the Deaf"
 usc_title: 42
 usc_section: "2495"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2495"
-generated_at: "2026-12-13T22:44:59.235Z"
+generated_at: "2026-12-13T22:46:19.945Z"
 status: "active"
 ---
 

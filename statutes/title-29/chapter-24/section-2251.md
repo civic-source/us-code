@@ -3,9 +3,9 @@ title: "Section 2251 - Repealed. Pub. L. 105–394, title IV, § 401, Nov. 13, 1
 usc_title: 29
 usc_section: "2251"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2251"
-generated_at: "2026-12-13T22:44:37.912Z"
+generated_at: "2026-12-13T22:45:59.681Z"
 status: "repealed"
 ---
 

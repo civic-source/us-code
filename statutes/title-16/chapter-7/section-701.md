@@ -3,9 +3,9 @@ title: "Section 701 - Game and wild birds; preservation"
 usc_title: 16
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 701"
-generated_at: "2026-12-13T22:44:29.034Z"
+generated_at: "2026-12-13T22:45:50.830Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3722 - Claims of officers and employees at Government penal and 
 usc_title: 31
 usc_section: "3722"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3722"
-generated_at: "2026-12-13T22:44:43.548Z"
+generated_at: "2026-12-13T22:46:06.641Z"
 status: "active"
 ---
 

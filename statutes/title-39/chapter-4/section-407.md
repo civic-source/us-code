@@ -3,9 +3,9 @@ title: "Section 407 - International postal arrangements"
 usc_title: 39
 usc_section: "407"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 407"
-generated_at: "2026-12-13T22:44:46.457Z"
+generated_at: "2026-12-13T22:46:08.854Z"
 status: "active"
 ---
 

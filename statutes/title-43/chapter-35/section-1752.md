@@ -3,9 +3,9 @@ title: "Section 1752 - Grazing leases and permits"
 usc_title: 43
 usc_section: "1752"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1752"
-generated_at: "2026-12-13T22:44:51.066Z"
+generated_at: "2026-12-13T22:46:14.028Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1447b - Regional Marine Research Boards"
 usc_title: 16
 usc_section: "1447b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1447b"
-generated_at: "2026-12-13T22:44:29.199Z"
+generated_at: "2026-12-13T22:45:51.000Z"
 status: "active"
 ---
 

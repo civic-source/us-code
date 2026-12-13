@@ -3,9 +3,9 @@ title: "Section 16298d - Carbon removal"
 usc_title: 42
 usc_section: "16298d"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16298d"
-generated_at: "2026-12-13T22:45:00.057Z"
+generated_at: "2026-12-13T22:46:20.777Z"
 status: "active"
 ---
 

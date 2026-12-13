@@ -3,9 +3,9 @@ title: "Section 1221 - Authorization of State allotments to institutes"
 usc_title: 30
 usc_section: "1221"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1221"
-generated_at: "2026-12-13T22:44:37.131Z"
+generated_at: "2026-12-13T22:45:59.000Z"
 status: "active"
 ---
 

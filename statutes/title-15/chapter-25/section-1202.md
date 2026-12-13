@@ -3,9 +3,9 @@ title: "Section 1202 - Exemptions"
 usc_title: 15
 usc_section: "1202"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1202"
-generated_at: "2026-12-13T22:44:22.269Z"
+generated_at: "2026-12-13T22:45:44.768Z"
 status: "active"
 ---
 

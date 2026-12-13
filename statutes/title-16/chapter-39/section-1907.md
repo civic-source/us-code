@@ -3,9 +3,9 @@ title: "Section 1907 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "1907"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1907"
-generated_at: "2026-12-13T22:44:29.266Z"
+generated_at: "2026-12-13T22:45:51.067Z"
 status: "repealed"
 ---
 

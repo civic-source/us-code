@@ -3,9 +3,9 @@ title: "Section 140704 - Membership"
 usc_title: 36
 usc_section: "140704"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140704"
-generated_at: "2026-12-13T22:44:47.292Z"
+generated_at: "2026-12-13T22:46:09.314Z"
 status: "active"
 ---
 

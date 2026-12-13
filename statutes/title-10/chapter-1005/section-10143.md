@@ -3,9 +3,9 @@ title: "Section 10143 - Ready Reserve: Selected Reserve"
 usc_title: 10
 usc_section: "10143"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10143"
-generated_at: "2026-12-13T22:44:17.149Z"
+generated_at: "2026-12-13T22:45:39.513Z"
 status: "active"
 ---
 

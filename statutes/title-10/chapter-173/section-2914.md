@@ -3,9 +3,9 @@ title: "Section 2914 - Military construction projects for energy resilience, ene
 usc_title: 10
 usc_section: "2914"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2914"
-generated_at: "2026-12-13T22:44:16.730Z"
+generated_at: "2026-12-13T22:45:39.100Z"
 status: "active"
 ---
 

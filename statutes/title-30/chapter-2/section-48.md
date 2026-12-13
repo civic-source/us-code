@@ -3,9 +3,9 @@ title: "Section 48 - Lands in Michigan, Wisconsin, and Minnesota; sale and dispo
 usc_title: 30
 usc_section: "48"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 48"
-generated_at: "2026-12-13T22:44:37.078Z"
+generated_at: "2026-12-13T22:45:58.951Z"
 status: "active"
 ---
 

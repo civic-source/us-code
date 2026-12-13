@@ -3,9 +3,9 @@ title: "Section 2661 - Miscellaneous administrative provisions relating to real 
 usc_title: 10
 usc_section: "2661"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2661"
-generated_at: "2026-12-13T22:44:16.635Z"
+generated_at: "2026-12-13T22:45:39.007Z"
 status: "active"
 ---
 

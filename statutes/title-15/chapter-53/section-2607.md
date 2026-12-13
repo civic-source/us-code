@@ -3,9 +3,9 @@ title: "Section 2607 - Reporting and retention of information"
 usc_title: 15
 usc_section: "2607"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2607"
-generated_at: "2026-12-13T22:44:22.397Z"
+generated_at: "2026-12-13T22:45:44.890Z"
 status: "active"
 ---
 

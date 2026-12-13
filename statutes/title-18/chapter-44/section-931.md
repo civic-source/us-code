@@ -3,9 +3,9 @@ title: "Section 931 - Prohibition on purchase, ownership, or possession of body 
 usc_title: 18
 usc_section: "931"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 931"
-generated_at: "2026-12-13T22:44:24.978Z"
+generated_at: "2026-12-13T22:45:51.910Z"
 status: "active"
 ---
 

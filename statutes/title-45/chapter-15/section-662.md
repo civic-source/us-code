@@ -3,9 +3,9 @@ title: "Section 662 - Guarantee of certificates"
 usc_title: 45
 usc_section: "662"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 662"
-generated_at: "2026-12-13T22:44:51.436Z"
+generated_at: "2026-12-13T22:46:21.233Z"
 status: "active"
 ---
 

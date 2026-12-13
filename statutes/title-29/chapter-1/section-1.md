@@ -3,9 +3,9 @@ title: "Section 1 - Design and duties of bureau generally"
 usc_title: 29
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:37.715Z"
+generated_at: "2026-12-13T22:45:59.497Z"
 status: "active"
 ---
 

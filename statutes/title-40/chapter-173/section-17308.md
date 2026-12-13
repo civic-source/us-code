@@ -3,9 +3,9 @@ title: "Section 17308 - Presumption of lawful conduct"
 usc_title: 40
 usc_section: "17308"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17308"
-generated_at: "2026-12-13T22:44:46.898Z"
+generated_at: "2026-12-13T22:46:10.935Z"
 status: "active"
 ---
 

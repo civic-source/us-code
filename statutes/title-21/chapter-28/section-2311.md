@@ -3,9 +3,9 @@ title: "Section 2311 - Identification of foreign opioid traffickers"
 usc_title: 21
 usc_section: "2311"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2311"
-generated_at: "2026-12-13T22:44:32.879Z"
+generated_at: "2026-12-13T22:45:55.323Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6243 - Records and accounts"
 usc_title: 42
 usc_section: "6243"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6243"
-generated_at: "2026-12-13T22:44:59.529Z"
+generated_at: "2026-12-13T22:46:20.239Z"
 status: "active"
 ---
 

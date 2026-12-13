@@ -3,9 +3,9 @@ title: "Section 864 - Combustible materials and rock dusting"
 usc_title: 30
 usc_section: "864"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 864"
-generated_at: "2026-12-13T22:44:37.114Z"
+generated_at: "2026-12-13T22:45:58.985Z"
 status: "active"
 ---
 

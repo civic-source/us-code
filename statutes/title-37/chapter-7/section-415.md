@@ -3,9 +3,9 @@ title: "Section 415 - Uniform allowance: officers; initial allowance"
 usc_title: 37
 usc_section: "415"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 415"
-generated_at: "2026-12-13T22:44:48.818Z"
+generated_at: "2026-12-13T22:46:11.198Z"
 status: "active"
 ---
 

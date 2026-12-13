@@ -3,9 +3,9 @@ title: "Section 1426 - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(I), Ap
 usc_title: 7
 usc_section: "1426"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1426"
-generated_at: "2026-12-13T22:44:12.797Z"
+generated_at: "2026-12-13T22:45:35.568Z"
 status: "repealed"
 ---
 

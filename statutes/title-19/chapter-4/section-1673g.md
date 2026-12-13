@@ -3,9 +3,9 @@ title: "Section 1673g - Conditional payment of antidumping duty"
 usc_title: 19
 usc_section: "1673g"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1673g"
-generated_at: "2026-12-13T22:44:25.821Z"
+generated_at: "2026-12-13T22:45:47.228Z"
 status: "active"
 ---
 

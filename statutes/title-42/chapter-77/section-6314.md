@@ -3,9 +3,9 @@ title: "Section 6314 - Test procedures"
 usc_title: 42
 usc_section: "6314"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6314"
-generated_at: "2026-12-13T22:44:59.554Z"
+generated_at: "2026-12-13T22:46:20.265Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 196 - Payments for rent of offices in foreign countries"
 usc_title: 15
 usc_section: "196"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 196"
-generated_at: "2026-12-13T22:44:22.067Z"
+generated_at: "2026-12-13T22:45:44.586Z"
 status: "active"
 ---
 

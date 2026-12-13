@@ -3,9 +3,9 @@ title: "Section 3626 - Appropriate remedies with respect to prison conditions"
 usc_title: 18
 usc_section: "3626"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3626"
-generated_at: "2026-12-13T22:44:25.142Z"
+generated_at: "2026-12-13T22:45:52.073Z"
 status: "active"
 ---
 

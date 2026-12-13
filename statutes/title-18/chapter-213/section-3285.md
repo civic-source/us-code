@@ -3,9 +3,9 @@ title: "Section 3285 - Criminal contempt"
 usc_title: 18
 usc_section: "3285"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3285"
-generated_at: "2026-12-13T22:44:25.115Z"
+generated_at: "2026-12-13T22:45:52.050Z"
 status: "active"
 ---
 

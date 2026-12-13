@@ -3,9 +3,9 @@ title: "Section 6824 - Within-State allocations"
 usc_title: 20
 usc_section: "6824"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6824"
-generated_at: "2026-12-13T22:44:27.364Z"
+generated_at: "2026-12-13T22:45:49.034Z"
 status: "active"
 ---
 

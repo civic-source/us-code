@@ -3,9 +3,9 @@ title: "Section 8812 - Program responsibility and administration and effect on o
 usc_title: 42
 usc_section: "8812"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8812"
-generated_at: "2026-12-13T22:44:59.764Z"
+generated_at: "2026-12-13T22:46:20.487Z"
 status: "active"
 ---
 

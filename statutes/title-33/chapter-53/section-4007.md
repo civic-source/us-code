@@ -3,9 +3,9 @@ title: "Section 4007 - Effect on other Federal authority"
 usc_title: 33
 usc_section: "4007"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4007"
-generated_at: "2026-12-13T22:44:45.046Z"
+generated_at: "2026-12-13T22:46:07.503Z"
 status: "active"
 ---
 

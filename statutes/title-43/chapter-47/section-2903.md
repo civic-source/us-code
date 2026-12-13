@@ -3,9 +3,9 @@ title: "Section 2903 - Authorization of transfers of title to eligible facilitie
 usc_title: 43
 usc_section: "2903"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2903"
-generated_at: "2026-12-13T22:44:51.090Z"
+generated_at: "2026-12-13T22:46:14.052Z"
 status: "active"
 ---
 

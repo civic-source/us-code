@@ -3,9 +3,9 @@ title: "Section 1732 - Contracts and grants to provide for the care and treatmen
 usc_title: 38
 usc_section: "1732"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1732"
-generated_at: "2026-12-13T22:44:48.275Z"
+generated_at: "2026-12-13T22:46:10.280Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1975f - Omitted"
 usc_title: 42
 usc_section: "1975f"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1975f"
-generated_at: "2026-12-13T22:44:59.143Z"
+generated_at: "2026-12-13T22:46:19.852Z"
 status: "omitted"
 ---
 

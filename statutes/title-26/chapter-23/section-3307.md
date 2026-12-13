@@ -3,9 +3,9 @@ title: "Section 3307 - Deductions as constructive payments"
 usc_title: 26
 usc_section: "3307"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3307"
-generated_at: "2026-12-13T22:44:41.190Z"
+generated_at: "2026-12-13T22:46:03.567Z"
 status: "active"
 ---
 

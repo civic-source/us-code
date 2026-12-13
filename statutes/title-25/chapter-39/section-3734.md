@@ -3,9 +3,9 @@ title: "Section 3734 - Obligated service; breach of contract"
 usc_title: 25
 usc_section: "3734"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3734"
-generated_at: "2026-12-13T22:44:31.687Z"
+generated_at: "2026-12-13T22:45:54.564Z"
 status: "active"
 ---
 

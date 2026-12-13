@@ -3,9 +3,9 @@ title: "Section 432 - Entry under homestead laws generally"
 usc_title: 43
 usc_section: "432"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 432"
-generated_at: "2026-12-13T22:44:50.954Z"
+generated_at: "2026-12-13T22:46:13.914Z"
 status: "active"
 ---
 

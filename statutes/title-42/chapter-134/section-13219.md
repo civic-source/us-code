@@ -3,9 +3,9 @@ title: "Section 13219 - United States Postal Service"
 usc_title: 42
 usc_section: "13219"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13219"
-generated_at: "2026-12-13T22:44:59.977Z"
+generated_at: "2026-12-13T22:46:20.696Z"
 status: "active"
 ---
 

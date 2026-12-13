@@ -3,9 +3,9 @@ title: "Section 618k - Definitions"
 usc_title: 43
 usc_section: "618k"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 618k"
-generated_at: "2026-12-13T22:44:50.975Z"
+generated_at: "2026-12-13T22:46:13.937Z"
 status: "active"
 ---
 

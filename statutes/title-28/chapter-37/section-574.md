@@ -3,9 +3,9 @@ title: "Section 574 - Repealed. Pub. L. 100–690, title VII, § 7608(a)(2)(A), 
 usc_title: 28
 usc_section: "574"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 574"
-generated_at: "2026-12-13T22:44:36.713Z"
+generated_at: "2026-12-13T22:46:00.158Z"
 status: "repealed"
 ---
 

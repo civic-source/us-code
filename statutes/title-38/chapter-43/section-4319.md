@@ -3,9 +3,9 @@ title: "Section 4319 - Employment and reemployment rights in foreign countries"
 usc_title: 38
 usc_section: "4319"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4319"
-generated_at: "2026-12-13T22:44:48.440Z"
+generated_at: "2026-12-13T22:46:10.437Z"
 status: "active"
 ---
 

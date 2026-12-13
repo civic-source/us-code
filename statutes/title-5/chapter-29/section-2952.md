@@ -3,9 +3,9 @@ title: "Section 2952 - Time of making annual reports"
 usc_title: 5
 usc_section: "2952"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2952"
-generated_at: "2026-12-13T22:44:08.880Z"
+generated_at: "2026-12-13T22:45:31.306Z"
 status: "active"
 ---
 

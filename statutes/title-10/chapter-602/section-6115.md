@@ -3,9 +3,9 @@ title: "Section 6115 - Major warhead refurbishment program"
 usc_title: 10
 usc_section: "6115"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6115"
-generated_at: "2026-12-13T22:44:16.899Z"
+generated_at: "2026-12-13T22:45:39.271Z"
 status: "active"
 ---
 

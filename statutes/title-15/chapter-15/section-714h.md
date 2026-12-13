@@ -3,9 +3,9 @@ title: "Section 714h - Officers and employees; appointment; duties"
 usc_title: 15
 usc_section: "714h"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 714h"
-generated_at: "2026-12-13T22:44:22.224Z"
+generated_at: "2026-12-13T22:45:44.726Z"
 status: "active"
 ---
 

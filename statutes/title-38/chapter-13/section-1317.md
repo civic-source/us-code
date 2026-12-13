@@ -3,9 +3,9 @@ title: "Section 1317 - Restriction on payments under this chapter"
 usc_title: 38
 usc_section: "1317"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1317"
-generated_at: "2026-12-13T22:44:48.201Z"
+generated_at: "2026-12-13T22:46:10.211Z"
 status: "active"
 ---
 

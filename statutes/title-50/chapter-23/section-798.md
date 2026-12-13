@@ -3,9 +3,9 @@ title: "Section 798 - Repealed. Pub. L. 103–199, title VIII, § 803(1), Dec. 1
 usc_title: 50
 usc_section: "798"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 798"
-generated_at: "2026-12-13T22:45:03.654Z"
+generated_at: "2026-12-13T22:46:26.367Z"
 status: "repealed"
 ---
 

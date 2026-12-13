@@ -3,9 +3,9 @@ title: "Section 1488 - Repealed. Pub. L. 91–271, title II, § 204(b), June 2, 
 usc_title: 19
 usc_section: "1488"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1488"
-generated_at: "2026-12-13T22:44:25.776Z"
+generated_at: "2026-12-13T22:45:47.182Z"
 status: "repealed"
 ---
 

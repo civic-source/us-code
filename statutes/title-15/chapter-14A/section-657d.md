@@ -3,9 +3,9 @@ title: "Section 657d - Federal and State Technology Partnership Program"
 usc_title: 15
 usc_section: "657d"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 657d"
-generated_at: "2026-12-13T22:44:22.193Z"
+generated_at: "2026-12-13T22:45:44.697Z"
 status: "active"
 ---
 

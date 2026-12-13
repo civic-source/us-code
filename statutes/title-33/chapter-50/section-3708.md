@@ -3,9 +3,9 @@ title: "Section 3708 - Authorization of appropriations"
 usc_title: 33
 usc_section: "3708"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3708"
-generated_at: "2026-12-13T22:44:45.040Z"
+generated_at: "2026-12-13T22:46:07.497Z"
 status: "active"
 ---
 

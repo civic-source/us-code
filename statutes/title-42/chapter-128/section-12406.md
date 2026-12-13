@@ -3,9 +3,9 @@ title: "Section 12406 - Coordination and consultation"
 usc_title: 42
 usc_section: "12406"
 chapter: 128
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12406"
-generated_at: "2026-12-13T22:44:59.914Z"
+generated_at: "2026-12-13T22:46:20.635Z"
 status: "active"
 ---
 

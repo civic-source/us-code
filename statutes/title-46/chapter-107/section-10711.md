@@ -3,9 +3,9 @@ title: "Section 10711 - Penalties"
 usc_title: 46
 usc_section: "10711"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10711"
-generated_at: "2026-12-13T22:45:02.870Z"
+generated_at: "2026-12-13T22:46:23.734Z"
 status: "active"
 ---
 

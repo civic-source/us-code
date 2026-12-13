@@ -3,9 +3,9 @@ title: "Section 526 - Restrictions on debt relief agencies"
 usc_title: 11
 usc_section: "526"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 526"
-generated_at: "2026-12-13T22:44:19.231Z"
+generated_at: "2026-12-13T22:45:41.378Z"
 status: "active"
 ---
 

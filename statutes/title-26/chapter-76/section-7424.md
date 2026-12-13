@@ -3,9 +3,9 @@ title: "Section 7424 - Intervention"
 usc_title: 26
 usc_section: "7424"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7424"
-generated_at: "2026-12-13T22:44:41.489Z"
+generated_at: "2026-12-13T22:46:03.905Z"
 status: "active"
 ---
 

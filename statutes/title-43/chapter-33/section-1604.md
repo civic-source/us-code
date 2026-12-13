@@ -3,9 +3,9 @@ title: "Section 1604 - Enrollment"
 usc_title: 43
 usc_section: "1604"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1604"
-generated_at: "2026-12-13T22:44:51.034Z"
+generated_at: "2026-12-13T22:46:13.996Z"
 status: "active"
 ---
 

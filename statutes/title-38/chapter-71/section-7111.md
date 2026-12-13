@@ -3,9 +3,9 @@ title: "Section 7111 - Revision of decisions on grounds of clear and unmistakabl
 usc_title: 38
 usc_section: "7111"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7111"
-generated_at: "2026-12-13T22:44:48.477Z"
+generated_at: "2026-12-13T22:46:10.471Z"
 status: "active"
 ---
 

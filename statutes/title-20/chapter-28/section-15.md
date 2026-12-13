@@ -3,9 +3,9 @@ title: "Section 15 - Postbaccalaureate achievement program authority"
 usc_title: 20
 usc_section: "15"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 15"
-generated_at: "2026-12-13T22:44:27.069Z"
+generated_at: "2026-12-13T22:45:48.745Z"
 status: "active"
 ---
 

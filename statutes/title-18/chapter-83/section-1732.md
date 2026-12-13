@@ -3,9 +3,9 @@ title: "Section 1732 - Approval of bond or sureties by postmaster"
 usc_title: 18
 usc_section: "1732"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1732"
-generated_at: "2026-12-13T22:44:25.027Z"
+generated_at: "2026-12-13T22:45:51.960Z"
 status: "active"
 ---
 

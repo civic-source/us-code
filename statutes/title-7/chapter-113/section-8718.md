@@ -3,9 +3,9 @@ title: "Section 8718 - Special rule for long grain and medium grain rice"
 usc_title: 7
 usc_section: "8718"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8718"
-generated_at: "2026-12-13T22:44:13.191Z"
+generated_at: "2026-12-13T22:45:35.967Z"
 status: "active"
 ---
 

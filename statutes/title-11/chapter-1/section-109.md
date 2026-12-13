@@ -3,9 +3,9 @@ title: "Section 109 - Who may be a debtor"
 usc_title: 11
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 109"
-generated_at: "2026-12-13T22:44:19.197Z"
+generated_at: "2026-12-13T22:45:41.346Z"
 status: "active"
 ---
 

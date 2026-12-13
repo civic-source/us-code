@@ -3,9 +3,9 @@ title: "Section 289 - Additional remedy for infringement of design patent"
 usc_title: 35
 usc_section: "289"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 289"
-generated_at: "2026-12-13T22:44:43.080Z"
+generated_at: "2026-12-13T22:46:05.415Z"
 status: "active"
 ---
 

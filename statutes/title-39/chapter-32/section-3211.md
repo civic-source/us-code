@@ -3,9 +3,9 @@ title: "Section 3211 - Public documents"
 usc_title: 39
 usc_section: "3211"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3211"
-generated_at: "2026-12-13T22:44:46.488Z"
+generated_at: "2026-12-13T22:46:08.872Z"
 status: "active"
 ---
 

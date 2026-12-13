@@ -3,9 +3,9 @@ title: "Section 4112 - Indian housing plans"
 usc_title: 25
 usc_section: "4112"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4112"
-generated_at: "2026-12-13T22:44:31.692Z"
+generated_at: "2026-12-13T22:45:54.569Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10841 - Restatement of bill of rights"
 usc_title: 42
 usc_section: "10841"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10841"
-generated_at: "2026-12-13T22:44:59.865Z"
+generated_at: "2026-12-13T22:46:20.587Z"
 status: "active"
 ---
 

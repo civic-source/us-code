@@ -3,9 +3,9 @@ title: "Section 5723 - Travel and transportation expenses of new appointees and 
 usc_title: 5
 usc_section: "5723"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5723"
-generated_at: "2026-12-13T22:44:09.029Z"
+generated_at: "2026-12-13T22:45:31.460Z"
 status: "active"
 ---
 

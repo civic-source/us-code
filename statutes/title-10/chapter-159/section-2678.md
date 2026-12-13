@@ -3,9 +3,9 @@ title: "Section 2678 - Feral horses and burros: removal from military installati
 usc_title: 10
 usc_section: "2678"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2678"
-generated_at: "2026-12-13T22:44:16.646Z"
+generated_at: "2026-12-13T22:45:39.018Z"
 status: "active"
 ---
 

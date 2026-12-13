@@ -3,9 +3,9 @@ title: "Section 2414a - Annual report to Congress on voting practices at United 
 usc_title: 22
 usc_section: "2414a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2414a"
-generated_at: "2026-12-13T22:44:34.395Z"
+generated_at: "2026-12-13T22:45:56.948Z"
 status: "active"
 ---
 

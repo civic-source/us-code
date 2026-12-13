@@ -3,9 +3,9 @@ title: "Section 510 - Forfeiture of communications devices"
 usc_title: 47
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 510"
-generated_at: "2026-12-13T22:45:02.289Z"
+generated_at: "2026-12-13T22:46:27.019Z"
 status: "active"
 ---
 

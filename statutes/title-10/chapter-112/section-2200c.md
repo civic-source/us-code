@@ -3,9 +3,9 @@ title: "Section 2200c - Special considerations in awarding scholarships and gran
 usc_title: 10
 usc_section: "2200c"
 chapter: 112
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2200c"
-generated_at: "2026-12-13T22:44:16.529Z"
+generated_at: "2026-12-13T22:45:38.906Z"
 status: "active"
 ---
 

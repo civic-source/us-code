@@ -3,9 +3,9 @@ title: "Section 5103 - Establishment of scientific research and development prog
 usc_title: 15
 usc_section: "5103"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5103"
-generated_at: "2026-12-13T22:44:22.468Z"
+generated_at: "2026-12-13T22:45:44.958Z"
 status: "active"
 ---
 

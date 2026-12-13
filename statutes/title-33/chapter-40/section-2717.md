@@ -3,9 +3,9 @@ title: "Section 2717 - Litigation, jurisdiction, and venue"
 usc_title: 33
 usc_section: "2717"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2717"
-generated_at: "2026-12-13T22:44:45.014Z"
+generated_at: "2026-12-13T22:46:07.471Z"
 status: "active"
 ---
 

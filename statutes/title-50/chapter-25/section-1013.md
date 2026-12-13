@@ -3,9 +3,9 @@ title: "Section 1013 - Repealed. Pub. L. 88–110, § 1, Sept. 3, 1963, 77 Stat.
 usc_title: 50
 usc_section: "1013"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1013"
-generated_at: "2026-12-13T22:45:03.657Z"
+generated_at: "2026-12-13T22:46:26.369Z"
 status: "repealed"
 ---
 

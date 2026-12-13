@@ -3,9 +3,9 @@ title: "Section 57109 - Operation of vessels purchased, chartered, or leased fro
 usc_title: 46
 usc_section: "57109"
 chapter: 571
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57109"
-generated_at: "2026-12-13T22:45:02.995Z"
+generated_at: "2026-12-13T22:46:23.861Z"
 status: "active"
 ---
 

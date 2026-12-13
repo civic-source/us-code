@@ -3,9 +3,9 @@ title: "Section 1079 - Certificate of Federal loan insurance—effective date of
 usc_title: 20
 usc_section: "1079"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1079"
-generated_at: "2026-12-13T22:44:27.102Z"
+generated_at: "2026-12-13T22:45:48.779Z"
 status: "active"
 ---
 

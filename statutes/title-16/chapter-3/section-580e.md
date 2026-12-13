@@ -3,9 +3,9 @@ title: "Section 580e - Services furnished persons attending Forest Service demon
 usc_title: 16
 usc_section: "580e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580e"
-generated_at: "2026-12-13T22:44:28.985Z"
+generated_at: "2026-12-13T22:45:50.780Z"
 status: "active"
 ---
 

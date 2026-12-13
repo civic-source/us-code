@@ -3,9 +3,9 @@ title: "Section 3212 - Terror Lake Hydroelectric Project in Kodiak National Wild
 usc_title: 16
 usc_section: "3212"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3212"
-generated_at: "2026-12-13T22:44:29.310Z"
+generated_at: "2026-12-13T22:45:51.100Z"
 status: "active"
 ---
 

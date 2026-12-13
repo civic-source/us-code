@@ -3,9 +3,9 @@ title: "Section 210 - Governmental powers unimpaired"
 usc_title: 12
 usc_section: "210"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 210"
-generated_at: "2026-12-13T22:44:20.218Z"
+generated_at: "2026-12-13T22:45:42.771Z"
 status: "active"
 ---
 

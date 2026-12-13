@@ -3,9 +3,9 @@ title: "Section 925D - Special assistant U.S. attorneys and cross-deputized atto
 usc_title: 18
 usc_section: "925D"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 925D"
-generated_at: "2026-12-13T22:44:24.976Z"
+generated_at: "2026-12-13T22:45:51.909Z"
 status: "active"
 ---
 

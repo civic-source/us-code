@@ -3,9 +3,9 @@ title: "Section 1442 - Federal officers or agencies sued or prosecuted"
 usc_title: 28
 usc_section: "1442"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1442"
-generated_at: "2026-12-13T22:44:36.762Z"
+generated_at: "2026-12-13T22:46:00.204Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10816 - Sanctions implementation and penalties"
 usc_title: 22
 usc_section: "10816"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10816"
-generated_at: "2026-12-13T22:44:34.791Z"
+generated_at: "2026-12-13T22:45:57.368Z"
 status: "active"
 ---
 

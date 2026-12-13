@@ -3,9 +3,9 @@ title: "Section 2017 - Limitation on establishment of postsecondary educational 
 usc_title: 10
 usc_section: "2017"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2017"
-generated_at: "2026-12-13T22:44:16.503Z"
+generated_at: "2026-12-13T22:45:38.880Z"
 status: "active"
 ---
 

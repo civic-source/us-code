@@ -3,9 +3,9 @@ title: "Section 50915 - Paying claims exceeding liability insurance and financia
 usc_title: 51
 usc_section: "50915"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50915"
-generated_at: "2026-12-13T22:45:08.103Z"
+generated_at: "2026-12-13T22:46:28.442Z"
 status: "active"
 ---
 

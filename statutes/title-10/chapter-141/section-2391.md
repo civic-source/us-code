@@ -3,9 +3,9 @@ title: "Section 2391 - Military base reuse studies and community planning assist
 usc_title: 10
 usc_section: "2391"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2391"
-generated_at: "2026-12-13T22:44:16.587Z"
+generated_at: "2026-12-13T22:45:38.964Z"
 status: "active"
 ---
 

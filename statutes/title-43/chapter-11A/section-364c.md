@@ -3,9 +3,9 @@ title: "Section 364c - Studies, investigations, and records; staff assistance; a
 usc_title: 43
 usc_section: "364c"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 364c"
-generated_at: "2026-12-13T22:44:50.934Z"
+generated_at: "2026-12-13T22:46:13.889Z"
 status: "active"
 ---
 

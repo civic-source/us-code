@@ -3,9 +3,9 @@ title: "Section 503 - Enlistments: recruiting campaigns; compilation of director
 usc_title: 10
 usc_section: "503"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 503"
-generated_at: "2026-12-13T22:44:16.148Z"
+generated_at: "2026-12-13T22:45:38.523Z"
 status: "active"
 ---
 

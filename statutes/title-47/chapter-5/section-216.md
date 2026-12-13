@@ -3,9 +3,9 @@ title: "Section 216 - Receivers and trustees; application of chapter"
 usc_title: 47
 usc_section: "216"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 216"
-generated_at: "2026-12-13T22:45:02.228Z"
+generated_at: "2026-12-13T22:46:26.964Z"
 status: "active"
 ---
 

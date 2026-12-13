@@ -3,9 +3,9 @@ title: "Section 3372 - Strategy to support Taiwan’s meaningful participation i
 usc_title: 22
 usc_section: "3372"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3372"
-generated_at: "2026-12-13T22:44:34.524Z"
+generated_at: "2026-12-13T22:45:57.097Z"
 status: "active"
 ---
 

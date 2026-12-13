@@ -3,9 +3,9 @@ title: "Section 308 - Special pay: reenlistment bonus"
 usc_title: 37
 usc_section: "308"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 308"
-generated_at: "2026-12-13T22:44:48.781Z"
+generated_at: "2026-12-13T22:46:11.163Z"
 status: "active"
 ---
 

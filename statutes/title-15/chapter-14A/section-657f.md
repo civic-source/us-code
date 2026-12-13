@@ -3,9 +3,9 @@ title: "Section 657f - Procurement program for small business concerns owned and
 usc_title: 15
 usc_section: "657f"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 657f"
-generated_at: "2026-12-13T22:44:22.194Z"
+generated_at: "2026-12-13T22:45:44.697Z"
 status: "active"
 ---
 

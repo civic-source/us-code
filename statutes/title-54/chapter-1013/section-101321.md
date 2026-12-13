@@ -3,9 +3,9 @@ title: "Section 101321 - Service employee training"
 usc_title: 54
 usc_section: "101321"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101321"
-generated_at: "2026-12-13T22:45:07.627Z"
+generated_at: "2026-12-13T22:46:28.678Z"
 status: "active"
 ---
 

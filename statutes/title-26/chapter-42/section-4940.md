@@ -3,9 +3,9 @@ title: "Section 4940 - Excise tax based on investment income"
 usc_title: 26
 usc_section: "4940"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4940"
-generated_at: "2026-12-13T22:44:41.246Z"
+generated_at: "2026-12-13T22:46:03.628Z"
 status: "active"
 ---
 

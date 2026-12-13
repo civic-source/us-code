@@ -3,9 +3,9 @@ title: "Section 3057h - Eligibility"
 usc_title: 42
 usc_section: "3057h"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3057h"
-generated_at: "2026-12-13T22:44:59.295Z"
+generated_at: "2026-12-13T22:46:20.006Z"
 status: "active"
 ---
 

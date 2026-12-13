@@ -3,9 +3,9 @@ title: "Section 306 - National bird"
 usc_title: 36
 usc_section: "306"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 306"
-generated_at: "2026-12-13T22:44:47.211Z"
+generated_at: "2026-12-13T22:46:09.236Z"
 status: "active"
 ---
 

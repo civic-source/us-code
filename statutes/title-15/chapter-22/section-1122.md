@@ -3,9 +3,9 @@ title: "Section 1122 - Liability of United States and States, and instrumentalit
 usc_title: 15
 usc_section: "1122"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1122"
-generated_at: "2026-12-13T22:44:22.261Z"
+generated_at: "2026-12-13T22:45:44.761Z"
 status: "active"
 ---
 

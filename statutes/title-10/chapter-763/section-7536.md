@@ -3,9 +3,9 @@ title: "Section 7536 - Equipment: post bakeries, schools, kitchens, and mess hal
 usc_title: 10
 usc_section: "7536"
 chapter: 763
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7536"
-generated_at: "2026-12-13T22:44:16.964Z"
+generated_at: "2026-12-13T22:45:39.333Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6322 - Coordination requirements"
 usc_title: 20
 usc_section: "6322"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6322"
-generated_at: "2026-12-13T22:44:27.346Z"
+generated_at: "2026-12-13T22:45:49.013Z"
 status: "active"
 ---
 

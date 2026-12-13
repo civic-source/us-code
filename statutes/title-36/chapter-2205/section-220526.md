@@ -3,9 +3,9 @@ title: "Section 220526 - Restricted amateur athletic competitions"
 usc_title: 36
 usc_section: "220526"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220526"
-generated_at: "2026-12-13T22:44:47.351Z"
+generated_at: "2026-12-13T22:46:09.369Z"
 status: "active"
 ---
 

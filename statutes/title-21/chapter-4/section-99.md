@@ -3,9 +3,9 @@ title: "Section 99 - Repealed. July 28, 1953, ch. 251, title I, § 101, 67 Stat.
 usc_title: 21
 usc_section: "99"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 99"
-generated_at: "2026-12-13T22:44:32.629Z"
+generated_at: "2026-12-13T22:45:55.083Z"
 status: "repealed"
 ---
 

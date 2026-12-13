@@ -3,9 +3,9 @@ title: "Section 2226 - Renumbered § 4602]"
 usc_title: 10
 usc_section: "2226"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2226"
-generated_at: "2026-12-13T22:44:16.556Z"
+generated_at: "2026-12-13T22:45:38.932Z"
 status: "renumbered"
 ---
 

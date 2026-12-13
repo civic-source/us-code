@@ -3,9 +3,9 @@ title: "Section 14511 - Separation at age 64: officers in grade of major general
 usc_title: 10
 usc_section: "14511"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14511"
-generated_at: "2026-12-13T22:44:17.204Z"
+generated_at: "2026-12-13T22:45:39.562Z"
 status: "active"
 ---
 

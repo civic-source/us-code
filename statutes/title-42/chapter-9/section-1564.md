@@ -3,9 +3,9 @@ title: "Section 1564 - Definitions"
 usc_title: 42
 usc_section: "1564"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1564"
-generated_at: "2026-12-13T22:44:59.010Z"
+generated_at: "2026-12-13T22:46:19.740Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21, 
 usc_title: 43
 usc_section: "11"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 11"
-generated_at: "2026-12-13T22:44:50.922Z"
+generated_at: "2026-12-13T22:46:13.881Z"
 status: "repealed"
 ---
 

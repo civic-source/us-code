@@ -3,9 +3,9 @@ title: "Section 60506 - Federal interagency reentry coordination"
 usc_title: 34
 usc_section: "60506"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60506"
-generated_at: "2026-12-13T22:44:44.156Z"
+generated_at: "2026-12-13T22:46:06.160Z"
 status: "active"
 ---
 

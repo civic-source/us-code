@@ -3,9 +3,9 @@ title: "Section 2614 - Employment and benefits protection"
 usc_title: 29
 usc_section: "2614"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2614"
-generated_at: "2026-12-13T22:44:37.918Z"
+generated_at: "2026-12-13T22:45:59.684Z"
 status: "active"
 ---
 

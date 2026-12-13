@@ -3,9 +3,9 @@ title: "Section 666 - Court supervision of expenditures; findings; report to Sec
 usc_title: 45
 usc_section: "666"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 666"
-generated_at: "2026-12-13T22:44:51.436Z"
+generated_at: "2026-12-13T22:46:21.234Z"
 status: "active"
 ---
 

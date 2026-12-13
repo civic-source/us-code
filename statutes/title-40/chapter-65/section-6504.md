@@ -3,9 +3,9 @@ title: "Section 6504 - Lease of building"
 usc_title: 40
 usc_section: "6504"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6504"
-generated_at: "2026-12-13T22:44:46.847Z"
+generated_at: "2026-12-13T22:46:10.892Z"
 status: "active"
 ---
 

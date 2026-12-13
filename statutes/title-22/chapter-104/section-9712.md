@@ -3,9 +3,9 @@ title: "Section 9712 - Support for efforts at the United Nations on the humanita
 usc_title: 22
 usc_section: "9712"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9712"
-generated_at: "2026-12-13T22:44:34.772Z"
+generated_at: "2026-12-13T22:45:57.349Z"
 status: "active"
 ---
 

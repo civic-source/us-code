@@ -3,9 +3,9 @@ title: "Section 2618 - Special rules concerning employees of local educational a
 usc_title: 29
 usc_section: "2618"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2618"
-generated_at: "2026-12-13T22:44:37.919Z"
+generated_at: "2026-12-13T22:45:59.685Z"
 status: "active"
 ---
 

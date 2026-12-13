@@ -3,9 +3,9 @@ title: "Section 7424 - Travel expenses of certain employees"
 usc_title: 38
 usc_section: "7424"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7424"
-generated_at: "2026-12-13T22:44:48.506Z"
+generated_at: "2026-12-13T22:46:10.499Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 753 - Stockbroker liquidation and forward contract merchants, co
 usc_title: 11
 usc_section: "753"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 753"
-generated_at: "2026-12-13T22:44:19.245Z"
+generated_at: "2026-12-13T22:45:41.393Z"
 status: "active"
 ---
 

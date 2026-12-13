@@ -3,9 +3,9 @@ title: "Section 1353 - Travel expenses and expense of transporting remains of of
 usc_title: 8
 usc_section: "1353"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1353"
-generated_at: "2026-12-13T22:44:11.446Z"
+generated_at: "2026-12-13T22:45:34.139Z"
 status: "active"
 ---
 

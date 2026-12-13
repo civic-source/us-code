@@ -3,9 +3,9 @@ title: "Section 4953 - Selection and assignment of volunteers"
 usc_title: 42
 usc_section: "4953"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4953"
-generated_at: "2026-12-13T22:44:59.410Z"
+generated_at: "2026-12-13T22:46:20.125Z"
 status: "active"
 ---
 

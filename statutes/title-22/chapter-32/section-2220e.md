@@ -3,9 +3,9 @@ title: "Section 2220e - Presidential report to Congress"
 usc_title: 22
 usc_section: "2220e"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2220e"
-generated_at: "2026-12-13T22:44:34.325Z"
+generated_at: "2026-12-13T22:45:56.881Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3145 - Wildlife resources portion of study and impact of potenti
 usc_title: 16
 usc_section: "3145"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3145"
-generated_at: "2026-12-13T22:44:29.292Z"
+generated_at: "2026-12-13T22:45:51.093Z"
 status: "active"
 ---
 

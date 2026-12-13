@@ -3,9 +3,9 @@ title: "Section 1005 - Works of improvement"
 usc_title: 16
 usc_section: "1005"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1005"
-generated_at: "2026-12-13T22:44:29.117Z"
+generated_at: "2026-12-13T22:45:50.914Z"
 status: "active"
 ---
 

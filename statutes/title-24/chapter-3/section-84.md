@@ -3,9 +3,9 @@ title: "Section 84 - Repealed. Pub. L. 85–857, § 14(16), Sept. 2, 1958, 72 St
 usc_title: 24
 usc_section: "84"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 84"
-generated_at: "2026-12-13T22:44:31.002Z"
+generated_at: "2026-12-13T22:45:53.364Z"
 status: "repealed"
 ---
 

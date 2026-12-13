@@ -3,9 +3,9 @@ title: "Section 44 - Foreign cotton statistics"
 usc_title: 13
 usc_section: "44"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 44"
-generated_at: "2026-12-13T22:44:18.651Z"
+generated_at: "2026-12-13T22:45:41.484Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8004 - United States compliance with its nuclear nonproliferatio
 usc_title: 22
 usc_section: "8004"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8004"
-generated_at: "2026-12-13T22:44:34.705Z"
+generated_at: "2026-12-13T22:45:57.285Z"
 status: "active"
 ---
 

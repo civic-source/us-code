@@ -3,9 +3,9 @@ title: "Section 81b - Establishment of zones"
 usc_title: 19
 usc_section: "81b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 81b"
-generated_at: "2026-12-13T22:44:25.737Z"
+generated_at: "2026-12-13T22:45:47.144Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2280 - Maximum cost of projects"
 usc_title: 33
 usc_section: "2280"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2280"
-generated_at: "2026-12-13T22:44:44.980Z"
+generated_at: "2026-12-13T22:46:07.436Z"
 status: "active"
 ---
 

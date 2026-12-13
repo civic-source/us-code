@@ -3,9 +3,9 @@ title: "Section 5101 - Notice of manufacture of still; notice of set up of still
 usc_title: 26
 usc_section: "5101"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5101"
-generated_at: "2026-12-13T22:44:41.286Z"
+generated_at: "2026-12-13T22:46:03.670Z"
 status: "active"
 ---
 

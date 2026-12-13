@@ -3,9 +3,9 @@ title: "Section 9607 - Grant program for statewide, longitudinal data systems"
 usc_title: 20
 usc_section: "9607"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9607"
-generated_at: "2026-12-13T22:44:27.436Z"
+generated_at: "2026-12-13T22:45:49.107Z"
 status: "active"
 ---
 

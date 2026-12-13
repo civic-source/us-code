@@ -3,9 +3,9 @@ title: "Section 7115 - Ensuring protection and confidentiality for survivors of 
 usc_title: 22
 usc_section: "7115"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7115"
-generated_at: "2026-12-13T22:44:34.682Z"
+generated_at: "2026-12-13T22:45:57.262Z"
 status: "active"
 ---
 

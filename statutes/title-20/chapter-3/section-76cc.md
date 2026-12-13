@@ -3,9 +3,9 @@ title: "Section 76cc - Board of Trustees"
 usc_title: 20
 usc_section: "76cc"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76cc"
-generated_at: "2026-12-13T22:44:26.980Z"
+generated_at: "2026-12-13T22:45:48.654Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 614 - Waiver of rights"
 usc_title: 30
 usc_section: "614"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 614"
-generated_at: "2026-12-13T22:44:37.106Z"
+generated_at: "2026-12-13T22:45:58.973Z"
 status: "active"
 ---
 

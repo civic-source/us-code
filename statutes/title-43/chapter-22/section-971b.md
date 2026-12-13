@@ -3,9 +3,9 @@ title: "Section 971b - Sale of restored Alaskan lands; preference rights; consen
 usc_title: 43
 usc_section: "971b"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 971b"
-generated_at: "2026-12-13T22:44:50.996Z"
+generated_at: "2026-12-13T22:46:13.958Z"
 status: "active"
 ---
 

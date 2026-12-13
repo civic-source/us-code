@@ -3,9 +3,9 @@ title: "Section 2771 - Attendance at professional meetings"
 usc_title: 14
 usc_section: "2771"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2771"
-generated_at: "2026-12-13T22:44:19.010Z"
+generated_at: "2026-12-13T22:45:41.817Z"
 status: "active"
 ---
 

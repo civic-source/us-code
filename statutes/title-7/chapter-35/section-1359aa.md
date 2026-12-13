@@ -3,9 +3,9 @@ title: "Section 1359aa - Definitions"
 usc_title: 7
 usc_section: "1359aa"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1359aa"
-generated_at: "2026-12-13T22:44:12.782Z"
+generated_at: "2026-12-13T22:45:35.553Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 383 - Assessment, monitoring, and evaluation of programs and act
 usc_title: 10
 usc_section: "383"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 383"
-generated_at: "2026-12-13T22:44:16.118Z"
+generated_at: "2026-12-13T22:45:38.493Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3703 - Rights and obligations of Foundation"
 usc_title: 16
 usc_section: "3703"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3703"
-generated_at: "2026-12-13T22:44:29.325Z"
+generated_at: "2026-12-13T22:45:51.114Z"
 status: "active"
 ---
 

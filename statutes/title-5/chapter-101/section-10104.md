@@ -3,9 +3,9 @@ title: "Section 10104 - Recruitment bonuses"
 usc_title: 5
 usc_section: "10104"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 10104"
-generated_at: "2026-12-13T22:44:09.223Z"
+generated_at: "2026-12-13T22:45:31.654Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11364a - Availability of amounts recaptured from appropriated fu
 usc_title: 42
 usc_section: "11364a"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11364a"
-generated_at: "2026-12-13T22:44:59.879Z"
+generated_at: "2026-12-13T22:46:20.601Z"
 status: "active"
 ---
 

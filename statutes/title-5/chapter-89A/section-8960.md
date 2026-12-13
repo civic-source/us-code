@@ -3,9 +3,9 @@ title: "Section 8960 - Studies, reports, and audits"
 usc_title: 5
 usc_section: "8960"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8960"
-generated_at: "2026-12-13T22:44:09.213Z"
+generated_at: "2026-12-13T22:45:31.644Z"
 status: "active"
 ---
 

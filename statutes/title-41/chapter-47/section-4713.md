@@ -3,9 +3,9 @@ title: "Section 4713 - Authorities relating to mitigating supply chain risks in 
 usc_title: 41
 usc_section: "4713"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4713"
-generated_at: "2026-12-13T22:44:50.353Z"
+generated_at: "2026-12-13T22:46:12.660Z"
 status: "active"
 ---
 

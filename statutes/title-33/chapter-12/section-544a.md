@@ -3,9 +3,9 @@ title: "Section 544a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 33
 usc_section: "544a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 544a"
-generated_at: "2026-12-13T22:44:44.815Z"
+generated_at: "2026-12-13T22:46:07.266Z"
 status: "repealed"
 ---
 

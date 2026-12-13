@@ -3,9 +3,9 @@ title: "Section 862 - Art. 62. Appeal by the United States"
 usc_title: 10
 usc_section: "862"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 862"
-generated_at: "2026-12-13T22:44:16.232Z"
+generated_at: "2026-12-13T22:45:38.609Z"
 status: "active"
 ---
 

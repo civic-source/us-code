@@ -3,9 +3,9 @@ title: "Section 332 - Friendly foreign countries; international and regional org
 usc_title: 10
 usc_section: "332"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 332"
-generated_at: "2026-12-13T22:44:16.109Z"
+generated_at: "2026-12-13T22:45:38.482Z"
 status: "active"
 ---
 

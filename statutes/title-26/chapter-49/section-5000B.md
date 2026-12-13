@@ -3,9 +3,9 @@ title: "Section 5000B - Imposition of tax on indoor tanning services"
 usc_title: 26
 usc_section: "5000B"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5000B"
-generated_at: "2026-12-13T22:44:41.275Z"
+generated_at: "2026-12-13T22:46:03.658Z"
 status: "active"
 ---
 

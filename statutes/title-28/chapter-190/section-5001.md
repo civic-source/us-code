@@ -3,9 +3,9 @@ title: "Section 5001 - Civil action for death or personal injury in a place subj
 usc_title: 28
 usc_section: "5001"
 chapter: 190
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 5001"
-generated_at: "2026-12-13T22:44:36.835Z"
+generated_at: "2026-12-13T22:46:00.274Z"
 status: "active"
 ---
 

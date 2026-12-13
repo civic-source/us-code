@@ -3,9 +3,9 @@ title: "Section 132 - Balance billing in cases of non-emergency services perform
 usc_title: 42
 usc_section: "132"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 132"
-generated_at: "2026-12-13T22:44:58.172Z"
+generated_at: "2026-12-13T22:46:18.870Z"
 status: "active"
 ---
 

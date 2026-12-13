@@ -3,9 +3,9 @@ title: "Section 1704 - Concurrent jurisdiction; exceptions for national defense 
 usc_title: 48
 usc_section: "1704"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1704"
-generated_at: "2026-12-13T22:45:06.023Z"
+generated_at: "2026-12-13T22:46:23.139Z"
 status: "active"
 ---
 

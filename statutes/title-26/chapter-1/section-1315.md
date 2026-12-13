@@ -3,9 +3,9 @@ title: "Section 1315 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(143), O
 usc_title: 26
 usc_section: "1315"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1315"
-generated_at: "2026-12-13T22:44:41.076Z"
+generated_at: "2026-12-13T22:46:03.450Z"
 status: "repealed"
 ---
 

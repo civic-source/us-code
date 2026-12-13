@@ -3,9 +3,9 @@ title: "Section 3673 - Definitions for sentencing provisions"
 usc_title: 18
 usc_section: "3673"
 chapter: 232
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3673"
-generated_at: "2026-12-13T22:44:25.146Z"
+generated_at: "2026-12-13T22:45:52.078Z"
 status: "active"
 ---
 

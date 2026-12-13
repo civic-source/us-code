@@ -3,9 +3,9 @@ title: "Section 530B - Ethical standards for attorneys for the Government"
 usc_title: 28
 usc_section: "530B"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 530B"
-generated_at: "2026-12-13T22:44:36.702Z"
+generated_at: "2026-12-13T22:46:00.147Z"
 status: "active"
 ---
 

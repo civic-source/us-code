@@ -3,9 +3,9 @@ title: "Section 2926 - Family child care providers"
 usc_title: 14
 usc_section: "2926"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2926"
-generated_at: "2026-12-13T22:44:19.013Z"
+generated_at: "2026-12-13T22:45:41.820Z"
 status: "active"
 ---
 

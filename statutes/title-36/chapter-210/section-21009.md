@@ -3,9 +3,9 @@ title: "Section 21009 - Records and inspection"
 usc_title: 36
 usc_section: "21009"
 chapter: 210
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21009"
-generated_at: "2026-12-13T22:44:47.234Z"
+generated_at: "2026-12-13T22:46:09.258Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2142 - Repealed. Pub. L. 115–334, title V, § 5411(14), Dec. 2
 usc_title: 12
 usc_section: "2142"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2142"
-generated_at: "2026-12-13T22:44:20.541Z"
+generated_at: "2026-12-13T22:45:43.085Z"
 status: "repealed"
 ---
 

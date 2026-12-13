@@ -3,9 +3,9 @@ title: "Section 117 - Domestic assault by an habitual offender"
 usc_title: 18
 usc_section: "117"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:24.906Z"
+generated_at: "2026-12-13T22:45:51.847Z"
 status: "active"
 ---
 

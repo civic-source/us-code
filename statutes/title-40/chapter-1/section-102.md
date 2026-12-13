@@ -3,9 +3,9 @@ title: "Section 102 - Definitions"
 usc_title: 40
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:46.778Z"
+generated_at: "2026-12-13T22:46:10.829Z"
 status: "active"
 ---
 

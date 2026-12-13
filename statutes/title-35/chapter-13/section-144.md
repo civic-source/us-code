@@ -3,9 +3,9 @@ title: "Section 144 - Decision on appeal"
 usc_title: 35
 usc_section: "144"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 144"
-generated_at: "2026-12-13T22:44:43.064Z"
+generated_at: "2026-12-13T22:46:05.398Z"
 status: "active"
 ---
 

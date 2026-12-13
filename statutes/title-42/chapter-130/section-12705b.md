@@ -3,9 +3,9 @@ title: "Section 12705b - Definition of regulatory barriers to affordable housing
 usc_title: 42
 usc_section: "12705b"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12705b"
-generated_at: "2026-12-13T22:44:59.953Z"
+generated_at: "2026-12-13T22:46:20.675Z"
 status: "active"
 ---
 

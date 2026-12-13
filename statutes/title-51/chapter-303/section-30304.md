@@ -3,9 +3,9 @@ title: "Section 30304 - Award of contracts to small businesses and disadvantaged
 usc_title: 51
 usc_section: "30304"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30304"
-generated_at: "2026-12-13T22:45:08.078Z"
+generated_at: "2026-12-13T22:46:28.415Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1106 - Submittal of claims: standard form; time limits"
 usc_title: 10
 usc_section: "1106"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1106"
-generated_at: "2026-12-13T22:44:16.360Z"
+generated_at: "2026-12-13T22:45:38.735Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3612b - Specific powers of Commission"
 usc_title: 22
 usc_section: "3612b"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3612b"
-generated_at: "2026-12-13T22:44:34.529Z"
+generated_at: "2026-12-13T22:45:57.102Z"
 status: "active"
 ---
 

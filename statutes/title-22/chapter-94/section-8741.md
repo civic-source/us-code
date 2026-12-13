@@ -3,9 +3,9 @@ title: "Section 8741 - Identification of, and imposition of sanctions with respe
 usc_title: 22
 usc_section: "8741"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8741"
-generated_at: "2026-12-13T22:44:34.728Z"
+generated_at: "2026-12-13T22:45:57.308Z"
 status: "active"
 ---
 

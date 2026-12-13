@@ -3,9 +3,9 @@ title: "Section 10463 - Reports"
 usc_title: 34
 usc_section: "10463"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10463"
-generated_at: "2026-12-13T22:44:44.030Z"
+generated_at: "2026-12-13T22:46:06.028Z"
 status: "active"
 ---
 

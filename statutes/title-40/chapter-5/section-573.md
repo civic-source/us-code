@@ -3,9 +3,9 @@ title: "Section 573 - Personal property"
 usc_title: 40
 usc_section: "573"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 573"
-generated_at: "2026-12-13T22:44:46.803Z"
+generated_at: "2026-12-13T22:46:10.851Z"
 status: "active"
 ---
 

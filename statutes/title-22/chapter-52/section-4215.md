@@ -3,9 +3,9 @@ title: "Section 4215 - Notarial acts, oaths, affirmations, affidavits, and depos
 usc_title: 22
 usc_section: "4215"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4215"
-generated_at: "2026-12-13T22:44:34.582Z"
+generated_at: "2026-12-13T22:45:57.166Z"
 status: "active"
 ---
 

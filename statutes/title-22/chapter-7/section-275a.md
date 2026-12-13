@@ -3,9 +3,9 @@ title: "Section 275a - Permanent International Commission of the Congresses of N
 usc_title: 22
 usc_section: "275a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 275a"
-generated_at: "2026-12-13T22:44:34.149Z"
+generated_at: "2026-12-13T22:45:56.712Z"
 status: "active"
 ---
 

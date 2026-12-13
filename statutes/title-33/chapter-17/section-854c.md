@@ -3,9 +3,9 @@ title: "Section 854c - Repealed. June 3, 1948, ch. 390, § 22(a), formerly § 21
 usc_title: 33
 usc_section: "854c"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 854c"
-generated_at: "2026-12-13T22:44:44.850Z"
+generated_at: "2026-12-13T22:46:07.303Z"
 status: "repealed"
 ---
 

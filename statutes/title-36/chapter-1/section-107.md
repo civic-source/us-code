@@ -3,9 +3,9 @@ title: "Section 107 - Columbus Day"
 usc_title: 36
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 107"
-generated_at: "2026-12-13T22:44:47.204Z"
+generated_at: "2026-12-13T22:46:09.230Z"
 status: "active"
 ---
 

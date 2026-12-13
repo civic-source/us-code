@@ -3,9 +3,9 @@ title: "Section 6313 - Fractional parts of a cent"
 usc_title: 26
 usc_section: "6313"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6313"
-generated_at: "2026-12-13T22:44:41.396Z"
+generated_at: "2026-12-13T22:46:03.786Z"
 status: "active"
 ---
 

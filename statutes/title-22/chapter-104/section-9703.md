@@ -3,9 +3,9 @@ title: "Section 9703 - Advancing a negotiated solution to Venezuela’s crisis"
 usc_title: 22
 usc_section: "9703"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9703"
-generated_at: "2026-12-13T22:44:34.771Z"
+generated_at: "2026-12-13T22:45:57.349Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 360 - Disclosure of information"
 usc_title: 28
 usc_section: "360"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 360"
-generated_at: "2026-12-13T22:44:36.672Z"
+generated_at: "2026-12-13T22:46:00.119Z"
 status: "active"
 ---
 

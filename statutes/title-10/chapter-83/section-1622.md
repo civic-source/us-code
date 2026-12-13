@@ -3,9 +3,9 @@ title: "Section 1622 - Uniform allowance: civilian employees"
 usc_title: 10
 usc_section: "1622"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1622"
-generated_at: "2026-12-13T22:44:16.472Z"
+generated_at: "2026-12-13T22:45:38.848Z"
 status: "active"
 ---
 

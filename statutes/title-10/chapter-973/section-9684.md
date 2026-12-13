@@ -3,9 +3,9 @@ title: "Section 9684 - Surplus obsolete ordnance: sale to patriotic organization
 usc_title: 10
 usc_section: "9684"
 chapter: 973
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9684"
-generated_at: "2026-12-13T22:44:17.139Z"
+generated_at: "2026-12-13T22:45:39.502Z"
 status: "active"
 ---
 

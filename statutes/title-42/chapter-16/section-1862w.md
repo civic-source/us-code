@@ -3,9 +3,9 @@ title: "Section 1862w - NSF support of research on impacts of social media on hu
 usc_title: 42
 usc_section: "1862w"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1862w"
-generated_at: "2026-12-13T22:44:59.119Z"
+generated_at: "2026-12-13T22:46:19.828Z"
 status: "active"
 ---
 

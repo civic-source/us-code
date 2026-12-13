@@ -3,9 +3,9 @@ title: "Section 9543 - Coordinating aid and assistance across Europe and Eurasia
 usc_title: 22
 usc_section: "9543"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9543"
-generated_at: "2026-12-13T22:44:34.763Z"
+generated_at: "2026-12-13T22:45:57.341Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1636 - General provisions"
 usc_title: 7
 usc_section: "1636"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1636"
-generated_at: "2026-12-13T22:44:12.854Z"
+generated_at: "2026-12-13T22:45:35.627Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1616n - Tribal health program administration"
 usc_title: 25
 usc_section: "1616n"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1616n"
-generated_at: "2026-12-13T22:44:31.598Z"
+generated_at: "2026-12-13T22:45:54.479Z"
 status: "active"
 ---
 

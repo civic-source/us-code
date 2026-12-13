@@ -3,9 +3,9 @@ title: "Section 4048 - Fees for health care services for prisoners"
 usc_title: 18
 usc_section: "4048"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4048"
-generated_at: "2026-12-13T22:44:25.154Z"
+generated_at: "2026-12-13T22:45:52.089Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10801 - Definitions"
 usc_title: 22
 usc_section: "10801"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10801"
-generated_at: "2026-12-13T22:44:34.788Z"
+generated_at: "2026-12-13T22:45:57.365Z"
 status: "active"
 ---
 

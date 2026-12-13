@@ -3,9 +3,9 @@ title: "Section 8130 - Assignment of claim"
 usc_title: 5
 usc_section: "8130"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8130"
-generated_at: "2026-12-13T22:44:09.096Z"
+generated_at: "2026-12-13T22:45:31.531Z"
 status: "active"
 ---
 

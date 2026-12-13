@@ -3,9 +3,9 @@ title: "Section 70014 - Aiming laser pointer at vessel"
 usc_title: 46
 usc_section: "70014"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70014"
-generated_at: "2026-12-13T22:45:03.006Z"
+generated_at: "2026-12-13T22:46:23.873Z"
 status: "active"
 ---
 

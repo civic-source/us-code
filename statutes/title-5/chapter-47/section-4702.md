@@ -3,9 +3,9 @@ title: "Section 4702 - Research programs"
 usc_title: 5
 usc_section: "4702"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4702"
-generated_at: "2026-12-13T22:44:08.936Z"
+generated_at: "2026-12-13T22:45:31.363Z"
 status: "active"
 ---
 

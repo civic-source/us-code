@@ -3,9 +3,9 @@ title: "Section 412 - Minimum funding standards"
 usc_title: 26
 usc_section: "412"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 412"
-generated_at: "2026-12-13T22:44:40.791Z"
+generated_at: "2026-12-13T22:46:03.163Z"
 status: "active"
 ---
 

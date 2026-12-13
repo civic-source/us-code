@@ -3,9 +3,9 @@ title: "Section 6511 - Limitations on credit or refund"
 usc_title: 26
 usc_section: "6511"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6511"
-generated_at: "2026-12-13T22:44:41.438Z"
+generated_at: "2026-12-13T22:46:03.829Z"
 status: "active"
 ---
 

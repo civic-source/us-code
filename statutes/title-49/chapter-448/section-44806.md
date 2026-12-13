@@ -3,9 +3,9 @@ title: "Section 44806 - Public unmanned aircraft systems and public safety use o
 usc_title: 49
 usc_section: "44806"
 chapter: 448
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44806"
-generated_at: "2026-12-13T22:45:05.485Z"
+generated_at: "2026-12-13T22:46:25.513Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7g - Funds to reduce medicaid fraud and abuse"
 usc_title: 42
 usc_section: "7g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7g"
-generated_at: "2026-12-13T22:44:58.433Z"
+generated_at: "2026-12-13T22:46:19.128Z"
 status: "active"
 ---
 

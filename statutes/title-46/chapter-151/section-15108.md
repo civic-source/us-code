@@ -3,9 +3,9 @@ title: "Section 15108 - National Towing Safety Advisory Committee"
 usc_title: 46
 usc_section: "15108"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 15108"
-generated_at: "2026-12-13T22:45:02.892Z"
+generated_at: "2026-12-13T22:46:23.757Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2921 - Energy efficiency targets for data centers"
 usc_title: 10
 usc_section: "2921"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2921"
-generated_at: "2026-12-13T22:44:16.732Z"
+generated_at: "2026-12-13T22:45:39.102Z"
 status: "active"
 ---
 

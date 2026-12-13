@@ -3,9 +3,9 @@ title: "Section 5594 - Repealed. Pub. L. 90–83, § 1(34)(B), Sept. 11, 1967, 8
 usc_title: 5
 usc_section: "5594"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5594"
-generated_at: "2026-12-13T22:44:09.020Z"
+generated_at: "2026-12-13T22:45:31.451Z"
 status: "repealed"
 ---
 

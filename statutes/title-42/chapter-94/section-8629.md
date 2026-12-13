@@ -3,9 +3,9 @@ title: "Section 8629 - Studies and reports"
 usc_title: 42
 usc_section: "8629"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8629"
-generated_at: "2026-12-13T22:44:59.762Z"
+generated_at: "2026-12-13T22:46:20.485Z"
 status: "active"
 ---
 

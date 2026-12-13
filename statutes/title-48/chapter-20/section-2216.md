@@ -3,9 +3,9 @@ title: "Section 2216 - Judicial review"
 usc_title: 48
 usc_section: "2216"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2216"
-generated_at: "2026-12-13T22:45:06.092Z"
+generated_at: "2026-12-13T22:46:23.214Z"
 status: "active"
 ---
 

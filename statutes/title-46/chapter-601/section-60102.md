@@ -3,9 +3,9 @@ title: "Section 60102 - Production of certificate on entry"
 usc_title: 46
 usc_section: "60102"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 60102"
-generated_at: "2026-12-13T22:45:03.000Z"
+generated_at: "2026-12-13T22:46:23.867Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1552 - Correction of military records: claims incident thereto"
 usc_title: 10
 usc_section: "1552"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1552"
-generated_at: "2026-12-13T22:44:16.442Z"
+generated_at: "2026-12-13T22:45:38.818Z"
 status: "active"
 ---
 

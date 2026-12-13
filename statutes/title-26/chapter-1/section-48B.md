@@ -3,9 +3,9 @@ title: "Section 48B - Qualifying gasification project credit"
 usc_title: 26
 usc_section: "48B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 48B"
-generated_at: "2026-12-13T22:44:40.472Z"
+generated_at: "2026-12-13T22:46:02.853Z"
 status: "active"
 ---
 

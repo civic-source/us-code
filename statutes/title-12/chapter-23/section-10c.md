@@ -3,9 +3,9 @@ title: "Section 10c - Corporation as conservator or receiver; certain other powe
 usc_title: 12
 usc_section: "10c"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 10c"
-generated_at: "2026-12-13T22:44:20.559Z"
+generated_at: "2026-12-13T22:45:43.101Z"
 status: "active"
 ---
 

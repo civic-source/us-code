@@ -3,9 +3,9 @@ title: "Section 887d - Repealed. Pub. L. 95–561, title III, § 301(b)(1)(F), N
 usc_title: 20
 usc_section: "887d"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 887d"
-generated_at: "2026-12-13T22:44:27.011Z"
+generated_at: "2026-12-13T22:45:48.687Z"
 status: "repealed"
 ---
 

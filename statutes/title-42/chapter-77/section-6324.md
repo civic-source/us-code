@@ -3,9 +3,9 @@ title: "Section 6324 - State energy efficiency goals"
 usc_title: 42
 usc_section: "6324"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6324"
-generated_at: "2026-12-13T22:44:59.557Z"
+generated_at: "2026-12-13T22:46:20.268Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2434 - Repealed. Pub. L. 114–328, div. A, title VIII, § 842(c
 usc_title: 10
 usc_section: "2434"
 chapter: 144
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2434"
-generated_at: "2026-12-13T22:44:16.593Z"
+generated_at: "2026-12-13T22:45:38.971Z"
 status: "repealed"
 ---
 

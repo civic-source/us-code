@@ -3,9 +3,9 @@ title: "Section 426d - Transferred"
 usc_title: 7
 usc_section: "426d"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 426d"
-generated_at: "2026-12-13T22:44:12.713Z"
+generated_at: "2026-12-13T22:45:35.482Z"
 status: "transferred"
 ---
 

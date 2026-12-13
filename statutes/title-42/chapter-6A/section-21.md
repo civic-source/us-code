@@ -3,9 +3,9 @@ title: "Section 21 - Identification of WTC responders and provision of WTC-relat
 usc_title: 42
 usc_section: "21"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 21"
-generated_at: "2026-12-13T22:44:58.189Z"
+generated_at: "2026-12-13T22:46:18.887Z"
 status: "active"
 ---
 

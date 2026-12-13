@@ -3,9 +3,9 @@ title: "Section 797b - Repealed. Pub. L. 105–220, title IV, § 411, Aug. 7, 19
 usc_title: 29
 usc_section: "797b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 797b"
-generated_at: "2026-12-13T22:44:37.800Z"
+generated_at: "2026-12-13T22:45:59.575Z"
 status: "repealed"
 ---
 

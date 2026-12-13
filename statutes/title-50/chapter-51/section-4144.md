@@ -3,9 +3,9 @@ title: "Section 4144 - Fees of attorneys and agents"
 usc_title: 50
 usc_section: "4144"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4144"
-generated_at: "2026-12-13T22:45:03.903Z"
+generated_at: "2026-12-13T22:46:26.623Z"
 status: "active"
 ---
 

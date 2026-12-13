@@ -3,9 +3,9 @@ title: "Section 117 - Limitations on exclusive rights: Computer programs"
 usc_title: 17
 usc_section: "117"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:24.013Z"
+generated_at: "2026-12-13T22:45:46.556Z"
 status: "active"
 ---
 

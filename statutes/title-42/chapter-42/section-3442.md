@@ -3,9 +3,9 @@ title: "Section 3442 - Repealed. Pub. L. 90–574, title III, § 303(b), Oct. 15
 usc_title: 42
 usc_section: "3442"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3442"
-generated_at: "2026-12-13T22:44:59.319Z"
+generated_at: "2026-12-13T22:46:20.033Z"
 status: "repealed"
 ---
 

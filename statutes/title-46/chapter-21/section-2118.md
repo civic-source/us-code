@@ -3,9 +3,9 @@ title: "Section 2118 - Establishment of equipment standards"
 usc_title: 46
 usc_section: "2118"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 2118"
-generated_at: "2026-12-13T22:45:02.813Z"
+generated_at: "2026-12-13T22:46:23.677Z"
 status: "active"
 ---
 

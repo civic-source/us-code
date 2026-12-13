@@ -3,9 +3,9 @@ title: "Section 8103 - Severability"
 usc_title: 22
 usc_section: "8103"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8103"
-generated_at: "2026-12-13T22:44:34.705Z"
+generated_at: "2026-12-13T22:45:57.286Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8029 - Naval Air Warfare Rapid Capabilities Office"
 usc_title: 10
 usc_section: "8029"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8029"
-generated_at: "2026-12-13T22:44:16.984Z"
+generated_at: "2026-12-13T22:45:39.355Z"
 status: "active"
 ---
 

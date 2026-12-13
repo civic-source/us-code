@@ -3,9 +3,9 @@ title: "Section 7502 - Program coordination"
 usc_title: 15
 usc_section: "7502"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7502"
-generated_at: "2026-12-13T22:44:22.513Z"
+generated_at: "2026-12-13T22:45:45.001Z"
 status: "active"
 ---
 

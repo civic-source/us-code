@@ -3,9 +3,9 @@ title: "Section 6414 - Authorization of appropriations"
 usc_title: 16
 usc_section: "6414"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6414"
-generated_at: "2026-12-13T22:44:29.393Z"
+generated_at: "2026-12-13T22:45:51.183Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 23j - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(4), (2
 usc_title: 22
 usc_section: "23j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 23j"
-generated_at: "2026-12-13T22:44:34.113Z"
+generated_at: "2026-12-13T22:45:56.688Z"
 status: "repealed"
 ---
 

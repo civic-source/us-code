@@ -3,9 +3,9 @@ title: "Section 102 - Rules of construction"
 usc_title: 11
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:19.193Z"
+generated_at: "2026-12-13T22:45:41.343Z"
 status: "active"
 ---
 

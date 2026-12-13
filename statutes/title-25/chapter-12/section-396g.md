@@ -3,9 +3,9 @@ title: "Section 396g - Subsurface storage of oil or gas"
 usc_title: 25
 usc_section: "396g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 396g"
-generated_at: "2026-12-13T22:44:31.551Z"
+generated_at: "2026-12-13T22:45:54.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7503 - Time for performance of acts where last day falls on Satu
 usc_title: 26
 usc_section: "7503"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7503"
-generated_at: "2026-12-13T22:44:41.505Z"
+generated_at: "2026-12-13T22:46:03.923Z"
 status: "active"
 ---
 

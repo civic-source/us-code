@@ -3,9 +3,9 @@ title: "Section 5475 - Omitted"
 usc_title: 22
 usc_section: "5475"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5475"
-generated_at: "2026-12-13T22:44:34.611Z"
+generated_at: "2026-12-13T22:45:57.195Z"
 status: "omitted"
 ---
 

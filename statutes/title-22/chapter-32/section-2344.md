@@ -3,9 +3,9 @@ title: "Section 2344 - Reimbursements"
 usc_title: 22
 usc_section: "2344"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2344"
-generated_at: "2026-12-13T22:44:34.354Z"
+generated_at: "2026-12-13T22:45:56.910Z"
 status: "active"
 ---
 

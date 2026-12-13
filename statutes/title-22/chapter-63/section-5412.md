@@ -3,9 +3,9 @@ title: "Section 5412 - Stabilization assistance for Poland"
 usc_title: 22
 usc_section: "5412"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5412"
-generated_at: "2026-12-13T22:44:34.606Z"
+generated_at: "2026-12-13T22:45:57.192Z"
 status: "active"
 ---
 

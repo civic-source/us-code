@@ -3,9 +3,9 @@ title: "Section 2075 - Acquisition of special nuclear material; payments; just c
 usc_title: 42
 usc_section: "2075"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2075"
-generated_at: "2026-12-13T22:44:59.182Z"
+generated_at: "2026-12-13T22:46:19.892Z"
 status: "active"
 ---
 

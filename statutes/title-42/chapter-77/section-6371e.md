@@ -3,9 +3,9 @@ title: "Section 6371e - Grants for project costs and technical assistance"
 usc_title: 42
 usc_section: "6371e"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6371e"
-generated_at: "2026-12-13T22:44:59.562Z"
+generated_at: "2026-12-13T22:46:20.273Z"
 status: "active"
 ---
 

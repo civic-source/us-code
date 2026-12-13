@@ -3,9 +3,9 @@ title: "Section 7509 - Medical certification by trusted agents"
 usc_title: 46
 usc_section: "7509"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 7509"
-generated_at: "2026-12-13T22:45:02.853Z"
+generated_at: "2026-12-13T22:46:23.717Z"
 status: "active"
 ---
 

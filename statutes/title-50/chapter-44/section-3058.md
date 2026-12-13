@@ -3,9 +3,9 @@ title: "Section 3058 - National Intelligence Centers"
 usc_title: 50
 usc_section: "3058"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3058"
-generated_at: "2026-12-13T22:45:03.798Z"
+generated_at: "2026-12-13T22:46:26.517Z"
 status: "active"
 ---
 

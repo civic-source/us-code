@@ -3,9 +3,9 @@ title: "Section 4101 - Flags; pennants; uniforms and insignia"
 usc_title: 14
 usc_section: "4101"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 4101"
-generated_at: "2026-12-13T22:44:19.023Z"
+generated_at: "2026-12-13T22:45:41.828Z"
 status: "active"
 ---
 

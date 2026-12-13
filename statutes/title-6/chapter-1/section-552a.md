@@ -3,9 +3,9 @@ title: "Section 552a - Savings provision of certain transfers made under the Hom
 usc_title: 6
 usc_section: "552a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 552a"
-generated_at: "2026-12-13T22:44:10.922Z"
+generated_at: "2026-12-13T22:45:39.948Z"
 status: "active"
 ---
 

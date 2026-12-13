@@ -3,9 +3,9 @@ title: "Section 894e - Annual report on sexual assaults in the National Oceanic 
 usc_title: 33
 usc_section: "894e"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 894e"
-generated_at: "2026-12-13T22:44:44.859Z"
+generated_at: "2026-12-13T22:46:07.313Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2009a - Investment of amounts appropriated and contributed to Ha
 usc_title: 20
 usc_section: "2009a"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2009a"
-generated_at: "2026-12-13T22:44:27.242Z"
+generated_at: "2026-12-13T22:45:48.924Z"
 status: "active"
 ---
 

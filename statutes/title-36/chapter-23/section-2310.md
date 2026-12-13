@@ -3,9 +3,9 @@ title: "Section 2310 - Authorization of appropriations"
 usc_title: 36
 usc_section: "2310"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2310"
-generated_at: "2026-12-13T22:44:47.219Z"
+generated_at: "2026-12-13T22:46:09.244Z"
 status: "active"
 ---
 

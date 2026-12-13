@@ -3,9 +3,9 @@ title: "Section 524 - Information on shipments to be given Chairman of National 
 usc_title: 22
 usc_section: "524"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 524"
-generated_at: "2026-12-13T22:44:34.207Z"
+generated_at: "2026-12-13T22:45:56.772Z"
 status: "active"
 ---
 

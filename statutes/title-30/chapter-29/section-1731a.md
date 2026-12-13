@@ -3,9 +3,9 @@ title: "Section 1731a - Application of subchapter to leases of lands within thre
 usc_title: 30
 usc_section: "1731a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1731a"
-generated_at: "2026-12-13T22:44:37.165Z"
+generated_at: "2026-12-13T22:45:59.031Z"
 status: "active"
 ---
 

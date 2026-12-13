@@ -3,9 +3,9 @@ title: "Section 1595 - Salinity control units; authority and functions of the Se
 usc_title: 43
 usc_section: "1595"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1595"
-generated_at: "2026-12-13T22:44:51.030Z"
+generated_at: "2026-12-13T22:46:13.992Z"
 status: "active"
 ---
 

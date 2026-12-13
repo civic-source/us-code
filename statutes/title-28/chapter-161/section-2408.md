@@ -3,9 +3,9 @@ title: "Section 2408 - Security not required of United States"
 usc_title: 28
 usc_section: "2408"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2408"
-generated_at: "2026-12-13T22:44:36.813Z"
+generated_at: "2026-12-13T22:46:00.253Z"
 status: "active"
 ---
 

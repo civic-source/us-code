@@ -3,9 +3,9 @@ title: "Section 3605 - Payment of educational assistance in cases of withdrawal"
 usc_title: 38
 usc_section: "3605"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3605"
-generated_at: "2026-12-13T22:44:48.376Z"
+generated_at: "2026-12-13T22:46:10.376Z"
 status: "active"
 ---
 

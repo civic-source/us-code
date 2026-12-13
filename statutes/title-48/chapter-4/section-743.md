@@ -3,9 +3,9 @@ title: "Section 743 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 S
 usc_title: 48
 usc_section: "743"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 743"
-generated_at: "2026-12-13T22:45:05.985Z"
+generated_at: "2026-12-13T22:46:23.096Z"
 status: "repealed"
 ---
 

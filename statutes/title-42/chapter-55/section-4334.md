@@ -3,9 +3,9 @@ title: "Section 4334 - Other statutory obligations of agencies"
 usc_title: 42
 usc_section: "4334"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4334"
-generated_at: "2026-12-13T22:44:59.382Z"
+generated_at: "2026-12-13T22:46:20.095Z"
 status: "active"
 ---
 

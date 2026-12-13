@@ -3,9 +3,9 @@ title: "Section 1325 - Improper entry by alien"
 usc_title: 8
 usc_section: "1325"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1325"
-generated_at: "2026-12-13T22:44:11.444Z"
+generated_at: "2026-12-13T22:45:34.137Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50505 - Test facilities"
 usc_title: 51
 usc_section: "50505"
 chapter: 505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50505"
-generated_at: "2026-12-13T22:45:08.096Z"
+generated_at: "2026-12-13T22:46:28.430Z"
 status: "active"
 ---
 

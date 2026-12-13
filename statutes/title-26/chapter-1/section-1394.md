@@ -3,9 +3,9 @@ title: "Section 1394 - Tax-exempt enterprise zone facility bonds"
 usc_title: 26
 usc_section: "1394"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1394"
-generated_at: "2026-12-13T22:44:41.091Z"
+generated_at: "2026-12-13T22:46:03.464Z"
 status: "active"
 ---
 

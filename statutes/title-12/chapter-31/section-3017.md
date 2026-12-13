@@ -3,9 +3,9 @@ title: "Section 3017 - Bonds, debentures, notes and other evidences of indebtedn
 usc_title: 12
 usc_section: "3017"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3017"
-generated_at: "2026-12-13T22:44:20.584Z"
+generated_at: "2026-12-13T22:45:43.125Z"
 status: "active"
 ---
 

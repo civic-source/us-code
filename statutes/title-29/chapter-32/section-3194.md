@@ -3,9 +3,9 @@ title: "Section 3194 - Individuals eligible for the Job Corps"
 usc_title: 29
 usc_section: "3194"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3194"
-generated_at: "2026-12-13T22:44:37.942Z"
+generated_at: "2026-12-13T22:45:59.710Z"
 status: "active"
 ---
 

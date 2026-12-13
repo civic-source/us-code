@@ -3,9 +3,9 @@ title: "Section 20323 - Strengthening of court-appointed special advocate progra
 usc_title: 34
 usc_section: "20323"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20323"
-generated_at: "2026-12-13T22:44:44.111Z"
+generated_at: "2026-12-13T22:46:06.110Z"
 status: "active"
 ---
 

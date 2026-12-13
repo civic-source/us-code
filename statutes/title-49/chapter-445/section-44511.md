@@ -3,9 +3,9 @@ title: "Section 44511 - Aviation research grants"
 usc_title: 49
 usc_section: "44511"
 chapter: 445
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44511"
-generated_at: "2026-12-13T22:45:05.436Z"
+generated_at: "2026-12-13T22:46:25.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 300cc - Repealed. Pub. L. 109–482, title I, § 104(b)(2)(C), J
 usc_title: 42
 usc_section: "300cc"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300cc"
-generated_at: "2026-12-13T22:44:58.119Z"
+generated_at: "2026-12-13T22:46:18.818Z"
 status: "repealed"
 ---
 

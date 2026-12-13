@@ -3,9 +3,9 @@ title: "Section 701 - Definitions"
 usc_title: 22
 usc_section: "701"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 701"
-generated_at: "2026-12-13T22:44:34.211Z"
+generated_at: "2026-12-13T22:45:56.775Z"
 status: "active"
 ---
 

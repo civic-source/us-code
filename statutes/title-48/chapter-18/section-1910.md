@@ -3,9 +3,9 @@ title: "Section 1910 - Implementation of audit agreements"
 usc_title: 48
 usc_section: "1910"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1910"
-generated_at: "2026-12-13T22:45:06.049Z"
+generated_at: "2026-12-13T22:46:23.166Z"
 status: "active"
 ---
 

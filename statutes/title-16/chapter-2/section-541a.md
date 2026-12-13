@@ -3,9 +3,9 @@ title: "Section 541a - Administration, protection, development, and regulation o
 usc_title: 16
 usc_section: "541a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 541a"
-generated_at: "2026-12-13T22:44:28.967Z"
+generated_at: "2026-12-13T22:45:50.761Z"
 status: "active"
 ---
 

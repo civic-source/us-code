@@ -3,9 +3,9 @@ title: "Section 9625 - Section 6921(b)(3)(A)(i) waste"
 usc_title: 42
 usc_section: "9625"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9625"
-generated_at: "2026-12-13T22:44:59.794Z"
+generated_at: "2026-12-13T22:46:20.518Z"
 status: "active"
 ---
 

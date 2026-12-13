@@ -3,9 +3,9 @@ title: "Section 5154 - Insurance"
 usc_title: 42
 usc_section: "5154"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5154"
-generated_at: "2026-12-13T22:44:59.443Z"
+generated_at: "2026-12-13T22:46:20.157Z"
 status: "active"
 ---
 

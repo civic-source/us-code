@@ -3,9 +3,9 @@ title: "Section 7459 - Nursing staff: special rules for overtime duty"
 usc_title: 38
 usc_section: "7459"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7459"
-generated_at: "2026-12-13T22:44:48.512Z"
+generated_at: "2026-12-13T22:46:10.504Z"
 status: "active"
 ---
 

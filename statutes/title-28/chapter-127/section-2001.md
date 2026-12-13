@@ -3,9 +3,9 @@ title: "Section 2001 - Sale of realty generally"
 usc_title: 28
 usc_section: "2001"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2001"
-generated_at: "2026-12-13T22:44:36.790Z"
+generated_at: "2026-12-13T22:46:00.233Z"
 status: "active"
 ---
 

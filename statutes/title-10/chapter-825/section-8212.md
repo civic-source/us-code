@@ -3,9 +3,9 @@ title: "Section 8212 - Additional regulations for Marine Corps"
 usc_title: 10
 usc_section: "8212"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8212"
-generated_at: "2026-12-13T22:44:17.001Z"
+generated_at: "2026-12-13T22:45:39.372Z"
 status: "active"
 ---
 

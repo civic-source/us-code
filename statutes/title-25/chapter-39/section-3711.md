@@ -3,9 +3,9 @@ title: "Section 3711 - Management of Indian rangelands and farmlands"
 usc_title: 25
 usc_section: "3711"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3711"
-generated_at: "2026-12-13T22:44:31.685Z"
+generated_at: "2026-12-13T22:45:54.562Z"
 status: "active"
 ---
 

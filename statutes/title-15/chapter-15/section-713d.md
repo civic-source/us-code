@@ -3,9 +3,9 @@ title: "Section 713d - Declaration of purpose"
 usc_title: 15
 usc_section: "713d"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 713d"
-generated_at: "2026-12-13T22:44:22.220Z"
+generated_at: "2026-12-13T22:45:44.724Z"
 status: "active"
 ---
 

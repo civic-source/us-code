@@ -3,9 +3,9 @@ title: "Section 2113 - Definition"
 usc_title: 28
 usc_section: "2113"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2113"
-generated_at: "2026-12-13T22:44:36.797Z"
+generated_at: "2026-12-13T22:46:00.238Z"
 status: "active"
 ---
 

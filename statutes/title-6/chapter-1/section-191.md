@@ -3,9 +3,9 @@ title: "Section 191 - Homeland Security Science and Technology Advisory Committe
 usc_title: 6
 usc_section: "191"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 191"
-generated_at: "2026-12-13T22:44:10.872Z"
+generated_at: "2026-12-13T22:45:39.899Z"
 status: "active"
 ---
 

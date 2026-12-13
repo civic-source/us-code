@@ -3,9 +3,9 @@ title: "Section 1351 - Consuls, vice consuls, and members of a diplomatic missio
 usc_title: 28
 usc_section: "1351"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1351"
-generated_at: "2026-12-13T22:44:36.753Z"
+generated_at: "2026-12-13T22:46:00.196Z"
 status: "active"
 ---
 

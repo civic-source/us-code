@@ -3,9 +3,9 @@ title: "Section 2010 - Uniform direct funding and support"
 usc_title: 25
 usc_section: "2010"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2010"
-generated_at: "2026-12-13T22:44:31.641Z"
+generated_at: "2026-12-13T22:45:54.518Z"
 status: "active"
 ---
 

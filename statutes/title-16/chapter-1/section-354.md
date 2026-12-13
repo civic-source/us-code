@@ -3,9 +3,9 @@ title: "Section 354 - Offenses; punishment"
 usc_title: 16
 usc_section: "354"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 354"
-generated_at: "2026-12-13T22:44:28.756Z"
+generated_at: "2026-12-13T22:45:50.540Z"
 status: "active"
 ---
 

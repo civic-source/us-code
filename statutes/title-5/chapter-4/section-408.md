@@ -3,9 +3,9 @@ title: "Section 408 - Additional provisions with respect to the Inspector Genera
 usc_title: 5
 usc_section: "408"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 408"
-generated_at: "2026-12-13T22:44:08.791Z"
+generated_at: "2026-12-13T22:45:31.219Z"
 status: "active"
 ---
 

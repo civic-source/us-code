@@ -3,9 +3,9 @@ title: "Section 5189f - Public assistance program alternative procedures"
 usc_title: 42
 usc_section: "5189f"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5189f"
-generated_at: "2026-12-13T22:44:59.456Z"
+generated_at: "2026-12-13T22:46:20.168Z"
 status: "active"
 ---
 

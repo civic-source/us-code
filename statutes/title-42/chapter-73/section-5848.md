@@ -3,9 +3,9 @@ title: "Section 5848 - Abnormal occurrence reports"
 usc_title: 42
 usc_section: "5848"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5848"
-generated_at: "2026-12-13T22:44:59.509Z"
+generated_at: "2026-12-13T22:46:20.223Z"
 status: "active"
 ---
 

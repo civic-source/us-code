@@ -3,9 +3,9 @@ title: "Section 1437v - Demolition, site revitalization, replacement housing, an
 usc_title: 42
 usc_section: "1437v"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437v"
-generated_at: "2026-12-13T22:44:58.972Z"
+generated_at: "2026-12-13T22:46:19.702Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1462 - Economic development; educational loans; limitation of lo
 usc_title: 25
 usc_section: "1462"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1462"
-generated_at: "2026-12-13T22:44:31.591Z"
+generated_at: "2026-12-13T22:45:54.470Z"
 status: "active"
 ---
 

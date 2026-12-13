@@ -3,9 +3,9 @@ title: "Section 6613 - Transfer, appointment, and assignment of personnel"
 usc_title: 22
 usc_section: "6613"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6613"
-generated_at: "2026-12-13T22:44:34.657Z"
+generated_at: "2026-12-13T22:45:57.240Z"
 status: "active"
 ---
 

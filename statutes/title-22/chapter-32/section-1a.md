@@ -3,9 +3,9 @@ title: "Section 1a - Classification of reports"
 usc_title: 22
 usc_section: "1a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1a"
-generated_at: "2026-12-13T22:44:34.386Z"
+generated_at: "2026-12-13T22:45:56.941Z"
 status: "active"
 ---
 

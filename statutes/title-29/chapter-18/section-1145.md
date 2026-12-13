@@ -3,9 +3,9 @@ title: "Section 1145 - Delinquent contributions"
 usc_title: 29
 usc_section: "1145"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1145"
-generated_at: "2026-12-13T22:44:37.857Z"
+generated_at: "2026-12-13T22:45:59.629Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1778c - Omitted"
 usc_title: 25
 usc_section: "1778c"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1778c"
-generated_at: "2026-12-13T22:44:31.627Z"
+generated_at: "2026-12-13T22:45:54.505Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 408 - Copyright registration in general"
 usc_title: 17
 usc_section: "408"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 408"
-generated_at: "2026-12-13T22:44:24.029Z"
+generated_at: "2026-12-13T22:45:46.568Z"
 status: "active"
 ---
 

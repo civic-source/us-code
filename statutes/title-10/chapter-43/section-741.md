@@ -3,9 +3,9 @@ title: "Section 741 - Rank: commissioned officers of the armed forces"
 usc_title: 10
 usc_section: "741"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 741"
-generated_at: "2026-12-13T22:44:16.199Z"
+generated_at: "2026-12-13T22:45:38.575Z"
 status: "active"
 ---
 

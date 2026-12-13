@@ -3,9 +3,9 @@ title: "Section 3121 - Veterans’ Advisory Committee on Rehabilitation"
 usc_title: 38
 usc_section: "3121"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3121"
-generated_at: "2026-12-13T22:44:48.346Z"
+generated_at: "2026-12-13T22:46:10.350Z"
 status: "active"
 ---
 

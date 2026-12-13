@@ -3,9 +3,9 @@ title: "Section 11324 - Consolidation, merger, and acquisition of control: condi
 usc_title: 49
 usc_section: "11324"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11324"
-generated_at: "2026-12-13T22:45:05.153Z"
+generated_at: "2026-12-13T22:46:25.172Z"
 status: "active"
 ---
 

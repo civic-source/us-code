@@ -3,9 +3,9 @@ title: "Section 1370 - Reimbursement of States and localities for emergency ambu
 usc_title: 8
 usc_section: "1370"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1370"
-generated_at: "2026-12-13T22:44:11.454Z"
+generated_at: "2026-12-13T22:45:34.150Z"
 status: "active"
 ---
 

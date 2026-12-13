@@ -3,9 +3,9 @@ title: "Section 4011 - Functions and powers of Secretary"
 usc_title: 16
 usc_section: "4011"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4011"
-generated_at: "2026-12-13T22:44:29.359Z"
+generated_at: "2026-12-13T22:45:51.149Z"
 status: "active"
 ---
 

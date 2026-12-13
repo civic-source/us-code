@@ -3,9 +3,9 @@ title: "Section 906 - Guarantee of trustee certificates"
 usc_title: 45
 usc_section: "906"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 906"
-generated_at: "2026-12-13T22:44:51.453Z"
+generated_at: "2026-12-13T22:46:21.250Z"
 status: "active"
 ---
 

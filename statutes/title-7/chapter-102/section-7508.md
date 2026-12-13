@@ -3,9 +3,9 @@ title: "Section 7508 - Authorization and appropriations"
 usc_title: 7
 usc_section: "7508"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7508"
-generated_at: "2026-12-13T22:44:13.148Z"
+generated_at: "2026-12-13T22:45:35.923Z"
 status: "active"
 ---
 

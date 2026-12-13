@@ -3,9 +3,9 @@ title: "Section 404 - Establishment of an advisory committee; composition and ap
 usc_title: 30
 usc_section: "404"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 404"
-generated_at: "2026-12-13T22:44:37.097Z"
+generated_at: "2026-12-13T22:45:58.969Z"
 status: "active"
 ---
 

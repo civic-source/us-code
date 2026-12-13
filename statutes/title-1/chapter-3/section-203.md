@@ -3,9 +3,9 @@ title: "Section 203 - District of Columbia Code; preparation and publication; cu
 usc_title: 1
 usc_section: "203"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 203"
-generated_at: "2026-12-13T22:44:07.141Z"
+generated_at: "2026-12-13T22:45:30.139Z"
 status: "active"
 ---
 

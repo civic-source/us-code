@@ -3,9 +3,9 @@ title: "Section 870 - Repealed. Pub. L. 91–230, title I, § 143(a)(4)(A), titl
 usc_title: 20
 usc_section: "870"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 870"
-generated_at: "2026-12-13T22:44:27.010Z"
+generated_at: "2026-12-13T22:45:48.686Z"
 status: "repealed"
 ---
 

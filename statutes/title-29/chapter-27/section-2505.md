@@ -3,9 +3,9 @@ title: "Section 2505 - Applications"
 usc_title: 29
 usc_section: "2505"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2505"
-generated_at: "2026-12-13T22:44:37.915Z"
+generated_at: "2026-12-13T22:45:59.682Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 319 - Special pay: surface warfare officer continuation pay"
 usc_title: 37
 usc_section: "319"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 319"
-generated_at: "2026-12-13T22:44:48.794Z"
+generated_at: "2026-12-13T22:46:11.179Z"
 status: "active"
 ---
 

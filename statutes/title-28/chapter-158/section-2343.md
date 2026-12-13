@@ -3,9 +3,9 @@ title: "Section 2343 - Venue"
 usc_title: 28
 usc_section: "2343"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2343"
-generated_at: "2026-12-13T22:44:36.810Z"
+generated_at: "2026-12-13T22:46:00.251Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 517 - National architecture and standards"
 usc_title: 23
 usc_section: "517"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 517"
-generated_at: "2026-12-13T22:44:32.123Z"
+generated_at: "2026-12-13T22:45:53.991Z"
 status: "active"
 ---
 

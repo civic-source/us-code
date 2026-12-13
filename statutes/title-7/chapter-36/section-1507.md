@@ -3,9 +3,9 @@ title: "Section 1507 - Personnel of Corporation"
 usc_title: 7
 usc_section: "1507"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1507"
-generated_at: "2026-12-13T22:44:12.825Z"
+generated_at: "2026-12-13T22:45:35.594Z"
 status: "active"
 ---
 

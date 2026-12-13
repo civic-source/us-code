@@ -3,9 +3,9 @@ title: "Section 4376 - Breach of critical cost growth threshold: reassessment of
 usc_title: 10
 usc_section: "4376"
 chapter: 325
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4376"
-generated_at: "2026-12-13T22:44:16.840Z"
+generated_at: "2026-12-13T22:45:39.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 220529 - Arbitration of corporation determinations"
 usc_title: 36
 usc_section: "220529"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220529"
-generated_at: "2026-12-13T22:44:47.352Z"
+generated_at: "2026-12-13T22:46:09.370Z"
 status: "active"
 ---
 

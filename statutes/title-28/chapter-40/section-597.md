@@ -3,9 +3,9 @@ title: "Section 597 - Relationship with Department of Justice"
 usc_title: 28
 usc_section: "597"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 597"
-generated_at: "2026-12-13T22:44:36.720Z"
+generated_at: "2026-12-13T22:46:00.167Z"
 status: "active"
 ---
 

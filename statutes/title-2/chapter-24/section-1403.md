@@ -3,9 +3,9 @@ title: "Section 1403 - Mediation"
 usc_title: 2
 usc_section: "1403"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1403"
-generated_at: "2026-12-13T22:44:07.776Z"
+generated_at: "2026-12-13T22:45:32.260Z"
 status: "active"
 ---
 

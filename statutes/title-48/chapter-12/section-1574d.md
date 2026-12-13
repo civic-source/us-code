@@ -3,9 +3,9 @@ title: "Section 1574d - Repealed. Pub. L. 97–357, title III, § 308(g), Oct. 1
 usc_title: 48
 usc_section: "1574d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1574d"
-generated_at: "2026-12-13T22:45:06.017Z"
+generated_at: "2026-12-13T22:46:23.132Z"
 status: "repealed"
 ---
 

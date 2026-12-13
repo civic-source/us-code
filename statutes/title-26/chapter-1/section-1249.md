@@ -3,9 +3,9 @@ title: "Section 1249 - Gain from certain sales or exchanges of patents, etc., to
 usc_title: 26
 usc_section: "1249"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1249"
-generated_at: "2026-12-13T22:44:41.058Z"
+generated_at: "2026-12-13T22:46:03.430Z"
 status: "active"
 ---
 

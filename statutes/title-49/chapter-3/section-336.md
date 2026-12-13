@@ -3,9 +3,9 @@ title: "Section 336 - Civil penalty procedures"
 usc_title: 49
 usc_section: "336"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 336"
-generated_at: "2026-12-13T22:45:05.043Z"
+generated_at: "2026-12-13T22:46:25.062Z"
 status: "active"
 ---
 

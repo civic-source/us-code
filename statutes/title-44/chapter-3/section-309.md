@@ -3,9 +3,9 @@ title: "Section 309 - Revolving fund for operation and maintenance of Government
 usc_title: 44
 usc_section: "309"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 309"
-generated_at: "2026-12-13T22:44:50.527Z"
+generated_at: "2026-12-13T22:46:21.468Z"
 status: "active"
 ---
 

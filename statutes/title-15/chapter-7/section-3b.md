@@ -3,9 +3,9 @@ title: "Section 3b - Security standards and guidelines for agencies on use and m
 usc_title: 15
 usc_section: "3b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3b"
-generated_at: "2026-12-13T22:44:22.082Z"
+generated_at: "2026-12-13T22:45:44.598Z"
 status: "active"
 ---
 

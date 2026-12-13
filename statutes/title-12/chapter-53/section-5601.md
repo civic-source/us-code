@@ -3,9 +3,9 @@ title: "Section 5601 - Remittance transfers"
 usc_title: 12
 usc_section: "5601"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5601"
-generated_at: "2026-12-13T22:44:20.698Z"
+generated_at: "2026-12-13T22:45:43.238Z"
 status: "active"
 ---
 

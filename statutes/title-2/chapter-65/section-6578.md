@@ -3,9 +3,9 @@ title: "Section 6578 - Senate Leader’s Lecture Series"
 usc_title: 2
 usc_section: "6578"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6578"
-generated_at: "2026-12-13T22:44:07.869Z"
+generated_at: "2026-12-13T22:45:32.358Z"
 status: "active"
 ---
 

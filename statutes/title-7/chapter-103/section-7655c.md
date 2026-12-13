@@ -3,9 +3,9 @@ title: "Section 7655c - Clarification of research and development program for wo
 usc_title: 7
 usc_section: "7655c"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7655c"
-generated_at: "2026-12-13T22:44:13.157Z"
+generated_at: "2026-12-13T22:45:35.932Z"
 status: "active"
 ---
 

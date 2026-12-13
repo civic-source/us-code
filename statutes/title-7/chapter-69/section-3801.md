@@ -3,9 +3,9 @@ title: "Section 3801 - Congressional findings and declaration of purpose"
 usc_title: 7
 usc_section: "3801"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3801"
-generated_at: "2026-12-13T22:44:13.059Z"
+generated_at: "2026-12-13T22:45:35.832Z"
 status: "active"
 ---
 

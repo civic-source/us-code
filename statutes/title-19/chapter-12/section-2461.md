@@ -3,9 +3,9 @@ title: "Section 2461 - Authority to extend preferences"
 usc_title: 19
 usc_section: "2461"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2461"
-generated_at: "2026-12-13T22:44:25.912Z"
+generated_at: "2026-12-13T22:45:47.314Z"
 status: "active"
 ---
 

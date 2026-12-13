@@ -3,9 +3,9 @@ title: "Section 50917 - Enforcement and penalty"
 usc_title: 51
 usc_section: "50917"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50917"
-generated_at: "2026-12-13T22:45:08.104Z"
+generated_at: "2026-12-13T22:46:28.443Z"
 status: "active"
 ---
 

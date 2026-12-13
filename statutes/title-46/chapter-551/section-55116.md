@@ -3,9 +3,9 @@ title: "Section 55116 - Canadian rail lines"
 usc_title: 46
 usc_section: "55116"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55116"
-generated_at: "2026-12-13T22:45:02.980Z"
+generated_at: "2026-12-13T22:46:23.846Z"
 status: "active"
 ---
 

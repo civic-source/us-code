@@ -3,9 +3,9 @@ title: "Section 7275 - Penalty for offenses relating to certain airline tickets 
 usc_title: 26
 usc_section: "7275"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7275"
-generated_at: "2026-12-13T22:44:41.483Z"
+generated_at: "2026-12-13T22:46:03.901Z"
 status: "active"
 ---
 

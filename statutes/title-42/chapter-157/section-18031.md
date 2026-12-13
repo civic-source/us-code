@@ -3,9 +3,9 @@ title: "Section 18031 - Affordable choices of health benefit plans"
 usc_title: 42
 usc_section: "18031"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18031"
-generated_at: "2026-12-13T22:45:00.116Z"
+generated_at: "2026-12-13T22:46:20.833Z"
 status: "active"
 ---
 

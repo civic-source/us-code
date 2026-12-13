@@ -3,9 +3,9 @@ title: "Section 2679d - Exemption from certain procurement protest procedures fo
 usc_title: 22
 usc_section: "2679d"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2679d"
-generated_at: "2026-12-13T22:44:34.456Z"
+generated_at: "2026-12-13T22:45:57.016Z"
 status: "active"
 ---
 

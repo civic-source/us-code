@@ -3,9 +3,9 @@ title: "Section 4107 - Administrative controls; annual report"
 usc_title: 38
 usc_section: "4107"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4107"
-generated_at: "2026-12-13T22:44:48.429Z"
+generated_at: "2026-12-13T22:46:10.427Z"
 status: "active"
 ---
 

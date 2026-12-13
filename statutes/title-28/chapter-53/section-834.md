@@ -3,9 +3,9 @@ title: "Section 834 - Repealed. Pub. L. 97–164, title I, § 122(a), Apr. 2, 19
 usc_title: 28
 usc_section: "834"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 834"
-generated_at: "2026-12-13T22:44:36.740Z"
+generated_at: "2026-12-13T22:46:00.183Z"
 status: "repealed"
 ---
 

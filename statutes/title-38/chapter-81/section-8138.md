@@ -3,9 +3,9 @@ title: "Section 8138 - Treatment of certain health facilities as State homes"
 usc_title: 38
 usc_section: "8138"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8138"
-generated_at: "2026-12-13T22:44:48.544Z"
+generated_at: "2026-12-13T22:46:10.535Z"
 status: "active"
 ---
 

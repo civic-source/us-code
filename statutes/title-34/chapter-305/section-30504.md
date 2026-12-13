@@ -3,9 +3,9 @@ title: "Section 30504 - Grant program"
 usc_title: 34
 usc_section: "30504"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30504"
-generated_at: "2026-12-13T22:44:44.135Z"
+generated_at: "2026-12-13T22:46:06.136Z"
 status: "active"
 ---
 

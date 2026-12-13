@@ -3,9 +3,9 @@ title: "Section 5513 - House of Representatives Modernization Initiatives Accoun
 usc_title: 2
 usc_section: "5513"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5513"
-generated_at: "2026-12-13T22:44:07.851Z"
+generated_at: "2026-12-13T22:45:32.339Z"
 status: "active"
 ---
 

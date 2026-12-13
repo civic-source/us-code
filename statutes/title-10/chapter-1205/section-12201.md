@@ -3,9 +3,9 @@ title: "Section 12201 - Reserve officers: qualifications for appointment"
 usc_title: 10
 usc_section: "12201"
 chapter: 1205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12201"
-generated_at: "2026-12-13T22:44:17.168Z"
+generated_at: "2026-12-13T22:45:39.529Z"
 status: "active"
 ---
 

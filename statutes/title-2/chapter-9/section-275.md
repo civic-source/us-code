@@ -3,9 +3,9 @@ title: "Section 275 - Functions"
 usc_title: 2
 usc_section: "275"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 275"
-generated_at: "2026-12-13T22:44:07.701Z"
+generated_at: "2026-12-13T22:45:32.196Z"
 status: "active"
 ---
 

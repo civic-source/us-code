@@ -3,9 +3,9 @@ title: "Section 4565 - Duty to serve underserved markets and other requirements"
 usc_title: 12
 usc_section: "4565"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4565"
-generated_at: "2026-12-13T22:44:20.629Z"
+generated_at: "2026-12-13T22:45:43.170Z"
 status: "active"
 ---
 

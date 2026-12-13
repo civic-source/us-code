@@ -3,9 +3,9 @@ title: "Section 70103 - Commercial payloads on space launch system"
 usc_title: 51
 usc_section: "70103"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70103"
-generated_at: "2026-12-13T22:45:08.115Z"
+generated_at: "2026-12-13T22:46:28.454Z"
 status: "active"
 ---
 

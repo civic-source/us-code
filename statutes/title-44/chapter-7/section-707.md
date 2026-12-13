@@ -3,9 +3,9 @@ title: "Section 707 - Bills and resolutions: style and form"
 usc_title: 44
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 707"
-generated_at: "2026-12-13T22:44:50.536Z"
+generated_at: "2026-12-13T22:46:21.471Z"
 status: "active"
 ---
 

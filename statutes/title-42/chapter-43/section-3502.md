@@ -3,9 +3,9 @@ title: "Section 3502 - Assistant Secretary for Administration; appointment and d
 usc_title: 42
 usc_section: "3502"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3502"
-generated_at: "2026-12-13T22:44:59.321Z"
+generated_at: "2026-12-13T22:46:20.035Z"
 status: "active"
 ---
 

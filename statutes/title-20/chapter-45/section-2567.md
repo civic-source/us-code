@@ -3,9 +3,9 @@ title: "Section 2567 - Everett McKinley Dirksen Congressional Leadership Researc
 usc_title: 20
 usc_section: "2567"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2567"
-generated_at: "2026-12-13T22:44:27.277Z"
+generated_at: "2026-12-13T22:45:48.943Z"
 status: "active"
 ---
 

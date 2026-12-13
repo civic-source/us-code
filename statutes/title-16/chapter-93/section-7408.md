@@ -3,9 +3,9 @@ title: "Section 7408 - International cooperation and assistance"
 usc_title: 16
 usc_section: "7408"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7408"
-generated_at: "2026-12-13T22:44:29.421Z"
+generated_at: "2026-12-13T22:45:51.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2401 - Congressional findings and declaration of purpose"
 usc_title: 16
 usc_section: "2401"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2401"
-generated_at: "2026-12-13T22:44:29.276Z"
+generated_at: "2026-12-13T22:45:51.078Z"
 status: "active"
 ---
 

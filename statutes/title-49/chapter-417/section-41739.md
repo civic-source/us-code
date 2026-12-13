@@ -3,9 +3,9 @@ title: "Section 41739 - Air carrier obligations"
 usc_title: 49
 usc_section: "41739"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41739"
-generated_at: "2026-12-13T22:45:05.406Z"
+generated_at: "2026-12-13T22:46:25.429Z"
 status: "active"
 ---
 

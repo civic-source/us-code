@@ -3,9 +3,9 @@ title: "Section 148 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 S
 usc_title: 42
 usc_section: "148"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 148"
-generated_at: "2026-12-13T22:44:57.709Z"
+generated_at: "2026-12-13T22:46:18.422Z"
 status: "repealed"
 ---
 

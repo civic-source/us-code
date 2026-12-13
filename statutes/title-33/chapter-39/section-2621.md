@@ -3,9 +3,9 @@ title: "Section 2621 - Study and recommendations"
 usc_title: 33
 usc_section: "2621"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2621"
-generated_at: "2026-12-13T22:44:45.009Z"
+generated_at: "2026-12-13T22:46:07.466Z"
 status: "active"
 ---
 

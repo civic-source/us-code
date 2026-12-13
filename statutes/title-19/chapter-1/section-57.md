@@ -3,9 +3,9 @@ title: "Section 57 - Repealed. Aug. 2, 1956, ch. 887, § 4(a)(16)–(20), 70 Sta
 usc_title: 19
 usc_section: "57"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 57"
-generated_at: "2026-12-13T22:44:25.730Z"
+generated_at: "2026-12-13T22:45:47.137Z"
 status: "repealed"
 ---
 

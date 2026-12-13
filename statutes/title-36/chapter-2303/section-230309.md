@@ -3,9 +3,9 @@ title: "Section 230309 - Records and inspection"
 usc_title: 36
 usc_section: "230309"
 chapter: 2303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 230309"
-generated_at: "2026-12-13T22:44:47.358Z"
+generated_at: "2026-12-13T22:46:09.375Z"
 status: "active"
 ---
 

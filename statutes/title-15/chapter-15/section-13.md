@@ -3,9 +3,9 @@ title: "Section 13 - Policies and procedures for minimum acquisition of stocks b
 usc_title: 15
 usc_section: "13"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 13"
-generated_at: "2026-12-13T22:44:22.218Z"
+generated_at: "2026-12-13T22:45:44.722Z"
 status: "active"
 ---
 

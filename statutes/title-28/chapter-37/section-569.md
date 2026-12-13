@@ -3,9 +3,9 @@ title: "Section 569 - Reemployment rights"
 usc_title: 28
 usc_section: "569"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 569"
-generated_at: "2026-12-13T22:44:36.712Z"
+generated_at: "2026-12-13T22:46:00.157Z"
 status: "active"
 ---
 

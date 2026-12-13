@@ -3,9 +3,9 @@ title: "Section 1177 - Special project grants and contracts"
 usc_title: 21
 usc_section: "1177"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1177"
-generated_at: "2026-12-13T22:44:32.856Z"
+generated_at: "2026-12-13T22:45:55.300Z"
 status: "active"
 ---
 

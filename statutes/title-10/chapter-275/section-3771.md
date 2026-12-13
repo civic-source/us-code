@@ -3,9 +3,9 @@ title: "Section 3771 - Rights in technical data: regulations"
 usc_title: 10
 usc_section: "3771"
 chapter: 275
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3771"
-generated_at: "2026-12-13T22:44:16.778Z"
+generated_at: "2026-12-13T22:45:39.148Z"
 status: "active"
 ---
 

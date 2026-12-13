@@ -3,9 +3,9 @@ title: "Section 4307 - Authorization of appropriations"
 usc_title: 25
 usc_section: "4307"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4307"
-generated_at: "2026-12-13T22:44:31.707Z"
+generated_at: "2026-12-13T22:45:54.583Z"
 status: "active"
 ---
 

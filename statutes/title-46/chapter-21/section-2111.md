@@ -3,9 +3,9 @@ title: "Section 2111 - Pay for overtime services"
 usc_title: 46
 usc_section: "2111"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 2111"
-generated_at: "2026-12-13T22:45:02.811Z"
+generated_at: "2026-12-13T22:46:23.675Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 541i - Withdrawal of lands from entry; expiration of claims"
 usc_title: 30
 usc_section: "541i"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 541i"
-generated_at: "2026-12-13T22:44:37.104Z"
+generated_at: "2026-12-13T22:45:58.972Z"
 status: "active"
 ---
 

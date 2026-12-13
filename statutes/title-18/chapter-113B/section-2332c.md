@@ -3,9 +3,9 @@ title: "Section 2332c - Repealed. Pub. L. 105–277, div. I, title II, § 201(c)
 usc_title: 18
 usc_section: "2332c"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2332c"
-generated_at: "2026-12-13T22:44:25.069Z"
+generated_at: "2026-12-13T22:45:52.001Z"
 status: "repealed"
 ---
 

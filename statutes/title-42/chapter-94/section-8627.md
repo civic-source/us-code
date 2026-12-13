@@ -3,9 +3,9 @@ title: "Section 8627 - Withholding of funds"
 usc_title: 42
 usc_section: "8627"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8627"
-generated_at: "2026-12-13T22:44:59.761Z"
+generated_at: "2026-12-13T22:46:20.485Z"
 status: "active"
 ---
 

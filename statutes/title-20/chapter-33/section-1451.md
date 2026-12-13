@@ -3,9 +3,9 @@ title: "Section 1451 - Purpose; definition of personnel; program authority"
 usc_title: 20
 usc_section: "1451"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1451"
-generated_at: "2026-12-13T22:44:27.232Z"
+generated_at: "2026-12-13T22:45:48.913Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 904 - Hostage and Wrongful Detainee flag"
 usc_title: 36
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 904"
-generated_at: "2026-12-13T22:44:47.214Z"
+generated_at: "2026-12-13T22:46:09.239Z"
 status: "active"
 ---
 

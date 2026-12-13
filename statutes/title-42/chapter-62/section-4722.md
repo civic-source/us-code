@@ -3,9 +3,9 @@ title: "Section 4722 - State government and statewide programs and grants"
 usc_title: 42
 usc_section: "4722"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4722"
-generated_at: "2026-12-13T22:44:59.400Z"
+generated_at: "2026-12-13T22:46:20.113Z"
 status: "active"
 ---
 

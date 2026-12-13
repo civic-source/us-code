@@ -3,9 +3,9 @@ title: "Section 6736 - Authorization of appropriations for Puerto Rico, Guam, Am
 usc_title: 42
 usc_section: "6736"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6736"
-generated_at: "2026-12-13T22:44:59.582Z"
+generated_at: "2026-12-13T22:46:20.310Z"
 status: "active"
 ---
 

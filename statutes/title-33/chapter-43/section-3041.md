@@ -3,9 +3,9 @@ title: "Section 3041 - Involuntary retirement or separation"
 usc_title: 33
 usc_section: "3041"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3041"
-generated_at: "2026-12-13T22:44:45.023Z"
+generated_at: "2026-12-13T22:46:07.480Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1465 - Annual reports of department and its bureaus"
 usc_title: 43
 usc_section: "1465"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1465"
-generated_at: "2026-12-13T22:44:51.021Z"
+generated_at: "2026-12-13T22:46:13.982Z"
 status: "active"
 ---
 

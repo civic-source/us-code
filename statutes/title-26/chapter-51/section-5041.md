@@ -3,9 +3,9 @@ title: "Section 5041 - Imposition and rate of tax"
 usc_title: 26
 usc_section: "5041"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5041"
-generated_at: "2026-12-13T22:44:41.280Z"
+generated_at: "2026-12-13T22:46:03.663Z"
 status: "active"
 ---
 

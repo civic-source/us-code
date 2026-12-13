@@ -3,9 +3,9 @@ title: "Section 2535 - Safe-to-Report policy for Coast Guard"
 usc_title: 14
 usc_section: "2535"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2535"
-generated_at: "2026-12-13T22:44:19.005Z"
+generated_at: "2026-12-13T22:45:41.812Z"
 status: "active"
 ---
 

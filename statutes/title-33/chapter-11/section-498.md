@@ -3,9 +3,9 @@ title: "Section 498 - Reservation of right to alter or repeal"
 usc_title: 33
 usc_section: "498"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 498"
-generated_at: "2026-12-13T22:44:44.810Z"
+generated_at: "2026-12-13T22:46:07.262Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284a - Advisory councils"
 usc_title: 42
 usc_section: "284a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284a"
-generated_at: "2026-12-13T22:44:57.886Z"
+generated_at: "2026-12-13T22:46:18.606Z"
 status: "active"
 ---
 

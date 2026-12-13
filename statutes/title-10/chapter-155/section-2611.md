@@ -3,9 +3,9 @@ title: "Section 2611 - Regional centers for security studies: acceptance of gift
 usc_title: 10
 usc_section: "2611"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2611"
-generated_at: "2026-12-13T22:44:16.624Z"
+generated_at: "2026-12-13T22:45:38.998Z"
 status: "active"
 ---
 

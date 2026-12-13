@@ -3,9 +3,9 @@ title: "Section 1701t - Congressional affirmation of national goal of decent hom
 usc_title: 12
 usc_section: "1701t"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701t"
-generated_at: "2026-12-13T22:44:20.326Z"
+generated_at: "2026-12-13T22:45:42.874Z"
 status: "active"
 ---
 

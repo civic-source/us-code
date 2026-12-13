@@ -3,9 +3,9 @@ title: "Section 9306 - Repealed. Pub. L. 104–46, title V, § 509, Nov. 13, 199
 usc_title: 42
 usc_section: "9306"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9306"
-generated_at: "2026-12-13T22:44:59.773Z"
+generated_at: "2026-12-13T22:46:20.497Z"
 status: "repealed"
 ---
 

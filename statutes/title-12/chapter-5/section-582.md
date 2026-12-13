@@ -3,9 +3,9 @@ title: "Section 582 - Receipt of United States or bank notes as collateral"
 usc_title: 12
 usc_section: "582"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 582"
-generated_at: "2026-12-13T22:44:20.252Z"
+generated_at: "2026-12-13T22:45:42.803Z"
 status: "active"
 ---
 

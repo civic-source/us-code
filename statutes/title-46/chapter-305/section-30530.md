@@ -3,9 +3,9 @@ title: "Section 30530 - Liability as master, officer, or seaman not affected"
 usc_title: 46
 usc_section: "30530"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30530"
-generated_at: "2026-12-13T22:45:02.897Z"
+generated_at: "2026-12-13T22:46:23.761Z"
 status: "active"
 ---
 

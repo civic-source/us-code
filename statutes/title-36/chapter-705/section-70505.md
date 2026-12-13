@@ -3,9 +3,9 @@ title: "Section 70505 - Powers"
 usc_title: 36
 usc_section: "70505"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70505"
-generated_at: "2026-12-13T22:44:47.273Z"
+generated_at: "2026-12-13T22:46:09.296Z"
 status: "active"
 ---
 

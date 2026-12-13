@@ -3,9 +3,9 @@ title: "Section 587 - Telecommuting and other alternative workplace arrangements
 usc_title: 40
 usc_section: "587"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 587"
-generated_at: "2026-12-13T22:44:46.807Z"
+generated_at: "2026-12-13T22:46:10.854Z"
 status: "active"
 ---
 

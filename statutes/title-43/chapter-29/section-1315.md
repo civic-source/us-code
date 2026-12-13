@@ -3,9 +3,9 @@ title: "Section 1315 - Rights acquired under laws of United States unaffected"
 usc_title: 43
 usc_section: "1315"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1315"
-generated_at: "2026-12-13T22:44:51.005Z"
+generated_at: "2026-12-13T22:46:13.964Z"
 status: "active"
 ---
 

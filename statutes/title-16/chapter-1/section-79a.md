@@ -3,9 +3,9 @@ title: "Section 79a - Establishment; statement of purposes"
 usc_title: 16
 usc_section: "79a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79a"
-generated_at: "2026-12-13T22:44:28.722Z"
+generated_at: "2026-12-13T22:45:50.500Z"
 status: "active"
 ---
 

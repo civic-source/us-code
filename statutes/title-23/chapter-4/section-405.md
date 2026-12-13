@@ -3,9 +3,9 @@ title: "Section 405 - National priority safety programs"
 usc_title: 23
 usc_section: "405"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 405"
-generated_at: "2026-12-13T22:44:32.107Z"
+generated_at: "2026-12-13T22:45:53.974Z"
 status: "active"
 ---
 

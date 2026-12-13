@@ -3,9 +3,9 @@ title: "Section 1161x - School of veterinary medicine competitive grant program"
 usc_title: 20
 usc_section: "1161x"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1161x"
-generated_at: "2026-12-13T22:44:27.201Z"
+generated_at: "2026-12-13T22:45:48.882Z"
 status: "active"
 ---
 

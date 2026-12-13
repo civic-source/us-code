@@ -3,9 +3,9 @@ title: "Section 2208 - Conveyancing authority upon sale or exchange of tribal la
 usc_title: 25
 usc_section: "2208"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2208"
-generated_at: "2026-12-13T22:44:31.650Z"
+generated_at: "2026-12-13T22:45:54.527Z"
 status: "active"
 ---
 

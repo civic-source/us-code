@@ -3,9 +3,9 @@ title: "Section 133 - Repealed. Pub. L. 114–328, div. A, title IX, § 901(a)(1
 usc_title: 10
 usc_section: "133"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 133"
-generated_at: "2026-12-13T22:44:16.048Z"
+generated_at: "2026-12-13T22:45:38.423Z"
 status: "repealed"
 ---
 

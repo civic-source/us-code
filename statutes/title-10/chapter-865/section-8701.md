@@ -3,9 +3,9 @@ title: "Section 8701 - Authority to provide for necessary salvage facilities"
 usc_title: 10
 usc_section: "8701"
 chapter: 865
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8701"
-generated_at: "2026-12-13T22:44:17.055Z"
+generated_at: "2026-12-13T22:45:39.425Z"
 status: "active"
 ---
 

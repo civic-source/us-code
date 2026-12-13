@@ -3,9 +3,9 @@ title: "Section 9803 - Global fragility strategy"
 usc_title: 22
 usc_section: "9803"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9803"
-generated_at: "2026-12-13T22:44:34.773Z"
+generated_at: "2026-12-13T22:45:57.351Z"
 status: "active"
 ---
 

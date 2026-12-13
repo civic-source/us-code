@@ -3,9 +3,9 @@ title: "Section 2532 - Authorization of appropriations"
 usc_title: 20
 usc_section: "2532"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2532"
-generated_at: "2026-12-13T22:44:27.276Z"
+generated_at: "2026-12-13T22:45:48.942Z"
 status: "active"
 ---
 

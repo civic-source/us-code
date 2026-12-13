@@ -3,9 +3,9 @@ title: "Section 2906 - Definitions"
 usc_title: 19
 usc_section: "2906"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2906"
-generated_at: "2026-12-13T22:44:25.945Z"
+generated_at: "2026-12-13T22:45:47.347Z"
 status: "active"
 ---
 

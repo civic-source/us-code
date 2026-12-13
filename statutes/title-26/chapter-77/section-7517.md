@@ -3,9 +3,9 @@ title: "Section 7517 - Furnishing on request of statement explaining estate or g
 usc_title: 26
 usc_section: "7517"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7517"
-generated_at: "2026-12-13T22:44:41.508Z"
+generated_at: "2026-12-13T22:46:03.926Z"
 status: "active"
 ---
 

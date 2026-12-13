@@ -3,9 +3,9 @@ title: "Section 1727c - Direct uses or sales of commodities"
 usc_title: 7
 usc_section: "1727c"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1727c"
-generated_at: "2026-12-13T22:44:12.870Z"
+generated_at: "2026-12-13T22:45:35.644Z"
 status: "active"
 ---
 

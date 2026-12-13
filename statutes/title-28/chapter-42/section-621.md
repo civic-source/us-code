@@ -3,9 +3,9 @@ title: "Section 621 - Board; composition, tenure of members, compensation"
 usc_title: 28
 usc_section: "621"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 621"
-generated_at: "2026-12-13T22:44:36.729Z"
+generated_at: "2026-12-13T22:46:00.173Z"
 status: "active"
 ---
 

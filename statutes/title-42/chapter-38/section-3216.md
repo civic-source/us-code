@@ -3,9 +3,9 @@ title: "Section 3216 - Employment of expediters and administrative employees"
 usc_title: 42
 usc_section: "3216"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3216"
-generated_at: "2026-12-13T22:44:59.314Z"
+generated_at: "2026-12-13T22:46:20.028Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 422l - Application of this subchapter to Hawaii"
 usc_title: 43
 usc_section: "422l"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422l"
-generated_at: "2026-12-13T22:44:50.953Z"
+generated_at: "2026-12-13T22:46:13.913Z"
 status: "active"
 ---
 

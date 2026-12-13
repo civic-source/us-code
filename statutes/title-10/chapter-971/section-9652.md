@@ -3,9 +3,9 @@ title: "Section 9652 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "9652"
 chapter: 971
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9652"
-generated_at: "2026-12-13T22:44:17.139Z"
+generated_at: "2026-12-13T22:45:39.501Z"
 status: "active"
 ---
 

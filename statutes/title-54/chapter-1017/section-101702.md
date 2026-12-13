@@ -3,9 +3,9 @@ title: "Section 101702 - Cooperative agreements"
 usc_title: 54
 usc_section: "101702"
 chapter: 1017
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101702"
-generated_at: "2026-12-13T22:45:07.631Z"
+generated_at: "2026-12-13T22:46:28.681Z"
 status: "active"
 ---
 

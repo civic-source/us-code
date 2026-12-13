@@ -3,9 +3,9 @@ title: "Section 11292 - Definitions"
 usc_title: 34
 usc_section: "11292"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11292"
-generated_at: "2026-12-13T22:44:44.064Z"
+generated_at: "2026-12-13T22:46:06.064Z"
 status: "active"
 ---
 

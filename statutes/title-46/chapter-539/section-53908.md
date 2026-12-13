@@ -3,9 +3,9 @@ title: "Section 53908 - Additional insurance privately obtained"
 usc_title: 46
 usc_section: "53908"
 chapter: 539
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53908"
-generated_at: "2026-12-13T22:45:02.975Z"
+generated_at: "2026-12-13T22:46:23.840Z"
 status: "active"
 ---
 

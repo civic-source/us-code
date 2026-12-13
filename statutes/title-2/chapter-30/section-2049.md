@@ -3,9 +3,9 @@ title: "Section 2049 - Loans for Senate Restaurants"
 usc_title: 2
 usc_section: "2049"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2049"
-generated_at: "2026-12-13T22:44:07.809Z"
+generated_at: "2026-12-13T22:45:32.295Z"
 status: "active"
 ---
 

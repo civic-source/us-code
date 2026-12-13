@@ -3,9 +3,9 @@ title: "Section 59A - Tax on base erosion payments of taxpayers with substantial
 usc_title: 26
 usc_section: "59A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 59A"
-generated_at: "2026-12-13T22:44:40.495Z"
+generated_at: "2026-12-13T22:46:02.876Z"
 status: "active"
 ---
 

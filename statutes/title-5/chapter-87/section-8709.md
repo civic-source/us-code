@@ -3,9 +3,9 @@ title: "Section 8709 - Insurance policies"
 usc_title: 5
 usc_section: "8709"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8709"
-generated_at: "2026-12-13T22:44:09.196Z"
+generated_at: "2026-12-13T22:45:31.627Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 476 - Enhancement of judicial information dissemination"
 usc_title: 28
 usc_section: "476"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 476"
-generated_at: "2026-12-13T22:44:36.688Z"
+generated_at: "2026-12-13T22:46:00.134Z"
 status: "active"
 ---
 

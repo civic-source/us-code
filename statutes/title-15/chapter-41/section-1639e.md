@@ -3,9 +3,9 @@ title: "Section 1639e - Appraisal independence requirements"
 usc_title: 15
 usc_section: "1639e"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1639e"
-generated_at: "2026-12-13T22:44:22.310Z"
+generated_at: "2026-12-13T22:45:44.807Z"
 status: "active"
 ---
 

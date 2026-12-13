@@ -3,9 +3,9 @@ title: "Section 5415 - Records and returns"
 usc_title: 26
 usc_section: "5415"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5415"
-generated_at: "2026-12-13T22:44:41.304Z"
+generated_at: "2026-12-13T22:46:03.689Z"
 status: "active"
 ---
 

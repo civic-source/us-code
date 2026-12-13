@@ -3,9 +3,9 @@ title: "Section 4701 - Contractor employees: protection from reprisal for disclo
 usc_title: 10
 usc_section: "4701"
 chapter: 365
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4701"
-generated_at: "2026-12-13T22:44:16.850Z"
+generated_at: "2026-12-13T22:45:39.217Z"
 status: "active"
 ---
 

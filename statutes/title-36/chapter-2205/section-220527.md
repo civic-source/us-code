@@ -3,9 +3,9 @@ title: "Section 220527 - Complaints against national governing bodies"
 usc_title: 36
 usc_section: "220527"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220527"
-generated_at: "2026-12-13T22:44:47.352Z"
+generated_at: "2026-12-13T22:46:09.369Z"
 status: "active"
 ---
 

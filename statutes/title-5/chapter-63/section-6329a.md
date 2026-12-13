@@ -3,9 +3,9 @@ title: "Section 6329a - Administrative leave"
 usc_title: 5
 usc_section: "6329a"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6329a"
-generated_at: "2026-12-13T22:44:09.059Z"
+generated_at: "2026-12-13T22:45:31.492Z"
 status: "active"
 ---
 

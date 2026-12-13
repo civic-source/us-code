@@ -3,9 +3,9 @@ title: "Section 503 - Financial transactions between labor organization and offi
 usc_title: 29
 usc_section: "503"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 503"
-generated_at: "2026-12-13T22:44:37.754Z"
+generated_at: "2026-12-13T22:45:59.532Z"
 status: "active"
 ---
 

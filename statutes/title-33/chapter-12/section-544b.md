@@ -3,9 +3,9 @@ title: "Section 544b - Employment of physicians to examine employees; fee or emp
 usc_title: 33
 usc_section: "544b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 544b"
-generated_at: "2026-12-13T22:44:44.815Z"
+generated_at: "2026-12-13T22:46:07.266Z"
 status: "active"
 ---
 

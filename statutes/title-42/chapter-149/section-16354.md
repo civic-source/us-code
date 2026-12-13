@@ -3,9 +3,9 @@ title: "Section 16354 - External technical review of departmental programs"
 usc_title: 42
 usc_section: "16354"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16354"
-generated_at: "2026-12-13T22:45:00.063Z"
+generated_at: "2026-12-13T22:46:20.781Z"
 status: "active"
 ---
 

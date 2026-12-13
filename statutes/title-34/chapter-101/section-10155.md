@@ -3,9 +3,9 @@ title: "Section 10155 - Rules"
 usc_title: 34
 usc_section: "10155"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10155"
-generated_at: "2026-12-13T22:44:44.003Z"
+generated_at: "2026-12-13T22:46:05.997Z"
 status: "active"
 ---
 

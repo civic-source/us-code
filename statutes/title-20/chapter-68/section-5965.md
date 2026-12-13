@@ -3,9 +3,9 @@ title: "Section 5965 - Use of funds"
 usc_title: 20
 usc_section: "5965"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5965"
-generated_at: "2026-12-13T22:44:27.331Z"
+generated_at: "2026-12-13T22:45:48.999Z"
 status: "active"
 ---
 

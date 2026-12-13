@@ -3,9 +3,9 @@ title: "Section 18 - Same; parliamentary procedure at joint session"
 usc_title: 3
 usc_section: "18"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 18"
-generated_at: "2026-12-13T22:44:07.962Z"
+generated_at: "2026-12-13T22:45:30.389Z"
 status: "active"
 ---
 

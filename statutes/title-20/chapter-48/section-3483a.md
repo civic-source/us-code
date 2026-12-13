@@ -3,9 +3,9 @@ title: "Section 3483a - Department of Education Nonrecurring Expenses Fund"
 usc_title: 20
 usc_section: "3483a"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3483a"
-generated_at: "2026-12-13T22:44:27.296Z"
+generated_at: "2026-12-13T22:45:48.964Z"
 status: "active"
 ---
 

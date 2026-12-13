@@ -3,9 +3,9 @@ title: "Section 653 - Federal Parent Locator Service"
 usc_title: 42
 usc_section: "653"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 653"
-generated_at: "2026-12-13T22:44:58.332Z"
+generated_at: "2026-12-13T22:46:19.027Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 715c - Suspension of operation of section 715b of this title"
 usc_title: 15
 usc_section: "715c"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 715c"
-generated_at: "2026-12-13T22:44:22.225Z"
+generated_at: "2026-12-13T22:45:44.727Z"
 status: "active"
 ---
 

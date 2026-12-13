@@ -3,9 +3,9 @@ title: "Section 626 - Enforcement of lien against entered but un­patented land"
 usc_title: 43
 usc_section: "626"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 626"
-generated_at: "2026-12-13T22:44:50.981Z"
+generated_at: "2026-12-13T22:46:13.943Z"
 status: "active"
 ---
 

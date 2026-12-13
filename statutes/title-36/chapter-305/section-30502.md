@@ -3,9 +3,9 @@ title: "Section 30502 - Organization"
 usc_title: 36
 usc_section: "30502"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30502"
-generated_at: "2026-12-13T22:44:47.250Z"
+generated_at: "2026-12-13T22:46:09.273Z"
 status: "active"
 ---
 

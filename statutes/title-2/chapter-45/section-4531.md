@@ -3,9 +3,9 @@ title: "Section 4531 - House of Representatives pay adjustments; action by Chief
 usc_title: 2
 usc_section: "4531"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4531"
-generated_at: "2026-12-13T22:44:07.827Z"
+generated_at: "2026-12-13T22:45:32.316Z"
 status: "active"
 ---
 

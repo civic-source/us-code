@@ -3,9 +3,9 @@ title: "Section 164 - Index and digest of State legislation; preparation"
 usc_title: 2
 usc_section: "164"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 164"
-generated_at: "2026-12-13T22:44:07.690Z"
+generated_at: "2026-12-13T22:45:32.185Z"
 status: "active"
 ---
 

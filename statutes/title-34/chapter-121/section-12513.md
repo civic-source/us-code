@@ -3,9 +3,9 @@ title: "Section 12513 - Demonstration program on trauma-informed, victim-centere
 usc_title: 34
 usc_section: "12513"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12513"
-generated_at: "2026-12-13T22:44:44.090Z"
+generated_at: "2026-12-13T22:46:06.091Z"
 status: "active"
 ---
 

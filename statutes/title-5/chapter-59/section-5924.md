@@ -3,9 +3,9 @@ title: "Section 5924 - Cost-of-living allowances"
 usc_title: 5
 usc_section: "5924"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5924"
-generated_at: "2026-12-13T22:44:09.040Z"
+generated_at: "2026-12-13T22:45:31.472Z"
 status: "active"
 ---
 

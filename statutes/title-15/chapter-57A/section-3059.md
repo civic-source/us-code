@@ -3,9 +3,9 @@ title: "Section 3059 - Unfair or deceptive acts or practices"
 usc_title: 15
 usc_section: "3059"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3059"
-generated_at: "2026-12-13T22:44:22.419Z"
+generated_at: "2026-12-13T22:45:44.914Z"
 status: "active"
 ---
 

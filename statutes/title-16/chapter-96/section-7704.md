@@ -3,9 +3,9 @@ title: "Section 7704 - Authority of the Secretary of Commerce"
 usc_title: 16
 usc_section: "7704"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7704"
-generated_at: "2026-12-13T22:44:29.423Z"
+generated_at: "2026-12-13T22:45:51.213Z"
 status: "active"
 ---
 

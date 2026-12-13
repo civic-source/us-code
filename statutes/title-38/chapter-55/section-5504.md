@@ -3,9 +3,9 @@ title: "Section 5504 - Administration of trust funds"
 usc_title: 38
 usc_section: "5504"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5504"
-generated_at: "2026-12-13T22:44:48.460Z"
+generated_at: "2026-12-13T22:46:10.459Z"
 status: "active"
 ---
 

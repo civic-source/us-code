@@ -3,9 +3,9 @@ title: "Section 3318 - Additional assistance: relocation or travel assistance fo
 usc_title: 38
 usc_section: "3318"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3318"
-generated_at: "2026-12-13T22:44:48.355Z"
+generated_at: "2026-12-13T22:46:10.358Z"
 status: "active"
 ---
 

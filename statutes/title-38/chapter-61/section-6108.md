@@ -3,9 +3,9 @@ title: "Section 6108 - Authority for judicial orders of restitution"
 usc_title: 38
 usc_section: "6108"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 6108"
-generated_at: "2026-12-13T22:44:48.470Z"
+generated_at: "2026-12-13T22:46:10.465Z"
 status: "active"
 ---
 

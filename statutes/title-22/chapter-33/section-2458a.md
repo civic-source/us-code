@@ -3,9 +3,9 @@ title: "Section 2458a - Federal employee participation in cultural exchange prog
 usc_title: 22
 usc_section: "2458a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2458a"
-generated_at: "2026-12-13T22:44:34.407Z"
+generated_at: "2026-12-13T22:45:56.964Z"
 status: "active"
 ---
 

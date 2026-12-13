@@ -3,9 +3,9 @@ title: "Section 820 - Penalties"
 usc_title: 30
 usc_section: "820"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 820"
-generated_at: "2026-12-13T22:44:37.111Z"
+generated_at: "2026-12-13T22:45:58.979Z"
 status: "active"
 ---
 

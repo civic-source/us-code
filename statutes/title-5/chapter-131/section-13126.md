@@ -3,9 +3,9 @@ title: "Section 13126 - Reports to Congress"
 usc_title: 5
 usc_section: "13126"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 13126"
-generated_at: "2026-12-13T22:44:09.234Z"
+generated_at: "2026-12-13T22:45:31.666Z"
 status: "active"
 ---
 

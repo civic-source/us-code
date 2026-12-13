@@ -3,9 +3,9 @@ title: "Section 2363 - Accounting, valuation, reporting, and administration of f
 usc_title: 22
 usc_section: "2363"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2363"
-generated_at: "2026-12-13T22:44:34.368Z"
+generated_at: "2026-12-13T22:45:56.924Z"
 status: "active"
 ---
 

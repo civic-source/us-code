@@ -3,9 +3,9 @@ title: "Section 6599 - Use by Sergeant at Arms and Doorkeeper of Senate of indiv
 usc_title: 2
 usc_section: "6599"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6599"
-generated_at: "2026-12-13T22:44:07.870Z"
+generated_at: "2026-12-13T22:45:32.359Z"
 status: "active"
 ---
 

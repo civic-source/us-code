@@ -3,9 +3,9 @@ title: "Section 206 - Order to compel arbitration; appointment of arbitrators"
 usc_title: 9
 usc_section: "206"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 206"
-generated_at: "2026-12-13T22:44:13.245Z"
+generated_at: "2026-12-13T22:45:39.613Z"
 status: "active"
 ---
 

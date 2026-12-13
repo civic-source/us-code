@@ -3,9 +3,9 @@ title: "Section 6312 - Professional boxing matches conducted on Indian reservati
 usc_title: 15
 usc_section: "6312"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6312"
-generated_at: "2026-12-13T22:44:22.482Z"
+generated_at: "2026-12-13T22:45:44.974Z"
 status: "active"
 ---
 

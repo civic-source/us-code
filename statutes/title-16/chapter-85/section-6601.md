@@ -3,9 +3,9 @@ title: "Section 6601 - Findings and purposes"
 usc_title: 16
 usc_section: "6601"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6601"
-generated_at: "2026-12-13T22:44:29.402Z"
+generated_at: "2026-12-13T22:45:51.192Z"
 status: "active"
 ---
 

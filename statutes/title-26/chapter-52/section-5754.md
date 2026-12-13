@@ -3,9 +3,9 @@ title: "Section 5754 - Restriction on importation of previously exported tobacco
 usc_title: 26
 usc_section: "5754"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5754"
-generated_at: "2026-12-13T22:44:41.317Z"
+generated_at: "2026-12-13T22:46:03.703Z"
 status: "active"
 ---
 

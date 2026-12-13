@@ -3,9 +3,9 @@ title: "Section 7511 - Declaration of policy"
 usc_title: 22
 usc_section: "7511"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7511"
-generated_at: "2026-12-13T22:44:34.685Z"
+generated_at: "2026-12-13T22:45:57.267Z"
 status: "active"
 ---
 

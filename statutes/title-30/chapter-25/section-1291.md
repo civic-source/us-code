@@ -3,9 +3,9 @@ title: "Section 1291 - Definitions"
 usc_title: 30
 usc_section: "1291"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1291"
-generated_at: "2026-12-13T22:44:37.149Z"
+generated_at: "2026-12-13T22:45:59.017Z"
 status: "active"
 ---
 

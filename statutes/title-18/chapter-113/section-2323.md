@@ -3,9 +3,9 @@ title: "Section 2323 - Forfeiture, destruction, and restitution"
 usc_title: 18
 usc_section: "2323"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2323"
-generated_at: "2026-12-13T22:44:25.067Z"
+generated_at: "2026-12-13T22:45:51.999Z"
 status: "active"
 ---
 

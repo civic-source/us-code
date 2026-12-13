@@ -3,9 +3,9 @@ title: "Section 2461 - Environmental protection, safety, and health requirements
 usc_title: 50
 usc_section: "2461"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2461"
-generated_at: "2026-12-13T22:45:03.754Z"
+generated_at: "2026-12-13T22:46:26.467Z"
 status: "active"
 ---
 

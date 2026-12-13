@@ -3,9 +3,9 @@ title: "Section 748 - Abandonments"
 usc_title: 45
 usc_section: "748"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 748"
-generated_at: "2026-12-13T22:44:51.448Z"
+generated_at: "2026-12-13T22:46:21.245Z"
 status: "active"
 ---
 

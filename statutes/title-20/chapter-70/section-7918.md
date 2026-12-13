@@ -3,9 +3,9 @@ title: "Section 7918 - Consultation with Indian tribes and tribal organizations"
 usc_title: 20
 usc_section: "7918"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7918"
-generated_at: "2026-12-13T22:44:27.414Z"
+generated_at: "2026-12-13T22:45:49.083Z"
 status: "active"
 ---
 

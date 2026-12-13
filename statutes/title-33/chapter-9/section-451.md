@@ -3,9 +3,9 @@ title: "Section 451 - Supervisor of harbor; appointment and duties"
 usc_title: 33
 usc_section: "451"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 451"
-generated_at: "2026-12-13T22:44:44.804Z"
+generated_at: "2026-12-13T22:46:07.255Z"
 status: "active"
 ---
 

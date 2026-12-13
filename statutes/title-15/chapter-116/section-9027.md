@@ -3,9 +3,9 @@ title: "Section 9027 - Temporary financing of short-time compensation agreements
 usc_title: 15
 usc_section: "9027"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9027"
-generated_at: "2026-12-13T22:44:22.545Z"
+generated_at: "2026-12-13T22:45:45.032Z"
 status: "active"
 ---
 

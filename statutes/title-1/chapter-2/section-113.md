@@ -3,9 +3,9 @@ title: "Section 113 - “Little and Brown’s” edition of laws and treaties; s
 usc_title: 1
 usc_section: "113"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 113"
-generated_at: "2026-12-13T22:44:07.141Z"
+generated_at: "2026-12-13T22:45:30.138Z"
 status: "active"
 ---
 

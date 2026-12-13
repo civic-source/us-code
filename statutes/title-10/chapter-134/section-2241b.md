@@ -3,9 +3,9 @@ title: "Section 2241b - Prohibition on contracts providing payments for activiti
 usc_title: 10
 usc_section: "2241b"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2241b"
-generated_at: "2026-12-13T22:44:16.560Z"
+generated_at: "2026-12-13T22:45:38.938Z"
 status: "active"
 ---
 

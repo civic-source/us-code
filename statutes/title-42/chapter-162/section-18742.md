@@ -3,9 +3,9 @@ title: "Section 18742 - Advanced energy manufacturing and recycling grant progra
 usc_title: 42
 usc_section: "18742"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18742"
-generated_at: "2026-12-13T22:45:00.141Z"
+generated_at: "2026-12-13T22:46:20.858Z"
 status: "active"
 ---
 

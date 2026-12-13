@@ -3,9 +3,9 @@ title: "Section 14315 - Position vacancy promotions: Army and Air Force officers
 usc_title: 10
 usc_section: "14315"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14315"
-generated_at: "2026-12-13T22:44:17.201Z"
+generated_at: "2026-12-13T22:45:39.559Z"
 status: "active"
 ---
 

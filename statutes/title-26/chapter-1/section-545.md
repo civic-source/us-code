@@ -3,9 +3,9 @@ title: "Section 545 - Undistributed personal holding company income"
 usc_title: 26
 usc_section: "545"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 545"
-generated_at: "2026-12-13T22:44:40.892Z"
+generated_at: "2026-12-13T22:46:03.267Z"
 status: "active"
 ---
 

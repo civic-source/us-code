@@ -3,9 +3,9 @@ title: "Section 8513b - Expansion of, and reports on, mandatory sanctions with r
 usc_title: 22
 usc_section: "8513b"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8513b"
-generated_at: "2026-12-13T22:44:34.717Z"
+generated_at: "2026-12-13T22:45:57.298Z"
 status: "active"
 ---
 

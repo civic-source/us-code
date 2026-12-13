@@ -3,9 +3,9 @@ title: "Section 3719 - Reports on debt collection activities"
 usc_title: 31
 usc_section: "3719"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3719"
-generated_at: "2026-12-13T22:44:43.543Z"
+generated_at: "2026-12-13T22:46:06.639Z"
 status: "active"
 ---
 

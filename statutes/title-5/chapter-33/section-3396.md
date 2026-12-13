@@ -3,9 +3,9 @@ title: "Section 3396 - Development for and within the Senior Executive Service"
 usc_title: 5
 usc_section: "3396"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3396"
-generated_at: "2026-12-13T22:44:08.918Z"
+generated_at: "2026-12-13T22:45:31.344Z"
 status: "active"
 ---
 

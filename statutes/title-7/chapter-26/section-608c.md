@@ -3,9 +3,9 @@ title: "Section 608c - Orders"
 usc_title: 7
 usc_section: "608c"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 608c"
-generated_at: "2026-12-13T22:44:12.729Z"
+generated_at: "2026-12-13T22:45:35.499Z"
 status: "active"
 ---
 

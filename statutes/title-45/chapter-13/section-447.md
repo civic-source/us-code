@@ -3,9 +3,9 @@ title: "Section 447 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 St
 usc_title: 45
 usc_section: "447"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 447"
-generated_at: "2026-12-13T22:44:51.431Z"
+generated_at: "2026-12-13T22:46:21.228Z"
 status: "repealed"
 ---
 

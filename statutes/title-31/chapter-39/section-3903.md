@@ -3,9 +3,9 @@ title: "Section 3903 - Regulations"
 usc_title: 31
 usc_section: "3903"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3903"
-generated_at: "2026-12-13T22:44:43.556Z"
+generated_at: "2026-12-13T22:46:06.650Z"
 status: "active"
 ---
 

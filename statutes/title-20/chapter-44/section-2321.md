@@ -3,9 +3,9 @@ title: "Section 2321 - Reservations and State allotment"
 usc_title: 20
 usc_section: "2321"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2321"
-generated_at: "2026-12-13T22:44:27.247Z"
+generated_at: "2026-12-13T22:45:48.931Z"
 status: "active"
 ---
 

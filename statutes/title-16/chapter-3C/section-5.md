@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Aug. 17, 1954, ch. 751, § 2, 68 Stat. 736"
 usc_title: 16
 usc_section: "5"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:28.999Z"
+generated_at: "2026-12-13T22:45:50.793Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 511 - Reinstatement of entries canceled or relinquished"
 usc_title: 16
 usc_section: "511"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 511"
-generated_at: "2026-12-13T22:44:28.952Z"
+generated_at: "2026-12-13T22:45:50.745Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2413 - State administrative costs"
 usc_title: 20
 usc_section: "2413"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2413"
-generated_at: "2026-12-13T22:44:27.275Z"
+generated_at: "2026-12-13T22:45:48.940Z"
 status: "active"
 ---
 

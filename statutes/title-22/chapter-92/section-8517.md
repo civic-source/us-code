@@ -3,9 +3,9 @@ title: "Section 8517 - Increased capacity for efforts to combat unlawful or terr
 usc_title: 22
 usc_section: "8517"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8517"
-generated_at: "2026-12-13T22:44:34.718Z"
+generated_at: "2026-12-13T22:45:57.299Z"
 status: "active"
 ---
 

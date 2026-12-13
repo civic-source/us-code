@@ -3,9 +3,9 @@ title: "Section 97 - Kentucky"
 usc_title: 28
 usc_section: "97"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 97"
-generated_at: "2026-12-13T22:44:36.632Z"
+generated_at: "2026-12-13T22:46:00.085Z"
 status: "active"
 ---
 

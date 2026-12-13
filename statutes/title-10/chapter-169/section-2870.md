@@ -3,9 +3,9 @@ title: "Section 2870 - Repealed. Pub. L. 116–283, div. A, title VIII, § 818(a
 usc_title: 10
 usc_section: "2870"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2870"
-generated_at: "2026-12-13T22:44:16.714Z"
+generated_at: "2026-12-13T22:45:39.085Z"
 status: "repealed"
 ---
 

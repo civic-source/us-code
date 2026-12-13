@@ -3,9 +3,9 @@ title: "Section 962 - Second or subsequent offenses"
 usc_title: 21
 usc_section: "962"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 962"
-generated_at: "2026-12-13T22:44:32.850Z"
+generated_at: "2026-12-13T22:45:55.294Z"
 status: "active"
 ---
 

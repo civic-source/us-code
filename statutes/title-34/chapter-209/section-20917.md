@@ -3,9 +3,9 @@ title: "Section 20917 - Checking system for social networking websites"
 usc_title: 34
 usc_section: "20917"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20917"
-generated_at: "2026-12-13T22:44:44.119Z"
+generated_at: "2026-12-13T22:46:06.118Z"
 status: "active"
 ---
 

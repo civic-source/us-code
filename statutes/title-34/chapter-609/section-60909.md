@@ -3,9 +3,9 @@ title: "Section 60909 - Multiple agencies"
 usc_title: 34
 usc_section: "60909"
 chapter: 609
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60909"
-generated_at: "2026-12-13T22:44:44.158Z"
+generated_at: "2026-12-13T22:46:06.162Z"
 status: "active"
 ---
 

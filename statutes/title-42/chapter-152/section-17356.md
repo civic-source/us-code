@@ -3,9 +3,9 @@ title: "Section 17356 - General personnel authorities"
 usc_title: 42
 usc_section: "17356"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17356"
-generated_at: "2026-12-13T22:45:00.103Z"
+generated_at: "2026-12-13T22:46:20.820Z"
 status: "active"
 ---
 

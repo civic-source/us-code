@@ -3,9 +3,9 @@ title: "Section 2101a - The Senior Executive Service"
 usc_title: 5
 usc_section: "2101a"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2101a"
-generated_at: "2026-12-13T22:44:08.870Z"
+generated_at: "2026-12-13T22:45:31.296Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3208 - Planning for future competition in contracts for major sy
 usc_title: 10
 usc_section: "3208"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3208"
-generated_at: "2026-12-13T22:44:16.748Z"
+generated_at: "2026-12-13T22:45:39.120Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 176 - Payments with respect to employees of certain foreign corp
 usc_title: 26
 usc_section: "176"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 176"
-generated_at: "2026-12-13T22:44:40.655Z"
+generated_at: "2026-12-13T22:46:03.023Z"
 status: "active"
 ---
 

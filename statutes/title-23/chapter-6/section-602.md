@@ -3,9 +3,9 @@ title: "Section 602 - Determination of eligibility and project selection"
 usc_title: 23
 usc_section: "602"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 602"
-generated_at: "2026-12-13T22:44:32.126Z"
+generated_at: "2026-12-13T22:45:53.994Z"
 status: "active"
 ---
 

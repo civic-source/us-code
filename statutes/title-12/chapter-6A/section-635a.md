@@ -3,9 +3,9 @@ title: "Section 635a - Management of Bank"
 usc_title: 12
 usc_section: "635a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 635a"
-generated_at: "2026-12-13T22:44:20.264Z"
+generated_at: "2026-12-13T22:45:42.816Z"
 status: "active"
 ---
 

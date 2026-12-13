@@ -3,9 +3,9 @@ title: "Section 1405c - Transfer of property to government"
 usc_title: 48
 usc_section: "1405c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1405c"
-generated_at: "2026-12-13T22:45:06.001Z"
+generated_at: "2026-12-13T22:46:23.114Z"
 status: "active"
 ---
 

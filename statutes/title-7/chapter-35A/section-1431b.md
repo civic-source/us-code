@@ -3,9 +3,9 @@ title: "Section 1431b - Distribution of surplus commodities to other United Stat
 usc_title: 7
 usc_section: "1431b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1431b"
-generated_at: "2026-12-13T22:44:12.801Z"
+generated_at: "2026-12-13T22:45:35.572Z"
 status: "active"
 ---
 

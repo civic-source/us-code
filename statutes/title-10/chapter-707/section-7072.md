@@ -3,9 +3,9 @@ title: "Section 7072 - Judge Advocate General’s Corps"
 usc_title: 10
 usc_section: "7072"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7072"
-generated_at: "2026-12-13T22:44:16.929Z"
+generated_at: "2026-12-13T22:45:39.299Z"
 status: "active"
 ---
 

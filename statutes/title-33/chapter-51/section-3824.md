@@ -3,9 +3,9 @@ title: "Section 3824 - Process for considering additional controls"
 usc_title: 33
 usc_section: "3824"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3824"
-generated_at: "2026-12-13T22:44:45.041Z"
+generated_at: "2026-12-13T22:46:07.498Z"
 status: "active"
 ---
 

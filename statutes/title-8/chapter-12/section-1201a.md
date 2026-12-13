@@ -3,9 +3,9 @@ title: "Section 1201a - Repealed. Pub. L. 99–653, § 5(b), formerly § 5(a)(d)
 usc_title: 8
 usc_section: "1201a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1201a"
-generated_at: "2026-12-13T22:44:11.408Z"
+generated_at: "2026-12-13T22:45:34.089Z"
 status: "repealed"
 ---
 

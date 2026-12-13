@@ -3,9 +3,9 @@ title: "Section 7661c - Permit requirements and conditions"
 usc_title: 42
 usc_section: "7661c"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7661c"
-generated_at: "2026-12-13T22:44:59.712Z"
+generated_at: "2026-12-13T22:46:20.436Z"
 status: "active"
 ---
 

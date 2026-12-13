@@ -3,9 +3,9 @@ title: "Section 1653 - Repealed. Pub. L. 105–220, title I, § 199(b)(2), Aug. 
 usc_title: 29
 usc_section: "1653"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1653"
-generated_at: "2026-12-13T22:44:37.903Z"
+generated_at: "2026-12-13T22:45:59.673Z"
 status: "repealed"
 ---
 

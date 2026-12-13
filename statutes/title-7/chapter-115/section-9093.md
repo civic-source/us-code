@@ -3,9 +3,9 @@ title: "Section 9093 - Prevention of deceased individuals receiving payments und
 usc_title: 7
 usc_section: "9093"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9093"
-generated_at: "2026-12-13T22:44:13.212Z"
+generated_at: "2026-12-13T22:45:35.988Z"
 status: "active"
 ---
 

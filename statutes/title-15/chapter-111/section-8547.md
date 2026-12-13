@@ -3,9 +3,9 @@ title: "Section 8547 - Report on contract positions at National Weather Service"
 usc_title: 15
 usc_section: "8547"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8547"
-generated_at: "2026-12-13T22:44:22.528Z"
+generated_at: "2026-12-13T22:45:45.017Z"
 status: "active"
 ---
 

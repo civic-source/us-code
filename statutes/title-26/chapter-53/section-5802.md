@@ -3,9 +3,9 @@ title: "Section 5802 - Registration of importers, manufacturers, and dealers"
 usc_title: 26
 usc_section: "5802"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5802"
-generated_at: "2026-12-13T22:44:41.319Z"
+generated_at: "2026-12-13T22:46:03.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2041 - Powers of appointment"
 usc_title: 26
 usc_section: "2041"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2041"
-generated_at: "2026-12-13T22:44:41.123Z"
+generated_at: "2026-12-13T22:46:03.498Z"
 status: "active"
 ---
 

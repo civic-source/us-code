@@ -3,9 +3,9 @@ title: "Section 1866 - Certification of vouchers"
 usc_title: 2
 usc_section: "1866"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1866"
-generated_at: "2026-12-13T22:44:07.792Z"
+generated_at: "2026-12-13T22:45:32.280Z"
 status: "active"
 ---
 

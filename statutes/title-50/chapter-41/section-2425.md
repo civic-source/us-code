@@ -3,9 +3,9 @@ title: "Section 2425 - Government access to information on Administration comput
 usc_title: 50
 usc_section: "2425"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2425"
-generated_at: "2026-12-13T22:45:03.751Z"
+generated_at: "2026-12-13T22:46:26.461Z"
 status: "active"
 ---
 

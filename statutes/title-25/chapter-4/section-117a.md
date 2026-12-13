@@ -3,9 +3,9 @@ title: "Section 117a - Per capita distribution of funds to tribe members"
 usc_title: 25
 usc_section: "117a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 117a"
-generated_at: "2026-12-13T22:44:31.524Z"
+generated_at: "2026-12-13T22:45:54.409Z"
 status: "active"
 ---
 

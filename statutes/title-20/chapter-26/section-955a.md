@@ -3,9 +3,9 @@ title: "Section 955a - Omitted"
 usc_title: 20
 usc_section: "955a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 955a"
-generated_at: "2026-12-13T22:44:27.022Z"
+generated_at: "2026-12-13T22:45:48.695Z"
 status: "omitted"
 ---
 

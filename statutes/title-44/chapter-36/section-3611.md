@@ -3,9 +3,9 @@ title: "Section 3611 - Independent assessment"
 usc_title: 44
 usc_section: "3611"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3611"
-generated_at: "2026-12-13T22:44:50.594Z"
+generated_at: "2026-12-13T22:46:21.527Z"
 status: "active"
 ---
 

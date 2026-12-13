@@ -3,9 +3,9 @@ title: "Section 455 - Transferred"
 usc_title: 2
 usc_section: "455"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 455"
-generated_at: "2026-12-13T22:44:07.713Z"
+generated_at: "2026-12-13T22:45:32.210Z"
 status: "transferred"
 ---
 

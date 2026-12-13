@@ -3,9 +3,9 @@ title: "Section 741 - Disposition of documents stored at Capitol"
 usc_title: 44
 usc_section: "741"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 741"
-generated_at: "2026-12-13T22:44:50.539Z"
+generated_at: "2026-12-13T22:46:21.474Z"
 status: "active"
 ---
 

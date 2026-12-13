@@ -3,9 +3,9 @@ title: "Section 2041 - Housing assistance for homeless veterans"
 usc_title: 38
 usc_section: "2041"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2041"
-generated_at: "2026-12-13T22:44:48.307Z"
+generated_at: "2026-12-13T22:46:10.311Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2684 - Capital fund for Department of State to centralize reprod
 usc_title: 22
 usc_section: "2684"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2684"
-generated_at: "2026-12-13T22:44:34.458Z"
+generated_at: "2026-12-13T22:45:57.019Z"
 status: "active"
 ---
 

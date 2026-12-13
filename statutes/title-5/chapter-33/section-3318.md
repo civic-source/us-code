@@ -3,9 +3,9 @@ title: "Section 3318 - Competitive service; selections using numerical ratings"
 usc_title: 5
 usc_section: "3318"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3318"
-generated_at: "2026-12-13T22:44:08.901Z"
+generated_at: "2026-12-13T22:45:31.330Z"
 status: "active"
 ---
 

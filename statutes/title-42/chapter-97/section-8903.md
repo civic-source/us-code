@@ -3,9 +3,9 @@ title: "Section 8903 - Comprehensive research plan"
 usc_title: 42
 usc_section: "8903"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8903"
-generated_at: "2026-12-13T22:44:59.767Z"
+generated_at: "2026-12-13T22:46:20.490Z"
 status: "active"
 ---
 

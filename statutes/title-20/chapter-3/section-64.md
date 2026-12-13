@@ -3,9 +3,9 @@ title: "Section 64 - Repealed. Oct. 31, 1951, ch. 654, § 1(37)–(40), 65 Stat.
 usc_title: 20
 usc_section: "64"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 64"
-generated_at: "2026-12-13T22:44:26.975Z"
+generated_at: "2026-12-13T22:45:48.646Z"
 status: "repealed"
 ---
 

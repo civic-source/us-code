@@ -3,9 +3,9 @@ title: "Section 30306 - Repealed. Pub. L. 117–58, div. B, title IV, § 24218(a
 usc_title: 49
 usc_section: "30306"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30306"
-generated_at: "2026-12-13T22:45:05.272Z"
+generated_at: "2026-12-13T22:46:25.291Z"
 status: "repealed"
 ---
 

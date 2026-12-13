@@ -3,9 +3,9 @@ title: "Section 689o - Removal or suspension of directors or officers"
 usc_title: 15
 usc_section: "689o"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 689o"
-generated_at: "2026-12-13T22:44:22.208Z"
+generated_at: "2026-12-13T22:45:44.712Z"
 status: "active"
 ---
 

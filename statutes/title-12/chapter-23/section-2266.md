@@ -3,9 +3,9 @@ title: "Section 2266 - Hearings and judicial review"
 usc_title: 12
 usc_section: "2266"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2266"
-generated_at: "2026-12-13T22:44:20.555Z"
+generated_at: "2026-12-13T22:45:43.096Z"
 status: "active"
 ---
 

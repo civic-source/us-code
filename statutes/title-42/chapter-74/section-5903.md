@@ -3,9 +3,9 @@ title: "Section 5903 - Duties and authorities of the Secretary"
 usc_title: 42
 usc_section: "5903"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5903"
-generated_at: "2026-12-13T22:44:59.512Z"
+generated_at: "2026-12-13T22:46:20.225Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1344b - Sale, lease, or transfer of cotton acreage allotments"
 usc_title: 7
 usc_section: "1344b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1344b"
-generated_at: "2026-12-13T22:44:12.780Z"
+generated_at: "2026-12-13T22:45:35.550Z"
 status: "active"
 ---
 

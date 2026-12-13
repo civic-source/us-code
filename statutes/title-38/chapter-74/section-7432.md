@@ -3,9 +3,9 @@ title: "Section 7432 - Pay of Under Secretary for Health"
 usc_title: 38
 usc_section: "7432"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7432"
-generated_at: "2026-12-13T22:44:48.509Z"
+generated_at: "2026-12-13T22:46:10.501Z"
 status: "active"
 ---
 

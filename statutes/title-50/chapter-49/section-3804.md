@@ -3,9 +3,9 @@ title: "Section 3804 - Volunteer service of physicians and dentists; minimum per
 usc_title: 50
 usc_section: "3804"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3804"
-generated_at: "2026-12-13T22:45:03.879Z"
+generated_at: "2026-12-13T22:46:26.598Z"
 status: "active"
 ---
 

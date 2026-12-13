@@ -3,9 +3,9 @@ title: "Section 4081 - Imposition of tax"
 usc_title: 26
 usc_section: "4081"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4081"
-generated_at: "2026-12-13T22:44:41.209Z"
+generated_at: "2026-12-13T22:46:03.589Z"
 status: "active"
 ---
 

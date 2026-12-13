@@ -3,9 +3,9 @@ title: "Section 8620 - Gifts for welfare of enlisted members"
 usc_title: 10
 usc_section: "8620"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8620"
-generated_at: "2026-12-13T22:44:17.043Z"
+generated_at: "2026-12-13T22:45:39.414Z"
 status: "active"
 ---
 

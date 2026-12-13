@@ -3,9 +3,9 @@ title: "Section 720 - Agency reports"
 usc_title: 31
 usc_section: "720"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 720"
-generated_at: "2026-12-13T22:44:43.464Z"
+generated_at: "2026-12-13T22:46:06.556Z"
 status: "active"
 ---
 

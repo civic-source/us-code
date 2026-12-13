@@ -3,9 +3,9 @@ title: "Section 5562 - Exemptions from certain requirements in cases of disaster
 usc_title: 26
 usc_section: "5562"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5562"
-generated_at: "2026-12-13T22:44:41.307Z"
+generated_at: "2026-12-13T22:46:03.691Z"
 status: "active"
 ---
 

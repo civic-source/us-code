@@ -3,9 +3,9 @@ title: "Section 277f - Valley Gravity Canal and Storage Project"
 usc_title: 22
 usc_section: "277f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 277f"
-generated_at: "2026-12-13T22:44:34.156Z"
+generated_at: "2026-12-13T22:45:56.722Z"
 status: "active"
 ---
 

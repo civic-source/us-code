@@ -3,9 +3,9 @@ title: "Section 8321 - Pest and Disease Response Fund"
 usc_title: 7
 usc_section: "8321"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8321"
-generated_at: "2026-12-13T22:44:13.186Z"
+generated_at: "2026-12-13T22:45:35.961Z"
 status: "active"
 ---
 

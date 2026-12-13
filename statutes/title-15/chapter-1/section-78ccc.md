@@ -3,9 +3,9 @@ title: "Section 78ccc - Securities Investor Protection Corporation"
 usc_title: 15
 usc_section: "78ccc"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78ccc"
-generated_at: "2026-12-13T22:44:22.032Z"
+generated_at: "2026-12-13T22:45:44.551Z"
 status: "active"
 ---
 

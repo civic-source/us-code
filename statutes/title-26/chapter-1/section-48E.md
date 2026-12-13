@@ -3,9 +3,9 @@ title: "Section 48E - Clean electricity investment credit"
 usc_title: 26
 usc_section: "48E"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 48E"
-generated_at: "2026-12-13T22:44:40.474Z"
+generated_at: "2026-12-13T22:46:02.854Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8711 - National Capital Planning Commission"
 usc_title: 40
 usc_section: "8711"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8711"
-generated_at: "2026-12-13T22:44:46.865Z"
+generated_at: "2026-12-13T22:46:10.901Z"
 status: "active"
 ---
 

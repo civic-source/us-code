@@ -3,9 +3,9 @@ title: "Section 1348 - Payments in kind to equalize cost of cotton to domestic a
 usc_title: 7
 usc_section: "1348"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1348"
-generated_at: "2026-12-13T22:44:12.780Z"
+generated_at: "2026-12-13T22:45:35.551Z"
 status: "active"
 ---
 

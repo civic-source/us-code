@@ -3,9 +3,9 @@ title: "Section 7908a - Military recruiter access to secondary school campuses"
 usc_title: 20
 usc_section: "7908a"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7908a"
-generated_at: "2026-12-13T22:44:27.413Z"
+generated_at: "2026-12-13T22:45:49.082Z"
 status: "active"
 ---
 

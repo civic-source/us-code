@@ -3,9 +3,9 @@ title: "Section 5197d - Applicability of subchapter"
 usc_title: 42
 usc_section: "5197d"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5197d"
-generated_at: "2026-12-13T22:44:59.468Z"
+generated_at: "2026-12-13T22:46:20.180Z"
 status: "active"
 ---
 

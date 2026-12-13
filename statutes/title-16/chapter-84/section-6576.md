@@ -3,9 +3,9 @@ title: "Section 6576 - Protections and measures"
 usc_title: 16
 usc_section: "6576"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6576"
-generated_at: "2026-12-13T22:44:29.398Z"
+generated_at: "2026-12-13T22:45:51.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21145 - No effect on other laws"
 usc_title: 52
 usc_section: "21145"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21145"
-generated_at: "2026-12-13T22:45:07.857Z"
+generated_at: "2026-12-13T22:46:28.813Z"
 status: "active"
 ---
 

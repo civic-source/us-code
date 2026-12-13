@@ -3,9 +3,9 @@ title: "Section 277 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 24
 usc_section: "277"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 277"
-generated_at: "2026-12-13T22:44:31.009Z"
+generated_at: "2026-12-13T22:45:53.371Z"
 status: "repealed"
 ---
 

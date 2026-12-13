@@ -3,9 +3,9 @@ title: "Section 235 - Administration of grants in multigrant proj­ects; promulg
 usc_title: 42
 usc_section: "235"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 235"
-generated_at: "2026-12-13T22:44:57.739Z"
+generated_at: "2026-12-13T22:46:18.449Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5064 - Review of project renewals"
 usc_title: 42
 usc_section: "5064"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5064"
-generated_at: "2026-12-13T22:44:59.422Z"
+generated_at: "2026-12-13T22:46:20.135Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1260 - Permit approval or denial"
 usc_title: 30
 usc_section: "1260"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1260"
-generated_at: "2026-12-13T22:44:37.146Z"
+generated_at: "2026-12-13T22:45:59.011Z"
 status: "active"
 ---
 

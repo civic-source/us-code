@@ -3,9 +3,9 @@ title: "Section 7422 - No regulatory authority"
 usc_title: 15
 usc_section: "7422"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7422"
-generated_at: "2026-12-13T22:44:22.510Z"
+generated_at: "2026-12-13T22:45:44.999Z"
 status: "active"
 ---
 

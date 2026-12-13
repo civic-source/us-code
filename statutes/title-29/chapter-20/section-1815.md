@@ -3,9 +3,9 @@ title: "Section 1815 - Notice of address change; amendment of certificate of reg
 usc_title: 29
 usc_section: "1815"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1815"
-generated_at: "2026-12-13T22:44:37.906Z"
+generated_at: "2026-12-13T22:45:59.675Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 280A - Disallowance of certain expenses in connection with busin
 usc_title: 26
 usc_section: "280A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 280A"
-generated_at: "2026-12-13T22:44:40.699Z"
+generated_at: "2026-12-13T22:46:03.068Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2454 - Supply catalog: new or obsolete items"
 usc_title: 10
 usc_section: "2454"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2454"
-generated_at: "2026-12-13T22:44:16.594Z"
+generated_at: "2026-12-13T22:45:38.972Z"
 status: "active"
 ---
 

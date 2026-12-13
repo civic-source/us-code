@@ -3,9 +3,9 @@ title: "Section 2194 - Education partnerships"
 usc_title: 10
 usc_section: "2194"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2194"
-generated_at: "2026-12-13T22:44:16.527Z"
+generated_at: "2026-12-13T22:45:38.903Z"
 status: "active"
 ---
 

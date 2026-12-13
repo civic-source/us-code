@@ -3,9 +3,9 @@ title: "Section 416a - Resident Advisory Committees"
 usc_title: 24
 usc_section: "416a"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 416a"
-generated_at: "2026-12-13T22:44:31.020Z"
+generated_at: "2026-12-13T22:45:53.376Z"
 status: "active"
 ---
 

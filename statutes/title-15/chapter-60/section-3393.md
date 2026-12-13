@@ -3,9 +3,9 @@ title: "Section 3393 - Establishment and implementation of priorities"
 usc_title: 15
 usc_section: "3393"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3393"
-generated_at: "2026-12-13T22:44:22.425Z"
+generated_at: "2026-12-13T22:45:44.919Z"
 status: "active"
 ---
 

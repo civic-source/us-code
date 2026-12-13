@@ -3,9 +3,9 @@ title: "Section 424 - Disclosure of organizational and personnel information: ex
 usc_title: 10
 usc_section: "424"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 424"
-generated_at: "2026-12-13T22:44:16.130Z"
+generated_at: "2026-12-13T22:45:38.505Z"
 status: "active"
 ---
 

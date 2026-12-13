@@ -3,9 +3,9 @@ title: "Section 1832 - Theft of trade secrets"
 usc_title: 18
 usc_section: "1832"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1832"
-generated_at: "2026-12-13T22:44:25.029Z"
+generated_at: "2026-12-13T22:45:51.962Z"
 status: "active"
 ---
 

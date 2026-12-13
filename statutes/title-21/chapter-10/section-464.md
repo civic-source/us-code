@@ -3,9 +3,9 @@ title: "Section 464 - Exemptions"
 usc_title: 21
 usc_section: "464"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 464"
-generated_at: "2026-12-13T22:44:32.802Z"
+generated_at: "2026-12-13T22:45:55.249Z"
 status: "active"
 ---
 

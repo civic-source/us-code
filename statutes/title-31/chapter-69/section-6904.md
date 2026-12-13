@@ -3,9 +3,9 @@ title: "Section 6904 - Additional payments"
 usc_title: 31
 usc_section: "6904"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6904"
-generated_at: "2026-12-13T22:44:43.617Z"
+generated_at: "2026-12-13T22:46:06.713Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7834 - Briefings on the welfare of North Korean children"
 usc_title: 22
 usc_section: "7834"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7834"
-generated_at: "2026-12-13T22:44:34.701Z"
+generated_at: "2026-12-13T22:45:57.282Z"
 status: "active"
 ---
 

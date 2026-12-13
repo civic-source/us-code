@@ -3,9 +3,9 @@ title: "Section 5507 - Environmental education awards"
 usc_title: 20
 usc_section: "5507"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5507"
-generated_at: "2026-12-13T22:44:27.324Z"
+generated_at: "2026-12-13T22:45:48.990Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 288a - Privileges, exemptions, and immunities of international o
 usc_title: 22
 usc_section: "288a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 288a"
-generated_at: "2026-12-13T22:44:34.189Z"
+generated_at: "2026-12-13T22:45:56.755Z"
 status: "active"
 ---
 

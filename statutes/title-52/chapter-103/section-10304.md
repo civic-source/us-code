@@ -3,9 +3,9 @@ title: "Section 10304 - Alteration of voting qualifications; procedure and appea
 usc_title: 52
 usc_section: "10304"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 10304"
-generated_at: "2026-12-13T22:45:07.841Z"
+generated_at: "2026-12-13T22:46:28.791Z"
 status: "active"
 ---
 

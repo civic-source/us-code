@@ -3,9 +3,9 @@ title: "Section 3670 - Scope of approval"
 usc_title: 38
 usc_section: "3670"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3670"
-generated_at: "2026-12-13T22:44:48.376Z"
+generated_at: "2026-12-13T22:46:10.376Z"
 status: "active"
 ---
 

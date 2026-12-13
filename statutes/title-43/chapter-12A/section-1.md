@@ -3,9 +3,9 @@ title: "Section 1 - Availability of Colorado River Development Fund for investig
 usc_title: 43
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:50.975Z"
+generated_at: "2026-12-13T22:46:13.936Z"
 status: "active"
 ---
 

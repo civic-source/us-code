@@ -3,9 +3,9 @@ title: "Section 24316 - Plans to address needs of families of passengers involve
 usc_title: 49
 usc_section: "24316"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24316"
-generated_at: "2026-12-13T22:45:05.231Z"
+generated_at: "2026-12-13T22:46:25.250Z"
 status: "active"
 ---
 

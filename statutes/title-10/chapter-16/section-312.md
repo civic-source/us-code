@@ -3,9 +3,9 @@ title: "Section 312 - Payment of personnel expenses necessary for theater securi
 usc_title: 10
 usc_section: "312"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 312"
-generated_at: "2026-12-13T22:44:16.105Z"
+generated_at: "2026-12-13T22:45:38.480Z"
 status: "active"
 ---
 

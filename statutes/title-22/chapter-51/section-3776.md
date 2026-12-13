@@ -3,9 +3,9 @@ title: "Section 3776 - Actions on claims"
 usc_title: 22
 usc_section: "3776"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3776"
-generated_at: "2026-12-13T22:44:34.539Z"
+generated_at: "2026-12-13T22:45:57.113Z"
 status: "active"
 ---
 

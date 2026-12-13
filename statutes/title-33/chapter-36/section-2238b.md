@@ -3,9 +3,9 @@ title: "Section 2238b - Funding for harbor maintenance programs"
 usc_title: 33
 usc_section: "2238b"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2238b"
-generated_at: "2026-12-13T22:44:44.974Z"
+generated_at: "2026-12-13T22:46:07.430Z"
 status: "active"
 ---
 

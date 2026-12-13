@@ -3,9 +3,9 @@ title: "Section 549 - Expenses"
 usc_title: 28
 usc_section: "549"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 549"
-generated_at: "2026-12-13T22:44:36.711Z"
+generated_at: "2026-12-13T22:46:00.156Z"
 status: "active"
 ---
 

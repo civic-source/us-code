@@ -3,9 +3,9 @@ title: "Section 7203 - Retired commissioned officers: status"
 usc_title: 10
 usc_section: "7203"
 chapter: 721
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7203"
-generated_at: "2026-12-13T22:44:16.933Z"
+generated_at: "2026-12-13T22:45:39.304Z"
 status: "active"
 ---
 

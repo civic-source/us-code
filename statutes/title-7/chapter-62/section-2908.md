@@ -3,9 +3,9 @@ title: "Section 2908 - Enforcement"
 usc_title: 7
 usc_section: "2908"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2908"
-generated_at: "2026-12-13T22:44:13.022Z"
+generated_at: "2026-12-13T22:45:35.798Z"
 status: "active"
 ---
 

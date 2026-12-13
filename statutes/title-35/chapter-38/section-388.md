@@ -3,9 +3,9 @@ title: "Section 388 - Withdrawn or abandoned international design application"
 usc_title: 35
 usc_section: "388"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 388"
-generated_at: "2026-12-13T22:44:43.088Z"
+generated_at: "2026-12-13T22:46:05.424Z"
 status: "active"
 ---
 

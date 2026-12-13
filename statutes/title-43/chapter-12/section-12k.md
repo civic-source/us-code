@@ -3,9 +3,9 @@ title: "Section 12k - City of West Jordan Water Reuse Project"
 usc_title: 43
 usc_section: "12k"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 12k"
-generated_at: "2026-12-13T22:44:50.943Z"
+generated_at: "2026-12-13T22:46:13.903Z"
 status: "active"
 ---
 

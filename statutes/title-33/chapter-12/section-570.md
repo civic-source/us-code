@@ -3,9 +3,9 @@ title: "Section 570 - Default in contract; disposition of amounts collected"
 usc_title: 33
 usc_section: "570"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 570"
-generated_at: "2026-12-13T22:44:44.818Z"
+generated_at: "2026-12-13T22:46:07.270Z"
 status: "active"
 ---
 

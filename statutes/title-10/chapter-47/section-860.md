@@ -3,9 +3,9 @@ title: "Section 860 - Art. 60. Post-trial processing in general and special cour
 usc_title: 10
 usc_section: "860"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 860"
-generated_at: "2026-12-13T22:44:16.231Z"
+generated_at: "2026-12-13T22:45:38.608Z"
 status: "active"
 ---
 

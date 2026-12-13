@@ -3,9 +3,9 @@ title: "Section 1138d - Authorization of appropriations"
 usc_title: 20
 usc_section: "1138d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1138d"
-generated_at: "2026-12-13T22:44:27.186Z"
+generated_at: "2026-12-13T22:45:48.869Z"
 status: "active"
 ---
 

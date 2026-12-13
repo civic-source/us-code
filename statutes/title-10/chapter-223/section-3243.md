@@ -3,9 +3,9 @@ title: "Section 3243 - Encouragement of new competitors: qualification requireme
 usc_title: 10
 usc_section: "3243"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3243"
-generated_at: "2026-12-13T22:44:16.751Z"
+generated_at: "2026-12-13T22:45:39.122Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15906 - North Slope Science Initiative"
 usc_title: 42
 usc_section: "15906"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15906"
-generated_at: "2026-12-13T22:45:00.024Z"
+generated_at: "2026-12-13T22:46:20.745Z"
 status: "active"
 ---
 

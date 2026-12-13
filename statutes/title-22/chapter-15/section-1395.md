@@ -3,9 +3,9 @@ title: "Section 1395 - Definitions"
 usc_title: 22
 usc_section: "1395"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1395"
-generated_at: "2026-12-13T22:44:34.223Z"
+generated_at: "2026-12-13T22:45:56.787Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1242 - Powers of Secretary or State"
 usc_title: 30
 usc_section: "1242"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1242"
-generated_at: "2026-12-13T22:44:37.140Z"
+generated_at: "2026-12-13T22:45:59.006Z"
 status: "active"
 ---
 

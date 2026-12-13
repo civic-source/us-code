@@ -3,9 +3,9 @@ title: "Section 7430 - Awarding of costs and certain fees"
 usc_title: 26
 usc_section: "7430"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7430"
-generated_at: "2026-12-13T22:44:41.491Z"
+generated_at: "2026-12-13T22:46:03.907Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1301 - Stay of action against codebtor"
 usc_title: 11
 usc_section: "1301"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1301"
-generated_at: "2026-12-13T22:44:19.273Z"
+generated_at: "2026-12-13T22:45:41.419Z"
 status: "active"
 ---
 

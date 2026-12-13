@@ -3,9 +3,9 @@ title: "Section 489 - Repealed. Pub. L. 113–291, div. A, title III, § 331(a),
 usc_title: 10
 usc_section: "489"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 489"
-generated_at: "2026-12-13T22:44:16.141Z"
+generated_at: "2026-12-13T22:45:38.515Z"
 status: "repealed"
 ---
 

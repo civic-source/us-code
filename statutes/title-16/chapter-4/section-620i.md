@@ -3,9 +3,9 @@ title: "Section 620i - Eastern hardwoods study"
 usc_title: 16
 usc_section: "620i"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 620i"
-generated_at: "2026-12-13T22:44:29.004Z"
+generated_at: "2026-12-13T22:45:50.798Z"
 status: "active"
 ---
 

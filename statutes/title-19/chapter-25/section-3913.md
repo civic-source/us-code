@@ -3,9 +3,9 @@ title: "Section 3913 - Delegation of authorities"
 usc_title: 19
 usc_section: "3913"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3913"
-generated_at: "2026-12-13T22:44:26.014Z"
+generated_at: "2026-12-13T22:45:47.427Z"
 status: "active"
 ---
 

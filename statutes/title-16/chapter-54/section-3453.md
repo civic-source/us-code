@@ -3,9 +3,9 @@ title: "Section 3453 - Selection of designated areas"
 usc_title: 16
 usc_section: "3453"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3453"
-generated_at: "2026-12-13T22:44:29.317Z"
+generated_at: "2026-12-13T22:45:51.106Z"
 status: "active"
 ---
 

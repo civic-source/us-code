@@ -3,9 +3,9 @@ title: "Section 6111 - Stockpile stewardship program"
 usc_title: 10
 usc_section: "6111"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6111"
-generated_at: "2026-12-13T22:44:16.898Z"
+generated_at: "2026-12-13T22:45:39.268Z"
 status: "active"
 ---
 

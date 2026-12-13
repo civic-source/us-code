@@ -3,9 +3,9 @@ title: "Section 690c - Existence of easements, reservations, or exceptions as ba
 usc_title: 16
 usc_section: "690c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 690c"
-generated_at: "2026-12-13T22:44:29.027Z"
+generated_at: "2026-12-13T22:45:50.823Z"
 status: "active"
 ---
 

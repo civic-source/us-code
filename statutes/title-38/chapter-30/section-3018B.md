@@ -3,9 +3,9 @@ title: "Section 3018B - Opportunity for certain persons to enroll"
 usc_title: 38
 usc_section: "3018B"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3018B"
-generated_at: "2026-12-13T22:44:48.336Z"
+generated_at: "2026-12-13T22:46:10.337Z"
 status: "active"
 ---
 

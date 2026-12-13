@@ -3,9 +3,9 @@ title: "Section 444 - American Red Cross vessels"
 usc_title: 22
 usc_section: "444"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 444"
-generated_at: "2026-12-13T22:44:34.205Z"
+generated_at: "2026-12-13T22:45:56.770Z"
 status: "active"
 ---
 

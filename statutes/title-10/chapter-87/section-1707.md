@@ -3,9 +3,9 @@ title: "Section 1707 - Cadre of intellectual property experts"
 usc_title: 10
 usc_section: "1707"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1707"
-generated_at: "2026-12-13T22:44:16.476Z"
+generated_at: "2026-12-13T22:45:38.852Z"
 status: "active"
 ---
 

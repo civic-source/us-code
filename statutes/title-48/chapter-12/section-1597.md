@@ -3,9 +3,9 @@ title: "Section 1597 - Reorganization of government"
 usc_title: 48
 usc_section: "1597"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1597"
-generated_at: "2026-12-13T22:45:06.018Z"
+generated_at: "2026-12-13T22:46:23.133Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7m - Use of predictive modeling and other analytics technologies
 usc_title: 42
 usc_section: "7m"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7m"
-generated_at: "2026-12-13T22:44:58.436Z"
+generated_at: "2026-12-13T22:46:19.132Z"
 status: "active"
 ---
 

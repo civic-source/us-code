@@ -3,9 +3,9 @@ title: "Section 9 - Repealed. Pub. L. 113–79, title II, § 2706(a), Feb. 7, 20
 usc_title: 16
 usc_section: "9"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 9"
-generated_at: "2026-12-13T22:44:29.341Z"
+generated_at: "2026-12-13T22:45:51.132Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12109 - Payments for incarceration on tribal lands"
 usc_title: 34
 usc_section: "12109"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12109"
-generated_at: "2026-12-13T22:44:44.073Z"
+generated_at: "2026-12-13T22:46:06.071Z"
 status: "active"
 ---
 

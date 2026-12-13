@@ -3,9 +3,9 @@ title: "Section 657u - Lender Oversight Committee"
 usc_title: 15
 usc_section: "657u"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 657u"
-generated_at: "2026-12-13T22:44:22.198Z"
+generated_at: "2026-12-13T22:45:44.701Z"
 status: "active"
 ---
 

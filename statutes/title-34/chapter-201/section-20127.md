@@ -3,9 +3,9 @@ title: "Section 20127 - Emergency and transitional pet shelter and housing assis
 usc_title: 34
 usc_section: "20127"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20127"
-generated_at: "2026-12-13T22:44:44.105Z"
+generated_at: "2026-12-13T22:46:06.104Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1019d - Self-certification form for private education loans"
 usc_title: 20
 usc_section: "1019d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1019d"
-generated_at: "2026-12-13T22:44:27.041Z"
+generated_at: "2026-12-13T22:45:48.716Z"
 status: "active"
 ---
 

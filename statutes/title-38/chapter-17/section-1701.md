@@ -3,9 +3,9 @@ title: "Section 1701 - Definitions"
 usc_title: 38
 usc_section: "1701"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1701"
-generated_at: "2026-12-13T22:44:48.206Z"
+generated_at: "2026-12-13T22:46:10.218Z"
 status: "active"
 ---
 

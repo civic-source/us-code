@@ -3,9 +3,9 @@ title: "Section 9702 - Establishment of the United Mine Workers of America Combi
 usc_title: 26
 usc_section: "9702"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9702"
-generated_at: "2026-12-13T22:44:41.566Z"
+generated_at: "2026-12-13T22:46:03.987Z"
 status: "active"
 ---
 

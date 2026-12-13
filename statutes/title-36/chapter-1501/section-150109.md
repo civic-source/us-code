@@ -3,9 +3,9 @@ title: "Section 150109 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "150109"
 chapter: 1501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150109"
-generated_at: "2026-12-13T22:44:47.294Z"
+generated_at: "2026-12-13T22:46:09.316Z"
 status: "active"
 ---
 

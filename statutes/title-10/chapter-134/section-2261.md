@@ -3,9 +3,9 @@ title: "Section 2261 - Presentation of recognition items for recruitment and ret
 usc_title: 10
 usc_section: "2261"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2261"
-generated_at: "2026-12-13T22:44:16.562Z"
+generated_at: "2026-12-13T22:45:38.940Z"
 status: "active"
 ---
 

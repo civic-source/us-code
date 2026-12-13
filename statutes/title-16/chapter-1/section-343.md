@@ -3,9 +3,9 @@ title: "Section 343 - Repealed. Pub. L. 116–9, title II, § 2108(d)(1), Mar. 1
 usc_title: 16
 usc_section: "343"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 343"
-generated_at: "2026-12-13T22:44:28.754Z"
+generated_at: "2026-12-13T22:45:50.538Z"
 status: "repealed"
 ---
 

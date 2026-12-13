@@ -3,9 +3,9 @@ title: "Section 1759 - Membership"
 usc_title: 12
 usc_section: "1759"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1759"
-generated_at: "2026-12-13T22:44:20.430Z"
+generated_at: "2026-12-13T22:45:42.974Z"
 status: "active"
 ---
 

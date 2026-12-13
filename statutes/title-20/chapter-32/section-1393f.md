@@ -3,9 +3,9 @@ title: "Section 1393f - Omitted"
 usc_title: 20
 usc_section: "1393f"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1393f"
-generated_at: "2026-12-13T22:44:27.215Z"
+generated_at: "2026-12-13T22:45:48.898Z"
 status: "omitted"
 ---
 

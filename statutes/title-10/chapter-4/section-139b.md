@@ -3,9 +3,9 @@ title: "Section 139b - Secretariat for Special Operations; Special Operations Po
 usc_title: 10
 usc_section: "139b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 139b"
-generated_at: "2026-12-13T22:44:16.057Z"
+generated_at: "2026-12-13T22:45:38.432Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3611 - Subpoenas; giving of evidence"
 usc_title: 42
 usc_section: "3611"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3611"
-generated_at: "2026-12-13T22:44:59.334Z"
+generated_at: "2026-12-13T22:46:20.048Z"
 status: "active"
 ---
 

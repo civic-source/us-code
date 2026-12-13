@@ -3,9 +3,9 @@ title: "Section 6333 - Funding for laboratory directed research and development"
 usc_title: 10
 usc_section: "6333"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6333"
-generated_at: "2026-12-13T22:44:16.914Z"
+generated_at: "2026-12-13T22:45:39.285Z"
 status: "active"
 ---
 

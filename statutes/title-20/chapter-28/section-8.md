@@ -3,9 +3,9 @@ title: "Section 8 - Unsubsidized Stafford loans for middle-income borrowers"
 usc_title: 20
 usc_section: "8"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 8"
-generated_at: "2026-12-13T22:44:27.099Z"
+generated_at: "2026-12-13T22:45:48.776Z"
 status: "active"
 ---
 

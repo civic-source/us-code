@@ -3,9 +3,9 @@ title: "Section 302 - Method of apportionment and selection; issuance of land sc
 usc_title: 7
 usc_section: "302"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 302"
-generated_at: "2026-12-13T22:44:12.703Z"
+generated_at: "2026-12-13T22:45:35.471Z"
 status: "active"
 ---
 

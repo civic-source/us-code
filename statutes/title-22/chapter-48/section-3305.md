@@ -3,9 +3,9 @@ title: "Section 3305 - The American Institute in Taiwan"
 usc_title: 22
 usc_section: "3305"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3305"
-generated_at: "2026-12-13T22:44:34.520Z"
+generated_at: "2026-12-13T22:45:57.092Z"
 status: "active"
 ---
 

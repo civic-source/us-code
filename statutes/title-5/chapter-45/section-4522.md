@@ -3,9 +3,9 @@ title: "Section 4522 - General provision"
 usc_title: 5
 usc_section: "4522"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4522"
-generated_at: "2026-12-13T22:44:08.936Z"
+generated_at: "2026-12-13T22:45:31.363Z"
 status: "active"
 ---
 

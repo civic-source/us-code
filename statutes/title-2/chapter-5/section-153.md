@@ -3,9 +3,9 @@ title: "Section 153 - Control of library of House of Representatives"
 usc_title: 2
 usc_section: "153"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 153"
-generated_at: "2026-12-13T22:44:07.688Z"
+generated_at: "2026-12-13T22:45:32.183Z"
 status: "active"
 ---
 

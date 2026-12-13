@@ -3,9 +3,9 @@ title: "Section 7508 - Time for performing certain acts postponed by reason of s
 usc_title: 26
 usc_section: "7508"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7508"
-generated_at: "2026-12-13T22:44:41.505Z"
+generated_at: "2026-12-13T22:46:03.924Z"
 status: "active"
 ---
 

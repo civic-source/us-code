@@ -3,9 +3,9 @@ title: "Section 2414 - Presidential findings and determinations"
 usc_title: 22
 usc_section: "2414"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2414"
-generated_at: "2026-12-13T22:44:34.395Z"
+generated_at: "2026-12-13T22:45:56.947Z"
 status: "active"
 ---
 

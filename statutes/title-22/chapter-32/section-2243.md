@@ -3,9 +3,9 @@ title: "Section 2243 - Repealed. Pub. L. 92–226, pt. II, § 202(b), Feb. 7, 19
 usc_title: 22
 usc_section: "2243"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2243"
-generated_at: "2026-12-13T22:44:34.328Z"
+generated_at: "2026-12-13T22:45:56.886Z"
 status: "repealed"
 ---
 

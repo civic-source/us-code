@@ -3,9 +3,9 @@ title: "Section 1446c - Domestic disposal programs for dairy products"
 usc_title: 7
 usc_section: "1446c"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1446c"
-generated_at: "2026-12-13T22:44:12.816Z"
+generated_at: "2026-12-13T22:45:35.587Z"
 status: "active"
 ---
 

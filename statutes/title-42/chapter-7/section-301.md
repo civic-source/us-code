@@ -3,9 +3,9 @@ title: "Section 301 - Authorization of appropriations"
 usc_title: 42
 usc_section: "301"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 301"
-generated_at: "2026-12-13T22:44:58.193Z"
+generated_at: "2026-12-13T22:46:18.893Z"
 status: "active"
 ---
 

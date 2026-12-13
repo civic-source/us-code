@@ -3,9 +3,9 @@ title: "Section 2704 - Equipment to prevent accidents"
 usc_title: 14
 usc_section: "2704"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2704"
-generated_at: "2026-12-13T22:44:19.006Z"
+generated_at: "2026-12-13T22:45:41.813Z"
 status: "active"
 ---
 

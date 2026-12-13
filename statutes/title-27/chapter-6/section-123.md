@@ -3,9 +3,9 @@ title: "Section 123 - Repealed. June 25, 1936, ch. 815, § 9, 49 Stat. 1930"
 usc_title: 27
 usc_section: "123"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 123"
-generated_at: "2026-12-13T22:44:36.179Z"
+generated_at: "2026-12-13T22:45:58.686Z"
 status: "repealed"
 ---
 

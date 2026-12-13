@@ -3,9 +3,9 @@ title: "Section 39 - Peer-supported mental health services"
 usc_title: 42
 usc_section: "39"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 39"
-generated_at: "2026-12-13T22:44:57.950Z"
+generated_at: "2026-12-13T22:46:18.670Z"
 status: "active"
 ---
 

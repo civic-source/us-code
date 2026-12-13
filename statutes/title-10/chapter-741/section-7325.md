@@ -3,9 +3,9 @@ title: "Section 7325 - Computation of years of service: voluntary retirement; en
 usc_title: 10
 usc_section: "7325"
 chapter: 741
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7325"
-generated_at: "2026-12-13T22:44:16.941Z"
+generated_at: "2026-12-13T22:45:39.313Z"
 status: "active"
 ---
 

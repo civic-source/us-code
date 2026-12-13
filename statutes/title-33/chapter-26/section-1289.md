@@ -3,9 +3,9 @@ title: "Section 1289 - Basin planning"
 usc_title: 33
 usc_section: "1289"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1289"
-generated_at: "2026-12-13T22:44:44.899Z"
+generated_at: "2026-12-13T22:46:07.356Z"
 status: "active"
 ---
 

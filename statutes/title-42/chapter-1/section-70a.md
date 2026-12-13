@@ -3,9 +3,9 @@ title: "Section 70a - Repealed. Dec. 28, 1945, ch. 597, § 4, 59 Stat. 662"
 usc_title: 42
 usc_section: "70a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 70a"
-generated_at: "2026-12-13T22:44:57.701Z"
+generated_at: "2026-12-13T22:46:18.419Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 559 - Obscene programming"
 usc_title: 47
 usc_section: "559"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 559"
-generated_at: "2026-12-13T22:45:02.297Z"
+generated_at: "2026-12-13T22:46:27.030Z"
 status: "active"
 ---
 

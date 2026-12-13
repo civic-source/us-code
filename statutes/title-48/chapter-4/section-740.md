@@ -3,9 +3,9 @@ title: "Section 740 - Duties and taxes to constitute fund for benefit of Puerto 
 usc_title: 48
 usc_section: "740"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 740"
-generated_at: "2026-12-13T22:45:05.985Z"
+generated_at: "2026-12-13T22:46:23.096Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4012 - Scope of program and priorities"
 usc_title: 42
 usc_section: "4012"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4012"
-generated_at: "2026-12-13T22:44:59.351Z"
+generated_at: "2026-12-13T22:46:20.064Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7111 - Exclusive recognition of labor organizations"
 usc_title: 5
 usc_section: "7111"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7111"
-generated_at: "2026-12-13T22:44:09.069Z"
+generated_at: "2026-12-13T22:45:31.503Z"
 status: "active"
 ---
 

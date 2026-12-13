@@ -3,9 +3,9 @@ title: "Section 3621 - Applicability; definitions"
 usc_title: 39
 usc_section: "3621"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3621"
-generated_at: "2026-12-13T22:44:46.491Z"
+generated_at: "2026-12-13T22:46:08.875Z"
 status: "active"
 ---
 

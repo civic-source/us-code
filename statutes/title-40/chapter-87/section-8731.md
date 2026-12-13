@@ -3,9 +3,9 @@ title: "Section 8731 - Acquiring land for park, parkway, or playground purposes"
 usc_title: 40
 usc_section: "8731"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8731"
-generated_at: "2026-12-13T22:44:46.867Z"
+generated_at: "2026-12-13T22:46:10.903Z"
 status: "active"
 ---
 

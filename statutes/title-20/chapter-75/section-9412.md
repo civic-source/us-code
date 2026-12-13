@@ -3,9 +3,9 @@ title: "Section 9412 - Local applications"
 usc_title: 20
 usc_section: "9412"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9412"
-generated_at: "2026-12-13T22:44:27.428Z"
+generated_at: "2026-12-13T22:45:49.100Z"
 status: "active"
 ---
 

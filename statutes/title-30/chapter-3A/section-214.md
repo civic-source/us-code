@@ -3,9 +3,9 @@ title: "Section 214 - Use of surface of other public lands; acreage; forest land
 usc_title: 30
 usc_section: "214"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 214"
-generated_at: "2026-12-13T22:44:37.090Z"
+generated_at: "2026-12-13T22:45:58.963Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 56A - Adjusted financial statement income"
 usc_title: 26
 usc_section: "56A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 56A"
-generated_at: "2026-12-13T22:44:40.491Z"
+generated_at: "2026-12-13T22:46:02.873Z"
 status: "active"
 ---
 

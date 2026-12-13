@@ -3,9 +3,9 @@ title: "Section 1281 - Omitted"
 usc_title: 22
 usc_section: "1281"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1281"
-generated_at: "2026-12-13T22:44:34.220Z"
+generated_at: "2026-12-13T22:45:56.781Z"
 status: "omitted"
 ---
 

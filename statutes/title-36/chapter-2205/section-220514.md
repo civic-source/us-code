@@ -3,9 +3,9 @@ title: "Section 220514 - Annual report on equal treatment of athletes"
 usc_title: 36
 usc_section: "220514"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220514"
-generated_at: "2026-12-13T22:44:47.350Z"
+generated_at: "2026-12-13T22:46:09.367Z"
 status: "active"
 ---
 

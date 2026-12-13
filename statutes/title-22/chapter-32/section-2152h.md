@@ -3,9 +3,9 @@ title: "Section 2152h - Assistance to provide safe water, sanitation, and hygien
 usc_title: 22
 usc_section: "2152h"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2152h"
-generated_at: "2026-12-13T22:44:34.310Z"
+generated_at: "2026-12-13T22:45:56.868Z"
 status: "active"
 ---
 

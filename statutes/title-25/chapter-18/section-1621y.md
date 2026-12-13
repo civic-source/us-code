@@ -3,9 +3,9 @@ title: "Section 1621y - Contract health service administration and disbursement 
 usc_title: 25
 usc_section: "1621y"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1621y"
-generated_at: "2026-12-13T22:44:31.606Z"
+generated_at: "2026-12-13T22:45:54.484Z"
 status: "active"
 ---
 

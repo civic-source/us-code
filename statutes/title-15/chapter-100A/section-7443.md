@@ -3,9 +3,9 @@ title: "Section 7443 - National cybersecurity awareness and education program"
 usc_title: 15
 usc_section: "7443"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7443"
-generated_at: "2026-12-13T22:44:22.511Z"
+generated_at: "2026-12-13T22:45:45.000Z"
 status: "active"
 ---
 

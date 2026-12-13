@@ -3,9 +3,9 @@ title: "Section 200501 - Definitions"
 usc_title: 54
 usc_section: "200501"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200501"
-generated_at: "2026-12-13T22:45:07.656Z"
+generated_at: "2026-12-13T22:46:28.706Z"
 status: "active"
 ---
 

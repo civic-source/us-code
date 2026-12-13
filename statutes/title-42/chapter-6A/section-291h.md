@@ -3,9 +3,9 @@ title: "Section 291h - Judicial review"
 usc_title: 42
 usc_section: "291h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 291h"
-generated_at: "2026-12-13T22:44:57.969Z"
+generated_at: "2026-12-13T22:46:18.690Z"
 status: "active"
 ---
 

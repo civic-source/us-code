@@ -3,9 +3,9 @@ title: "Section 1813 - Procedures for the retention of incidentally acquired com
 usc_title: 50
 usc_section: "1813"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1813"
-generated_at: "2026-12-13T22:45:03.710Z"
+generated_at: "2026-12-13T22:46:26.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 172 - Explosive safety board"
 usc_title: 10
 usc_section: "172"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 172"
-generated_at: "2026-12-13T22:44:16.070Z"
+generated_at: "2026-12-13T22:45:38.445Z"
 status: "active"
 ---
 

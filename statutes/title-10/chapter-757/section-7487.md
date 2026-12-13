@@ -3,9 +3,9 @@ title: "Section 7487 - United States Army War College: acceptance of grants for 
 usc_title: 10
 usc_section: "7487"
 chapter: 757
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7487"
-generated_at: "2026-12-13T22:44:16.964Z"
+generated_at: "2026-12-13T22:45:39.333Z"
 status: "active"
 ---
 

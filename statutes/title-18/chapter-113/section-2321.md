@@ -3,9 +3,9 @@ title: "Section 2321 - Trafficking in certain motor vehicles or motor vehicle pa
 usc_title: 18
 usc_section: "2321"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2321"
-generated_at: "2026-12-13T22:44:25.066Z"
+generated_at: "2026-12-13T22:45:51.999Z"
 status: "active"
 ---
 

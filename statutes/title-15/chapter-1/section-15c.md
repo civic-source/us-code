@@ -3,9 +3,9 @@ title: "Section 15c - Actions by State attorneys general"
 usc_title: 15
 usc_section: "15c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 15c"
-generated_at: "2026-12-13T22:44:21.916Z"
+generated_at: "2026-12-13T22:45:44.449Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5331 - Mitigation of risks to financial stability"
 usc_title: 12
 usc_section: "5331"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5331"
-generated_at: "2026-12-13T22:44:20.667Z"
+generated_at: "2026-12-13T22:45:43.208Z"
 status: "active"
 ---
 

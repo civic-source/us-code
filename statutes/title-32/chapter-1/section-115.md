@@ -3,9 +3,9 @@ title: "Section 115 - Funeral honors duty performed as a Federal function"
 usc_title: 32
 usc_section: "115"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 115"
-generated_at: "2026-12-13T22:44:44.202Z"
+generated_at: "2026-12-13T22:46:05.598Z"
 status: "active"
 ---
 

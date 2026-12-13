@@ -3,9 +3,9 @@ title: "Section 218 - Addition of land"
 usc_title: 16
 usc_section: "218"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 218"
-generated_at: "2026-12-13T22:44:28.737Z"
+generated_at: "2026-12-13T22:45:50.521Z"
 status: "active"
 ---
 

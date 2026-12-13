@@ -3,9 +3,9 @@ title: "Section 1589a - Enforcement authority of customs officers"
 usc_title: 19
 usc_section: "1589a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1589a"
-generated_at: "2026-12-13T22:44:25.799Z"
+generated_at: "2026-12-13T22:45:47.205Z"
 status: "active"
 ---
 

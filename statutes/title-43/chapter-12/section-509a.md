@@ -3,9 +3,9 @@ title: "Section 509a - Project beneficiaries"
 usc_title: 43
 usc_section: "509a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 509a"
-generated_at: "2026-12-13T22:44:50.965Z"
+generated_at: "2026-12-13T22:46:13.923Z"
 status: "active"
 ---
 

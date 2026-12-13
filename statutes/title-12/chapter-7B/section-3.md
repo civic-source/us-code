@@ -3,9 +3,9 @@ title: "Section 3 - Repealed. Pub. L. 87–128, title III, § 341(a), Aug. 8, 19
 usc_title: 12
 usc_section: "3"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:20.275Z"
+generated_at: "2026-12-13T22:45:42.826Z"
 status: "repealed"
 ---
 

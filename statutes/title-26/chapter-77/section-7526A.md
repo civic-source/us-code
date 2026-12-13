@@ -3,9 +3,9 @@ title: "Section 7526A - Return preparation programs for applicable taxpayers"
 usc_title: 26
 usc_section: "7526A"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7526A"
-generated_at: "2026-12-13T22:44:41.510Z"
+generated_at: "2026-12-13T22:46:03.929Z"
 status: "active"
 ---
 

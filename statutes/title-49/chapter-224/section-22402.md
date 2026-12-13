@@ -3,9 +3,9 @@ title: "Section 22402 - Direct loans and loan guarantees"
 usc_title: 49
 usc_section: "22402"
 chapter: 224
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 22402"
-generated_at: "2026-12-13T22:45:05.212Z"
+generated_at: "2026-12-13T22:46:25.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15ggg - Repealed. Pub. L. 90–576, title I, § 103, Oct. 16, 19
 usc_title: 20
 usc_section: "15ggg"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 15ggg"
-generated_at: "2026-12-13T22:44:26.972Z"
+generated_at: "2026-12-13T22:45:48.636Z"
 status: "repealed"
 ---
 

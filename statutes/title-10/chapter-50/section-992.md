@@ -3,9 +3,9 @@ title: "Section 992 - Financial literacy training: financial services"
 usc_title: 10
 usc_section: "992"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 992"
-generated_at: "2026-12-13T22:44:16.274Z"
+generated_at: "2026-12-13T22:45:38.648Z"
 status: "active"
 ---
 

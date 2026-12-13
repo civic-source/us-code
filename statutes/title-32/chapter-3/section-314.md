@@ -3,9 +3,9 @@ title: "Section 314 - Adjutants general"
 usc_title: 32
 usc_section: "314"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 314"
-generated_at: "2026-12-13T22:44:44.205Z"
+generated_at: "2026-12-13T22:46:05.601Z"
 status: "active"
 ---
 

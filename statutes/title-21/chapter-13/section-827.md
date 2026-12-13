@@ -3,9 +3,9 @@ title: "Section 827 - Records and reports of registrants"
 usc_title: 21
 usc_section: "827"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 827"
-generated_at: "2026-12-13T22:44:32.829Z"
+generated_at: "2026-12-13T22:45:55.273Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5307 - Urbanized area formula grants"
 usc_title: 49
 usc_section: "5307"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5307"
-generated_at: "2026-12-13T22:45:05.089Z"
+generated_at: "2026-12-13T22:46:25.108Z"
 status: "active"
 ---
 

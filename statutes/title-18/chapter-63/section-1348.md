@@ -3,9 +3,9 @@ title: "Section 1348 - Securities and commodities fraud"
 usc_title: 18
 usc_section: "1348"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1348"
-generated_at: "2026-12-13T22:44:25.005Z"
+generated_at: "2026-12-13T22:45:51.938Z"
 status: "active"
 ---
 

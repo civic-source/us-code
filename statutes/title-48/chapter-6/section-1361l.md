@@ -3,9 +3,9 @@ title: "Section 1361l - Repealed. Pub. L. 87–845, § 26(b), Oct. 18, 1962, 76A
 usc_title: 48
 usc_section: "1361l"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1361l"
-generated_at: "2026-12-13T22:45:05.999Z"
+generated_at: "2026-12-13T22:46:23.112Z"
 status: "repealed"
 ---
 

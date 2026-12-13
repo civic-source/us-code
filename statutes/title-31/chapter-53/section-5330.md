@@ -3,9 +3,9 @@ title: "Section 5330 - Registration of money transmitting businesses"
 usc_title: 31
 usc_section: "5330"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5330"
-generated_at: "2026-12-13T22:44:43.594Z"
+generated_at: "2026-12-13T22:46:06.691Z"
 status: "active"
 ---
 

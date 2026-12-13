@@ -3,9 +3,9 @@ title: "Section 148a - Repealed. Pub. L. 106-224, title IV, § 438(a)(6), June 2
 usc_title: 7
 usc_section: "148a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 148a"
-generated_at: "2026-12-13T22:44:12.689Z"
+generated_at: "2026-12-13T22:45:35.456Z"
 status: "repealed"
 ---
 

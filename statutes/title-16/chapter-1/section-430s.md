@@ -3,9 +3,9 @@ title: "Section 430s - Authorization of appropriations"
 usc_title: 16
 usc_section: "430s"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430s"
-generated_at: "2026-12-13T22:44:28.840Z"
+generated_at: "2026-12-13T22:45:50.630Z"
 status: "active"
 ---
 

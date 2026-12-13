@@ -3,9 +3,9 @@ title: "Section 12575 - Repealed. Pub. L. 111–13, title I, § 1304, Apr. 21, 2
 usc_title: 42
 usc_section: "12575"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12575"
-generated_at: "2026-12-13T22:44:59.922Z"
+generated_at: "2026-12-13T22:46:20.645Z"
 status: "repealed"
 ---
 

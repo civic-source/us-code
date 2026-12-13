@@ -3,9 +3,9 @@ title: "Section 282c - Congressional authorization needed for certain actions"
 usc_title: 22
 usc_section: "282c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 282c"
-generated_at: "2026-12-13T22:44:34.159Z"
+generated_at: "2026-12-13T22:45:56.724Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2210c - Elimination of pension offset for certain rehired Federa
 usc_title: 42
 usc_section: "2210c"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2210c"
-generated_at: "2026-12-13T22:44:59.210Z"
+generated_at: "2026-12-13T22:46:19.921Z"
 status: "active"
 ---
 

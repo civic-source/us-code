@@ -3,9 +3,9 @@ title: "Section 5984 - Definitions"
 usc_title: 20
 usc_section: "5984"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5984"
-generated_at: "2026-12-13T22:44:27.331Z"
+generated_at: "2026-12-13T22:45:49.000Z"
 status: "active"
 ---
 

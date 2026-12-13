@@ -3,9 +3,9 @@ title: "Section 732a - Critical positions"
 usc_title: 31
 usc_section: "732a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 732a"
-generated_at: "2026-12-13T22:44:43.466Z"
+generated_at: "2026-12-13T22:46:06.559Z"
 status: "active"
 ---
 

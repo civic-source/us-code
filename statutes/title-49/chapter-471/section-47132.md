@@ -3,9 +3,9 @@ title: "Section 47132 - Repealed. Pub. L. 106–181, title I, § 123(a)(1), Apr.
 usc_title: 49
 usc_section: "47132"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47132"
-generated_at: "2026-12-13T22:45:05.570Z"
+generated_at: "2026-12-13T22:46:25.597Z"
 status: "repealed"
 ---
 

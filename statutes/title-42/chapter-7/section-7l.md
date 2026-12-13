@@ -3,9 +3,9 @@ title: "Section 7l - Nationwide program for national and State background checks
 usc_title: 42
 usc_section: "7l"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7l"
-generated_at: "2026-12-13T22:44:58.435Z"
+generated_at: "2026-12-13T22:46:19.130Z"
 status: "active"
 ---
 

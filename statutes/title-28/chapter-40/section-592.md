@@ -3,9 +3,9 @@ title: "Section 592 - Preliminary investigation and application for appointment 
 usc_title: 28
 usc_section: "592"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 592"
-generated_at: "2026-12-13T22:44:36.718Z"
+generated_at: "2026-12-13T22:46:00.162Z"
 status: "active"
 ---
 

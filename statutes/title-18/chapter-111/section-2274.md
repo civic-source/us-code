@@ -3,9 +3,9 @@ title: "Section 2274 - Destruction or misuse of vessel by person in charge"
 usc_title: 18
 usc_section: "2274"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2274"
-generated_at: "2026-12-13T22:44:25.060Z"
+generated_at: "2026-12-13T22:45:51.993Z"
 status: "active"
 ---
 

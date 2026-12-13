@@ -3,9 +3,9 @@ title: "Section 1456c - Technical assistance"
 usc_title: 16
 usc_section: "1456c"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1456c"
-generated_at: "2026-12-13T22:44:29.205Z"
+generated_at: "2026-12-13T22:45:51.006Z"
 status: "active"
 ---
 

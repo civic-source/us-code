@@ -3,9 +3,9 @@ title: "Section 145 - Principal Advisor on Countering Weapons of Mass Destructio
 usc_title: 10
 usc_section: "145"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 145"
-generated_at: "2026-12-13T22:44:16.059Z"
+generated_at: "2026-12-13T22:45:38.434Z"
 status: "active"
 ---
 

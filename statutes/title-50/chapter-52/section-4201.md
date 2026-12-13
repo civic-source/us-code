@@ -3,9 +3,9 @@ title: "Section 4201 - Purposes"
 usc_title: 50
 usc_section: "4201"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4201"
-generated_at: "2026-12-13T22:45:03.904Z"
+generated_at: "2026-12-13T22:46:26.623Z"
 status: "active"
 ---
 

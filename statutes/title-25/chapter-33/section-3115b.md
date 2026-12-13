@@ -3,9 +3,9 @@ title: "Section 3115b - Tribal forest management demonstration project"
 usc_title: 25
 usc_section: "3115b"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3115b"
-generated_at: "2026-12-13T22:44:31.674Z"
+generated_at: "2026-12-13T22:45:54.551Z"
 status: "active"
 ---
 

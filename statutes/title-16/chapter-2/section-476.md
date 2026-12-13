@@ -3,9 +3,9 @@ title: "Section 476 - Repealed. Pub. L. 94–588, § 13, Oct. 22, 1976, 90 Stat.
 usc_title: 16
 usc_section: "476"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 476"
-generated_at: "2026-12-13T22:44:28.945Z"
+generated_at: "2026-12-13T22:45:50.738Z"
 status: "repealed"
 ---
 

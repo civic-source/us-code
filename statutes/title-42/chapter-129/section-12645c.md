@@ -3,9 +3,9 @@ title: "Section 12645c - Limitation on program grant costs"
 usc_title: 42
 usc_section: "12645c"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12645c"
-generated_at: "2026-12-13T22:44:59.938Z"
+generated_at: "2026-12-13T22:46:20.659Z"
 status: "active"
 ---
 

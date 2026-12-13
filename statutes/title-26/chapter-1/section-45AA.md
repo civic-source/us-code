@@ -3,9 +3,9 @@ title: "Section 45AA - Military spouse retirement plan eligibility credit for sm
 usc_title: 26
 usc_section: "45AA"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45AA"
-generated_at: "2026-12-13T22:44:40.458Z"
+generated_at: "2026-12-13T22:46:02.838Z"
 status: "active"
 ---
 

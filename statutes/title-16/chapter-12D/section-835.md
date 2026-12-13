@@ -3,9 +3,9 @@ title: "Section 835 - Project authorized; laws applicable"
 usc_title: 16
 usc_section: "835"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 835"
-generated_at: "2026-12-13T22:44:29.095Z"
+generated_at: "2026-12-13T22:45:50.891Z"
 status: "active"
 ---
 

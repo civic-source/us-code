@@ -3,9 +3,9 @@ title: "Section 12833 - Audits by Comptroller General"
 usc_title: 42
 usc_section: "12833"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12833"
-generated_at: "2026-12-13T22:44:59.965Z"
+generated_at: "2026-12-13T22:46:20.684Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8782 - Applicability to certain intelligence activities"
 usc_title: 22
 usc_section: "8782"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8782"
-generated_at: "2026-12-13T22:44:34.731Z"
+generated_at: "2026-12-13T22:45:57.310Z"
 status: "active"
 ---
 

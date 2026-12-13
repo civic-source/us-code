@@ -3,9 +3,9 @@ title: "Section 7258 - Standby authority to indicate entity best suited to provi
 usc_title: 7
 usc_section: "7258"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7258"
-generated_at: "2026-12-13T22:44:13.135Z"
+generated_at: "2026-12-13T22:45:35.910Z"
 status: "active"
 ---
 

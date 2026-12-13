@@ -3,9 +3,9 @@ title: "Section 8183 - State Department: assignment of enlisted members as custo
 usc_title: 10
 usc_section: "8183"
 chapter: 823
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8183"
-generated_at: "2026-12-13T22:44:17.000Z"
+generated_at: "2026-12-13T22:45:39.369Z"
 status: "active"
 ---
 

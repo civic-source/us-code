@@ -3,9 +3,9 @@ title: "Section 169 - Repealed. Pub. L. 116–92, div. A, title XVI, § 1601(a),
 usc_title: 10
 usc_section: "169"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 169"
-generated_at: "2026-12-13T22:44:16.069Z"
+generated_at: "2026-12-13T22:45:38.444Z"
 status: "repealed"
 ---
 

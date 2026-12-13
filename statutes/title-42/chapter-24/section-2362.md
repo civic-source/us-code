@@ -3,9 +3,9 @@ title: "Section 2362 - Financing by Commission"
 usc_title: 42
 usc_section: "2362"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2362"
-generated_at: "2026-12-13T22:44:59.230Z"
+generated_at: "2026-12-13T22:46:19.940Z"
 status: "active"
 ---
 

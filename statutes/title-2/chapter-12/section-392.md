@@ -3,9 +3,9 @@ title: "Section 392 - Record"
 usc_title: 2
 usc_section: "392"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 392"
-generated_at: "2026-12-13T22:44:07.712Z"
+generated_at: "2026-12-13T22:45:32.209Z"
 status: "active"
 ---
 

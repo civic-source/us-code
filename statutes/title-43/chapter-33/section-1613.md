@@ -3,9 +3,9 @@ title: "Section 1613 - Conveyance of lands"
 usc_title: 43
 usc_section: "1613"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1613"
-generated_at: "2026-12-13T22:44:51.043Z"
+generated_at: "2026-12-13T22:46:14.002Z"
 status: "active"
 ---
 

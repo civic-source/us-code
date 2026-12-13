@@ -3,9 +3,9 @@ title: "Section 1127 - Construction and definitions; intent of chapter"
 usc_title: 15
 usc_section: "1127"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1127"
-generated_at: "2026-12-13T22:44:22.263Z"
+generated_at: "2026-12-13T22:45:44.763Z"
 status: "active"
 ---
 

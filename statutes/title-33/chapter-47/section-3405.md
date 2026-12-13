@@ -3,9 +3,9 @@ title: "Section 3405 - Ocean Exploration Advisory Board"
 usc_title: 33
 usc_section: "3405"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3405"
-generated_at: "2026-12-13T22:44:45.031Z"
+generated_at: "2026-12-13T22:46:07.488Z"
 status: "active"
 ---
 

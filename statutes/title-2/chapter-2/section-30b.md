@@ -3,9 +3,9 @@ title: "Section 30b - Notice of objecting to proceeding"
 usc_title: 2
 usc_section: "30b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 30b"
-generated_at: "2026-12-13T22:44:07.653Z"
+generated_at: "2026-12-13T22:45:32.156Z"
 status: "active"
 ---
 

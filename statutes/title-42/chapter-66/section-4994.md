@@ -3,9 +3,9 @@ title: "Section 4994 - Repealed. Pub. L. 103–82, title III, § 333(1), Sept. 2
 usc_title: 42
 usc_section: "4994"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4994"
-generated_at: "2026-12-13T22:44:59.416Z"
+generated_at: "2026-12-13T22:46:20.128Z"
 status: "repealed"
 ---
 

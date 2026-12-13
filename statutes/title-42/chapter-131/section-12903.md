@@ -3,9 +3,9 @@ title: "Section 12903 - General authority"
 usc_title: 42
 usc_section: "12903"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12903"
-generated_at: "2026-12-13T22:44:59.971Z"
+generated_at: "2026-12-13T22:46:20.690Z"
 status: "active"
 ---
 

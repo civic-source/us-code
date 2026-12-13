@@ -3,9 +3,9 @@ title: "Section 448 - Pioneer National Monument; establishment"
 usc_title: 16
 usc_section: "448"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 448"
-generated_at: "2026-12-13T22:44:28.848Z"
+generated_at: "2026-12-13T22:45:50.638Z"
 status: "active"
 ---
 

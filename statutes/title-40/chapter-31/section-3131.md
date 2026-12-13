@@ -3,9 +3,9 @@ title: "Section 3131 - Bonds of contractors of public buildings or works"
 usc_title: 40
 usc_section: "3131"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3131"
-generated_at: "2026-12-13T22:44:46.827Z"
+generated_at: "2026-12-13T22:46:10.869Z"
 status: "active"
 ---
 

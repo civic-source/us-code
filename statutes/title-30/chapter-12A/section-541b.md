@@ -3,9 +3,9 @@ title: "Section 541b - Mining, removal, and disposal of lignite"
 usc_title: 30
 usc_section: "541b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 541b"
-generated_at: "2026-12-13T22:44:37.103Z"
+generated_at: "2026-12-13T22:45:58.971Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 210309 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "210309"
 chapter: 2103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 210309"
-generated_at: "2026-12-13T22:44:47.338Z"
+generated_at: "2026-12-13T22:46:09.356Z"
 status: "active"
 ---
 

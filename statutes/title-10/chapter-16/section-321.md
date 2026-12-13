@@ -3,9 +3,9 @@ title: "Section 321 - Training and exercises with friendly foreign countries: pa
 usc_title: 10
 usc_section: "321"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 321"
-generated_at: "2026-12-13T22:44:16.107Z"
+generated_at: "2026-12-13T22:45:38.481Z"
 status: "active"
 ---
 

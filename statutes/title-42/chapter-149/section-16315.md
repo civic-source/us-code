@@ -3,9 +3,9 @@ title: "Section 16315 - Electricity Storage Research Initiative"
 usc_title: 42
 usc_section: "16315"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16315"
-generated_at: "2026-12-13T22:45:00.061Z"
+generated_at: "2026-12-13T22:46:20.779Z"
 status: "active"
 ---
 

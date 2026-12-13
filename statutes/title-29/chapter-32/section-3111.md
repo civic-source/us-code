@@ -3,9 +3,9 @@ title: "Section 3111 - State workforce development boards"
 usc_title: 29
 usc_section: "3111"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3111"
-generated_at: "2026-12-13T22:44:37.929Z"
+generated_at: "2026-12-13T22:45:59.696Z"
 status: "active"
 ---
 

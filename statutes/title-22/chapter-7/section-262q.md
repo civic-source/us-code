@@ -3,9 +3,9 @@ title: "Section 262q - Transferred"
 usc_title: 22
 usc_section: "262q"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262q"
-generated_at: "2026-12-13T22:44:34.139Z"
+generated_at: "2026-12-13T22:45:56.706Z"
 status: "transferred"
 ---
 

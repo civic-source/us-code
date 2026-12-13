@@ -3,9 +3,9 @@ title: "Section 12643 - Rights of access, examination, and copying"
 usc_title: 42
 usc_section: "12643"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12643"
-generated_at: "2026-12-13T22:44:59.938Z"
+generated_at: "2026-12-13T22:46:20.658Z"
 status: "active"
 ---
 

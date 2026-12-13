@@ -3,9 +3,9 @@ title: "Section 70903 - Membership"
 usc_title: 36
 usc_section: "70903"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70903"
-generated_at: "2026-12-13T22:44:47.276Z"
+generated_at: "2026-12-13T22:46:09.298Z"
 status: "active"
 ---
 

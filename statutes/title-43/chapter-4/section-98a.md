@@ -3,9 +3,9 @@ title: "Section 98a - Repealed. Pub. L. 86–649, title II, § 204(b), July 14, 
 usc_title: 43
 usc_section: "98a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 98a"
-generated_at: "2026-12-13T22:44:50.917Z"
+generated_at: "2026-12-13T22:46:13.875Z"
 status: "repealed"
 ---
 

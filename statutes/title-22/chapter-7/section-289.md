@@ -3,9 +3,9 @@ title: "Section 289 - Acceptance of membership by the United States; conditions"
 usc_title: 22
 usc_section: "289"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 289"
-generated_at: "2026-12-13T22:44:34.191Z"
+generated_at: "2026-12-13T22:45:56.756Z"
 status: "active"
 ---
 

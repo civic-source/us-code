@@ -3,9 +3,9 @@ title: "Section 6662A - Imposition of accuracy-related penalty on understatement
 usc_title: 26
 usc_section: "6662A"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6662A"
-generated_at: "2026-12-13T22:44:41.460Z"
+generated_at: "2026-12-13T22:46:03.875Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3306 - Repealed. Pub. L. 95–228, § 1, Feb. 10, 1978, 92 Stat.
 usc_title: 5
 usc_section: "3306"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3306"
-generated_at: "2026-12-13T22:44:08.899Z"
+generated_at: "2026-12-13T22:45:31.325Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1317 - Prohibition of intimidation or reprisal"
 usc_title: 2
 usc_section: "1317"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1317"
-generated_at: "2026-12-13T22:44:07.770Z"
+generated_at: "2026-12-13T22:45:32.255Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103304 - Recovery of land withheld"
 usc_title: 54
 usc_section: "103304"
 chapter: 1033
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 103304"
-generated_at: "2026-12-13T22:45:07.646Z"
+generated_at: "2026-12-13T22:46:28.690Z"
 status: "active"
 ---
 

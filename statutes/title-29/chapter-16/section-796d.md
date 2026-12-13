@@ -3,9 +3,9 @@ title: "Section 796d - Statewide Independent Living Council"
 usc_title: 29
 usc_section: "796d"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 796d"
-generated_at: "2026-12-13T22:44:37.796Z"
+generated_at: "2026-12-13T22:45:59.571Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103 - National Highway System"
 usc_title: 23
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:32.002Z"
+generated_at: "2026-12-13T22:45:53.871Z"
 status: "active"
 ---
 

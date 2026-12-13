@@ -3,9 +3,9 @@ title: "Section 2601 - Definitions"
 usc_title: 19
 usc_section: "2601"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2601"
-generated_at: "2026-12-13T22:44:25.929Z"
+generated_at: "2026-12-13T22:45:47.331Z"
 status: "active"
 ---
 

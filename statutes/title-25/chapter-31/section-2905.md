@@ -3,9 +3,9 @@ title: "Section 2905 - Evaluations"
 usc_title: 25
 usc_section: "2905"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2905"
-generated_at: "2026-12-13T22:44:31.666Z"
+generated_at: "2026-12-13T22:45:54.545Z"
 status: "active"
 ---
 

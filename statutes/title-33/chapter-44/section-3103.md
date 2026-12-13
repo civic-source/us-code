@@ -3,9 +3,9 @@ title: "Section 3103 - Public information and outreach"
 usc_title: 33
 usc_section: "3103"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3103"
-generated_at: "2026-12-13T22:44:45.026Z"
+generated_at: "2026-12-13T22:46:07.483Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5915a - Expiration of initial authorization to construct fossil 
 usc_title: 42
 usc_section: "5915a"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5915a"
-generated_at: "2026-12-13T22:44:59.518Z"
+generated_at: "2026-12-13T22:46:20.229Z"
 status: "active"
 ---
 

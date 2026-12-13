@@ -3,9 +3,9 @@ title: "Section 153 - Chairman: functions"
 usc_title: 10
 usc_section: "153"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 153"
-generated_at: "2026-12-13T22:44:16.061Z"
+generated_at: "2026-12-13T22:45:38.436Z"
 status: "active"
 ---
 

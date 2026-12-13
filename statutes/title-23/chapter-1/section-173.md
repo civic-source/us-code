@@ -3,9 +3,9 @@ title: "Section 173 - Rural surface transportation grant program"
 usc_title: 23
 usc_section: "173"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 173"
-generated_at: "2026-12-13T22:44:32.076Z"
+generated_at: "2026-12-13T22:45:53.944Z"
 status: "active"
 ---
 

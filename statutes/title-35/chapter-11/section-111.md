@@ -3,9 +3,9 @@ title: "Section 111 - Application"
 usc_title: 35
 usc_section: "111"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 111"
-generated_at: "2026-12-13T22:44:43.058Z"
+generated_at: "2026-12-13T22:46:05.392Z"
 status: "active"
 ---
 

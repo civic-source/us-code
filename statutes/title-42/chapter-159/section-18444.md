@@ -3,9 +3,9 @@ title: "Section 18444 - Counterfeit parts"
 usc_title: 42
 usc_section: "18444"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18444"
-generated_at: "2026-12-13T22:45:00.130Z"
+generated_at: "2026-12-13T22:46:20.848Z"
 status: "active"
 ---
 

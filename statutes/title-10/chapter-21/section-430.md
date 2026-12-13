@@ -3,9 +3,9 @@ title: "Section 430 - Tactical Exploitation of National Capabilities Executive A
 usc_title: 10
 usc_section: "430"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 430"
-generated_at: "2026-12-13T22:44:16.132Z"
+generated_at: "2026-12-13T22:45:38.507Z"
 status: "active"
 ---
 

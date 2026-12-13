@@ -3,9 +3,9 @@ title: "Section 1759a - Repealed. Pub. L. 86–108, ch. IV, § 401(l), July 24, 
 usc_title: 22
 usc_section: "1759a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1759a"
-generated_at: "2026-12-13T22:44:34.251Z"
+generated_at: "2026-12-13T22:45:56.813Z"
 status: "repealed"
 ---
 

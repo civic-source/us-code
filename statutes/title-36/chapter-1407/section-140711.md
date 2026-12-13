@@ -3,9 +3,9 @@ title: "Section 140711 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "140711"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140711"
-generated_at: "2026-12-13T22:44:47.293Z"
+generated_at: "2026-12-13T22:46:09.315Z"
 status: "active"
 ---
 

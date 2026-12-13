@@ -3,9 +3,9 @@ title: "Section 20901 - Declaration of purpose"
 usc_title: 34
 usc_section: "20901"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20901"
-generated_at: "2026-12-13T22:44:44.118Z"
+generated_at: "2026-12-13T22:46:06.117Z"
 status: "active"
 ---
 

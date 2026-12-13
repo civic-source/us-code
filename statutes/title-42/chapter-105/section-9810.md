@@ -3,9 +3,9 @@ title: "Section 9810 - Financial assistance to low-income families, local cooper
 usc_title: 42
 usc_section: "9810"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9810"
-generated_at: "2026-12-13T22:44:59.801Z"
+generated_at: "2026-12-13T22:46:20.524Z"
 status: "active"
 ---
 

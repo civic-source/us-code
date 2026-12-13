@@ -3,9 +3,9 @@ title: "Section 5000 - Certain group health plans"
 usc_title: 26
 usc_section: "5000"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5000"
-generated_at: "2026-12-13T22:44:41.274Z"
+generated_at: "2026-12-13T22:46:03.656Z"
 status: "active"
 ---
 

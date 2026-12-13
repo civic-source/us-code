@@ -3,9 +3,9 @@ title: "Section 9688 - Incidental transfers"
 usc_title: 22
 usc_section: "9688"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9688"
-generated_at: "2026-12-13T22:44:34.771Z"
+generated_at: "2026-12-13T22:45:57.349Z"
 status: "active"
 ---
 

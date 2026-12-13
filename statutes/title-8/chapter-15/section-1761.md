@@ -3,9 +3,9 @@ title: "Section 1761 - Foreign student monitoring program"
 usc_title: 8
 usc_section: "1761"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1761"
-generated_at: "2026-12-13T22:44:11.489Z"
+generated_at: "2026-12-13T22:45:34.188Z"
 status: "active"
 ---
 

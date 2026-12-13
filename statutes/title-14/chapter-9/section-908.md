@@ -3,9 +3,9 @@ title: "Section 908 - Long-term lease authority for lighthouse property"
 usc_title: 14
 usc_section: "908"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 908"
-generated_at: "2026-12-13T22:44:18.971Z"
+generated_at: "2026-12-13T22:45:41.780Z"
 status: "active"
 ---
 

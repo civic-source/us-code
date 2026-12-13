@@ -3,9 +3,9 @@ title: "Section 30117 - Modification of certain limits for House candidates in r
 usc_title: 52
 usc_section: "30117"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30117"
-generated_at: "2026-12-13T22:45:07.867Z"
+generated_at: "2026-12-13T22:46:28.822Z"
 status: "active"
 ---
 

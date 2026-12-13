@@ -3,9 +3,9 @@ title: "Section 30706 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "30706"
 chapter: 307
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30706"
-generated_at: "2026-12-13T22:44:47.253Z"
+generated_at: "2026-12-13T22:46:09.275Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17904 - Implementation powers and limitations"
 usc_title: 40
 usc_section: "17904"
 chapter: 179
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17904"
-generated_at: "2026-12-13T22:44:46.904Z"
+generated_at: "2026-12-13T22:46:10.937Z"
 status: "active"
 ---
 

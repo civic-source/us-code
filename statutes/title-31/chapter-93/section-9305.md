@@ -3,9 +3,9 @@ title: "Section 9305 - Authority and revocation of authority of surety corporati
 usc_title: 31
 usc_section: "9305"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9305"
-generated_at: "2026-12-13T22:44:43.626Z"
+generated_at: "2026-12-13T22:46:06.722Z"
 status: "active"
 ---
 

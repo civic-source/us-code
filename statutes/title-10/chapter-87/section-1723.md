@@ -3,9 +3,9 @@ title: "Section 1723 - General education, training, and experience requirements"
 usc_title: 10
 usc_section: "1723"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1723"
-generated_at: "2026-12-13T22:44:16.477Z"
+generated_at: "2026-12-13T22:45:38.854Z"
 status: "active"
 ---
 

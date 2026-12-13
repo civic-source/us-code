@@ -3,9 +3,9 @@ title: "Section 1684 - Emergency plan for Indian safety and health"
 usc_title: 25
 usc_section: "1684"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1684"
-generated_at: "2026-12-13T22:44:31.623Z"
+generated_at: "2026-12-13T22:45:54.501Z"
 status: "active"
 ---
 

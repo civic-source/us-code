@@ -3,9 +3,9 @@ title: "Section 10604 - Corporate powers and obligations of the Foundation"
 usc_title: 22
 usc_section: "10604"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10604"
-generated_at: "2026-12-13T22:44:34.786Z"
+generated_at: "2026-12-13T22:45:57.363Z"
 status: "active"
 ---
 

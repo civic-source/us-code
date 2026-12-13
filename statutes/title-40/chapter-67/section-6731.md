@@ -3,9 +3,9 @@ title: "Section 6731 - Definitions"
 usc_title: 40
 usc_section: "6731"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6731"
-generated_at: "2026-12-13T22:44:46.851Z"
+generated_at: "2026-12-13T22:46:10.895Z"
 status: "active"
 ---
 

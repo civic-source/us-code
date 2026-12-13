@@ -3,9 +3,9 @@ title: "Section 3105 - New contracts and grants and merit-based selection proced
 usc_title: 41
 usc_section: "3105"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3105"
-generated_at: "2026-12-13T22:44:50.331Z"
+generated_at: "2026-12-13T22:46:12.642Z"
 status: "active"
 ---
 

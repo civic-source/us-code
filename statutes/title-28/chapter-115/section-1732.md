@@ -3,9 +3,9 @@ title: "Section 1732 - Record made in regular course of business; photographic c
 usc_title: 28
 usc_section: "1732"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1732"
-generated_at: "2026-12-13T22:44:36.776Z"
+generated_at: "2026-12-13T22:46:00.218Z"
 status: "active"
 ---
 

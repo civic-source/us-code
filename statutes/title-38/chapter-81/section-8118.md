@@ -3,9 +3,9 @@ title: "Section 8118 - Authority for transfer of real property; Department of Ve
 usc_title: 38
 usc_section: "8118"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8118"
-generated_at: "2026-12-13T22:44:48.535Z"
+generated_at: "2026-12-13T22:46:10.526Z"
 status: "active"
 ---
 

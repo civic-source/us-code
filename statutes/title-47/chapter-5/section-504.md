@@ -3,9 +3,9 @@ title: "Section 504 - Forfeitures"
 usc_title: 47
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 504"
-generated_at: "2026-12-13T22:45:02.288Z"
+generated_at: "2026-12-13T22:46:27.018Z"
 status: "active"
 ---
 

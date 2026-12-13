@@ -3,9 +3,9 @@ title: "Section 148 - Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21,
 usc_title: 43
 usc_section: "148"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 148"
-generated_at: "2026-12-13T22:44:50.920Z"
+generated_at: "2026-12-13T22:46:13.878Z"
 status: "repealed"
 ---
 

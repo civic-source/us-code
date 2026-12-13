@@ -3,9 +3,9 @@ title: "Section 5332 - Bulk cash smuggling into or out of the United States"
 usc_title: 31
 usc_section: "5332"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5332"
-generated_at: "2026-12-13T22:44:43.594Z"
+generated_at: "2026-12-13T22:46:06.692Z"
 status: "active"
 ---
 

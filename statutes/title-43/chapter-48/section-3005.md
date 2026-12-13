@@ -3,9 +3,9 @@ title: "Section 3005 - Savings clause"
 usc_title: 43
 usc_section: "3005"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 3005"
-generated_at: "2026-12-13T22:44:51.090Z"
+generated_at: "2026-12-13T22:46:14.053Z"
 status: "active"
 ---
 

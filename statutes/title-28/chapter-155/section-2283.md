@@ -3,9 +3,9 @@ title: "Section 2283 - Stay of State court proceedings"
 usc_title: 28
 usc_section: "2283"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2283"
-generated_at: "2026-12-13T22:44:36.809Z"
+generated_at: "2026-12-13T22:46:00.249Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6234 - Protection of classified information during laboratory-to
 usc_title: 10
 usc_section: "6234"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6234"
-generated_at: "2026-12-13T22:44:16.908Z"
+generated_at: "2026-12-13T22:45:39.280Z"
 status: "active"
 ---
 

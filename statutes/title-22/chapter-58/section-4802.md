@@ -3,9 +3,9 @@ title: "Section 4802 - Responsibility of Secretary of State"
 usc_title: 22
 usc_section: "4802"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4802"
-generated_at: "2026-12-13T22:44:34.593Z"
+generated_at: "2026-12-13T22:45:57.180Z"
 status: "active"
 ---
 

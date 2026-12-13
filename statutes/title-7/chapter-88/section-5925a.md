@@ -3,9 +3,9 @@ title: "Section 5925a - Repealed. Pub. L. 113–79, title VII, § 7210, Feb. 7, 
 usc_title: 7
 usc_section: "5925a"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5925a"
-generated_at: "2026-12-13T22:44:13.092Z"
+generated_at: "2026-12-13T22:45:35.866Z"
 status: "repealed"
 ---
 

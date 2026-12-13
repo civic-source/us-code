@@ -3,9 +3,9 @@ title: "Section 7001 - Collection of foreign items"
 usc_title: 26
 usc_section: "7001"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7001"
-generated_at: "2026-12-13T22:44:41.477Z"
+generated_at: "2026-12-13T22:46:03.895Z"
 status: "active"
 ---
 

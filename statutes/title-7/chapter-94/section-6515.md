@@ -3,9 +3,9 @@ title: "Section 6515 - Requirements of certifying agents"
 usc_title: 7
 usc_section: "6515"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6515"
-generated_at: "2026-12-13T22:44:13.109Z"
+generated_at: "2026-12-13T22:45:35.883Z"
 status: "active"
 ---
 

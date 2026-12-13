@@ -3,9 +3,9 @@ title: "Section 1327 - Effect of confirmation"
 usc_title: 11
 usc_section: "1327"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1327"
-generated_at: "2026-12-13T22:44:19.277Z"
+generated_at: "2026-12-13T22:45:41.423Z"
 status: "active"
 ---
 

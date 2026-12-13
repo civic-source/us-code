@@ -3,9 +3,9 @@ title: "Section 7218 - Planting flexibility"
 usc_title: 7
 usc_section: "7218"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7218"
-generated_at: "2026-12-13T22:44:13.133Z"
+generated_at: "2026-12-13T22:45:35.905Z"
 status: "active"
 ---
 

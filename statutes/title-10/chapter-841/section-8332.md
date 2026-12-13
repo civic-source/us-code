@@ -3,9 +3,9 @@ title: "Section 8332 - Conclusiveness of transfers"
 usc_title: 10
 usc_section: "8332"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8332"
-generated_at: "2026-12-13T22:44:17.017Z"
+generated_at: "2026-12-13T22:45:39.388Z"
 status: "active"
 ---
 

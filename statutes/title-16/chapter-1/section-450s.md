@@ -3,9 +3,9 @@ title: "Section 450s - Omitted"
 usc_title: 16
 usc_section: "450s"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450s"
-generated_at: "2026-12-13T22:44:28.849Z"
+generated_at: "2026-12-13T22:45:50.640Z"
 status: "omitted"
 ---
 

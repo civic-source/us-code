@@ -3,9 +3,9 @@ title: "Section 3105 - Duration of rehabilitation programs"
 usc_title: 38
 usc_section: "3105"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3105"
-generated_at: "2026-12-13T22:44:48.342Z"
+generated_at: "2026-12-13T22:46:10.343Z"
 status: "active"
 ---
 

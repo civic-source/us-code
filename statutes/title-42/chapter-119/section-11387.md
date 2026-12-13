@@ -3,9 +3,9 @@ title: "Section 11387 - Regulations"
 usc_title: 42
 usc_section: "11387"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11387"
-generated_at: "2026-12-13T22:44:59.883Z"
+generated_at: "2026-12-13T22:46:20.608Z"
 status: "active"
 ---
 

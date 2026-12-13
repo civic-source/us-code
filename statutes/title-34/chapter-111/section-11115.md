@@ -3,9 +3,9 @@ title: "Section 11115 - Joint funding; non-Federal share requirements"
 usc_title: 34
 usc_section: "11115"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11115"
-generated_at: "2026-12-13T22:44:44.051Z"
+generated_at: "2026-12-13T22:46:06.047Z"
 status: "active"
 ---
 

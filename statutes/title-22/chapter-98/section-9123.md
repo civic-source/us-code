@@ -3,9 +3,9 @@ title: "Section 9123 - Consultations with foreign governments"
 usc_title: 22
 usc_section: "9123"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9123"
-generated_at: "2026-12-13T22:44:34.743Z"
+generated_at: "2026-12-13T22:45:57.322Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5241 - Temporary increase in deposit and share insurance coverag
 usc_title: 12
 usc_section: "5241"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5241"
-generated_at: "2026-12-13T22:44:20.663Z"
+generated_at: "2026-12-13T22:45:43.204Z"
 status: "active"
 ---
 

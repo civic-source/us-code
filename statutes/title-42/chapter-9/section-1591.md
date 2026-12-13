@@ -3,9 +3,9 @@ title: "Section 1591 - Determination of critical areas by President; requisite c
 usc_title: 42
 usc_section: "1591"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1591"
-generated_at: "2026-12-13T22:44:59.015Z"
+generated_at: "2026-12-13T22:46:19.744Z"
 status: "active"
 ---
 

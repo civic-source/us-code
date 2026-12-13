@@ -3,9 +3,9 @@ title: "Section 1121 - Jurisdiction of Federal courts; State and local requireme
 usc_title: 15
 usc_section: "1121"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1121"
-generated_at: "2026-12-13T22:44:22.261Z"
+generated_at: "2026-12-13T22:45:44.761Z"
 status: "active"
 ---
 

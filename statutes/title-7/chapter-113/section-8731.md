@@ -3,9 +3,9 @@ title: "Section 8731 - Availability of nonrecourse marketing assistance loans fo
 usc_title: 7
 usc_section: "8731"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8731"
-generated_at: "2026-12-13T22:44:13.192Z"
+generated_at: "2026-12-13T22:45:35.967Z"
 status: "active"
 ---
 

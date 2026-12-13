@@ -3,9 +3,9 @@ title: "Section 17331 - United States assistance for developing countries"
 usc_title: 42
 usc_section: "17331"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17331"
-generated_at: "2026-12-13T22:45:00.101Z"
+generated_at: "2026-12-13T22:46:20.818Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6304 - Additional regulations"
 usc_title: 40
 usc_section: "6304"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6304"
-generated_at: "2026-12-13T22:44:46.846Z"
+generated_at: "2026-12-13T22:46:10.891Z"
 status: "active"
 ---
 

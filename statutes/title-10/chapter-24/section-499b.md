@@ -3,9 +3,9 @@ title: "Section 499b - Participation in United States Strategic Command strategi
 usc_title: 10
 usc_section: "499b"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 499b"
-generated_at: "2026-12-13T22:44:16.146Z"
+generated_at: "2026-12-13T22:45:38.520Z"
 status: "active"
 ---
 

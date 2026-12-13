@@ -3,9 +3,9 @@ title: "Section 601 - Definitions"
 usc_title: 6
 usc_section: "601"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 601"
-generated_at: "2026-12-13T22:44:10.928Z"
+generated_at: "2026-12-13T22:45:39.953Z"
 status: "active"
 ---
 

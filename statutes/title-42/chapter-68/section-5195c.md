@@ -3,9 +3,9 @@ title: "Section 5195c - Critical infrastructures protection"
 usc_title: 42
 usc_section: "5195c"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5195c"
-generated_at: "2026-12-13T22:44:59.465Z"
+generated_at: "2026-12-13T22:46:20.177Z"
 status: "active"
 ---
 

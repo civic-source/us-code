@@ -3,9 +3,9 @@ title: "Section 2110 - Repealed. Pub. L. 97–164, title I, § 136, Apr. 2, 1982
 usc_title: 28
 usc_section: "2110"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2110"
-generated_at: "2026-12-13T22:44:36.797Z"
+generated_at: "2026-12-13T22:46:00.238Z"
 status: "repealed"
 ---
 

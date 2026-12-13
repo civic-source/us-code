@@ -3,9 +3,9 @@ title: "Section 39 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat
 usc_title: 25
 usc_section: "39"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 39"
-generated_at: "2026-12-13T22:44:31.520Z"
+generated_at: "2026-12-13T22:45:54.400Z"
 status: "repealed"
 ---
 

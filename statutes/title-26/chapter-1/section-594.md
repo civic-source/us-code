@@ -3,9 +3,9 @@ title: "Section 594 - Alternative tax for mutual savings banks conducting life i
 usc_title: 26
 usc_section: "594"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 594"
-generated_at: "2026-12-13T22:44:40.898Z"
+generated_at: "2026-12-13T22:46:03.273Z"
 status: "active"
 ---
 

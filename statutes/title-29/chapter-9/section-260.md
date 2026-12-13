@@ -3,9 +3,9 @@ title: "Section 260 - Liquidated damages"
 usc_title: 29
 usc_section: "260"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 260"
-generated_at: "2026-12-13T22:44:37.750Z"
+generated_at: "2026-12-13T22:45:59.529Z"
 status: "active"
 ---
 

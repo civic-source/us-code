@@ -3,9 +3,9 @@ title: "Section 2322 - United States as party"
 usc_title: 28
 usc_section: "2322"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2322"
-generated_at: "2026-12-13T22:44:36.809Z"
+generated_at: "2026-12-13T22:46:00.249Z"
 status: "active"
 ---
 

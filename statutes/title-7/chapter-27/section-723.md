@@ -3,9 +3,9 @@ title: "Section 723 - Repealed. Feb. 10, 1936, ch. 42, 49 Stat. 1106"
 usc_title: 7
 usc_section: "723"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 723"
-generated_at: "2026-12-13T22:44:12.743Z"
+generated_at: "2026-12-13T22:45:35.513Z"
 status: "repealed"
 ---
 

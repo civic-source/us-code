@@ -3,9 +3,9 @@ title: "Section 21081 - Voting systems standards"
 usc_title: 52
 usc_section: "21081"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21081"
-generated_at: "2026-12-13T22:45:07.855Z"
+generated_at: "2026-12-13T22:46:28.810Z"
 status: "active"
 ---
 

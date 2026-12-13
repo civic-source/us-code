@@ -3,9 +3,9 @@ title: "Section 306 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028"
 usc_title: 7
 usc_section: "306"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 306"
-generated_at: "2026-12-13T22:44:12.703Z"
+generated_at: "2026-12-13T22:45:35.472Z"
 status: "repealed"
 ---
 

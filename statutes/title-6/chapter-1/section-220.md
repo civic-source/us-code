@@ -3,9 +3,9 @@ title: "Section 220 - Methamphetamine and methamphetamine precursor chemicals"
 usc_title: 6
 usc_section: "220"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 220"
-generated_at: "2026-12-13T22:44:10.882Z"
+generated_at: "2026-12-13T22:45:39.911Z"
 status: "active"
 ---
 

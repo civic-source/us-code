@@ -3,9 +3,9 @@ title: "Section 238c - Transportation of remains of officers"
 usc_title: 42
 usc_section: "238c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 238c"
-generated_at: "2026-12-13T22:44:57.742Z"
+generated_at: "2026-12-13T22:46:18.452Z"
 status: "active"
 ---
 

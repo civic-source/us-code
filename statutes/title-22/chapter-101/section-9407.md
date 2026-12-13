@@ -3,9 +3,9 @@ title: "Section 9407 - Review of applicability of sanctions relating to Iran’s
 usc_title: 22
 usc_section: "9407"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9407"
-generated_at: "2026-12-13T22:44:34.755Z"
+generated_at: "2026-12-13T22:45:57.333Z"
 status: "active"
 ---
 

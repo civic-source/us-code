@@ -3,9 +3,9 @@ title: "Section 5155 - Providing engraved plates of portraits of deceased member
 usc_title: 31
 usc_section: "5155"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5155"
-generated_at: "2026-12-13T22:44:43.576Z"
+generated_at: "2026-12-13T22:46:06.673Z"
 status: "active"
 ---
 

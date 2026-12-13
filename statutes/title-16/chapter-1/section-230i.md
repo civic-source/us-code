@@ -3,9 +3,9 @@ title: "Section 230i - Report to Congressional committees"
 usc_title: 16
 usc_section: "230i"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 230i"
-generated_at: "2026-12-13T22:44:28.741Z"
+generated_at: "2026-12-13T22:45:50.524Z"
 status: "active"
 ---
 

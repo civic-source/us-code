@@ -3,9 +3,9 @@ title: "Section 505 - Determination of tax liability"
 usc_title: 11
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 505"
-generated_at: "2026-12-13T22:44:19.219Z"
+generated_at: "2026-12-13T22:45:41.365Z"
 status: "active"
 ---
 

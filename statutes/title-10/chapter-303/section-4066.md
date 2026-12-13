@@ -3,9 +3,9 @@ title: "Section 4066 - Global Research Watch Program"
 usc_title: 10
 usc_section: "4066"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4066"
-generated_at: "2026-12-13T22:44:16.811Z"
+generated_at: "2026-12-13T22:45:39.178Z"
 status: "active"
 ---
 

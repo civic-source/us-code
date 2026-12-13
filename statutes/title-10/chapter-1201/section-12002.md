@@ -3,9 +3,9 @@ title: "Section 12002 - Authorized strengths: Army and Air Force reserve compone
 usc_title: 10
 usc_section: "12002"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12002"
-generated_at: "2026-12-13T22:44:17.159Z"
+generated_at: "2026-12-13T22:45:39.523Z"
 status: "active"
 ---
 

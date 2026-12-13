@@ -3,9 +3,9 @@ title: "Section 696b - Authorization of appropriations; limitation"
 usc_title: 16
 usc_section: "696b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 696b"
-generated_at: "2026-12-13T22:44:29.029Z"
+generated_at: "2026-12-13T22:45:50.825Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1961 - Authority for higher interest rates for amounts payable t
 usc_title: 38
 usc_section: "1961"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1961"
-generated_at: "2026-12-13T22:44:48.293Z"
+generated_at: "2026-12-13T22:46:10.297Z"
 status: "active"
 ---
 

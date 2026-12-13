@@ -3,9 +3,9 @@ title: "Section 495 - Strategic delivery systems"
 usc_title: 10
 usc_section: "495"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 495"
-generated_at: "2026-12-13T22:44:16.144Z"
+generated_at: "2026-12-13T22:45:38.518Z"
 status: "active"
 ---
 

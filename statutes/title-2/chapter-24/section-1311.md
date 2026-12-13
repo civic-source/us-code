@@ -3,9 +3,9 @@ title: "Section 1311 - Rights and protections under title VII of Civil Rights Ac
 usc_title: 2
 usc_section: "1311"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1311"
-generated_at: "2026-12-13T22:44:07.768Z"
+generated_at: "2026-12-13T22:45:32.253Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9851 - Political activities"
 usc_title: 42
 usc_section: "9851"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9851"
-generated_at: "2026-12-13T22:44:59.817Z"
+generated_at: "2026-12-13T22:46:20.543Z"
 status: "active"
 ---
 

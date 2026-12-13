@@ -3,9 +3,9 @@ title: "Section 5316 - Reports on exporting and importing monetary instruments"
 usc_title: 31
 usc_section: "5316"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5316"
-generated_at: "2026-12-13T22:44:43.586Z"
+generated_at: "2026-12-13T22:46:06.680Z"
 status: "active"
 ---
 

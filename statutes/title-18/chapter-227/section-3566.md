@@ -3,9 +3,9 @@ title: "Section 3566 - Implementation of a sentence of probation"
 usc_title: 18
 usc_section: "3566"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3566"
-generated_at: "2026-12-13T22:44:25.132Z"
+generated_at: "2026-12-13T22:45:52.064Z"
 status: "active"
 ---
 

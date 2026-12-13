@@ -3,9 +3,9 @@ title: "Section 204 - Commissioned Corps and Ready Reserve Corps"
 usc_title: 42
 usc_section: "204"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 204"
-generated_at: "2026-12-13T22:44:57.724Z"
+generated_at: "2026-12-13T22:46:18.434Z"
 status: "active"
 ---
 

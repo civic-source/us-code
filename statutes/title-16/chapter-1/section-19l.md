@@ -3,9 +3,9 @@ title: "Section 19l - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "19l"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 19l"
-generated_at: "2026-12-13T22:44:28.716Z"
+generated_at: "2026-12-13T22:45:50.490Z"
 status: "repealed"
 ---
 

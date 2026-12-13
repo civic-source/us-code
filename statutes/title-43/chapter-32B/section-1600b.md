@@ -3,9 +3,9 @@ title: "Section 1600b - Colorado River Floodway Task Force"
 usc_title: 43
 usc_section: "1600b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1600b"
-generated_at: "2026-12-13T22:44:51.032Z"
+generated_at: "2026-12-13T22:46:13.994Z"
 status: "active"
 ---
 

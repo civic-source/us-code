@@ -3,9 +3,9 @@ title: "Section 5206 - Report to Congress"
 usc_title: 20
 usc_section: "5206"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5206"
-generated_at: "2026-12-13T22:44:27.322Z"
+generated_at: "2026-12-13T22:45:48.989Z"
 status: "active"
 ---
 

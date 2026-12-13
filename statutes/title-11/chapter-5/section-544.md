@@ -3,9 +3,9 @@ title: "Section 544 - Trustee as lien creditor and as successor to certain credi
 usc_title: 11
 usc_section: "544"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 544"
-generated_at: "2026-12-13T22:44:19.233Z"
+generated_at: "2026-12-13T22:45:41.381Z"
 status: "active"
 ---
 

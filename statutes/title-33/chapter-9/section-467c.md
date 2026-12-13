@@ -3,9 +3,9 @@ title: "Section 467c - Determination of danger to human life and property"
 usc_title: 33
 usc_section: "467c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 467c"
-generated_at: "2026-12-13T22:44:44.806Z"
+generated_at: "2026-12-13T22:46:07.257Z"
 status: "active"
 ---
 

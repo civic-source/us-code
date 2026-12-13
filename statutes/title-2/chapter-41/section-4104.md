@@ -3,9 +3,9 @@ title: "Section 4104 - American goods to be preferred in purchases for Senate an
 usc_title: 2
 usc_section: "4104"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4104"
-generated_at: "2026-12-13T22:44:07.819Z"
+generated_at: "2026-12-13T22:45:32.305Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 513 - Enlistments: Delayed Entry Program"
 usc_title: 10
 usc_section: "513"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 513"
-generated_at: "2026-12-13T22:44:16.152Z"
+generated_at: "2026-12-13T22:45:38.528Z"
 status: "active"
 ---
 

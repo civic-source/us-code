@@ -3,9 +3,9 @@ title: "Section 32305 - Information and assistance from other departments, agenc
 usc_title: 49
 usc_section: "32305"
 chapter: 323
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32305"
-generated_at: "2026-12-13T22:45:05.312Z"
+generated_at: "2026-12-13T22:46:25.333Z"
 status: "active"
 ---
 

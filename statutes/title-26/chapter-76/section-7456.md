@@ -3,9 +3,9 @@ title: "Section 7456 - Administration of oaths and procurement of testimony"
 usc_title: 26
 usc_section: "7456"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7456"
-generated_at: "2026-12-13T22:44:41.499Z"
+generated_at: "2026-12-13T22:46:03.917Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18861 - Office of Clean Energy Demonstrations"
 usc_title: 42
 usc_section: "18861"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18861"
-generated_at: "2026-12-13T22:45:00.147Z"
+generated_at: "2026-12-13T22:46:20.865Z"
 status: "active"
 ---
 

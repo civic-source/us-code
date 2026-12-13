@@ -3,9 +3,9 @@ title: "Section 3304 - Post-award debriefings"
 usc_title: 10
 usc_section: "3304"
 chapter: 241
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3304"
-generated_at: "2026-12-13T22:44:16.754Z"
+generated_at: "2026-12-13T22:45:39.125Z"
 status: "active"
 ---
 

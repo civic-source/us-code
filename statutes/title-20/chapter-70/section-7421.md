@@ -3,9 +3,9 @@ title: "Section 7421 - Purpose"
 usc_title: 20
 usc_section: "7421"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7421"
-generated_at: "2026-12-13T22:44:27.386Z"
+generated_at: "2026-12-13T22:45:49.055Z"
 status: "active"
 ---
 

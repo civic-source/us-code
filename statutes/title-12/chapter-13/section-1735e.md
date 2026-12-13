@@ -3,9 +3,9 @@ title: "Section 1735e - Acceptance of materials or products used in structures"
 usc_title: 12
 usc_section: "1735e"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1735e"
-generated_at: "2026-12-13T22:44:20.410Z"
+generated_at: "2026-12-13T22:45:42.955Z"
 status: "active"
 ---
 

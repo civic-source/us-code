@@ -3,9 +3,9 @@ title: "Section 7351c - Report"
 usc_title: 20
 usc_section: "7351c"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7351c"
-generated_at: "2026-12-13T22:44:27.385Z"
+generated_at: "2026-12-13T22:45:49.053Z"
 status: "active"
 ---
 

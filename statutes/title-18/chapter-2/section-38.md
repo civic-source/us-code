@@ -3,9 +3,9 @@ title: "Section 38 - Fraud involving aircraft or space vehicle parts in intersta
 usc_title: 18
 usc_section: "38"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 38"
-generated_at: "2026-12-13T22:44:24.901Z"
+generated_at: "2026-12-13T22:45:51.842Z"
 status: "active"
 ---
 

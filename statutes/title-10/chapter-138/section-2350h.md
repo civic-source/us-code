@@ -3,9 +3,9 @@ title: "Section 2350h - Memorandums of agreement: Department of Defense ombudsma
 usc_title: 10
 usc_section: "2350h"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2350h"
-generated_at: "2026-12-13T22:44:16.581Z"
+generated_at: "2026-12-13T22:45:38.960Z"
 status: "active"
 ---
 

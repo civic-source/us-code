@@ -3,9 +3,9 @@ title: "Section 301 - General authorization to delegate functions; publication o
 usc_title: 3
 usc_section: "301"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 301"
-generated_at: "2026-12-13T22:44:07.972Z"
+generated_at: "2026-12-13T22:45:30.398Z"
 status: "active"
 ---
 

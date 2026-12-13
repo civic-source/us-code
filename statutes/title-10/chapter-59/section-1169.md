@@ -3,9 +3,9 @@ title: "Section 1169 - Regular enlisted members: limitations on discharge"
 usc_title: 10
 usc_section: "1169"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1169"
-generated_at: "2026-12-13T22:44:16.379Z"
+generated_at: "2026-12-13T22:45:38.754Z"
 status: "active"
 ---
 

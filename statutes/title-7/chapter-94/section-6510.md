@@ -3,9 +3,9 @@ title: "Section 6510 - Handling"
 usc_title: 7
 usc_section: "6510"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6510"
-generated_at: "2026-12-13T22:44:13.109Z"
+generated_at: "2026-12-13T22:45:35.883Z"
 status: "active"
 ---
 

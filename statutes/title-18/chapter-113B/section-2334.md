@@ -3,9 +3,9 @@ title: "Section 2334 - Jurisdiction and venue"
 usc_title: 18
 usc_section: "2334"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2334"
-generated_at: "2026-12-13T22:44:25.070Z"
+generated_at: "2026-12-13T22:45:52.003Z"
 status: "active"
 ---
 

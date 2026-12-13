@@ -3,9 +3,9 @@ title: "Section 1722C - Copayments: prohibition on collection of copayments for 
 usc_title: 38
 usc_section: "1722C"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1722C"
-generated_at: "2026-12-13T22:44:48.271Z"
+generated_at: "2026-12-13T22:46:10.276Z"
 status: "active"
 ---
 

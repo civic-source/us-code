@@ -3,9 +3,9 @@ title: "Section 12006 - Reports"
 usc_title: 42
 usc_section: "12006"
 chapter: 125
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12006"
-generated_at: "2026-12-13T22:44:59.901Z"
+generated_at: "2026-12-13T22:46:20.623Z"
 status: "active"
 ---
 

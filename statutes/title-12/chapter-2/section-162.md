@@ -3,9 +3,9 @@ title: "Section 162 - Repealed. Pub. L. 86–671, § 6, July 14, 1960, 74 Stat. 
 usc_title: 12
 usc_section: "162"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 162"
-generated_at: "2026-12-13T22:44:20.215Z"
+generated_at: "2026-12-13T22:45:42.768Z"
 status: "repealed"
 ---
 

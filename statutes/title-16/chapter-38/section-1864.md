@@ -3,9 +3,9 @@ title: "Section 1864 - Repealed. Pub. L. 117–328, div. S, title II, § 203(a),
 usc_title: 16
 usc_section: "1864"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1864"
-generated_at: "2026-12-13T22:44:29.259Z"
+generated_at: "2026-12-13T22:45:51.061Z"
 status: "repealed"
 ---
 

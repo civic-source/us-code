@@ -3,9 +3,9 @@ title: "Section 8457 - Use of petroleum and natural gas in combustors"
 usc_title: 42
 usc_section: "8457"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8457"
-generated_at: "2026-12-13T22:44:59.752Z"
+generated_at: "2026-12-13T22:46:20.479Z"
 status: "active"
 ---
 

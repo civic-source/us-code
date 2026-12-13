@@ -3,9 +3,9 @@ title: "Section 5196c - Grants for construction of emergency operations centers"
 usc_title: 42
 usc_section: "5196c"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5196c"
-generated_at: "2026-12-13T22:44:59.467Z"
+generated_at: "2026-12-13T22:46:20.179Z"
 status: "active"
 ---
 

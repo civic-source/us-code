@@ -3,9 +3,9 @@ title: "Section 2113 - World War II memorial in the District of Columbia"
 usc_title: 36
 usc_section: "2113"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2113"
-generated_at: "2026-12-13T22:44:47.217Z"
+generated_at: "2026-12-13T22:46:09.242Z"
 status: "active"
 ---
 

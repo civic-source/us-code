@@ -3,9 +3,9 @@ title: "Section 100 - Definitions"
 usc_title: 35
 usc_section: "100"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 100"
-generated_at: "2026-12-13T22:44:43.056Z"
+generated_at: "2026-12-13T22:46:05.391Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2412 - Prohibition on use of funds to induce out-of-State reloca
 usc_title: 20
 usc_section: "2412"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2412"
-generated_at: "2026-12-13T22:44:27.275Z"
+generated_at: "2026-12-13T22:45:48.940Z"
 status: "active"
 ---
 

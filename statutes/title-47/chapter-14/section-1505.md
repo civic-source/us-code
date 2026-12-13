@@ -3,9 +3,9 @@ title: "Section 1505 - Unlicensed services in guard bands"
 usc_title: 47
 usc_section: "1505"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1505"
-generated_at: "2026-12-13T22:45:02.334Z"
+generated_at: "2026-12-13T22:46:27.066Z"
 status: "active"
 ---
 

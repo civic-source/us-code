@@ -3,9 +3,9 @@ title: "Section 414 - Fees paid by residents"
 usc_title: 24
 usc_section: "414"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 414"
-generated_at: "2026-12-13T22:44:31.013Z"
+generated_at: "2026-12-13T22:45:53.375Z"
 status: "active"
 ---
 

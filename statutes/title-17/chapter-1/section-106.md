@@ -3,9 +3,9 @@ title: "Section 106 - Exclusive rights in copyrighted works"
 usc_title: 17
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 106"
-generated_at: "2026-12-13T22:44:23.996Z"
+generated_at: "2026-12-13T22:45:46.539Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 223 - Number of Federal reserve cities in district"
 usc_title: 12
 usc_section: "223"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 223"
-generated_at: "2026-12-13T22:44:20.220Z"
+generated_at: "2026-12-13T22:45:42.777Z"
 status: "active"
 ---
 

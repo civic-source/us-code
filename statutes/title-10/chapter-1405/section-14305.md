@@ -3,9 +3,9 @@ title: "Section 14305 - Establishment of promotion zones: mandatory consideratio
 usc_title: 10
 usc_section: "14305"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14305"
-generated_at: "2026-12-13T22:44:17.199Z"
+generated_at: "2026-12-13T22:45:39.558Z"
 status: "active"
 ---
 

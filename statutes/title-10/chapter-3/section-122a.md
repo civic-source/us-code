@@ -3,9 +3,9 @@ title: "Section 122a - Public availability of Department of Defense reports requ
 usc_title: 10
 usc_section: "122a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 122a"
-generated_at: "2026-12-13T22:44:16.029Z"
+generated_at: "2026-12-13T22:45:38.404Z"
 status: "active"
 ---
 

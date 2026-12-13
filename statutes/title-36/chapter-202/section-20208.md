@@ -3,9 +3,9 @@ title: "Section 20208 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "20208"
 chapter: 202
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20208"
-generated_at: "2026-12-13T22:44:47.224Z"
+generated_at: "2026-12-13T22:46:09.249Z"
 status: "active"
 ---
 

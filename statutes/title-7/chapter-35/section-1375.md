@@ -3,9 +3,9 @@ title: "Section 1375 - Regulations"
 usc_title: 7
 usc_section: "1375"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1375"
-generated_at: "2026-12-13T22:44:12.787Z"
+generated_at: "2026-12-13T22:45:35.557Z"
 status: "active"
 ---
 

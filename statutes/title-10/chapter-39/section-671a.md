@@ -3,9 +3,9 @@ title: "Section 671a - Members: service extension during war"
 usc_title: 10
 usc_section: "671a"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 671a"
-generated_at: "2026-12-13T22:44:16.190Z"
+generated_at: "2026-12-13T22:45:38.566Z"
 status: "active"
 ---
 

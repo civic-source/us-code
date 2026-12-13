@@ -3,9 +3,9 @@ title: "Section 1492 - Repealed. Pub. L. 105–34, title XI, § 1131(a), Aug. 5,
 usc_title: 26
 usc_section: "1492"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1492"
-generated_at: "2026-12-13T22:44:41.108Z"
+generated_at: "2026-12-13T22:46:03.484Z"
 status: "repealed"
 ---
 

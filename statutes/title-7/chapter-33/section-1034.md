@@ -3,9 +3,9 @@ title: "Section 1034 - Persons to whom mineral interests sold; conveyances"
 usc_title: 7
 usc_section: "1034"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1034"
-generated_at: "2026-12-13T22:44:12.762Z"
+generated_at: "2026-12-13T22:45:35.533Z"
 status: "active"
 ---
 

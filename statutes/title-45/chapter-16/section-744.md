@@ -3,9 +3,9 @@ title: "Section 744 - Termination and continuation of rail services"
 usc_title: 45
 usc_section: "744"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 744"
-generated_at: "2026-12-13T22:44:51.446Z"
+generated_at: "2026-12-13T22:46:21.243Z"
 status: "active"
 ---
 

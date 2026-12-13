@@ -3,9 +3,9 @@ title: "Section 46101 - General organization"
 usc_title: 46
 usc_section: "46101"
 chapter: 461
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 46101"
-generated_at: "2026-12-13T22:45:02.922Z"
+generated_at: "2026-12-13T22:46:23.787Z"
 status: "active"
 ---
 

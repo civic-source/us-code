@@ -3,9 +3,9 @@ title: "Section 2318 - Demonstration project for alternative trade adjustment as
 usc_title: 19
 usc_section: "2318"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2318"
-generated_at: "2026-12-13T22:44:25.888Z"
+generated_at: "2026-12-13T22:45:47.294Z"
 status: "active"
 ---
 

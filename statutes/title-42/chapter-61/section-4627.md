@@ -3,9 +3,9 @@ title: "Section 4627 - State required to furnish real property incident to Feder
 usc_title: 42
 usc_section: "4627"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4627"
-generated_at: "2026-12-13T22:44:59.398Z"
+generated_at: "2026-12-13T22:46:20.111Z"
 status: "active"
 ---
 

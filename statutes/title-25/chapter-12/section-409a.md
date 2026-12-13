@@ -3,9 +3,9 @@ title: "Section 409a - Sale of restricted lands; reinvestment in other restricte
 usc_title: 25
 usc_section: "409a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 409a"
-generated_at: "2026-12-13T22:44:31.553Z"
+generated_at: "2026-12-13T22:45:54.433Z"
 status: "active"
 ---
 

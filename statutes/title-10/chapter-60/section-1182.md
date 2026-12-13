@@ -3,9 +3,9 @@ title: "Section 1182 - Boards of inquiry"
 usc_title: 10
 usc_section: "1182"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1182"
-generated_at: "2026-12-13T22:44:16.383Z"
+generated_at: "2026-12-13T22:45:38.758Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1388 - Prohibition on disruptions of funerals of members or form
 usc_title: 18
 usc_section: "1388"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1388"
-generated_at: "2026-12-13T22:44:25.008Z"
+generated_at: "2026-12-13T22:45:51.940Z"
 status: "active"
 ---
 

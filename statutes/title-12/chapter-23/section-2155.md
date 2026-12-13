@@ -3,9 +3,9 @@ title: "Section 2155 - Liability of banks; United States not liable"
 usc_title: 12
 usc_section: "2155"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2155"
-generated_at: "2026-12-13T22:44:20.543Z"
+generated_at: "2026-12-13T22:45:43.086Z"
 status: "active"
 ---
 

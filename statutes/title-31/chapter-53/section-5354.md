@@ -3,9 +3,9 @@ title: "Section 5354 - Grants for fighting money laundering and related financia
 usc_title: 31
 usc_section: "5354"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5354"
-generated_at: "2026-12-13T22:44:43.598Z"
+generated_at: "2026-12-13T22:46:06.695Z"
 status: "active"
 ---
 

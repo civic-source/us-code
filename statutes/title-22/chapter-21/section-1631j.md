@@ -3,9 +3,9 @@ title: "Section 1631j - Fees of agents, attorneys, or representatives"
 usc_title: 22
 usc_section: "1631j"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1631j"
-generated_at: "2026-12-13T22:44:34.242Z"
+generated_at: "2026-12-13T22:45:56.805Z"
 status: "active"
 ---
 

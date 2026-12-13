@@ -3,9 +3,9 @@ title: "Section 541c - Lands where coal deposits have been reserved to the Unite
 usc_title: 30
 usc_section: "541c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 541c"
-generated_at: "2026-12-13T22:44:37.103Z"
+generated_at: "2026-12-13T22:45:58.971Z"
 status: "active"
 ---
 

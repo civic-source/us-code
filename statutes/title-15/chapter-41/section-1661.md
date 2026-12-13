@@ -3,9 +3,9 @@ title: "Section 1661 - Catalogs and multiple-page advertisements"
 usc_title: 15
 usc_section: "1661"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1661"
-generated_at: "2026-12-13T22:44:22.314Z"
+generated_at: "2026-12-13T22:45:44.813Z"
 status: "active"
 ---
 

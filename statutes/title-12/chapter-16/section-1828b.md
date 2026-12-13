@@ -3,9 +3,9 @@ title: "Section 1828b - Interagency data sharing"
 usc_title: 12
 usc_section: "1828b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1828b"
-generated_at: "2026-12-13T22:44:20.495Z"
+generated_at: "2026-12-13T22:45:43.038Z"
 status: "active"
 ---
 

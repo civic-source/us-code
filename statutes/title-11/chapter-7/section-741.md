@@ -3,9 +3,9 @@ title: "Section 741 - Definitions for this subchapter"
 usc_title: 11
 usc_section: "741"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 741"
-generated_at: "2026-12-13T22:44:19.243Z"
+generated_at: "2026-12-13T22:45:41.391Z"
 status: "active"
 ---
 

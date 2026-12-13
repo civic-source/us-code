@@ -3,9 +3,9 @@ title: "Section 57506 - Minimum selling price of vessels"
 usc_title: 46
 usc_section: "57506"
 chapter: 575
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57506"
-generated_at: "2026-12-13T22:45:02.997Z"
+generated_at: "2026-12-13T22:46:23.863Z"
 status: "active"
 ---
 

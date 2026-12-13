@@ -3,9 +3,9 @@ title: "Section 1358 - Eminent domain"
 usc_title: 28
 usc_section: "1358"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1358"
-generated_at: "2026-12-13T22:44:36.754Z"
+generated_at: "2026-12-13T22:46:00.199Z"
 status: "active"
 ---
 

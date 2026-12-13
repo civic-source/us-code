@@ -3,9 +3,9 @@ title: "Section 40701 - The Debbie Smith DNA Backlog Grant Program"
 usc_title: 34
 usc_section: "40701"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40701"
-generated_at: "2026-12-13T22:44:44.140Z"
+generated_at: "2026-12-13T22:46:06.141Z"
 status: "active"
 ---
 

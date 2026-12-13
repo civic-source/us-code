@@ -3,9 +3,9 @@ title: "Section 321d - Market names for catfish and ginseng"
 usc_title: 21
 usc_section: "321d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 321d"
-generated_at: "2026-12-13T22:44:32.646Z"
+generated_at: "2026-12-13T22:45:55.093Z"
 status: "active"
 ---
 

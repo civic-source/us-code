@@ -3,9 +3,9 @@ title: "Section 2155 - Export licensing procedures"
 usc_title: 42
 usc_section: "2155"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2155"
-generated_at: "2026-12-13T22:44:59.192Z"
+generated_at: "2026-12-13T22:46:19.902Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8007 - CPSC report"
 usc_title: 15
 usc_section: "8007"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8007"
-generated_at: "2026-12-13T22:44:22.519Z"
+generated_at: "2026-12-13T22:45:45.009Z"
 status: "active"
 ---
 

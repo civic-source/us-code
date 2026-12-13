@@ -3,9 +3,9 @@ title: "Section 3055 - Repealed. Pub. L. 93–29, title II, § 202, May 3, 1973,
 usc_title: 42
 usc_section: "3055"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3055"
-generated_at: "2026-12-13T22:44:59.289Z"
+generated_at: "2026-12-13T22:46:20.000Z"
 status: "repealed"
 ---
 

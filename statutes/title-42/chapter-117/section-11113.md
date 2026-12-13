@@ -3,9 +3,9 @@ title: "Section 11113 - Payment of reasonable attorneys’ fees and costs in def
 usc_title: 42
 usc_section: "11113"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11113"
-generated_at: "2026-12-13T22:44:59.869Z"
+generated_at: "2026-12-13T22:46:20.591Z"
 status: "active"
 ---
 

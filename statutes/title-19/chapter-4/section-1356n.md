@@ -3,9 +3,9 @@ title: "Section 1356n - Repealed. Pub. L. 105–362, title XIV, § 1401(a), Nov.
 usc_title: 19
 usc_section: "1356n"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1356n"
-generated_at: "2026-12-13T22:44:25.757Z"
+generated_at: "2026-12-13T22:45:47.167Z"
 status: "repealed"
 ---
 

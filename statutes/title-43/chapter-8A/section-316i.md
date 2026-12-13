@@ -3,9 +3,9 @@ title: "Section 316i - Assignment of leases"
 usc_title: 43
 usc_section: "316i"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 316i"
-generated_at: "2026-12-13T22:44:50.931Z"
+generated_at: "2026-12-13T22:46:13.886Z"
 status: "active"
 ---
 

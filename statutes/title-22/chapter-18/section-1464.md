@@ -3,9 +3,9 @@ title: "Section 1464 - Voice of America/Europe"
 usc_title: 22
 usc_section: "1464"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1464"
-generated_at: "2026-12-13T22:44:34.228Z"
+generated_at: "2026-12-13T22:45:56.791Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 313 - Evaluation Officers"
 usc_title: 5
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 313"
-generated_at: "2026-12-13T22:44:08.782Z"
+generated_at: "2026-12-13T22:45:31.207Z"
 status: "active"
 ---
 

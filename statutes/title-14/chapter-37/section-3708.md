@@ -3,9 +3,9 @@ title: "Section 3708 - Temporary members of the Reserve; certificate of honorabl
 usc_title: 14
 usc_section: "3708"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3708"
-generated_at: "2026-12-13T22:44:19.016Z"
+generated_at: "2026-12-13T22:45:41.823Z"
 status: "active"
 ---
 

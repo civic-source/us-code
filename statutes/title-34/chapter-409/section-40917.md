@@ -3,9 +3,9 @@ title: "Section 40917 - Implementation plan"
 usc_title: 34
 usc_section: "40917"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40917"
-generated_at: "2026-12-13T22:44:44.147Z"
+generated_at: "2026-12-13T22:46:06.148Z"
 status: "active"
 ---
 

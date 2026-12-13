@@ -3,9 +3,9 @@ title: "Section 2304 - Separability"
 usc_title: 33
 usc_section: "2304"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2304"
-generated_at: "2026-12-13T22:44:44.988Z"
+generated_at: "2026-12-13T22:46:07.443Z"
 status: "active"
 ---
 

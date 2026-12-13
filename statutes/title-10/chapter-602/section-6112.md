@@ -3,9 +3,9 @@ title: "Section 6112 - Portfolio management framework for National Nuclear Secur
 usc_title: 10
 usc_section: "6112"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6112"
-generated_at: "2026-12-13T22:44:16.898Z"
+generated_at: "2026-12-13T22:45:39.268Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 729 - Repealed. June 14, 1926, ch. 578, § 5, as added June 4, 1
 usc_title: 43
 usc_section: "729"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 729"
-generated_at: "2026-12-13T22:44:50.984Z"
+generated_at: "2026-12-13T22:46:13.946Z"
 status: "repealed"
 ---
 

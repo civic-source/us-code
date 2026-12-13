@@ -3,9 +3,9 @@ title: "Section 1252 - Repealed. Pub. L. 100–352, § 1, June 27, 1988, 102 Sta
 usc_title: 28
 usc_section: "1252"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1252"
-generated_at: "2026-12-13T22:44:36.745Z"
+generated_at: "2026-12-13T22:46:00.188Z"
 status: "repealed"
 ---
 

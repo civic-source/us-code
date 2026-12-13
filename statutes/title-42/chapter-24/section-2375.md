@@ -3,9 +3,9 @@ title: "Section 2375 - Gift of utility to city; charges and terms for utilities 
 usc_title: 42
 usc_section: "2375"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2375"
-generated_at: "2026-12-13T22:44:59.230Z"
+generated_at: "2026-12-13T22:46:19.941Z"
 status: "active"
 ---
 

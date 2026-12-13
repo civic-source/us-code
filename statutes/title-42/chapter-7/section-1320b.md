@@ -3,9 +3,9 @@ title: "Section 1320b - Repealed. Pub. L. 93–647, § 3(e)(1), Jan. 4, 1975, 88
 usc_title: 42
 usc_section: "1320b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1320b"
-generated_at: "2026-12-13T22:44:58.439Z"
+generated_at: "2026-12-13T22:46:19.134Z"
 status: "repealed"
 ---
 

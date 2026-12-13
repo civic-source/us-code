@@ -3,9 +3,9 @@ title: "Section 2207a - Reports to Congress on obligation and expenditure"
 usc_title: 7
 usc_section: "2207a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2207a"
-generated_at: "2026-12-13T22:44:12.995Z"
+generated_at: "2026-12-13T22:45:35.769Z"
 status: "active"
 ---
 

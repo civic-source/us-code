@@ -3,9 +3,9 @@ title: "Section 44907 - Security standards at foreign airports"
 usc_title: 49
 usc_section: "44907"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44907"
-generated_at: "2026-12-13T22:45:05.505Z"
+generated_at: "2026-12-13T22:46:25.533Z"
 status: "active"
 ---
 

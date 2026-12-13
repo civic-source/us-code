@@ -3,9 +3,9 @@ title: "Section 56104 - Penalty for false statements"
 usc_title: 46
 usc_section: "56104"
 chapter: 561
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 56104"
-generated_at: "2026-12-13T22:45:02.990Z"
+generated_at: "2026-12-13T22:46:23.853Z"
 status: "active"
 ---
 

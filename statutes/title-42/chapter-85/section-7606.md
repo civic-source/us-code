@@ -3,9 +3,9 @@ title: "Section 7606 - Federal procurement"
 usc_title: 42
 usc_section: "7606"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7606"
-generated_at: "2026-12-13T22:44:59.700Z"
+generated_at: "2026-12-13T22:46:20.424Z"
 status: "active"
 ---
 

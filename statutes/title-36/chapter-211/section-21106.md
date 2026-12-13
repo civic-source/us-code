@@ -3,9 +3,9 @@ title: "Section 21106 - Powers"
 usc_title: 36
 usc_section: "21106"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21106"
-generated_at: "2026-12-13T22:44:47.235Z"
+generated_at: "2026-12-13T22:46:09.259Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13107 - Authorization of appropriations"
 usc_title: 46
 usc_section: "13107"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 13107"
-generated_at: "2026-12-13T22:45:02.888Z"
+generated_at: "2026-12-13T22:46:23.752Z"
 status: "active"
 ---
 

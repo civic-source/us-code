@@ -3,9 +3,9 @@ title: "Section 579 - Removal from a promotion list"
 usc_title: 10
 usc_section: "579"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 579"
-generated_at: "2026-12-13T22:44:16.165Z"
+generated_at: "2026-12-13T22:45:38.540Z"
 status: "active"
 ---
 

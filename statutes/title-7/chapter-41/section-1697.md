@@ -3,9 +3,9 @@ title: "Section 1697 - Repealed. Pub. L. 89–808, § 2(D), Nov. 11, 1966, 80 St
 usc_title: 7
 usc_section: "1697"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1697"
-generated_at: "2026-12-13T22:44:12.862Z"
+generated_at: "2026-12-13T22:45:35.635Z"
 status: "repealed"
 ---
 

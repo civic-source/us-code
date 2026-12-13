@@ -3,9 +3,9 @@ title: "Section 1853 - Trees cut or injured"
 usc_title: 18
 usc_section: "1853"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1853"
-generated_at: "2026-12-13T22:44:25.031Z"
+generated_at: "2026-12-13T22:45:51.964Z"
 status: "active"
 ---
 

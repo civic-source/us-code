@@ -3,9 +3,9 @@ title: "Section 6701 - Transfer of rights and authorities of Pennsylvania Avenue
 usc_title: 40
 usc_section: "6701"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6701"
-generated_at: "2026-12-13T22:44:46.849Z"
+generated_at: "2026-12-13T22:46:10.893Z"
 status: "active"
 ---
 

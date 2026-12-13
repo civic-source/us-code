@@ -3,9 +3,9 @@ title: "Section 961 - Functions transferred under 1977 amendments"
 usc_title: 30
 usc_section: "961"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 961"
-generated_at: "2026-12-13T22:44:37.124Z"
+generated_at: "2026-12-13T22:45:58.994Z"
 status: "active"
 ---
 

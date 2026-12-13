@@ -3,9 +3,9 @@ title: "Section 293 - Sale of lands purchased for day school or other Indian adm
 usc_title: 25
 usc_section: "293"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 293"
-generated_at: "2026-12-13T22:44:31.537Z"
+generated_at: "2026-12-13T22:45:54.416Z"
 status: "active"
 ---
 

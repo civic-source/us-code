@@ -3,9 +3,9 @@ title: "Section 4423 - Repealed. Pub. L. 119–60, div. A, title VIII, § 811(a)
 usc_title: 10
 usc_section: "4423"
 chapter: 327
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4423"
-generated_at: "2026-12-13T22:44:16.843Z"
+generated_at: "2026-12-13T22:45:39.210Z"
 status: "repealed"
 ---
 

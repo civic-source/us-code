@@ -3,9 +3,9 @@ title: "Section 1247 - Repealed. Pub. L. 108–357, title IV, § 413(a)(2), (3),
 usc_title: 26
 usc_section: "1247"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1247"
-generated_at: "2026-12-13T22:44:41.055Z"
+generated_at: "2026-12-13T22:46:03.429Z"
 status: "repealed"
 ---
 

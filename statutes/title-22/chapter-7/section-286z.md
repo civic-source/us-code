@@ -3,9 +3,9 @@ title: "Section 286z - Collection and exchange of information on monetary and fi
 usc_title: 22
 usc_section: "286z"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286z"
-generated_at: "2026-12-13T22:44:34.173Z"
+generated_at: "2026-12-13T22:45:56.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7221i - Definitions"
 usc_title: 20
 usc_section: "7221i"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7221i"
-generated_at: "2026-12-13T22:44:27.377Z"
+generated_at: "2026-12-13T22:45:49.045Z"
 status: "active"
 ---
 

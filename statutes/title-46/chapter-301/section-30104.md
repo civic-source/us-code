@@ -3,9 +3,9 @@ title: "Section 30104 - Personal injury to or death of seamen"
 usc_title: 46
 usc_section: "30104"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30104"
-generated_at: "2026-12-13T22:45:02.893Z"
+generated_at: "2026-12-13T22:46:23.758Z"
 status: "active"
 ---
 

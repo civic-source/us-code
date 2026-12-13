@@ -3,9 +3,9 @@ title: "Section 8412 - Identifying opportunities for recreation"
 usc_title: 16
 usc_section: "8412"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8412"
-generated_at: "2026-12-13T22:44:29.430Z"
+generated_at: "2026-12-13T22:45:51.221Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 625 - Inapplicability of certain requirements to catfish"
 usc_title: 21
 usc_section: "625"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 625"
-generated_at: "2026-12-13T22:44:32.811Z"
+generated_at: "2026-12-13T22:45:55.256Z"
 status: "active"
 ---
 

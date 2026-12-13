@@ -3,9 +3,9 @@ title: "Section 11311 - Establishment"
 usc_title: 42
 usc_section: "11311"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11311"
-generated_at: "2026-12-13T22:44:59.874Z"
+generated_at: "2026-12-13T22:46:20.596Z"
 status: "active"
 ---
 

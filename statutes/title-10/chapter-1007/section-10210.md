@@ -3,9 +3,9 @@ title: "Section 10210 - Dissemination of information"
 usc_title: 10
 usc_section: "10210"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10210"
-generated_at: "2026-12-13T22:44:17.151Z"
+generated_at: "2026-12-13T22:45:39.516Z"
 status: "active"
 ---
 

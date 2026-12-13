@@ -3,9 +3,9 @@ title: "Section 165 - Combatant commands: administration and support"
 usc_title: 10
 usc_section: "165"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 165"
-generated_at: "2026-12-13T22:44:16.065Z"
+generated_at: "2026-12-13T22:45:38.440Z"
 status: "active"
 ---
 

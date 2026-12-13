@@ -3,9 +3,9 @@ title: "Section 792 - Repealed. Pub. L. 97–164, title I, § 121(b), Apr. 2, 19
 usc_title: 28
 usc_section: "792"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 792"
-generated_at: "2026-12-13T22:44:36.739Z"
+generated_at: "2026-12-13T22:46:00.183Z"
 status: "repealed"
 ---
 

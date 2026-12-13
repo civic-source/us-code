@@ -3,9 +3,9 @@ title: "Section 5322 - Council authority"
 usc_title: 12
 usc_section: "5322"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5322"
-generated_at: "2026-12-13T22:44:20.665Z"
+generated_at: "2026-12-13T22:45:43.206Z"
 status: "active"
 ---
 

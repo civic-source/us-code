@@ -3,9 +3,9 @@ title: "Section 2477 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Sta
 usc_title: 42
 usc_section: "2477"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2477"
-generated_at: "2026-12-13T22:44:59.234Z"
+generated_at: "2026-12-13T22:46:19.944Z"
 status: "repealed"
 ---
 

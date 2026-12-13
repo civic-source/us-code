@@ -3,9 +3,9 @@ title: "Section 96 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 St
 usc_title: 42
 usc_section: "96"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 96"
-generated_at: "2026-12-13T22:44:57.702Z"
+generated_at: "2026-12-13T22:46:18.420Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6933 - Office of Risk Management"
 usc_title: 7
 usc_section: "6933"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6933"
-generated_at: "2026-12-13T22:44:13.120Z"
+generated_at: "2026-12-13T22:45:35.894Z"
 status: "active"
 ---
 

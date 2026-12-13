@@ -3,9 +3,9 @@ title: "Section 8022 - Office of Naval Research: duties"
 usc_title: 10
 usc_section: "8022"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8022"
-generated_at: "2026-12-13T22:44:16.983Z"
+generated_at: "2026-12-13T22:45:39.354Z"
 status: "active"
 ---
 

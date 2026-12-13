@@ -3,9 +3,9 @@ title: "Section 6704 - Grants providing State or local contributions required un
 usc_title: 42
 usc_section: "6704"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6704"
-generated_at: "2026-12-13T22:44:59.580Z"
+generated_at: "2026-12-13T22:46:20.307Z"
 status: "active"
 ---
 

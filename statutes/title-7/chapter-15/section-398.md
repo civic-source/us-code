@@ -3,9 +3,9 @@ title: "Section 398 - Purchase and testing of serums or analogous products; diss
 usc_title: 7
 usc_section: "398"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 398"
-generated_at: "2026-12-13T22:44:12.712Z"
+generated_at: "2026-12-13T22:45:35.480Z"
 status: "active"
 ---
 

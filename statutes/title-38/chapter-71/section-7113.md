@@ -3,9 +3,9 @@ title: "Section 7113 - Evidentiary record before the Board of Veterans’ Appeal
 usc_title: 38
 usc_section: "7113"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7113"
-generated_at: "2026-12-13T22:44:48.477Z"
+generated_at: "2026-12-13T22:46:10.471Z"
 status: "active"
 ---
 

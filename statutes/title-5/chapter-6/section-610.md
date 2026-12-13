@@ -3,9 +3,9 @@ title: "Section 610 - Periodic review of rules"
 usc_title: 5
 usc_section: "610"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 610"
-generated_at: "2026-12-13T22:44:08.841Z"
+generated_at: "2026-12-13T22:45:31.271Z"
 status: "active"
 ---
 

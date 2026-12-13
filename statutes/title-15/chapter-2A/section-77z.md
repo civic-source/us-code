@@ -3,9 +3,9 @@ title: "Section 77z - Separability"
 usc_title: 15
 usc_section: "77z"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77z"
-generated_at: "2026-12-13T22:44:21.960Z"
+generated_at: "2026-12-13T22:45:44.484Z"
 status: "active"
 ---
 

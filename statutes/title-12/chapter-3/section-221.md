@@ -3,9 +3,9 @@ title: "Section 221 - Definitions"
 usc_title: 12
 usc_section: "221"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 221"
-generated_at: "2026-12-13T22:44:20.220Z"
+generated_at: "2026-12-13T22:45:42.773Z"
 status: "active"
 ---
 

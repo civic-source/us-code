@@ -3,9 +3,9 @@ title: "Section 350j - Targeting of inspection resources for domestic facilities
 usc_title: 21
 usc_section: "350j"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 350j"
-generated_at: "2026-12-13T22:44:32.669Z"
+generated_at: "2026-12-13T22:45:55.119Z"
 status: "active"
 ---
 

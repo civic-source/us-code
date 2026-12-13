@@ -3,9 +3,9 @@ title: "Section 40904 - Compensation by common carriers"
 usc_title: 46
 usc_section: "40904"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 40904"
-generated_at: "2026-12-13T22:45:02.912Z"
+generated_at: "2026-12-13T22:46:23.776Z"
 status: "active"
 ---
 

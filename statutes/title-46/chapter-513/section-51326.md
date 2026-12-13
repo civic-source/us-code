@@ -3,9 +3,9 @@ title: "Section 51326 - Student advisory board at the United States Merchant Mar
 usc_title: 46
 usc_section: "51326"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51326"
-generated_at: "2026-12-13T22:45:02.940Z"
+generated_at: "2026-12-13T22:46:23.805Z"
 status: "active"
 ---
 

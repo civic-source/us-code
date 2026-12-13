@@ -3,9 +3,9 @@ title: "Section 1505 - Environmental review criteria"
 usc_title: 33
 usc_section: "1505"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1505"
-generated_at: "2026-12-13T22:44:44.946Z"
+generated_at: "2026-12-13T22:46:07.402Z"
 status: "active"
 ---
 

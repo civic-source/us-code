@@ -3,9 +3,9 @@ title: "Section 103 - Applicability of chapters"
 usc_title: 11
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:19.194Z"
+generated_at: "2026-12-13T22:45:41.344Z"
 status: "active"
 ---
 

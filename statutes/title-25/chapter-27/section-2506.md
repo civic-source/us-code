@@ -3,9 +3,9 @@ title: "Section 2506 - Payment of grants; investment of funds"
 usc_title: 25
 usc_section: "2506"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2506"
-generated_at: "2026-12-13T22:44:31.658Z"
+generated_at: "2026-12-13T22:45:54.535Z"
 status: "active"
 ---
 

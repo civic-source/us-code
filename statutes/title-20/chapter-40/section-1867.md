@@ -3,9 +3,9 @@ title: "Section 1867 - Repealed. Pub. L. 95–561, title III, § 301(b)(1)(G), (
 usc_title: 20
 usc_section: "1867"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1867"
-generated_at: "2026-12-13T22:44:27.241Z"
+generated_at: "2026-12-13T22:45:48.923Z"
 status: "repealed"
 ---
 

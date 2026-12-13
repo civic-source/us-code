@@ -3,9 +3,9 @@ title: "Section 8763 - Useless ordnance material: disposition of proceeds on sal
 usc_title: 10
 usc_section: "8763"
 chapter: 875
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8763"
-generated_at: "2026-12-13T22:44:17.068Z"
+generated_at: "2026-12-13T22:45:39.436Z"
 status: "active"
 ---
 

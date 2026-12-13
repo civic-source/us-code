@@ -3,9 +3,9 @@ title: "Section 40105 - Governing body"
 usc_title: 36
 usc_section: "40105"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40105"
-generated_at: "2026-12-13T22:44:47.256Z"
+generated_at: "2026-12-13T22:46:09.278Z"
 status: "active"
 ---
 

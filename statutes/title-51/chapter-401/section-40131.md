@@ -3,9 +3,9 @@ title: "Section 40131 - Aeronautics scholarships"
 usc_title: 51
 usc_section: "40131"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40131"
-generated_at: "2026-12-13T22:45:08.084Z"
+generated_at: "2026-12-13T22:46:28.422Z"
 status: "active"
 ---
 

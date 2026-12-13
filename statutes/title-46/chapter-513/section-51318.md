@@ -3,9 +3,9 @@ title: "Section 51318 - Policy on sexual harassment, dating violence, domestic v
 usc_title: 46
 usc_section: "51318"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51318"
-generated_at: "2026-12-13T22:45:02.937Z"
+generated_at: "2026-12-13T22:46:23.803Z"
 status: "active"
 ---
 

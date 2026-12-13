@@ -3,9 +3,9 @@ title: "Section 3707 - National Science Foundation Cooperative Research Centers"
 usc_title: 15
 usc_section: "3707"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3707"
-generated_at: "2026-12-13T22:44:22.434Z"
+generated_at: "2026-12-13T22:45:44.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1110 - Repealed. Pub. L. 115–334, title VI, § 6603(2), Dec. 2
 usc_title: 47
 usc_section: "1110"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1110"
-generated_at: "2026-12-13T22:45:02.324Z"
+generated_at: "2026-12-13T22:46:27.053Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3749 - Revolving fund"
 usc_title: 38
 usc_section: "3749"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3749"
-generated_at: "2026-12-13T22:44:48.417Z"
+generated_at: "2026-12-13T22:46:10.417Z"
 status: "active"
 ---
 

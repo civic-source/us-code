@@ -3,9 +3,9 @@ title: "Section 1284 - Existing State jurisdiction and responsibilities"
 usc_title: 16
 usc_section: "1284"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1284"
-generated_at: "2026-12-13T22:44:29.171Z"
+generated_at: "2026-12-13T22:45:50.971Z"
 status: "active"
 ---
 

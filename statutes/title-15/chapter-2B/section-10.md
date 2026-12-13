@@ -3,9 +3,9 @@ title: "Section 10 - Registration and regulation of security-based swap dealers 
 usc_title: 15
 usc_section: "10"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 10"
-generated_at: "2026-12-13T22:44:22.011Z"
+generated_at: "2026-12-13T22:45:44.530Z"
 status: "active"
 ---
 

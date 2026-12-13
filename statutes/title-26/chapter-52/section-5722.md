@@ -3,9 +3,9 @@ title: "Section 5722 - Reports"
 usc_title: 26
 usc_section: "5722"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5722"
-generated_at: "2026-12-13T22:44:41.316Z"
+generated_at: "2026-12-13T22:46:03.701Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 430 - Repealed. July 31, 1945, ch. 334, § 5, 59 Stat. 508"
 usc_title: 33
 usc_section: "430"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 430"
-generated_at: "2026-12-13T22:44:44.803Z"
+generated_at: "2026-12-13T22:46:07.254Z"
 status: "repealed"
 ---
 

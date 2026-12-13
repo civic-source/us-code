@@ -3,9 +3,9 @@ title: "Section 3640 - Administrative matters"
 usc_title: 16
 usc_section: "3640"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3640"
-generated_at: "2026-12-13T22:44:29.324Z"
+generated_at: "2026-12-13T22:45:51.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5522 - National Aeronautics and Space Administration activities"
 usc_title: 15
 usc_section: "5522"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5522"
-generated_at: "2026-12-13T22:44:22.473Z"
+generated_at: "2026-12-13T22:45:44.964Z"
 status: "active"
 ---
 

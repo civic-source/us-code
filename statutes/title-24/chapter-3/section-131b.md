@@ -3,9 +3,9 @@ title: "Section 131b - Omitted"
 usc_title: 24
 usc_section: "131b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 131b"
-generated_at: "2026-12-13T22:44:31.003Z"
+generated_at: "2026-12-13T22:45:53.365Z"
 status: "omitted"
 ---
 

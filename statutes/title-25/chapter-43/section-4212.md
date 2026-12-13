@@ -3,9 +3,9 @@ title: "Section 4212 - Training and technical assistance"
 usc_title: 25
 usc_section: "4212"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4212"
-generated_at: "2026-12-13T22:44:31.699Z"
+generated_at: "2026-12-13T22:45:54.577Z"
 status: "active"
 ---
 

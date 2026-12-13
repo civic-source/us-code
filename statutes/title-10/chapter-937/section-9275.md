@@ -3,9 +3,9 @@ title: "Section 9275 - Medal of honor; Air Force cross; distinguished-service me
 usc_title: 10
 usc_section: "9275"
 chapter: 937
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9275"
-generated_at: "2026-12-13T22:44:17.106Z"
+generated_at: "2026-12-13T22:45:39.474Z"
 status: "active"
 ---
 

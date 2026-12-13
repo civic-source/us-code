@@ -3,9 +3,9 @@ title: "Section 636 - Jurisdiction, powers, and temporary assignment"
 usc_title: 28
 usc_section: "636"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 636"
-generated_at: "2026-12-13T22:44:36.733Z"
+generated_at: "2026-12-13T22:46:00.177Z"
 status: "active"
 ---
 

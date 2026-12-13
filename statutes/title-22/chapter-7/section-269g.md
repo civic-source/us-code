@@ -3,9 +3,9 @@ title: "Section 269g - Private International Law Conference at The Hague and Pri
 usc_title: 22
 usc_section: "269g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 269g"
-generated_at: "2026-12-13T22:44:34.148Z"
+generated_at: "2026-12-13T22:45:56.710Z"
 status: "active"
 ---
 

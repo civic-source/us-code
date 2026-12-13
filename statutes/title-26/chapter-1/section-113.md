@@ -3,9 +3,9 @@ title: "Section 113 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(7), Nov
 usc_title: 26
 usc_section: "113"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 113"
-generated_at: "2026-12-13T22:44:40.532Z"
+generated_at: "2026-12-13T22:46:02.916Z"
 status: "repealed"
 ---
 

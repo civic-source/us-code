@@ -3,9 +3,9 @@ title: "Section 580d - Use of Forest Service structures or improvements and land
 usc_title: 16
 usc_section: "580d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580d"
-generated_at: "2026-12-13T22:44:28.984Z"
+generated_at: "2026-12-13T22:45:50.778Z"
 status: "active"
 ---
 

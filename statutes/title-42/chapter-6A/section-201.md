@@ -3,9 +3,9 @@ title: "Section 201 - Definitions"
 usc_title: 42
 usc_section: "201"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 201"
-generated_at: "2026-12-13T22:44:57.710Z"
+generated_at: "2026-12-13T22:46:18.423Z"
 status: "active"
 ---
 

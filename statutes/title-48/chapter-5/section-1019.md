@@ -3,9 +3,9 @@ title: "Section 1019 - Omitted"
 usc_title: 48
 usc_section: "1019"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1019"
-generated_at: "2026-12-13T22:45:05.990Z"
+generated_at: "2026-12-13T22:46:23.102Z"
 status: "omitted"
 ---
 

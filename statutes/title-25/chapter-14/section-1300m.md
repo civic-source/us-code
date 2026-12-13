@@ -3,9 +3,9 @@ title: "Section 1300m - Omitted"
 usc_title: 25
 usc_section: "1300m"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1300m"
-generated_at: "2026-12-13T22:44:31.586Z"
+generated_at: "2026-12-13T22:45:54.465Z"
 status: "omitted"
 ---
 

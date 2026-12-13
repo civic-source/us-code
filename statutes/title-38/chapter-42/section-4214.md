@@ -3,9 +3,9 @@ title: "Section 4214 - Employment within the Federal Government"
 usc_title: 38
 usc_section: "4214"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4214"
-generated_at: "2026-12-13T22:44:48.434Z"
+generated_at: "2026-12-13T22:46:10.431Z"
 status: "active"
 ---
 

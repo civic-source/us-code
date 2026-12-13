@@ -3,9 +3,9 @@ title: "Section 3456 - Commercial product and commercial service determinations 
 usc_title: 10
 usc_section: "3456"
 chapter: 247
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3456"
-generated_at: "2026-12-13T22:44:16.764Z"
+generated_at: "2026-12-13T22:45:39.133Z"
 status: "active"
 ---
 

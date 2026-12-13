@@ -3,9 +3,9 @@ title: "Section 1735g - Mortgage relief for homeowners who are unemployed as res
 usc_title: 12
 usc_section: "1735g"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1735g"
-generated_at: "2026-12-13T22:44:20.414Z"
+generated_at: "2026-12-13T22:45:42.959Z"
 status: "active"
 ---
 

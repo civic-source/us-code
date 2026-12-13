@@ -3,9 +3,9 @@ title: "Section 5306 - Criminal activities involving grants, contracts, etc.; pe
 usc_title: 25
 usc_section: "5306"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5306"
-generated_at: "2026-12-13T22:44:31.715Z"
+generated_at: "2026-12-13T22:45:54.591Z"
 status: "active"
 ---
 

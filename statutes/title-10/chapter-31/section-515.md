@@ -3,9 +3,9 @@ title: "Section 515 - Reenlistment after discharge as warrant officer"
 usc_title: 10
 usc_section: "515"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 515"
-generated_at: "2026-12-13T22:44:16.153Z"
+generated_at: "2026-12-13T22:45:38.528Z"
 status: "active"
 ---
 

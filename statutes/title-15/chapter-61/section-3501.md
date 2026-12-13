@@ -3,9 +3,9 @@ title: "Section 3501 - Exclusive territorial licenses to manufacture, distribute
 usc_title: 15
 usc_section: "3501"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3501"
-generated_at: "2026-12-13T22:44:22.427Z"
+generated_at: "2026-12-13T22:45:44.921Z"
 status: "active"
 ---
 

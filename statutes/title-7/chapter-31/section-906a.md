@@ -3,9 +3,9 @@ title: "Section 906a - Use of funds outside the United States or its territories
 usc_title: 7
 usc_section: "906a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 906a"
-generated_at: "2026-12-13T22:44:12.745Z"
+generated_at: "2026-12-13T22:45:35.515Z"
 status: "active"
 ---
 

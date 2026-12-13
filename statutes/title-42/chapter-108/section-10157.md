@@ -3,9 +3,9 @@ title: "Section 10157 - Transportation"
 usc_title: 42
 usc_section: "10157"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10157"
-generated_at: "2026-12-13T22:44:59.840Z"
+generated_at: "2026-12-13T22:46:20.563Z"
 status: "active"
 ---
 

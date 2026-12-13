@@ -3,9 +3,9 @@ title: "Section 63 - Penalties; acts of agents deemed acts of principals"
 usc_title: 21
 usc_section: "63"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 63"
-generated_at: "2026-12-13T22:44:32.629Z"
+generated_at: "2026-12-13T22:45:55.082Z"
 status: "active"
 ---
 

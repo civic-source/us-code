@@ -3,9 +3,9 @@ title: "Section 824d - Rates and charges; schedules; suspension of new rates; au
 usc_title: 16
 usc_section: "824d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824d"
-generated_at: "2026-12-13T22:44:29.075Z"
+generated_at: "2026-12-13T22:45:50.872Z"
 status: "active"
 ---
 

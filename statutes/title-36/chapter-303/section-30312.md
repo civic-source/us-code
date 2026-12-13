@@ -3,9 +3,9 @@ title: "Section 30312 - Distribution of assets on dissolution or final liquidati
 usc_title: 36
 usc_section: "30312"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30312"
-generated_at: "2026-12-13T22:44:47.250Z"
+generated_at: "2026-12-13T22:46:09.273Z"
 status: "active"
 ---
 

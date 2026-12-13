@@ -3,9 +3,9 @@ title: "Section 4558 - Voluntary agreements and plans of action for preparedness
 usc_title: 50
 usc_section: "4558"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4558"
-generated_at: "2026-12-13T22:45:03.924Z"
+generated_at: "2026-12-13T22:46:26.643Z"
 status: "active"
 ---
 

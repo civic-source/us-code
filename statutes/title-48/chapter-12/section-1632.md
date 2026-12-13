@@ -3,9 +3,9 @@ title: "Section 1632 - Repealed. Pub. L. 90–496, § 14, Aug. 23, 1968, 82 Stat
 usc_title: 48
 usc_section: "1632"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1632"
-generated_at: "2026-12-13T22:45:06.020Z"
+generated_at: "2026-12-13T22:46:23.135Z"
 status: "repealed"
 ---
 

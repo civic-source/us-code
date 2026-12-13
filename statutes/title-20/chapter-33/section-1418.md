@@ -3,9 +3,9 @@ title: "Section 1418 - Program information"
 usc_title: 20
 usc_section: "1418"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1418"
-generated_at: "2026-12-13T22:44:27.228Z"
+generated_at: "2026-12-13T22:45:48.909Z"
 status: "active"
 ---
 

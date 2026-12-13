@@ -3,9 +3,9 @@ title: "Section 6473 - Reform of asylum policy"
 usc_title: 22
 usc_section: "6473"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6473"
-generated_at: "2026-12-13T22:44:34.653Z"
+generated_at: "2026-12-13T22:45:57.236Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1735c - General Insurance Fund"
 usc_title: 12
 usc_section: "1735c"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1735c"
-generated_at: "2026-12-13T22:44:20.410Z"
+generated_at: "2026-12-13T22:45:42.955Z"
 status: "active"
 ---
 

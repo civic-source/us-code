@@ -3,9 +3,9 @@ title: "Section 6428B - 2021 recovery rebates to individuals"
 usc_title: 26
 usc_section: "6428B"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6428B"
-generated_at: "2026-12-13T22:44:41.430Z"
+generated_at: "2026-12-13T22:46:03.821Z"
 status: "active"
 ---
 

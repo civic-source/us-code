@@ -3,9 +3,9 @@ title: "Section 5001 - Provisions for carrying mail"
 usc_title: 39
 usc_section: "5001"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 5001"
-generated_at: "2026-12-13T22:44:46.496Z"
+generated_at: "2026-12-13T22:46:08.880Z"
 status: "active"
 ---
 

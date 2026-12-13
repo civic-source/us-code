@@ -3,9 +3,9 @@ title: "Section 6616 - Admissible evidence ultimate issue in State courts"
 usc_title: 15
 usc_section: "6616"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6616"
-generated_at: "2026-12-13T22:44:22.486Z"
+generated_at: "2026-12-13T22:45:44.978Z"
 status: "active"
 ---
 

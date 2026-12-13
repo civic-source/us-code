@@ -3,9 +3,9 @@ title: "Section 5501 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "5501"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5501"
-generated_at: "2026-12-13T22:44:59.498Z"
+generated_at: "2026-12-13T22:46:20.209Z"
 status: "active"
 ---
 

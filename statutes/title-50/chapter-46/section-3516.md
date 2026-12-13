@@ -3,9 +3,9 @@ title: "Section 3516 - Health benefits for certain former spouses of Central Int
 usc_title: 50
 usc_section: "3516"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3516"
-generated_at: "2026-12-13T22:45:03.864Z"
+generated_at: "2026-12-13T22:46:26.583Z"
 status: "active"
 ---
 

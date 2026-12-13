@@ -3,9 +3,9 @@ title: "Section 3424 - Nonreimbursed costs"
 usc_title: 22
 usc_section: "3424"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3424"
-generated_at: "2026-12-13T22:44:34.527Z"
+generated_at: "2026-12-13T22:45:57.100Z"
 status: "active"
 ---
 

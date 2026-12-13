@@ -3,9 +3,9 @@ title: "Section 948b - Military commissions generally"
 usc_title: 10
 usc_section: "948b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 948b"
-generated_at: "2026-12-13T22:44:16.260Z"
+generated_at: "2026-12-13T22:45:38.635Z"
 status: "active"
 ---
 

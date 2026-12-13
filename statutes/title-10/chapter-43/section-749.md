@@ -3,9 +3,9 @@ title: "Section 749 - Command: commissioned officers in same grade or correspond
 usc_title: 10
 usc_section: "749"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 749"
-generated_at: "2026-12-13T22:44:16.201Z"
+generated_at: "2026-12-13T22:45:38.577Z"
 status: "active"
 ---
 

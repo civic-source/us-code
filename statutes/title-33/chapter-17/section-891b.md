@@ -3,9 +3,9 @@ title: "Section 891b - Fleet replacement and modernization Plan"
 usc_title: 33
 usc_section: "891b"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 891b"
-generated_at: "2026-12-13T22:44:44.856Z"
+generated_at: "2026-12-13T22:46:07.309Z"
 status: "active"
 ---
 

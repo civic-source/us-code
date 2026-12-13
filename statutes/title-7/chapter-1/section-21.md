@@ -3,9 +3,9 @@ title: "Section 21 - Registered futures associations"
 usc_title: 7
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 21"
-generated_at: "2026-12-13T22:44:12.643Z"
+generated_at: "2026-12-13T22:45:35.410Z"
 status: "active"
 ---
 

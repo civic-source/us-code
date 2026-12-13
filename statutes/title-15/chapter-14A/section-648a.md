@@ -3,9 +3,9 @@ title: "Section 648a - Repealed. Pub. L. 102–140, title VI, § 609(e), Oct. 28
 usc_title: 15
 usc_section: "648a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 648a"
-generated_at: "2026-12-13T22:44:22.176Z"
+generated_at: "2026-12-13T22:45:44.687Z"
 status: "repealed"
 ---
 

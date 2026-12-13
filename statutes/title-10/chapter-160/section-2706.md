@@ -3,9 +3,9 @@ title: "Section 2706 - Repealed. Pub. L. 112–81, div. A, title X, § 1061(22)(
 usc_title: 10
 usc_section: "2706"
 chapter: 160
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2706"
-generated_at: "2026-12-13T22:44:16.676Z"
+generated_at: "2026-12-13T22:45:39.048Z"
 status: "repealed"
 ---
 

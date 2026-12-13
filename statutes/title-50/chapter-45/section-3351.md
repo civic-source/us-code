@@ -3,9 +3,9 @@ title: "Section 3351 - Improving quality of information in background investigat
 usc_title: 50
 usc_section: "3351"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3351"
-generated_at: "2026-12-13T22:45:03.845Z"
+generated_at: "2026-12-13T22:46:26.564Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2084 - Office of Trade"
 usc_title: 19
 usc_section: "2084"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2084"
-generated_at: "2026-12-13T22:44:25.847Z"
+generated_at: "2026-12-13T22:45:47.251Z"
 status: "active"
 ---
 

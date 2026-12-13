@@ -3,9 +3,9 @@ title: "Section 9404 - Aviation students: detail of enlisted members of Air Forc
 usc_title: 10
 usc_section: "9404"
 chapter: 951
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9404"
-generated_at: "2026-12-13T22:44:17.117Z"
+generated_at: "2026-12-13T22:45:39.483Z"
 status: "active"
 ---
 

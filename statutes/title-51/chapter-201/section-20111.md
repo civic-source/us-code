@@ -3,9 +3,9 @@ title: "Section 20111 - National Aeronautics and Space Administration"
 usc_title: 51
 usc_section: "20111"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20111"
-generated_at: "2026-12-13T22:45:08.064Z"
+generated_at: "2026-12-13T22:46:28.394Z"
 status: "active"
 ---
 

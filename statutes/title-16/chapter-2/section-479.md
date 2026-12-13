@@ -3,9 +3,9 @@ title: "Section 479 - Sites for schools and churches"
 usc_title: 16
 usc_section: "479"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 479"
-generated_at: "2026-12-13T22:44:28.945Z"
+generated_at: "2026-12-13T22:45:50.738Z"
 status: "active"
 ---
 

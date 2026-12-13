@@ -3,9 +3,9 @@ title: "Section 733 - Documents and reports ordered by Members of Congress; fran
 usc_title: 44
 usc_section: "733"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 733"
-generated_at: "2026-12-13T22:44:50.538Z"
+generated_at: "2026-12-13T22:46:21.473Z"
 status: "active"
 ---
 

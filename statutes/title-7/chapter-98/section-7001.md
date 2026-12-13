@@ -3,9 +3,9 @@ title: "Section 7001 - Conforming amendments relating to National Appeals Divisi
 usc_title: 7
 usc_section: "7001"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7001"
-generated_at: "2026-12-13T22:44:13.126Z"
+generated_at: "2026-12-13T22:45:35.900Z"
 status: "active"
 ---
 

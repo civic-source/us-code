@@ -3,9 +3,9 @@ title: "Section 22912 - Annual report"
 usc_title: 36
 usc_section: "22912"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22912"
-generated_at: "2026-12-13T22:44:47.246Z"
+generated_at: "2026-12-13T22:46:09.269Z"
 status: "active"
 ---
 

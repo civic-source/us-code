@@ -3,9 +3,9 @@ title: "Section 2346a - Real estate administrative fees"
 usc_title: 33
 usc_section: "2346a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2346a"
-generated_at: "2026-12-13T22:44:45.004Z"
+generated_at: "2026-12-13T22:46:07.460Z"
 status: "active"
 ---
 

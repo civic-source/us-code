@@ -3,9 +3,9 @@ title: "Section 650e - Repealed. Pub. L. 103–429, § 8(6), Oct. 31, 1994, 108 
 usc_title: 45
 usc_section: "650e"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 650e"
-generated_at: "2026-12-13T22:44:51.432Z"
+generated_at: "2026-12-13T22:46:21.233Z"
 status: "repealed"
 ---
 

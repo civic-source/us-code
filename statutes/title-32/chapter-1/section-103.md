@@ -3,9 +3,9 @@ title: "Section 103 - Branches and organizations"
 usc_title: 32
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:44.198Z"
+generated_at: "2026-12-13T22:46:05.594Z"
 status: "active"
 ---
 

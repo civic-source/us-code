@@ -3,9 +3,9 @@ title: "Section 303 - Special pay: veterinarians"
 usc_title: 37
 usc_section: "303"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 303"
-generated_at: "2026-12-13T22:44:48.776Z"
+generated_at: "2026-12-13T22:46:11.159Z"
 status: "active"
 ---
 

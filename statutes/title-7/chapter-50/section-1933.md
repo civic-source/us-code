@@ -3,9 +3,9 @@ title: "Section 1933 - Guaranteed rural housing loans; Hawaiian home lands"
 usc_title: 7
 usc_section: "1933"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1933"
-generated_at: "2026-12-13T22:44:12.902Z"
+generated_at: "2026-12-13T22:45:35.676Z"
 status: "active"
 ---
 

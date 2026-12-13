@@ -3,9 +3,9 @@ title: "Section 6249a - Implementation"
 usc_title: 42
 usc_section: "6249a"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6249a"
-generated_at: "2026-12-13T22:44:59.530Z"
+generated_at: "2026-12-13T22:46:20.241Z"
 status: "active"
 ---
 

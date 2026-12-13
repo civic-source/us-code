@@ -3,9 +3,9 @@ title: "Section 6338 - Certificate of sale; deed of real property"
 usc_title: 26
 usc_section: "6338"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6338"
-generated_at: "2026-12-13T22:44:41.404Z"
+generated_at: "2026-12-13T22:46:03.794Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41111 - Simplified procedure to apply for, amend, modify, suspen
 usc_title: 49
 usc_section: "41111"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41111"
-generated_at: "2026-12-13T22:45:05.382Z"
+generated_at: "2026-12-13T22:46:25.405Z"
 status: "active"
 ---
 

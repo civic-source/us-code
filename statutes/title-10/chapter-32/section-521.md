@@ -3,9 +3,9 @@ title: "Section 521 - Authority to prescribe total strengths of officers on acti
 usc_title: 10
 usc_section: "521"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 521"
-generated_at: "2026-12-13T22:44:16.155Z"
+generated_at: "2026-12-13T22:45:38.531Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8004 - Appointment and compensation of staff"
 usc_title: 26
 usc_section: "8004"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 8004"
-generated_at: "2026-12-13T22:44:41.545Z"
+generated_at: "2026-12-13T22:46:03.965Z"
 status: "active"
 ---
 

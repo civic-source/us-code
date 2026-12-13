@@ -3,9 +3,9 @@ title: "Section 868 - Fees part of United States revenues"
 usc_title: 48
 usc_section: "868"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 868"
-generated_at: "2026-12-13T22:45:05.988Z"
+generated_at: "2026-12-13T22:46:23.100Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2307 - Form and contents of contracts, mortgages, and other inst
 usc_title: 42
 usc_section: "2307"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2307"
-generated_at: "2026-12-13T22:44:59.228Z"
+generated_at: "2026-12-13T22:46:19.938Z"
 status: "active"
 ---
 

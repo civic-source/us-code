@@ -3,9 +3,9 @@ title: "Section 2735 - Settlement: final and conclusive"
 usc_title: 10
 usc_section: "2735"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2735"
-generated_at: "2026-12-13T22:44:16.683Z"
+generated_at: "2026-12-13T22:45:39.054Z"
 status: "active"
 ---
 

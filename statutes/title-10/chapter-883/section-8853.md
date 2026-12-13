@@ -3,9 +3,9 @@ title: "Section 8853 - Court in which proceedings brought"
 usc_title: 10
 usc_section: "8853"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8853"
-generated_at: "2026-12-13T22:44:17.074Z"
+generated_at: "2026-12-13T22:45:39.444Z"
 status: "active"
 ---
 

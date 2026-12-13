@@ -3,9 +3,9 @@ title: "Section 315p - Repealed. Pub. L. 94–579, title VII, § 705(a), Oct. 21
 usc_title: 43
 usc_section: "315p"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315p"
-generated_at: "2026-12-13T22:44:50.930Z"
+generated_at: "2026-12-13T22:46:13.885Z"
 status: "repealed"
 ---
 

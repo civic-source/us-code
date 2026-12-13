@@ -3,9 +3,9 @@ title: "Section 40316 - National Crime Prevention and Privacy Compact"
 usc_title: 34
 usc_section: "40316"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40316"
-generated_at: "2026-12-13T22:44:44.139Z"
+generated_at: "2026-12-13T22:46:06.140Z"
 status: "active"
 ---
 

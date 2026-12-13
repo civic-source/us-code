@@ -3,9 +3,9 @@ title: "Section 1483 - Restrictions on loss of nationality"
 usc_title: 8
 usc_section: "1483"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1483"
-generated_at: "2026-12-13T22:44:11.471Z"
+generated_at: "2026-12-13T22:45:34.166Z"
 status: "active"
 ---
 

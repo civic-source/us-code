@@ -3,9 +3,9 @@ title: "Section 564 - Administration of sexual assault forensic examination kits
 usc_title: 14
 usc_section: "564"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 564"
-generated_at: "2026-12-13T22:44:18.967Z"
+generated_at: "2026-12-13T22:45:41.775Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2244 - Effect of chapter on other laws"
 usc_title: 43
 usc_section: "2244"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2244"
-generated_at: "2026-12-13T22:44:51.082Z"
+generated_at: "2026-12-13T22:46:14.044Z"
 status: "active"
 ---
 

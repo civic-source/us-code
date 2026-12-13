@@ -3,9 +3,9 @@ title: "Section 2661 - Procurement of information for corporations, firms and in
 usc_title: 22
 usc_section: "2661"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2661"
-generated_at: "2026-12-13T22:44:34.452Z"
+generated_at: "2026-12-13T22:45:57.011Z"
 status: "active"
 ---
 

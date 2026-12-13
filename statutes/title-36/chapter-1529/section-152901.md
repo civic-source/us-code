@@ -3,9 +3,9 @@ title: "Section 152901 - Definition"
 usc_title: 36
 usc_section: "152901"
 chapter: 1529
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152901"
-generated_at: "2026-12-13T22:44:47.317Z"
+generated_at: "2026-12-13T22:46:09.337Z"
 status: "active"
 ---
 

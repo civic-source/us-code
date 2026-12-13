@@ -3,9 +3,9 @@ title: "Section 558b - Exchange of land or property"
 usc_title: 33
 usc_section: "558b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 558b"
-generated_at: "2026-12-13T22:44:44.816Z"
+generated_at: "2026-12-13T22:46:07.268Z"
 status: "active"
 ---
 

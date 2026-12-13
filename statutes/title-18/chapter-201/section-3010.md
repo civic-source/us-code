@@ -3,9 +3,9 @@ title: "Section 3010 - Exceptions unnecessary—(Rule)"
 usc_title: 18
 usc_section: "3010"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3010"
-generated_at: "2026-12-13T22:44:25.093Z"
+generated_at: "2026-12-13T22:45:52.025Z"
 status: "active"
 ---
 

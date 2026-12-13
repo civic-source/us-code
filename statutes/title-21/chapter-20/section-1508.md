@@ -3,9 +3,9 @@ title: "Section 1508 - Repealed. Pub. L. 100–690, title I, § 1009, Nov. 18, 1
 usc_title: 21
 usc_section: "1508"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1508"
-generated_at: "2026-12-13T22:44:32.858Z"
+generated_at: "2026-12-13T22:45:55.302Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6992g - Repealed. Pub. L. 105–362, title V, § 501(h)(1)(A), N
 usc_title: 42
 usc_section: "6992g"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6992g"
-generated_at: "2026-12-13T22:44:59.616Z"
+generated_at: "2026-12-13T22:46:20.343Z"
 status: "repealed"
 ---
 

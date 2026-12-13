@@ -3,9 +3,9 @@ title: "Section 2862 - Turn-key selection procedures"
 usc_title: 10
 usc_section: "2862"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2862"
-generated_at: "2026-12-13T22:44:16.711Z"
+generated_at: "2026-12-13T22:45:39.083Z"
 status: "active"
 ---
 

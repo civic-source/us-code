@@ -3,9 +3,9 @@ title: "Section 953 - Administration of oaths and acknowledgments"
 usc_title: 28
 usc_section: "953"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 953"
-generated_at: "2026-12-13T22:44:36.740Z"
+generated_at: "2026-12-13T22:46:00.184Z"
 status: "active"
 ---
 

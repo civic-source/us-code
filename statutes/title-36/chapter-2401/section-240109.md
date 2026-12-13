@@ -3,9 +3,9 @@ title: "Section 240109 - Records and inspection"
 usc_title: 36
 usc_section: "240109"
 chapter: 2401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 240109"
-generated_at: "2026-12-13T22:44:47.360Z"
+generated_at: "2026-12-13T22:46:09.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10209 - Clothing allowances"
 usc_title: 5
 usc_section: "10209"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 10209"
-generated_at: "2026-12-13T22:44:09.225Z"
+generated_at: "2026-12-13T22:45:31.656Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1854 - Action by Secretary"
 usc_title: 16
 usc_section: "1854"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1854"
-generated_at: "2026-12-13T22:44:29.250Z"
+generated_at: "2026-12-13T22:45:51.052Z"
 status: "active"
 ---
 

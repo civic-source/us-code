@@ -3,9 +3,9 @@ title: "Section 2298a - Databases of Corps recreational sites"
 usc_title: 33
 usc_section: "2298a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2298a"
-generated_at: "2026-12-13T22:44:44.987Z"
+generated_at: "2026-12-13T22:46:07.443Z"
 status: "active"
 ---
 

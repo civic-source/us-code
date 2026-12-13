@@ -3,9 +3,9 @@ title: "Section 1965 - Repealed. Pub. L. 95–334, title I, § 120, Aug. 4, 1978
 usc_title: 7
 usc_section: "1965"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1965"
-generated_at: "2026-12-13T22:44:12.907Z"
+generated_at: "2026-12-13T22:45:35.681Z"
 status: "repealed"
 ---
 

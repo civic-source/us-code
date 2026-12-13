@@ -3,9 +3,9 @@ title: "Section 508 - Special rules with respect to section 501(c)(3) organizati
 usc_title: 26
 usc_section: "508"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 508"
-generated_at: "2026-12-13T22:44:40.871Z"
+generated_at: "2026-12-13T22:46:03.245Z"
 status: "active"
 ---
 

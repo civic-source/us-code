@@ -3,9 +3,9 @@ title: "Section 11712 - Rule of construction"
 usc_title: 42
 usc_section: "11712"
 chapter: 122
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11712"
-generated_at: "2026-12-13T22:44:59.896Z"
+generated_at: "2026-12-13T22:46:20.618Z"
 status: "active"
 ---
 

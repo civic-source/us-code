@@ -3,9 +3,9 @@ title: "Section 9865 - Repealed. Pub. L. 103–382, title III, § 391(w), Oct. 2
 usc_title: 42
 usc_section: "9865"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9865"
-generated_at: "2026-12-13T22:44:59.828Z"
+generated_at: "2026-12-13T22:46:20.551Z"
 status: "repealed"
 ---
 

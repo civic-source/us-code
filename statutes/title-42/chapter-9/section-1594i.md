@@ -3,9 +3,9 @@ title: "Section 1594i - Repealed. Pub. L. 97–214, § 7(3), (5), (9), (17), Jul
 usc_title: 42
 usc_section: "1594i"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1594i"
-generated_at: "2026-12-13T22:44:59.019Z"
+generated_at: "2026-12-13T22:46:19.748Z"
 status: "repealed"
 ---
 

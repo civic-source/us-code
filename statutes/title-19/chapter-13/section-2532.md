@@ -3,9 +3,9 @@ title: "Section 2532 - Federal standards-related activities"
 usc_title: 19
 usc_section: "2532"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2532"
-generated_at: "2026-12-13T22:44:25.924Z"
+generated_at: "2026-12-13T22:45:47.328Z"
 status: "active"
 ---
 

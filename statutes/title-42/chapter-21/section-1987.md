@@ -3,9 +3,9 @@ title: "Section 1987 - Prosecution of violation of certain laws"
 usc_title: 42
 usc_section: "1987"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1987"
-generated_at: "2026-12-13T22:44:59.144Z"
+generated_at: "2026-12-13T22:46:19.853Z"
 status: "active"
 ---
 

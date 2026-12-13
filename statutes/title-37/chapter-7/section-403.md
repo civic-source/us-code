@@ -3,9 +3,9 @@ title: "Section 403 - Basic allowance for housing"
 usc_title: 37
 usc_section: "403"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 403"
-generated_at: "2026-12-13T22:44:48.810Z"
+generated_at: "2026-12-13T22:46:11.191Z"
 status: "active"
 ---
 

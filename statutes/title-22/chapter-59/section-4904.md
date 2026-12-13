@@ -3,9 +3,9 @@ title: "Section 4904 - Secretary of State"
 usc_title: 22
 usc_section: "4904"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4904"
-generated_at: "2026-12-13T22:44:34.601Z"
+generated_at: "2026-12-13T22:45:57.188Z"
 status: "active"
 ---
 

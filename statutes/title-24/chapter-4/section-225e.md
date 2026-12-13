@@ -3,9 +3,9 @@ title: "Section 225e - Conditions of employment for former employees of Hospital
 usc_title: 24
 usc_section: "225e"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 225e"
-generated_at: "2026-12-13T22:44:31.008Z"
+generated_at: "2026-12-13T22:45:53.369Z"
 status: "active"
 ---
 

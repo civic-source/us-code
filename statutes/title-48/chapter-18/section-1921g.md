@@ -3,9 +3,9 @@ title: "Section 1921g - Compensatory adjustments"
 usc_title: 48
 usc_section: "1921g"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1921g"
-generated_at: "2026-12-13T22:45:06.074Z"
+generated_at: "2026-12-13T22:46:23.195Z"
 status: "active"
 ---
 

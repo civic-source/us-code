@@ -3,9 +3,9 @@ title: "Section 824a - Art. 24a. Special trial counsel"
 usc_title: 10
 usc_section: "824a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 824a"
-generated_at: "2026-12-13T22:44:16.218Z"
+generated_at: "2026-12-13T22:45:38.594Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3016 - Administrative subpoenas"
 usc_title: 39
 usc_section: "3016"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3016"
-generated_at: "2026-12-13T22:44:46.479Z"
+generated_at: "2026-12-13T22:46:08.870Z"
 status: "active"
 ---
 

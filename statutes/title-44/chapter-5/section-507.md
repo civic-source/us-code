@@ -3,9 +3,9 @@ title: "Section 507 - Orders for printing to be acted upon within one year"
 usc_title: 44
 usc_section: "507"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 507"
-generated_at: "2026-12-13T22:44:50.529Z"
+generated_at: "2026-12-13T22:46:21.470Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 706 - Allotments: commissioned officers of the National Oceanic 
 usc_title: 37
 usc_section: "706"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 706"
-generated_at: "2026-12-13T22:44:48.838Z"
+generated_at: "2026-12-13T22:46:11.216Z"
 status: "active"
 ---
 

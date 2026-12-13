@@ -3,9 +3,9 @@ title: "Section 6 - Limitation of term “products of American fisheries”"
 usc_title: 1
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 6"
-generated_at: "2026-12-13T22:44:07.135Z"
+generated_at: "2026-12-13T22:45:30.131Z"
 status: "active"
 ---
 

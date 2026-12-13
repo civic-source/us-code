@@ -3,9 +3,9 @@ title: "Section 1484 - Insurance of loans for housing and related facilities for
 usc_title: 42
 usc_section: "1484"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1484"
-generated_at: "2026-12-13T22:44:58.993Z"
+generated_at: "2026-12-13T22:46:19.721Z"
 status: "active"
 ---
 

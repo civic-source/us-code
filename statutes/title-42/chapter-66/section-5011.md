@@ -3,9 +3,9 @@ title: "Section 5011 - Grants and contracts for individual service projects"
 usc_title: 42
 usc_section: "5011"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5011"
-generated_at: "2026-12-13T22:44:59.417Z"
+generated_at: "2026-12-13T22:46:20.129Z"
 status: "active"
 ---
 

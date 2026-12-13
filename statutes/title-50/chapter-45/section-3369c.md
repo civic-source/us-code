@@ -3,9 +3,9 @@ title: "Section 3369c - Notification of an active measures campaign"
 usc_title: 50
 usc_section: "3369c"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3369c"
-generated_at: "2026-12-13T22:45:03.851Z"
+generated_at: "2026-12-13T22:46:26.570Z"
 status: "active"
 ---
 

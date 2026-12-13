@@ -3,9 +3,9 @@ title: "Section 2639 - Burden of proof; evidence of value"
 usc_title: 28
 usc_section: "2639"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2639"
-generated_at: "2026-12-13T22:44:36.823Z"
+generated_at: "2026-12-13T22:46:00.262Z"
 status: "active"
 ---
 

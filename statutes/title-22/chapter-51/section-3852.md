@@ -3,9 +3,9 @@ title: "Section 3852 - Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(
 usc_title: 22
 usc_section: "3852"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3852"
-generated_at: "2026-12-13T22:44:34.542Z"
+generated_at: "2026-12-13T22:45:57.115Z"
 status: "repealed"
 ---
 

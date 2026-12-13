@@ -3,9 +3,9 @@ title: "Section 17507 - Savings"
 usc_title: 40
 usc_section: "17507"
 chapter: 175
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17507"
-generated_at: "2026-12-13T22:44:46.902Z"
+generated_at: "2026-12-13T22:46:10.936Z"
 status: "active"
 ---
 

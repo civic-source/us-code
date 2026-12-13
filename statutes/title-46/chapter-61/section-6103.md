@@ -3,9 +3,9 @@ title: "Section 6103 - Penalty"
 usc_title: 46
 usc_section: "6103"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 6103"
-generated_at: "2026-12-13T22:45:02.846Z"
+generated_at: "2026-12-13T22:46:23.709Z"
 status: "active"
 ---
 

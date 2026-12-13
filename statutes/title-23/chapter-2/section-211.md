@@ -3,9 +3,9 @@ title: "Section 211 - Repealed. Pub. L. 100–17, title I, § 133(e)(1), Apr. 2,
 usc_title: 23
 usc_section: "211"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 211"
-generated_at: "2026-12-13T22:44:32.086Z"
+generated_at: "2026-12-13T22:45:53.954Z"
 status: "repealed"
 ---
 

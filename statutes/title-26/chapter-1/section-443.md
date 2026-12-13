@@ -3,9 +3,9 @@ title: "Section 443 - Returns for a period of less than 12 months"
 usc_title: 26
 usc_section: "443"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 443"
-generated_at: "2026-12-13T22:44:40.833Z"
+generated_at: "2026-12-13T22:46:03.206Z"
 status: "active"
 ---
 

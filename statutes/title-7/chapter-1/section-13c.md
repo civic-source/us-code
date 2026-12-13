@@ -3,9 +3,9 @@ title: "Section 13c - Responsibility as principal; minor violations"
 usc_title: 7
 usc_section: "13c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 13c"
-generated_at: "2026-12-13T22:44:12.640Z"
+generated_at: "2026-12-13T22:45:35.407Z"
 status: "active"
 ---
 

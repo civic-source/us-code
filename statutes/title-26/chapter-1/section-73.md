@@ -3,9 +3,9 @@ title: "Section 73 - Services of child"
 usc_title: 26
 usc_section: "73"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 73"
-generated_at: "2026-12-13T22:44:40.510Z"
+generated_at: "2026-12-13T22:46:02.892Z"
 status: "active"
 ---
 

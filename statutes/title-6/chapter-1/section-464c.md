@@ -3,9 +3,9 @@ title: "Section 464c - Student housing"
 usc_title: 6
 usc_section: "464c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 464c"
-generated_at: "2026-12-13T22:44:10.913Z"
+generated_at: "2026-12-13T22:45:39.938Z"
 status: "active"
 ---
 

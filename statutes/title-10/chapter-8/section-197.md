@@ -3,9 +3,9 @@ title: "Section 197 - Defense Logistics Agency: fees charged for logistics infor
 usc_title: 10
 usc_section: "197"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 197"
-generated_at: "2026-12-13T22:44:16.082Z"
+generated_at: "2026-12-13T22:45:38.457Z"
 status: "active"
 ---
 

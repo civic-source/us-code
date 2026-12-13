@@ -3,9 +3,9 @@ title: "Section 912 - Extension of time for repayment of loans"
 usc_title: 7
 usc_section: "912"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 912"
-generated_at: "2026-12-13T22:44:12.745Z"
+generated_at: "2026-12-13T22:45:35.516Z"
 status: "active"
 ---
 

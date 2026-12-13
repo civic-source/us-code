@@ -3,9 +3,9 @@ title: "Section 216 - Repealed. Pub. L. 97–164, title I, § 106, Apr. 2, 1982,
 usc_title: 28
 usc_section: "216"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 216"
-generated_at: "2026-12-13T22:44:36.666Z"
+generated_at: "2026-12-13T22:46:00.114Z"
 status: "repealed"
 ---
 

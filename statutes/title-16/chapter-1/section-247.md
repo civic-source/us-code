@@ -3,9 +3,9 @@ title: "Section 247 - Homestead, mineral, and other rights un­affected"
 usc_title: 16
 usc_section: "247"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 247"
-generated_at: "2026-12-13T22:44:28.742Z"
+generated_at: "2026-12-13T22:45:50.526Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4532 - Repealed. Pub. L. 98–181, title I [title IV, § 474(e)]
 usc_title: 42
 usc_section: "4532"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4532"
-generated_at: "2026-12-13T22:44:59.394Z"
+generated_at: "2026-12-13T22:46:20.107Z"
 status: "repealed"
 ---
 

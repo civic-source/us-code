@@ -3,9 +3,9 @@ title: "Section 254s - Native Hawaiian Health Scholarships"
 usc_title: 42
 usc_section: "254s"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254s"
-generated_at: "2026-12-13T22:44:57.824Z"
+generated_at: "2026-12-13T22:46:18.542Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 939 - Art. 139. Redress of injuries to property"
 usc_title: 10
 usc_section: "939"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 939"
-generated_at: "2026-12-13T22:44:16.257Z"
+generated_at: "2026-12-13T22:45:38.631Z"
 status: "active"
 ---
 

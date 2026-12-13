@@ -3,9 +3,9 @@ title: "Section 444 - Dumping at other place than designated dumping grounds; pe
 usc_title: 33
 usc_section: "444"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 444"
-generated_at: "2026-12-13T22:44:44.803Z"
+generated_at: "2026-12-13T22:46:07.255Z"
 status: "active"
 ---
 

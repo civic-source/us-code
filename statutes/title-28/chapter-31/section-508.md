@@ -3,9 +3,9 @@ title: "Section 508 - Vacancies"
 usc_title: 28
 usc_section: "508"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 508"
-generated_at: "2026-12-13T22:44:36.690Z"
+generated_at: "2026-12-13T22:46:00.136Z"
 status: "active"
 ---
 

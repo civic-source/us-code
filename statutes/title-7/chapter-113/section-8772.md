@@ -3,9 +3,9 @@ title: "Section 8772 - Dairy forward pricing program"
 usc_title: 7
 usc_section: "8772"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8772"
-generated_at: "2026-12-13T22:44:13.197Z"
+generated_at: "2026-12-13T22:45:35.972Z"
 status: "active"
 ---
 

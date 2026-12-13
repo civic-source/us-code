@@ -3,9 +3,9 @@ title: "Section 12616 - Training"
 usc_title: 42
 usc_section: "12616"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12616"
-generated_at: "2026-12-13T22:44:59.932Z"
+generated_at: "2026-12-13T22:46:20.652Z"
 status: "active"
 ---
 

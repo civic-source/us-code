@@ -3,9 +3,9 @@ title: "Section 152 - Regulation of length of towlines"
 usc_title: 33
 usc_section: "152"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 152"
-generated_at: "2026-12-13T22:44:44.788Z"
+generated_at: "2026-12-13T22:46:07.238Z"
 status: "active"
 ---
 

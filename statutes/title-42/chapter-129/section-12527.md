@@ -3,9 +3,9 @@ title: "Section 12527 - Participation of students and teachers from private scho
 usc_title: 42
 usc_section: "12527"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12527"
-generated_at: "2026-12-13T22:44:59.918Z"
+generated_at: "2026-12-13T22:46:20.641Z"
 status: "active"
 ---
 

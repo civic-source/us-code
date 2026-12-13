@@ -3,9 +3,9 @@ title: "Section 8903 - Release from Militia duty upon order to active duty in re
 usc_title: 10
 usc_section: "8903"
 chapter: 887
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8903"
-generated_at: "2026-12-13T22:44:17.081Z"
+generated_at: "2026-12-13T22:45:39.451Z"
 status: "active"
 ---
 

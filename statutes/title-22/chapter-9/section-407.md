@@ -3,9 +3,9 @@ title: "Section 407 - Repealed. Aug. 13, 1953, ch. 434, § 2, 67 Stat. 577"
 usc_title: 22
 usc_section: "407"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 407"
-generated_at: "2026-12-13T22:44:34.205Z"
+generated_at: "2026-12-13T22:45:56.769Z"
 status: "repealed"
 ---
 

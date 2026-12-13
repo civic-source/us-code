@@ -3,9 +3,9 @@ title: "Section 3057 - Rule violations and civil sanctions"
 usc_title: 15
 usc_section: "3057"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3057"
-generated_at: "2026-12-13T22:44:22.419Z"
+generated_at: "2026-12-13T22:45:44.913Z"
 status: "active"
 ---
 

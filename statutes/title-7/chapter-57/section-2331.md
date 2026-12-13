@@ -3,9 +3,9 @@ title: "Section 2331 - Copies for public libraries"
 usc_title: 7
 usc_section: "2331"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2331"
-generated_at: "2026-12-13T22:44:13.010Z"
+generated_at: "2026-12-13T22:45:35.786Z"
 status: "active"
 ---
 

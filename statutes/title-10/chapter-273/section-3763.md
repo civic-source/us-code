@@ -3,9 +3,9 @@ title: "Section 3763 - Bid and proposal costs: allowable costs"
 usc_title: 10
 usc_section: "3763"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3763"
-generated_at: "2026-12-13T22:44:16.778Z"
+generated_at: "2026-12-13T22:45:39.148Z"
 status: "active"
 ---
 

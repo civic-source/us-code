@@ -3,9 +3,9 @@ title: "Section 341 - Repealed. Pub. L. 108–27, title III, § 302(e)(4)(A), Ma
 usc_title: 26
 usc_section: "341"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 341"
-generated_at: "2026-12-13T22:44:40.720Z"
+generated_at: "2026-12-13T22:46:03.090Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 836a - Rules governing issuance of license"
 usc_title: 16
 usc_section: "836a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 836a"
-generated_at: "2026-12-13T22:44:29.098Z"
+generated_at: "2026-12-13T22:45:50.895Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5811 - Establishment of Energy Research and Development Administ
 usc_title: 42
 usc_section: "5811"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5811"
-generated_at: "2026-12-13T22:44:59.504Z"
+generated_at: "2026-12-13T22:46:20.215Z"
 status: "active"
 ---
 

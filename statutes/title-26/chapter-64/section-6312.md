@@ -3,9 +3,9 @@ title: "Section 6312 - Repealed. Pub. L. 92–5, title I, § 4(a)(2), Mar. 17, 1
 usc_title: 26
 usc_section: "6312"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6312"
-generated_at: "2026-12-13T22:44:41.396Z"
+generated_at: "2026-12-13T22:46:03.786Z"
 status: "repealed"
 ---
 

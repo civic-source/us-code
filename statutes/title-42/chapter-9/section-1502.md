@@ -3,9 +3,9 @@ title: "Section 1502 - Initiation and development of projects; jurisdiction; acq
 usc_title: 42
 usc_section: "1502"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1502"
-generated_at: "2026-12-13T22:44:59.005Z"
+generated_at: "2026-12-13T22:46:19.737Z"
 status: "active"
 ---
 

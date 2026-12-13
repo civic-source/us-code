@@ -3,9 +3,9 @@ title: "Section 196 - Deduction for certain unused business credits"
 usc_title: 26
 usc_section: "196"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 196"
-generated_at: "2026-12-13T22:44:40.663Z"
+generated_at: "2026-12-13T22:46:03.031Z"
 status: "active"
 ---
 

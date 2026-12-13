@@ -3,9 +3,9 @@ title: "Section 5935 - Repealed. Pub. L. 113–79, title VII, § 7407, Feb. 7, 2
 usc_title: 7
 usc_section: "5935"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5935"
-generated_at: "2026-12-13T22:44:13.095Z"
+generated_at: "2026-12-13T22:45:35.869Z"
 status: "repealed"
 ---
 

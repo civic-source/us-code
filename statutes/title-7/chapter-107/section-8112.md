@@ -3,9 +3,9 @@ title: "Section 8112 - Repealed. Pub. L. 113–79, title IX, § 9011, Feb. 7, 20
 usc_title: 7
 usc_section: "8112"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8112"
-generated_at: "2026-12-13T22:44:13.180Z"
+generated_at: "2026-12-13T22:45:35.955Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7511 - Definitions; application"
 usc_title: 5
 usc_section: "7511"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7511"
-generated_at: "2026-12-13T22:44:09.083Z"
+generated_at: "2026-12-13T22:45:31.517Z"
 status: "active"
 ---
 

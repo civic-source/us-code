@@ -3,9 +3,9 @@ title: "Section 2473a - Repealed. Pub. L. 96–470, title I, § 118(b), Oct. 19,
 usc_title: 42
 usc_section: "2473a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2473a"
-generated_at: "2026-12-13T22:44:59.233Z"
+generated_at: "2026-12-13T22:46:19.944Z"
 status: "repealed"
 ---
 

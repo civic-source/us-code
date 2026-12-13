@@ -3,9 +3,9 @@ title: "Section 6213 - Continuation of processing, treatment, and disposal of le
 usc_title: 10
 usc_section: "6213"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6213"
-generated_at: "2026-12-13T22:44:16.907Z"
+generated_at: "2026-12-13T22:45:39.278Z"
 status: "active"
 ---
 

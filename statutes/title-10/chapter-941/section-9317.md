@@ -3,9 +3,9 @@ title: "Section 9317 - Thirty years or more: regular enlisted members"
 usc_title: 10
 usc_section: "9317"
 chapter: 941
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9317"
-generated_at: "2026-12-13T22:44:17.109Z"
+generated_at: "2026-12-13T22:45:39.476Z"
 status: "active"
 ---
 

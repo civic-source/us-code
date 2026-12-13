@@ -3,9 +3,9 @@ title: "Section 946 - Art. 146. Military Justice Review Panel"
 usc_title: 10
 usc_section: "946"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 946"
-generated_at: "2026-12-13T22:44:16.259Z"
+generated_at: "2026-12-13T22:45:38.634Z"
 status: "active"
 ---
 

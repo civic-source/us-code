@@ -3,9 +3,9 @@ title: "Section 256c - Forfeiture of property used in hunting, fishing, etc."
 usc_title: 16
 usc_section: "256c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 256c"
-generated_at: "2026-12-13T22:44:28.744Z"
+generated_at: "2026-12-13T22:45:50.528Z"
 status: "active"
 ---
 

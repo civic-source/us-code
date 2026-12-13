@@ -3,9 +3,9 @@ title: "Section 173 - Circulation expenditures"
 usc_title: 26
 usc_section: "173"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 173"
-generated_at: "2026-12-13T22:44:40.653Z"
+generated_at: "2026-12-13T22:46:03.022Z"
 status: "active"
 ---
 

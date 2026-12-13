@@ -3,9 +3,9 @@ title: "Section 2333 - Irrigation diversion protection and fisheries enhancement
 usc_title: 33
 usc_section: "2333"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2333"
-generated_at: "2026-12-13T22:44:44.999Z"
+generated_at: "2026-12-13T22:46:07.455Z"
 status: "active"
 ---
 

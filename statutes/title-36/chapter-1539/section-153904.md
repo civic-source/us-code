@@ -3,9 +3,9 @@ title: "Section 153904 - Deposit of historical material"
 usc_title: 36
 usc_section: "153904"
 chapter: 1539
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153904"
-generated_at: "2026-12-13T22:44:47.323Z"
+generated_at: "2026-12-13T22:46:09.343Z"
 status: "active"
 ---
 

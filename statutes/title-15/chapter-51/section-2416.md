@@ -3,9 +3,9 @@ title: "Section 2416 - Contracts and other funding arrangements"
 usc_title: 15
 usc_section: "2416"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2416"
-generated_at: "2026-12-13T22:44:22.388Z"
+generated_at: "2026-12-13T22:45:44.883Z"
 status: "active"
 ---
 

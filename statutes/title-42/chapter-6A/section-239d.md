@@ -3,9 +3,9 @@ title: "Section 239d - Compensation for lost employment income"
 usc_title: 42
 usc_section: "239d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 239d"
-generated_at: "2026-12-13T22:44:57.746Z"
+generated_at: "2026-12-13T22:46:18.456Z"
 status: "active"
 ---
 

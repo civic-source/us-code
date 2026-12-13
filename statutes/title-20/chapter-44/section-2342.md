@@ -3,9 +3,9 @@ title: "Section 2342 - State plan"
 usc_title: 20
 usc_section: "2342"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2342"
-generated_at: "2026-12-13T22:44:27.252Z"
+generated_at: "2026-12-13T22:45:48.935Z"
 status: "active"
 ---
 

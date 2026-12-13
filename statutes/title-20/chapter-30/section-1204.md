@@ -3,9 +3,9 @@ title: "Section 1204 - Repealed. Pub. L. 105–220, title II, § 251(a)(1), Aug.
 usc_title: 20
 usc_section: "1204"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1204"
-generated_at: "2026-12-13T22:44:27.202Z"
+generated_at: "2026-12-13T22:45:48.883Z"
 status: "repealed"
 ---
 

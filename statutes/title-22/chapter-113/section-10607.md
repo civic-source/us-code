@@ -3,9 +3,9 @@ title: "Section 10607 - Prohibition of support for certain governments"
 usc_title: 22
 usc_section: "10607"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10607"
-generated_at: "2026-12-13T22:44:34.787Z"
+generated_at: "2026-12-13T22:45:57.364Z"
 status: "active"
 ---
 

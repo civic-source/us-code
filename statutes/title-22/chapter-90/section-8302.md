@@ -3,9 +3,9 @@ title: "Section 8302 - Definitions"
 usc_title: 22
 usc_section: "8302"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8302"
-generated_at: "2026-12-13T22:44:34.709Z"
+generated_at: "2026-12-13T22:45:57.289Z"
 status: "active"
 ---
 

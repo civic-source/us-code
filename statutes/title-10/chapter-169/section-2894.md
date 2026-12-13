@@ -3,9 +3,9 @@ title: "Section 2894 - Landlord-tenant dispute resolution process and treatment 
 usc_title: 10
 usc_section: "2894"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2894"
-generated_at: "2026-12-13T22:44:16.721Z"
+generated_at: "2026-12-13T22:45:39.092Z"
 status: "active"
 ---
 

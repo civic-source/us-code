@@ -3,9 +3,9 @@ title: "Section 958 - Rights of way for wagon roads or railroads"
 usc_title: 43
 usc_section: "958"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 958"
-generated_at: "2026-12-13T22:44:50.995Z"
+generated_at: "2026-12-13T22:46:13.957Z"
 status: "active"
 ---
 

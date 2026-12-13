@@ -3,9 +3,9 @@ title: "Section 564w - Omitted"
 usc_title: 25
 usc_section: "564w"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 564w"
-generated_at: "2026-12-13T22:44:31.561Z"
+generated_at: "2026-12-13T22:45:54.441Z"
 status: "omitted"
 ---
 

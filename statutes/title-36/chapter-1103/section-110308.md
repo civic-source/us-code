@@ -3,9 +3,9 @@ title: "Section 110308 - Service of process"
 usc_title: 36
 usc_section: "110308"
 chapter: 1103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 110308"
-generated_at: "2026-12-13T22:44:47.285Z"
+generated_at: "2026-12-13T22:46:09.307Z"
 status: "active"
 ---
 

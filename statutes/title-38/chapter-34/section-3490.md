@@ -3,9 +3,9 @@ title: "Section 3490 - Purpose"
 usc_title: 38
 usc_section: "3490"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3490"
-generated_at: "2026-12-13T22:44:48.366Z"
+generated_at: "2026-12-13T22:46:10.367Z"
 status: "active"
 ---
 

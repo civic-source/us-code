@@ -3,9 +3,9 @@ title: "Section 77fff - Securities not registered under Securities Act"
 usc_title: 15
 usc_section: "77fff"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77fff"
-generated_at: "2026-12-13T22:44:21.966Z"
+generated_at: "2026-12-13T22:45:44.487Z"
 status: "active"
 ---
 

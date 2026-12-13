@@ -3,9 +3,9 @@ title: "Section 117 - Advance appropriations for certain accounts"
 usc_title: 38
 usc_section: "117"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:48.137Z"
+generated_at: "2026-12-13T22:46:10.156Z"
 status: "active"
 ---
 

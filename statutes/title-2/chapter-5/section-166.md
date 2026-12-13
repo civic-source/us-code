@@ -3,9 +3,9 @@ title: "Section 166 - Congressional Research Service"
 usc_title: 2
 usc_section: "166"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 166"
-generated_at: "2026-12-13T22:44:07.690Z"
+generated_at: "2026-12-13T22:45:32.185Z"
 status: "active"
 ---
 

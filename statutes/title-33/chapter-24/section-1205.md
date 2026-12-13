@@ -3,9 +3,9 @@ title: "Section 1205 - Radiotelephone capability; maintenance; restoration; cons
 usc_title: 33
 usc_section: "1205"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1205"
-generated_at: "2026-12-13T22:44:44.879Z"
+generated_at: "2026-12-13T22:46:07.333Z"
 status: "active"
 ---
 

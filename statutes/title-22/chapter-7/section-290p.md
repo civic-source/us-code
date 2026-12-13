@@ -3,9 +3,9 @@ title: "Section 290p - Acceptance of statute and membership"
 usc_title: 22
 usc_section: "290p"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 290p"
-generated_at: "2026-12-13T22:44:34.201Z"
+generated_at: "2026-12-13T22:45:56.765Z"
 status: "active"
 ---
 

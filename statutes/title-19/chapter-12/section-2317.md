@@ -3,9 +3,9 @@ title: "Section 2317 - Authorization of appropriations"
 usc_title: 19
 usc_section: "2317"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2317"
-generated_at: "2026-12-13T22:44:25.888Z"
+generated_at: "2026-12-13T22:45:47.293Z"
 status: "active"
 ---
 

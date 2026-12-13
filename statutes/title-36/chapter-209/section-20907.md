@@ -3,9 +3,9 @@ title: "Section 20907 - Exclusive right to name and emblem"
 usc_title: 36
 usc_section: "20907"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20907"
-generated_at: "2026-12-13T22:44:47.228Z"
+generated_at: "2026-12-13T22:46:09.256Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 914 - Payment of compensation"
 usc_title: 33
 usc_section: "914"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 914"
-generated_at: "2026-12-13T22:44:44.863Z"
+generated_at: "2026-12-13T22:46:07.317Z"
 status: "active"
 ---
 

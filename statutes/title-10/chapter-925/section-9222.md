@@ -3,9 +3,9 @@ title: "Section 9222 - Rank: commissioned officers serving under temporary appoi
 usc_title: 10
 usc_section: "9222"
 chapter: 925
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9222"
-generated_at: "2026-12-13T22:44:17.103Z"
+generated_at: "2026-12-13T22:45:39.469Z"
 status: "active"
 ---
 

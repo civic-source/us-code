@@ -3,9 +3,9 @@ title: "Section 1397A - Increase in expensing under section 179"
 usc_title: 26
 usc_section: "1397A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1397A"
-generated_at: "2026-12-13T22:44:41.093Z"
+generated_at: "2026-12-13T22:46:03.466Z"
 status: "active"
 ---
 

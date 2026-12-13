@@ -3,9 +3,9 @@ title: "Section 14303 - Eligibility for consideration for promotion: minimum yea
 usc_title: 10
 usc_section: "14303"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14303"
-generated_at: "2026-12-13T22:44:17.199Z"
+generated_at: "2026-12-13T22:45:39.557Z"
 status: "active"
 ---
 

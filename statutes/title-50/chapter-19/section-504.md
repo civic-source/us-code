@@ -3,9 +3,9 @@ title: "Section 504 - Delegation of authority by Secretary of Defense; contribut
 usc_title: 50
 usc_section: "504"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 504"
-generated_at: "2026-12-13T22:45:03.651Z"
+generated_at: "2026-12-13T22:46:26.364Z"
 status: "active"
 ---
 

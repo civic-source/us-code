@@ -3,9 +3,9 @@ title: "Section 2314 - Furnishing of defense articles or related training or oth
 usc_title: 22
 usc_section: "2314"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2314"
-generated_at: "2026-12-13T22:44:34.348Z"
+generated_at: "2026-12-13T22:45:56.905Z"
 status: "active"
 ---
 

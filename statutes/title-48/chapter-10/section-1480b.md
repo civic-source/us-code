@@ -3,9 +3,9 @@ title: "Section 1480b - Repealed. Pub. L. 95–584, § 1, Nov. 2, 1978, 92 Stat.
 usc_title: 48
 usc_section: "1480b"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1480b"
-generated_at: "2026-12-13T22:45:06.012Z"
+generated_at: "2026-12-13T22:46:23.126Z"
 status: "repealed"
 ---
 

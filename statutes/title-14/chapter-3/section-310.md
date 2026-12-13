@@ -3,9 +3,9 @@ title: "Section 310 - Director of Coast Guard Investigative Service"
 usc_title: 14
 usc_section: "310"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 310"
-generated_at: "2026-12-13T22:44:18.945Z"
+generated_at: "2026-12-13T22:45:41.756Z"
 status: "active"
 ---
 

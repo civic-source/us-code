@@ -3,9 +3,9 @@ title: "Section 1352 - Limitation on use of appropriated funds to influence cert
 usc_title: 31
 usc_section: "1352"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1352"
-generated_at: "2026-12-13T22:44:43.497Z"
+generated_at: "2026-12-13T22:46:06.591Z"
 status: "active"
 ---
 

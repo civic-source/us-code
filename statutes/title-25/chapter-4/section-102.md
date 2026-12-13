@@ -3,9 +3,9 @@ title: "Section 102 - Payment of costs for furnishing coal for Indian Service"
 usc_title: 25
 usc_section: "102"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:31.523Z"
+generated_at: "2026-12-13T22:45:54.404Z"
 status: "active"
 ---
 

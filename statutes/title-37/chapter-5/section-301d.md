@@ -3,9 +3,9 @@ title: "Section 301d - Multiyear retention bonus: medical officers of the armed 
 usc_title: 37
 usc_section: "301d"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 301d"
-generated_at: "2026-12-13T22:44:48.768Z"
+generated_at: "2026-12-13T22:46:11.152Z"
 status: "active"
 ---
 

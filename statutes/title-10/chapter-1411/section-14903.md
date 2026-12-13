@@ -3,9 +3,9 @@ title: "Section 14903 - Boards of inquiry"
 usc_title: 10
 usc_section: "14903"
 chapter: 1411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14903"
-generated_at: "2026-12-13T22:44:17.206Z"
+generated_at: "2026-12-13T22:45:39.564Z"
 status: "active"
 ---
 

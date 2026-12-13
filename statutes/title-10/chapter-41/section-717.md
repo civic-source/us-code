@@ -3,9 +3,9 @@ title: "Section 717 - Members of the armed forces: participation in internationa
 usc_title: 10
 usc_section: "717"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 717"
-generated_at: "2026-12-13T22:44:16.198Z"
+generated_at: "2026-12-13T22:45:38.575Z"
 status: "active"
 ---
 

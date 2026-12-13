@@ -3,9 +3,9 @@ title: "Section 2204e - Office of Risk Assessment and Cost-Benefit Analysis"
 usc_title: 7
 usc_section: "2204e"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2204e"
-generated_at: "2026-12-13T22:44:12.994Z"
+generated_at: "2026-12-13T22:45:35.767Z"
 status: "active"
 ---
 

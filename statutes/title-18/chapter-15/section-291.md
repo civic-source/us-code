@@ -3,9 +3,9 @@ title: "Section 291 - Purchase of claims for fees by court officials"
 usc_title: 18
 usc_section: "291"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 291"
-generated_at: "2026-12-13T22:44:24.931Z"
+generated_at: "2026-12-13T22:45:51.863Z"
 status: "active"
 ---
 

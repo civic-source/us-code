@@ -3,9 +3,9 @@ title: "Section 7106 - Repealed. Pub. L. 115–55, § 2(s)(1), Aug. 23, 2017, 13
 usc_title: 38
 usc_section: "7106"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7106"
-generated_at: "2026-12-13T22:44:48.476Z"
+generated_at: "2026-12-13T22:46:10.470Z"
 status: "repealed"
 ---
 

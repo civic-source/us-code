@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Aug. 27, 1935, ch. 740, title I, § 1, 49 Stat. 87
 usc_title: 27
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:36.177Z"
+generated_at: "2026-12-13T22:45:58.683Z"
 status: "repealed"
 ---
 

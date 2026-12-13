@@ -3,9 +3,9 @@ title: "Section 9061 - Direct appropriation"
 usc_title: 15
 usc_section: "9061"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9061"
-generated_at: "2026-12-13T22:44:22.552Z"
+generated_at: "2026-12-13T22:45:45.040Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4086 - Temporary safe-keeping of federal offenders by marshals"
 usc_title: 18
 usc_section: "4086"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4086"
-generated_at: "2026-12-13T22:44:25.156Z"
+generated_at: "2026-12-13T22:45:52.090Z"
 status: "active"
 ---
 

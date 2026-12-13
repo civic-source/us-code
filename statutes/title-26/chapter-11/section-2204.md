@@ -3,9 +3,9 @@ title: "Section 2204 - Discharge of fiduciary from personal liability"
 usc_title: 26
 usc_section: "2204"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2204"
-generated_at: "2026-12-13T22:44:41.132Z"
+generated_at: "2026-12-13T22:46:03.509Z"
 status: "active"
 ---
 

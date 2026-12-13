@@ -3,9 +3,9 @@ title: "Section 7501 - Definition"
 usc_title: 22
 usc_section: "7501"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7501"
-generated_at: "2026-12-13T22:44:34.685Z"
+generated_at: "2026-12-13T22:45:57.267Z"
 status: "active"
 ---
 

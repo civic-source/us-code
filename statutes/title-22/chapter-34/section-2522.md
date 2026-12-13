@@ -3,9 +3,9 @@ title: "Section 2522 - Definitions"
 usc_title: 22
 usc_section: "2522"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2522"
-generated_at: "2026-12-13T22:44:34.419Z"
+generated_at: "2026-12-13T22:45:56.978Z"
 status: "active"
 ---
 

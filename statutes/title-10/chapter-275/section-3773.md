@@ -3,9 +3,9 @@ title: "Section 3773 - Domestic business concerns: programs for replenishment pa
 usc_title: 10
 usc_section: "3773"
 chapter: 275
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3773"
-generated_at: "2026-12-13T22:44:16.779Z"
+generated_at: "2026-12-13T22:45:39.150Z"
 status: "active"
 ---
 

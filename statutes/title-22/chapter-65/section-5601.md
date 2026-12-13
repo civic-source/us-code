@@ -3,9 +3,9 @@ title: "Section 5601 - Purposes"
 usc_title: 22
 usc_section: "5601"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5601"
-generated_at: "2026-12-13T22:44:34.612Z"
+generated_at: "2026-12-13T22:45:57.196Z"
 status: "active"
 ---
 

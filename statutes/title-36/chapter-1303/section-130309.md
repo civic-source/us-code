@@ -3,9 +3,9 @@ title: "Section 130309 - Service of process"
 usc_title: 36
 usc_section: "130309"
 chapter: 1303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130309"
-generated_at: "2026-12-13T22:44:47.288Z"
+generated_at: "2026-12-13T22:46:09.310Z"
 status: "active"
 ---
 

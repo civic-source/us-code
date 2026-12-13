@@ -3,9 +3,9 @@ title: "Section 47173 - Airport funding of FAA staff"
 usc_title: 49
 usc_section: "47173"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47173"
-generated_at: "2026-12-13T22:45:05.576Z"
+generated_at: "2026-12-13T22:46:25.607Z"
 status: "active"
 ---
 

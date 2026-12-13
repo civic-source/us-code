@@ -3,9 +3,9 @@ title: "Section 5313 - Withdrawal of distilled spirits from customs custody free
 usc_title: 26
 usc_section: "5313"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5313"
-generated_at: "2026-12-13T22:44:41.300Z"
+generated_at: "2026-12-13T22:46:03.684Z"
 status: "active"
 ---
 

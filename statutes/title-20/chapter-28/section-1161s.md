@@ -3,9 +3,9 @@ title: "Section 1161s - Program to promote training and job placement of realtim
 usc_title: 20
 usc_section: "1161s"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1161s"
-generated_at: "2026-12-13T22:44:27.200Z"
+generated_at: "2026-12-13T22:45:48.880Z"
 status: "active"
 ---
 

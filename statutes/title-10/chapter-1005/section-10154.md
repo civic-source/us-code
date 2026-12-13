@@ -3,9 +3,9 @@ title: "Section 10154 - Retired Reserve"
 usc_title: 10
 usc_section: "10154"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10154"
-generated_at: "2026-12-13T22:44:17.150Z"
+generated_at: "2026-12-13T22:45:39.514Z"
 status: "active"
 ---
 

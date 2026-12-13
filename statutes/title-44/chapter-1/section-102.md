@@ -3,9 +3,9 @@ title: "Section 102 - Joint Committee on Printing: succession; powers during rec
 usc_title: 44
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 102"
-generated_at: "2026-12-13T22:44:50.525Z"
+generated_at: "2026-12-13T22:46:21.466Z"
 status: "active"
 ---
 

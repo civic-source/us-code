@@ -3,9 +3,9 @@ title: "Section 4231 - Types of investments"
 usc_title: 25
 usc_section: "4231"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4231"
-generated_at: "2026-12-13T22:44:31.701Z"
+generated_at: "2026-12-13T22:45:54.580Z"
 status: "active"
 ---
 

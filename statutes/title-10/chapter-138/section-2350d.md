@@ -3,9 +3,9 @@ title: "Section 2350d - Cooperative acquisition and logistics support agreements
 usc_title: 10
 usc_section: "2350d"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2350d"
-generated_at: "2026-12-13T22:44:16.580Z"
+generated_at: "2026-12-13T22:45:38.959Z"
 status: "active"
 ---
 

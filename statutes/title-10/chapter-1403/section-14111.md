@@ -3,9 +3,9 @@ title: "Section 14111 - Reports of selection boards: transmittal to President"
 usc_title: 10
 usc_section: "14111"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14111"
-generated_at: "2026-12-13T22:44:17.198Z"
+generated_at: "2026-12-13T22:45:39.556Z"
 status: "active"
 ---
 

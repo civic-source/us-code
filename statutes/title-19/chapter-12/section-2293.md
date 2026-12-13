@@ -3,9 +3,9 @@ title: "Section 2293 - Limitations on trade readjustment allowances"
 usc_title: 19
 usc_section: "2293"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2293"
-generated_at: "2026-12-13T22:44:25.882Z"
+generated_at: "2026-12-13T22:45:47.286Z"
 status: "active"
 ---
 

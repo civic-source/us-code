@@ -3,9 +3,9 @@ title: "Section 8506 - Dissemination of information"
 usc_title: 5
 usc_section: "8506"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8506"
-generated_at: "2026-12-13T22:44:09.184Z"
+generated_at: "2026-12-13T22:45:31.618Z"
 status: "active"
 ---
 

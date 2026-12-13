@@ -3,9 +3,9 @@ title: "Section 7107 - Judicial review of agency board decisions"
 usc_title: 41
 usc_section: "7107"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 7107"
-generated_at: "2026-12-13T22:44:50.363Z"
+generated_at: "2026-12-13T22:46:12.675Z"
 status: "active"
 ---
 

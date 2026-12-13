@@ -3,9 +3,9 @@ title: "Section 1869 - Definitions"
 usc_title: 28
 usc_section: "1869"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1869"
-generated_at: "2026-12-13T22:44:36.783Z"
+generated_at: "2026-12-13T22:46:00.224Z"
 status: "active"
 ---
 

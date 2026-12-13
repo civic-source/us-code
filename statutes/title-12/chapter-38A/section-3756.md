@@ -3,9 +3,9 @@ title: "Section 3756 - Commencement of foreclosure"
 usc_title: 12
 usc_section: "3756"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3756"
-generated_at: "2026-12-13T22:44:20.602Z"
+generated_at: "2026-12-13T22:45:43.144Z"
 status: "active"
 ---
 

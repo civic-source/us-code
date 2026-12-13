@@ -3,9 +3,9 @@ title: "Section 2093 - Payment of benefits"
 usc_title: 50
 usc_section: "2093"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2093"
-generated_at: "2026-12-13T22:45:03.736Z"
+generated_at: "2026-12-13T22:46:26.449Z"
 status: "active"
 ---
 

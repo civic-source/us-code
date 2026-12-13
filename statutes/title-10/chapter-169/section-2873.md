@@ -3,9 +3,9 @@ title: "Section 2873 - Direct loans and loan guarantees"
 usc_title: 10
 usc_section: "2873"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2873"
-generated_at: "2026-12-13T22:44:16.715Z"
+generated_at: "2026-12-13T22:45:39.087Z"
 status: "active"
 ---
 

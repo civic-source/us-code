@@ -3,9 +3,9 @@ title: "Section 4514a - Study and reports on guarantee fees"
 usc_title: 12
 usc_section: "4514a"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4514a"
-generated_at: "2026-12-13T22:44:20.624Z"
+generated_at: "2026-12-13T22:45:43.166Z"
 status: "active"
 ---
 

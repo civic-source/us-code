@@ -3,9 +3,9 @@ title: "Section 3195 - Cooperative information and education centers"
 usc_title: 16
 usc_section: "3195"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3195"
-generated_at: "2026-12-13T22:44:29.295Z"
+generated_at: "2026-12-13T22:45:51.098Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6133 - Regulations; technical assistance; program review"
 usc_title: 5
 usc_section: "6133"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6133"
-generated_at: "2026-12-13T22:44:09.052Z"
+generated_at: "2026-12-13T22:45:31.484Z"
 status: "active"
 ---
 

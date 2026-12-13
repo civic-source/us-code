@@ -3,9 +3,9 @@ title: "Section 2031 - Authorities; delegation of functions; rules and regulatio
 usc_title: 19
 usc_section: "2031"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2031"
-generated_at: "2026-12-13T22:44:25.843Z"
+generated_at: "2026-12-13T22:45:47.247Z"
 status: "active"
 ---
 

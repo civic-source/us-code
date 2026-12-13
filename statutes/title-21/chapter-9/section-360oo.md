@@ -3,9 +3,9 @@ title: "Section 360oo - Prohibited acts"
 usc_title: 21
 usc_section: "360oo"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360oo"
-generated_at: "2026-12-13T22:44:32.731Z"
+generated_at: "2026-12-13T22:45:55.177Z"
 status: "active"
 ---
 

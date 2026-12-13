@@ -3,9 +3,9 @@ title: "Section 1712C - Dental insurance plan for veterans and survivors and dep
 usc_title: 38
 usc_section: "1712C"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1712C"
-generated_at: "2026-12-13T22:44:48.252Z"
+generated_at: "2026-12-13T22:46:10.260Z"
 status: "active"
 ---
 

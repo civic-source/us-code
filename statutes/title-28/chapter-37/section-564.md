@@ -3,9 +3,9 @@ title: "Section 564 - Powers as sheriff"
 usc_title: 28
 usc_section: "564"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 564"
-generated_at: "2026-12-13T22:44:36.711Z"
+generated_at: "2026-12-13T22:46:00.156Z"
 status: "active"
 ---
 

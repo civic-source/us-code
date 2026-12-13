@@ -3,9 +3,9 @@ title: "Section 216 - Regulations"
 usc_title: 42
 usc_section: "216"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 216"
-generated_at: "2026-12-13T22:44:57.734Z"
+generated_at: "2026-12-13T22:46:18.443Z"
 status: "active"
 ---
 

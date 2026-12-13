@@ -3,9 +3,9 @@ title: "Section 19060 - Risk and resilience research"
 usc_title: 42
 usc_section: "19060"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19060"
-generated_at: "2026-12-13T22:45:00.155Z"
+generated_at: "2026-12-13T22:46:20.875Z"
 status: "active"
 ---
 

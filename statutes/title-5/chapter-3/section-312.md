@@ -3,9 +3,9 @@ title: "Section 312 - Agency evidence-building plan"
 usc_title: 5
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 312"
-generated_at: "2026-12-13T22:44:08.781Z"
+generated_at: "2026-12-13T22:45:31.207Z"
 status: "active"
 ---
 

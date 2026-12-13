@@ -3,9 +3,9 @@ title: "Section 2104 - Forest health protection"
 usc_title: 16
 usc_section: "2104"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2104"
-generated_at: "2026-12-13T22:44:29.270Z"
+generated_at: "2026-12-13T22:45:51.072Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1586 - Unlawful unlading or transshipment"
 usc_title: 19
 usc_section: "1586"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1586"
-generated_at: "2026-12-13T22:44:25.799Z"
+generated_at: "2026-12-13T22:45:47.204Z"
 status: "active"
 ---
 

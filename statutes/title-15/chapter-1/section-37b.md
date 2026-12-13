@@ -3,9 +3,9 @@ title: "Section 37b - Confirmation of antitrust status of graduate medical resid
 usc_title: 15
 usc_section: "37b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 37b"
-generated_at: "2026-12-13T22:44:21.930Z"
+generated_at: "2026-12-13T22:45:44.454Z"
 status: "active"
 ---
 

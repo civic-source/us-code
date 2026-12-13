@@ -3,9 +3,9 @@ title: "Section 2313 - Payments to States"
 usc_title: 19
 usc_section: "2313"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2313"
-generated_at: "2026-12-13T22:44:25.887Z"
+generated_at: "2026-12-13T22:45:47.292Z"
 status: "active"
 ---
 

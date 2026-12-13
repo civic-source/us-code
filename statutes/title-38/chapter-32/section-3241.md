@@ -3,9 +3,9 @@ title: "Section 3241 - Requirements"
 usc_title: 38
 usc_section: "3241"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3241"
-generated_at: "2026-12-13T22:44:48.349Z"
+generated_at: "2026-12-13T22:46:10.353Z"
 status: "active"
 ---
 

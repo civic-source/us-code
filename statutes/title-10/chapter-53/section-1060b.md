@@ -3,9 +3,9 @@ title: "Section 1060b - Military ID cards: dependents and survivors of retirees"
 usc_title: 10
 usc_section: "1060b"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1060b"
-generated_at: "2026-12-13T22:44:16.291Z"
+generated_at: "2026-12-13T22:45:38.665Z"
 status: "active"
 ---
 

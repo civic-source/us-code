@@ -3,9 +3,9 @@ title: "Section 10224 - Office of Civilian Radioactive Waste Management"
 usc_title: 42
 usc_section: "10224"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10224"
-generated_at: "2026-12-13T22:44:59.845Z"
+generated_at: "2026-12-13T22:46:20.568Z"
 status: "active"
 ---
 

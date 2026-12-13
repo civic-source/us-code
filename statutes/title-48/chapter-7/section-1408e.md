@@ -3,9 +3,9 @@ title: "Section 1408e - Additional powers"
 usc_title: 48
 usc_section: "1408e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1408e"
-generated_at: "2026-12-13T22:45:06.002Z"
+generated_at: "2026-12-13T22:46:23.116Z"
 status: "active"
 ---
 

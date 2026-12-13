@@ -3,9 +3,9 @@ title: "Section 717f - Construction, extension, or abandonment of facilities"
 usc_title: 15
 usc_section: "717f"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 717f"
-generated_at: "2026-12-13T22:44:22.227Z"
+generated_at: "2026-12-13T22:45:44.729Z"
 status: "active"
 ---
 

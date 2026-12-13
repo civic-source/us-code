@@ -3,9 +3,9 @@ title: "Section 16611a - Repealed or Omitted"
 usc_title: 42
 usc_section: "16611a"
 chapter: 150
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16611a"
-generated_at: "2026-12-13T22:45:00.075Z"
+generated_at: "2026-12-13T22:46:20.793Z"
 status: "repealed"
 ---
 

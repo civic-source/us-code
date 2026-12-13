@@ -3,9 +3,9 @@ title: "Section 1124 - Performance Improvement Officers and the Performance Impr
 usc_title: 31
 usc_section: "1124"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1124"
-generated_at: "2026-12-13T22:44:43.488Z"
+generated_at: "2026-12-13T22:46:06.579Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8754 - Repealed. Pub. L. 113–79, title I, § 1102(a), Feb. 7, 
 usc_title: 7
 usc_section: "8754"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8754"
-generated_at: "2026-12-13T22:44:13.196Z"
+generated_at: "2026-12-13T22:45:35.970Z"
 status: "repealed"
 ---
 

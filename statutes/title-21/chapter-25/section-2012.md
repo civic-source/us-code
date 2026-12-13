@@ -3,9 +3,9 @@ title: "Section 2012 - Establishment of clearinghouse and advisory council"
 usc_title: 21
 usc_section: "2012"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2012"
-generated_at: "2026-12-13T22:44:32.872Z"
+generated_at: "2026-12-13T22:45:55.319Z"
 status: "active"
 ---
 

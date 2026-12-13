@@ -3,9 +3,9 @@ title: "Section 711a - American National Red Cross: detail of commissioned offic
 usc_title: 10
 usc_section: "711a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 711a"
-generated_at: "2026-12-13T22:44:16.197Z"
+generated_at: "2026-12-13T22:45:38.573Z"
 status: "active"
 ---
 

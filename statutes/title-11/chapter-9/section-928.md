@@ -3,9 +3,9 @@ title: "Section 928 - Post petition effect of security interest"
 usc_title: 11
 usc_section: "928"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 928"
-generated_at: "2026-12-13T22:44:19.252Z"
+generated_at: "2026-12-13T22:45:41.397Z"
 status: "active"
 ---
 

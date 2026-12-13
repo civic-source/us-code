@@ -3,9 +3,9 @@ title: "Section 152703 - Purposes"
 usc_title: 36
 usc_section: "152703"
 chapter: 1527
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152703"
-generated_at: "2026-12-13T22:44:47.316Z"
+generated_at: "2026-12-13T22:46:09.337Z"
 status: "active"
 ---
 

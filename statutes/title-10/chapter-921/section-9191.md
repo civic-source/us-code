@@ -3,9 +3,9 @@ title: "Section 9191 - Non-regular officers: status"
 usc_title: 10
 usc_section: "9191"
 chapter: 921
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9191"
-generated_at: "2026-12-13T22:44:17.102Z"
+generated_at: "2026-12-13T22:45:39.468Z"
 status: "active"
 ---
 

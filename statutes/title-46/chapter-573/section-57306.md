@@ -3,9 +3,9 @@ title: "Section 57306 - Payment of trade-in allowance"
 usc_title: 46
 usc_section: "57306"
 chapter: 573
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57306"
-generated_at: "2026-12-13T22:45:02.996Z"
+generated_at: "2026-12-13T22:46:23.862Z"
 status: "active"
 ---
 

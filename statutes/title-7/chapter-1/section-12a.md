@@ -3,9 +3,9 @@ title: "Section 12a - Registration of commodity dealers and associated persons; 
 usc_title: 7
 usc_section: "12a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 12a"
-generated_at: "2026-12-13T22:44:12.637Z"
+generated_at: "2026-12-13T22:45:35.403Z"
 status: "active"
 ---
 

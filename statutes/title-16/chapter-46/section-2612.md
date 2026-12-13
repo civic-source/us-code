@@ -3,9 +3,9 @@ title: "Section 2612 - Coverage"
 usc_title: 16
 usc_section: "2612"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2612"
-generated_at: "2026-12-13T22:44:29.281Z"
+generated_at: "2026-12-13T22:45:51.083Z"
 status: "active"
 ---
 

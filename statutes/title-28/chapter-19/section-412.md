@@ -3,9 +3,9 @@ title: "Section 412 - Sale of Supreme Court reports"
 usc_title: 28
 usc_section: "412"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 412"
-generated_at: "2026-12-13T22:44:36.680Z"
+generated_at: "2026-12-13T22:46:00.126Z"
 status: "active"
 ---
 

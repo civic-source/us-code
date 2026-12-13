@@ -3,9 +3,9 @@ title: "Section 258a - Transferred"
 usc_title: 42
 usc_section: "258a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 258a"
-generated_at: "2026-12-13T22:44:57.833Z"
+generated_at: "2026-12-13T22:46:18.550Z"
 status: "transferred"
 ---
 

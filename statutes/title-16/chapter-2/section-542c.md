@@ -3,9 +3,9 @@ title: "Section 542c - Land use agreement"
 usc_title: 16
 usc_section: "542c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 542c"
-generated_at: "2026-12-13T22:44:28.968Z"
+generated_at: "2026-12-13T22:45:50.762Z"
 status: "active"
 ---
 

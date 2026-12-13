@@ -3,9 +3,9 @@ title: "Section 2397 - Administrative expenses"
 usc_title: 22
 usc_section: "2397"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2397"
-generated_at: "2026-12-13T22:44:34.389Z"
+generated_at: "2026-12-13T22:45:56.944Z"
 status: "active"
 ---
 

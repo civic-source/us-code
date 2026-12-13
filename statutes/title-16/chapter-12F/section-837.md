@@ -3,9 +3,9 @@ title: "Section 837 - Definitions"
 usc_title: 16
 usc_section: "837"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 837"
-generated_at: "2026-12-13T22:44:29.098Z"
+generated_at: "2026-12-13T22:45:50.895Z"
 status: "active"
 ---
 

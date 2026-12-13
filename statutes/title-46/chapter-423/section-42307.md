@@ -3,9 +3,9 @@ title: "Section 42307 - Review of regulations and orders"
 usc_title: 46
 usc_section: "42307"
 chapter: 423
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 42307"
-generated_at: "2026-12-13T22:45:02.921Z"
+generated_at: "2026-12-13T22:46:23.786Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 488f - Omitted"
 usc_title: 48
 usc_section: "488f"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 488f"
-generated_at: "2026-12-13T22:45:05.980Z"
+generated_at: "2026-12-13T22:46:23.089Z"
 status: "omitted"
 ---
 

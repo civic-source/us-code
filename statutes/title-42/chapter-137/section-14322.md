@@ -3,9 +3,9 @@ title: "Section 14322 - Rechargeable consumer products and labeling"
 usc_title: 42
 usc_section: "14322"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14322"
-generated_at: "2026-12-13T22:45:00.004Z"
+generated_at: "2026-12-13T22:46:20.722Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7459 - Reports and decisions"
 usc_title: 26
 usc_section: "7459"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7459"
-generated_at: "2026-12-13T22:44:41.500Z"
+generated_at: "2026-12-13T22:46:03.918Z"
 status: "active"
 ---
 

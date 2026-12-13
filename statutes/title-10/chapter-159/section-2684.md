@@ -3,9 +3,9 @@ title: "Section 2684 - Cooperative agreements for management of cultural resourc
 usc_title: 10
 usc_section: "2684"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2684"
-generated_at: "2026-12-13T22:44:16.648Z"
+generated_at: "2026-12-13T22:45:39.019Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2111 - Presidential duties and powers"
 usc_title: 36
 usc_section: "2111"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2111"
-generated_at: "2026-12-13T22:44:47.217Z"
+generated_at: "2026-12-13T22:46:09.242Z"
 status: "active"
 ---
 

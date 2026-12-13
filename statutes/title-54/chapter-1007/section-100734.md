@@ -3,9 +3,9 @@ title: "Section 100734 - Report on finding or notification of potential damage t
 usc_title: 54
 usc_section: "100734"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100734"
-generated_at: "2026-12-13T22:45:07.621Z"
+generated_at: "2026-12-13T22:46:28.672Z"
 status: "active"
 ---
 

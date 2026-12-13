@@ -3,9 +3,9 @@ title: "Section 8341 - Existing electric powerplants"
 usc_title: 42
 usc_section: "8341"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8341"
-generated_at: "2026-12-13T22:44:59.747Z"
+generated_at: "2026-12-13T22:46:20.471Z"
 status: "active"
 ---
 

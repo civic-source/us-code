@@ -3,9 +3,9 @@ title: "Section 8411 - Authorization of assistance"
 usc_title: 22
 usc_section: "8411"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8411"
-generated_at: "2026-12-13T22:44:34.710Z"
+generated_at: "2026-12-13T22:45:57.290Z"
 status: "active"
 ---
 

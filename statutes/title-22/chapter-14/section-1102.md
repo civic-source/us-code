@@ -3,9 +3,9 @@ title: "Section 1102 - Repealed. Pub. L. 89–348, § 1(22), Nov. 8, 1965, 79 St
 usc_title: 22
 usc_section: "1102"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1102"
-generated_at: "2026-12-13T22:44:34.216Z"
+generated_at: "2026-12-13T22:45:56.780Z"
 status: "repealed"
 ---
 

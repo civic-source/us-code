@@ -3,9 +3,9 @@ title: "Section 305 - Penalties for unlawful export information activities"
 usc_title: 13
 usc_section: "305"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 305"
-generated_at: "2026-12-13T22:44:18.660Z"
+generated_at: "2026-12-13T22:45:41.490Z"
 status: "active"
 ---
 

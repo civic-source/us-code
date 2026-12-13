@@ -3,9 +3,9 @@ title: "Section 1781 - Medical care for survivors and dependents of certain vete
 usc_title: 38
 usc_section: "1781"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1781"
-generated_at: "2026-12-13T22:44:48.279Z"
+generated_at: "2026-12-13T22:46:10.286Z"
 status: "active"
 ---
 

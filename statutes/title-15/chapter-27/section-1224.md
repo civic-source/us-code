@@ -3,9 +3,9 @@ title: "Section 1224 - Antitrust laws as affected"
 usc_title: 15
 usc_section: "1224"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1224"
-generated_at: "2026-12-13T22:44:22.270Z"
+generated_at: "2026-12-13T22:45:44.769Z"
 status: "active"
 ---
 

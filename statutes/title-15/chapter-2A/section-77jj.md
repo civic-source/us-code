@@ -3,9 +3,9 @@ title: "Section 77jj - Loans to Corporation from Reconstruction Finance Corporat
 usc_title: 15
 usc_section: "77jj"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77jj"
-generated_at: "2026-12-13T22:44:21.962Z"
+generated_at: "2026-12-13T22:45:44.486Z"
 status: "active"
 ---
 

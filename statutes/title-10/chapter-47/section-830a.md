@@ -3,9 +3,9 @@ title: "Section 830a - Art. 30a. Proceedings conducted before referral"
 usc_title: 10
 usc_section: "830a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 830a"
-generated_at: "2026-12-13T22:44:16.221Z"
+generated_at: "2026-12-13T22:45:38.597Z"
 status: "active"
 ---
 

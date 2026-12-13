@@ -3,9 +3,9 @@ title: "Section 6705 - Violations"
 usc_title: 41
 usc_section: "6705"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6705"
-generated_at: "2026-12-13T22:44:50.360Z"
+generated_at: "2026-12-13T22:46:12.672Z"
 status: "active"
 ---
 

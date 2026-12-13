@@ -3,9 +3,9 @@ title: "Section 1596a - Foreign language proficiency: special pay for proficienc
 usc_title: 10
 usc_section: "1596a"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1596a"
-generated_at: "2026-12-13T22:44:16.466Z"
+generated_at: "2026-12-13T22:45:38.842Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4606 - Protection of information"
 usc_title: 15
 usc_section: "4606"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4606"
-generated_at: "2026-12-13T22:44:22.455Z"
+generated_at: "2026-12-13T22:45:44.947Z"
 status: "active"
 ---
 

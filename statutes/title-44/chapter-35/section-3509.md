@@ -3,9 +3,9 @@ title: "Section 3509 - Designation of central collection agency"
 usc_title: 44
 usc_section: "3509"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3509"
-generated_at: "2026-12-13T22:44:50.583Z"
+generated_at: "2026-12-13T22:46:21.516Z"
 status: "active"
 ---
 

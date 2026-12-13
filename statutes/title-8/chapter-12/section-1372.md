@@ -3,9 +3,9 @@ title: "Section 1372 - Program to collect information relating to nonimmigrant f
 usc_title: 8
 usc_section: "1372"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1372"
-generated_at: "2026-12-13T22:44:11.454Z"
+generated_at: "2026-12-13T22:45:34.150Z"
 status: "active"
 ---
 

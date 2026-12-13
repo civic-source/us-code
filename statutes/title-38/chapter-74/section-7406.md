@@ -3,9 +3,9 @@ title: "Section 7406 - Residencies and internships"
 usc_title: 38
 usc_section: "7406"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7406"
-generated_at: "2026-12-13T22:44:48.504Z"
+generated_at: "2026-12-13T22:46:10.497Z"
 status: "active"
 ---
 

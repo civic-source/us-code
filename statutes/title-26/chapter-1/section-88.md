@@ -3,9 +3,9 @@ title: "Section 88 - Certain amounts with respect to nuclear decommissioning cos
 usc_title: 26
 usc_section: "88"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 88"
-generated_at: "2026-12-13T22:44:40.517Z"
+generated_at: "2026-12-13T22:46:02.897Z"
 status: "active"
 ---
 

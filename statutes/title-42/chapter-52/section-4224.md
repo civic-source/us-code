@@ -3,9 +3,9 @@ title: "Section 4224 - Repealed. Pub. L. 96–470, title I, § 101(b), Oct. 19, 
 usc_title: 42
 usc_section: "4224"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4224"
-generated_at: "2026-12-13T22:44:59.371Z"
+generated_at: "2026-12-13T22:46:20.087Z"
 status: "repealed"
 ---
 

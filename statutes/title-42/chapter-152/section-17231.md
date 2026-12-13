@@ -3,9 +3,9 @@ title: "Section 17231 - Energy storage competitiveness"
 usc_title: 42
 usc_section: "17231"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17231"
-generated_at: "2026-12-13T22:45:00.096Z"
+generated_at: "2026-12-13T22:46:20.813Z"
 status: "active"
 ---
 

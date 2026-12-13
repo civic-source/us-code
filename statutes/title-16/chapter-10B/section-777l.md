@@ -3,9 +3,9 @@ title: "Section 777l - State use of contributions"
 usc_title: 16
 usc_section: "777l"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777l"
-generated_at: "2026-12-13T22:44:29.064Z"
+generated_at: "2026-12-13T22:45:50.860Z"
 status: "active"
 ---
 

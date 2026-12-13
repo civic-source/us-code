@@ -3,9 +3,9 @@ title: "Section 1681m - Requirements on users of consumer reports"
 usc_title: 15
 usc_section: "1681m"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1681m"
-generated_at: "2026-12-13T22:44:22.330Z"
+generated_at: "2026-12-13T22:45:44.826Z"
 status: "active"
 ---
 

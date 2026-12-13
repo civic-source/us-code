@@ -3,9 +3,9 @@ title: "Section 49 - Documentary evidence; depositions; witnesses"
 usc_title: 15
 usc_section: "49"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 49"
-generated_at: "2026-12-13T22:44:21.938Z"
+generated_at: "2026-12-13T22:45:44.460Z"
 status: "active"
 ---
 

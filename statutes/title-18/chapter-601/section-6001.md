@@ -3,9 +3,9 @@ title: "Section 6001 - Definitions"
 usc_title: 18
 usc_section: "6001"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 6001"
-generated_at: "2026-12-13T22:44:25.170Z"
+generated_at: "2026-12-13T22:45:52.102Z"
 status: "active"
 ---
 

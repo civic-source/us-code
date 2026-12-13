@@ -3,9 +3,9 @@ title: "Section 9036 - Certification by Commission"
 usc_title: 26
 usc_section: "9036"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9036"
-generated_at: "2026-12-13T22:44:41.549Z"
+generated_at: "2026-12-13T22:46:03.969Z"
 status: "active"
 ---
 

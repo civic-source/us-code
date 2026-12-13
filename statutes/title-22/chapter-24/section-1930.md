@@ -3,9 +3,9 @@ title: "Section 1930 - Repealed. Pub. L. 86–108, ch. II, § 205(j), July 24, 1
 usc_title: 22
 usc_section: "1930"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1930"
-generated_at: "2026-12-13T22:44:34.262Z"
+generated_at: "2026-12-13T22:45:56.824Z"
 status: "repealed"
 ---
 

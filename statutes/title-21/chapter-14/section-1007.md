@@ -3,9 +3,9 @@ title: "Section 1007 - Repealed. Pub. L. 97–35, title V, § 587(a)(3), Aug. 13
 usc_title: 21
 usc_section: "1007"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1007"
-generated_at: "2026-12-13T22:44:32.851Z"
+generated_at: "2026-12-13T22:45:55.295Z"
 status: "repealed"
 ---
 

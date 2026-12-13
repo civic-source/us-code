@@ -3,9 +3,9 @@ title: "Section 135 - Statewide and nonmetropolitan transportation planning"
 usc_title: 23
 usc_section: "135"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 135"
-generated_at: "2026-12-13T22:44:32.048Z"
+generated_at: "2026-12-13T22:45:53.915Z"
 status: "active"
 ---
 

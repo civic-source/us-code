@@ -3,9 +3,9 @@ title: "Section 714i - Cooperation with other governmental agencies"
 usc_title: 15
 usc_section: "714i"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 714i"
-generated_at: "2026-12-13T22:44:22.224Z"
+generated_at: "2026-12-13T22:45:44.726Z"
 status: "active"
 ---
 

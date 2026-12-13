@@ -3,9 +3,9 @@ title: "Section 1743 - Reduction of set-aside"
 usc_title: 7
 usc_section: "1743"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1743"
-generated_at: "2026-12-13T22:44:12.883Z"
+generated_at: "2026-12-13T22:45:35.656Z"
 status: "active"
 ---
 

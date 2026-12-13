@@ -3,9 +3,9 @@ title: "Section 518 - Conduct and argument of cases"
 usc_title: 28
 usc_section: "518"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 518"
-generated_at: "2026-12-13T22:44:36.696Z"
+generated_at: "2026-12-13T22:46:00.142Z"
 status: "active"
 ---
 

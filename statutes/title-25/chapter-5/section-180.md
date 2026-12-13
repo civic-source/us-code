@@ -3,9 +3,9 @@ title: "Section 180 - Settling on or surveying lands belonging to Indians by tre
 usc_title: 25
 usc_section: "180"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 180"
-generated_at: "2026-12-13T22:44:31.533Z"
+generated_at: "2026-12-13T22:45:54.413Z"
 status: "active"
 ---
 

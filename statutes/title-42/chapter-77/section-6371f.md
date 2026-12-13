@@ -3,9 +3,9 @@ title: "Section 6371f - Authorization of appropriations"
 usc_title: 42
 usc_section: "6371f"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6371f"
-generated_at: "2026-12-13T22:44:59.562Z"
+generated_at: "2026-12-13T22:46:20.273Z"
 status: "active"
 ---
 

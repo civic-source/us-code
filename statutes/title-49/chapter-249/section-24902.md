@@ -3,9 +3,9 @@ title: "Section 24902 - Goals and requirements"
 usc_title: 49
 usc_section: "24902"
 chapter: 249
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24902"
-generated_at: "2026-12-13T22:45:05.237Z"
+generated_at: "2026-12-13T22:46:25.256Z"
 status: "active"
 ---
 

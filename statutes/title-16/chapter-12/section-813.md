@@ -3,9 +3,9 @@ title: "Section 813 - Power entering into interstate commerce; regulation of rat
 usc_title: 16
 usc_section: "813"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 813"
-generated_at: "2026-12-13T22:44:29.070Z"
+generated_at: "2026-12-13T22:45:50.867Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 100301 - Establishment"
 usc_title: 54
 usc_section: "100301"
 chapter: 1003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100301"
-generated_at: "2026-12-13T22:45:07.618Z"
+generated_at: "2026-12-13T22:46:28.669Z"
 status: "active"
 ---
 

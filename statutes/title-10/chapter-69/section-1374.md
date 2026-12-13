@@ -3,9 +3,9 @@ title: "Section 1374 - Repealed. Pub. L. 103–337, div. A, title XVI, § 1662(k
 usc_title: 10
 usc_section: "1374"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1374"
-generated_at: "2026-12-13T22:44:16.397Z"
+generated_at: "2026-12-13T22:45:38.772Z"
 status: "repealed"
 ---
 

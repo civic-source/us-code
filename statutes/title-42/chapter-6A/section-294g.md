@@ -3,9 +3,9 @@ title: "Section 294g - Repealed. Pub. L. 111–148, title V, § 5306(a)(1), Mar.
 usc_title: 42
 usc_section: "294g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294g"
-generated_at: "2026-12-13T22:44:57.984Z"
+generated_at: "2026-12-13T22:46:18.705Z"
 status: "repealed"
 ---
 

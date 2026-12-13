@@ -3,9 +3,9 @@ title: "Section 8764 - Devices and trophies: transfer to other agencies"
 usc_title: 10
 usc_section: "8764"
 chapter: 875
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8764"
-generated_at: "2026-12-13T22:44:17.068Z"
+generated_at: "2026-12-13T22:45:39.436Z"
 status: "active"
 ---
 

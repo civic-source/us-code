@@ -3,9 +3,9 @@ title: "Section 701s - Small flood control projects; appropriations; amount limi
 usc_title: 33
 usc_section: "701s"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701s"
-generated_at: "2026-12-13T22:44:44.840Z"
+generated_at: "2026-12-13T22:46:07.293Z"
 status: "active"
 ---
 

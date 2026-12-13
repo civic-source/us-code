@@ -3,9 +3,9 @@ title: "Section 2193 - Revolt or mutiny of seamen"
 usc_title: 18
 usc_section: "2193"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2193"
-generated_at: "2026-12-13T22:44:25.045Z"
+generated_at: "2026-12-13T22:45:51.978Z"
 status: "active"
 ---
 

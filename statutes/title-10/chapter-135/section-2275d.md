@@ -3,9 +3,9 @@ title: "Section 2275d - Acquisition and operation of space systems for space war
 usc_title: 10
 usc_section: "2275d"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2275d"
-generated_at: "2026-12-13T22:44:16.568Z"
+generated_at: "2026-12-13T22:45:38.946Z"
 status: "active"
 ---
 

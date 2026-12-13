@@ -3,9 +3,9 @@ title: "Section 1231 - Transportation of strikebreakers"
 usc_title: 18
 usc_section: "1231"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1231"
-generated_at: "2026-12-13T22:44:25.003Z"
+generated_at: "2026-12-13T22:45:51.935Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 552 - Postpetition effect of security interest"
 usc_title: 11
 usc_section: "552"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 552"
-generated_at: "2026-12-13T22:44:19.236Z"
+generated_at: "2026-12-13T22:45:41.384Z"
 status: "active"
 ---
 

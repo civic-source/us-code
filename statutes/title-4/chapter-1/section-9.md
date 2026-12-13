@@ -3,9 +3,9 @@ title: "Section 9 - Conduct during hoisting, lowering or passing of flag"
 usc_title: 4
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 9"
-generated_at: "2026-12-13T22:44:08.011Z"
+generated_at: "2026-12-13T22:45:30.221Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13a - Carryover funding"
 usc_title: 25
 usc_section: "13a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 13a"
-generated_at: "2026-12-13T22:44:31.518Z"
+generated_at: "2026-12-13T22:45:54.398Z"
 status: "active"
 ---
 

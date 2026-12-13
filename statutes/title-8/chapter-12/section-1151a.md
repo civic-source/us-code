@@ -3,9 +3,9 @@ title: "Section 1151a - Repealed. Pub. L. 94–571, § 7(g), Oct. 20, 1976, 90 S
 usc_title: 8
 usc_section: "1151a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1151a"
-generated_at: "2026-12-13T22:44:11.357Z"
+generated_at: "2026-12-13T22:45:34.035Z"
 status: "repealed"
 ---
 

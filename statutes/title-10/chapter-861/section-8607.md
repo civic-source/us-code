@@ -3,9 +3,9 @@ title: "Section 8607 - Administration of liberated and occupied areas"
 usc_title: 10
 usc_section: "8607"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8607"
-generated_at: "2026-12-13T22:44:17.041Z"
+generated_at: "2026-12-13T22:45:39.412Z"
 status: "active"
 ---
 

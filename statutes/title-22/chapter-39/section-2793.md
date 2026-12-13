@@ -3,9 +3,9 @@ title: "Section 2793 - Other provisions unaffected"
 usc_title: 22
 usc_section: "2793"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2793"
-generated_at: "2026-12-13T22:44:34.501Z"
+generated_at: "2026-12-13T22:45:57.069Z"
 status: "active"
 ---
 

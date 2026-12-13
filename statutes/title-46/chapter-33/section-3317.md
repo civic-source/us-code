@@ -3,9 +3,9 @@ title: "Section 3317 - Fees"
 usc_title: 46
 usc_section: "3317"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3317"
-generated_at: "2026-12-13T22:45:02.823Z"
+generated_at: "2026-12-13T22:46:23.687Z"
 status: "active"
 ---
 

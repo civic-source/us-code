@@ -3,9 +3,9 @@ title: "Section 220712 - Annual report"
 usc_title: 36
 usc_section: "220712"
 chapter: 2207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220712"
-generated_at: "2026-12-13T22:44:47.355Z"
+generated_at: "2026-12-13T22:46:09.373Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5724d - Transportation and moving expenses for immediate family 
 usc_title: 5
 usc_section: "5724d"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5724d"
-generated_at: "2026-12-13T22:44:09.032Z"
+generated_at: "2026-12-13T22:45:31.463Z"
 status: "active"
 ---
 

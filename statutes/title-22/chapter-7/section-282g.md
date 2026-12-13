@@ -3,9 +3,9 @@ title: "Section 282g - Status, privileges, and immunities of the United States"
 usc_title: 22
 usc_section: "282g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 282g"
-generated_at: "2026-12-13T22:44:34.159Z"
+generated_at: "2026-12-13T22:45:56.725Z"
 status: "active"
 ---
 

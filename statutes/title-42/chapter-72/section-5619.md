@@ -3,9 +3,9 @@ title: "Section 5619 - Repealed. Pub. L. 96–509, § 9, Dec. 8, 1980, 94 Stat. 
 usc_title: 42
 usc_section: "5619"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5619"
-generated_at: "2026-12-13T22:44:59.501Z"
+generated_at: "2026-12-13T22:46:20.212Z"
 status: "repealed"
 ---
 

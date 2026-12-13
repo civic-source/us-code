@@ -3,9 +3,9 @@ title: "Section 8754a - Strategy and grant program to promote internet freedom i
 usc_title: 22
 usc_section: "8754a"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8754a"
-generated_at: "2026-12-13T22:44:34.730Z"
+generated_at: "2026-12-13T22:45:57.309Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2642 - Analysis of imported merchandise"
 usc_title: 28
 usc_section: "2642"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2642"
-generated_at: "2026-12-13T22:44:36.823Z"
+generated_at: "2026-12-13T22:46:00.263Z"
 status: "active"
 ---
 

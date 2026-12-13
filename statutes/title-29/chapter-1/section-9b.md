@@ -3,9 +3,9 @@ title: "Section 9b - Rules and regulations"
 usc_title: 29
 usc_section: "9b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 9b"
-generated_at: "2026-12-13T22:44:37.717Z"
+generated_at: "2026-12-13T22:45:59.499Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 130 - Railway-highway crossings"
 usc_title: 23
 usc_section: "130"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 130"
-generated_at: "2026-12-13T22:44:32.039Z"
+generated_at: "2026-12-13T22:45:53.907Z"
 status: "active"
 ---
 

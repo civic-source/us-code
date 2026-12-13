@@ -3,9 +3,9 @@ title: "Section 539 - Additions to existing national forests; administration"
 usc_title: 16
 usc_section: "539"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539"
-generated_at: "2026-12-13T22:44:28.958Z"
+generated_at: "2026-12-13T22:45:50.751Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1274i - Transferred"
 usc_title: 48
 usc_section: "1274i"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1274i"
-generated_at: "2026-12-13T22:45:05.997Z"
+generated_at: "2026-12-13T22:46:23.110Z"
 status: "transferred"
 ---
 

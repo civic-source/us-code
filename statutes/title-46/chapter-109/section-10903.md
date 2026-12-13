@@ -3,9 +3,9 @@ title: "Section 10903 - Proceedings on examination of vessel"
 usc_title: 46
 usc_section: "10903"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10903"
-generated_at: "2026-12-13T22:45:02.870Z"
+generated_at: "2026-12-13T22:46:23.734Z"
 status: "active"
 ---
 

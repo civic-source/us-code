@@ -3,9 +3,9 @@ title: "Section 1464a - Broadcasting Board of Governors satellite and television
 usc_title: 22
 usc_section: "1464a"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1464a"
-generated_at: "2026-12-13T22:44:34.228Z"
+generated_at: "2026-12-13T22:45:56.791Z"
 status: "active"
 ---
 

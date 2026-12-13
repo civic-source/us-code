@@ -3,9 +3,9 @@ title: "Section 3345 - Authorization of additional appropriations"
 usc_title: 16
 usc_section: "3345"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3345"
-generated_at: "2026-12-13T22:44:29.313Z"
+generated_at: "2026-12-13T22:45:51.103Z"
 status: "active"
 ---
 

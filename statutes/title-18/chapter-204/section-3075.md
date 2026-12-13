@@ -3,9 +3,9 @@ title: "Section 3075 - Repealed. Pub. L. 107–273, div. A, title III, § 301(c)
 usc_title: 18
 usc_section: "3075"
 chapter: 204
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3075"
-generated_at: "2026-12-13T22:44:25.099Z"
+generated_at: "2026-12-13T22:45:52.031Z"
 status: "repealed"
 ---
 

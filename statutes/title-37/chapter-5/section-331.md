@@ -3,9 +3,9 @@ title: "Section 331 - General bonus authority for enlisted members"
 usc_title: 37
 usc_section: "331"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 331"
-generated_at: "2026-12-13T22:44:48.796Z"
+generated_at: "2026-12-13T22:46:11.181Z"
 status: "active"
 ---
 

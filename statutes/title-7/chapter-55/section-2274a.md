@@ -3,9 +3,9 @@ title: "Section 2274a - Firearm authority of employees conducting field work in 
 usc_title: 7
 usc_section: "2274a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2274a"
-generated_at: "2026-12-13T22:44:13.004Z"
+generated_at: "2026-12-13T22:45:35.780Z"
 status: "active"
 ---
 

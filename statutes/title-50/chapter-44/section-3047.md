@@ -3,9 +3,9 @@ title: "Section 3047 - Restrictions on intelligence sharing with United Nations"
 usc_title: 50
 usc_section: "3047"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3047"
-generated_at: "2026-12-13T22:45:03.795Z"
+generated_at: "2026-12-13T22:46:26.513Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 49d - Appropriations; certification for payment to States"
 usc_title: 29
 usc_section: "49d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 49d"
-generated_at: "2026-12-13T22:44:37.721Z"
+generated_at: "2026-12-13T22:45:59.503Z"
 status: "active"
 ---
 

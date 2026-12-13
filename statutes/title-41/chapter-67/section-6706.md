@@ -3,9 +3,9 @@ title: "Section 6706 - Three-year prohibition on new contracts in case of violat
 usc_title: 41
 usc_section: "6706"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6706"
-generated_at: "2026-12-13T22:44:50.360Z"
+generated_at: "2026-12-13T22:46:12.672Z"
 status: "active"
 ---
 

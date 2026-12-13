@@ -3,9 +3,9 @@ title: "Section 2364 - Special authorities"
 usc_title: 22
 usc_section: "2364"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2364"
-generated_at: "2026-12-13T22:44:34.368Z"
+generated_at: "2026-12-13T22:45:56.924Z"
 status: "active"
 ---
 

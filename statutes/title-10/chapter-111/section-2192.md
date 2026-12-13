@@ -3,9 +3,9 @@ title: "Section 2192 - Improvement of education in technical fields: general aut
 usc_title: 10
 usc_section: "2192"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2192"
-generated_at: "2026-12-13T22:44:16.525Z"
+generated_at: "2026-12-13T22:45:38.902Z"
 status: "active"
 ---
 

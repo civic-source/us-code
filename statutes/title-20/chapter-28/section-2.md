@@ -3,9 +3,9 @@ title: "Section 2 - Grants for cooperative education"
 usc_title: 20
 usc_section: "2"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2"
-generated_at: "2026-12-13T22:44:27.198Z"
+generated_at: "2026-12-13T22:45:48.879Z"
 status: "active"
 ---
 

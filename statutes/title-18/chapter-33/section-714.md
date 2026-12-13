@@ -3,9 +3,9 @@ title: "Section 714 - Repealed. Pub. L. 97–258, § 2(d)(1)(B), Sept. 13, 1982,
 usc_title: 18
 usc_section: "714"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 714"
-generated_at: "2026-12-13T22:44:24.955Z"
+generated_at: "2026-12-13T22:45:51.888Z"
 status: "repealed"
 ---
 

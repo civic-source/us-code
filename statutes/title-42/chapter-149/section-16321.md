@@ -3,9 +3,9 @@ title: "Section 16321 - Facility for Rare Isotope Beams"
 usc_title: 42
 usc_section: "16321"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16321"
-generated_at: "2026-12-13T22:45:00.062Z"
+generated_at: "2026-12-13T22:46:20.780Z"
 status: "active"
 ---
 

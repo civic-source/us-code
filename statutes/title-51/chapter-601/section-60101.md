@@ -3,9 +3,9 @@ title: "Section 60101 - Definitions"
 usc_title: 51
 usc_section: "60101"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60101"
-generated_at: "2026-12-13T22:45:08.107Z"
+generated_at: "2026-12-13T22:46:28.447Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5034 - Duties of magistrate judge"
 usc_title: 18
 usc_section: "5034"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5034"
-generated_at: "2026-12-13T22:44:25.168Z"
+generated_at: "2026-12-13T22:45:52.100Z"
 status: "active"
 ---
 

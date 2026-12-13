@@ -3,9 +3,9 @@ title: "Section 49101 - Findings"
 usc_title: 49
 usc_section: "49101"
 chapter: 491
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 49101"
-generated_at: "2026-12-13T22:45:05.589Z"
+generated_at: "2026-12-13T22:46:25.620Z"
 status: "active"
 ---
 

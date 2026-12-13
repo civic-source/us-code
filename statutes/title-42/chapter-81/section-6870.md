@@ -3,9 +3,9 @@ title: "Section 6870 - Prohibition against discrimination; notification to funde
 usc_title: 42
 usc_section: "6870"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6870"
-generated_at: "2026-12-13T22:44:59.591Z"
+generated_at: "2026-12-13T22:46:20.316Z"
 status: "active"
 ---
 

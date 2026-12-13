@@ -3,9 +3,9 @@ title: "Section 3616 - Transportation of remains of certain employees"
 usc_title: 50
 usc_section: "3616"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3616"
-generated_at: "2026-12-13T22:45:03.874Z"
+generated_at: "2026-12-13T22:46:26.593Z"
 status: "active"
 ---
 

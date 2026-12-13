@@ -3,9 +3,9 @@ title: "Section 271 - Infringement of patent"
 usc_title: 35
 usc_section: "271"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 271"
-generated_at: "2026-12-13T22:44:43.077Z"
+generated_at: "2026-12-13T22:46:05.408Z"
 status: "active"
 ---
 

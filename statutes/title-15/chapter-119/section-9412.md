@@ -3,9 +3,9 @@ title: "Section 9412 - National Artificial Intelligence Initiative Office"
 usc_title: 15
 usc_section: "9412"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9412"
-generated_at: "2026-12-13T22:44:22.559Z"
+generated_at: "2026-12-13T22:45:45.047Z"
 status: "active"
 ---
 

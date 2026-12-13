@@ -3,9 +3,9 @@ title: "Section 7993 - Repealed. Pub. L. 110–234, title I, § 1623(a), May 22,
 usc_title: 7
 usc_section: "7993"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7993"
-generated_at: "2026-12-13T22:44:13.173Z"
+generated_at: "2026-12-13T22:45:35.948Z"
 status: "repealed"
 ---
 

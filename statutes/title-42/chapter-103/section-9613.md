@@ -3,9 +3,9 @@ title: "Section 9613 - Civil proceedings"
 usc_title: 42
 usc_section: "9613"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9613"
-generated_at: "2026-12-13T22:44:59.786Z"
+generated_at: "2026-12-13T22:46:20.512Z"
 status: "active"
 ---
 

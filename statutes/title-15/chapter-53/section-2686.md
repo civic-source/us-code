@@ -3,9 +3,9 @@ title: "Section 2686 - Lead hazard information pamphlet"
 usc_title: 15
 usc_section: "2686"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2686"
-generated_at: "2026-12-13T22:44:22.409Z"
+generated_at: "2026-12-13T22:45:44.902Z"
 status: "active"
 ---
 

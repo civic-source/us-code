@@ -3,9 +3,9 @@ title: "Section 8881 - Reciprocal privileges to cobelligerent"
 usc_title: 10
 usc_section: "8881"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8881"
-generated_at: "2026-12-13T22:44:17.079Z"
+generated_at: "2026-12-13T22:45:39.449Z"
 status: "active"
 ---
 

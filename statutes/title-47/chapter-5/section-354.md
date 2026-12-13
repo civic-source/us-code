@@ -3,9 +3,9 @@ title: "Section 354 - Technical requirements of equipment on radiotelegraph equi
 usc_title: 47
 usc_section: "354"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 354"
-generated_at: "2026-12-13T22:45:02.275Z"
+generated_at: "2026-12-13T22:46:27.007Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 514 - Unrelated debt-financed income"
 usc_title: 26
 usc_section: "514"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 514"
-generated_at: "2026-12-13T22:44:40.877Z"
+generated_at: "2026-12-13T22:46:03.250Z"
 status: "active"
 ---
 

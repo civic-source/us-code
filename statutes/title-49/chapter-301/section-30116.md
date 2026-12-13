@@ -3,9 +3,9 @@ title: "Section 30116 - Defects and noncompliance found before sale to purchaser
 usc_title: 49
 usc_section: "30116"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30116"
-generated_at: "2026-12-13T22:45:05.256Z"
+generated_at: "2026-12-13T22:46:25.275Z"
 status: "active"
 ---
 

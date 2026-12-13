@@ -3,9 +3,9 @@ title: "Section 5320 - Injunctions"
 usc_title: 31
 usc_section: "5320"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5320"
-generated_at: "2026-12-13T22:44:43.591Z"
+generated_at: "2026-12-13T22:46:06.686Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2481 - Functions transferred"
 usc_title: 50
 usc_section: "2481"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2481"
-generated_at: "2026-12-13T22:45:03.755Z"
+generated_at: "2026-12-13T22:46:26.468Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 704a - Omitted"
 usc_title: 42
 usc_section: "704a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 704a"
-generated_at: "2026-12-13T22:44:58.375Z"
+generated_at: "2026-12-13T22:46:19.070Z"
 status: "omitted"
 ---
 

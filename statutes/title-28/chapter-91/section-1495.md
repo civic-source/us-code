@@ -3,9 +3,9 @@ title: "Section 1495 - Damages for unjust conviction and imprisonment; claim aga
 usc_title: 28
 usc_section: "1495"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1495"
-generated_at: "2026-12-13T22:44:36.765Z"
+generated_at: "2026-12-13T22:46:00.208Z"
 status: "active"
 ---
 

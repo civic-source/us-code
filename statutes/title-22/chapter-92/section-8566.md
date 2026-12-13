@@ -3,9 +3,9 @@ title: "Section 8566 - Exception relating to importation of goods"
 usc_title: 22
 usc_section: "8566"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8566"
-generated_at: "2026-12-13T22:44:34.721Z"
+generated_at: "2026-12-13T22:45:57.301Z"
 status: "active"
 ---
 

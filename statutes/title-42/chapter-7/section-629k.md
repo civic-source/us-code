@@ -3,9 +3,9 @@ title: "Section 629k - Reduction of administrative burden"
 usc_title: 42
 usc_section: "629k"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 629k"
-generated_at: "2026-12-13T22:44:58.328Z"
+generated_at: "2026-12-13T22:46:19.023Z"
 status: "active"
 ---
 

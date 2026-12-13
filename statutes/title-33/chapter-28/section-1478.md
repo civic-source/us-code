@@ -3,9 +3,9 @@ title: "Section 1478 - Personal, flag state, and foreign state considerations"
 usc_title: 33
 usc_section: "1478"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1478"
-generated_at: "2026-12-13T22:44:44.943Z"
+generated_at: "2026-12-13T22:46:07.398Z"
 status: "active"
 ---
 

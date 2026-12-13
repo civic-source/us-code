@@ -3,9 +3,9 @@ title: "Section 392a - Principal Cyber Advisors"
 usc_title: 10
 usc_section: "392a"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 392a"
-generated_at: "2026-12-13T22:44:16.121Z"
+generated_at: "2026-12-13T22:45:38.496Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1978 - Reinstatement"
 usc_title: 38
 usc_section: "1978"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1978"
-generated_at: "2026-12-13T22:44:48.299Z"
+generated_at: "2026-12-13T22:46:10.303Z"
 status: "active"
 ---
 

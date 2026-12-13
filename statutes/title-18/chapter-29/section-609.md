@@ -3,9 +3,9 @@ title: "Section 609 - Use of military authority to influence vote of member of A
 usc_title: 18
 usc_section: "609"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 609"
-generated_at: "2026-12-13T22:44:24.944Z"
+generated_at: "2026-12-13T22:45:51.880Z"
 status: "active"
 ---
 

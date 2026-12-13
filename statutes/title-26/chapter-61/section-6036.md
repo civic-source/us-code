@@ -3,9 +3,9 @@ title: "Section 6036 - Notice of qualification as executor or receiver"
 usc_title: 26
 usc_section: "6036"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6036"
-generated_at: "2026-12-13T22:44:41.333Z"
+generated_at: "2026-12-13T22:46:03.720Z"
 status: "active"
 ---
 

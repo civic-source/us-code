@@ -3,9 +3,9 @@ title: "Section 41103 - Processing of name checks and background records for non
 usc_title: 34
 usc_section: "41103"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 41103"
-generated_at: "2026-12-13T22:44:44.147Z"
+generated_at: "2026-12-13T22:46:06.148Z"
 status: "active"
 ---
 

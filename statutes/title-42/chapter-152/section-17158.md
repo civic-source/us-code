@@ -3,9 +3,9 @@ title: "Section 17158 - Funding"
 usc_title: 42
 usc_section: "17158"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17158"
-generated_at: "2026-12-13T22:45:00.090Z"
+generated_at: "2026-12-13T22:46:20.810Z"
 status: "active"
 ---
 

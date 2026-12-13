@@ -3,9 +3,9 @@ title: "Section 6703 - Rules applicable to penalties under sections 6700, 6701, 
 usc_title: 26
 usc_section: "6703"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6703"
-generated_at: "2026-12-13T22:44:41.468Z"
+generated_at: "2026-12-13T22:46:03.885Z"
 status: "active"
 ---
 

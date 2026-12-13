@@ -3,9 +3,9 @@ title: "Section 13474 - Fusion energy"
 usc_title: 42
 usc_section: "13474"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13474"
-generated_at: "2026-12-13T22:44:59.988Z"
+generated_at: "2026-12-13T22:46:20.710Z"
 status: "active"
 ---
 

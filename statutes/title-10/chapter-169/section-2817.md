@@ -3,9 +3,9 @@ title: "Section 2817 - Authority for certain construction projects in friendly f
 usc_title: 10
 usc_section: "2817"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2817"
-generated_at: "2026-12-13T22:44:16.701Z"
+generated_at: "2026-12-13T22:45:39.072Z"
 status: "active"
 ---
 

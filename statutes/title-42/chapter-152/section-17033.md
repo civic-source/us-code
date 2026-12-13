@@ -3,9 +3,9 @@ title: "Section 17033 - Biofuels and biorefinery information center"
 usc_title: 42
 usc_section: "17033"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17033"
-generated_at: "2026-12-13T22:45:00.080Z"
+generated_at: "2026-12-13T22:46:20.798Z"
 status: "active"
 ---
 

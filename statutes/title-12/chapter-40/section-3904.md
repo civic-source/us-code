@@ -3,9 +3,9 @@ title: "Section 3904 - Reserves"
 usc_title: 12
 usc_section: "3904"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3904"
-generated_at: "2026-12-13T22:44:20.605Z"
+generated_at: "2026-12-13T22:45:43.147Z"
 status: "active"
 ---
 

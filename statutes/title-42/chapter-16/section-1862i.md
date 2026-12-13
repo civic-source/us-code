@@ -3,9 +3,9 @@ title: "Section 1862i - STEM education"
 usc_title: 42
 usc_section: "1862i"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1862i"
-generated_at: "2026-12-13T22:44:59.106Z"
+generated_at: "2026-12-13T22:46:19.814Z"
 status: "active"
 ---
 

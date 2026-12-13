@@ -3,9 +3,9 @@ title: "Section 933 - Compensation for injuries where third persons are liable"
 usc_title: 33
 usc_section: "933"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 933"
-generated_at: "2026-12-13T22:44:44.866Z"
+generated_at: "2026-12-13T22:46:07.319Z"
 status: "active"
 ---
 

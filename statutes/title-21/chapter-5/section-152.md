@@ -3,9 +3,9 @@ title: "Section 152 - Importation regulated and prohibited"
 usc_title: 21
 usc_section: "152"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 152"
-generated_at: "2026-12-13T22:44:32.633Z"
+generated_at: "2026-12-13T22:45:55.086Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3 - Community Connect Grant Program"
 usc_title: 7
 usc_section: "3"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3"
-generated_at: "2026-12-13T22:44:12.757Z"
+generated_at: "2026-12-13T22:45:35.526Z"
 status: "active"
 ---
 

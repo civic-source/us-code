@@ -3,9 +3,9 @@ title: "Section 3713 - Active duty for emergency augmentation of regular forces"
 usc_title: 14
 usc_section: "3713"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3713"
-generated_at: "2026-12-13T22:44:19.018Z"
+generated_at: "2026-12-13T22:45:41.823Z"
 status: "active"
 ---
 

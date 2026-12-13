@@ -3,9 +3,9 @@ title: "Section 5803 - Establishment of program"
 usc_title: 25
 usc_section: "5803"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5803"
-generated_at: "2026-12-13T22:44:31.734Z"
+generated_at: "2026-12-13T22:45:54.612Z"
 status: "active"
 ---
 

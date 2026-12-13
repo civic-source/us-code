@@ -3,9 +3,9 @@ title: "Section 2799d - Definitions"
 usc_title: 22
 usc_section: "2799d"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2799d"
-generated_at: "2026-12-13T22:44:34.508Z"
+generated_at: "2026-12-13T22:45:57.077Z"
 status: "active"
 ---
 

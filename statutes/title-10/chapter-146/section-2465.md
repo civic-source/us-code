@@ -3,9 +3,9 @@ title: "Section 2465 - Prohibition on contracts for performance of firefighting 
 usc_title: 10
 usc_section: "2465"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2465"
-generated_at: "2026-12-13T22:44:16.599Z"
+generated_at: "2026-12-13T22:45:38.977Z"
 status: "active"
 ---
 

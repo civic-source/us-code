@@ -3,9 +3,9 @@ title: "Section 8626 - Navy Reserve yacht pennant"
 usc_title: 10
 usc_section: "8626"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8626"
-generated_at: "2026-12-13T22:44:17.044Z"
+generated_at: "2026-12-13T22:45:39.414Z"
 status: "active"
 ---
 

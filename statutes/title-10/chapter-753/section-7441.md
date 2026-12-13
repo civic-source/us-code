@@ -3,9 +3,9 @@ title: "Section 7441 - Faculty and other officers: leaves of absence"
 usc_title: 10
 usc_section: "7441"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7441"
-generated_at: "2026-12-13T22:44:16.953Z"
+generated_at: "2026-12-13T22:45:39.324Z"
 status: "active"
 ---
 

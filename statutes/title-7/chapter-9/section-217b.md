@@ -3,9 +3,9 @@ title: "Section 217b - Statutory trust established; dealer"
 usc_title: 7
 usc_section: "217b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 217b"
-generated_at: "2026-12-13T22:44:12.697Z"
+generated_at: "2026-12-13T22:45:35.465Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7911 - Establishment of base acres and payment acres for a farm"
 usc_title: 7
 usc_section: "7911"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7911"
-generated_at: "2026-12-13T22:44:13.167Z"
+generated_at: "2026-12-13T22:45:35.942Z"
 status: "active"
 ---
 

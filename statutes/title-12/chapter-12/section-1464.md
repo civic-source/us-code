@@ -3,9 +3,9 @@ title: "Section 1464 - Federal savings associations"
 usc_title: 12
 usc_section: "1464"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1464"
-generated_at: "2026-12-13T22:44:20.298Z"
+generated_at: "2026-12-13T22:45:42.848Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7715 - Assistance to certain candidate countries"
 usc_title: 22
 usc_section: "7715"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7715"
-generated_at: "2026-12-13T22:44:34.698Z"
+generated_at: "2026-12-13T22:45:57.279Z"
 status: "active"
 ---
 

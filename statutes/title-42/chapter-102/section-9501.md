@@ -3,9 +3,9 @@ title: "Section 9501 - Bill of Rights"
 usc_title: 42
 usc_section: "9501"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9501"
-generated_at: "2026-12-13T22:44:59.774Z"
+generated_at: "2026-12-13T22:46:20.498Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 62 - Repealed. Aug. 2, 1956, ch. 887, § 4(a)(22), (23), 70 Stat
 usc_title: 19
 usc_section: "62"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 62"
-generated_at: "2026-12-13T22:44:25.736Z"
+generated_at: "2026-12-13T22:45:47.143Z"
 status: "repealed"
 ---
 

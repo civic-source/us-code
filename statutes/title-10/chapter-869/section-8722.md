@@ -3,9 +3,9 @@ title: "Section 8722 - Administration"
 usc_title: 10
 usc_section: "8722"
 chapter: 869
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8722"
-generated_at: "2026-12-13T22:44:17.058Z"
+generated_at: "2026-12-13T22:45:39.428Z"
 status: "active"
 ---
 

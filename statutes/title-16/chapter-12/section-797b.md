@@ -3,9 +3,9 @@ title: "Section 797b - Duty to keep Congress fully and currently informed"
 usc_title: 16
 usc_section: "797b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 797b"
-generated_at: "2026-12-13T22:44:29.067Z"
+generated_at: "2026-12-13T22:45:50.864Z"
 status: "active"
 ---
 

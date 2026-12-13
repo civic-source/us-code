@@ -3,9 +3,9 @@ title: "Section 8214 - Enlisted members: authority for transfer between Marine C
 usc_title: 10
 usc_section: "8214"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8214"
-generated_at: "2026-12-13T22:44:17.002Z"
+generated_at: "2026-12-13T22:45:39.373Z"
 status: "active"
 ---
 

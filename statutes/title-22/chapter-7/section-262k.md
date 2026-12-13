@@ -3,9 +3,9 @@ title: "Section 262k - Financial assistance to international financial instituti
 usc_title: 22
 usc_section: "262k"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262k"
-generated_at: "2026-12-13T22:44:34.127Z"
+generated_at: "2026-12-13T22:45:56.697Z"
 status: "active"
 ---
 

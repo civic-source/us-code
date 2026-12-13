@@ -3,9 +3,9 @@ title: "Section 19056 - Measuring impacts of Federally funded research and devel
 usc_title: 42
 usc_section: "19056"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19056"
-generated_at: "2026-12-13T22:45:00.155Z"
+generated_at: "2026-12-13T22:46:20.874Z"
 status: "active"
 ---
 

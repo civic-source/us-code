@@ -3,9 +3,9 @@ title: "Section 9532 - Commissioner for Education Research"
 usc_title: 20
 usc_section: "9532"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9532"
-generated_at: "2026-12-13T22:44:27.430Z"
+generated_at: "2026-12-13T22:45:49.102Z"
 status: "active"
 ---
 

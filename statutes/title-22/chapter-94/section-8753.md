@@ -3,9 +3,9 @@ title: "Section 8753 - Expedited consideration of requests for authorization of 
 usc_title: 22
 usc_section: "8753"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8753"
-generated_at: "2026-12-13T22:44:34.729Z"
+generated_at: "2026-12-13T22:45:57.309Z"
 status: "active"
 ---
 

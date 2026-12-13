@@ -3,9 +3,9 @@ title: "Section 4241 - Government Accountability Office audits"
 usc_title: 25
 usc_section: "4241"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4241"
-generated_at: "2026-12-13T22:44:31.705Z"
+generated_at: "2026-12-13T22:45:54.581Z"
 status: "active"
 ---
 

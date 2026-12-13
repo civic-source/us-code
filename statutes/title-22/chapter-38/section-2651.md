@@ -3,9 +3,9 @@ title: "Section 2651 - Establishment of Department"
 usc_title: 22
 usc_section: "2651"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2651"
-generated_at: "2026-12-13T22:44:34.430Z"
+generated_at: "2026-12-13T22:45:56.989Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16197 - Advanced Energy Technology Transfer Centers"
 usc_title: 42
 usc_section: "16197"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16197"
-generated_at: "2026-12-13T22:45:00.043Z"
+generated_at: "2026-12-13T22:46:20.761Z"
 status: "active"
 ---
 

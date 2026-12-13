@@ -3,9 +3,9 @@ title: "Section 12104 - Reserve components: transfers"
 usc_title: 10
 usc_section: "12104"
 chapter: 1203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12104"
-generated_at: "2026-12-13T22:44:17.167Z"
+generated_at: "2026-12-13T22:45:39.529Z"
 status: "active"
 ---
 

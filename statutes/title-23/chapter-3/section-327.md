@@ -3,9 +3,9 @@ title: "Section 327 - Surface transportation project delivery program"
 usc_title: 23
 usc_section: "327"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 327"
-generated_at: "2026-12-13T22:44:32.093Z"
+generated_at: "2026-12-13T22:45:53.960Z"
 status: "active"
 ---
 

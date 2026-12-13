@@ -3,9 +3,9 @@ title: "Section 154713 - Annual report"
 usc_title: 36
 usc_section: "154713"
 chapter: 1547
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154713"
-generated_at: "2026-12-13T22:44:47.327Z"
+generated_at: "2026-12-13T22:46:09.347Z"
 status: "active"
 ---
 

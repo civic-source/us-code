@@ -3,9 +3,9 @@ title: "Section 117 - Qualified scholarships"
 usc_title: 26
 usc_section: "117"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 117"
-generated_at: "2026-12-13T22:44:40.533Z"
+generated_at: "2026-12-13T22:46:02.916Z"
 status: "active"
 ---
 

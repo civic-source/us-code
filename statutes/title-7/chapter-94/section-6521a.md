@@ -3,9 +3,9 @@ title: "Section 6521a - Organic agricultural product imports interagency working
 usc_title: 7
 usc_section: "6521a"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6521a"
-generated_at: "2026-12-13T22:44:13.111Z"
+generated_at: "2026-12-13T22:45:35.885Z"
 status: "active"
 ---
 

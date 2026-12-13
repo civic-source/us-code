@@ -3,9 +3,9 @@ title: "Section 6241 - Drawdown and sale of petroleum products"
 usc_title: 42
 usc_section: "6241"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6241"
-generated_at: "2026-12-13T22:44:59.528Z"
+generated_at: "2026-12-13T22:46:20.238Z"
 status: "active"
 ---
 

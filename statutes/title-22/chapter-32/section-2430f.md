@@ -3,9 +3,9 @@ title: "Section 2430f - Enterprise for the Americas Funds"
 usc_title: 22
 usc_section: "2430f"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2430f"
-generated_at: "2026-12-13T22:44:34.400Z"
+generated_at: "2026-12-13T22:45:56.955Z"
 status: "active"
 ---
 

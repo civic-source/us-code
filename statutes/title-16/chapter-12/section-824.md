@@ -3,9 +3,9 @@ title: "Section 824 - Declaration of policy; application of subchapter"
 usc_title: 16
 usc_section: "824"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824"
-generated_at: "2026-12-13T22:44:29.073Z"
+generated_at: "2026-12-13T22:45:50.870Z"
 status: "active"
 ---
 

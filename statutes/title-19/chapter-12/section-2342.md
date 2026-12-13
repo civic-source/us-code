@@ -3,9 +3,9 @@ title: "Section 2342 - Approval of adjustment proposals"
 usc_title: 19
 usc_section: "2342"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2342"
-generated_at: "2026-12-13T22:44:25.891Z"
+generated_at: "2026-12-13T22:45:47.297Z"
 status: "active"
 ---
 

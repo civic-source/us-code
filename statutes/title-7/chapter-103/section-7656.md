@@ -3,9 +3,9 @@ title: "Section 7656 - Designation of Crisis Management Team within Department"
 usc_title: 7
 usc_section: "7656"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7656"
-generated_at: "2026-12-13T22:44:13.157Z"
+generated_at: "2026-12-13T22:45:35.932Z"
 status: "active"
 ---
 

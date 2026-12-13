@@ -3,9 +3,9 @@ title: "Section 1265 - Seizures"
 usc_title: 15
 usc_section: "1265"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1265"
-generated_at: "2026-12-13T22:44:22.273Z"
+generated_at: "2026-12-13T22:45:44.772Z"
 status: "active"
 ---
 

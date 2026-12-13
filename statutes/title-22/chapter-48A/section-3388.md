@@ -3,9 +3,9 @@ title: "Section 3388 - Supporting United States educational and exchange program
 usc_title: 22
 usc_section: "3388"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3388"
-generated_at: "2026-12-13T22:44:34.526Z"
+generated_at: "2026-12-13T22:45:57.098Z"
 status: "active"
 ---
 

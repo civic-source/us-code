@@ -3,9 +3,9 @@ title: "Section 16832 - Omitted"
 usc_title: 42
 usc_section: "16832"
 chapter: 150
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16832"
-generated_at: "2026-12-13T22:45:00.077Z"
+generated_at: "2026-12-13T22:46:20.795Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2803 - Performance plans"
 usc_title: 39
 usc_section: "2803"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2803"
-generated_at: "2026-12-13T22:44:46.475Z"
+generated_at: "2026-12-13T22:46:08.866Z"
 status: "active"
 ---
 

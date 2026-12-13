@@ -3,9 +3,9 @@ title: "Section 2511 - Accounts of officers, agents or contractors"
 usc_title: 28
 usc_section: "2511"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2511"
-generated_at: "2026-12-13T22:44:36.819Z"
+generated_at: "2026-12-13T22:46:00.259Z"
 status: "active"
 ---
 

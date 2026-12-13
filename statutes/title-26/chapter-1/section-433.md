@@ -3,9 +3,9 @@ title: "Section 433 - Minimum funding standards for CSEC plans"
 usc_title: 26
 usc_section: "433"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 433"
-generated_at: "2026-12-13T22:44:40.830Z"
+generated_at: "2026-12-13T22:46:03.203Z"
 status: "active"
 ---
 

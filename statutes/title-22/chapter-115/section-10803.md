@@ -3,9 +3,9 @@ title: "Section 10803 - Imposition of sanctions with respect to financial instit
 usc_title: 22
 usc_section: "10803"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10803"
-generated_at: "2026-12-13T22:44:34.789Z"
+generated_at: "2026-12-13T22:45:57.366Z"
 status: "active"
 ---
 

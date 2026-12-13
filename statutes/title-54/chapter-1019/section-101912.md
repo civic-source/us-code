@@ -3,9 +3,9 @@ title: "Section 101912 - Findings and declaration of policy"
 usc_title: 54
 usc_section: "101912"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101912"
-generated_at: "2026-12-13T22:45:07.632Z"
+generated_at: "2026-12-13T22:46:28.682Z"
 status: "active"
 ---
 

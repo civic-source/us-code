@@ -3,9 +3,9 @@ title: "Section 163 - Right to strike preserved"
 usc_title: 29
 usc_section: "163"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 163"
-generated_at: "2026-12-13T22:44:37.729Z"
+generated_at: "2026-12-13T22:45:59.510Z"
 status: "active"
 ---
 

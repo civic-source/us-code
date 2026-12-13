@@ -3,9 +3,9 @@ title: "Section 81c - Repealed. Pub. L. 104–186, title II, § 204(27)–(29), 
 usc_title: 2
 usc_section: "81c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 81c"
-generated_at: "2026-12-13T22:44:07.671Z"
+generated_at: "2026-12-13T22:45:32.174Z"
 status: "repealed"
 ---
 

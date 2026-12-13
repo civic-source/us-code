@@ -3,9 +3,9 @@ title: "Section 907a - Suspension in event of war or low growth"
 usc_title: 2
 usc_section: "907a"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 907a"
-generated_at: "2026-12-13T22:44:07.755Z"
+generated_at: "2026-12-13T22:45:32.245Z"
 status: "active"
 ---
 

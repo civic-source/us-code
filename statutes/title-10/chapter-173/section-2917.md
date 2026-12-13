@@ -3,9 +3,9 @@ title: "Section 2917 - Development of geothermal energy on military lands"
 usc_title: 10
 usc_section: "2917"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2917"
-generated_at: "2026-12-13T22:44:16.731Z"
+generated_at: "2026-12-13T22:45:39.101Z"
 status: "active"
 ---
 

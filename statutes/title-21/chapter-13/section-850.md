@@ -3,9 +3,9 @@ title: "Section 850 - Information for sentencing"
 usc_title: 21
 usc_section: "850"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 850"
-generated_at: "2026-12-13T22:44:32.836Z"
+generated_at: "2026-12-13T22:45:55.283Z"
 status: "active"
 ---
 

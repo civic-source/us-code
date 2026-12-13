@@ -3,9 +3,9 @@ title: "Section 742h - Reports on fishery products"
 usc_title: 16
 usc_section: "742h"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 742h"
-generated_at: "2026-12-13T22:44:29.049Z"
+generated_at: "2026-12-13T22:45:50.845Z"
 status: "active"
 ---
 

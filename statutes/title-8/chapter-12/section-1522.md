@@ -3,9 +3,9 @@ title: "Section 1522 - Authorization for programs for domestic resettlement of a
 usc_title: 8
 usc_section: "1522"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1522"
-generated_at: "2026-12-13T22:44:11.472Z"
+generated_at: "2026-12-13T22:45:34.167Z"
 status: "active"
 ---
 

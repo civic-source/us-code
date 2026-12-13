@@ -3,9 +3,9 @@ title: "Section 9033 - Chief of Staff"
 usc_title: 10
 usc_section: "9033"
 chapter: 905
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9033"
-generated_at: "2026-12-13T22:44:17.088Z"
+generated_at: "2026-12-13T22:45:39.458Z"
 status: "active"
 ---
 

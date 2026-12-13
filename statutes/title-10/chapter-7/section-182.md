@@ -3,9 +3,9 @@ title: "Section 182 - Center for Excellence in Disaster Management and Humanitar
 usc_title: 10
 usc_section: "182"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 182"
-generated_at: "2026-12-13T22:44:16.077Z"
+generated_at: "2026-12-13T22:45:38.450Z"
 status: "active"
 ---
 

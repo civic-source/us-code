@@ -3,9 +3,9 @@ title: "Section 1074a - Medical and dental care: members on duty other than acti
 usc_title: 10
 usc_section: "1074a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1074a"
-generated_at: "2026-12-13T22:44:16.324Z"
+generated_at: "2026-12-13T22:45:38.698Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41107 - Monetary penalties or refunds"
 usc_title: 46
 usc_section: "41107"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 41107"
-generated_at: "2026-12-13T22:45:02.913Z"
+generated_at: "2026-12-13T22:46:23.778Z"
 status: "active"
 ---
 

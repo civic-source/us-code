@@ -3,9 +3,9 @@ title: "Section 3535 - Administrative provisions"
 usc_title: 42
 usc_section: "3535"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3535"
-generated_at: "2026-12-13T22:44:59.326Z"
+generated_at: "2026-12-13T22:46:20.040Z"
 status: "active"
 ---
 

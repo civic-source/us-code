@@ -3,9 +3,9 @@ title: "Section 6001 - Short title"
 usc_title: 20
 usc_section: "6001"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6001"
-generated_at: "2026-12-13T22:44:27.331Z"
+generated_at: "2026-12-13T22:45:49.000Z"
 status: "active"
 ---
 

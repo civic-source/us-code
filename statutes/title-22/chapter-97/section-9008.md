@@ -3,9 +3,9 @@ title: "Section 9008 - Collection, maintenance, and dissemination of information
 usc_title: 22
 usc_section: "9008"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9008"
-generated_at: "2026-12-13T22:44:34.740Z"
+generated_at: "2026-12-13T22:45:57.320Z"
 status: "active"
 ---
 

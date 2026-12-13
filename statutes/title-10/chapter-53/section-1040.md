@@ -3,9 +3,9 @@ title: "Section 1040 - Transportation of dependent patients"
 usc_title: 10
 usc_section: "1040"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1040"
-generated_at: "2026-12-13T22:44:16.283Z"
+generated_at: "2026-12-13T22:45:38.654Z"
 status: "active"
 ---
 

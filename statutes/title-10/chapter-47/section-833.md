@@ -3,9 +3,9 @@ title: "Section 833 - Art. 33. Disposition guidance"
 usc_title: 10
 usc_section: "833"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 833"
-generated_at: "2026-12-13T22:44:16.222Z"
+generated_at: "2026-12-13T22:45:38.598Z"
 status: "active"
 ---
 

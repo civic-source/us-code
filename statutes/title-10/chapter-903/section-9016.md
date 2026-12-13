@@ -3,9 +3,9 @@ title: "Section 9016 - Assistant Secretaries of the Air Force"
 usc_title: 10
 usc_section: "9016"
 chapter: 903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9016"
-generated_at: "2026-12-13T22:44:17.085Z"
+generated_at: "2026-12-13T22:45:39.455Z"
 status: "active"
 ---
 

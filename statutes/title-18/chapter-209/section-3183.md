@@ -3,9 +3,9 @@ title: "Section 3183 - Fugitives from State, Territory, or Possession into extra
 usc_title: 18
 usc_section: "3183"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3183"
-generated_at: "2026-12-13T22:44:25.112Z"
+generated_at: "2026-12-13T22:45:52.044Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2354 - Renumbered § 3861]"
 usc_title: 10
 usc_section: "2354"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2354"
-generated_at: "2026-12-13T22:44:16.585Z"
+generated_at: "2026-12-13T22:45:38.962Z"
 status: "renumbered"
 ---
 

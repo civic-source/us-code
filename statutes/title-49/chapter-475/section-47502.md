@@ -3,9 +3,9 @@ title: "Section 47502 - Noise measurement and exposure systems and identifying l
 usc_title: 49
 usc_section: "47502"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47502"
-generated_at: "2026-12-13T22:45:05.579Z"
+generated_at: "2026-12-13T22:46:25.610Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3701 - Advertisements for contracts in District of Columbia"
 usc_title: 44
 usc_section: "3701"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3701"
-generated_at: "2026-12-13T22:44:50.595Z"
+generated_at: "2026-12-13T22:46:21.531Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 342 - Regional Centers for Security Studies"
 usc_title: 10
 usc_section: "342"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 342"
-generated_at: "2026-12-13T22:44:16.112Z"
+generated_at: "2026-12-13T22:45:38.486Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10602 - United States Foundation for Natural Security and Counte
 usc_title: 22
 usc_section: "10602"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10602"
-generated_at: "2026-12-13T22:44:34.785Z"
+generated_at: "2026-12-13T22:45:57.362Z"
 status: "active"
 ---
 

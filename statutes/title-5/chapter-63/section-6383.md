@@ -3,9 +3,9 @@ title: "Section 6383 - Certification"
 usc_title: 5
 usc_section: "6383"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6383"
-generated_at: "2026-12-13T22:44:09.063Z"
+generated_at: "2026-12-13T22:45:31.496Z"
 status: "active"
 ---
 

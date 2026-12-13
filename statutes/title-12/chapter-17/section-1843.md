@@ -3,9 +3,9 @@ title: "Section 1843 - Interests in nonbanking organizations"
 usc_title: 12
 usc_section: "1843"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1843"
-generated_at: "2026-12-13T22:44:20.519Z"
+generated_at: "2026-12-13T22:45:43.061Z"
 status: "active"
 ---
 

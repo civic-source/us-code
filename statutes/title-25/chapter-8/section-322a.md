@@ -3,9 +3,9 @@ title: "Section 322a - Renewal of rights-of-way without consent of Pueblo Tribes
 usc_title: 25
 usc_section: "322a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 322a"
-generated_at: "2026-12-13T22:44:31.540Z"
+generated_at: "2026-12-13T22:45:54.420Z"
 status: "active"
 ---
 

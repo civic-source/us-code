@@ -3,9 +3,9 @@ title: "Section 1242 - Introduction, manufacture for introduction, transportatio
 usc_title: 15
 usc_section: "1242"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1242"
-generated_at: "2026-12-13T22:44:22.270Z"
+generated_at: "2026-12-13T22:45:44.770Z"
 status: "active"
 ---
 

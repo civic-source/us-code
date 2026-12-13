@@ -3,9 +3,9 @@ title: "Section 2 - Validity, irrevocability, and enforcement of agreements to a
 usc_title: 9
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 2"
-generated_at: "2026-12-13T22:44:13.243Z"
+generated_at: "2026-12-13T22:45:39.611Z"
 status: "active"
 ---
 

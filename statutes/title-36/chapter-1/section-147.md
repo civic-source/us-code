@@ -3,9 +3,9 @@ title: "Section 147 - Choose Respect Day"
 usc_title: 36
 usc_section: "147"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 147"
-generated_at: "2026-12-13T22:44:47.210Z"
+generated_at: "2026-12-13T22:46:09.236Z"
 status: "active"
 ---
 

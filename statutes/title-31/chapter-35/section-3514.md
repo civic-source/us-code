@@ -3,9 +3,9 @@ title: "Section 3514 - Discontinuing certain accounts maintained by the Comptrol
 usc_title: 31
 usc_section: "3514"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3514"
-generated_at: "2026-12-13T22:44:43.529Z"
+generated_at: "2026-12-13T22:46:06.625Z"
 status: "active"
 ---
 

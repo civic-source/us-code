@@ -3,9 +3,9 @@ title: "Section 8204 - Limitations on assistance"
 usc_title: 7
 usc_section: "8204"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8204"
-generated_at: "2026-12-13T22:44:13.182Z"
+generated_at: "2026-12-13T22:45:35.957Z"
 status: "active"
 ---
 

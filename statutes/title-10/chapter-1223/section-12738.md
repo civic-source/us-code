@@ -3,9 +3,9 @@ title: "Section 12738 - Limitations on revocation of retired pay"
 usc_title: 10
 usc_section: "12738"
 chapter: 1223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12738"
-generated_at: "2026-12-13T22:44:17.194Z"
+generated_at: "2026-12-13T22:45:39.553Z"
 status: "active"
 ---
 

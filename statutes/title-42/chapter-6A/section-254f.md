@@ -3,9 +3,9 @@ title: "Section 254f - Corps personnel"
 usc_title: 42
 usc_section: "254f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254f"
-generated_at: "2026-12-13T22:44:57.816Z"
+generated_at: "2026-12-13T22:46:18.531Z"
 status: "active"
 ---
 

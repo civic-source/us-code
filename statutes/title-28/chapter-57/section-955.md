@@ -3,9 +3,9 @@ title: "Section 955 - Practice of law restricted"
 usc_title: 28
 usc_section: "955"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 955"
-generated_at: "2026-12-13T22:44:36.741Z"
+generated_at: "2026-12-13T22:46:00.184Z"
 status: "active"
 ---
 

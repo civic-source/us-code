@@ -3,9 +3,9 @@ title: "Section 422g - Information from Federal agencies; costs"
 usc_title: 43
 usc_section: "422g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422g"
-generated_at: "2026-12-13T22:44:50.952Z"
+generated_at: "2026-12-13T22:46:13.913Z"
 status: "active"
 ---
 

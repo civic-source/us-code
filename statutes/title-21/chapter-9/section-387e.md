@@ -3,9 +3,9 @@ title: "Section 387e - Annual registration"
 usc_title: 21
 usc_section: "387e"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 387e"
-generated_at: "2026-12-13T22:44:32.791Z"
+generated_at: "2026-12-13T22:45:55.236Z"
 status: "active"
 ---
 

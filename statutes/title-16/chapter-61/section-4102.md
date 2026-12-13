@@ -3,9 +3,9 @@ title: "Section 4102 - Definitions"
 usc_title: 16
 usc_section: "4102"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4102"
-generated_at: "2026-12-13T22:44:29.360Z"
+generated_at: "2026-12-13T22:45:51.149Z"
 status: "active"
 ---
 

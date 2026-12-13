@@ -3,9 +3,9 @@ title: "Section 681e - Information shared with or provided to the Federal Govern
 usc_title: 6
 usc_section: "681e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 681e"
-generated_at: "2026-12-13T22:44:10.950Z"
+generated_at: "2026-12-13T22:45:39.975Z"
 status: "active"
 ---
 

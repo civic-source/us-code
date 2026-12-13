@@ -3,9 +3,9 @@ title: "Section 2371 - Prohibition on assistance to governments supporting inter
 usc_title: 22
 usc_section: "2371"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2371"
-generated_at: "2026-12-13T22:44:34.373Z"
+generated_at: "2026-12-13T22:45:56.929Z"
 status: "active"
 ---
 

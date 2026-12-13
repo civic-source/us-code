@@ -3,9 +3,9 @@ title: "Section 65 - Repealed. Pub. L. 89–674, § 3, Oct. 15, 1966, 80 Stat. 9
 usc_title: 20
 usc_section: "65"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 65"
-generated_at: "2026-12-13T22:44:26.975Z"
+generated_at: "2026-12-13T22:45:48.646Z"
 status: "repealed"
 ---
 

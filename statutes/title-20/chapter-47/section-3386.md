@@ -3,9 +3,9 @@ title: "Section 3386 - Omitted"
 usc_title: 20
 usc_section: "3386"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3386"
-generated_at: "2026-12-13T22:44:27.285Z"
+generated_at: "2026-12-13T22:45:48.951Z"
 status: "omitted"
 ---
 

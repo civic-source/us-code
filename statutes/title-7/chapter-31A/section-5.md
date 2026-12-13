@@ -3,9 +3,9 @@ title: "Section 5 - Authorization of appropriations"
 usc_title: 7
 usc_section: "5"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:12.759Z"
+generated_at: "2026-12-13T22:45:35.527Z"
 status: "active"
 ---
 

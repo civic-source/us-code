@@ -3,9 +3,9 @@ title: "Section 7515 - Sense of Congress regarding promoting cooperation in opiu
 usc_title: 22
 usc_section: "7515"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7515"
-generated_at: "2026-12-13T22:44:34.688Z"
+generated_at: "2026-12-13T22:45:57.270Z"
 status: "active"
 ---
 

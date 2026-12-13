@@ -3,9 +3,9 @@ title: "Section 5204 - Relationship to State and local law and civil actions"
 usc_title: 16
 usc_section: "5204"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5204"
-generated_at: "2026-12-13T22:44:29.380Z"
+generated_at: "2026-12-13T22:45:51.169Z"
 status: "active"
 ---
 

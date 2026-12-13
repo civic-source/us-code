@@ -3,9 +3,9 @@ title: "Section 1474c - North American Wetlands Conservation Fund; availability 
 usc_title: 43
 usc_section: "1474c"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1474c"
-generated_at: "2026-12-13T22:44:51.023Z"
+generated_at: "2026-12-13T22:46:13.985Z"
 status: "active"
 ---
 

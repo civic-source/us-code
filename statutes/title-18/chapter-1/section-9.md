@@ -3,9 +3,9 @@ title: "Section 9 - Vessel of the United States defined"
 usc_title: 18
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 9"
-generated_at: "2026-12-13T22:44:24.898Z"
+generated_at: "2026-12-13T22:45:51.834Z"
 status: "active"
 ---
 

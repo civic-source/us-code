@@ -3,9 +3,9 @@ title: "Section 616 - Place of carrying on business; when business may be begun"
 usc_title: 12
 usc_section: "616"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 616"
-generated_at: "2026-12-13T22:44:20.253Z"
+generated_at: "2026-12-13T22:45:42.805Z"
 status: "active"
 ---
 

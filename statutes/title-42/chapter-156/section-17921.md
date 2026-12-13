@@ -3,9 +3,9 @@ title: "Section 17921 - Definitions"
 usc_title: 42
 usc_section: "17921"
 chapter: 156
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17921"
-generated_at: "2026-12-13T22:45:00.109Z"
+generated_at: "2026-12-13T22:46:20.826Z"
 status: "active"
 ---
 

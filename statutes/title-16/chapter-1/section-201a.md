@@ -3,9 +3,9 @@ title: "Section 201a - Revision of boundaries"
 usc_title: 16
 usc_section: "201a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 201a"
-generated_at: "2026-12-13T22:44:28.736Z"
+generated_at: "2026-12-13T22:45:50.519Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 841 - Prohibited acts A"
 usc_title: 21
 usc_section: "841"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 841"
-generated_at: "2026-12-13T22:44:32.831Z"
+generated_at: "2026-12-13T22:45:55.276Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 707 - Violations and penalties; forfeitures"
 usc_title: 16
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 707"
-generated_at: "2026-12-13T22:44:29.036Z"
+generated_at: "2026-12-13T22:45:50.832Z"
 status: "active"
 ---
 

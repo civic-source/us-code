@@ -3,9 +3,9 @@ title: "Section 159 - Unauthorized use of legend; penalty"
 usc_title: 15
 usc_section: "159"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 159"
-generated_at: "2026-12-13T22:44:22.066Z"
+generated_at: "2026-12-13T22:45:44.584Z"
 status: "active"
 ---
 

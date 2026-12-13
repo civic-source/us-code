@@ -3,9 +3,9 @@ title: "Section 70106 - Deployable, specialized forces"
 usc_title: 46
 usc_section: "70106"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70106"
-generated_at: "2026-12-13T22:45:03.014Z"
+generated_at: "2026-12-13T22:46:23.881Z"
 status: "active"
 ---
 

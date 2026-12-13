@@ -3,9 +3,9 @@ title: "Section 4910 - Prohibited acts"
 usc_title: 16
 usc_section: "4910"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4910"
-generated_at: "2026-12-13T22:44:29.373Z"
+generated_at: "2026-12-13T22:45:51.163Z"
 status: "active"
 ---
 

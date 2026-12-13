@@ -3,9 +3,9 @@ title: "Section 760b - Equipment for studies; cooperation of Federal departments
 usc_title: 16
 usc_section: "760b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 760b"
-generated_at: "2026-12-13T22:44:29.054Z"
+generated_at: "2026-12-13T22:45:50.851Z"
 status: "active"
 ---
 

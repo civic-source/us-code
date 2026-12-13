@@ -3,9 +3,9 @@ title: "Section 1441 - Special use permits"
 usc_title: 16
 usc_section: "1441"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1441"
-generated_at: "2026-12-13T22:44:29.195Z"
+generated_at: "2026-12-13T22:45:50.998Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 470q - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "470q"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 470q"
-generated_at: "2026-12-13T22:44:28.939Z"
+generated_at: "2026-12-13T22:45:50.732Z"
 status: "repealed"
 ---
 

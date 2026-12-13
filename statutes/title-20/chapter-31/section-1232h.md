@@ -3,9 +3,9 @@ title: "Section 1232h - Protection of pupil rights"
 usc_title: 20
 usc_section: "1232h"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1232h"
-generated_at: "2026-12-13T22:44:27.212Z"
+generated_at: "2026-12-13T22:45:48.895Z"
 status: "active"
 ---
 

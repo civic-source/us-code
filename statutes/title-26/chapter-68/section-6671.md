@@ -3,9 +3,9 @@ title: "Section 6671 - Rules for application of assessable penalties"
 usc_title: 26
 usc_section: "6671"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6671"
-generated_at: "2026-12-13T22:44:41.461Z"
+generated_at: "2026-12-13T22:46:03.878Z"
 status: "active"
 ---
 

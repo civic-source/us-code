@@ -3,9 +3,9 @@ title: "Section 991 - Management of deployments of members and measurement and d
 usc_title: 10
 usc_section: "991"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 991"
-generated_at: "2026-12-13T22:44:16.273Z"
+generated_at: "2026-12-13T22:45:38.647Z"
 status: "active"
 ---
 

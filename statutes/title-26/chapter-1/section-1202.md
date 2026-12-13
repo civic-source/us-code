@@ -3,9 +3,9 @@ title: "Section 1202 - Partial exclusion for gain from certain small business st
 usc_title: 26
 usc_section: "1202"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1202"
-generated_at: "2026-12-13T22:44:41.045Z"
+generated_at: "2026-12-13T22:46:03.418Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3025 - Office of the Director of National Intelligence"
 usc_title: 50
 usc_section: "3025"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3025"
-generated_at: "2026-12-13T22:45:03.786Z"
+generated_at: "2026-12-13T22:46:26.501Z"
 status: "active"
 ---
 

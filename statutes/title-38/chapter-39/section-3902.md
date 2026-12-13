@@ -3,9 +3,9 @@ title: "Section 3902 - Assistance for providing automobile and adaptive equipmen
 usc_title: 38
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3902"
-generated_at: "2026-12-13T22:44:48.419Z"
+generated_at: "2026-12-13T22:46:10.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7301 - Functions of Veterans Health Administration: in general"
 usc_title: 38
 usc_section: "7301"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7301"
-generated_at: "2026-12-13T22:44:48.484Z"
+generated_at: "2026-12-13T22:46:10.480Z"
 status: "active"
 ---
 

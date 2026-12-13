@@ -3,9 +3,9 @@ title: "Section 1092 - Studies and demonstration projects relating to delivery o
 usc_title: 10
 usc_section: "1092"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1092"
-generated_at: "2026-12-13T22:44:16.349Z"
+generated_at: "2026-12-13T22:45:38.723Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4001 - Limitation on detention; control of prisons"
 usc_title: 18
 usc_section: "4001"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4001"
-generated_at: "2026-12-13T22:44:25.150Z"
+generated_at: "2026-12-13T22:45:52.084Z"
 status: "active"
 ---
 

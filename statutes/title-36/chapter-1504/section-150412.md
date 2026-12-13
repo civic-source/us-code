@@ -3,9 +3,9 @@ title: "Section 150412 - Service of process"
 usc_title: 36
 usc_section: "150412"
 chapter: 1504
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150412"
-generated_at: "2026-12-13T22:44:47.296Z"
+generated_at: "2026-12-13T22:46:09.317Z"
 status: "active"
 ---
 

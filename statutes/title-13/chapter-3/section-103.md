@@ -3,9 +3,9 @@ title: "Section 103 - Designation of reports"
 usc_title: 13
 usc_section: "103"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 103"
-generated_at: "2026-12-13T22:44:18.652Z"
+generated_at: "2026-12-13T22:45:41.485Z"
 status: "active"
 ---
 

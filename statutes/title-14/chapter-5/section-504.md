@@ -3,9 +3,9 @@ title: "Section 504 - Commandant; general powers"
 usc_title: 14
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 504"
-generated_at: "2026-12-13T22:44:18.955Z"
+generated_at: "2026-12-13T22:45:41.762Z"
 status: "active"
 ---
 

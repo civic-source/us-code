@@ -3,9 +3,9 @@ title: "Section 11 - Exchange of copies of patents and applications with foreign
 usc_title: 35
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 11"
-generated_at: "2026-12-13T22:44:43.050Z"
+generated_at: "2026-12-13T22:46:05.384Z"
 status: "active"
 ---
 

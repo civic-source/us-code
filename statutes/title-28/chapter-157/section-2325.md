@@ -3,9 +3,9 @@ title: "Section 2325 - Repealed. Pub. L. 93–584, § 7, Jan. 2, 1975, 88 Stat. 
 usc_title: 28
 usc_section: "2325"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2325"
-generated_at: "2026-12-13T22:44:36.809Z"
+generated_at: "2026-12-13T22:46:00.250Z"
 status: "repealed"
 ---
 

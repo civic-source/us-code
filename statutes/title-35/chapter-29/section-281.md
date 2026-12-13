@@ -3,9 +3,9 @@ title: "Section 281 - Remedy for infringement of patent"
 usc_title: 35
 usc_section: "281"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 281"
-generated_at: "2026-12-13T22:44:43.078Z"
+generated_at: "2026-12-13T22:46:05.413Z"
 status: "active"
 ---
 

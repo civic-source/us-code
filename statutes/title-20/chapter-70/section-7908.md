@@ -3,9 +3,9 @@ title: "Section 7908 - Armed Forces recruiter access to students and student rec
 usc_title: 20
 usc_section: "7908"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7908"
-generated_at: "2026-12-13T22:44:27.413Z"
+generated_at: "2026-12-13T22:45:49.082Z"
 status: "active"
 ---
 

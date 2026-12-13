@@ -3,9 +3,9 @@ title: "Section 273 - Omitted"
 usc_title: 45
 usc_section: "273"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 273"
-generated_at: "2026-12-13T22:44:51.418Z"
+generated_at: "2026-12-13T22:46:21.216Z"
 status: "omitted"
 ---
 

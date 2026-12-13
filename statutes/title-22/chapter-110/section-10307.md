@@ -3,9 +3,9 @@ title: "Section 10307 - Digital Connectivity and Cybersecurity Partnership"
 usc_title: 22
 usc_section: "10307"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10307"
-generated_at: "2026-12-13T22:44:34.782Z"
+generated_at: "2026-12-13T22:45:57.357Z"
 status: "active"
 ---
 

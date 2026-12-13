@@ -3,9 +3,9 @@ title: "Section 686 - Construction of restraining works in conjunction with Stat
 usc_title: 33
 usc_section: "686"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 686"
-generated_at: "2026-12-13T22:44:44.830Z"
+generated_at: "2026-12-13T22:46:07.282Z"
 status: "active"
 ---
 

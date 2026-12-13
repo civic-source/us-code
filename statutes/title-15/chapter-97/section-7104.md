@@ -3,9 +3,9 @@ title: "Section 7104 - Reports from the Interagency Committee"
 usc_title: 15
 usc_section: "7104"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7104"
-generated_at: "2026-12-13T22:44:22.500Z"
+generated_at: "2026-12-13T22:45:44.989Z"
 status: "active"
 ---
 

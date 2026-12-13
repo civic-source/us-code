@@ -3,9 +3,9 @@ title: "Section 47123 - Nondiscrimination"
 usc_title: 49
 usc_section: "47123"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47123"
-generated_at: "2026-12-13T22:45:05.565Z"
+generated_at: "2026-12-13T22:46:25.593Z"
 status: "active"
 ---
 

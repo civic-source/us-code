@@ -3,9 +3,9 @@ title: "Section 4309a - United States responsibilities for employees of the Unit
 usc_title: 22
 usc_section: "4309a"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4309a"
-generated_at: "2026-12-13T22:44:34.586Z"
+generated_at: "2026-12-13T22:45:57.170Z"
 status: "active"
 ---
 

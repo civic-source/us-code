@@ -3,9 +3,9 @@ title: "Section 2476 - Minimum capital investment for certain depots"
 usc_title: 10
 usc_section: "2476"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2476"
-generated_at: "2026-12-13T22:44:16.602Z"
+generated_at: "2026-12-13T22:45:38.980Z"
 status: "active"
 ---
 

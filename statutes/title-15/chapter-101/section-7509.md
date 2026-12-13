@@ -3,9 +3,9 @@ title: "Section 7509 - Definitions"
 usc_title: 15
 usc_section: "7509"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7509"
-generated_at: "2026-12-13T22:44:22.513Z"
+generated_at: "2026-12-13T22:45:45.004Z"
 status: "active"
 ---
 

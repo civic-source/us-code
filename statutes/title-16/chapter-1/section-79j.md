@@ -3,9 +3,9 @@ title: "Section 79j - Authorization of appropriations"
 usc_title: 16
 usc_section: "79j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79j"
-generated_at: "2026-12-13T22:44:28.723Z"
+generated_at: "2026-12-13T22:45:50.502Z"
 status: "active"
 ---
 

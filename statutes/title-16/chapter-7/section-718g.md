@@ -3,9 +3,9 @@ title: "Section 718g - Violations"
 usc_title: 16
 usc_section: "718g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 718g"
-generated_at: "2026-12-13T22:44:29.042Z"
+generated_at: "2026-12-13T22:45:50.838Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 917 - Applicability of National Environmental Policy Act"
 usc_title: 45
 usc_section: "917"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 917"
-generated_at: "2026-12-13T22:44:51.455Z"
+generated_at: "2026-12-13T22:46:21.251Z"
 status: "active"
 ---
 

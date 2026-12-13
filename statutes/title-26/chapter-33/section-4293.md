@@ -3,9 +3,9 @@ title: "Section 4293 - Exemption for United States and possessions"
 usc_title: 26
 usc_section: "4293"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4293"
-generated_at: "2026-12-13T22:44:41.233Z"
+generated_at: "2026-12-13T22:46:03.614Z"
 status: "active"
 ---
 

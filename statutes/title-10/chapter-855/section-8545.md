@@ -3,9 +3,9 @@ title: "Section 8545 - Officers of the other armed forces; enlisted members: adm
 usc_title: 10
 usc_section: "8545"
 chapter: 855
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8545"
-generated_at: "2026-12-13T22:44:17.036Z"
+generated_at: "2026-12-13T22:45:39.406Z"
 status: "active"
 ---
 

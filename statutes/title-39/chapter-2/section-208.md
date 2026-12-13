@@ -3,9 +3,9 @@ title: "Section 208 - Reservation of powers"
 usc_title: 39
 usc_section: "208"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 208"
-generated_at: "2026-12-13T22:44:46.454Z"
+generated_at: "2026-12-13T22:46:08.852Z"
 status: "active"
 ---
 

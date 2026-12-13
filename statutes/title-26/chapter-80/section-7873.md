@@ -3,9 +3,9 @@ title: "Section 7873 - Income derived by Indians from exercise of fishing rights
 usc_title: 26
 usc_section: "7873"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7873"
-generated_at: "2026-12-13T22:44:41.544Z"
+generated_at: "2026-12-13T22:46:03.964Z"
 status: "active"
 ---
 

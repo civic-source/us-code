@@ -3,9 +3,9 @@ title: "Section 7609 - Policy review"
 usc_title: 42
 usc_section: "7609"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7609"
-generated_at: "2026-12-13T22:44:59.701Z"
+generated_at: "2026-12-13T22:46:20.426Z"
 status: "active"
 ---
 

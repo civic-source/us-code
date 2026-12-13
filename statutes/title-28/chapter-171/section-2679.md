@@ -3,9 +3,9 @@ title: "Section 2679 - Exclusiveness of remedy"
 usc_title: 28
 usc_section: "2679"
 chapter: 171
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2679"
-generated_at: "2026-12-13T22:44:36.825Z"
+generated_at: "2026-12-13T22:46:00.264Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13 - Laws of States adopted for areas within Federal jurisdictio
 usc_title: 18
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 13"
-generated_at: "2026-12-13T22:44:24.898Z"
+generated_at: "2026-12-13T22:45:51.835Z"
 status: "active"
 ---
 

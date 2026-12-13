@@ -3,9 +3,9 @@ title: "Section 2414 - Payment of judgments and compromise settlements"
 usc_title: 28
 usc_section: "2414"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2414"
-generated_at: "2026-12-13T22:44:36.815Z"
+generated_at: "2026-12-13T22:46:00.255Z"
 status: "active"
 ---
 

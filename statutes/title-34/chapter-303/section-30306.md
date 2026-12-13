@@ -3,9 +3,9 @@ title: "Section 30306 - National Prison Rape Elimination Commission"
 usc_title: 34
 usc_section: "30306"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30306"
-generated_at: "2026-12-13T22:44:44.133Z"
+generated_at: "2026-12-13T22:46:06.133Z"
 status: "active"
 ---
 

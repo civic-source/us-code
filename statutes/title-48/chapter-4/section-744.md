@@ -3,9 +3,9 @@ title: "Section 744 - Coasting trade laws"
 usc_title: 48
 usc_section: "744"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 744"
-generated_at: "2026-12-13T22:45:05.985Z"
+generated_at: "2026-12-13T22:46:23.096Z"
 status: "active"
 ---
 

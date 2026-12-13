@@ -3,9 +3,9 @@ title: "Section 12375 - Report of Conference"
 usc_title: 42
 usc_section: "12375"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12375"
-generated_at: "2026-12-13T22:44:59.913Z"
+generated_at: "2026-12-13T22:46:20.634Z"
 status: "active"
 ---
 

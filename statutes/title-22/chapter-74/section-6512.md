@@ -3,9 +3,9 @@ title: "Section 6512 - Transfer of functions to Secretary of State"
 usc_title: 22
 usc_section: "6512"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6512"
-generated_at: "2026-12-13T22:44:34.654Z"
+generated_at: "2026-12-13T22:45:57.237Z"
 status: "active"
 ---
 

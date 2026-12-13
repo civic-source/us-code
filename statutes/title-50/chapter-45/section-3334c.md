@@ -3,9 +3,9 @@ title: "Section 3334c - Assessment of homeland security vulnerabilities associat
 usc_title: 50
 usc_section: "3334c"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334c"
-generated_at: "2026-12-13T22:45:03.838Z"
+generated_at: "2026-12-13T22:46:26.557Z"
 status: "active"
 ---
 

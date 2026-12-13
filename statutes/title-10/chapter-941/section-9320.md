@@ -3,9 +3,9 @@ title: "Section 9320 - More than thirty years: permanent professors and the Dire
 usc_title: 10
 usc_section: "9320"
 chapter: 941
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9320"
-generated_at: "2026-12-13T22:44:17.109Z"
+generated_at: "2026-12-13T22:45:39.476Z"
 status: "active"
 ---
 

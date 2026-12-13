@@ -3,9 +3,9 @@ title: "Section 671 - Inspection services; refusal or withdrawal; hearing; busin
 usc_title: 21
 usc_section: "671"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 671"
-generated_at: "2026-12-13T22:44:32.812Z"
+generated_at: "2026-12-13T22:45:55.257Z"
 status: "active"
 ---
 

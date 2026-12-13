@@ -3,9 +3,9 @@ title: "Section 1705 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(9)�
 usc_title: 22
 usc_section: "1705"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1705"
-generated_at: "2026-12-13T22:44:34.248Z"
+generated_at: "2026-12-13T22:45:56.810Z"
 status: "repealed"
 ---
 

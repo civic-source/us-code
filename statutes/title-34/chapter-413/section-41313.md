@@ -3,9 +3,9 @@ title: "Section 41313 - GAO study on incidence of fatal and non-fatal physical a
 usc_title: 34
 usc_section: "41313"
 chapter: 413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 41313"
-generated_at: "2026-12-13T22:44:44.149Z"
+generated_at: "2026-12-13T22:46:06.151Z"
 status: "active"
 ---
 

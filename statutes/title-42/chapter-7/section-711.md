@@ -3,9 +3,9 @@ title: "Section 711 - Maternal, infant, and early childhood home visiting progra
 usc_title: 42
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 711"
-generated_at: "2026-12-13T22:44:58.379Z"
+generated_at: "2026-12-13T22:46:19.075Z"
 status: "active"
 ---
 

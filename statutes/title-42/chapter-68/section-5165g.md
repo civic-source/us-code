@@ -3,9 +3,9 @@ title: "Section 5165g - National veterinary emergency teams"
 usc_title: 42
 usc_section: "5165g"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5165g"
-generated_at: "2026-12-13T22:44:59.448Z"
+generated_at: "2026-12-13T22:46:20.160Z"
 status: "active"
 ---
 

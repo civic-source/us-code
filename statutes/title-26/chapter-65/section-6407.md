@@ -3,9 +3,9 @@ title: "Section 6407 - Date of allowance of refund or credit"
 usc_title: 26
 usc_section: "6407"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6407"
-generated_at: "2026-12-13T22:44:41.409Z"
+generated_at: "2026-12-13T22:46:03.799Z"
 status: "active"
 ---
 

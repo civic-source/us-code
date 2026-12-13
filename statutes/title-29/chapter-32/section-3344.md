@@ -3,9 +3,9 @@ title: "Section 3344 - Reduction of reporting burdens and requirements"
 usc_title: 29
 usc_section: "3344"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3344"
-generated_at: "2026-12-13T22:44:37.959Z"
+generated_at: "2026-12-13T22:45:59.725Z"
 status: "active"
 ---
 

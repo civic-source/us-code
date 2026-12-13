@@ -3,9 +3,9 @@ title: "Section 292a - Scope and duration of loan insurance program"
 usc_title: 42
 usc_section: "292a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292a"
-generated_at: "2026-12-13T22:44:57.972Z"
+generated_at: "2026-12-13T22:46:18.693Z"
 status: "active"
 ---
 

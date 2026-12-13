@@ -3,9 +3,9 @@ title: "Section 104905 - Preparation of mats for reproduction of photographs"
 usc_title: 54
 usc_section: "104905"
 chapter: 1049
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 104905"
-generated_at: "2026-12-13T22:45:07.647Z"
+generated_at: "2026-12-13T22:46:28.691Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2157 - Transition regulations"
 usc_title: 50
 usc_section: "2157"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2157"
-generated_at: "2026-12-13T22:45:03.740Z"
+generated_at: "2026-12-13T22:46:26.452Z"
 status: "active"
 ---
 

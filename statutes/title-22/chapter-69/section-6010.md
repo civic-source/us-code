@@ -3,9 +3,9 @@ title: "Section 6010 - “United States person” defined"
 usc_title: 22
 usc_section: "6010"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6010"
-generated_at: "2026-12-13T22:44:34.631Z"
+generated_at: "2026-12-13T22:45:57.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 113 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(13),
 usc_title: 8
 usc_section: "113"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 113"
-generated_at: "2026-12-13T22:44:11.331Z"
+generated_at: "2026-12-13T22:45:33.997Z"
 status: "repealed"
 ---
 

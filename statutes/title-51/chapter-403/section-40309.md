@@ -3,9 +3,9 @@ title: "Section 40309 - Availability of other Federal personnel and data"
 usc_title: 51
 usc_section: "40309"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40309"
-generated_at: "2026-12-13T22:45:08.086Z"
+generated_at: "2026-12-13T22:46:28.423Z"
 status: "active"
 ---
 

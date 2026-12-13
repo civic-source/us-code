@@ -3,9 +3,9 @@ title: "Section 580l - Permits for grazing livestock on national forests"
 usc_title: 16
 usc_section: "580l"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580l"
-generated_at: "2026-12-13T22:44:28.985Z"
+generated_at: "2026-12-13T22:45:50.780Z"
 status: "active"
 ---
 

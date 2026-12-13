@@ -3,9 +3,9 @@ title: "Section 1996 - Loans to resident aliens"
 usc_title: 7
 usc_section: "1996"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1996"
-generated_at: "2026-12-13T22:44:12.917Z"
+generated_at: "2026-12-13T22:45:35.691Z"
 status: "active"
 ---
 

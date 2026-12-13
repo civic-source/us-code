@@ -3,9 +3,9 @@ title: "Section 6334 - Charges to individual program, project, or activity"
 usc_title: 10
 usc_section: "6334"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6334"
-generated_at: "2026-12-13T22:44:16.914Z"
+generated_at: "2026-12-13T22:45:39.286Z"
 status: "active"
 ---
 

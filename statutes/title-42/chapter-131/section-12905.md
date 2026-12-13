@@ -3,9 +3,9 @@ title: "Section 12905 - Responsibilities of grantees"
 usc_title: 42
 usc_section: "12905"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12905"
-generated_at: "2026-12-13T22:44:59.971Z"
+generated_at: "2026-12-13T22:46:20.691Z"
 status: "active"
 ---
 

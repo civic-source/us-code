@@ -3,9 +3,9 @@ title: "Section 44715 - Controlling aircraft noise and sonic boom"
 usc_title: 49
 usc_section: "44715"
 chapter: 447
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44715"
-generated_at: "2026-12-13T22:45:05.466Z"
+generated_at: "2026-12-13T22:46:25.493Z"
 status: "active"
 ---
 

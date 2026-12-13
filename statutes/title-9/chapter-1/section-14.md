@@ -3,9 +3,9 @@ title: "Section 14 - Contracts not affected"
 usc_title: 9
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 14"
-generated_at: "2026-12-13T22:44:13.244Z"
+generated_at: "2026-12-13T22:45:39.612Z"
 status: "active"
 ---
 

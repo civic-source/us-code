@@ -3,9 +3,9 @@ title: "Section 50108 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "50108"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 50108"
-generated_at: "2026-12-13T22:44:47.263Z"
+generated_at: "2026-12-13T22:46:09.285Z"
 status: "active"
 ---
 

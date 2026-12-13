@@ -3,9 +3,9 @@ title: "Section 2351a - Operation and maintenance of existing infrastructure"
 usc_title: 33
 usc_section: "2351a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2351a"
-generated_at: "2026-12-13T22:44:45.007Z"
+generated_at: "2026-12-13T22:46:07.463Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2346 - Occupancy by existing tenants"
 usc_title: 42
 usc_section: "2346"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2346"
-generated_at: "2026-12-13T22:44:59.229Z"
+generated_at: "2026-12-13T22:46:19.940Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2003 - Definitions"
 usc_title: 43
 usc_section: "2003"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2003"
-generated_at: "2026-12-13T22:44:51.079Z"
+generated_at: "2026-12-13T22:46:14.039Z"
 status: "active"
 ---
 

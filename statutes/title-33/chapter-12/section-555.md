@@ -3,9 +3,9 @@ title: "Section 555 - Duty of shipowners and officers to furnish information req
 usc_title: 33
 usc_section: "555"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 555"
-generated_at: "2026-12-13T22:44:44.816Z"
+generated_at: "2026-12-13T22:46:07.267Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2222 - Use of other Federal funds"
 usc_title: 33
 usc_section: "2222"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2222"
-generated_at: "2026-12-13T22:44:44.967Z"
+generated_at: "2026-12-13T22:46:07.426Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 177 - Purchases or grants of lands from Indians"
 usc_title: 25
 usc_section: "177"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 177"
-generated_at: "2026-12-13T22:44:31.533Z"
+generated_at: "2026-12-13T22:45:54.413Z"
 status: "active"
 ---
 

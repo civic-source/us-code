@@ -3,9 +3,9 @@ title: "Section 3115 - Inventory upon execution and return of search warrant—(
 usc_title: 18
 usc_section: "3115"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3115"
-generated_at: "2026-12-13T22:44:25.100Z"
+generated_at: "2026-12-13T22:45:52.032Z"
 status: "active"
 ---
 

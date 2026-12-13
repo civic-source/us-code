@@ -3,9 +3,9 @@ title: "Section 2281 - “Debt-for-nature exchange” defined"
 usc_title: 22
 usc_section: "2281"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2281"
-generated_at: "2026-12-13T22:44:34.330Z"
+generated_at: "2026-12-13T22:45:56.888Z"
 status: "active"
 ---
 

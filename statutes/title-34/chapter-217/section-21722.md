@@ -3,9 +3,9 @@ title: "Section 21722 - Effective interagency coordination and Federal data coll
 usc_title: 34
 usc_section: "21722"
 chapter: 217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21722"
-generated_at: "2026-12-13T22:44:44.127Z"
+generated_at: "2026-12-13T22:46:06.129Z"
 status: "active"
 ---
 

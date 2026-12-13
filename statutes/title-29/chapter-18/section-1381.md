@@ -3,9 +3,9 @@ title: "Section 1381 - Withdrawal liability established; criteria and definition
 usc_title: 29
 usc_section: "1381"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1381"
-generated_at: "2026-12-13T22:44:37.893Z"
+generated_at: "2026-12-13T22:45:59.663Z"
 status: "active"
 ---
 

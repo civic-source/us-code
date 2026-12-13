@@ -3,9 +3,9 @@ title: "Section 10301 - Purposes"
 usc_title: 34
 usc_section: "10301"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10301"
-generated_at: "2026-12-13T22:44:44.017Z"
+generated_at: "2026-12-13T22:46:06.011Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3236 - Murder or manslaughter"
 usc_title: 18
 usc_section: "3236"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3236"
-generated_at: "2026-12-13T22:44:25.113Z"
+generated_at: "2026-12-13T22:45:52.045Z"
 status: "active"
 ---
 

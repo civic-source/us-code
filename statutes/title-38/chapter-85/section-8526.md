@@ -3,9 +3,9 @@ title: "Section 8526 - Filing of claims for assets"
 usc_title: 38
 usc_section: "8526"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8526"
-generated_at: "2026-12-13T22:44:48.553Z"
+generated_at: "2026-12-13T22:46:10.545Z"
 status: "active"
 ---
 

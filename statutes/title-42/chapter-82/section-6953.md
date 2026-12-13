@@ -3,9 +3,9 @@ title: "Section 6953 - Development of markets for recovered materials"
 usc_title: 42
 usc_section: "6953"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6953"
-generated_at: "2026-12-13T22:44:59.606Z"
+generated_at: "2026-12-13T22:46:20.331Z"
 status: "active"
 ---
 

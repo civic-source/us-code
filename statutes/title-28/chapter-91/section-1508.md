@@ -3,9 +3,9 @@ title: "Section 1508 - Jurisdiction for certain partnership proceedings"
 usc_title: 28
 usc_section: "1508"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1508"
-generated_at: "2026-12-13T22:44:36.767Z"
+generated_at: "2026-12-13T22:46:00.209Z"
 status: "active"
 ---
 

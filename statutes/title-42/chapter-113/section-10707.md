@@ -3,9 +3,9 @@ title: "Section 10707 - Restrictions on activities of the Institute"
 usc_title: 42
 usc_section: "10707"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10707"
-generated_at: "2026-12-13T22:44:59.862Z"
+generated_at: "2026-12-13T22:46:20.584Z"
 status: "active"
 ---
 

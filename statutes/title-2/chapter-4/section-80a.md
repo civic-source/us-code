@@ -3,9 +3,9 @@ title: "Section 80a - Transferred"
 usc_title: 2
 usc_section: "80a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 80a"
-generated_at: "2026-12-13T22:44:07.670Z"
+generated_at: "2026-12-13T22:45:32.174Z"
 status: "transferred"
 ---
 

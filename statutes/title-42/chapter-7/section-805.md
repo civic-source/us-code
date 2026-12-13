@@ -3,9 +3,9 @@ title: "Section 805 - Local assistance and Tribal consistency fund"
 usc_title: 42
 usc_section: "805"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 805"
-generated_at: "2026-12-13T22:44:58.389Z"
+generated_at: "2026-12-13T22:46:19.083Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2214 - Applicable period of drought program"
 usc_title: 43
 usc_section: "2214"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2214"
-generated_at: "2026-12-13T22:44:51.081Z"
+generated_at: "2026-12-13T22:46:14.044Z"
 status: "active"
 ---
 

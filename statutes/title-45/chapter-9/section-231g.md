@@ -3,9 +3,9 @@ title: "Section 231g - Court jurisdiction"
 usc_title: 45
 usc_section: "231g"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231g"
-generated_at: "2026-12-13T22:44:51.414Z"
+generated_at: "2026-12-13T22:46:21.212Z"
 status: "active"
 ---
 

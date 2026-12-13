@@ -3,9 +3,9 @@ title: "Section 2036b - Retail food store and recipient trafficking"
 usc_title: 7
 usc_section: "2036b"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2036b"
-generated_at: "2026-12-13T22:44:12.980Z"
+generated_at: "2026-12-13T22:45:35.755Z"
 status: "active"
 ---
 

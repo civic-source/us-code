@@ -3,9 +3,9 @@ title: "Section 5701 - Findings and declarations"
 usc_title: 22
 usc_section: "5701"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5701"
-generated_at: "2026-12-13T22:44:34.614Z"
+generated_at: "2026-12-13T22:45:57.200Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9302 - Consent of Theodore Roosevelt Association required for de
 usc_title: 40
 usc_section: "9302"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 9302"
-generated_at: "2026-12-13T22:44:46.873Z"
+generated_at: "2026-12-13T22:46:10.908Z"
 status: "active"
 ---
 

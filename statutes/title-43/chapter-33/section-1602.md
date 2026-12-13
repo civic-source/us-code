@@ -3,9 +3,9 @@ title: "Section 1602 - Definitions"
 usc_title: 43
 usc_section: "1602"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1602"
-generated_at: "2026-12-13T22:44:51.034Z"
+generated_at: "2026-12-13T22:46:13.996Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1053 - Delegation of responsibility for operation"
 usc_title: 16
 usc_section: "1053"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1053"
-generated_at: "2026-12-13T22:44:29.120Z"
+generated_at: "2026-12-13T22:45:50.918Z"
 status: "active"
 ---
 

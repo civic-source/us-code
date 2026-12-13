@@ -3,9 +3,9 @@ title: "Section 1 - Social Security Equivalent Benefit Account"
 usc_title: 45
 usc_section: "1"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1"
-generated_at: "2026-12-13T22:44:51.417Z"
+generated_at: "2026-12-13T22:46:21.214Z"
 status: "active"
 ---
 

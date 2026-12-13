@@ -3,9 +3,9 @@ title: "Section 637c - Definitions"
 usc_title: 15
 usc_section: "637c"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 637c"
-generated_at: "2026-12-13T22:44:22.151Z"
+generated_at: "2026-12-13T22:45:44.662Z"
 status: "active"
 ---
 

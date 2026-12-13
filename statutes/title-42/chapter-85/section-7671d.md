@@ -3,9 +3,9 @@ title: "Section 7671d - Phase-out of production and consumption of class II subs
 usc_title: 42
 usc_section: "7671d"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7671d"
-generated_at: "2026-12-13T22:44:59.714Z"
+generated_at: "2026-12-13T22:46:20.441Z"
 status: "active"
 ---
 

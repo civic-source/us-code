@@ -3,9 +3,9 @@ title: "Section 549a - Donation of personal property through nonprofit refurbish
 usc_title: 40
 usc_section: "549a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 549a"
-generated_at: "2026-12-13T22:44:46.799Z"
+generated_at: "2026-12-13T22:46:10.848Z"
 status: "active"
 ---
 

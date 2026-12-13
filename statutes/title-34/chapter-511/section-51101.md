@@ -3,9 +3,9 @@ title: "Section 51101 - Medal of sacrifice for law enforcement officers and firs
 usc_title: 34
 usc_section: "51101"
 chapter: 511
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 51101"
-generated_at: "2026-12-13T22:44:44.153Z"
+generated_at: "2026-12-13T22:46:06.157Z"
 status: "active"
 ---
 

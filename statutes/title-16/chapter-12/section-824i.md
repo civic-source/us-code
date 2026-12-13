@@ -3,9 +3,9 @@ title: "Section 824i - Interconnection authority"
 usc_title: 16
 usc_section: "824i"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824i"
-generated_at: "2026-12-13T22:44:29.076Z"
+generated_at: "2026-12-13T22:45:50.873Z"
 status: "active"
 ---
 

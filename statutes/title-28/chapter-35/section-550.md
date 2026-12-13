@@ -3,9 +3,9 @@ title: "Section 550 - Clerical assistants, messengers, and private process serve
 usc_title: 28
 usc_section: "550"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 550"
-generated_at: "2026-12-13T22:44:36.711Z"
+generated_at: "2026-12-13T22:46:00.156Z"
 status: "active"
 ---
 

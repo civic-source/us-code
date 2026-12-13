@@ -3,9 +3,9 @@ title: "Section 403b - Lease of restricted lands in State of Washington"
 usc_title: 25
 usc_section: "403b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 403b"
-generated_at: "2026-12-13T22:44:31.552Z"
+generated_at: "2026-12-13T22:45:54.432Z"
 status: "active"
 ---
 

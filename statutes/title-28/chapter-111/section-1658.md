@@ -3,9 +3,9 @@ title: "Section 1658 - Time limitations on the commencement of civil actions ari
 usc_title: 28
 usc_section: "1658"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1658"
-generated_at: "2026-12-13T22:44:36.774Z"
+generated_at: "2026-12-13T22:46:00.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1432 - Extension of price support on long staple cotton seeds an
 usc_title: 7
 usc_section: "1432"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1432"
-generated_at: "2026-12-13T22:44:12.802Z"
+generated_at: "2026-12-13T22:45:35.573Z"
 status: "active"
 ---
 

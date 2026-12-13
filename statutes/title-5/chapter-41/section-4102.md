@@ -3,9 +3,9 @@ title: "Section 4102 - Exceptions; Presidential authority"
 usc_title: 5
 usc_section: "4102"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4102"
-generated_at: "2026-12-13T22:44:08.926Z"
+generated_at: "2026-12-13T22:45:31.352Z"
 status: "active"
 ---
 

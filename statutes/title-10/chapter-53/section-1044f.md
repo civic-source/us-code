@@ -3,9 +3,9 @@ title: "Section 1044f - Policies with respect to special trial counsel"
 usc_title: 10
 usc_section: "1044f"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1044f"
-generated_at: "2026-12-13T22:44:16.285Z"
+generated_at: "2026-12-13T22:45:38.657Z"
 status: "active"
 ---
 

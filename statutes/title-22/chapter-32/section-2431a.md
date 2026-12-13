@@ -3,9 +3,9 @@ title: "Section 2431a - Definitions"
 usc_title: 22
 usc_section: "2431a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2431a"
-generated_at: "2026-12-13T22:44:34.401Z"
+generated_at: "2026-12-13T22:45:56.956Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5117 - Indian preference laws applicable to Bureau of Indian Aff
 usc_title: 25
 usc_section: "5117"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5117"
-generated_at: "2026-12-13T22:44:31.709Z"
+generated_at: "2026-12-13T22:45:54.585Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5608 - Administrative provisions"
 usc_title: 20
 usc_section: "5608"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5608"
-generated_at: "2026-12-13T22:44:27.327Z"
+generated_at: "2026-12-13T22:45:48.995Z"
 status: "active"
 ---
 

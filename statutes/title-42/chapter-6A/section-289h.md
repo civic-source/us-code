@@ -3,9 +3,9 @@ title: "Section 289h - Repealed. Pub. L. 103–43, title I, § 121(b)(2), June 1
 usc_title: 42
 usc_section: "289h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 289h"
-generated_at: "2026-12-13T22:44:57.923Z"
+generated_at: "2026-12-13T22:46:18.643Z"
 status: "repealed"
 ---
 

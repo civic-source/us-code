@@ -3,9 +3,9 @@ title: "Section 402a - Supplemental subsistence allowance for low-income members
 usc_title: 37
 usc_section: "402a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 402a"
-generated_at: "2026-12-13T22:44:48.809Z"
+generated_at: "2026-12-13T22:46:11.190Z"
 status: "active"
 ---
 

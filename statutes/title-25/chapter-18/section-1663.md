@@ -3,9 +3,9 @@ title: "Section 1663 - Office of Direct Service Tribes"
 usc_title: 25
 usc_section: "1663"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1663"
-generated_at: "2026-12-13T22:44:31.614Z"
+generated_at: "2026-12-13T22:45:54.492Z"
 status: "active"
 ---
 

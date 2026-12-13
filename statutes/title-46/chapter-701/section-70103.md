@@ -3,9 +3,9 @@ title: "Section 70103 - Maritime transportation security plans"
 usc_title: 46
 usc_section: "70103"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70103"
-generated_at: "2026-12-13T22:45:03.011Z"
+generated_at: "2026-12-13T22:46:23.878Z"
 status: "active"
 ---
 

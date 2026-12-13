@@ -3,9 +3,9 @@ title: "Section 19015 - Diversity in tech research"
 usc_title: 42
 usc_section: "19015"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19015"
-generated_at: "2026-12-13T22:45:00.153Z"
+generated_at: "2026-12-13T22:46:20.873Z"
 status: "active"
 ---
 

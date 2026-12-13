@@ -3,9 +3,9 @@ title: "Section 356 - Purchase of commercial paper from member banks and sale of
 usc_title: 12
 usc_section: "356"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 356"
-generated_at: "2026-12-13T22:44:20.237Z"
+generated_at: "2026-12-13T22:45:42.790Z"
 status: "active"
 ---
 

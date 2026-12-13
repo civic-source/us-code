@@ -3,9 +3,9 @@ title: "Section 24909 - Authorization of appropriations"
 usc_title: 49
 usc_section: "24909"
 chapter: 249
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24909"
-generated_at: "2026-12-13T22:45:05.241Z"
+generated_at: "2026-12-13T22:46:25.260Z"
 status: "active"
 ---
 

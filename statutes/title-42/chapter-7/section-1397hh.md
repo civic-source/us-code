@@ -3,9 +3,9 @@ title: "Section 1397hh - Annual reports; evaluations"
 usc_title: 42
 usc_section: "1397hh"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397hh"
-generated_at: "2026-12-13T22:44:58.920Z"
+generated_at: "2026-12-13T22:46:19.645Z"
 status: "active"
 ---
 

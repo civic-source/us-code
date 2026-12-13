@@ -3,9 +3,9 @@ title: "Section 59 - Functions and activities of business development companies"
 usc_title: 15
 usc_section: "59"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 59"
-generated_at: "2026-12-13T22:44:22.055Z"
+generated_at: "2026-12-13T22:45:44.574Z"
 status: "active"
 ---
 

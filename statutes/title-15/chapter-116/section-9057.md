@@ -3,9 +3,9 @@ title: "Section 9057 - Forbearance of residential mortgage loan payments for mul
 usc_title: 15
 usc_section: "9057"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9057"
-generated_at: "2026-12-13T22:44:22.549Z"
+generated_at: "2026-12-13T22:45:45.038Z"
 status: "active"
 ---
 

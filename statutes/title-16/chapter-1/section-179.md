@@ -3,9 +3,9 @@ title: "Section 179 - Donations of buildings and other property"
 usc_title: 16
 usc_section: "179"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 179"
-generated_at: "2026-12-13T22:44:28.734Z"
+generated_at: "2026-12-13T22:45:50.517Z"
 status: "active"
 ---
 

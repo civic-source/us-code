@@ -3,9 +3,9 @@ title: "Section 17m - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "17m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 17m"
-generated_at: "2026-12-13T22:44:28.716Z"
+generated_at: "2026-12-13T22:45:50.488Z"
 status: "repealed"
 ---
 

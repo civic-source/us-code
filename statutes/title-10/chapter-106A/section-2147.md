@@ -3,9 +3,9 @@ title: "Section 2147 - Right of member after reenlisting to transfer entitlement
 usc_title: 10
 usc_section: "2147"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2147"
-generated_at: "2026-12-13T22:44:16.516Z"
+generated_at: "2026-12-13T22:45:38.893Z"
 status: "active"
 ---
 

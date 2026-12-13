@@ -3,9 +3,9 @@ title: "Section 3426 - Repealed. Pub. L. 117–263, div. J, title CIII, § 10306
 usc_title: 33
 usc_section: "3426"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3426"
-generated_at: "2026-12-13T22:44:45.032Z"
+generated_at: "2026-12-13T22:46:07.489Z"
 status: "repealed"
 ---
 

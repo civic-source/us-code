@@ -3,9 +3,9 @@ title: "Section 721 - Loans"
 usc_title: 45
 usc_section: "721"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 721"
-generated_at: "2026-12-13T22:44:51.441Z"
+generated_at: "2026-12-13T22:46:21.238Z"
 status: "active"
 ---
 

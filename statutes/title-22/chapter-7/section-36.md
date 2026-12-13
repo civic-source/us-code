@@ -3,9 +3,9 @@ title: "Section 36 - Sale of excess land"
 usc_title: 22
 usc_section: "36"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 36"
-generated_at: "2026-12-13T22:44:34.155Z"
+generated_at: "2026-12-13T22:45:56.721Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 686 - Aggregate limitations on amount of assistance to any singl
 usc_title: 15
 usc_section: "686"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 686"
-generated_at: "2026-12-13T22:44:22.203Z"
+generated_at: "2026-12-13T22:45:44.706Z"
 status: "active"
 ---
 

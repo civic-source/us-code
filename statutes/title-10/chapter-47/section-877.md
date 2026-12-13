@@ -3,9 +3,9 @@ title: "Section 877 - Art. 77. Principals"
 usc_title: 10
 usc_section: "877"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 877"
-generated_at: "2026-12-13T22:44:16.239Z"
+generated_at: "2026-12-13T22:45:38.615Z"
 status: "active"
 ---
 

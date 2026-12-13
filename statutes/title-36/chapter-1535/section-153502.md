@@ -3,9 +3,9 @@ title: "Section 153502 - Purposes"
 usc_title: 36
 usc_section: "153502"
 chapter: 1535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153502"
-generated_at: "2026-12-13T22:44:47.320Z"
+generated_at: "2026-12-13T22:46:09.340Z"
 status: "active"
 ---
 

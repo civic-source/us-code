@@ -3,9 +3,9 @@ title: "Section 4 - Repealed. Pub. L. 94–455, title V, § 501(b)(1), Oct. 4, 1
 usc_title: 26
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4"
-generated_at: "2026-12-13T22:44:40.379Z"
+generated_at: "2026-12-13T22:46:02.740Z"
 status: "repealed"
 ---
 

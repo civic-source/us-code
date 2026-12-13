@@ -3,9 +3,9 @@ title: "Section 304 - National march"
 usc_title: 36
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 304"
-generated_at: "2026-12-13T22:44:47.211Z"
+generated_at: "2026-12-13T22:46:09.236Z"
 status: "active"
 ---
 

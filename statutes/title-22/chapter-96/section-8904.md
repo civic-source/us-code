@@ -3,9 +3,9 @@ title: "Section 8904 - Recovery of assets linked to governmental corruption in U
 usc_title: 22
 usc_section: "8904"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8904"
-generated_at: "2026-12-13T22:44:34.735Z"
+generated_at: "2026-12-13T22:45:57.315Z"
 status: "active"
 ---
 

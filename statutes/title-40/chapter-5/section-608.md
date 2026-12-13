@@ -3,9 +3,9 @@ title: "Section 608 - Scrip, tokens, tickets"
 usc_title: 40
 usc_section: "608"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 608"
-generated_at: "2026-12-13T22:44:46.810Z"
+generated_at: "2026-12-13T22:46:10.858Z"
 status: "active"
 ---
 

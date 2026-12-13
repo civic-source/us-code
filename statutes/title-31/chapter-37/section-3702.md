@@ -3,9 +3,9 @@ title: "Section 3702 - Authority to settle claims"
 usc_title: 31
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3702"
-generated_at: "2026-12-13T22:44:43.538Z"
+generated_at: "2026-12-13T22:46:06.634Z"
 status: "active"
 ---
 

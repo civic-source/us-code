@@ -3,9 +3,9 @@ title: "Section 244a - Materials and resources to increase education and awarene
 usc_title: 42
 usc_section: "244a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 244a"
-generated_at: "2026-12-13T22:44:57.761Z"
+generated_at: "2026-12-13T22:46:18.472Z"
 status: "active"
 ---
 

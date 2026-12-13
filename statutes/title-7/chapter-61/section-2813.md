@@ -3,9 +3,9 @@ title: "Section 2813 - Repealed. Pub. L. 106–224, title IV, § 438(a)(4), June
 usc_title: 7
 usc_section: "2813"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2813"
-generated_at: "2026-12-13T22:44:13.020Z"
+generated_at: "2026-12-13T22:45:35.796Z"
 status: "repealed"
 ---
 

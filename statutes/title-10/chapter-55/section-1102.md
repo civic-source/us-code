@@ -3,9 +3,9 @@ title: "Section 1102 - Confidentiality of medical quality assurance records: qua
 usc_title: 10
 usc_section: "1102"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1102"
-generated_at: "2026-12-13T22:44:16.359Z"
+generated_at: "2026-12-13T22:45:38.734Z"
 status: "active"
 ---
 

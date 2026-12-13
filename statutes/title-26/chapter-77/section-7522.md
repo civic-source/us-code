@@ -3,9 +3,9 @@ title: "Section 7522 - Content of tax due, deficiency, and other notices"
 usc_title: 26
 usc_section: "7522"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7522"
-generated_at: "2026-12-13T22:44:41.510Z"
+generated_at: "2026-12-13T22:46:03.928Z"
 status: "active"
 ---
 

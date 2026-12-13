@@ -3,9 +3,9 @@ title: "Section 217 - Agents’ acts and omissions; liability of carrier"
 usc_title: 47
 usc_section: "217"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 217"
-generated_at: "2026-12-13T22:45:02.228Z"
+generated_at: "2026-12-13T22:46:26.964Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 824u - Prohibition on filing false information"
 usc_title: 16
 usc_section: "824u"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824u"
-generated_at: "2026-12-13T22:44:29.080Z"
+generated_at: "2026-12-13T22:45:50.877Z"
 status: "active"
 ---
 

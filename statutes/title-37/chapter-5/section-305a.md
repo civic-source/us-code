@@ -3,9 +3,9 @@ title: "Section 305a - Special pay: career sea pay"
 usc_title: 37
 usc_section: "305a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 305a"
-generated_at: "2026-12-13T22:44:48.778Z"
+generated_at: "2026-12-13T22:46:11.161Z"
 status: "active"
 ---
 

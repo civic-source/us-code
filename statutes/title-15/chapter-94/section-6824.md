@@ -3,9 +3,9 @@ title: "Section 6824 - Relation to State laws"
 usc_title: 15
 usc_section: "6824"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6824"
-generated_at: "2026-12-13T22:44:22.495Z"
+generated_at: "2026-12-13T22:45:44.986Z"
 status: "active"
 ---
 

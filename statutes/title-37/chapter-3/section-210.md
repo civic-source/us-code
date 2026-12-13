@@ -3,9 +3,9 @@ title: "Section 210 - Pay of senior enlisted members during terminal leave and w
 usc_title: 37
 usc_section: "210"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 210"
-generated_at: "2026-12-13T22:44:48.755Z"
+generated_at: "2026-12-13T22:46:11.144Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1458 - Policy governing rendition of services"
 usc_title: 22
 usc_section: "1458"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1458"
-generated_at: "2026-12-13T22:44:34.225Z"
+generated_at: "2026-12-13T22:45:56.789Z"
 status: "active"
 ---
 

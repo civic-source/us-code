@@ -3,9 +3,9 @@ title: "Section 290 - Repealed. Pub. L. 93–43, § 7(a)(1), (13)–(18), (42), 
 usc_title: 24
 usc_section: "290"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 290"
-generated_at: "2026-12-13T22:44:31.010Z"
+generated_at: "2026-12-13T22:45:53.371Z"
 status: "repealed"
 ---
 

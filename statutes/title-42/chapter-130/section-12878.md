@@ -3,9 +3,9 @@ title: "Section 12878 - Limitation on selection criteria"
 usc_title: 42
 usc_section: "12878"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12878"
-generated_at: "2026-12-13T22:44:59.968Z"
+generated_at: "2026-12-13T22:46:20.688Z"
 status: "active"
 ---
 

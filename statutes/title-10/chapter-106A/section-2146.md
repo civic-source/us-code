@@ -3,9 +3,9 @@ title: "Section 2146 - Right of member upon subsequent reenlistment to lump-sum 
 usc_title: 10
 usc_section: "2146"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2146"
-generated_at: "2026-12-13T22:44:16.516Z"
+generated_at: "2026-12-13T22:45:38.893Z"
 status: "active"
 ---
 

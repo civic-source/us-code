@@ -3,9 +3,9 @@ title: "Section 2072 - Violations of Inland Navigational Rules"
 usc_title: 33
 usc_section: "2072"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2072"
-generated_at: "2026-12-13T22:44:44.959Z"
+generated_at: "2026-12-13T22:46:07.415Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 139C - Certain disability-related first responder retirement pay
 usc_title: 26
 usc_section: "139C"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 139C"
-generated_at: "2026-12-13T22:44:40.551Z"
+generated_at: "2026-12-13T22:46:02.932Z"
 status: "active"
 ---
 

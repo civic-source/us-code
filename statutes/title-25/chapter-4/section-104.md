@@ -3,9 +3,9 @@ title: "Section 104 - Purchase of articles manufactured at schools"
 usc_title: 25
 usc_section: "104"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 104"
-generated_at: "2026-12-13T22:44:31.523Z"
+generated_at: "2026-12-13T22:45:54.404Z"
 status: "active"
 ---
 

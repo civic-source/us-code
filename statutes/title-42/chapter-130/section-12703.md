@@ -3,9 +3,9 @@ title: "Section 12703 - Purposes of Cranston-Gonzalez National Affordable Housin
 usc_title: 42
 usc_section: "12703"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12703"
-generated_at: "2026-12-13T22:44:59.950Z"
+generated_at: "2026-12-13T22:46:20.670Z"
 status: "active"
 ---
 

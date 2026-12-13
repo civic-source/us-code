@@ -3,9 +3,9 @@ title: "Section 522 - Reporting and record keeping violations"
 usc_title: 49
 usc_section: "522"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 522"
-generated_at: "2026-12-13T22:45:05.048Z"
+generated_at: "2026-12-13T22:46:25.067Z"
 status: "active"
 ---
 

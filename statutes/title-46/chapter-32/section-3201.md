@@ -3,9 +3,9 @@ title: "Section 3201 - Definitions"
 usc_title: 46
 usc_section: "3201"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3201"
-generated_at: "2026-12-13T22:45:02.815Z"
+generated_at: "2026-12-13T22:46:23.679Z"
 status: "active"
 ---
 

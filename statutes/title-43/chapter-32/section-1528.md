@@ -3,9 +3,9 @@ title: "Section 1528 - Authorization of appropriations"
 usc_title: 43
 usc_section: "1528"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1528"
-generated_at: "2026-12-13T22:44:51.027Z"
+generated_at: "2026-12-13T22:46:13.989Z"
 status: "active"
 ---
 

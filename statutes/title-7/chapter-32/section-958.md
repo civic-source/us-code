@@ -3,9 +3,9 @@ title: "Section 958 - Repealed. Pub. L. 104–66, title I, § 1011(d), Dec. 21, 
 usc_title: 7
 usc_section: "958"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 958"
-generated_at: "2026-12-13T22:44:12.759Z"
+generated_at: "2026-12-13T22:45:35.528Z"
 status: "repealed"
 ---
 

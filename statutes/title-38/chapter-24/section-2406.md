@@ -3,9 +3,9 @@ title: "Section 2406 - Acquisition of lands"
 usc_title: 38
 usc_section: "2406"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2406"
-generated_at: "2026-12-13T22:44:48.326Z"
+generated_at: "2026-12-13T22:46:10.328Z"
 status: "active"
 ---
 

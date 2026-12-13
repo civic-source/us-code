@@ -3,9 +3,9 @@ title: "Section 40103 - Administrative exemptions"
 usc_title: 46
 usc_section: "40103"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 40103"
-generated_at: "2026-12-13T22:45:02.908Z"
+generated_at: "2026-12-13T22:46:23.772Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2515 - Monitoring and enforcement"
 usc_title: 19
 usc_section: "2515"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2515"
-generated_at: "2026-12-13T22:44:25.922Z"
+generated_at: "2026-12-13T22:45:47.327Z"
 status: "active"
 ---
 

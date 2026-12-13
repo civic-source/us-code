@@ -3,9 +3,9 @@ title: "Section 7b - Suspension or revocation of designation as registered entit
 usc_title: 7
 usc_section: "7b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7b"
-generated_at: "2026-12-13T22:44:12.633Z"
+generated_at: "2026-12-13T22:45:35.399Z"
 status: "active"
 ---
 

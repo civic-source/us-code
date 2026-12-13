@@ -3,9 +3,9 @@ title: "Section 8072 - Bureaus: distribution of business; orders; records; expen
 usc_title: 10
 usc_section: "8072"
 chapter: 809
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8072"
-generated_at: "2026-12-13T22:44:16.988Z"
+generated_at: "2026-12-13T22:45:39.359Z"
 status: "active"
 ---
 

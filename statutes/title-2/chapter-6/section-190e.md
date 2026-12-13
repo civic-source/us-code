@@ -3,9 +3,9 @@ title: "Section 190e - Repealed. Pub. L. 91–510, title II, § 242(b)(1), Oct. 
 usc_title: 2
 usc_section: "190e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 190e"
-generated_at: "2026-12-13T22:44:07.698Z"
+generated_at: "2026-12-13T22:45:32.193Z"
 status: "repealed"
 ---
 

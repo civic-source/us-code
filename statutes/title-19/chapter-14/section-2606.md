@@ -3,9 +3,9 @@ title: "Section 2606 - Import restrictions"
 usc_title: 19
 usc_section: "2606"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2606"
-generated_at: "2026-12-13T22:44:25.931Z"
+generated_at: "2026-12-13T22:45:47.333Z"
 status: "active"
 ---
 

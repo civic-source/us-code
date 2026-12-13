@@ -3,9 +3,9 @@ title: "Section 7437 - Greenhouse gas air pollution plans and implementation gra
 usc_title: 42
 usc_section: "7437"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7437"
-generated_at: "2026-12-13T22:44:59.670Z"
+generated_at: "2026-12-13T22:46:20.394Z"
 status: "active"
 ---
 

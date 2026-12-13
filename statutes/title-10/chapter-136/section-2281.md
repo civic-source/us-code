@@ -3,9 +3,9 @@ title: "Section 2281 - Global Positioning System"
 usc_title: 10
 usc_section: "2281"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2281"
-generated_at: "2026-12-13T22:44:16.570Z"
+generated_at: "2026-12-13T22:45:38.948Z"
 status: "active"
 ---
 

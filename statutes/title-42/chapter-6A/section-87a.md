@@ -3,9 +3,9 @@ title: "Section 87a - National HIV/AIDS testing goal"
 usc_title: 42
 usc_section: "87a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 87a"
-generated_at: "2026-12-13T22:44:58.148Z"
+generated_at: "2026-12-13T22:46:18.846Z"
 status: "active"
 ---
 

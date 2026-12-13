@@ -3,9 +3,9 @@ title: "Section 3512 - Treatment of certain persons as employers with respect to
 usc_title: 26
 usc_section: "3512"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3512"
-generated_at: "2026-12-13T22:44:41.201Z"
+generated_at: "2026-12-13T22:46:03.580Z"
 status: "active"
 ---
 

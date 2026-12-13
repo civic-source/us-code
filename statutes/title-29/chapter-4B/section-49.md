@@ -3,9 +3,9 @@ title: "Section 49 - United States Employment Service established"
 usc_title: 29
 usc_section: "49"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 49"
-generated_at: "2026-12-13T22:44:37.720Z"
+generated_at: "2026-12-13T22:45:59.501Z"
 status: "active"
 ---
 

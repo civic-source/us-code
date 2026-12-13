@@ -3,9 +3,9 @@ title: "Section 3382 - Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2
 usc_title: 19
 usc_section: "3382"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3382"
-generated_at: "2026-12-13T22:44:25.952Z"
+generated_at: "2026-12-13T22:45:47.356Z"
 status: "repealed"
 ---
 

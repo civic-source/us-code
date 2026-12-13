@@ -3,9 +3,9 @@ title: "Section 4653 - Prohibition on use of funds to relieve economic dislocati
 usc_title: 10
 usc_section: "4653"
 chapter: 363
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4653"
-generated_at: "2026-12-13T22:44:16.848Z"
+generated_at: "2026-12-13T22:45:39.214Z"
 status: "active"
 ---
 

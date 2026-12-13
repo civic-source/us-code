@@ -3,9 +3,9 @@ title: "Section 153 - Simplified acquisition threshold for contract in support o
 usc_title: 41
 usc_section: "153"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 153"
-generated_at: "2026-12-13T22:44:50.300Z"
+generated_at: "2026-12-13T22:46:12.604Z"
 status: "active"
 ---
 

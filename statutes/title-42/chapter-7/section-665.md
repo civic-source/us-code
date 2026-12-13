@@ -3,9 +3,9 @@ title: "Section 665 - Allotments from pay for child and spousal support owed by 
 usc_title: 42
 usc_section: "665"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 665"
-generated_at: "2026-12-13T22:44:58.350Z"
+generated_at: "2026-12-13T22:46:19.045Z"
 status: "active"
 ---
 

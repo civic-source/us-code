@@ -3,9 +3,9 @@ title: "Section 665e - Cybersecurity Advisory Committee"
 usc_title: 6
 usc_section: "665e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 665e"
-generated_at: "2026-12-13T22:44:10.944Z"
+generated_at: "2026-12-13T22:45:39.967Z"
 status: "active"
 ---
 

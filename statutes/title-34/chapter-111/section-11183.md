@@ -3,9 +3,9 @@ title: "Section 11183 - Withholding"
 usc_title: 34
 usc_section: "11183"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11183"
-generated_at: "2026-12-13T22:44:44.058Z"
+generated_at: "2026-12-13T22:46:06.057Z"
 status: "active"
 ---
 

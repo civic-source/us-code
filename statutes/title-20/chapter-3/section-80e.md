@@ -3,9 +3,9 @@ title: "Section 80e - Congressional declaration of policy"
 usc_title: 20
 usc_section: "80e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80e"
-generated_at: "2026-12-13T22:44:26.982Z"
+generated_at: "2026-12-13T22:45:48.657Z"
 status: "active"
 ---
 

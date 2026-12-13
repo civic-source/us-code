@@ -3,9 +3,9 @@ title: "Section 2905 - Reimbursement of State costs for developing, revising, an
 usc_title: 16
 usc_section: "2905"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2905"
-generated_at: "2026-12-13T22:44:29.287Z"
+generated_at: "2026-12-13T22:45:51.089Z"
 status: "active"
 ---
 

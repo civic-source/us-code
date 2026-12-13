@@ -3,9 +3,9 @@ title: "Section 968 - Restriction on use of Arkansas pipeline right of way"
 usc_title: 43
 usc_section: "968"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 968"
-generated_at: "2026-12-13T22:44:50.996Z"
+generated_at: "2026-12-13T22:46:13.958Z"
 status: "active"
 ---
 

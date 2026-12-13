@@ -3,9 +3,9 @@ title: "Section 706 - United States Postal Service"
 usc_title: 14
 usc_section: "706"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 706"
-generated_at: "2026-12-13T22:44:18.967Z"
+generated_at: "2026-12-13T22:45:41.776Z"
 status: "active"
 ---
 

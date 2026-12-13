@@ -3,9 +3,9 @@ title: "Section 5471 - Report on initial steps taken by United States and on Pol
 usc_title: 22
 usc_section: "5471"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5471"
-generated_at: "2026-12-13T22:44:34.608Z"
+generated_at: "2026-12-13T22:45:57.194Z"
 status: "active"
 ---
 

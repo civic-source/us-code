@@ -3,9 +3,9 @@ title: "Section 294q - National Health Care Workforce Commission"
 usc_title: 42
 usc_section: "294q"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294q"
-generated_at: "2026-12-13T22:44:57.987Z"
+generated_at: "2026-12-13T22:46:18.707Z"
 status: "active"
 ---
 

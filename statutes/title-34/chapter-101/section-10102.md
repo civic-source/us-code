@@ -3,9 +3,9 @@ title: "Section 10102 - Duties and functions of Assistant Attorney General"
 usc_title: 34
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10102"
-generated_at: "2026-12-13T22:44:43.993Z"
+generated_at: "2026-12-13T22:46:05.991Z"
 status: "active"
 ---
 

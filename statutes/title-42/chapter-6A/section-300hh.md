@@ -3,9 +3,9 @@ title: "Section 300hh - Public health and medical preparedness and response func
 usc_title: 42
 usc_section: "300hh"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300hh"
-generated_at: "2026-12-13T22:44:58.173Z"
+generated_at: "2026-12-13T22:46:18.871Z"
 status: "active"
 ---
 

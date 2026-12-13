@@ -3,9 +3,9 @@ title: "Section 226 - Ensuring timely updates to U.S. Customs and Border Protect
 usc_title: 6
 usc_section: "226"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 226"
-generated_at: "2026-12-13T22:44:10.883Z"
+generated_at: "2026-12-13T22:45:39.912Z"
 status: "active"
 ---
 

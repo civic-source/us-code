@@ -3,9 +3,9 @@ title: "Section 30303 - State participation"
 usc_title: 49
 usc_section: "30303"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30303"
-generated_at: "2026-12-13T22:45:05.271Z"
+generated_at: "2026-12-13T22:46:25.290Z"
 status: "active"
 ---
 

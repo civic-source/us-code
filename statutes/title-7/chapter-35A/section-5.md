@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Pub. L. 101–624, title XI, § 1161(a)(2), Nov. 2
 usc_title: 7
 usc_section: "5"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-12-13T22:44:12.811Z"
+generated_at: "2026-12-13T22:45:35.582Z"
 status: "repealed"
 ---
 

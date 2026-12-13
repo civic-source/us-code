@@ -3,9 +3,9 @@ title: "Section 3104 - Authorization of appropriations"
 usc_title: 33
 usc_section: "3104"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3104"
-generated_at: "2026-12-13T22:44:45.026Z"
+generated_at: "2026-12-13T22:46:07.483Z"
 status: "active"
 ---
 

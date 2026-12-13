@@ -3,9 +3,9 @@ title: "Section 401 - Humanitarian and civic assistance provided in conjunction 
 usc_title: 10
 usc_section: "401"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 401"
-generated_at: "2026-12-13T22:44:16.127Z"
+generated_at: "2026-12-13T22:45:38.502Z"
 status: "active"
 ---
 

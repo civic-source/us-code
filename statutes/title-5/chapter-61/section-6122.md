@@ -3,9 +3,9 @@ title: "Section 6122 - Flexible schedules; agencies authorized to use"
 usc_title: 5
 usc_section: "6122"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6122"
-generated_at: "2026-12-13T22:44:09.051Z"
+generated_at: "2026-12-13T22:45:31.483Z"
 status: "active"
 ---
 

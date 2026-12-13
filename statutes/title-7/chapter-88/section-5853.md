@@ -3,9 +3,9 @@ title: "Section 5853 - Repealed. Pub. L. 107–171, title VII, § 7304(a), May 1
 usc_title: 7
 usc_section: "5853"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5853"
-generated_at: "2026-12-13T22:44:13.089Z"
+generated_at: "2026-12-13T22:45:35.863Z"
 status: "repealed"
 ---
 

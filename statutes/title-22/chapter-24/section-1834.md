@@ -3,9 +3,9 @@ title: "Section 1834 - Repealed. Pub. L. 85–141, § 3, Aug. 14, 1957, 71 Stat.
 usc_title: 22
 usc_section: "1834"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1834"
-generated_at: "2026-12-13T22:44:34.252Z"
+generated_at: "2026-12-13T22:45:56.814Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 360 - Authority to manage certain mineral leases"
 usc_title: 30
 usc_section: "360"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 360"
-generated_at: "2026-12-13T22:44:37.097Z"
+generated_at: "2026-12-13T22:45:58.969Z"
 status: "active"
 ---
 

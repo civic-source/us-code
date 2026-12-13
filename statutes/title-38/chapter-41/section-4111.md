@@ -3,9 +3,9 @@ title: "Section 4111 - Repealed. Pub. L. 107–95, § 5(e)(3), Dec. 21, 2001, 11
 usc_title: 38
 usc_section: "4111"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4111"
-generated_at: "2026-12-13T22:44:48.431Z"
+generated_at: "2026-12-13T22:46:10.429Z"
 status: "repealed"
 ---
 

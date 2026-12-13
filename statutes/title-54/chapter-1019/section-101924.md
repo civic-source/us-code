@@ -3,9 +3,9 @@ title: "Section 101924 - Promotion of sale of Indian, Alaska Native, Native Samo
 usc_title: 54
 usc_section: "101924"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101924"
-generated_at: "2026-12-13T22:45:07.634Z"
+generated_at: "2026-12-13T22:46:28.685Z"
 status: "active"
 ---
 

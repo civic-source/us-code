@@ -3,9 +3,9 @@ title: "Section 1335 - Unlawful advertisements on medium of electronic communica
 usc_title: 15
 usc_section: "1335"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1335"
-generated_at: "2026-12-13T22:44:22.279Z"
+generated_at: "2026-12-13T22:45:44.780Z"
 status: "active"
 ---
 

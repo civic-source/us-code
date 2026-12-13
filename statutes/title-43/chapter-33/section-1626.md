@@ -3,9 +3,9 @@ title: "Section 1626 - Relation to other programs"
 usc_title: 43
 usc_section: "1626"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1626"
-generated_at: "2026-12-13T22:44:51.048Z"
+generated_at: "2026-12-13T22:46:14.010Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3385 - Reports and audits"
 usc_title: 22
 usc_section: "3385"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3385"
-generated_at: "2026-12-13T22:44:34.525Z"
+generated_at: "2026-12-13T22:45:57.098Z"
 status: "active"
 ---
 

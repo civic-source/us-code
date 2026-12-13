@@ -3,9 +3,9 @@ title: "Section 3725 - Claims of non-nationals for personal injury or death in a
 usc_title: 31
 usc_section: "3725"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3725"
-generated_at: "2026-12-13T22:44:43.549Z"
+generated_at: "2026-12-13T22:46:06.642Z"
 status: "active"
 ---
 

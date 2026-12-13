@@ -3,9 +3,9 @@ title: "Section 41104 - Additional limitations and requirements of charter air c
 usc_title: 49
 usc_section: "41104"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41104"
-generated_at: "2026-12-13T22:45:05.379Z"
+generated_at: "2026-12-13T22:46:25.402Z"
 status: "active"
 ---
 

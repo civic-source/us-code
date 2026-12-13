@@ -3,9 +3,9 @@ title: "Section 835 - Election by reciprocal"
 usc_title: 26
 usc_section: "835"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 835"
-generated_at: "2026-12-13T22:44:40.939Z"
+generated_at: "2026-12-13T22:46:03.314Z"
 status: "active"
 ---
 

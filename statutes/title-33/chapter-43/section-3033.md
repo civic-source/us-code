@@ -3,9 +3,9 @@ title: "Section 3033 - Suspension during war or emergency"
 usc_title: 33
 usc_section: "3033"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3033"
-generated_at: "2026-12-13T22:44:45.023Z"
+generated_at: "2026-12-13T22:46:07.480Z"
 status: "active"
 ---
 

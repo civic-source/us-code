@@ -3,9 +3,9 @@ title: "Section 9905 - Private sector consultation and coordination"
 usc_title: 22
 usc_section: "9905"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9905"
-generated_at: "2026-12-13T22:44:34.775Z"
+generated_at: "2026-12-13T22:45:57.353Z"
 status: "active"
 ---
 

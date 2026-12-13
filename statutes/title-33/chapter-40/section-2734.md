@@ -3,9 +3,9 @@ title: "Section 2734 - Vessel traffic service system"
 usc_title: 33
 usc_section: "2734"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2734"
-generated_at: "2026-12-13T22:44:45.016Z"
+generated_at: "2026-12-13T22:46:07.473Z"
 status: "active"
 ---
 

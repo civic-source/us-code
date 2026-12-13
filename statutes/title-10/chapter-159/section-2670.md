@@ -3,9 +3,9 @@ title: "Section 2670 - Use of facilities by private organizations; use as pollin
 usc_title: 10
 usc_section: "2670"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2670"
-generated_at: "2026-12-13T22:44:16.644Z"
+generated_at: "2026-12-13T22:45:39.015Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14753 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "14753"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14753"
-generated_at: "2026-12-13T22:45:00.006Z"
+generated_at: "2026-12-13T22:46:20.725Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1251a - Abandoned coal refuse sites"
 usc_title: 30
 usc_section: "1251a"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1251a"
-generated_at: "2026-12-13T22:44:37.144Z"
+generated_at: "2026-12-13T22:45:59.010Z"
 status: "active"
 ---
 

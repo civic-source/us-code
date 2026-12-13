@@ -3,9 +3,9 @@ title: "Section 547 - Rewards for apprehension of persons interfering with aids 
 usc_title: 14
 usc_section: "547"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 547"
-generated_at: "2026-12-13T22:44:18.965Z"
+generated_at: "2026-12-13T22:45:41.770Z"
 status: "active"
 ---
 

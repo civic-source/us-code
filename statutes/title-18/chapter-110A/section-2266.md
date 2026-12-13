@@ -3,9 +3,9 @@ title: "Section 2266 - Definitions"
 usc_title: 18
 usc_section: "2266"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2266"
-generated_at: "2026-12-13T22:44:25.059Z"
+generated_at: "2026-12-13T22:45:51.992Z"
 status: "active"
 ---
 

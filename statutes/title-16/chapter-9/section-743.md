@@ -3,9 +3,9 @@ title: "Section 743 - Repealed. Pub. L. 93–280, § 1(2), May 10, 1974, 88 Stat
 usc_title: 16
 usc_section: "743"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 743"
-generated_at: "2026-12-13T22:44:29.050Z"
+generated_at: "2026-12-13T22:45:50.846Z"
 status: "repealed"
 ---
 

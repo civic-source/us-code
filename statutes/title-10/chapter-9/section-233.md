@@ -3,9 +3,9 @@ title: "Section 233 - Operation and maintenance budget presentation"
 usc_title: 10
 usc_section: "233"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 233"
-generated_at: "2026-12-13T22:44:16.091Z"
+generated_at: "2026-12-13T22:45:38.466Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8463 - Pay-for-performance projects"
 usc_title: 16
 usc_section: "8463"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8463"
-generated_at: "2026-12-13T22:44:29.433Z"
+generated_at: "2026-12-13T22:45:51.223Z"
 status: "active"
 ---
 

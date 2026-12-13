@@ -3,9 +3,9 @@ title: "Section 6107 - Definitions"
 usc_title: 42
 usc_section: "6107"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6107"
-generated_at: "2026-12-13T22:44:59.521Z"
+generated_at: "2026-12-13T22:46:20.232Z"
 status: "active"
 ---
 

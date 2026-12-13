@@ -3,9 +3,9 @@ title: "Section 9684 - Termination of Overseas Private Investment Corporation an
 usc_title: 22
 usc_section: "9684"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9684"
-generated_at: "2026-12-13T22:44:34.770Z"
+generated_at: "2026-12-13T22:45:57.348Z"
 status: "active"
 ---
 

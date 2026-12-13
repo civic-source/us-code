@@ -3,9 +3,9 @@ title: "Section 3057 - Severability and savings provisions"
 usc_title: 25
 usc_section: "3057"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3057"
-generated_at: "2026-12-13T22:44:31.671Z"
+generated_at: "2026-12-13T22:45:54.548Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8140 - Members of the Reserve Officers’ Training Corps"
 usc_title: 5
 usc_section: "8140"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8140"
-generated_at: "2026-12-13T22:44:09.099Z"
+generated_at: "2026-12-13T22:45:31.534Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 945 - Repealed. Pub. L. 107–275, § 2(c)(1), Nov. 2, 2002, 116
 usc_title: 30
 usc_section: "945"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 945"
-generated_at: "2026-12-13T22:44:37.123Z"
+generated_at: "2026-12-13T22:45:58.993Z"
 status: "repealed"
 ---
 

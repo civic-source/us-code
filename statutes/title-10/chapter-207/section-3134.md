@@ -3,9 +3,9 @@ title: "Section 3134 - Allocation of appropriations"
 usc_title: 10
 usc_section: "3134"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3134"
-generated_at: "2026-12-13T22:44:16.743Z"
+generated_at: "2026-12-13T22:45:39.114Z"
 status: "active"
 ---
 

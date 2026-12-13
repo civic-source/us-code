@@ -3,9 +3,9 @@ title: "Section 2504 - Duties; authorization of grants for historical publicatio
 usc_title: 44
 usc_section: "2504"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2504"
-generated_at: "2026-12-13T22:44:50.563Z"
+generated_at: "2026-12-13T22:46:21.501Z"
 status: "active"
 ---
 

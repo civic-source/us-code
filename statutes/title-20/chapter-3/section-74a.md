@@ -3,9 +3,9 @@ title: "Section 74a - Permanent loan of funds by Board of Trustees to Treasury; 
 usc_title: 20
 usc_section: "74a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 74a"
-generated_at: "2026-12-13T22:44:26.976Z"
+generated_at: "2026-12-13T22:45:48.648Z"
 status: "active"
 ---
 

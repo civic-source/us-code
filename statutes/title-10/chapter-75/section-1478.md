@@ -3,9 +3,9 @@ title: "Section 1478 - Death gratuity: amount"
 usc_title: 10
 usc_section: "1478"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1478"
-generated_at: "2026-12-13T22:44:16.432Z"
+generated_at: "2026-12-13T22:45:38.808Z"
 status: "active"
 ---
 

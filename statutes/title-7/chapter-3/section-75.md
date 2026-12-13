@@ -3,9 +3,9 @@ title: "Section 75 - Definitions"
 usc_title: 7
 usc_section: "75"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 75"
-generated_at: "2026-12-13T22:44:12.649Z"
+generated_at: "2026-12-13T22:45:35.416Z"
 status: "active"
 ---
 

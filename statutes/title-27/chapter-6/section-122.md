@@ -3,9 +3,9 @@ title: "Section 122 - Shipments into States for possession or sale in violation 
 usc_title: 27
 usc_section: "122"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 122"
-generated_at: "2026-12-13T22:44:36.179Z"
+generated_at: "2026-12-13T22:45:58.685Z"
 status: "active"
 ---
 

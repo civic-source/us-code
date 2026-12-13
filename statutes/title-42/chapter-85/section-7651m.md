@@ -3,9 +3,9 @@ title: "Section 7651m - Enforcement"
 usc_title: 42
 usc_section: "7651m"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7651m"
-generated_at: "2026-12-13T22:44:59.711Z"
+generated_at: "2026-12-13T22:46:20.435Z"
 status: "active"
 ---
 

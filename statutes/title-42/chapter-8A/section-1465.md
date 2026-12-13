@@ -3,9 +3,9 @@ title: "Section 1465 - Repealed. Pub. L. 91–646, title II, § 220(a)(5), Jan. 
 usc_title: 42
 usc_section: "1465"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1465"
-generated_at: "2026-12-13T22:44:58.985Z"
+generated_at: "2026-12-13T22:46:19.713Z"
 status: "repealed"
 ---
 

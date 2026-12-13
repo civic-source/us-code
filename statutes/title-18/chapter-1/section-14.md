@@ -3,9 +3,9 @@ title: "Section 14 - Repealed. Pub. L. 107–273, div. B, title IV, § 4004(a), 
 usc_title: 18
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 14"
-generated_at: "2026-12-13T22:44:24.899Z"
+generated_at: "2026-12-13T22:45:51.835Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20 - Discipline of patients at Army and Navy Hospital"
 usc_title: 24
 usc_section: "20"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 20"
-generated_at: "2026-12-13T22:44:31.000Z"
+generated_at: "2026-12-13T22:45:53.363Z"
 status: "active"
 ---
 

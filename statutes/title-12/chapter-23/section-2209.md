@@ -3,9 +3,9 @@ title: "Section 2209 - Repealed. Pub. L. 115–334, title V, § 5403, Dec. 20, 2
 usc_title: 12
 usc_section: "2209"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2209"
-generated_at: "2026-12-13T22:44:20.548Z"
+generated_at: "2026-12-13T22:45:43.090Z"
 status: "repealed"
 ---
 

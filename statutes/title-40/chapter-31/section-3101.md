@@ -3,9 +3,9 @@ title: "Section 3101 - Public buildings under control of Administrator of Genera
 usc_title: 40
 usc_section: "3101"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3101"
-generated_at: "2026-12-13T22:44:46.825Z"
+generated_at: "2026-12-13T22:46:10.867Z"
 status: "active"
 ---
 

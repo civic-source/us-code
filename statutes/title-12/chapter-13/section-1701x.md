@@ -3,9 +3,9 @@ title: "Section 1701x - Assistance with respect to housing for low- and moderate
 usc_title: 12
 usc_section: "1701x"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701x"
-generated_at: "2026-12-13T22:44:20.327Z"
+generated_at: "2026-12-13T22:45:42.875Z"
 status: "active"
 ---
 

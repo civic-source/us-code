@@ -3,9 +3,9 @@ title: "Section 50918 - Consultation"
 usc_title: 51
 usc_section: "50918"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50918"
-generated_at: "2026-12-13T22:45:08.104Z"
+generated_at: "2026-12-13T22:46:28.443Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 798 - Disclosure of classified information"
 usc_title: 18
 usc_section: "798"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 798"
-generated_at: "2026-12-13T22:44:24.958Z"
+generated_at: "2026-12-13T22:45:51.890Z"
 status: "active"
 ---
 

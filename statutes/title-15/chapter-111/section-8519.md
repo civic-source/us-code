@@ -3,9 +3,9 @@ title: "Section 8519 - Authorization of appropriations"
 usc_title: 15
 usc_section: "8519"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8519"
-generated_at: "2026-12-13T22:44:22.526Z"
+generated_at: "2026-12-13T22:45:45.015Z"
 status: "active"
 ---
 

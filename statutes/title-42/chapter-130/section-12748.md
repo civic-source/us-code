@@ -3,9 +3,9 @@ title: "Section 12748 - HOME Investment Trust Funds"
 usc_title: 42
 usc_section: "12748"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12748"
-generated_at: "2026-12-13T22:44:59.961Z"
+generated_at: "2026-12-13T22:46:20.680Z"
 status: "active"
 ---
 

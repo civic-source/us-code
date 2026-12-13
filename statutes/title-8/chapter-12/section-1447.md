@@ -3,9 +3,9 @@ title: "Section 1447 - Hearings on denials of applications for naturalization"
 usc_title: 8
 usc_section: "1447"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1447"
-generated_at: "2026-12-13T22:44:11.468Z"
+generated_at: "2026-12-13T22:45:34.163Z"
 status: "active"
 ---
 

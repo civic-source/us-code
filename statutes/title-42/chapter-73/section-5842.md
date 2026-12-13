@@ -3,9 +3,9 @@ title: "Section 5842 - Licensing and related regulatory functions respecting sel
 usc_title: 42
 usc_section: "5842"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5842"
-generated_at: "2026-12-13T22:44:59.508Z"
+generated_at: "2026-12-13T22:46:20.222Z"
 status: "active"
 ---
 

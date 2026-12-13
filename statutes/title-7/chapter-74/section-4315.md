@@ -3,9 +3,9 @@ title: "Section 4315 - Certification of organizations; applicable criteria and c
 usc_title: 7
 usc_section: "4315"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4315"
-generated_at: "2026-12-13T22:44:13.065Z"
+generated_at: "2026-12-13T22:45:35.837Z"
 status: "active"
 ---
 

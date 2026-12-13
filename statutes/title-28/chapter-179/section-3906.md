@@ -3,9 +3,9 @@ title: "Section 3906 - Payments"
 usc_title: 28
 usc_section: "3906"
 chapter: 179
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3906"
-generated_at: "2026-12-13T22:44:36.834Z"
+generated_at: "2026-12-13T22:46:00.273Z"
 status: "active"
 ---
 

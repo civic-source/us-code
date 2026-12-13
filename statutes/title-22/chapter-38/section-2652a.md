@@ -3,9 +3,9 @@ title: "Section 2652a - Repealed. Pub. L. 103–236, title I, § 162(a), (b), Ap
 usc_title: 22
 usc_section: "2652a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2652a"
-generated_at: "2026-12-13T22:44:34.443Z"
+generated_at: "2026-12-13T22:45:57.000Z"
 status: "repealed"
 ---
 

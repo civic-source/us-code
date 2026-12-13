@@ -3,9 +3,9 @@ title: "Section 1510 - Judicial enforcement"
 usc_title: 19
 usc_section: "1510"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1510"
-generated_at: "2026-12-13T22:44:25.783Z"
+generated_at: "2026-12-13T22:45:47.189Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1317 - Tobacco products; supplies for certain vessels and aircra
 usc_title: 19
 usc_section: "1317"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1317"
-generated_at: "2026-12-13T22:44:25.748Z"
+generated_at: "2026-12-13T22:45:47.155Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 817c - Omitted"
 usc_title: 2
 usc_section: "817c"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 817c"
-generated_at: "2026-12-13T22:44:07.739Z"
+generated_at: "2026-12-13T22:45:32.230Z"
 status: "omitted"
 ---
 

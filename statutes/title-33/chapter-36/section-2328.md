@@ -3,9 +3,9 @@ title: "Section 2328 - Challenge cost-sharing program for management of recreati
 usc_title: 33
 usc_section: "2328"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2328"
-generated_at: "2026-12-13T22:44:44.997Z"
+generated_at: "2026-12-13T22:46:07.453Z"
 status: "active"
 ---
 

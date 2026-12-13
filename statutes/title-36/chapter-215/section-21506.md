@@ -3,9 +3,9 @@ title: "Section 21506 - Principal office"
 usc_title: 36
 usc_section: "21506"
 chapter: 215
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21506"
-generated_at: "2026-12-13T22:44:47.237Z"
+generated_at: "2026-12-13T22:46:09.261Z"
 status: "active"
 ---
 

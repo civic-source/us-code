@@ -3,9 +3,9 @@ title: "Section 106 - Project approval and oversight"
 usc_title: 23
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 106"
-generated_at: "2026-12-13T22:44:32.011Z"
+generated_at: "2026-12-13T22:45:53.879Z"
 status: "active"
 ---
 

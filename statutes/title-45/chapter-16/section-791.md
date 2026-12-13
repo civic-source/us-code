@@ -3,9 +3,9 @@ title: "Section 791 - Relationship to other laws"
 usc_title: 45
 usc_section: "791"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 791"
-generated_at: "2026-12-13T22:44:51.449Z"
+generated_at: "2026-12-13T22:46:21.246Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4107 - Duties of Interagency Committee; report to Congress"
 usc_title: 15
 usc_section: "4107"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4107"
-generated_at: "2026-12-13T22:44:22.449Z"
+generated_at: "2026-12-13T22:45:44.942Z"
 status: "active"
 ---
 

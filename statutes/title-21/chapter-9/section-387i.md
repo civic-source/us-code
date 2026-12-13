@@ -3,9 +3,9 @@ title: "Section 387i - Records and reports on tobacco products"
 usc_title: 21
 usc_section: "387i"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 387i"
-generated_at: "2026-12-13T22:44:32.793Z"
+generated_at: "2026-12-13T22:45:55.238Z"
 status: "active"
 ---
 

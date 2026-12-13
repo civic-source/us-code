@@ -3,9 +3,9 @@ title: "Section 2631 - GST exemption"
 usc_title: 26
 usc_section: "2631"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2631"
-generated_at: "2026-12-13T22:44:41.140Z"
+generated_at: "2026-12-13T22:46:03.517Z"
 status: "active"
 ---
 

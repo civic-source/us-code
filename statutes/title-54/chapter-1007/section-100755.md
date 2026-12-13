@@ -3,9 +3,9 @@ title: "Section 100755 - Applicability of other laws"
 usc_title: 54
 usc_section: "100755"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100755"
-generated_at: "2026-12-13T22:45:07.622Z"
+generated_at: "2026-12-13T22:46:28.673Z"
 status: "active"
 ---
 

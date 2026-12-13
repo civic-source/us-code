@@ -3,9 +3,9 @@ title: "Section 110102 - Organization"
 usc_title: 36
 usc_section: "110102"
 chapter: 1101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 110102"
-generated_at: "2026-12-13T22:44:47.283Z"
+generated_at: "2026-12-13T22:46:09.305Z"
 status: "active"
 ---
 

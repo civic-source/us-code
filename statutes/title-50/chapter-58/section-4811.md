@@ -3,9 +3,9 @@ title: "Section 4811 - Statement of policy"
 usc_title: 50
 usc_section: "4811"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4811"
-generated_at: "2026-12-13T22:45:03.947Z"
+generated_at: "2026-12-13T22:46:26.666Z"
 status: "active"
 ---
 

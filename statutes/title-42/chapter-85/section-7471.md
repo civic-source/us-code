@@ -3,9 +3,9 @@ title: "Section 7471 - Plan requirements"
 usc_title: 42
 usc_section: "7471"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7471"
-generated_at: "2026-12-13T22:44:59.671Z"
+generated_at: "2026-12-13T22:46:20.395Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1845 - Claims procedure"
 usc_title: 43
 usc_section: "1845"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1845"
-generated_at: "2026-12-13T22:44:51.076Z"
+generated_at: "2026-12-13T22:46:14.036Z"
 status: "active"
 ---
 

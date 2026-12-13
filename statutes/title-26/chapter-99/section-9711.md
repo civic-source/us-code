@@ -3,9 +3,9 @@ title: "Section 9711 - Continued obligations of individual employer plans"
 usc_title: 26
 usc_section: "9711"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9711"
-generated_at: "2026-12-13T22:44:41.568Z"
+generated_at: "2026-12-13T22:46:03.989Z"
 status: "active"
 ---
 

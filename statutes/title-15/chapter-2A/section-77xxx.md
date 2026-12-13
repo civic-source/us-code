@@ -3,9 +3,9 @@ title: "Section 77xxx - Unlawful representations"
 usc_title: 15
 usc_section: "77xxx"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77xxx"
-generated_at: "2026-12-13T22:44:21.969Z"
+generated_at: "2026-12-13T22:45:44.490Z"
 status: "active"
 ---
 

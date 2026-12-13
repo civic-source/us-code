@@ -3,9 +3,9 @@ title: "Section 2a - International nonproliferation export control training"
 usc_title: 22
 usc_section: "2a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2a"
-generated_at: "2026-12-13T22:44:34.363Z"
+generated_at: "2026-12-13T22:45:56.919Z"
 status: "active"
 ---
 

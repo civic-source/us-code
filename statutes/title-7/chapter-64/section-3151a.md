@@ -3,9 +3,9 @@ title: "Section 3151a - Veterinary medicine loan repayment"
 usc_title: 7
 usc_section: "3151a"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3151a"
-generated_at: "2026-12-13T22:44:13.033Z"
+generated_at: "2026-12-13T22:45:35.808Z"
 status: "active"
 ---
 

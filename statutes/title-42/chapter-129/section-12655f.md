@@ -3,9 +3,9 @@ title: "Section 12655f - Training and education services"
 usc_title: 42
 usc_section: "12655f"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12655f"
-generated_at: "2026-12-13T22:44:59.947Z"
+generated_at: "2026-12-13T22:46:20.667Z"
 status: "active"
 ---
 

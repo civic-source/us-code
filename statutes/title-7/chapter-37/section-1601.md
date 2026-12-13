@@ -3,9 +3,9 @@ title: "Section 1601 - Enforcement of order"
 usc_title: 7
 usc_section: "1601"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1601"
-generated_at: "2026-12-13T22:44:12.844Z"
+generated_at: "2026-12-13T22:45:35.616Z"
 status: "active"
 ---
 

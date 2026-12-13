@@ -3,9 +3,9 @@ title: "Section 1393 - Applications; single State agency designation; essential 
 usc_title: 42
 usc_section: "1393"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1393"
-generated_at: "2026-12-13T22:44:58.499Z"
+generated_at: "2026-12-13T22:46:19.193Z"
 status: "active"
 ---
 

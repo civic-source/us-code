@@ -3,9 +3,9 @@ title: "Section 1554b - Confidential review of characterization of terms of disc
 usc_title: 10
 usc_section: "1554b"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1554b"
-generated_at: "2026-12-13T22:44:16.445Z"
+generated_at: "2026-12-13T22:45:38.821Z"
 status: "active"
 ---
 

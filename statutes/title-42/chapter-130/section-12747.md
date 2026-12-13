@@ -3,9 +3,9 @@ title: "Section 12747 - Allocation of resources"
 usc_title: 42
 usc_section: "12747"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12747"
-generated_at: "2026-12-13T22:44:59.957Z"
+generated_at: "2026-12-13T22:46:20.679Z"
 status: "active"
 ---
 

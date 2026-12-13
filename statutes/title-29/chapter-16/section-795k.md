@@ -3,9 +3,9 @@ title: "Section 795k - State plan"
 usc_title: 29
 usc_section: "795k"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 795k"
-generated_at: "2026-12-13T22:44:37.794Z"
+generated_at: "2026-12-13T22:45:59.569Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8751 - Notification of Navy procurement production disruptions"
 usc_title: 10
 usc_section: "8751"
 chapter: 873
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8751"
-generated_at: "2026-12-13T22:44:17.066Z"
+generated_at: "2026-12-13T22:45:39.434Z"
 status: "active"
 ---
 

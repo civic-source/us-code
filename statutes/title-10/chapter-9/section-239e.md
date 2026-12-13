@@ -3,9 +3,9 @@ title: "Section 239e - Nuclear command, control, and communications: major force
 usc_title: 10
 usc_section: "239e"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 239e"
-generated_at: "2026-12-13T22:44:16.092Z"
+generated_at: "2026-12-13T22:45:38.467Z"
 status: "active"
 ---
 

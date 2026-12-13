@@ -3,9 +3,9 @@ title: "Section 253 - Interference with State and Federal law"
 usc_title: 10
 usc_section: "253"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 253"
-generated_at: "2026-12-13T22:44:16.095Z"
+generated_at: "2026-12-13T22:45:38.470Z"
 status: "active"
 ---
 

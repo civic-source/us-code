@@ -3,9 +3,9 @@ title: "Section 777c - Division of annual appropriations"
 usc_title: 16
 usc_section: "777c"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777c"
-generated_at: "2026-12-13T22:44:29.060Z"
+generated_at: "2026-12-13T22:45:50.857Z"
 status: "active"
 ---
 

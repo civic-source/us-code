@@ -3,9 +3,9 @@ title: "Section 3211 - Relationship to other authority"
 usc_title: 15
 usc_section: "3211"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3211"
-generated_at: "2026-12-13T22:44:22.422Z"
+generated_at: "2026-12-13T22:45:44.917Z"
 status: "active"
 ---
 

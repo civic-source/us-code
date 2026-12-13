@@ -3,9 +3,9 @@ title: "Section 1635j - Mandatory reporting for swine"
 usc_title: 7
 usc_section: "1635j"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1635j"
-generated_at: "2026-12-13T22:44:12.854Z"
+generated_at: "2026-12-13T22:45:35.626Z"
 status: "active"
 ---
 

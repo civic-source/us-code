@@ -3,9 +3,9 @@ title: "Section 19a - Repealed. Aug. 23, 1935, ch. 614, § 329, 49 Stat. 717"
 usc_title: 15
 usc_section: "19a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 19a"
-generated_at: "2026-12-13T22:44:21.921Z"
+generated_at: "2026-12-13T22:45:44.451Z"
 status: "repealed"
 ---
 

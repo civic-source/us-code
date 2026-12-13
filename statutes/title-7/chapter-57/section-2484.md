@@ -3,9 +3,9 @@ title: "Section 2484 - Correction of Plant Variety Protection Office mistake"
 usc_title: 7
 usc_section: "2484"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2484"
-generated_at: "2026-12-13T22:44:13.012Z"
+generated_at: "2026-12-13T22:45:35.788Z"
 status: "active"
 ---
 

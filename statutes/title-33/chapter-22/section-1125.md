@@ -3,9 +3,9 @@ title: "Section 1125 - Repealed. Pub. L. 102–186, § 4(a), Dec. 4, 1991, 105 S
 usc_title: 33
 usc_section: "1125"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1125"
-generated_at: "2026-12-13T22:44:44.876Z"
+generated_at: "2026-12-13T22:46:07.330Z"
 status: "repealed"
 ---
 

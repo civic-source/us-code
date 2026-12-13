@@ -3,9 +3,9 @@ title: "Section 2005 - Obligations"
 usc_title: 39
 usc_section: "2005"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2005"
-generated_at: "2026-12-13T22:44:46.471Z"
+generated_at: "2026-12-13T22:46:08.863Z"
 status: "active"
 ---
 

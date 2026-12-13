@@ -3,9 +3,9 @@ title: "Section 1825 - Effective date"
 usc_title: 48
 usc_section: "1825"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1825"
-generated_at: "2026-12-13T22:45:06.036Z"
+generated_at: "2026-12-13T22:46:23.153Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4873 - Additional requirements pertaining to printed circuit boa
 usc_title: 10
 usc_section: "4873"
 chapter: 385
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4873"
-generated_at: "2026-12-13T22:44:16.879Z"
+generated_at: "2026-12-13T22:45:39.251Z"
 status: "active"
 ---
 

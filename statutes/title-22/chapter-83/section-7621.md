@@ -3,9 +3,9 @@ title: "Section 7621 - Sense of Congress on public-private partnerships"
 usc_title: 22
 usc_section: "7621"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7621"
-generated_at: "2026-12-13T22:44:34.692Z"
+generated_at: "2026-12-13T22:45:57.273Z"
 status: "active"
 ---
 

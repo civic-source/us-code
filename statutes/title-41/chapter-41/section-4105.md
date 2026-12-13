@@ -3,9 +3,9 @@ title: "Section 4105 - Advisory and assistance services"
 usc_title: 41
 usc_section: "4105"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4105"
-generated_at: "2026-12-13T22:44:50.342Z"
+generated_at: "2026-12-13T22:46:12.653Z"
 status: "active"
 ---
 

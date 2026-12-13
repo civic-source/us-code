@@ -3,9 +3,9 @@ title: "Section 723 - Support of civil authorities: requirement for use of membe
 usc_title: 10
 usc_section: "723"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 723"
-generated_at: "2026-12-13T22:44:16.199Z"
+generated_at: "2026-12-13T22:45:38.575Z"
 status: "active"
 ---
 

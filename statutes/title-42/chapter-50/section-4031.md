@@ -3,9 +3,9 @@ title: "Section 4031 - Treatment of certain payments"
 usc_title: 42
 usc_section: "4031"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4031"
-generated_at: "2026-12-13T22:44:59.360Z"
+generated_at: "2026-12-13T22:46:20.074Z"
 status: "active"
 ---
 

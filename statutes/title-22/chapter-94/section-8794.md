@@ -3,9 +3,9 @@ title: "Section 8794 - Waiver"
 usc_title: 22
 usc_section: "8794"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8794"
-generated_at: "2026-12-13T22:44:34.732Z"
+generated_at: "2026-12-13T22:45:57.312Z"
 status: "active"
 ---
 

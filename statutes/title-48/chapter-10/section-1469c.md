@@ -3,9 +3,9 @@ title: "Section 1469c - Availability of services, facilities, and equipment of a
 usc_title: 48
 usc_section: "1469c"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1469c"
-generated_at: "2026-12-13T22:45:06.011Z"
+generated_at: "2026-12-13T22:46:23.125Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3052 - Recognition of the Horseracing Integrity and Safety Autho
 usc_title: 15
 usc_section: "3052"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3052"
-generated_at: "2026-12-13T22:44:22.417Z"
+generated_at: "2026-12-13T22:45:44.912Z"
 status: "active"
 ---
 

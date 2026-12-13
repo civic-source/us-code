@@ -3,9 +3,9 @@ title: "Section 4144 - Research and educational programs and activities: histori
 usc_title: 10
 usc_section: "4144"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4144"
-generated_at: "2026-12-13T22:44:16.817Z"
+generated_at: "2026-12-13T22:45:39.184Z"
 status: "active"
 ---
 

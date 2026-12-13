@@ -3,9 +3,9 @@ title: "Section 60907 - Procedures to promote compliance"
 usc_title: 34
 usc_section: "60907"
 chapter: 609
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60907"
-generated_at: "2026-12-13T22:44:44.158Z"
+generated_at: "2026-12-13T22:46:06.162Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3322 - Local application"
 usc_title: 29
 usc_section: "3322"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3322"
-generated_at: "2026-12-13T22:44:37.958Z"
+generated_at: "2026-12-13T22:45:59.724Z"
 status: "active"
 ---
 

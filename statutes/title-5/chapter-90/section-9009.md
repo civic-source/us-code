@@ -3,9 +3,9 @@ title: "Section 9009 - Cost accounting standards"
 usc_title: 5
 usc_section: "9009"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9009"
-generated_at: "2026-12-13T22:44:09.216Z"
+generated_at: "2026-12-13T22:45:31.647Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3495 - Fees and expenses of consuls, counsel, interpreters and w
 usc_title: 18
 usc_section: "3495"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3495"
-generated_at: "2026-12-13T22:44:25.120Z"
+generated_at: "2026-12-13T22:45:52.055Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 486 - Repealed. Pub. L. 118–159, div. A, title V, § 566(b)(1)
 usc_title: 10
 usc_section: "486"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 486"
-generated_at: "2026-12-13T22:44:16.141Z"
+generated_at: "2026-12-13T22:45:38.515Z"
 status: "repealed"
 ---
 
