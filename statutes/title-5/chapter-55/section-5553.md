@@ -3,9 +3,9 @@ title: "Section 5553 - Regulations"
 usc_title: 5
 usc_section: "5553"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5553"
-generated_at: "2026-11-23T21:25:23.284Z"
+generated_at: "2026-12-13T22:44:09.015Z"
 status: "active"
 ---
 

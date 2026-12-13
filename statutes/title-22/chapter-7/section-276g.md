@@ -3,9 +3,9 @@ title: "Section 276g - Auditing of accounts"
 usc_title: 22
 usc_section: "276g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 276g"
-generated_at: "2026-11-23T21:25:58.341Z"
+generated_at: "2026-12-13T22:44:34.151Z"
 status: "active"
 ---
 

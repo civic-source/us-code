@@ -3,9 +3,9 @@ title: "Section 285 - Uses of funds"
 usc_title: 7
 usc_section: "285"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 285"
-generated_at: "2026-11-23T21:25:27.941Z"
+generated_at: "2026-12-13T22:44:12.701Z"
 status: "active"
 ---
 

@@ -3,11 +3,16 @@ title: "Section 10603 - Transferred"
 usc_title: 42
 usc_section: "10603"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10603"
-generated_at: "2026-11-23T21:26:33.375Z"
+generated_at: "2026-12-13T22:44:59.860Z"
 status: "transferred"
 ---
 
 # § 10603. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 10603 was editorially reclassified as section 20103 of Title 34, Crime Control and Law Enforcement.

@@ -3,9 +3,9 @@ title: "Section 9722 - Sham transactions"
 usc_title: 26
 usc_section: "9722"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 9722"
-generated_at: "2026-11-23T21:26:07.043Z"
+generated_at: "2026-12-13T22:44:41.568Z"
 status: "active"
 ---
 

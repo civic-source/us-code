@@ -3,9 +3,9 @@ title: "Section 8465 - Waiver, allotment, and assignment of benefits"
 usc_title: 5
 usc_section: "8465"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8465"
-generated_at: "2026-11-23T21:25:23.432Z"
+generated_at: "2026-12-13T22:44:09.177Z"
 status: "active"
 ---
 

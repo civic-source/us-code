@@ -3,9 +3,9 @@ title: "Section 1644g - Claims Fund; establishment; deductions"
 usc_title: 22
 usc_section: "1644g"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1644g"
-generated_at: "2026-11-23T21:25:58.410Z"
+generated_at: "2026-12-13T22:44:34.246Z"
 status: "active"
 ---
 

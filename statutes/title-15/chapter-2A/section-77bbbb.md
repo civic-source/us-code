@@ -3,9 +3,9 @@ title: "Section 77bbbb - Separability"
 usc_title: 15
 usc_section: "77bbbb"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77bbbb"
-generated_at: "2026-11-23T21:25:39.517Z"
+generated_at: "2026-12-13T22:44:21.970Z"
 status: "active"
 ---
 

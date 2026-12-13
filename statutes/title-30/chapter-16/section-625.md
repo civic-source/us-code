@@ -3,9 +3,9 @@ title: "Section 625 - Prohibition of unspecified use"
 usc_title: 30
 usc_section: "625"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 625"
-generated_at: "2026-11-23T21:26:00.387Z"
+generated_at: "2026-12-13T22:44:37.106Z"
 status: "active"
 ---
 
