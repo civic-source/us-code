@@ -3,9 +3,9 @@ title: "Section 153 - Dividends"
 usc_title: 15
 usc_section: "153"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 153"
-generated_at: "2026-11-23T21:25:39.607Z"
+generated_at: "2026-12-20T13:08:57.251Z"
 status: "active"
 ---
 

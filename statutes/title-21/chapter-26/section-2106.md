@@ -3,9 +3,9 @@ title: "Section 2106 - Consultation regarding genetically engineered seafood pro
 usc_title: 21
 usc_section: "2106"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2106"
-generated_at: "2026-11-23T21:25:56.298Z"
+generated_at: "2026-12-20T13:09:07.995Z"
 status: "active"
 ---
 

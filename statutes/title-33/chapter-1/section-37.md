@@ -3,9 +3,9 @@ title: "Section 37 - Nodaway River, Missouri"
 usc_title: 33
 usc_section: "37"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 37"
-generated_at: "2026-11-23T21:26:11.281Z"
+generated_at: "2026-12-20T13:09:21.362Z"
 status: "active"
 ---
 

@@ -3,11 +3,16 @@ title: "Section 5612 - Transferred"
 usc_title: 42
 usc_section: "5612"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5612"
-generated_at: "2026-11-23T21:26:32.817Z"
+generated_at: "2026-12-20T13:09:35.794Z"
 status: "transferred"
 ---
 
 # § 5612. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5612 was editorially reclassified as section 11112 of Title 34, Crime Control and Law Enforcement.

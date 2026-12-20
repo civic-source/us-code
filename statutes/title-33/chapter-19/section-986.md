@@ -3,9 +3,9 @@ title: "Section 986 - Payments to States and local governments in lieu of taxes;
 usc_title: 33
 usc_section: "986"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 986"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-12-20T13:09:21.458Z"
 status: "active"
 ---
 

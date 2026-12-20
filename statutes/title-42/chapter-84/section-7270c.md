@@ -3,9 +3,9 @@ title: "Section 7270c - Annual assessment and report on vulnerability of facilit
 usc_title: 42
 usc_section: "7270c"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7270c"
-generated_at: "2026-11-23T21:26:33.059Z"
+generated_at: "2026-12-20T13:09:35.933Z"
 status: "active"
 ---
 
