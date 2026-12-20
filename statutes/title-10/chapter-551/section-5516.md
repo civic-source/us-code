@@ -3,9 +3,9 @@ title: "Section 5516 - Prohibition on privatized or subscription-based missile d
 usc_title: 10
 usc_section: "5516"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 5516"
-generated_at: "2026-12-20T13:08:51.823Z"
+generated_at: "2026-12-20T13:10:33.049Z"
 status: "active"
 ---
 

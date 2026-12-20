@@ -3,9 +3,9 @@ title: "Section 178b - Joint Commission on Research and Development of Critical 
 usc_title: 7
 usc_section: "178b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 178b"
-generated_at: "2026-12-20T13:08:47.207Z"
+generated_at: "2026-12-20T13:10:28.574Z"
 status: "active"
 ---
 

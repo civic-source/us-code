@@ -3,9 +3,9 @@ title: "Section 1133 - Repealed. Pub. L. 86–707, title V, § 511(a)(1), Sept. 
 usc_title: 22
 usc_section: "1133"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1133"
-generated_at: "2026-12-20T13:09:09.477Z"
+generated_at: "2026-12-20T13:10:51.653Z"
 status: "repealed"
 ---
 

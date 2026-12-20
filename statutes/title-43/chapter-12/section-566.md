@@ -3,9 +3,9 @@ title: "Section 566 - Maintenance of public reservations and conveyance to munic
 usc_title: 43
 usc_section: "566"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 566"
-generated_at: "2026-12-20T13:09:27.318Z"
+generated_at: "2026-12-20T13:11:09.337Z"
 status: "active"
 ---
 

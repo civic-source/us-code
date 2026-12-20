@@ -3,9 +3,9 @@ title: "Section 5942 - Wheat and feed grains research; regional and national res
 usc_title: 7
 usc_section: "5942"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5942"
-generated_at: "2026-12-20T13:08:47.634Z"
+generated_at: "2026-12-20T13:10:29.002Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7 - Military park, Indian or other reservation"
 usc_title: 43
 usc_section: "7"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 7"
-generated_at: "2026-12-20T13:09:27.351Z"
+generated_at: "2026-12-20T13:11:09.369Z"
 status: "active"
 ---
 

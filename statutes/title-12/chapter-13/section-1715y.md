@@ -3,9 +3,9 @@ title: "Section 1715y - Mortgage insurance for condominiums"
 usc_title: 12
 usc_section: "1715y"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715y"
-generated_at: "2026-12-20T13:08:55.462Z"
+generated_at: "2026-12-20T13:10:36.692Z"
 status: "active"
 ---
 

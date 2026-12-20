@@ -3,9 +3,9 @@ title: "Section 3041f - Repealed. Pub. L. 95–478, title V, § 501(a), Oct. 18,
 usc_title: 42
 usc_section: "3041f"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3041f"
-generated_at: "2026-12-20T13:09:35.569Z"
+generated_at: "2026-12-20T13:11:16.976Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6311 - State plans"
 usc_title: 20
 usc_section: "6311"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6311"
-generated_at: "2026-12-20T13:09:01.960Z"
+generated_at: "2026-12-20T13:10:44.188Z"
 status: "active"
 ---
 

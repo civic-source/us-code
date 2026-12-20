@@ -3,9 +3,9 @@ title: "Section 3394 - Limitation on revoking or amending certain pre-1969 certi
 usc_title: 15
 usc_section: "3394"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3394"
-generated_at: "2026-12-20T13:08:57.619Z"
+generated_at: "2026-12-20T13:10:38.999Z"
 status: "active"
 ---
 

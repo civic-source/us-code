@@ -3,9 +3,9 @@ title: "Section 5927 - Repealed. Pub. L. 104–127, title VIII, § 864, Apr. 4, 
 usc_title: 7
 usc_section: "5927"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5927"
-generated_at: "2026-12-20T13:08:47.629Z"
+generated_at: "2026-12-20T13:10:28.999Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1594a - Acquisition of military housing financed under Armed Ser
 usc_title: 42
 usc_section: "1594a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1594a"
-generated_at: "2026-12-20T13:09:35.295Z"
+generated_at: "2026-12-20T13:11:16.708Z"
 status: "active"
 ---
 

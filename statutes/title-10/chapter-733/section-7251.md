@@ -3,9 +3,9 @@ title: "Section 7251 - Presentation of United States flag upon retirement"
 usc_title: 10
 usc_section: "7251"
 chapter: 733
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7251"
-generated_at: "2026-12-20T13:08:51.867Z"
+generated_at: "2026-12-20T13:10:33.097Z"
 status: "active"
 ---
 

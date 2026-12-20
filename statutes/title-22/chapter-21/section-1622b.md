@@ -3,9 +3,9 @@ title: "Section 1622b - Transfer of functions, powers, and duties of Foreign Cla
 usc_title: 22
 usc_section: "1622b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1622b"
-generated_at: "2026-12-20T13:09:09.508Z"
+generated_at: "2026-12-20T13:10:51.674Z"
 status: "active"
 ---
 

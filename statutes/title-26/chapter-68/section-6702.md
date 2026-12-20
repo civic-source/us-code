@@ -3,9 +3,9 @@ title: "Section 6702 - Frivolous tax submissions"
 usc_title: 26
 usc_section: "6702"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6702"
-generated_at: "2026-12-20T13:09:17.953Z"
+generated_at: "2026-12-20T13:10:59.315Z"
 status: "active"
 ---
 

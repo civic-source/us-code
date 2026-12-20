@@ -3,9 +3,9 @@ title: "Section 758c - Authorization of appropriations for research laboratory, 
 usc_title: 16
 usc_section: "758c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 758c"
-generated_at: "2026-12-20T13:09:04.879Z"
+generated_at: "2026-12-20T13:10:46.180Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 179l - National Film Registry of Library of Congress"
 usc_title: 2
 usc_section: "179l"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 179l"
-generated_at: "2026-12-20T13:08:42.148Z"
+generated_at: "2026-12-20T13:10:23.438Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 511 - Multistate corridor operations and management"
 usc_title: 23
 usc_section: "511"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 511"
-generated_at: "2026-12-20T13:09:07.141Z"
+generated_at: "2026-12-20T13:10:49.210Z"
 status: "active"
 ---
 

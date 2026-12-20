@@ -3,9 +3,9 @@ title: "Section 1339 - Printing of the President’s Message"
 usc_title: 44
 usc_section: "1339"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1339"
-generated_at: "2026-12-20T13:09:28.207Z"
+generated_at: "2026-12-20T13:11:09.764Z"
 status: "active"
 ---
 

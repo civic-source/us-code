@@ -3,9 +3,9 @@ title: "Section 398 - Sales of Government certificates to obtain funds for advan
 usc_title: 43
 usc_section: "398"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 398"
-generated_at: "2026-12-20T13:09:27.296Z"
+generated_at: "2026-12-20T13:11:09.319Z"
 status: "active"
 ---
 

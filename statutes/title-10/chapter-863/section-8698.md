@@ -3,9 +3,9 @@ title: "Section 8698 - Roles and responsibilities relating to sustainment and re
 usc_title: 10
 usc_section: "8698"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8698"
-generated_at: "2026-12-20T13:08:51.994Z"
+generated_at: "2026-12-20T13:10:33.224Z"
 status: "active"
 ---
 

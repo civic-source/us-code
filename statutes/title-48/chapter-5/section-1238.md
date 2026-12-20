@@ -3,9 +3,9 @@ title: "Section 1238 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(35)
 usc_title: 48
 usc_section: "1238"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1238"
-generated_at: "2026-12-20T13:09:38.684Z"
+generated_at: "2026-12-20T13:11:20.097Z"
 status: "repealed"
 ---
 

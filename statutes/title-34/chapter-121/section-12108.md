@@ -3,9 +3,9 @@ title: "Section 12108 - Authorization of appropriations"
 usc_title: 34
 usc_section: "12108"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12108"
-generated_at: "2026-12-20T13:09:19.858Z"
+generated_at: "2026-12-20T13:11:01.559Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1082 - Legal powers and responsibilities"
 usc_title: 20
 usc_section: "1082"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1082"
-generated_at: "2026-12-20T13:09:01.730Z"
+generated_at: "2026-12-20T13:10:43.901Z"
 status: "active"
 ---
 

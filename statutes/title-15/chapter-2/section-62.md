@@ -3,9 +3,9 @@ title: "Section 62 - Export trade and antitrust legislation"
 usc_title: 15
 usc_section: "62"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 62"
-generated_at: "2026-12-20T13:08:57.131Z"
+generated_at: "2026-12-20T13:10:38.459Z"
 status: "active"
 ---
 

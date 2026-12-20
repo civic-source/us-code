@@ -3,9 +3,9 @@ title: "Section 8103 - Drug-free workplace requirements for Federal grant recipi
 usc_title: 41
 usc_section: "8103"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8103"
-generated_at: "2026-12-20T13:09:27.873Z"
+generated_at: "2026-12-20T13:11:08.713Z"
 status: "active"
 ---
 

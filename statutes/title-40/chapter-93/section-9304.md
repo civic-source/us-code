@@ -3,9 +3,9 @@ title: "Section 9304 - Source of appropriations"
 usc_title: 40
 usc_section: "9304"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 9304"
-generated_at: "2026-12-20T13:09:23.437Z"
+generated_at: "2026-12-20T13:11:07.276Z"
 status: "active"
 ---
 

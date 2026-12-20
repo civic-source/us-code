@@ -3,9 +3,9 @@ title: "Section 3282 - Reports by departments and agencies"
 usc_title: 22
 usc_section: "3282"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3282"
-generated_at: "2026-12-20T13:09:09.838Z"
+generated_at: "2026-12-20T13:10:51.952Z"
 status: "active"
 ---
 

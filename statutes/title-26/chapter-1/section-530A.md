@@ -3,9 +3,9 @@ title: "Section 530A - Trump accounts"
 usc_title: 26
 usc_section: "530A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 530A"
-generated_at: "2026-12-20T13:09:17.302Z"
+generated_at: "2026-12-20T13:10:58.683Z"
 status: "active"
 ---
 

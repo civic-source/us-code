@@ -3,9 +3,9 @@ title: "Section 313d - NIDIS program"
 usc_title: 15
 usc_section: "313d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 313d"
-generated_at: "2026-12-20T13:08:57.290Z"
+generated_at: "2026-12-20T13:10:38.666Z"
 status: "active"
 ---
 

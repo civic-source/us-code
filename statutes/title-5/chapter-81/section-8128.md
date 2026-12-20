@@ -3,9 +3,9 @@ title: "Section 8128 - Review of award"
 usc_title: 5
 usc_section: "8128"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8128"
-generated_at: "2026-12-20T13:08:43.522Z"
+generated_at: "2026-12-20T13:10:24.876Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 453 - Election of proceeding"
 usc_title: 3
 usc_section: "453"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 453"
-generated_at: "2026-12-20T13:08:41.524Z"
+generated_at: "2026-12-20T13:10:22.915Z"
 status: "active"
 ---
 

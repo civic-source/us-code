@@ -3,9 +3,9 @@ title: "Section 101501 - Airports in or near System units"
 usc_title: 54
 usc_section: "101501"
 chapter: 1015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101501"
-generated_at: "2026-12-20T13:09:44.694Z"
+generated_at: "2026-12-20T13:11:26.069Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7709 - Congressional and public notification"
 usc_title: 22
 usc_section: "7709"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7709"
-generated_at: "2026-12-20T13:09:10.051Z"
+generated_at: "2026-12-20T13:10:52.138Z"
 status: "active"
 ---
 

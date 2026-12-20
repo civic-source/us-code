@@ -3,9 +3,9 @@ title: "Section 1073 - Administration of this chapter"
 usc_title: 10
 usc_section: "1073"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1073"
-generated_at: "2026-12-20T13:08:51.211Z"
+generated_at: "2026-12-20T13:10:32.451Z"
 status: "active"
 ---
 

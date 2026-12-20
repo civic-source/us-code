@@ -3,9 +3,9 @@ title: "Section 777 - Economic analysis of proposed actions"
 usc_title: 15
 usc_section: "777"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 777"
-generated_at: "2026-12-20T13:08:57.427Z"
+generated_at: "2026-12-20T13:10:38.804Z"
 status: "active"
 ---
 

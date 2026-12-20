@@ -3,9 +3,9 @@ title: "Section 103a - Commercial service"
 usc_title: 41
 usc_section: "103a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 103a"
-generated_at: "2026-12-20T13:09:27.795Z"
+generated_at: "2026-12-20T13:11:08.643Z"
 status: "active"
 ---
 

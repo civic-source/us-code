@@ -3,9 +3,9 @@ title: "Section 98b - National Defense Stockpile"
 usc_title: 50
 usc_section: "98b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 98b"
-generated_at: "2026-12-20T13:09:40.041Z"
+generated_at: "2026-12-20T13:11:20.899Z"
 status: "active"
 ---
 

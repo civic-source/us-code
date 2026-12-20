@@ -3,9 +3,9 @@ title: "Section 4901 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "4901"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4901"
-generated_at: "2026-12-20T13:08:47.607Z"
+generated_at: "2026-12-20T13:10:28.975Z"
 status: "active"
 ---
 

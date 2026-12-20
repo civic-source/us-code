@@ -3,9 +3,9 @@ title: "Section 1015 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Sta
 usc_title: 50
 usc_section: "1015"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1015"
-generated_at: "2026-12-20T13:09:40.075Z"
+generated_at: "2026-12-20T13:11:20.930Z"
 status: "repealed"
 ---
 

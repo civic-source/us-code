@@ -3,9 +3,9 @@ title: "Section 1842 - Repealed. Pub. L. 85–141, § 4(b), Aug. 14, 1957, 71 St
 usc_title: 22
 usc_section: "1842"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1842"
-generated_at: "2026-12-20T13:09:09.523Z"
+generated_at: "2026-12-20T13:10:51.690Z"
 status: "repealed"
 ---
 

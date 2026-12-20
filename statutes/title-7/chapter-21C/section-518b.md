@@ -3,9 +3,9 @@ title: "Section 518b - Contract payments for producers of quota tobacco"
 usc_title: 7
 usc_section: "518b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 518b"
-generated_at: "2026-12-20T13:08:47.243Z"
+generated_at: "2026-12-20T13:10:28.610Z"
 status: "active"
 ---
 

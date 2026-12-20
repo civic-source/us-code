@@ -3,9 +3,9 @@ title: "Section 40703 - Research alignment"
 usc_title: 51
 usc_section: "40703"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40703"
-generated_at: "2026-12-20T13:09:44.906Z"
+generated_at: "2026-12-20T13:11:25.810Z"
 status: "active"
 ---
 

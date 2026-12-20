@@ -3,9 +3,9 @@ title: "Section 140c - Renumbered § 130]"
 usc_title: 10
 usc_section: "140c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 140c"
-generated_at: "2026-12-20T13:08:50.951Z"
+generated_at: "2026-12-20T13:10:32.169Z"
 status: "renumbered"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8129 - Recovery of overpayments"
 usc_title: 5
 usc_section: "8129"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8129"
-generated_at: "2026-12-20T13:08:43.522Z"
+generated_at: "2026-12-20T13:10:24.876Z"
 status: "active"
 ---
 

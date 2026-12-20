@@ -3,9 +3,9 @@ title: "Section 2019 - Early childhood development program"
 usc_title: 25
 usc_section: "2019"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2019"
-generated_at: "2026-12-20T13:09:10.807Z"
+generated_at: "2026-12-20T13:10:48.693Z"
 status: "active"
 ---
 

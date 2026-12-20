@@ -3,9 +3,9 @@ title: "Section 1933 - Supplemental provisions"
 usc_title: 48
 usc_section: "1933"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1933"
-generated_at: "2026-12-20T13:09:38.777Z"
+generated_at: "2026-12-20T13:11:20.194Z"
 status: "active"
 ---
 

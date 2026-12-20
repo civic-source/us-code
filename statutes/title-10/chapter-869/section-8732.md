@@ -3,9 +3,9 @@ title: "Section 8732 - Authorizations of appropriations"
 usc_title: 10
 usc_section: "8732"
 chapter: 869
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8732"
-generated_at: "2026-12-20T13:08:52.003Z"
+generated_at: "2026-12-20T13:10:33.231Z"
 status: "active"
 ---
 

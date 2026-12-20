@@ -3,9 +3,9 @@ title: "Section 2209b - Availability of appropriations"
 usc_title: 7
 usc_section: "2209b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2209b"
-generated_at: "2026-12-20T13:08:47.527Z"
+generated_at: "2026-12-20T13:10:28.896Z"
 status: "active"
 ---
 

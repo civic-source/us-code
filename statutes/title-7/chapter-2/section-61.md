@@ -3,9 +3,9 @@ title: "Section 61 - General regulations, investigations, tests, etc., by Secret
 usc_title: 7
 usc_section: "61"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 61"
-generated_at: "2026-12-20T13:08:47.162Z"
+generated_at: "2026-12-20T13:10:28.532Z"
 status: "active"
 ---
 

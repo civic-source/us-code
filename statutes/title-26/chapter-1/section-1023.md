@@ -3,9 +3,9 @@ title: "Section 1023 - Cross references"
 usc_title: 26
 usc_section: "1023"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1023"
-generated_at: "2026-12-20T13:09:17.445Z"
+generated_at: "2026-12-20T13:10:58.837Z"
 status: "active"
 ---
 

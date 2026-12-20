@@ -3,9 +3,9 @@ title: "Section 6701 - Penalties for aiding and abetting understatement of tax l
 usc_title: 26
 usc_section: "6701"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6701"
-generated_at: "2026-12-20T13:09:17.952Z"
+generated_at: "2026-12-20T13:10:59.315Z"
 status: "active"
 ---
 

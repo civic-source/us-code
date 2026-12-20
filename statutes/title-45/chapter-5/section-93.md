@@ -3,9 +3,9 @@ title: "Section 93 - Transferred"
 usc_title: 45
 usc_section: "93"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 93"
-generated_at: "2026-12-20T13:09:36.907Z"
+generated_at: "2026-12-20T13:11:18.276Z"
 status: "transferred"
 ---
 

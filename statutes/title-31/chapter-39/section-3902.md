@@ -3,9 +3,9 @@ title: "Section 3902 - Interest penalties"
 usc_title: 31
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3902"
-generated_at: "2026-12-20T13:09:20.564Z"
+generated_at: "2026-12-20T13:11:02.212Z"
 status: "active"
 ---
 

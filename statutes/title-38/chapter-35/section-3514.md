@@ -3,9 +3,9 @@ title: "Section 3514 - Processing of applications"
 usc_title: 38
 usc_section: "3514"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3514"
-generated_at: "2026-12-20T13:09:24.684Z"
+generated_at: "2026-12-20T13:11:06.706Z"
 status: "active"
 ---
 

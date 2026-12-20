@@ -3,9 +3,9 @@ title: "Section 152910 - Records and inspection"
 usc_title: 36
 usc_section: "152910"
 chapter: 1529
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152910"
-generated_at: "2026-12-20T13:09:25.376Z"
+generated_at: "2026-12-20T13:11:05.048Z"
 status: "active"
 ---
 

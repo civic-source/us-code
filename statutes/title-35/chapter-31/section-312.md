@@ -3,9 +3,9 @@ title: "Section 312 - Petitions"
 usc_title: 35
 usc_section: "312"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 312"
-generated_at: "2026-12-20T13:09:20.784Z"
+generated_at: "2026-12-20T13:11:00.849Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4534 - Required terms of order; agreements under order; records"
 usc_title: 7
 usc_section: "4534"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4534"
-generated_at: "2026-12-20T13:08:47.599Z"
+generated_at: "2026-12-20T13:10:28.968Z"
 status: "active"
 ---
 

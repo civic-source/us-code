@@ -3,9 +3,9 @@ title: "Section 5055 - Application of Federal law"
 usc_title: 42
 usc_section: "5055"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5055"
-generated_at: "2026-12-20T13:09:35.710Z"
+generated_at: "2026-12-20T13:11:17.122Z"
 status: "active"
 ---
 

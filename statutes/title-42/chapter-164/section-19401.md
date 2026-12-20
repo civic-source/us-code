@@ -3,9 +3,9 @@ title: "Section 19401 - Findings"
 usc_title: 42
 usc_section: "19401"
 chapter: 164
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19401"
-generated_at: "2026-12-20T13:09:36.509Z"
+generated_at: "2026-12-20T13:11:17.960Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2465 - Return of property to claimant; liability for wrongful se
 usc_title: 28
 usc_section: "2465"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2465"
-generated_at: "2026-12-20T13:09:12.795Z"
+generated_at: "2026-12-20T13:10:54.154Z"
 status: "active"
 ---
 

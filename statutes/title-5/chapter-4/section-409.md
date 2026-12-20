@@ -3,9 +3,9 @@ title: "Section 409 - Special provisions concerning the Agency for International
 usc_title: 5
 usc_section: "409"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 409"
-generated_at: "2026-12-20T13:08:43.219Z"
+generated_at: "2026-12-20T13:10:24.564Z"
 status: "active"
 ---
 

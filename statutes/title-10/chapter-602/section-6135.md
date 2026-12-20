@@ -3,9 +3,9 @@ title: "Section 6135 - W93 nuclear warhead acquisition process"
 usc_title: 10
 usc_section: "6135"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6135"
-generated_at: "2026-12-20T13:08:51.832Z"
+generated_at: "2026-12-20T13:10:33.061Z"
 status: "active"
 ---
 

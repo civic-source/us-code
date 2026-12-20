@@ -3,9 +3,9 @@ title: "Section 1505 - Indian claims"
 usc_title: 28
 usc_section: "1505"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1505"
-generated_at: "2026-12-20T13:09:12.745Z"
+generated_at: "2026-12-20T13:10:54.103Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 454 - Consent of Congress to obstruction of waters by New York C
 usc_title: 33
 usc_section: "454"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 454"
-generated_at: "2026-12-20T13:09:21.383Z"
+generated_at: "2026-12-20T13:11:02.911Z"
 status: "active"
 ---
 

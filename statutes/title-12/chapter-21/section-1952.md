@@ -3,9 +3,9 @@ title: "Section 1952 - Reports on ownership and control"
 usc_title: 12
 usc_section: "1952"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1952"
-generated_at: "2026-12-20T13:08:55.617Z"
+generated_at: "2026-12-20T13:10:36.847Z"
 status: "active"
 ---
 

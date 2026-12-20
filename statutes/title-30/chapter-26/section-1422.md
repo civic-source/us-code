@@ -3,9 +3,9 @@ title: "Section 1422 - Safety of life and property at sea"
 usc_title: 30
 usc_section: "1422"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1422"
-generated_at: "2026-12-20T13:09:13.081Z"
+generated_at: "2026-12-20T13:10:55.473Z"
 status: "active"
 ---
 

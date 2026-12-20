@@ -3,9 +3,9 @@ title: "Section 455 - Miscellaneous authorities"
 usc_title: 6
 usc_section: "455"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 455"
-generated_at: "2026-12-20T13:08:45.788Z"
+generated_at: "2026-12-20T13:10:27.145Z"
 status: "active"
 ---
 

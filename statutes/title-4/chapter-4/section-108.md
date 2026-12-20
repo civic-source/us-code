@@ -3,9 +3,9 @@ title: "Section 108 - Same; jurisdiction of United States over Federal areas una
 usc_title: 4
 usc_section: "108"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 108"
-generated_at: "2026-12-20T13:08:41.372Z"
+generated_at: "2026-12-20T13:10:22.734Z"
 status: "active"
 ---
 

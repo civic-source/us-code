@@ -3,9 +3,9 @@ title: "Section 7105 - Prescribing uniform technical and administrative provisio
 usc_title: 31
 usc_section: "7105"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 7105"
-generated_at: "2026-12-20T13:09:20.633Z"
+generated_at: "2026-12-20T13:11:02.280Z"
 status: "active"
 ---
 

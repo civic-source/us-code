@@ -3,9 +3,9 @@ title: "Section 3068 - Inapplicability of certain laws"
 usc_title: 10
 usc_section: "3068"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3068"
-generated_at: "2026-12-20T13:08:51.664Z"
+generated_at: "2026-12-20T13:10:32.896Z"
 status: "active"
 ---
 

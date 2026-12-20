@@ -3,9 +3,9 @@ title: "Section 3522 - Making and submitting accounts"
 usc_title: 31
 usc_section: "3522"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3522"
-generated_at: "2026-12-20T13:09:20.536Z"
+generated_at: "2026-12-20T13:11:02.185Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5388 - Designation of wines"
 usc_title: 26
 usc_section: "5388"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5388"
-generated_at: "2026-12-20T13:09:17.770Z"
+generated_at: "2026-12-20T13:10:59.135Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17305 - Replacing lost, destroyed, or damaged stamps, securities
 usc_title: 40
 usc_section: "17305"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17305"
-generated_at: "2026-12-20T13:09:23.466Z"
+generated_at: "2026-12-20T13:11:07.305Z"
 status: "active"
 ---
 

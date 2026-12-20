@@ -3,9 +3,9 @@ title: "Section 310 - Payments for printing, binding, blank paper, and supplies"
 usc_title: 44
 usc_section: "310"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 310"
-generated_at: "2026-12-20T13:09:28.194Z"
+generated_at: "2026-12-20T13:11:09.751Z"
 status: "active"
 ---
 

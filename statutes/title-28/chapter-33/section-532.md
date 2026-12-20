@@ -3,9 +3,9 @@ title: "Section 532 - Director of the Federal Bureau of Investigation"
 usc_title: 28
 usc_section: "532"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 532"
-generated_at: "2026-12-20T13:09:12.682Z"
+generated_at: "2026-12-20T13:10:54.038Z"
 status: "active"
 ---
 

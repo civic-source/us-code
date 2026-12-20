@@ -3,9 +3,9 @@ title: "Section 4980 - Tax on reversion of qualified plan assets to employer"
 usc_title: 26
 usc_section: "4980"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4980"
-generated_at: "2026-12-20T13:09:17.731Z"
+generated_at: "2026-12-20T13:10:59.094Z"
 status: "active"
 ---
 

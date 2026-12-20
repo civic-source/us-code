@@ -3,9 +3,9 @@ title: "Section 3188 - Time of commitment pending extradition"
 usc_title: 18
 usc_section: "3188"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3188"
-generated_at: "2026-12-20T13:09:02.951Z"
+generated_at: "2026-12-20T13:10:41.433Z"
 status: "active"
 ---
 

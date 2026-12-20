@@ -3,9 +3,9 @@ title: "Section 1015 - Definitions"
 usc_title: 16
 usc_section: "1015"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1015"
-generated_at: "2026-12-20T13:09:04.962Z"
+generated_at: "2026-12-20T13:10:46.250Z"
 status: "active"
 ---
 

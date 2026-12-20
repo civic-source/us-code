@@ -3,9 +3,9 @@ title: "Section 242a - Repealed. Pub. L. 106–310, div. B, title XXXII, § 3201
 usc_title: 42
 usc_section: "242a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 242a"
-generated_at: "2026-12-20T13:09:33.917Z"
+generated_at: "2026-12-20T13:11:15.299Z"
 status: "repealed"
 ---
 

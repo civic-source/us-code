@@ -3,9 +3,9 @@ title: "Section 130104 - Governing body"
 usc_title: 36
 usc_section: "130104"
 chapter: 1301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130104"
-generated_at: "2026-12-20T13:09:25.342Z"
+generated_at: "2026-12-20T13:11:05.013Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 52 - Authority to assess and use biosimilar biological product f
 usc_title: 21
 usc_section: "52"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 52"
-generated_at: "2026-12-20T13:09:07.890Z"
+generated_at: "2026-12-20T13:10:50.135Z"
 status: "active"
 ---
 

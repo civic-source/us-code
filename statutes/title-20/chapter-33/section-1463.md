@@ -3,9 +3,9 @@ title: "Section 1463 - Technical assistance, demonstration projects, disseminati
 usc_title: 20
 usc_section: "1463"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1463"
-generated_at: "2026-12-20T13:09:01.867Z"
+generated_at: "2026-12-20T13:10:44.083Z"
 status: "active"
 ---
 

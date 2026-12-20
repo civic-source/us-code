@@ -3,9 +3,9 @@ title: "Section 7514 - Coordination of assistance"
 usc_title: 22
 usc_section: "7514"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7514"
-generated_at: "2026-12-20T13:09:10.040Z"
+generated_at: "2026-12-20T13:10:52.128Z"
 status: "active"
 ---
 

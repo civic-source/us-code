@@ -3,9 +3,9 @@ title: "Section 12j - Orange County Regional Water Reclamation Project"
 usc_title: 43
 usc_section: "12j"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 12j"
-generated_at: "2026-12-20T13:09:27.290Z"
+generated_at: "2026-12-20T13:11:09.309Z"
 status: "active"
 ---
 

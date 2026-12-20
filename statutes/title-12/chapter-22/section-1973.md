@@ -3,9 +3,9 @@ title: "Section 1973 - Jurisdiction of courts; duty of United States attorneys; 
 usc_title: 12
 usc_section: "1973"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1973"
-generated_at: "2026-12-20T13:08:55.619Z"
+generated_at: "2026-12-20T13:10:36.849Z"
 status: "active"
 ---
 

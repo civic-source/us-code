@@ -3,9 +3,9 @@ title: "Section 5582 - Office of Interparliamentary Affairs"
 usc_title: 2
 usc_section: "5582"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5582"
-generated_at: "2026-12-20T13:08:42.315Z"
+generated_at: "2026-12-20T13:10:23.603Z"
 status: "active"
 ---
 

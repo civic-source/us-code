@@ -3,9 +3,9 @@ title: "Section 886 - Art. 86. Absence without leave"
 usc_title: 10
 usc_section: "886"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 886"
-generated_at: "2026-12-20T13:08:51.144Z"
+generated_at: "2026-12-20T13:10:32.384Z"
 status: "active"
 ---
 

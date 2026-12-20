@@ -3,9 +3,9 @@ title: "Section 658 - Cybersecurity recruitment and retention"
 usc_title: 6
 usc_section: "658"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 658"
-generated_at: "2026-12-20T13:08:45.818Z"
+generated_at: "2026-12-20T13:10:27.173Z"
 status: "active"
 ---
 

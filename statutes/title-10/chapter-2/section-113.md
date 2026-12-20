@@ -3,9 +3,9 @@ title: "Section 113 - Secretary of Defense"
 usc_title: 10
 usc_section: "113"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 113"
-generated_at: "2026-12-20T13:08:50.892Z"
+generated_at: "2026-12-20T13:10:32.106Z"
 status: "active"
 ---
 

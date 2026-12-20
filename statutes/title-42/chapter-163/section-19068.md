@@ -3,9 +3,9 @@ title: "Section 19068 - Advancing IoT for Precision Agriculture Capabilities Act
 usc_title: 42
 usc_section: "19068"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19068"
-generated_at: "2026-12-20T13:09:36.496Z"
+generated_at: "2026-12-20T13:11:17.947Z"
 status: "active"
 ---
 

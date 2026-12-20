@@ -3,9 +3,9 @@ title: "Section 1443 - Repealed. Pub. L. 92–425, § 1(2)(B), Sept. 21, 1972, 8
 usc_title: 10
 usc_section: "1443"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1443"
-generated_at: "2026-12-20T13:08:51.329Z"
+generated_at: "2026-12-20T13:10:32.561Z"
 status: "repealed"
 ---
 

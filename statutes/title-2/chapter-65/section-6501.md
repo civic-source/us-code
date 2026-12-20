@@ -3,9 +3,9 @@ title: "Section 6501 - Appointment of consultants by Majority Leader, Minority L
 usc_title: 2
 usc_section: "6501"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6501"
-generated_at: "2026-12-20T13:08:42.323Z"
+generated_at: "2026-12-20T13:10:23.610Z"
 status: "active"
 ---
 

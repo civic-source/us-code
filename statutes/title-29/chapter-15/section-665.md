@@ -3,9 +3,9 @@ title: "Section 665 - Variations, tolerances, and exemptions from required provi
 usc_title: 29
 usc_section: "665"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 665"
-generated_at: "2026-12-20T13:09:13.797Z"
+generated_at: "2026-12-20T13:10:54.821Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 161a - Part of Waterton-Glacier International Peace Park"
 usc_title: 16
 usc_section: "161a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 161a"
-generated_at: "2026-12-20T13:09:04.503Z"
+generated_at: "2026-12-20T13:10:45.825Z"
 status: "active"
 ---
 

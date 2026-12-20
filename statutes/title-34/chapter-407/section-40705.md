@@ -3,9 +3,9 @@ title: "Section 40705 - Authorization of appropriations"
 usc_title: 34
 usc_section: "40705"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40705"
-generated_at: "2026-12-20T13:09:19.937Z"
+generated_at: "2026-12-20T13:11:01.640Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2710 - Indemnification agreements"
 usc_title: 33
 usc_section: "2710"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2710"
-generated_at: "2026-12-20T13:09:21.614Z"
+generated_at: "2026-12-20T13:11:03.144Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5165d - Designation of Small State and Rural Advocate"
 usc_title: 42
 usc_section: "5165d"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5165d"
-generated_at: "2026-12-20T13:09:35.735Z"
+generated_at: "2026-12-20T13:11:17.147Z"
 status: "active"
 ---
 

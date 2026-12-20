@@ -3,9 +3,9 @@ title: "Section 11201 - Eligibility for veterans’ burial and cemetery benefits
 usc_title: 46
 usc_section: "11201"
 chapter: 112
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 11201"
-generated_at: "2026-12-20T13:09:40.942Z"
+generated_at: "2026-12-20T13:11:21.870Z"
 status: "active"
 ---
 

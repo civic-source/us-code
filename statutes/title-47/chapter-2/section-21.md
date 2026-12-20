@@ -3,9 +3,9 @@ title: "Section 21 - Submarine cables; willful injury to; punishment"
 usc_title: 47
 usc_section: "21"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 21"
-generated_at: "2026-12-20T13:09:39.108Z"
+generated_at: "2026-12-20T13:11:22.297Z"
 status: "active"
 ---
 

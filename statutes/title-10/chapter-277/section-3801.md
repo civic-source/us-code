@@ -3,9 +3,9 @@ title: "Section 3801 - Authority of agency"
 usc_title: 10
 usc_section: "3801"
 chapter: 277
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3801"
-generated_at: "2026-12-20T13:08:51.707Z"
+generated_at: "2026-12-20T13:10:32.939Z"
 status: "active"
 ---
 

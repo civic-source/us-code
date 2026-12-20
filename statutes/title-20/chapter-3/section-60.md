@@ -3,9 +3,9 @@ title: "Section 60 - Army articles furnished to National Museum"
 usc_title: 20
 usc_section: "60"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 60"
-generated_at: "2026-12-20T13:09:01.593Z"
+generated_at: "2026-12-20T13:10:43.720Z"
 status: "active"
 ---
 

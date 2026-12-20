@@ -3,9 +3,9 @@ title: "Section 2346b - Emergency assistance"
 usc_title: 22
 usc_section: "2346b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2346b"
-generated_at: "2026-12-20T13:09:09.646Z"
+generated_at: "2026-12-20T13:10:51.794Z"
 status: "active"
 ---
 

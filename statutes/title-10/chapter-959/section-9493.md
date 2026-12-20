@@ -3,9 +3,9 @@ title: "Section 9493 - Activities performed as federally chartered nonprofit cor
 usc_title: 10
 usc_section: "9493"
 chapter: 959
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9493"
-generated_at: "2026-12-20T13:08:52.073Z"
+generated_at: "2026-12-20T13:10:33.301Z"
 status: "active"
 ---
 

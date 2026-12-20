@@ -3,9 +3,9 @@ title: "Section 11801 - Establishment of drug abuse education and prevention pro
 usc_title: 42
 usc_section: "11801"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11801"
-generated_at: "2026-12-20T13:09:36.213Z"
+generated_at: "2026-12-20T13:11:17.665Z"
 status: "active"
 ---
 

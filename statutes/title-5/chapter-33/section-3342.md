@@ -3,9 +3,9 @@ title: "Section 3342 - Repealed. Pub. L. 102–378, § 2(13)(A), Oct. 2, 1992, 1
 usc_title: 5
 usc_section: "3342"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3342"
-generated_at: "2026-12-20T13:08:43.332Z"
+generated_at: "2026-12-20T13:10:24.683Z"
 status: "repealed"
 ---
 

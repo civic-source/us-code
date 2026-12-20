@@ -3,9 +3,9 @@ title: "Section 11803 - Approval of applications"
 usc_title: 42
 usc_section: "11803"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11803"
-generated_at: "2026-12-20T13:09:36.213Z"
+generated_at: "2026-12-20T13:11:17.666Z"
 status: "active"
 ---
 

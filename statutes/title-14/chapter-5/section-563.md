@@ -3,9 +3,9 @@ title: "Section 563 - Notification of certain determinations"
 usc_title: 14
 usc_section: "563"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 563"
-generated_at: "2026-12-20T13:08:53.831Z"
+generated_at: "2026-12-20T13:10:35.347Z"
 status: "active"
 ---
 

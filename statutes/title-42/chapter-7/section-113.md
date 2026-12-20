@@ -3,9 +3,9 @@ title: "Section 113 - Premiums; late enrollment penalty"
 usc_title: 42
 usc_section: "113"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 113"
-generated_at: "2026-12-20T13:09:34.897Z"
+generated_at: "2026-12-20T13:11:16.255Z"
 status: "active"
 ---
 

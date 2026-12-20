@@ -3,9 +3,9 @@ title: "Section 1421h - Definitions"
 usc_title: 16
 usc_section: "1421h"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1421h"
-generated_at: "2026-12-20T13:09:05.038Z"
+generated_at: "2026-12-20T13:10:46.324Z"
 status: "active"
 ---
 

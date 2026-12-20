@@ -3,9 +3,9 @@ title: "Section 166a - Combatant commands: funding through the Chairman of Joint
 usc_title: 10
 usc_section: "166a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 166a"
-generated_at: "2026-12-20T13:08:50.960Z"
+generated_at: "2026-12-20T13:10:32.176Z"
 status: "active"
 ---
 

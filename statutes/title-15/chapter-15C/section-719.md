@@ -3,9 +3,9 @@ title: "Section 719 - Congressional findings"
 usc_title: 15
 usc_section: "719"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 719"
-generated_at: "2026-12-20T13:08:57.418Z"
+generated_at: "2026-12-20T13:10:38.795Z"
 status: "active"
 ---
 

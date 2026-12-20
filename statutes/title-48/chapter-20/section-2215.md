@@ -3,9 +3,9 @@ title: "Section 2215 - Federal agency requirements"
 usc_title: 48
 usc_section: "2215"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2215"
-generated_at: "2026-12-20T13:09:38.790Z"
+generated_at: "2026-12-20T13:11:20.208Z"
 status: "active"
 ---
 

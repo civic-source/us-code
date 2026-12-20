@@ -3,9 +3,9 @@ title: "Section 8756 - Secretary of State assistance for prisoners in Islamic Re
 usc_title: 22
 usc_section: "8756"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8756"
-generated_at: "2026-12-20T13:09:10.086Z"
+generated_at: "2026-12-20T13:10:52.187Z"
 status: "active"
 ---
 

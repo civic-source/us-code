@@ -3,9 +3,9 @@ title: "Section 4874 - Award of certain contracts to entities controlled by a fo
 usc_title: 10
 usc_section: "4874"
 chapter: 385
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4874"
-generated_at: "2026-12-20T13:08:51.809Z"
+generated_at: "2026-12-20T13:10:33.037Z"
 status: "active"
 ---
 

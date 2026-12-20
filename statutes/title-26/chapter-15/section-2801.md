@@ -3,9 +3,9 @@ title: "Section 2801 - Imposition of tax"
 usc_title: 26
 usc_section: "2801"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2801"
-generated_at: "2026-12-20T13:09:17.561Z"
+generated_at: "2026-12-20T13:10:58.960Z"
 status: "active"
 ---
 

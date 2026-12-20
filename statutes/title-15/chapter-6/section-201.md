@@ -3,9 +3,9 @@ title: "Section 201 - Sets of standard weights and measures for agricultural col
 usc_title: 15
 usc_section: "201"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 201"
-generated_at: "2026-12-20T13:08:57.254Z"
+generated_at: "2026-12-20T13:10:38.642Z"
 status: "active"
 ---
 

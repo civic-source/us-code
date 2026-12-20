@@ -3,9 +3,9 @@ title: "Section 1371 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 42
 usc_section: "1371"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1371"
-generated_at: "2026-12-20T13:09:34.710Z"
+generated_at: "2026-12-20T13:11:16.064Z"
 status: "repealed"
 ---
 

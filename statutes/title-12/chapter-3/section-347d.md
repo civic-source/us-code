@@ -3,9 +3,9 @@ title: "Section 347d - Transactions between Federal Reserve banks and branch or 
 usc_title: 12
 usc_section: "347d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 347d"
-generated_at: "2026-12-20T13:08:55.325Z"
+generated_at: "2026-12-20T13:10:36.557Z"
 status: "active"
 ---
 

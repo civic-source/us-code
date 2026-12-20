@@ -3,9 +3,9 @@ title: "Section 363 - Use, sale, or lease of property"
 usc_title: 11
 usc_section: "363"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 363"
-generated_at: "2026-12-20T13:08:54.104Z"
+generated_at: "2026-12-20T13:10:34.963Z"
 status: "active"
 ---
 

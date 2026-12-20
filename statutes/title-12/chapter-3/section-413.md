@@ -3,9 +3,9 @@ title: "Section 413 - Distinctive letter and serial number of notes; cancellatio
 usc_title: 12
 usc_section: "413"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 413"
-generated_at: "2026-12-20T13:08:55.334Z"
+generated_at: "2026-12-20T13:10:36.565Z"
 status: "active"
 ---
 

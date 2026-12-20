@@ -3,9 +3,9 @@ title: "Section 3101 - Rate of tax"
 usc_title: 26
 usc_section: "3101"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3101"
-generated_at: "2026-12-20T13:09:17.561Z"
+generated_at: "2026-12-20T13:10:58.960Z"
 status: "active"
 ---
 

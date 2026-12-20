@@ -3,9 +3,9 @@ title: "Section 511d - Designation of markets; manner; inspection and related se
 usc_title: 7
 usc_section: "511d"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 511d"
-generated_at: "2026-12-20T13:08:47.241Z"
+generated_at: "2026-12-20T13:10:28.608Z"
 status: "active"
 ---
 

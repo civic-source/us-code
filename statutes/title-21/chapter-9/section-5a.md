@@ -3,9 +3,9 @@ title: "Section 5a - Emerging technology program"
 usc_title: 21
 usc_section: "5a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 5a"
-generated_at: "2026-12-20T13:09:07.848Z"
+generated_at: "2026-12-20T13:10:50.095Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1715 - Consular and Border Security Programs"
 usc_title: 8
 usc_section: "1715"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1715"
-generated_at: "2026-12-20T13:08:45.395Z"
+generated_at: "2026-12-20T13:10:26.717Z"
 status: "active"
 ---
 

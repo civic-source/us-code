@@ -3,9 +3,9 @@ title: "Section 3862 - Panama Canal Board of Contract Appeals"
 usc_title: 22
 usc_section: "3862"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3862"
-generated_at: "2026-12-20T13:09:09.868Z"
+generated_at: "2026-12-20T13:10:51.978Z"
 status: "active"
 ---
 

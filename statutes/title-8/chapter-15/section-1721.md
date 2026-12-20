@@ -3,9 +3,9 @@ title: "Section 1721 - Interim measures for access to and coordination of law en
 usc_title: 8
 usc_section: "1721"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1721"
-generated_at: "2026-12-20T13:08:45.395Z"
+generated_at: "2026-12-20T13:10:26.717Z"
 status: "active"
 ---
 

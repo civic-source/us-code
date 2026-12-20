@@ -3,9 +3,9 @@ title: "Section 21906 - Headquarters and meetings"
 usc_title: 36
 usc_section: "21906"
 chapter: 219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21906"
-generated_at: "2026-12-20T13:09:25.294Z"
+generated_at: "2026-12-20T13:11:04.963Z"
 status: "active"
 ---
 

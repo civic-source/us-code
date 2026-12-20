@@ -3,9 +3,9 @@ title: "Section 1398 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Sta
 usc_title: 50
 usc_section: "1398"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1398"
-generated_at: "2026-12-20T13:09:40.077Z"
+generated_at: "2026-12-20T13:11:20.932Z"
 status: "repealed"
 ---
 

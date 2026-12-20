@@ -3,9 +3,9 @@ title: "Section 673b - Adoption and legal guardianship incentive payments"
 usc_title: 42
 usc_section: "673b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 673b"
-generated_at: "2026-12-20T13:09:34.598Z"
+generated_at: "2026-12-20T13:11:15.948Z"
 status: "active"
 ---
 

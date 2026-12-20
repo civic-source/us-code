@@ -3,9 +3,9 @@ title: "Section 1442a - Members of armed forces sued or prosecuted"
 usc_title: 28
 usc_section: "1442a"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1442a"
-generated_at: "2026-12-20T13:09:12.740Z"
+generated_at: "2026-12-20T13:10:54.098Z"
 status: "active"
 ---
 

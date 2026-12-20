@@ -3,9 +3,9 @@ title: "Section 1e - Repealed. Pub. L. 115–377, § 2(3), Dec. 21, 2018, 132 St
 usc_title: 42
 usc_section: "1e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1e"
-generated_at: "2026-12-20T13:09:34.031Z"
+generated_at: "2026-12-20T13:11:15.433Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8664 - Suspension of construction in case of treaty"
 usc_title: 10
 usc_section: "8664"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8664"
-generated_at: "2026-12-20T13:08:51.986Z"
+generated_at: "2026-12-20T13:10:33.216Z"
 status: "active"
 ---
 

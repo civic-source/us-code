@@ -3,9 +3,9 @@ title: "Section 614 - Organization certificate; acknowledgment; forwarding to, f
 usc_title: 12
 usc_section: "614"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 614"
-generated_at: "2026-12-20T13:08:55.342Z"
+generated_at: "2026-12-20T13:10:36.574Z"
 status: "active"
 ---
 

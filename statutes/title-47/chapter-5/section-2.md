@@ -3,9 +3,9 @@ title: "Section 2 - Provision of evidence of certain robocall violations to Atto
 usc_title: 47
 usc_section: "2"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 2"
-generated_at: "2026-12-20T13:09:39.128Z"
+generated_at: "2026-12-20T13:11:22.325Z"
 status: "active"
 ---
 

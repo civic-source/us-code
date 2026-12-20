@@ -3,9 +3,9 @@ title: "Section 115 - Ohio"
 usc_title: 28
 usc_section: "115"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 115"
-generated_at: "2026-12-20T13:09:12.620Z"
+generated_at: "2026-12-20T13:10:53.973Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 29 - Master of offending vessel punishable"
 usc_title: 47
 usc_section: "29"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 29"
-generated_at: "2026-12-20T13:09:39.109Z"
+generated_at: "2026-12-20T13:11:22.298Z"
 status: "active"
 ---
 

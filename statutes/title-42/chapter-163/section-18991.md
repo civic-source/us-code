@@ -3,9 +3,9 @@ title: "Section 18991 - PreK–12 STEM education"
 usc_title: 42
 usc_section: "18991"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18991"
-generated_at: "2026-12-20T13:09:36.489Z"
+generated_at: "2026-12-20T13:11:17.942Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7384f - Legislative proposal"
 usc_title: 42
 usc_section: "7384f"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7384f"
-generated_at: "2026-12-20T13:09:35.943Z"
+generated_at: "2026-12-20T13:11:17.357Z"
 status: "active"
 ---
 

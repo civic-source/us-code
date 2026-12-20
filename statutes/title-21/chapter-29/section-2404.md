@@ -3,9 +3,9 @@ title: "Section 2404 - Coordination and sharing of information with USADA"
 usc_title: 21
 usc_section: "2404"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2404"
-generated_at: "2026-12-20T13:09:08.004Z"
+generated_at: "2026-12-20T13:10:50.246Z"
 status: "active"
 ---
 

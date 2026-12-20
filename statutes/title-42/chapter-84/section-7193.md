@@ -3,9 +3,9 @@ title: "Section 7193 - Remedial orders"
 usc_title: 42
 usc_section: "7193"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7193"
-generated_at: "2026-12-20T13:09:35.927Z"
+generated_at: "2026-12-20T13:11:17.341Z"
 status: "active"
 ---
 

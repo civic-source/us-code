@@ -3,9 +3,9 @@ title: "Section 703 - Allotments: members of Coast Guard"
 usc_title: 37
 usc_section: "703"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 703"
-generated_at: "2026-12-20T13:09:23.058Z"
+generated_at: "2026-12-20T13:11:05.374Z"
 status: "active"
 ---
 

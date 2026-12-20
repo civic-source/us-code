@@ -3,9 +3,9 @@ title: "Section 7381d - Definitions"
 usc_title: 42
 usc_section: "7381d"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7381d"
-generated_at: "2026-12-20T13:09:35.940Z"
+generated_at: "2026-12-20T13:11:17.354Z"
 status: "active"
 ---
 

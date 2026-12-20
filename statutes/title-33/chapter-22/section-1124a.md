@@ -3,9 +3,9 @@ title: "Section 1124a - Repealed. Pub. L. 105–160, § 6, Mar. 6, 1998, 112 Sta
 usc_title: 33
 usc_section: "1124a"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1124a"
-generated_at: "2026-12-20T13:09:21.465Z"
+generated_at: "2026-12-20T13:11:02.992Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1584 - Repealed. Pub. L. 97–439, § 5(b)(4), Jan. 8, 1983, 96 
 usc_title: 7
 usc_section: "1584"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1584"
-generated_at: "2026-12-20T13:08:47.366Z"
+generated_at: "2026-12-20T13:10:28.734Z"
 status: "repealed"
 ---
 

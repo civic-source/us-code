@@ -3,9 +3,9 @@ title: "Section 57 - Who included in term “common carrier”"
 usc_title: 45
 usc_section: "57"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 57"
-generated_at: "2026-12-20T13:09:36.906Z"
+generated_at: "2026-12-20T13:11:18.275Z"
 status: "active"
 ---
 

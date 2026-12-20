@@ -3,9 +3,9 @@ title: "Section 1736k - Repealed. Pub. L. 101–624, title XV, § 1573, Nov. 28,
 usc_title: 7
 usc_section: "1736k"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1736k"
-generated_at: "2026-12-20T13:08:47.403Z"
+generated_at: "2026-12-20T13:10:28.773Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2129 - Ethics"
 usc_title: 48
 usc_section: "2129"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2129"
-generated_at: "2026-12-20T13:09:38.785Z"
+generated_at: "2026-12-20T13:11:20.202Z"
 status: "active"
 ---
 

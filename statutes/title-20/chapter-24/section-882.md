@@ -3,9 +3,9 @@ title: "Section 882 - Repealed. Pub. L. 91–230, title IV, § 401(h)(3), Apr. 1
 usc_title: 20
 usc_section: "882"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 882"
-generated_at: "2026-12-20T13:09:01.633Z"
+generated_at: "2026-12-20T13:10:43.769Z"
 status: "repealed"
 ---
 

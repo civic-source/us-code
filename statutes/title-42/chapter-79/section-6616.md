@@ -3,9 +3,9 @@ title: "Section 6616 - Additional functions of Director"
 usc_title: 42
 usc_section: "6616"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6616"
-generated_at: "2026-12-20T13:09:35.873Z"
+generated_at: "2026-12-20T13:11:17.286Z"
 status: "active"
 ---
 

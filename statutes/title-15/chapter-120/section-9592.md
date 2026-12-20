@@ -3,9 +3,9 @@ title: "Section 9592 - Federal assistance"
 usc_title: 15
 usc_section: "9592"
 chapter: 120
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9592"
-generated_at: "2026-12-20T13:08:57.766Z"
+generated_at: "2026-12-20T13:10:39.145Z"
 status: "active"
 ---
 

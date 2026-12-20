@@ -3,9 +3,9 @@ title: "Section 200101 - Findings and declaration of policy"
 usc_title: 54
 usc_section: "200101"
 chapter: 2001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200101"
-generated_at: "2026-12-20T13:09:44.712Z"
+generated_at: "2026-12-20T13:11:26.086Z"
 status: "active"
 ---
 

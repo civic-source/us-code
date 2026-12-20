@@ -3,9 +3,9 @@ title: "Section 1679d - Credit repair organizations contracts"
 usc_title: 15
 usc_section: "1679d"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1679d"
-generated_at: "2026-12-20T13:08:57.509Z"
+generated_at: "2026-12-20T13:10:38.888Z"
 status: "active"
 ---
 

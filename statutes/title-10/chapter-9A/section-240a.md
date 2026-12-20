@@ -3,9 +3,9 @@ title: "Section 240a - Audit of Department of Defense financial statements"
 usc_title: 10
 usc_section: "240a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240a"
-generated_at: "2026-12-20T13:08:50.986Z"
+generated_at: "2026-12-20T13:10:32.206Z"
 status: "active"
 ---
 

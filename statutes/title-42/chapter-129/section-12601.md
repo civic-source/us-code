@@ -3,9 +3,9 @@ title: "Section 12601 - Establishment of the National Service Trust"
 usc_title: 42
 usc_section: "12601"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12601"
-generated_at: "2026-12-20T13:09:36.247Z"
+generated_at: "2026-12-20T13:11:17.699Z"
 status: "active"
 ---
 

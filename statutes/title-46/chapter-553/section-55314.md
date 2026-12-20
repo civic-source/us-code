@@ -3,9 +3,9 @@ title: "Section 55314 - Transportation requirements for certain exports sponsore
 usc_title: 46
 usc_section: "55314"
 chapter: 553
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55314"
-generated_at: "2026-12-20T13:09:41.063Z"
+generated_at: "2026-12-20T13:11:21.991Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 391b - Extension of boundaries"
 usc_title: 16
 usc_section: "391b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 391b"
-generated_at: "2026-12-20T13:09:04.530Z"
+generated_at: "2026-12-20T13:10:45.853Z"
 status: "active"
 ---
 

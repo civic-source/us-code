@@ -3,9 +3,9 @@ title: "Section 27 - Certificate of authority to commence banking"
 usc_title: 12
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 27"
-generated_at: "2026-12-20T13:08:55.292Z"
+generated_at: "2026-12-20T13:10:36.525Z"
 status: "active"
 ---
 

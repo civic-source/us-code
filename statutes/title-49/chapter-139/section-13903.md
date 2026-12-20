@@ -3,9 +3,9 @@ title: "Section 13903 - Registration of freight forwarders"
 usc_title: 49
 usc_section: "13903"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 13903"
-generated_at: "2026-12-20T13:09:42.570Z"
+generated_at: "2026-12-20T13:11:23.846Z"
 status: "active"
 ---
 

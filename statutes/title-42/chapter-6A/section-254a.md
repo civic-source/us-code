@@ -3,9 +3,9 @@ title: "Section 254a - Sharing of medical care facilities and resources"
 usc_title: 42
 usc_section: "254a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254a"
-generated_at: "2026-12-20T13:09:33.968Z"
+generated_at: "2026-12-20T13:11:15.377Z"
 status: "active"
 ---
 

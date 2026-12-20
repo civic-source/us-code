@@ -3,9 +3,9 @@ title: "Section 8251 - Cooperation with democratic countries"
 usc_title: 22
 usc_section: "8251"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8251"
-generated_at: "2026-12-20T13:09:10.063Z"
+generated_at: "2026-12-20T13:10:52.158Z"
 status: "active"
 ---
 

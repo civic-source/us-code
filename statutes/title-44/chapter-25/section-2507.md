@@ -3,9 +3,9 @@ title: "Section 2507 - Repealed. Pub. L. 98–497, title I, § 107(b)(12)(A), Oc
 usc_title: 44
 usc_section: "2507"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2507"
-generated_at: "2026-12-20T13:09:28.235Z"
+generated_at: "2026-12-20T13:11:09.794Z"
 status: "repealed"
 ---
 

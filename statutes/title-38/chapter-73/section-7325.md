@@ -3,9 +3,9 @@ title: "Section 7325 - Medical emergency preparedness centers"
 usc_title: 38
 usc_section: "7325"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7325"
-generated_at: "2026-12-20T13:09:24.809Z"
+generated_at: "2026-12-20T13:11:06.834Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1260 - Supreme Court of the Virgin Islands; certiorari"
 usc_title: 28
 usc_section: "1260"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1260"
-generated_at: "2026-12-20T13:09:12.724Z"
+generated_at: "2026-12-20T13:10:54.081Z"
 status: "active"
 ---
 

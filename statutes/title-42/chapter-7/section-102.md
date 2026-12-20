@@ -3,9 +3,9 @@ title: "Section 102 - Prescription drug benefits"
 usc_title: 42
 usc_section: "102"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 102"
-generated_at: "2026-12-20T13:09:34.886Z"
+generated_at: "2026-12-20T13:11:16.246Z"
 status: "active"
 ---
 

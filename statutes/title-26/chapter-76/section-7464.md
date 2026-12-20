@@ -3,9 +3,9 @@ title: "Section 7464 - Intervention by trustee of debtor’s estate"
 usc_title: 26
 usc_section: "7464"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7464"
-generated_at: "2026-12-20T13:09:17.990Z"
+generated_at: "2026-12-20T13:10:59.352Z"
 status: "active"
 ---
 

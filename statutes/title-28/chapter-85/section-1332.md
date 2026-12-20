@@ -3,9 +3,9 @@ title: "Section 1332 - Diversity of citizenship; amount in controversy; costs"
 usc_title: 28
 usc_section: "1332"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1332"
-generated_at: "2026-12-20T13:09:12.728Z"
+generated_at: "2026-12-20T13:10:54.083Z"
 status: "active"
 ---
 

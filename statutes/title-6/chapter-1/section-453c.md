@@ -3,9 +3,9 @@ title: "Section 453c - Disposition of equines unfit for service"
 usc_title: 6
 usc_section: "453c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 453c"
-generated_at: "2026-12-20T13:08:45.788Z"
+generated_at: "2026-12-20T13:10:27.145Z"
 status: "active"
 ---
 

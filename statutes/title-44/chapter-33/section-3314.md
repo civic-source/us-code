@@ -3,9 +3,9 @@ title: "Section 3314 - Procedures for disposal of records exclusive"
 usc_title: 44
 usc_section: "3314"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3314"
-generated_at: "2026-12-20T13:09:28.240Z"
+generated_at: "2026-12-20T13:11:09.799Z"
 status: "active"
 ---
 

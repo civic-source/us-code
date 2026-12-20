@@ -3,9 +3,9 @@ title: "Section 4013 - Nature and limitation of insurance coverage"
 usc_title: 42
 usc_section: "4013"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4013"
-generated_at: "2026-12-20T13:09:35.637Z"
+generated_at: "2026-12-20T13:11:17.049Z"
 status: "active"
 ---
 

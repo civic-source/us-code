@@ -3,9 +3,9 @@ title: "Section 6720B - Fraudulent identification of exempt use property"
 usc_title: 26
 usc_section: "6720B"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6720B"
-generated_at: "2026-12-20T13:09:17.956Z"
+generated_at: "2026-12-20T13:10:59.318Z"
 status: "active"
 ---
 

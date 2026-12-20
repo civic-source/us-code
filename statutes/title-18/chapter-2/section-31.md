@@ -3,9 +3,9 @@ title: "Section 31 - Definitions"
 usc_title: 18
 usc_section: "31"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 31"
-generated_at: "2026-12-20T13:09:02.724Z"
+generated_at: "2026-12-20T13:10:41.215Z"
 status: "active"
 ---
 

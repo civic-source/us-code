@@ -3,9 +3,9 @@ title: "Section 21115 - National Internet Crimes Against Children Data System"
 usc_title: 34
 usc_section: "21115"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21115"
-generated_at: "2026-12-20T13:09:19.918Z"
+generated_at: "2026-12-20T13:11:01.617Z"
 status: "active"
 ---
 

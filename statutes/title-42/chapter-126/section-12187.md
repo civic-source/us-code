@@ -3,9 +3,9 @@ title: "Section 12187 - Exemptions for private clubs and religious organizations
 usc_title: 42
 usc_section: "12187"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12187"
-generated_at: "2026-12-20T13:09:36.225Z"
+generated_at: "2026-12-20T13:11:17.677Z"
 status: "active"
 ---
 

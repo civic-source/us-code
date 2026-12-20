@@ -3,9 +3,9 @@ title: "Section 11144 - Records: form; inspection; preservation"
 usc_title: 49
 usc_section: "11144"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11144"
-generated_at: "2026-12-20T13:09:42.557Z"
+generated_at: "2026-12-20T13:11:23.810Z"
 status: "active"
 ---
 

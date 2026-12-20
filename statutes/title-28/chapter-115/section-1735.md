@@ -3,9 +3,9 @@ title: "Section 1735 - Court record lost or destroyed where United States intere
 usc_title: 28
 usc_section: "1735"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1735"
-generated_at: "2026-12-20T13:09:12.754Z"
+generated_at: "2026-12-20T13:10:54.112Z"
 status: "active"
 ---
 

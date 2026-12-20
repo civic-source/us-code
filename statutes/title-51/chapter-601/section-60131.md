@@ -3,9 +3,9 @@ title: "Section 60131 - Continued Federal research and development"
 usc_title: 51
 usc_section: "60131"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60131"
-generated_at: "2026-12-20T13:09:44.926Z"
+generated_at: "2026-12-20T13:11:25.834Z"
 status: "active"
 ---
 

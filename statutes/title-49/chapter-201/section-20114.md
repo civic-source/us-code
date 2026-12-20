@@ -3,9 +3,9 @@ title: "Section 20114 - Judicial procedures"
 usc_title: 49
 usc_section: "20114"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20114"
-generated_at: "2026-12-20T13:09:42.594Z"
+generated_at: "2026-12-20T13:11:23.874Z"
 status: "active"
 ---
 

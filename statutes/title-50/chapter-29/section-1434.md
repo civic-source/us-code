@@ -3,9 +3,9 @@ title: "Section 1434 - Repealed. Pub. L. 105–362, title IX, § 901(r)(1)(A), N
 usc_title: 50
 usc_section: "1434"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1434"
-generated_at: "2026-12-20T13:09:40.079Z"
+generated_at: "2026-12-20T13:11:20.933Z"
 status: "repealed"
 ---
 

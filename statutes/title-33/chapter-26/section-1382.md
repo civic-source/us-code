@@ -3,9 +3,9 @@ title: "Section 1382 - Capitalization grant agreements"
 usc_title: 33
 usc_section: "1382"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1382"
-generated_at: "2026-12-20T13:09:21.528Z"
+generated_at: "2026-12-20T13:11:03.058Z"
 status: "active"
 ---
 

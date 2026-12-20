@@ -3,9 +3,9 @@ title: "Section 1434 - Kinds of annuities that may be elected"
 usc_title: 10
 usc_section: "1434"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1434"
-generated_at: "2026-12-20T13:08:51.327Z"
+generated_at: "2026-12-20T13:10:32.559Z"
 status: "active"
 ---
 

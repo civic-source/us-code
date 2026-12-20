@@ -3,9 +3,9 @@ title: "Section 3563 - Notification of eligibility"
 usc_title: 38
 usc_section: "3563"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3563"
-generated_at: "2026-12-20T13:09:24.691Z"
+generated_at: "2026-12-20T13:11:06.711Z"
 status: "active"
 ---
 

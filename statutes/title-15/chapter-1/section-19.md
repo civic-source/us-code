@@ -3,9 +3,9 @@ title: "Section 19 - Interlocking directorates and officers"
 usc_title: 15
 usc_section: "19"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 19"
-generated_at: "2026-12-20T13:08:57.116Z"
+generated_at: "2026-12-20T13:10:38.444Z"
 status: "active"
 ---
 

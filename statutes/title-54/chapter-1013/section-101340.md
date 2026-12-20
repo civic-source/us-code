@@ -3,9 +3,9 @@ title: "Section 101340 - Use of funds"
 usc_title: 54
 usc_section: "101340"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101340"
-generated_at: "2026-12-20T13:09:44.694Z"
+generated_at: "2026-12-20T13:11:26.069Z"
 status: "active"
 ---
 

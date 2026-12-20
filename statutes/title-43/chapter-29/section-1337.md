@@ -3,9 +3,9 @@ title: "Section 1337 - Leases, easements, and rights-of-way on the outer Contine
 usc_title: 43
 usc_section: "1337"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1337"
-generated_at: "2026-12-20T13:09:27.367Z"
+generated_at: "2026-12-20T13:11:09.382Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6118 - Form of certifications regarding the safety or reliabilit
 usc_title: 10
 usc_section: "6118"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6118"
-generated_at: "2026-12-20T13:08:51.830Z"
+generated_at: "2026-12-20T13:10:33.057Z"
 status: "active"
 ---
 

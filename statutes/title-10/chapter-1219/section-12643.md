@@ -3,9 +3,9 @@ title: "Section 12643 - Boards for appointment, promotion, and certain other pur
 usc_title: 10
 usc_section: "12643"
 chapter: 1219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12643"
-generated_at: "2026-12-20T13:08:52.126Z"
+generated_at: "2026-12-20T13:10:33.357Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46303 - Carrying a weapon"
 usc_title: 49
 usc_section: "46303"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46303"
-generated_at: "2026-12-20T13:09:42.996Z"
+generated_at: "2026-12-20T13:11:24.238Z"
 status: "active"
 ---
 

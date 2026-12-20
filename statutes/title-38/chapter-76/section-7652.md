@@ -3,9 +3,9 @@ title: "Section 7652 - Eligibility: individuals entitled to benefits under the G
 usc_title: 38
 usc_section: "7652"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7652"
-generated_at: "2026-12-20T13:09:24.835Z"
+generated_at: "2026-12-20T13:11:06.862Z"
 status: "active"
 ---
 

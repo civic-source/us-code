@@ -3,9 +3,9 @@ title: "Section 2821 - Requirement for authorization of appropriations for const
 usc_title: 10
 usc_section: "2821"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2821"
-generated_at: "2026-12-20T13:08:51.616Z"
+generated_at: "2026-12-20T13:10:32.851Z"
 status: "active"
 ---
 

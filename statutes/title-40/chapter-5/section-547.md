@@ -3,9 +3,9 @@ title: "Section 547 - Agricultural commodities, foods, and cotton or woolen good
 usc_title: 40
 usc_section: "547"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 547"
-generated_at: "2026-12-20T13:09:23.364Z"
+generated_at: "2026-12-20T13:11:07.199Z"
 status: "active"
 ---
 

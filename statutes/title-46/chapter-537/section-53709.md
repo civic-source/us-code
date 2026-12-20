@@ -3,9 +3,9 @@ title: "Section 53709 - Amount of obligations"
 usc_title: 46
 usc_section: "53709"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53709"
-generated_at: "2026-12-20T13:09:41.043Z"
+generated_at: "2026-12-20T13:11:21.970Z"
 status: "active"
 ---
 

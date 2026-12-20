@@ -3,9 +3,9 @@ title: "Section 628 - Payments to Indian tribal organizations"
 usc_title: 42
 usc_section: "628"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 628"
-generated_at: "2026-12-20T13:09:34.552Z"
+generated_at: "2026-12-20T13:11:15.903Z"
 status: "active"
 ---
 

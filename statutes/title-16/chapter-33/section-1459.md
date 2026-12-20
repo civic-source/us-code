@@ -3,9 +3,9 @@ title: "Section 1459 - Records and audit"
 usc_title: 16
 usc_section: "1459"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1459"
-generated_at: "2026-12-20T13:09:05.055Z"
+generated_at: "2026-12-20T13:10:46.341Z"
 status: "active"
 ---
 

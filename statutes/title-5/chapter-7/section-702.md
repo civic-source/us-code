@@ -3,9 +3,9 @@ title: "Section 702 - Right of review"
 usc_title: 5
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 702"
-generated_at: "2026-12-20T13:08:43.269Z"
+generated_at: "2026-12-20T13:10:24.620Z"
 status: "active"
 ---
 

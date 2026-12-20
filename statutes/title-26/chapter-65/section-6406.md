@@ -3,9 +3,9 @@ title: "Section 6406 - Prohibition of administrative review of decisions"
 usc_title: 26
 usc_section: "6406"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6406"
-generated_at: "2026-12-20T13:09:17.889Z"
+generated_at: "2026-12-20T13:10:59.251Z"
 status: "active"
 ---
 

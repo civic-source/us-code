@@ -3,9 +3,9 @@ title: "Section 3506a - Transformation of Central Intelligence Agency"
 usc_title: 50
 usc_section: "3506a"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3506a"
-generated_at: "2026-12-20T13:09:40.296Z"
+generated_at: "2026-12-20T13:11:21.152Z"
 status: "active"
 ---
 

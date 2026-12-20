@@ -3,9 +3,9 @@ title: "Section 1784a - Education and training opportunities for military spouse
 usc_title: 10
 usc_section: "1784a"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1784a"
-generated_at: "2026-12-20T13:08:51.407Z"
+generated_at: "2026-12-20T13:10:32.641Z"
 status: "active"
 ---
 

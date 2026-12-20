@@ -3,9 +3,9 @@ title: "Section 9567a - Commissioner for Special Education Research"
 usc_title: 20
 usc_section: "9567a"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9567a"
-generated_at: "2026-12-20T13:09:02.063Z"
+generated_at: "2026-12-20T13:10:44.307Z"
 status: "active"
 ---
 

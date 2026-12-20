@@ -3,9 +3,9 @@ title: "Section 200313 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "200313"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 200313"
-generated_at: "2026-12-20T13:09:25.395Z"
+generated_at: "2026-12-20T13:11:05.068Z"
 status: "active"
 ---
 

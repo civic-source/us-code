@@ -3,9 +3,9 @@ title: "Section 1800 - Definitions"
 usc_title: 10
 usc_section: "1800"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1800"
-generated_at: "2026-12-20T13:08:51.413Z"
+generated_at: "2026-12-20T13:10:32.647Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1381 - Retention by United States of title to real and personal 
 usc_title: 22
 usc_section: "1381"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1381"
-generated_at: "2026-12-20T13:09:09.484Z"
+generated_at: "2026-12-20T13:10:51.656Z"
 status: "active"
 ---
 

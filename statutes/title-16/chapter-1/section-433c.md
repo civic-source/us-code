@@ -3,9 +3,9 @@ title: "Section 433c - Acceptance of donations of lands and funds; acquisition o
 usc_title: 16
 usc_section: "433c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 433c"
-generated_at: "2026-12-20T13:09:04.625Z"
+generated_at: "2026-12-20T13:10:45.947Z"
 status: "active"
 ---
 

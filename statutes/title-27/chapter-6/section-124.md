@@ -3,9 +3,9 @@ title: "Section 124 - Direct shipment of wine"
 usc_title: 27
 usc_section: "124"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 124"
-generated_at: "2026-12-20T13:09:13.121Z"
+generated_at: "2026-12-20T13:10:53.470Z"
 status: "active"
 ---
 

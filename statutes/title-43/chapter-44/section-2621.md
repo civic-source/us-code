@@ -3,9 +3,9 @@ title: "Section 2621 - Coos Bay Wagon Road grant fund; annual payments; appraisa
 usc_title: 43
 usc_section: "2621"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2621"
-generated_at: "2026-12-20T13:09:27.453Z"
+generated_at: "2026-12-20T13:11:09.466Z"
 status: "active"
 ---
 

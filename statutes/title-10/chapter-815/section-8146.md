@@ -3,9 +3,9 @@ title: "Section 8146 - Navy and Marine Corps: temporary appointments of officers
 usc_title: 10
 usc_section: "8146"
 chapter: 815
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8146"
-generated_at: "2026-12-20T13:08:51.933Z"
+generated_at: "2026-12-20T13:10:33.161Z"
 status: "active"
 ---
 

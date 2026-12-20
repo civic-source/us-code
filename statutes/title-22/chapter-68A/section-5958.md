@@ -3,9 +3,9 @@ title: "Section 5958 - Authorization for additional fiscal year 1993 assistance 
 usc_title: 22
 usc_section: "5958"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5958"
-generated_at: "2026-12-20T13:09:09.971Z"
+generated_at: "2026-12-20T13:10:52.067Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 702 - “Qualified applicant” defined"
 usc_title: 30
 usc_section: "702"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 702"
-generated_at: "2026-12-20T13:09:13.033Z"
+generated_at: "2026-12-20T13:10:55.418Z"
 status: "active"
 ---
 

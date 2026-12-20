@@ -3,9 +3,9 @@ title: "Section 1859 - Surveys interrupted"
 usc_title: 18
 usc_section: "1859"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1859"
-generated_at: "2026-12-20T13:09:02.863Z"
+generated_at: "2026-12-20T13:10:41.345Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7286 - Commodity certificates"
 usc_title: 7
 usc_section: "7286"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7286"
-generated_at: "2026-12-20T13:08:47.677Z"
+generated_at: "2026-12-20T13:10:29.044Z"
 status: "active"
 ---
 

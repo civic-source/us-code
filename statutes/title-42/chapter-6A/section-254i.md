@@ -3,9 +3,9 @@ title: "Section 254i - Annual report to Congress; contents"
 usc_title: 42
 usc_section: "254i"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 254i"
-generated_at: "2026-12-20T13:09:33.992Z"
+generated_at: "2026-12-20T13:11:15.397Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1421d - Salaries and allowances of officers and employees"
 usc_title: 48
 usc_section: "1421d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1421d"
-generated_at: "2026-12-20T13:09:38.692Z"
+generated_at: "2026-12-20T13:11:20.110Z"
 status: "active"
 ---
 

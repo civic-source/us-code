@@ -3,9 +3,9 @@ title: "Section 4161 - Remedies for noncompliance"
 usc_title: 25
 usc_section: "4161"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4161"
-generated_at: "2026-12-20T13:09:10.867Z"
+generated_at: "2026-12-20T13:10:48.753Z"
 status: "active"
 ---
 

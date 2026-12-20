@@ -3,9 +3,9 @@ title: "Section 2645 - Submission to State Governor"
 usc_title: 15
 usc_section: "2645"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2645"
-generated_at: "2026-12-20T13:08:57.598Z"
+generated_at: "2026-12-20T13:10:38.976Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3673 - Approval activities: cooperation and coordination of acti
 usc_title: 38
 usc_section: "3673"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3673"
-generated_at: "2026-12-20T13:09:24.694Z"
+generated_at: "2026-12-20T13:11:06.715Z"
 status: "active"
 ---
 

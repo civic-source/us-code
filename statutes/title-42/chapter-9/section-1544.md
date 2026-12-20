@@ -3,9 +3,9 @@ title: "Section 1544 - Power of Secretary of Housing and Urban Development to ma
 usc_title: 42
 usc_section: "1544"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1544"
-generated_at: "2026-12-20T13:09:35.284Z"
+generated_at: "2026-12-20T13:11:16.696Z"
 status: "active"
 ---
 

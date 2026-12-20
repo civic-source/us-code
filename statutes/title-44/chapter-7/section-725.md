@@ -3,9 +3,9 @@ title: "Section 725 - Statement of appropriations; “usual number”"
 usc_title: 44
 usc_section: "725"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 725"
-generated_at: "2026-12-20T13:09:28.199Z"
+generated_at: "2026-12-20T13:11:09.756Z"
 status: "active"
 ---
 

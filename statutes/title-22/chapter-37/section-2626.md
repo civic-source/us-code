@@ -3,9 +3,9 @@ title: "Section 2626 - Repealed. Pub. L. 90–83, § 10(b), Sept. 11, 1967, 81 S
 usc_title: 22
 usc_section: "2626"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2626"
-generated_at: "2026-12-20T13:09:09.736Z"
+generated_at: "2026-12-20T13:10:51.869Z"
 status: "repealed"
 ---
 

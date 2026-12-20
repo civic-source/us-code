@@ -3,9 +3,9 @@ title: "Section 1064 - Use of commissary stores and MWR retail facilities: membe
 usc_title: 10
 usc_section: "1064"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1064"
-generated_at: "2026-12-20T13:08:51.193Z"
+generated_at: "2026-12-20T13:10:32.433Z"
 status: "active"
 ---
 

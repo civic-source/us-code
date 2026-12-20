@@ -3,9 +3,9 @@ title: "Section 130g - Notification requirements for waivers issued under Depart
 usc_title: 10
 usc_section: "130g"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 130g"
-generated_at: "2026-12-20T13:08:50.937Z"
+generated_at: "2026-12-20T13:10:32.152Z"
 status: "active"
 ---
 

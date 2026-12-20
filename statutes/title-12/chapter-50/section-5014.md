@@ -3,9 +3,9 @@ title: "Section 5014 - Regulations"
 usc_title: 12
 usc_section: "5014"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5014"
-generated_at: "2026-12-20T13:08:55.756Z"
+generated_at: "2026-12-20T13:10:36.982Z"
 status: "active"
 ---
 

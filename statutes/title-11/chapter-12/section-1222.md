@@ -3,9 +3,9 @@ title: "Section 1222 - Contents of plan"
 usc_title: 11
 usc_section: "1222"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1222"
-generated_at: "2026-12-20T13:08:54.163Z"
+generated_at: "2026-12-20T13:10:35.020Z"
 status: "active"
 ---
 

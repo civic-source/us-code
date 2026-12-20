@@ -3,9 +3,9 @@ title: "Section 7423 - Prohibition on cooperation with the International Crimina
 usc_title: 22
 usc_section: "7423"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7423"
-generated_at: "2026-12-20T13:09:10.036Z"
+generated_at: "2026-12-20T13:10:52.125Z"
 status: "active"
 ---
 

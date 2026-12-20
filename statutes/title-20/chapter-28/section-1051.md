@@ -3,9 +3,9 @@ title: "Section 1051 - Findings and purpose"
 usc_title: 20
 usc_section: "1051"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1051"
-generated_at: "2026-12-20T13:09:01.671Z"
+generated_at: "2026-12-20T13:10:43.830Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8841 - Quantum information science research and education progra
 usc_title: 15
 usc_section: "8841"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8841"
-generated_at: "2026-12-20T13:08:57.733Z"
+generated_at: "2026-12-20T13:10:39.111Z"
 status: "active"
 ---
 

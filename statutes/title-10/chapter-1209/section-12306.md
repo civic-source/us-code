@@ -3,9 +3,9 @@ title: "Section 12306 - Standby Reserve"
 usc_title: 10
 usc_section: "12306"
 chapter: 1209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12306"
-generated_at: "2026-12-20T13:08:52.119Z"
+generated_at: "2026-12-20T13:10:33.347Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1627 - Appointment of personnel; compensation; employment of spe
 usc_title: 7
 usc_section: "1627"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1627"
-generated_at: "2026-12-20T13:08:47.371Z"
+generated_at: "2026-12-20T13:10:28.741Z"
 status: "active"
 ---
 

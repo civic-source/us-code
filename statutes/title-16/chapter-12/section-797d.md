@@ -3,9 +3,9 @@ title: "Section 797d - Third party contracting by FERC"
 usc_title: 16
 usc_section: "797d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 797d"
-generated_at: "2026-12-20T13:09:04.897Z"
+generated_at: "2026-12-20T13:10:46.194Z"
 status: "active"
 ---
 

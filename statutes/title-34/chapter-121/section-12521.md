@@ -3,9 +3,9 @@ title: "Section 12521 - Increased penalties for drug-dealing in “drug-free” 
 usc_title: 34
 usc_section: "12521"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12521"
-generated_at: "2026-12-20T13:09:19.881Z"
+generated_at: "2026-12-20T13:11:01.579Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18239 - Waiver of certain restrictions"
 usc_title: 10
 usc_section: "18239"
 chapter: 1803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18239"
-generated_at: "2026-12-20T13:08:52.162Z"
+generated_at: "2026-12-20T13:10:33.392Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6050P - Returns relating to the cancellation of indebtedness by 
 usc_title: 26
 usc_section: "6050P"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6050P"
-generated_at: "2026-12-20T13:09:17.820Z"
+generated_at: "2026-12-20T13:10:59.188Z"
 status: "active"
 ---
 

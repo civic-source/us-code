@@ -3,9 +3,9 @@ title: "Section 1101c - Duration of grant"
 usc_title: 20
 usc_section: "1101c"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1101c"
-generated_at: "2026-12-20T13:09:01.801Z"
+generated_at: "2026-12-20T13:10:43.995Z"
 status: "active"
 ---
 

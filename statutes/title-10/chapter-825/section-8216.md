@@ -3,9 +3,9 @@ title: "Section 8216 - Aviation duties: number of personnel assigned"
 usc_title: 10
 usc_section: "8216"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8216"
-generated_at: "2026-12-20T13:08:51.937Z"
+generated_at: "2026-12-20T13:10:33.165Z"
 status: "active"
 ---
 

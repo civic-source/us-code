@@ -3,9 +3,9 @@ title: "Section 7672 - Repealed. Pub. L. 113–79, title VII, § 7311, Feb. 7, 2
 usc_title: 7
 usc_section: "7672"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7672"
-generated_at: "2026-12-20T13:08:47.699Z"
+generated_at: "2026-12-20T13:10:29.068Z"
 status: "repealed"
 ---
 

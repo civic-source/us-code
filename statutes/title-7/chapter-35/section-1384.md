@@ -3,9 +3,9 @@ title: "Section 1384 - Repealed. Aug. 7, 1946, ch. 770, § 1(3), 60 Stat. 866"
 usc_title: 7
 usc_section: "1384"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1384"
-generated_at: "2026-12-20T13:08:47.314Z"
+generated_at: "2026-12-20T13:10:28.681Z"
 status: "repealed"
 ---
 

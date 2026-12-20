@@ -3,9 +3,9 @@ title: "Section 667b - Transfer of certain real property for wildlife conservati
 usc_title: 16
 usc_section: "667b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 667b"
-generated_at: "2026-12-20T13:09:04.812Z"
+generated_at: "2026-12-20T13:10:46.129Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8102 - Protection of Federal Government buildings in District of
 usc_title: 40
 usc_section: "8102"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8102"
-generated_at: "2026-12-20T13:09:23.425Z"
+generated_at: "2026-12-20T13:11:07.263Z"
 status: "active"
 ---
 

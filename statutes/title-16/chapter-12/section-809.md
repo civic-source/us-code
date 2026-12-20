@@ -3,9 +3,9 @@ title: "Section 809 - Temporary use by Government of project works for national 
 usc_title: 16
 usc_section: "809"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 809"
-generated_at: "2026-12-20T13:09:04.900Z"
+generated_at: "2026-12-20T13:10:46.196Z"
 status: "active"
 ---
 

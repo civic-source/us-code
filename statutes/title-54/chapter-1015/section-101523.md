@@ -3,9 +3,9 @@ title: "Section 101523 - Procedures applicable to transportation plans and proje
 usc_title: 54
 usc_section: "101523"
 chapter: 1015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101523"
-generated_at: "2026-12-20T13:09:44.695Z"
+generated_at: "2026-12-20T13:11:26.071Z"
 status: "active"
 ---
 

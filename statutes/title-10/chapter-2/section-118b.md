@@ -3,9 +3,9 @@ title: "Section 118b - National Defense Sustainment and Logistics Review"
 usc_title: 10
 usc_section: "118b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 118b"
-generated_at: "2026-12-20T13:08:50.925Z"
+generated_at: "2026-12-20T13:10:32.140Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 595a - Compensation for taking or condemnation of property for p
 usc_title: 33
 usc_section: "595a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 595a"
-generated_at: "2026-12-20T13:09:21.406Z"
+generated_at: "2026-12-20T13:11:02.935Z"
 status: "active"
 ---
 

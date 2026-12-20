@@ -3,9 +3,9 @@ title: "Section 18 - Hiring and leasing authority of Commission"
 usc_title: 15
 usc_section: "18"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 18"
-generated_at: "2026-12-20T13:08:57.249Z"
+generated_at: "2026-12-20T13:10:38.637Z"
 status: "active"
 ---
 

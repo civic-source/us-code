@@ -3,9 +3,9 @@ title: "Section 817 - Procedures to counteract dangerous conditions"
 usc_title: 30
 usc_section: "817"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 817"
-generated_at: "2026-12-20T13:09:13.037Z"
+generated_at: "2026-12-20T13:10:55.425Z"
 status: "active"
 ---
 

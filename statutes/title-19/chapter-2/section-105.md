@@ -3,9 +3,9 @@ title: "Section 105 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 19
 usc_section: "105"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 105"
-generated_at: "2026-12-20T13:09:00.102Z"
+generated_at: "2026-12-20T13:10:42.190Z"
 status: "repealed"
 ---
 

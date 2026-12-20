@@ -3,9 +3,9 @@ title: "Section 3749 - Effect of removal by the President or failure of consent 
 usc_title: 14
 usc_section: "3749"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3749"
-generated_at: "2026-12-20T13:08:53.887Z"
+generated_at: "2026-12-20T13:10:35.402Z"
 status: "active"
 ---
 

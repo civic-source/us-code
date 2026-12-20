@@ -3,9 +3,9 @@ title: "Section 6005 - Congressional proceedings"
 usc_title: 18
 usc_section: "6005"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 6005"
-generated_at: "2026-12-20T13:09:03.014Z"
+generated_at: "2026-12-20T13:10:41.492Z"
 status: "active"
 ---
 

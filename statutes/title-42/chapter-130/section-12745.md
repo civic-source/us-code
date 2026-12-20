@@ -3,9 +3,9 @@ title: "Section 12745 - Qualification as affordable housing"
 usc_title: 42
 usc_section: "12745"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12745"
-generated_at: "2026-12-20T13:09:36.280Z"
+generated_at: "2026-12-20T13:11:17.731Z"
 status: "active"
 ---
 

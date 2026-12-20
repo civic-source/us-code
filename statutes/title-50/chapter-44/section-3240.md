@@ -3,9 +3,9 @@ title: "Section 3240 - Report on best practices to protect privacy, civil libert
 usc_title: 50
 usc_section: "3240"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3240"
-generated_at: "2026-12-20T13:09:40.264Z"
+generated_at: "2026-12-20T13:11:21.120Z"
 status: "active"
 ---
 

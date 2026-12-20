@@ -3,9 +3,9 @@ title: "Section 101521 - Transportation service and facility programs"
 usc_title: 54
 usc_section: "101521"
 chapter: 1015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101521"
-generated_at: "2026-12-20T13:09:44.695Z"
+generated_at: "2026-12-20T13:11:26.070Z"
 status: "active"
 ---
 

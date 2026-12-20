@@ -3,9 +3,9 @@ title: "Section 41505 - Uniform methods for establishing joint prices, and divis
 usc_title: 49
 usc_section: "41505"
 chapter: 415
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41505"
-generated_at: "2026-12-20T13:09:42.803Z"
+generated_at: "2026-12-20T13:11:24.091Z"
 status: "active"
 ---
 

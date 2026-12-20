@@ -3,9 +3,9 @@ title: "Section 6965 - Reports to Congress"
 usc_title: 22
 usc_section: "6965"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6965"
-generated_at: "2026-12-20T13:09:10.015Z"
+generated_at: "2026-12-20T13:10:52.105Z"
 status: "active"
 ---
 

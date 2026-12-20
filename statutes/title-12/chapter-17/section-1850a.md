@@ -3,9 +3,9 @@ title: "Section 1850a - Securities holding companies"
 usc_title: 12
 usc_section: "1850a"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1850a"
-generated_at: "2026-12-20T13:08:55.613Z"
+generated_at: "2026-12-20T13:10:36.843Z"
 status: "active"
 ---
 

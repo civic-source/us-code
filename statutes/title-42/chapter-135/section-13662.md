@@ -3,9 +3,9 @@ title: "Section 13662 - Termination of tenancy and assistance for illegal drug u
 usc_title: 42
 usc_section: "13662"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13662"
-generated_at: "2026-12-20T13:09:36.321Z"
+generated_at: "2026-12-20T13:11:17.772Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 905 - Limitation on powers"
 usc_title: 5
 usc_section: "905"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 905"
-generated_at: "2026-12-20T13:08:43.273Z"
+generated_at: "2026-12-20T13:10:24.624Z"
 status: "active"
 ---
 

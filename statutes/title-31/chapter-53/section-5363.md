@@ -3,9 +3,9 @@ title: "Section 5363 - Prohibition on acceptance of any financial instrument for
 usc_title: 31
 usc_section: "5363"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5363"
-generated_at: "2026-12-20T13:09:20.611Z"
+generated_at: "2026-12-20T13:11:02.257Z"
 status: "active"
 ---
 

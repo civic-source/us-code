@@ -3,9 +3,9 @@ title: "Section 242n - Repealed. Pub. L. 101–239, title VI, § 6103(d)(1)(B), 
 usc_title: 42
 usc_section: "242n"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 242n"
-generated_at: "2026-12-20T13:09:33.922Z"
+generated_at: "2026-12-20T13:11:15.304Z"
 status: "repealed"
 ---
 

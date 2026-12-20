@@ -3,9 +3,9 @@ title: "Section 2679 - Installation-support services: intergovernmental support 
 usc_title: 10
 usc_section: "2679"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2679"
-generated_at: "2026-12-20T13:08:51.560Z"
+generated_at: "2026-12-20T13:10:32.797Z"
 status: "active"
 ---
 

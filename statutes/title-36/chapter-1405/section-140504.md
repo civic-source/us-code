@@ -3,9 +3,9 @@ title: "Section 140504 - Governing body"
 usc_title: 36
 usc_section: "140504"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140504"
-generated_at: "2026-12-20T13:09:25.348Z"
+generated_at: "2026-12-20T13:11:05.019Z"
 status: "active"
 ---
 

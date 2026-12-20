@@ -3,9 +3,9 @@ title: "Section 108 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 S
 usc_title: 42
 usc_section: "108"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 108"
-generated_at: "2026-12-20T13:09:33.874Z"
+generated_at: "2026-12-20T13:11:15.257Z"
 status: "repealed"
 ---
 

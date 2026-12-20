@@ -3,9 +3,9 @@ title: "Section 1235g - Repealed. Pub. L. 107–110, title X, § 1011(3), Jan. 8
 usc_title: 20
 usc_section: "1235g"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1235g"
-generated_at: "2026-12-20T13:09:01.847Z"
+generated_at: "2026-12-20T13:10:44.059Z"
 status: "repealed"
 ---
 

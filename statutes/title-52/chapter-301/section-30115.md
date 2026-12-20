@@ -3,9 +3,9 @@ title: "Section 30115 - Authorization of appropriations"
 usc_title: 52
 usc_section: "30115"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30115"
-generated_at: "2026-12-20T13:09:44.435Z"
+generated_at: "2026-12-20T13:11:25.630Z"
 status: "active"
 ---
 

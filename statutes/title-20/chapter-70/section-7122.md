@@ -3,9 +3,9 @@ title: "Section 7122 - Authorization of appropriations"
 usc_title: 20
 usc_section: "7122"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7122"
-generated_at: "2026-12-20T13:09:01.999Z"
+generated_at: "2026-12-20T13:10:44.233Z"
 status: "active"
 ---
 

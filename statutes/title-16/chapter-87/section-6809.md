@@ -3,9 +3,9 @@ title: "Section 6809 - Sunset provision"
 usc_title: 16
 usc_section: "6809"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6809"
-generated_at: "2026-12-20T13:09:05.267Z"
+generated_at: "2026-12-20T13:10:46.546Z"
 status: "active"
 ---
 

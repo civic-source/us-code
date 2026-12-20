@@ -3,9 +3,9 @@ title: "Section 732 - Repealed. Pub. L. 92–318, title I, § 161(b)(2), June 23
 usc_title: 20
 usc_section: "732"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 732"
-generated_at: "2026-12-20T13:09:01.629Z"
+generated_at: "2026-12-20T13:10:43.765Z"
 status: "repealed"
 ---
 

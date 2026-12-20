@@ -3,9 +3,9 @@ title: "Section 418D - Repealed. Pub. L. 113–235, div. O, title I, § 108(b)(1
 usc_title: 26
 usc_section: "418D"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 418D"
-generated_at: "2026-12-20T13:09:17.226Z"
+generated_at: "2026-12-20T13:10:58.605Z"
 status: "repealed"
 ---
 

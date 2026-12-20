@@ -3,9 +3,9 @@ title: "Section 8476 - Operation of Naval Academy dairy farm"
 usc_title: 10
 usc_section: "8476"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8476"
-generated_at: "2026-12-20T13:08:51.971Z"
+generated_at: "2026-12-20T13:10:33.199Z"
 status: "active"
 ---
 

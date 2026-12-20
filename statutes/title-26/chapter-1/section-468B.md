@@ -3,9 +3,9 @@ title: "Section 468B - Special rules for designated settlement funds"
 usc_title: 26
 usc_section: "468B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 468B"
-generated_at: "2026-12-20T13:09:17.272Z"
+generated_at: "2026-12-20T13:10:58.651Z"
 status: "active"
 ---
 

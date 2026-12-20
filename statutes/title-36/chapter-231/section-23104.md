@@ -3,9 +3,9 @@ title: "Section 23104 - Governing body"
 usc_title: 36
 usc_section: "23104"
 chapter: 231
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 23104"
-generated_at: "2026-12-20T13:09:25.301Z"
+generated_at: "2026-12-20T13:11:04.971Z"
 status: "active"
 ---
 

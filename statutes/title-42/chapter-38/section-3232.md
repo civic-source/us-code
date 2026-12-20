@@ -3,9 +3,9 @@ title: "Section 3232 - Authorization of appropriations for defense conversion ac
 usc_title: 42
 usc_section: "3232"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3232"
-generated_at: "2026-12-20T13:09:35.598Z"
+generated_at: "2026-12-20T13:11:17.005Z"
 status: "active"
 ---
 

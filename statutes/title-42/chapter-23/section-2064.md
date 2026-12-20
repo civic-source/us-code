@@ -3,9 +3,9 @@ title: "Section 2064 - Disposition of energy; regulation on sale"
 usc_title: 42
 usc_section: "2064"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2064"
-generated_at: "2026-12-20T13:09:35.439Z"
+generated_at: "2026-12-20T13:11:16.858Z"
 status: "active"
 ---
 

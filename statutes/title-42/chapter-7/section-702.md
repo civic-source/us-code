@@ -3,9 +3,9 @@ title: "Section 702 - Allotment to States and Federal set-aside"
 usc_title: 42
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 702"
-generated_at: "2026-12-20T13:09:34.609Z"
+generated_at: "2026-12-20T13:11:15.962Z"
 status: "active"
 ---
 

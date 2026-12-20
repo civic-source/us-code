@@ -3,9 +3,9 @@ title: "Section 1726a - Administration"
 usc_title: 7
 usc_section: "1726a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1726a"
-generated_at: "2026-12-20T13:08:47.394Z"
+generated_at: "2026-12-20T13:10:28.762Z"
 status: "active"
 ---
 

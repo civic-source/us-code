@@ -3,9 +3,9 @@ title: "Section 501 - Fiduciary responsibility of officers of labor organization
 usc_title: 29
 usc_section: "501"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 501"
-generated_at: "2026-12-20T13:09:13.785Z"
+generated_at: "2026-12-20T13:10:54.809Z"
 status: "active"
 ---
 

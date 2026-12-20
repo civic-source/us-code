@@ -3,9 +3,9 @@ title: "Section 2272 - Conditions on furnishing assistance"
 usc_title: 22
 usc_section: "2272"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2272"
-generated_at: "2026-12-20T13:09:09.612Z"
+generated_at: "2026-12-20T13:10:51.765Z"
 status: "active"
 ---
 

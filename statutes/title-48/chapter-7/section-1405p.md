@@ -3,9 +3,9 @@ title: "Section 1405p - Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 
 usc_title: 48
 usc_section: "1405p"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1405p"
-generated_at: "2026-12-20T13:09:38.689Z"
+generated_at: "2026-12-20T13:11:20.107Z"
 status: "repealed"
 ---
 

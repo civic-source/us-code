@@ -3,9 +3,9 @@ title: "Section 40104 - Definitions"
 usc_title: 34
 usc_section: "40104"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40104"
-generated_at: "2026-12-20T13:09:19.931Z"
+generated_at: "2026-12-20T13:11:01.634Z"
 status: "active"
 ---
 

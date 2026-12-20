@@ -3,9 +3,9 @@ title: "Section 5367 - Affiliations"
 usc_title: 12
 usc_section: "5367"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5367"
-generated_at: "2026-12-20T13:08:55.773Z"
+generated_at: "2026-12-20T13:10:37.000Z"
 status: "active"
 ---
 

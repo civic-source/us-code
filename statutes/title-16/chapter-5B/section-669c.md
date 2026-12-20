@@ -3,9 +3,9 @@ title: "Section 669c - Allocation and apportionment of available amounts"
 usc_title: 16
 usc_section: "669c"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 669c"
-generated_at: "2026-12-20T13:09:04.822Z"
+generated_at: "2026-12-20T13:10:46.138Z"
 status: "active"
 ---
 

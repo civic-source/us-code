@@ -3,9 +3,9 @@ title: "Section 3241 - Design-build selection procedures"
 usc_title: 10
 usc_section: "3241"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3241"
-generated_at: "2026-12-20T13:08:51.675Z"
+generated_at: "2026-12-20T13:10:32.906Z"
 status: "active"
 ---
 

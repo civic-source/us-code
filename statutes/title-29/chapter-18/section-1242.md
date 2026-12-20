@@ -3,9 +3,9 @@ title: "Section 1242 - Enrollment by Board; standards and qualifications; suspen
 usc_title: 29
 usc_section: "1242"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1242"
-generated_at: "2026-12-20T13:09:13.901Z"
+generated_at: "2026-12-20T13:10:54.932Z"
 status: "active"
 ---
 

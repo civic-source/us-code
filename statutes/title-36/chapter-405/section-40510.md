@@ -3,9 +3,9 @@ title: "Section 40510 - Liability"
 usc_title: 36
 usc_section: "40510"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40510"
-generated_at: "2026-12-20T13:09:25.313Z"
+generated_at: "2026-12-20T13:11:04.984Z"
 status: "active"
 ---
 

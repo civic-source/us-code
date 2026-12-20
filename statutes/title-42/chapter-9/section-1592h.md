@@ -3,9 +3,9 @@ title: "Section 1592h - Conditions and requirements as to contracts; utilization
 usc_title: 42
 usc_section: "1592h"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1592h"
-generated_at: "2026-12-20T13:09:35.294Z"
+generated_at: "2026-12-20T13:11:16.704Z"
 status: "active"
 ---
 

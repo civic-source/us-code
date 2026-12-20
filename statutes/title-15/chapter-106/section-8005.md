@@ -3,9 +3,9 @@ title: "Section 8005 - Minimum State law requirements"
 usc_title: 15
 usc_section: "8005"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8005"
-generated_at: "2026-12-20T13:08:57.717Z"
+generated_at: "2026-12-20T13:10:39.097Z"
 status: "active"
 ---
 

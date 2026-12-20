@@ -3,9 +3,9 @@ title: "Section 671 - State plan for foster care and adoption assistance"
 usc_title: 42
 usc_section: "671"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 671"
-generated_at: "2026-12-20T13:09:34.587Z"
+generated_at: "2026-12-20T13:11:15.940Z"
 status: "active"
 ---
 

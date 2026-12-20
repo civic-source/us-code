@@ -3,9 +3,9 @@ title: "Section 113 - Residence of Members of Congress for State income tax laws
 usc_title: 4
 usc_section: "113"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 113"
-generated_at: "2026-12-20T13:08:41.374Z"
+generated_at: "2026-12-20T13:10:22.735Z"
 status: "active"
 ---
 

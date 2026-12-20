@@ -3,9 +3,9 @@ title: "Section 1738n - Consultations with Congress"
 usc_title: 7
 usc_section: "1738n"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1738n"
-generated_at: "2026-12-20T13:08:47.409Z"
+generated_at: "2026-12-20T13:10:28.779Z"
 status: "active"
 ---
 

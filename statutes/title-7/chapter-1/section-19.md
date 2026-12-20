@@ -3,9 +3,9 @@ title: "Section 19 - Consideration of costs and benefits and antitrust laws"
 usc_title: 7
 usc_section: "19"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 19"
-generated_at: "2026-12-20T13:08:47.156Z"
+generated_at: "2026-12-20T13:10:28.526Z"
 status: "active"
 ---
 

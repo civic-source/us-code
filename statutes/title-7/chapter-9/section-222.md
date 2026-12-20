@@ -3,9 +3,9 @@ title: "Section 222 - Federal Trade Commission powers adopted for enforcement of
 usc_title: 7
 usc_section: "222"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 222"
-generated_at: "2026-12-20T13:08:47.213Z"
+generated_at: "2026-12-20T13:10:28.580Z"
 status: "active"
 ---
 

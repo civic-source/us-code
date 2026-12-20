@@ -3,9 +3,9 @@ title: "Section 5344 - Organizational structure; responsibilities of primary pro
 usc_title: 12
 usc_section: "5344"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5344"
-generated_at: "2026-12-20T13:08:55.771Z"
+generated_at: "2026-12-20T13:10:36.997Z"
 status: "active"
 ---
 

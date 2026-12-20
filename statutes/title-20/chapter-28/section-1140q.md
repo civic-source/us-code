@@ -3,9 +3,9 @@ title: "Section 1140q - National technical assistance center; coordinating cente
 usc_title: 20
 usc_section: "1140q"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1140q"
-generated_at: "2026-12-20T13:09:01.821Z"
+generated_at: "2026-12-20T13:10:44.022Z"
 status: "active"
 ---
 

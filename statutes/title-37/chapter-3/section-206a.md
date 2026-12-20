@@ -3,9 +3,9 @@ title: "Section 206a - Pay of members of reserve components for inactive-duty tr
 usc_title: 37
 usc_section: "206a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 206a"
-generated_at: "2026-12-20T13:09:22.976Z"
+generated_at: "2026-12-20T13:11:05.289Z"
 status: "active"
 ---
 

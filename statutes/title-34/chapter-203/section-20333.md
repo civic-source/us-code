@@ -3,9 +3,9 @@ title: "Section 20333 - Specialized technical assistance and training programs"
 usc_title: 34
 usc_section: "20333"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20333"
-generated_at: "2026-12-20T13:09:19.904Z"
+generated_at: "2026-12-20T13:11:01.603Z"
 status: "active"
 ---
 

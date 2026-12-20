@@ -3,9 +3,9 @@ title: "Section 2441 - Repealed. Pub. L. 105–362, title XIV, § 1401(b)(2), No
 usc_title: 19
 usc_section: "2441"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2441"
-generated_at: "2026-12-20T13:09:00.283Z"
+generated_at: "2026-12-20T13:10:42.372Z"
 status: "repealed"
 ---
 

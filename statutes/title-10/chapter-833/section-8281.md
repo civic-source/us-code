@@ -3,9 +3,9 @@ title: "Section 8281 - Members of the naval service in other United States hospi
 usc_title: 10
 usc_section: "8281"
 chapter: 833
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8281"
-generated_at: "2026-12-20T13:08:51.943Z"
+generated_at: "2026-12-20T13:10:33.174Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2502 - Vacancies"
 usc_title: 44
 usc_section: "2502"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2502"
-generated_at: "2026-12-20T13:09:28.234Z"
+generated_at: "2026-12-20T13:11:09.792Z"
 status: "active"
 ---
 

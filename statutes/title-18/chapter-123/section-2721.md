@@ -3,9 +3,9 @@ title: "Section 2721 - Prohibition on release and use of certain personal inform
 usc_title: 18
 usc_section: "2721"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2721"
-generated_at: "2026-12-20T13:09:02.924Z"
+generated_at: "2026-12-20T13:10:41.407Z"
 status: "active"
 ---
 

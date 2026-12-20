@@ -3,9 +3,9 @@ title: "Section 71 - Repealed. Pub. L. 115–97, title I, § 11051(b)(1)(B), Dec
 usc_title: 26
 usc_section: "71"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 71"
-generated_at: "2026-12-20T13:09:16.938Z"
+generated_at: "2026-12-20T13:10:58.276Z"
 status: "repealed"
 ---
 

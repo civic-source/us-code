@@ -3,9 +3,9 @@ title: "Section 179p - National Film Registry Collection of Library of Congress"
 usc_title: 2
 usc_section: "179p"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 179p"
-generated_at: "2026-12-20T13:08:42.149Z"
+generated_at: "2026-12-20T13:10:23.439Z"
 status: "active"
 ---
 

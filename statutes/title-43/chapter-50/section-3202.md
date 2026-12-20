@@ -3,9 +3,9 @@ title: "Section 3202 - Water storage, groundwater storage, and conveyance projec
 usc_title: 43
 usc_section: "3202"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 3202"
-generated_at: "2026-12-20T13:09:27.460Z"
+generated_at: "2026-12-20T13:11:09.475Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2351 - Finding; policy"
 usc_title: 21
 usc_section: "2351"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2351"
-generated_at: "2026-12-20T13:09:08.003Z"
+generated_at: "2026-12-20T13:10:50.245Z"
 status: "active"
 ---
 

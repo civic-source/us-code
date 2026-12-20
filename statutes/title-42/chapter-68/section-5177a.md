@@ -3,9 +3,9 @@ title: "Section 5177a - Emergency grants to assist low-income migrant and season
 usc_title: 42
 usc_section: "5177a"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5177a"
-generated_at: "2026-12-20T13:09:35.745Z"
+generated_at: "2026-12-20T13:11:17.157Z"
 status: "active"
 ---
 

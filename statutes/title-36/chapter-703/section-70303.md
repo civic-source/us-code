@@ -3,9 +3,9 @@ title: "Section 70303 - Purposes"
 usc_title: 36
 usc_section: "70303"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70303"
-generated_at: "2026-12-20T13:09:25.327Z"
+generated_at: "2026-12-20T13:11:04.994Z"
 status: "active"
 ---
 

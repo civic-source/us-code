@@ -3,9 +3,9 @@ title: "Section 1534 - Land acquisition"
 usc_title: 16
 usc_section: "1534"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1534"
-generated_at: "2026-12-20T13:09:05.060Z"
+generated_at: "2026-12-20T13:10:46.347Z"
 status: "active"
 ---
 

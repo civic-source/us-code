@@ -3,9 +3,9 @@ title: "Section 7011 - Organization"
 usc_title: 10
 usc_section: "7011"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7011"
-generated_at: "2026-12-20T13:08:51.850Z"
+generated_at: "2026-12-20T13:10:33.077Z"
 status: "active"
 ---
 

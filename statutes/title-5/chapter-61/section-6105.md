@@ -3,9 +3,9 @@ title: "Section 6105 - Closing of Executive departments"
 usc_title: 5
 usc_section: "6105"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6105"
-generated_at: "2026-12-20T13:08:43.474Z"
+generated_at: "2026-12-20T13:10:24.826Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 563a - Acquisition justification and reports"
 usc_title: 6
 usc_section: "563a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 563a"
-generated_at: "2026-12-20T13:08:45.802Z"
+generated_at: "2026-12-20T13:10:27.157Z"
 status: "active"
 ---
 

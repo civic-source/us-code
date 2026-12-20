@@ -3,9 +3,9 @@ title: "Section 5925 - Post differentials"
 usc_title: 5
 usc_section: "5925"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5925"
-generated_at: "2026-12-20T13:08:43.465Z"
+generated_at: "2026-12-20T13:10:24.819Z"
 status: "active"
 ---
 

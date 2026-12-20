@@ -3,9 +3,9 @@ title: "Section 1384 - Authorization of appropriations"
 usc_title: 16
 usc_section: "1384"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1384"
-generated_at: "2026-12-20T13:09:05.029Z"
+generated_at: "2026-12-20T13:10:46.315Z"
 status: "active"
 ---
 

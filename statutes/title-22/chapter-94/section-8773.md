@@ -3,9 +3,9 @@ title: "Section 8773 - Report on membership of Iran in international organizatio
 usc_title: 22
 usc_section: "8773"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8773"
-generated_at: "2026-12-20T13:09:10.086Z"
+generated_at: "2026-12-20T13:10:52.188Z"
 status: "active"
 ---
 

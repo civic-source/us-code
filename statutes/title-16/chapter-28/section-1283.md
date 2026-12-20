@@ -3,9 +3,9 @@ title: "Section 1283 - Management policies"
 usc_title: 16
 usc_section: "1283"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1283"
-generated_at: "2026-12-20T13:09:05.018Z"
+generated_at: "2026-12-20T13:10:46.304Z"
 status: "active"
 ---
 

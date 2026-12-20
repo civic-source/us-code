@@ -3,9 +3,9 @@ title: "Section 3596 - Implementation of a sentence of death"
 usc_title: 18
 usc_section: "3596"
 chapter: 228
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3596"
-generated_at: "2026-12-20T13:09:02.977Z"
+generated_at: "2026-12-20T13:10:41.455Z"
 status: "active"
 ---
 

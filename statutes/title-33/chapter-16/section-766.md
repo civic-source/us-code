@@ -3,9 +3,9 @@ title: "Section 766 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 1180
 usc_title: 33
 usc_section: "766"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 766"
-generated_at: "2026-12-20T13:09:21.434Z"
+generated_at: "2026-12-20T13:11:02.963Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6303 - Annual leave; accrual"
 usc_title: 5
 usc_section: "6303"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6303"
-generated_at: "2026-12-20T13:08:43.477Z"
+generated_at: "2026-12-20T13:10:24.831Z"
 status: "active"
 ---
 

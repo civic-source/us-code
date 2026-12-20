@@ -3,9 +3,9 @@ title: "Section 2902 - Objectives of records management"
 usc_title: 44
 usc_section: "2902"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2902"
-generated_at: "2026-12-20T13:09:28.236Z"
+generated_at: "2026-12-20T13:11:09.795Z"
 status: "active"
 ---
 

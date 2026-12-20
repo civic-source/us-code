@@ -3,9 +3,9 @@ title: "Section 3334i - Seedling investment in next-generation microelectronics 
 usc_title: 50
 usc_section: "3334i"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334i"
-generated_at: "2026-12-20T13:09:40.272Z"
+generated_at: "2026-12-20T13:11:21.131Z"
 status: "active"
 ---
 

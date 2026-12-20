@@ -3,9 +3,9 @@ title: "Section 4505 - Procurement of services: tracking of purchases"
 usc_title: 10
 usc_section: "4505"
 chapter: 341
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4505"
-generated_at: "2026-12-20T13:08:51.769Z"
+generated_at: "2026-12-20T13:10:33.000Z"
 status: "active"
 ---
 

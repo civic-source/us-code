@@ -3,9 +3,9 @@ title: "Section 71103 - Developing policy and recommending responsible Federal a
 usc_title: 51
 usc_section: "71103"
 chapter: 711
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 71103"
-generated_at: "2026-12-20T13:09:44.937Z"
+generated_at: "2026-12-20T13:11:25.845Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3164 - Persons detained or designated as being of high risk"
 usc_title: 18
 usc_section: "3164"
 chapter: 208
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3164"
-generated_at: "2026-12-20T13:09:02.944Z"
+generated_at: "2026-12-20T13:10:41.424Z"
 status: "active"
 ---
 

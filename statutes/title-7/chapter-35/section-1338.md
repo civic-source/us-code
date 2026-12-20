@@ -3,9 +3,9 @@ title: "Section 1338 - Transfer of quotas"
 usc_title: 7
 usc_section: "1338"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1338"
-generated_at: "2026-12-20T13:08:47.296Z"
+generated_at: "2026-12-20T13:10:28.664Z"
 status: "active"
 ---
 

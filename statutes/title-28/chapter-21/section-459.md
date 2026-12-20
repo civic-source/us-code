@@ -3,9 +3,9 @@ title: "Section 459 - Administration of oaths and acknowledgments"
 usc_title: 28
 usc_section: "459"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 459"
-generated_at: "2026-12-20T13:09:12.664Z"
+generated_at: "2026-12-20T13:10:54.016Z"
 status: "active"
 ---
 

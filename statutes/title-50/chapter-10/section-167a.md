@@ -3,9 +3,9 @@ title: "Section 167a - Authority of Secretary"
 usc_title: 50
 usc_section: "167a"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 167a"
-generated_at: "2026-12-20T13:09:40.056Z"
+generated_at: "2026-12-20T13:11:20.907Z"
 status: "active"
 ---
 

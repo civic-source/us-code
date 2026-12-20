@@ -3,9 +3,9 @@ title: "Section 106 - Annual appropriations"
 usc_title: 32
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 106"
-generated_at: "2026-12-20T13:09:20.003Z"
+generated_at: "2026-12-20T13:11:00.902Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5053 - Repealed. Pub. L. 94–293, § 5(b)(1), May 27, 1976, 90 
 usc_title: 42
 usc_section: "5053"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5053"
-generated_at: "2026-12-20T13:09:35.710Z"
+generated_at: "2026-12-20T13:11:17.122Z"
 status: "repealed"
 ---
 

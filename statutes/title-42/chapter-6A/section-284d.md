@@ -3,9 +3,9 @@ title: "Section 284d - Definitions"
 usc_title: 42
 usc_section: "284d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284d"
-generated_at: "2026-12-20T13:09:34.068Z"
+generated_at: "2026-12-20T13:11:15.471Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6302 - Restriction on use of funds to pay penalties under Clean 
 usc_title: 10
 usc_section: "6302"
 chapter: 607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6302"
-generated_at: "2026-12-20T13:08:51.843Z"
+generated_at: "2026-12-20T13:10:33.073Z"
 status: "active"
 ---
 

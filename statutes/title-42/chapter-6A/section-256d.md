@@ -3,9 +3,9 @@ title: "Section 256d - Breast and cervical cancer information"
 usc_title: 42
 usc_section: "256d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 256d"
-generated_at: "2026-12-20T13:09:34.006Z"
+generated_at: "2026-12-20T13:11:15.408Z"
 status: "active"
 ---
 

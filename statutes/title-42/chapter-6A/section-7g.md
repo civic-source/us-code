@@ -3,9 +3,9 @@ title: "Section 7g - National Biodefense Science Board and working groups"
 usc_title: 42
 usc_section: "7g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7g"
-generated_at: "2026-12-20T13:09:33.963Z"
+generated_at: "2026-12-20T13:11:15.372Z"
 status: "active"
 ---
 

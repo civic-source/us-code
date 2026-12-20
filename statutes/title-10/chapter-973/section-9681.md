@@ -3,9 +3,9 @@ title: "Section 9681 - Repealed. Pub. L. 114–328, div. A, title XII, § 1253(a
 usc_title: 10
 usc_section: "9681"
 chapter: 973
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9681"
-generated_at: "2026-12-20T13:08:52.081Z"
+generated_at: "2026-12-20T13:10:33.308Z"
 status: "repealed"
 ---
 

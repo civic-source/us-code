@@ -3,9 +3,9 @@ title: "Section 3497 - Account as evidence of embezzlement"
 usc_title: 18
 usc_section: "3497"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3497"
-generated_at: "2026-12-20T13:09:02.960Z"
+generated_at: "2026-12-20T13:10:41.442Z"
 status: "active"
 ---
 

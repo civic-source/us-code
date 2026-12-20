@@ -3,9 +3,9 @@ title: "Section 20141 - Services to victims"
 usc_title: 34
 usc_section: "20141"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20141"
-generated_at: "2026-12-20T13:09:19.896Z"
+generated_at: "2026-12-20T13:11:01.597Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12644 - Members physically not qualified for active duty: discha
 usc_title: 10
 usc_section: "12644"
 chapter: 1219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12644"
-generated_at: "2026-12-20T13:08:52.126Z"
+generated_at: "2026-12-20T13:10:33.358Z"
 status: "active"
 ---
 

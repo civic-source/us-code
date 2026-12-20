@@ -3,9 +3,9 @@ title: "Section 595 - Congressional oversight"
 usc_title: 28
 usc_section: "595"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 595"
-generated_at: "2026-12-20T13:09:12.700Z"
+generated_at: "2026-12-20T13:10:54.053Z"
 status: "active"
 ---
 

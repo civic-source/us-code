@@ -3,9 +3,9 @@ title: "Section 2218a - National Sea-Based Deterrence Fund"
 usc_title: 10
 usc_section: "2218a"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2218a"
-generated_at: "2026-12-20T13:08:51.452Z"
+generated_at: "2026-12-20T13:10:32.688Z"
 status: "active"
 ---
 

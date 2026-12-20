@@ -3,9 +3,9 @@ title: "Section 139 - Repealed. Pub. L. 85–857, § 14(4), (5), (26), Sept. 2, 
 usc_title: 24
 usc_section: "139"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 139"
-generated_at: "2026-12-20T13:09:08.044Z"
+generated_at: "2026-12-20T13:10:47.938Z"
 status: "repealed"
 ---
 

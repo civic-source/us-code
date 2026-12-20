@@ -3,9 +3,9 @@ title: "Section 1941 - Uniform"
 usc_title: 2
 usc_section: "1941"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1941"
-generated_at: "2026-12-20T13:08:42.256Z"
+generated_at: "2026-12-20T13:10:23.542Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2704 - Evaluation by Secretary of Transportation on utilization 
 usc_title: 15
 usc_section: "2704"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2704"
-generated_at: "2026-12-20T13:08:57.605Z"
+generated_at: "2026-12-20T13:10:38.982Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2770 - General authority"
 usc_title: 22
 usc_section: "2770"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2770"
-generated_at: "2026-12-20T13:09:09.804Z"
+generated_at: "2026-12-20T13:10:51.924Z"
 status: "active"
 ---
 

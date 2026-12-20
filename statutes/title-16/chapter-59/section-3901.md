@@ -3,9 +3,9 @@ title: "Section 3901 - Findings and statement of purpose"
 usc_title: 16
 usc_section: "3901"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3901"
-generated_at: "2026-12-20T13:09:05.211Z"
+generated_at: "2026-12-20T13:10:46.487Z"
 status: "active"
 ---
 

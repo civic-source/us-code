@@ -3,9 +3,9 @@ title: "Section 2085 - Advisory boards"
 usc_title: 2
 usc_section: "2085"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2085"
-generated_at: "2026-12-20T13:08:42.270Z"
+generated_at: "2026-12-20T13:10:23.558Z"
 status: "active"
 ---
 

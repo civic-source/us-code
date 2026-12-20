@@ -3,9 +3,9 @@ title: "Section 967 - Applications for Arkansas pipeline right of way"
 usc_title: 43
 usc_section: "967"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 967"
-generated_at: "2026-12-20T13:09:27.357Z"
+generated_at: "2026-12-20T13:11:09.372Z"
 status: "active"
 ---
 

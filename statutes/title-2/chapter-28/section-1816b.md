@@ -3,9 +3,9 @@ title: "Section 1816b - Architect of the Capitol, authority for personal service
 usc_title: 2
 usc_section: "1816b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1816b"
-generated_at: "2026-12-20T13:08:42.245Z"
+generated_at: "2026-12-20T13:10:23.527Z"
 status: "active"
 ---
 

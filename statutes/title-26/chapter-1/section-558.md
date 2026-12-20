@@ -3,9 +3,9 @@ title: "Section 558 - Repealed. Pub. L. 108–357, title IV, § 413(a)(1), Oct. 
 usc_title: 26
 usc_section: "558"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 558"
-generated_at: "2026-12-20T13:09:17.309Z"
+generated_at: "2026-12-20T13:10:58.690Z"
 status: "repealed"
 ---
 

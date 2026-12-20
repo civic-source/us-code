@@ -3,9 +3,9 @@ title: "Section 8298 - Limitations of time"
 usc_title: 10
 usc_section: "8298"
 chapter: 837
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8298"
-generated_at: "2026-12-20T13:08:51.946Z"
+generated_at: "2026-12-20T13:10:33.177Z"
 status: "active"
 ---
 

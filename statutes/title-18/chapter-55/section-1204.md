@@ -3,9 +3,9 @@ title: "Section 1204 - International parental kidnapping"
 usc_title: 18
 usc_section: "1204"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1204"
-generated_at: "2026-12-20T13:09:02.831Z"
+generated_at: "2026-12-20T13:10:41.313Z"
 status: "active"
 ---
 

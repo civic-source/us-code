@@ -3,9 +3,9 @@ title: "Section 8514 - Hurricane forecast improvement program"
 usc_title: 15
 usc_section: "8514"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8514"
-generated_at: "2026-12-20T13:08:57.724Z"
+generated_at: "2026-12-20T13:10:39.104Z"
 status: "active"
 ---
 

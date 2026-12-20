@@ -3,9 +3,9 @@ title: "Section 1706A - Remediation of medical service lines"
 usc_title: 38
 usc_section: "1706A"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1706A"
-generated_at: "2026-12-20T13:09:24.542Z"
+generated_at: "2026-12-20T13:11:06.554Z"
 status: "active"
 ---
 

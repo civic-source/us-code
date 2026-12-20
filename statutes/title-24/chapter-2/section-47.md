@@ -3,9 +3,9 @@ title: "Section 47 - Repealed. Pub. L. 101–189, div. A, title III, § 347(3), 
 usc_title: 24
 usc_section: "47"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 47"
-generated_at: "2026-12-20T13:09:08.043Z"
+generated_at: "2026-12-20T13:10:47.935Z"
 status: "repealed"
 ---
 

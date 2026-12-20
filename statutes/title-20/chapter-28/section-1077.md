@@ -3,9 +3,9 @@ title: "Section 1077 - Eligibility of student borrowers and terms of federally i
 usc_title: 20
 usc_section: "1077"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1077"
-generated_at: "2026-12-20T13:09:01.709Z"
+generated_at: "2026-12-20T13:10:43.877Z"
 status: "active"
 ---
 

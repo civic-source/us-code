@@ -3,9 +3,9 @@ title: "Section 15207 - Consultation requirement"
 usc_title: 42
 usc_section: "15207"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15207"
-generated_at: "2026-12-20T13:09:36.343Z"
+generated_at: "2026-12-20T13:11:17.793Z"
 status: "active"
 ---
 

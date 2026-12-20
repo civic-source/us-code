@@ -3,9 +3,9 @@ title: "Section 1503 - Nonpartisan candidacies permitted"
 usc_title: 5
 usc_section: "1503"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1503"
-generated_at: "2026-12-20T13:08:43.292Z"
+generated_at: "2026-12-20T13:10:24.642Z"
 status: "active"
 ---
 

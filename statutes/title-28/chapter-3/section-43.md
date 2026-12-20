@@ -3,9 +3,9 @@ title: "Section 43 - Creation and composition of courts"
 usc_title: 28
 usc_section: "43"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 43"
-generated_at: "2026-12-20T13:09:12.604Z"
+generated_at: "2026-12-20T13:10:53.964Z"
 status: "active"
 ---
 

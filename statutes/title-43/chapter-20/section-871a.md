@@ -3,9 +3,9 @@ title: "Section 871a - Repealed. Pub. L. 94–579, title VII, § 705(a), Oct. 21
 usc_title: 43
 usc_section: "871a"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 871a"
-generated_at: "2026-12-20T13:09:27.347Z"
+generated_at: "2026-12-20T13:11:09.365Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 33 - Unauthorized representation as practitioner"
 usc_title: 35
 usc_section: "33"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 33"
-generated_at: "2026-12-20T13:09:20.755Z"
+generated_at: "2026-12-20T13:11:00.814Z"
 status: "active"
 ---
 

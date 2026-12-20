@@ -3,9 +3,9 @@ title: "Section 24323 - Prohibition on smoking on Amtrak trains"
 usc_title: 49
 usc_section: "24323"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24323"
-generated_at: "2026-12-20T13:09:42.644Z"
+generated_at: "2026-12-20T13:11:23.923Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 935 - Utilization of services of State and local agencies"
 usc_title: 30
 usc_section: "935"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 935"
-generated_at: "2026-12-20T13:09:13.048Z"
+generated_at: "2026-12-20T13:10:55.438Z"
 status: "active"
 ---
 

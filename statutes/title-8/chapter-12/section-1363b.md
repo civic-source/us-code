@@ -3,9 +3,9 @@ title: "Section 1363b - Repealed. Pub. L. 105–277, div. A, § 101(b) [title I,
 usc_title: 8
 usc_section: "1363b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1363b"
-generated_at: "2026-12-20T13:08:45.356Z"
+generated_at: "2026-12-20T13:10:26.677Z"
 status: "repealed"
 ---
 

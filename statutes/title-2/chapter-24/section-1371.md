@@ -3,9 +3,9 @@ title: "Section 1371 - Study and recommendations regarding General Accounting Of
 usc_title: 2
 usc_section: "1371"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1371"
-generated_at: "2026-12-20T13:08:42.228Z"
+generated_at: "2026-12-20T13:10:23.509Z"
 status: "active"
 ---
 

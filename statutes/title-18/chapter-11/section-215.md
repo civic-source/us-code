@@ -3,9 +3,9 @@ title: "Section 215 - Receipt of commissions or gifts for procuring loans"
 usc_title: 18
 usc_section: "215"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 215"
-generated_at: "2026-12-20T13:09:02.750Z"
+generated_at: "2026-12-20T13:10:41.232Z"
 status: "active"
 ---
 

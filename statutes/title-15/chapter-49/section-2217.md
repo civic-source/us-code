@@ -3,9 +3,9 @@ title: "Section 2217 - Public access to information"
 usc_title: 15
 usc_section: "2217"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2217"
-generated_at: "2026-12-20T13:08:57.572Z"
+generated_at: "2026-12-20T13:10:38.950Z"
 status: "active"
 ---
 

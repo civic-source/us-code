@@ -3,9 +3,9 @@ title: "Section 278s - Manufacturing USA"
 usc_title: 15
 usc_section: "278s"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278s"
-generated_at: "2026-12-20T13:08:57.283Z"
+generated_at: "2026-12-20T13:10:38.660Z"
 status: "active"
 ---
 

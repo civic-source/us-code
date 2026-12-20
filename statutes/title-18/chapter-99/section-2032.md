@@ -3,9 +3,9 @@ title: "Section 2032 - Repealed. Pub. L. 99–646, § 87(c)(1), Nov. 10, 1986, 1
 usc_title: 18
 usc_section: "2032"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2032"
-generated_at: "2026-12-20T13:09:02.874Z"
+generated_at: "2026-12-20T13:10:41.356Z"
 status: "repealed"
 ---
 

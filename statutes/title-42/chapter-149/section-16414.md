@@ -3,9 +3,9 @@ title: "Section 16414 - National Power Plant Operations Technology and Education
 usc_title: 42
 usc_section: "16414"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16414"
-generated_at: "2026-12-20T13:09:36.398Z"
+generated_at: "2026-12-20T13:11:17.849Z"
 status: "active"
 ---
 

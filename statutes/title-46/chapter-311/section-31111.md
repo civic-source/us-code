@@ -3,9 +3,9 @@ title: "Section 31111 - Claims by nationals of foreign countries"
 usc_title: 46
 usc_section: "31111"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31111"
-generated_at: "2026-12-20T13:09:40.973Z"
+generated_at: "2026-12-20T13:11:21.901Z"
 status: "active"
 ---
 

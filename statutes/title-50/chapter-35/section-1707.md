@@ -3,9 +3,9 @@ title: "Section 1707 - Multinational economic embargoes against governments in a
 usc_title: 50
 usc_section: "1707"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1707"
-generated_at: "2026-12-20T13:09:40.125Z"
+generated_at: "2026-12-20T13:11:20.980Z"
 status: "active"
 ---
 

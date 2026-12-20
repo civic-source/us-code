@@ -3,9 +3,9 @@ title: "Section 315 - Relation to other proceedings or actions"
 usc_title: 35
 usc_section: "315"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 315"
-generated_at: "2026-12-20T13:09:20.785Z"
+generated_at: "2026-12-20T13:11:00.850Z"
 status: "active"
 ---
 

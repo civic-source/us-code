@@ -3,9 +3,9 @@ title: "Section 5552 - Lump-sum payment for accumulated and accrued leave on ent
 usc_title: 5
 usc_section: "5552"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5552"
-generated_at: "2026-12-20T13:08:43.438Z"
+generated_at: "2026-12-20T13:10:24.790Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1724 - Contracting positions: qualification requirements"
 usc_title: 10
 usc_section: "1724"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1724"
-generated_at: "2026-12-20T13:08:51.394Z"
+generated_at: "2026-12-20T13:10:32.628Z"
 status: "active"
 ---
 

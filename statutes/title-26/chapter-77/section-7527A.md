@@ -3,9 +3,9 @@ title: "Section 7527A - Advance payment of child tax credit"
 usc_title: 26
 usc_section: "7527A"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7527A"
-generated_at: "2026-12-20T13:09:18.001Z"
+generated_at: "2026-12-20T13:10:59.367Z"
 status: "active"
 ---
 

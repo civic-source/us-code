@@ -3,9 +3,9 @@ title: "Section 3181 - Authorization of appropriations"
 usc_title: 29
 usc_section: "3181"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3181"
-generated_at: "2026-12-20T13:09:13.970Z"
+generated_at: "2026-12-20T13:10:55.002Z"
 status: "active"
 ---
 

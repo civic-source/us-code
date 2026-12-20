@@ -3,9 +3,9 @@ title: "Section 87b - Prohibited acts"
 usc_title: 7
 usc_section: "87b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 87b"
-generated_at: "2026-12-20T13:08:47.170Z"
+generated_at: "2026-12-20T13:10:28.538Z"
 status: "active"
 ---
 

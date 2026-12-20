@@ -3,9 +3,9 @@ title: "Section 55102 - Transportation of merchandise"
 usc_title: 46
 usc_section: "55102"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55102"
-generated_at: "2026-12-20T13:09:41.054Z"
+generated_at: "2026-12-20T13:11:21.985Z"
 status: "active"
 ---
 

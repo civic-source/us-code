@@ -3,9 +3,9 @@ title: "Section 2202 - Prohibition on transfers to countries which support terro
 usc_title: 50
 usc_section: "2202"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2202"
-generated_at: "2026-12-20T13:09:40.165Z"
+generated_at: "2026-12-20T13:11:21.020Z"
 status: "active"
 ---
 

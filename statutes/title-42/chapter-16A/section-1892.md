@@ -3,9 +3,9 @@ title: "Section 1892 - Repealed. Pub. L. 95–224, § 10(a), Feb. 3, 1978, 92 St
 usc_title: 42
 usc_section: "1892"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1892"
-generated_at: "2026-12-20T13:09:35.383Z"
+generated_at: "2026-12-20T13:11:16.800Z"
 status: "repealed"
 ---
 

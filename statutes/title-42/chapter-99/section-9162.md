@@ -3,9 +3,9 @@ title: "Section 9162 - International negotiations"
 usc_title: 42
 usc_section: "9162"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9162"
-generated_at: "2026-12-20T13:09:36.080Z"
+generated_at: "2026-12-20T13:11:17.530Z"
 status: "active"
 ---
 

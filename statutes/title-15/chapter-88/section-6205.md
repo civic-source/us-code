@@ -3,9 +3,9 @@ title: "Section 6205 - Exception to certain disclosure restrictions"
 usc_title: 15
 usc_section: "6205"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6205"
-generated_at: "2026-12-20T13:08:57.675Z"
+generated_at: "2026-12-20T13:10:39.053Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1621g - Health services research"
 usc_title: 25
 usc_section: "1621g"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1621g"
-generated_at: "2026-12-20T13:09:10.758Z"
+generated_at: "2026-12-20T13:10:48.648Z"
 status: "active"
 ---
 

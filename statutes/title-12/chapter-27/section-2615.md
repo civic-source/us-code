@@ -3,9 +3,9 @@ title: "Section 2615 - Contracts and liens; validity"
 usc_title: 12
 usc_section: "2615"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2615"
-generated_at: "2026-12-20T13:08:55.665Z"
+generated_at: "2026-12-20T13:10:36.898Z"
 status: "active"
 ---
 

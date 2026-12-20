@@ -3,9 +3,9 @@ title: "Section 903 - Application of State law"
 usc_title: 21
 usc_section: "903"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 903"
-generated_at: "2026-12-20T13:09:07.966Z"
+generated_at: "2026-12-20T13:10:50.208Z"
 status: "active"
 ---
 

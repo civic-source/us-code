@@ -3,9 +3,9 @@ title: "Section 6 - Repealed. Pub. L. 100–516, § 12(a), Oct. 24, 1988, 102 St
 usc_title: 43
 usc_section: "6"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 6"
-generated_at: "2026-12-20T13:09:27.323Z"
+generated_at: "2026-12-20T13:11:09.342Z"
 status: "repealed"
 ---
 

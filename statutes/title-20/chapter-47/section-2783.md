@@ -3,9 +3,9 @@ title: "Section 2783 - Omitted"
 usc_title: 20
 usc_section: "2783"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2783"
-generated_at: "2026-12-20T13:09:01.897Z"
+generated_at: "2026-12-20T13:10:44.117Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1456 - Coordination and cooperation"
 usc_title: 16
 usc_section: "1456"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1456"
-generated_at: "2026-12-20T13:09:05.052Z"
+generated_at: "2026-12-20T13:10:46.339Z"
 status: "active"
 ---
 

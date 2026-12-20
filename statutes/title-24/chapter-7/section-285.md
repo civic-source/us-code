@@ -3,9 +3,9 @@ title: "Section 285 - Omitted"
 usc_title: 24
 usc_section: "285"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 285"
-generated_at: "2026-12-20T13:09:08.051Z"
+generated_at: "2026-12-20T13:10:47.967Z"
 status: "omitted"
 ---
 

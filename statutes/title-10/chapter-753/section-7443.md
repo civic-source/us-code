@@ -3,9 +3,9 @@ title: "Section 7443 - Cadets: appointment; to bring Corps to full strength"
 usc_title: 10
 usc_section: "7443"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7443"
-generated_at: "2026-12-20T13:08:51.890Z"
+generated_at: "2026-12-20T13:10:33.118Z"
 status: "active"
 ---
 

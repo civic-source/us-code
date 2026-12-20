@@ -3,9 +3,9 @@ title: "Section 301 - Preemption with respect to other laws"
 usc_title: 17
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 301"
-generated_at: "2026-12-20T13:08:59.366Z"
+generated_at: "2026-12-20T13:10:40.543Z"
 status: "active"
 ---
 

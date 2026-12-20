@@ -3,9 +3,9 @@ title: "Section 4017 - Investigations"
 usc_title: 16
 usc_section: "4017"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4017"
-generated_at: "2026-12-20T13:09:05.216Z"
+generated_at: "2026-12-20T13:10:46.491Z"
 status: "active"
 ---
 

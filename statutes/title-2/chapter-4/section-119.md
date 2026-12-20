@@ -3,9 +3,9 @@ title: "Section 119 - Transferred"
 usc_title: 2
 usc_section: "119"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 119"
-generated_at: "2026-12-20T13:08:42.127Z"
+generated_at: "2026-12-20T13:10:23.419Z"
 status: "transferred"
 ---
 

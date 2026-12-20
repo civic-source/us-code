@@ -3,9 +3,9 @@ title: "Section 4 - Standards and assurances for centers for independent living"
 usc_title: 29
 usc_section: "4"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 4"
-generated_at: "2026-12-20T13:09:13.829Z"
+generated_at: "2026-12-20T13:10:54.855Z"
 status: "active"
 ---
 

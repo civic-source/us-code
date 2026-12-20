@@ -3,9 +3,9 @@ title: "Section 5722 - Travel and transportation expenses of new appointees; pos
 usc_title: 5
 usc_section: "5722"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5722"
-generated_at: "2026-12-20T13:08:43.453Z"
+generated_at: "2026-12-20T13:10:24.806Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2207c - Annual report on work of agricultural experiment station
 usc_title: 7
 usc_section: "2207c"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2207c"
-generated_at: "2026-12-20T13:08:47.527Z"
+generated_at: "2026-12-20T13:10:28.895Z"
 status: "active"
 ---
 

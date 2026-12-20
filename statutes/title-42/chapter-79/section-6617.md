@@ -3,9 +3,9 @@ title: "Section 6617 - Coordination with other organizations"
 usc_title: 42
 usc_section: "6617"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6617"
-generated_at: "2026-12-20T13:09:35.873Z"
+generated_at: "2026-12-20T13:11:17.287Z"
 status: "active"
 ---
 

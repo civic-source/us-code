@@ -3,9 +3,9 @@ title: "Section 28502 - Surface Transportation Board mediation of trackage use r
 usc_title: 49
 usc_section: "28502"
 chapter: 285
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 28502"
-generated_at: "2026-12-20T13:09:42.656Z"
+generated_at: "2026-12-20T13:11:23.939Z"
 status: "active"
 ---
 

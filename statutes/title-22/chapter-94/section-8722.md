@@ -3,9 +3,9 @@ title: "Section 8722 - Imposition of sanctions with respect to provision of unde
 usc_title: 22
 usc_section: "8722"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8722"
-generated_at: "2026-12-20T13:09:10.083Z"
+generated_at: "2026-12-20T13:10:52.183Z"
 status: "active"
 ---
 

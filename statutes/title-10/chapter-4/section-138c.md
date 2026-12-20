@@ -3,9 +3,9 @@ title: "Section 138c - Repealed. Pub. L. 113–291, div. A, title IX, § 901(g)(
 usc_title: 10
 usc_section: "138c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 138c"
-generated_at: "2026-12-20T13:08:50.948Z"
+generated_at: "2026-12-20T13:10:32.164Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5502 - Payments to and supervision of fiduciaries"
 usc_title: 38
 usc_section: "5502"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5502"
-generated_at: "2026-12-20T13:09:24.776Z"
+generated_at: "2026-12-20T13:11:06.800Z"
 status: "active"
 ---
 

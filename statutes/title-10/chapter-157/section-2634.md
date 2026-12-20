@@ -3,9 +3,9 @@ title: "Section 2634 - Repealed. Pub. L. 113–66, div. A, title VI, § 621(g)(1
 usc_title: 10
 usc_section: "2634"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2634"
-generated_at: "2026-12-20T13:08:51.544Z"
+generated_at: "2026-12-20T13:10:32.779Z"
 status: "repealed"
 ---
 

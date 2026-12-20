@@ -3,9 +3,9 @@ title: "Section 2212 - Appointment and supervision of Chief Executive Officer fo
 usc_title: 2
 usc_section: "2212"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2212"
-generated_at: "2026-12-20T13:08:42.276Z"
+generated_at: "2026-12-20T13:10:23.564Z"
 status: "active"
 ---
 

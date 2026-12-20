@@ -3,9 +3,9 @@ title: "Section 6317 - Home State office space for Senators; lease of office spa
 usc_title: 2
 usc_section: "6317"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6317"
-generated_at: "2026-12-20T13:08:42.322Z"
+generated_at: "2026-12-20T13:10:23.610Z"
 status: "active"
 ---
 

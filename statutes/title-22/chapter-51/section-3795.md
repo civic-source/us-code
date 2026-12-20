@@ -3,9 +3,9 @@ title: "Section 3795 - Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(
 usc_title: 22
 usc_section: "3795"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3795"
-generated_at: "2026-12-20T13:09:09.867Z"
+generated_at: "2026-12-20T13:10:51.977Z"
 status: "repealed"
 ---
 

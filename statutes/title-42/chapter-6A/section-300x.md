@@ -3,9 +3,9 @@ title: "Section 300x - Formula grants to States"
 usc_title: 42
 usc_section: "300x"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300x"
-generated_at: "2026-12-20T13:09:34.273Z"
+generated_at: "2026-12-20T13:11:15.672Z"
 status: "active"
 ---
 

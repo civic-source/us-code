@@ -3,9 +3,9 @@ title: "Section 170a - Maximum amount available from Federal sources"
 usc_title: 24
 usc_section: "170a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 170a"
-generated_at: "2026-12-20T13:09:08.045Z"
+generated_at: "2026-12-20T13:10:47.939Z"
 status: "active"
 ---
 

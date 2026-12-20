@@ -3,9 +3,9 @@ title: "Section 3010 - Mailing of sexually oriented advertisements"
 usc_title: 39
 usc_section: "3010"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3010"
-generated_at: "2026-12-20T13:09:25.561Z"
+generated_at: "2026-12-20T13:11:04.545Z"
 status: "active"
 ---
 

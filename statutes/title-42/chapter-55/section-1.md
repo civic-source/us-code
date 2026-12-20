@@ -3,9 +3,9 @@ title: "Section 1 - Federal Permitting Improvement Steering Council"
 usc_title: 42
 usc_section: "1"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:35.676Z"
+generated_at: "2026-12-20T13:11:17.087Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 482 - Enforcement"
 usc_title: 29
 usc_section: "482"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 482"
-generated_at: "2026-12-20T13:09:13.785Z"
+generated_at: "2026-12-20T13:10:54.809Z"
 status: "active"
 ---
 

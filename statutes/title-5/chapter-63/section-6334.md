@@ -3,9 +3,9 @@ title: "Section 6334 - Donations of leave"
 usc_title: 5
 usc_section: "6334"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6334"
-generated_at: "2026-12-20T13:08:43.485Z"
+generated_at: "2026-12-20T13:10:24.839Z"
 status: "active"
 ---
 

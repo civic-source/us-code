@@ -3,9 +3,9 @@ title: "Section 2715a - Provision of information on certain violent crimes abroa
 usc_title: 22
 usc_section: "2715a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2715a"
-generated_at: "2026-12-20T13:09:09.777Z"
+generated_at: "2026-12-20T13:10:51.902Z"
 status: "active"
 ---
 

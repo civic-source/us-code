@@ -3,9 +3,9 @@ title: "Section 114 - Models, specimens"
 usc_title: 35
 usc_section: "114"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 114"
-generated_at: "2026-12-20T13:09:20.762Z"
+generated_at: "2026-12-20T13:11:00.827Z"
 status: "active"
 ---
 

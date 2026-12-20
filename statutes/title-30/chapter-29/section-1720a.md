@@ -3,9 +3,9 @@ title: "Section 1720a - Applicability of civil and criminal penalties to various
 usc_title: 30
 usc_section: "1720a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1720a"
-generated_at: "2026-12-20T13:09:13.091Z"
+generated_at: "2026-12-20T13:10:55.481Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6103 - Opening of bids"
 usc_title: 41
 usc_section: "6103"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6103"
-generated_at: "2026-12-20T13:09:27.859Z"
+generated_at: "2026-12-20T13:11:08.698Z"
 status: "active"
 ---
 

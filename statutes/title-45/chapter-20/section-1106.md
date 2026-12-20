@@ -3,9 +3,9 @@ title: "Section 1106 - Exemption from transfer taxes and fees; recordation"
 usc_title: 45
 usc_section: "1106"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1106"
-generated_at: "2026-12-20T13:09:36.976Z"
+generated_at: "2026-12-20T13:11:18.341Z"
 status: "active"
 ---
 

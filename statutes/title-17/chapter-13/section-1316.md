@@ -3,9 +3,9 @@ title: "Section 1316 - Fees"
 usc_title: 17
 usc_section: "1316"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1316"
-generated_at: "2026-12-20T13:08:59.385Z"
+generated_at: "2026-12-20T13:10:40.565Z"
 status: "active"
 ---
 

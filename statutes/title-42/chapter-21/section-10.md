@@ -3,9 +3,9 @@ title: "Section 10 - Posting of notices; penalties"
 usc_title: 42
 usc_section: "10"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10"
-generated_at: "2026-12-20T13:09:35.414Z"
+generated_at: "2026-12-20T13:11:16.831Z"
 status: "active"
 ---
 

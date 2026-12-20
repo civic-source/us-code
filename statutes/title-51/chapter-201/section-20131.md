@@ -3,9 +3,9 @@ title: "Section 20131 - Public access to information"
 usc_title: 51
 usc_section: "20131"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20131"
-generated_at: "2026-12-20T13:09:44.880Z"
+generated_at: "2026-12-20T13:11:25.780Z"
 status: "active"
 ---
 

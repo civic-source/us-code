@@ -3,9 +3,9 @@ title: "Section 3501 - Definitions"
 usc_title: 19
 usc_section: "3501"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3501"
-generated_at: "2026-12-20T13:09:00.327Z"
+generated_at: "2026-12-20T13:10:42.418Z"
 status: "active"
 ---
 

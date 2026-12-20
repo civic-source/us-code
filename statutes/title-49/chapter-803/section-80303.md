@@ -3,9 +3,9 @@ title: "Section 80303 - Seizure and forfeiture"
 usc_title: 49
 usc_section: "80303"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 80303"
-generated_at: "2026-12-20T13:09:43.100Z"
+generated_at: "2026-12-20T13:11:24.344Z"
 status: "active"
 ---
 

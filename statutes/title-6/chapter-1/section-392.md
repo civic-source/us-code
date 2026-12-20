@@ -3,9 +3,9 @@ title: "Section 392 - Personal services"
 usc_title: 6
 usc_section: "392"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 392"
-generated_at: "2026-12-20T13:08:45.783Z"
+generated_at: "2026-12-20T13:10:27.141Z"
 status: "active"
 ---
 

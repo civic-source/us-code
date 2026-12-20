@@ -3,9 +3,9 @@ title: "Section 4 - Purchase of specialty crops"
 usc_title: 7
 usc_section: "4"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4"
-generated_at: "2026-12-20T13:08:47.257Z"
+generated_at: "2026-12-20T13:10:28.624Z"
 status: "active"
 ---
 

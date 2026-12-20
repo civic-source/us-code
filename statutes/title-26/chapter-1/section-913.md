@@ -3,9 +3,9 @@ title: "Section 913 - Repealed. Pub. L. 97–34, title I, § 112(a), Aug. 13, 19
 usc_title: 26
 usc_section: "913"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 913"
-generated_at: "2026-12-20T13:09:17.416Z"
+generated_at: "2026-12-20T13:10:58.805Z"
 status: "repealed"
 ---
 

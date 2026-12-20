@@ -3,9 +3,9 @@ title: "Section 1783 - Subpoena of person in foreign country"
 usc_title: 28
 usc_section: "1783"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1783"
-generated_at: "2026-12-20T13:09:12.757Z"
+generated_at: "2026-12-20T13:10:54.115Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10412 - Specialized services for abused parents and their childr
 usc_title: 42
 usc_section: "10412"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10412"
-generated_at: "2026-12-20T13:09:36.172Z"
+generated_at: "2026-12-20T13:11:17.624Z"
 status: "active"
 ---
 

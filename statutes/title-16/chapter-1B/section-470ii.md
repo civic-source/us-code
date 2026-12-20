@@ -3,9 +3,9 @@ title: "Section 470ii - Rules and regulations; intergovernmental coordination"
 usc_title: 16
 usc_section: "470ii"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 470ii"
-generated_at: "2026-12-20T13:09:04.735Z"
+generated_at: "2026-12-20T13:10:46.057Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6306 - Review"
 usc_title: 15
 usc_section: "6306"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6306"
-generated_at: "2026-12-20T13:08:57.677Z"
+generated_at: "2026-12-20T13:10:39.055Z"
 status: "active"
 ---
 

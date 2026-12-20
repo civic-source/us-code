@@ -3,9 +3,9 @@ title: "Section 7297 - Cross references"
 usc_title: 42
 usc_section: "7297"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7297"
-generated_at: "2026-12-20T13:09:35.937Z"
+generated_at: "2026-12-20T13:11:17.351Z"
 status: "active"
 ---
 

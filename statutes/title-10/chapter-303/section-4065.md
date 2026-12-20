@@ -3,9 +3,9 @@ title: "Section 4065 - Omitted]"
 usc_title: 10
 usc_section: "4065"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4065"
-generated_at: "2026-12-20T13:08:51.734Z"
+generated_at: "2026-12-20T13:10:32.966Z"
 status: "omitted"
 ---
 

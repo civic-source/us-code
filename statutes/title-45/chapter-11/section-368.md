@@ -3,9 +3,9 @@ title: "Section 368 - Repealed. Pub. L. 104–251, § 5(c), Oct. 9, 1996, 110 St
 usc_title: 45
 usc_section: "368"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 368"
-generated_at: "2026-12-20T13:09:36.945Z"
+generated_at: "2026-12-20T13:11:18.313Z"
 status: "repealed"
 ---
 

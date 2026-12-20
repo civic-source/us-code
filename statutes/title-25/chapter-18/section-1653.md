@@ -3,9 +3,9 @@ title: "Section 1653 - Contracts and grants for provision of health care and ref
 usc_title: 25
 usc_section: "1653"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1653"
-generated_at: "2026-12-20T13:09:10.767Z"
+generated_at: "2026-12-20T13:10:48.658Z"
 status: "active"
 ---
 

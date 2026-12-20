@@ -3,9 +3,9 @@ title: "Section 2225 - Insider threat detection"
 usc_title: 10
 usc_section: "2225"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2225"
-generated_at: "2026-12-20T13:08:51.473Z"
+generated_at: "2026-12-20T13:10:32.708Z"
 status: "active"
 ---
 

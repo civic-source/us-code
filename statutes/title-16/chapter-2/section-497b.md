@@ -3,9 +3,9 @@ title: "Section 497b - Ski area permits"
 usc_title: 16
 usc_section: "497b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 497b"
-generated_at: "2026-12-20T13:09:04.745Z"
+generated_at: "2026-12-20T13:10:46.067Z"
 status: "active"
 ---
 

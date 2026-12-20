@@ -3,9 +3,9 @@ title: "Section 1074g - Pharmacy benefits program"
 usc_title: 10
 usc_section: "1074g"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1074g"
-generated_at: "2026-12-20T13:08:51.229Z"
+generated_at: "2026-12-20T13:10:32.469Z"
 status: "active"
 ---
 

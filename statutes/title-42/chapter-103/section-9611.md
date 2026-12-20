@@ -3,9 +3,9 @@ title: "Section 9611 - Uses of Fund"
 usc_title: 42
 usc_section: "9611"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9611"
-generated_at: "2026-12-20T13:09:36.094Z"
+generated_at: "2026-12-20T13:11:17.545Z"
 status: "active"
 ---
 

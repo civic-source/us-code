@@ -3,9 +3,9 @@ title: "Section 6e - Dealings by unregistered floor trader or broker prohibited"
 usc_title: 7
 usc_section: "6e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6e"
-generated_at: "2026-12-20T13:08:47.138Z"
+generated_at: "2026-12-20T13:10:28.505Z"
 status: "active"
 ---
 

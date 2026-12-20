@@ -3,9 +3,9 @@ title: "Section 212 - Right to amend; separability"
 usc_title: 12
 usc_section: "212"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 212"
-generated_at: "2026-12-20T13:08:55.306Z"
+generated_at: "2026-12-20T13:10:36.538Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70907 - Exclusive right to name,1 1 So in original. Probably sho
 usc_title: 36
 usc_section: "70907"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70907"
-generated_at: "2026-12-20T13:09:25.332Z"
+generated_at: "2026-12-20T13:11:05.003Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11 - Rules, regulations, and orders of Commission"
 usc_title: 15
 usc_section: "11"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 11"
-generated_at: "2026-12-20T13:08:57.247Z"
+generated_at: "2026-12-20T13:10:38.636Z"
 status: "active"
 ---
 

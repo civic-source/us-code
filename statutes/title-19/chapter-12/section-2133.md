@@ -3,9 +3,9 @@ title: "Section 2133 - Compensation authority"
 usc_title: 19
 usc_section: "2133"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2133"
-generated_at: "2026-12-20T13:09:00.229Z"
+generated_at: "2026-12-20T13:10:42.321Z"
 status: "active"
 ---
 

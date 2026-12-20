@@ -3,9 +3,9 @@ title: "Section 1458 - Secretary to exercise certain powers over Territories"
 usc_title: 43
 usc_section: "1458"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1458"
-generated_at: "2026-12-20T13:09:27.379Z"
+generated_at: "2026-12-20T13:11:09.397Z"
 status: "active"
 ---
 

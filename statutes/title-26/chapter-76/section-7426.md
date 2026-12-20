@@ -3,9 +3,9 @@ title: "Section 7426 - Civil actions by persons other than taxpayers"
 usc_title: 26
 usc_section: "7426"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7426"
-generated_at: "2026-12-20T13:09:17.978Z"
+generated_at: "2026-12-20T13:10:59.340Z"
 status: "active"
 ---
 

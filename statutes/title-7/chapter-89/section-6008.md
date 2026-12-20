@@ -3,9 +3,9 @@ title: "Section 6008 - Petition and review"
 usc_title: 7
 usc_section: "6008"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6008"
-generated_at: "2026-12-20T13:08:47.635Z"
+generated_at: "2026-12-20T13:10:29.003Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14504a - Unified Carrier Registration System plan and agreement"
 usc_title: 49
 usc_section: "14504a"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14504a"
-generated_at: "2026-12-20T13:09:42.576Z"
+generated_at: "2026-12-20T13:11:23.852Z"
 status: "active"
 ---
 

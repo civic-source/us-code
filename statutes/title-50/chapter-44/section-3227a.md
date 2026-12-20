@@ -3,9 +3,9 @@ title: "Section 3227a - Degree-granting authority"
 usc_title: 50
 usc_section: "3227a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3227a"
-generated_at: "2026-12-20T13:09:40.260Z"
+generated_at: "2026-12-20T13:11:21.116Z"
 status: "active"
 ---
 

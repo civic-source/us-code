@@ -3,9 +3,9 @@ title: "Section 55 - Alternative minimum tax imposed"
 usc_title: 26
 usc_section: "55"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 55"
-generated_at: "2026-12-20T13:09:16.922Z"
+generated_at: "2026-12-20T13:10:58.258Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 903 - Designation of Medal of Honor Flag"
 usc_title: 36
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 903"
-generated_at: "2026-12-20T13:09:25.268Z"
+generated_at: "2026-12-20T13:11:04.935Z"
 status: "active"
 ---
 

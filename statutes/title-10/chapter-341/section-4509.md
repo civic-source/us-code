@@ -3,9 +3,9 @@ title: "Section 4509 - Contracts for advisory and assistance services: cost comp
 usc_title: 10
 usc_section: "4509"
 chapter: 341
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4509"
-generated_at: "2026-12-20T13:08:51.771Z"
+generated_at: "2026-12-20T13:10:33.002Z"
 status: "active"
 ---
 

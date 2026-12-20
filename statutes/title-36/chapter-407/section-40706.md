@@ -3,9 +3,9 @@ title: "Section 40706 - Distribution of assets on dissolution"
 usc_title: 36
 usc_section: "40706"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40706"
-generated_at: "2026-12-20T13:09:25.314Z"
+generated_at: "2026-12-20T13:11:04.985Z"
 status: "active"
 ---
 

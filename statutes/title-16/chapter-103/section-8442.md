@@ -3,9 +3,9 @@ title: "Section 8442 - Improved recreation visitation data"
 usc_title: 16
 usc_section: "8442"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8442"
-generated_at: "2026-12-20T13:09:05.293Z"
+generated_at: "2026-12-20T13:10:46.571Z"
 status: "active"
 ---
 

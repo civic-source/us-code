@@ -3,9 +3,9 @@ title: "Section 1904 - Classified list of Government publications for selection 
 usc_title: 44
 usc_section: "1904"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1904"
-generated_at: "2026-12-20T13:09:28.219Z"
+generated_at: "2026-12-20T13:11:09.768Z"
 status: "active"
 ---
 

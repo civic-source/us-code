@@ -3,9 +3,9 @@ title: "Section 7701 - Appellate procedures"
 usc_title: 5
 usc_section: "7701"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7701"
-generated_at: "2026-12-20T13:08:43.510Z"
+generated_at: "2026-12-20T13:10:24.862Z"
 status: "active"
 ---
 

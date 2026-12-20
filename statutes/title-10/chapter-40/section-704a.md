@@ -3,9 +3,9 @@ title: "Section 704a - Administration of leave: prohibition on authorizing, gran
 usc_title: 10
 usc_section: "704a"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 704a"
-generated_at: "2026-12-20T13:08:51.095Z"
+generated_at: "2026-12-20T13:10:32.314Z"
 status: "active"
 ---
 

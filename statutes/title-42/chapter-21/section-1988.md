@@ -3,9 +3,9 @@ title: "Section 1988 - Proceedings in vindication of civil rights"
 usc_title: 42
 usc_section: "1988"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1988"
-generated_at: "2026-12-20T13:09:35.402Z"
+generated_at: "2026-12-20T13:11:16.816Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3734 - Repealed. Pub. L. 98–473, title II, § 605(c), Oct. 12,
 usc_title: 42
 usc_section: "3734"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3734"
-generated_at: "2026-12-20T13:09:35.621Z"
+generated_at: "2026-12-20T13:11:17.029Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1071 - Repealed. Pub. L. 104–7, § 2(a), Apr. 11, 1995, 109 St
 usc_title: 26
 usc_section: "1071"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1071"
-generated_at: "2026-12-20T13:09:17.455Z"
+generated_at: "2026-12-20T13:10:58.847Z"
 status: "repealed"
 ---
 

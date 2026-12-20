@@ -3,9 +3,9 @@ title: "Section 9505 - Paying for main pipes"
 usc_title: 40
 usc_section: "9505"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 9505"
-generated_at: "2026-12-20T13:09:23.438Z"
+generated_at: "2026-12-20T13:11:07.277Z"
 status: "active"
 ---
 

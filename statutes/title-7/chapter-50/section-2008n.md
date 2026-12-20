@@ -3,9 +3,9 @@ title: "Section 2008n - Repealed. Pub. L. 115–334, title VI, § 6601(a)(1)(C),
 usc_title: 7
 usc_section: "2008n"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2008n"
-generated_at: "2026-12-20T13:08:47.453Z"
+generated_at: "2026-12-20T13:10:28.823Z"
 status: "repealed"
 ---
 

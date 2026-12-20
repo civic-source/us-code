@@ -3,9 +3,9 @@ title: "Section 220502 - Organization"
 usc_title: 36
 usc_section: "220502"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220502"
-generated_at: "2026-12-20T13:09:25.401Z"
+generated_at: "2026-12-20T13:11:05.074Z"
 status: "active"
 ---
 

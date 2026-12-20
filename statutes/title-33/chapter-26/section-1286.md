@@ -3,9 +3,9 @@ title: "Section 1286 - Reimbursement and advanced construction"
 usc_title: 33
 usc_section: "1286"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1286"
-generated_at: "2026-12-20T13:09:21.490Z"
+generated_at: "2026-12-20T13:11:03.019Z"
 status: "active"
 ---
 

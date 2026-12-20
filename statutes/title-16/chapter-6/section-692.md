@@ -3,9 +3,9 @@ title: "Section 692 - Game sanctuaries or refuges in Ocala National Forest; crea
 usc_title: 16
 usc_section: "692"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 692"
-generated_at: "2026-12-20T13:09:04.838Z"
+generated_at: "2026-12-20T13:10:46.151Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1505 - Examinations"
 usc_title: 41
 usc_section: "1505"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1505"
-generated_at: "2026-12-20T13:09:27.812Z"
+generated_at: "2026-12-20T13:11:08.656Z"
 status: "active"
 ---
 

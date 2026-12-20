@@ -3,9 +3,9 @@ title: "Section 4115 - Timetable for approval of plan of action"
 usc_title: 12
 usc_section: "4115"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4115"
-generated_at: "2026-12-20T13:08:55.707Z"
+generated_at: "2026-12-20T13:10:36.937Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7708 - Facilities"
 usc_title: 20
 usc_section: "7708"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7708"
-generated_at: "2026-12-20T13:09:02.033Z"
+generated_at: "2026-12-20T13:10:44.271Z"
 status: "active"
 ---
 

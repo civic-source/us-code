@@ -3,9 +3,9 @@ title: "Section 25 - Repealed. Pub. L. 101–510, div. A, title XV, § 1532(a), 
 usc_title: 24
 usc_section: "25"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 25"
-generated_at: "2026-12-20T13:09:08.042Z"
+generated_at: "2026-12-20T13:10:47.934Z"
 status: "repealed"
 ---
 

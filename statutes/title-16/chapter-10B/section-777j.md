@@ -3,9 +3,9 @@ title: "Section 777j - Repealed. Pub. L. 89–348, § 1(14), Nov. 8, 1965, 79 St
 usc_title: 16
 usc_section: "777j"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777j"
-generated_at: "2026-12-20T13:09:04.892Z"
+generated_at: "2026-12-20T13:10:46.190Z"
 status: "repealed"
 ---
 

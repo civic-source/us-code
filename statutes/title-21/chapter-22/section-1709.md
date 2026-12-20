@@ -3,9 +3,9 @@ title: "Section 1709 - Repealed. Pub. L. 109–469, title XI, § 1101(a), Dec. 2
 usc_title: 21
 usc_section: "1709"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1709"
-generated_at: "2026-12-20T13:09:07.991Z"
+generated_at: "2026-12-20T13:10:50.234Z"
 status: "repealed"
 ---
 

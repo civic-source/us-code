@@ -3,9 +3,9 @@ title: "Section 790 - Repealed. Pub. L. 91–346, § 5(d)(3)(B), July 20, 1970, 
 usc_title: 20
 usc_section: "790"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 790"
-generated_at: "2026-12-20T13:09:01.629Z"
+generated_at: "2026-12-20T13:10:43.765Z"
 status: "repealed"
 ---
 

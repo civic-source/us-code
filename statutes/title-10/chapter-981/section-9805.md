@@ -3,9 +3,9 @@ title: "Section 9805 - Repealed. Pub. L. 86–533, § 1(7)(A), June 29, 1960, 74
 usc_title: 10
 usc_section: "9805"
 chapter: 981
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9805"
-generated_at: "2026-12-20T13:08:52.085Z"
+generated_at: "2026-12-20T13:10:33.313Z"
 status: "repealed"
 ---
 

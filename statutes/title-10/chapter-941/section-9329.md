@@ -3,9 +3,9 @@ title: "Section 9329 - Computation of retired pay: law applicable"
 usc_title: 10
 usc_section: "9329"
 chapter: 941
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9329"
-generated_at: "2026-12-20T13:08:52.051Z"
+generated_at: "2026-12-20T13:10:33.282Z"
 status: "active"
 ---
 

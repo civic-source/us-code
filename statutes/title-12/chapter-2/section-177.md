@@ -3,9 +3,9 @@ title: "Section 177 - Repealed. Pub. L. 103–325, title VI, § 602(e)(24)–(31
 usc_title: 12
 usc_section: "177"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 177"
-generated_at: "2026-12-20T13:08:55.303Z"
+generated_at: "2026-12-20T13:10:36.535Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 473 - Grants for improvements to meat and poultry facilities to 
 usc_title: 21
 usc_section: "473"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 473"
-generated_at: "2026-12-20T13:09:07.921Z"
+generated_at: "2026-12-20T13:10:50.166Z"
 status: "active"
 ---
 

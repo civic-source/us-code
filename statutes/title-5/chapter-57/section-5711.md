@@ -3,9 +3,9 @@ title: "Section 5711 - Authority for telework travel expenses programs"
 usc_title: 5
 usc_section: "5711"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5711"
-generated_at: "2026-12-20T13:08:43.452Z"
+generated_at: "2026-12-20T13:10:24.806Z"
 status: "active"
 ---
 

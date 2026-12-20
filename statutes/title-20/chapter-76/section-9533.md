@@ -3,9 +3,9 @@ title: "Section 9533 - Duties"
 usc_title: 20
 usc_section: "9533"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9533"
-generated_at: "2026-12-20T13:09:02.061Z"
+generated_at: "2026-12-20T13:10:44.305Z"
 status: "active"
 ---
 

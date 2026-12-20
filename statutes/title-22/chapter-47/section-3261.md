@@ -3,9 +3,9 @@ title: "Section 3261 - Congressional declaration of policy; Presidential report 
 usc_title: 22
 usc_section: "3261"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3261"
-generated_at: "2026-12-20T13:09:09.837Z"
+generated_at: "2026-12-20T13:10:51.951Z"
 status: "active"
 ---
 

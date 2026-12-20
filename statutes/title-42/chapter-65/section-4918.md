@@ -3,9 +3,9 @@ title: "Section 4918 - Authorization of appropriations"
 usc_title: 42
 usc_section: "4918"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4918"
-generated_at: "2026-12-20T13:09:35.698Z"
+generated_at: "2026-12-20T13:11:17.110Z"
 status: "active"
 ---
 

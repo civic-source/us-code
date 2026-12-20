@@ -3,9 +3,9 @@ title: "Section 3549 - Repealed. Pub. L. 113–283, § 2(a), Dec. 18, 2014, 128 
 usc_title: 44
 usc_section: "3549"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3549"
-generated_at: "2026-12-20T13:09:28.258Z"
+generated_at: "2026-12-20T13:11:09.812Z"
 status: "repealed"
 ---
 

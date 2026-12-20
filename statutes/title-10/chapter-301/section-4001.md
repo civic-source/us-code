@@ -3,9 +3,9 @@ title: "Section 4001 - Research and development projects"
 usc_title: 10
 usc_section: "4001"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4001"
-generated_at: "2026-12-20T13:08:51.716Z"
+generated_at: "2026-12-20T13:10:32.946Z"
 status: "active"
 ---
 

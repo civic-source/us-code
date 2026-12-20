@@ -3,9 +3,9 @@ title: "Section 1505 - Documents to be published in Federal Register"
 usc_title: 44
 usc_section: "1505"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1505"
-generated_at: "2026-12-20T13:09:28.208Z"
+generated_at: "2026-12-20T13:11:09.765Z"
 status: "active"
 ---
 

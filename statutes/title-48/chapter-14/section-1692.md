@@ -3,9 +3,9 @@ title: "Section 1692 - Comprehensive annual financial report by chief executives
 usc_title: 48
 usc_section: "1692"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1692"
-generated_at: "2026-12-20T13:09:38.713Z"
+generated_at: "2026-12-20T13:11:20.132Z"
 status: "active"
 ---
 

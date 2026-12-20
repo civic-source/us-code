@@ -3,9 +3,9 @@ title: "Section 71104 - Planetary radar"
 usc_title: 51
 usc_section: "71104"
 chapter: 711
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 71104"
-generated_at: "2026-12-20T13:09:44.937Z"
+generated_at: "2026-12-20T13:11:25.845Z"
 status: "active"
 ---
 

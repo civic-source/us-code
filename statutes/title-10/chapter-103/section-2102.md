@@ -3,9 +3,9 @@ title: "Section 2102 - Establishment"
 usc_title: 10
 usc_section: "2102"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2102"
-generated_at: "2026-12-20T13:08:51.422Z"
+generated_at: "2026-12-20T13:10:32.657Z"
 status: "active"
 ---
 

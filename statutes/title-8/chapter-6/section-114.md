@@ -3,9 +3,9 @@ title: "Section 114 - Omitted"
 usc_title: 8
 usc_section: "114"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 114"
-generated_at: "2026-12-20T13:08:45.228Z"
+generated_at: "2026-12-20T13:10:26.542Z"
 status: "omitted"
 ---
 

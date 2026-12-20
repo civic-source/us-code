@@ -3,9 +3,9 @@ title: "Section 671b - Members: service extension when Congress is not in sessio
 usc_title: 10
 usc_section: "671b"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 671b"
-generated_at: "2026-12-20T13:08:51.090Z"
+generated_at: "2026-12-20T13:10:32.310Z"
 status: "active"
 ---
 

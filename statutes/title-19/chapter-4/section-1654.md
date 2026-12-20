@@ -3,9 +3,9 @@ title: "Section 1654 - Short title"
 usc_title: 19
 usc_section: "1654"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1654"
-generated_at: "2026-12-20T13:09:00.179Z"
+generated_at: "2026-12-20T13:10:42.267Z"
 status: "active"
 ---
 

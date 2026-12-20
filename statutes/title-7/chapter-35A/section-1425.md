@@ -3,9 +3,9 @@ title: "Section 1425 - Producer rights and liabilities"
 usc_title: 7
 usc_section: "1425"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1425"
-generated_at: "2026-12-20T13:08:47.318Z"
+generated_at: "2026-12-20T13:10:28.686Z"
 status: "active"
 ---
 

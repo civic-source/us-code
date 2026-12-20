@@ -3,9 +3,9 @@ title: "Section 1521 - Posthumous commissions"
 usc_title: 10
 usc_section: "1521"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1521"
-generated_at: "2026-12-20T13:08:51.354Z"
+generated_at: "2026-12-20T13:10:32.589Z"
 status: "active"
 ---
 

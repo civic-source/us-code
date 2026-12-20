@@ -3,9 +3,9 @@ title: "Section 10450 - Costs for criminal charges and protection orders"
 usc_title: 34
 usc_section: "10450"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10450"
-generated_at: "2026-12-20T13:09:19.810Z"
+generated_at: "2026-12-20T13:11:01.509Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1009 - Repealed. Oct. 31, 1951, ch. 655, § 56(d), 65 Stat. 729"
 usc_title: 48
 usc_section: "1009"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1009"
-generated_at: "2026-12-20T13:09:38.682Z"
+generated_at: "2026-12-20T13:11:20.096Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 566a - Repealed. Pub. L. 92–288, § 3(b), May 5, 1972, 86 Stat
 usc_title: 16
 usc_section: "566a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 566a"
-generated_at: "2026-12-20T13:09:04.781Z"
+generated_at: "2026-12-20T13:10:46.100Z"
 status: "repealed"
 ---
 

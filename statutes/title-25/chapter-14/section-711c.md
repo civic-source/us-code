@@ -3,9 +3,9 @@ title: "Section 711c - Omitted"
 usc_title: 25
 usc_section: "711c"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 711c"
-generated_at: "2026-12-20T13:09:10.722Z"
+generated_at: "2026-12-20T13:10:48.613Z"
 status: "omitted"
 ---
 

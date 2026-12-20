@@ -3,9 +3,9 @@ title: "Section 615 - Information furnished to selection boards"
 usc_title: 10
 usc_section: "615"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 615"
-generated_at: "2026-12-20T13:08:51.072Z"
+generated_at: "2026-12-20T13:10:32.290Z"
 status: "active"
 ---
 

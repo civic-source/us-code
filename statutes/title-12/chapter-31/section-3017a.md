@@ -3,9 +3,9 @@ title: "Section 3017a - Class A notes as paid-in capital of the Bank"
 usc_title: 12
 usc_section: "3017a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3017a"
-generated_at: "2026-12-20T13:08:55.675Z"
+generated_at: "2026-12-20T13:10:36.905Z"
 status: "active"
 ---
 

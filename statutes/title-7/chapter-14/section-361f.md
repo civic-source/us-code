@@ -3,9 +3,9 @@ title: "Section 361f - Publications of experiment stations; free mailing"
 usc_title: 7
 usc_section: "361f"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 361f"
-generated_at: "2026-12-20T13:08:47.225Z"
+generated_at: "2026-12-20T13:10:28.592Z"
 status: "active"
 ---
 

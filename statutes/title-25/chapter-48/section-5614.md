@@ -3,9 +3,9 @@ title: "Section 5614 - Forest land management and surface leasing activities"
 usc_title: 25
 usc_section: "5614"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5614"
-generated_at: "2026-12-20T13:09:10.908Z"
+generated_at: "2026-12-20T13:10:48.792Z"
 status: "active"
 ---
 

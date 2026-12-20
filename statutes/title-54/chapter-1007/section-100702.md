@@ -3,9 +3,9 @@ title: "Section 100702 - Research mandate"
 usc_title: 54
 usc_section: "100702"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100702"
-generated_at: "2026-12-20T13:09:44.678Z"
+generated_at: "2026-12-20T13:11:26.053Z"
 status: "active"
 ---
 

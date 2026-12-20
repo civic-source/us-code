@@ -3,9 +3,9 @@ title: "Section 1238 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(35), N
 usc_title: 26
 usc_section: "1238"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1238"
-generated_at: "2026-12-20T13:09:17.465Z"
+generated_at: "2026-12-20T13:10:58.860Z"
 status: "repealed"
 ---
 

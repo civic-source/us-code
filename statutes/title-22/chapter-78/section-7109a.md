@@ -3,9 +3,9 @@ title: "Section 7109a - Research on domestic and international trafficking in pe
 usc_title: 22
 usc_section: "7109a"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7109a"
-generated_at: "2026-12-20T13:09:10.028Z"
+generated_at: "2026-12-20T13:10:52.119Z"
 status: "active"
 ---
 

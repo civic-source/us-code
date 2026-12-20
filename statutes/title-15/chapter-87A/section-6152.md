@@ -3,9 +3,9 @@ title: "Section 6152 - Telemarketing Sales Rule; do-not-call registry fees"
 usc_title: 15
 usc_section: "6152"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6152"
-generated_at: "2026-12-20T13:08:57.674Z"
+generated_at: "2026-12-20T13:10:39.052Z"
 status: "active"
 ---
 

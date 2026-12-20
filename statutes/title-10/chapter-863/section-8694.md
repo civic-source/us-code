@@ -3,9 +3,9 @@ title: "Section 8694 - Annual report on ship maintenance"
 usc_title: 10
 usc_section: "8694"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8694"
-generated_at: "2026-12-20T13:08:51.993Z"
+generated_at: "2026-12-20T13:10:33.223Z"
 status: "active"
 ---
 

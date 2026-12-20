@@ -3,9 +3,9 @@ title: "Section 40132 - National strategic plan for aviation workforce developme
 usc_title: 49
 usc_section: "40132"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40132"
-generated_at: "2026-12-20T13:09:42.792Z"
+generated_at: "2026-12-20T13:11:24.076Z"
 status: "active"
 ---
 

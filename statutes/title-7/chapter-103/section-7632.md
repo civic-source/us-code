@@ -3,9 +3,9 @@ title: "Section 7632 - Specialty crop research initiative"
 usc_title: 7
 usc_section: "7632"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7632"
-generated_at: "2026-12-20T13:08:47.696Z"
+generated_at: "2026-12-20T13:10:29.065Z"
 status: "active"
 ---
 

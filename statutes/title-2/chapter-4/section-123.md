@@ -3,9 +3,9 @@ title: "Section 123 - Repealed. June 27, 1956, ch. 453, § 105(m), 70 Stat. 372"
 usc_title: 2
 usc_section: "123"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 123"
-generated_at: "2026-12-20T13:08:42.128Z"
+generated_at: "2026-12-20T13:10:23.419Z"
 status: "repealed"
 ---
 

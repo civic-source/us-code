@@ -3,9 +3,9 @@ title: "Section 2267 - New York Bight study"
 usc_title: 33
 usc_section: "2267"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2267"
-generated_at: "2026-12-20T13:09:21.576Z"
+generated_at: "2026-12-20T13:11:03.106Z"
 status: "active"
 ---
 

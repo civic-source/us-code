@@ -3,9 +3,9 @@ title: "Section 5325 - Identification required to purchase certain monetary inst
 usc_title: 31
 usc_section: "5325"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5325"
-generated_at: "2026-12-20T13:09:20.605Z"
+generated_at: "2026-12-20T13:11:02.252Z"
 status: "active"
 ---
 

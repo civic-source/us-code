@@ -3,9 +3,9 @@ title: "Section 123 - Repealed. Feb. 23, 1931, ch. 276, § 22, 46 Stat. 1210, ef
 usc_title: 22
 usc_section: "123"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 123"
-generated_at: "2026-12-20T13:09:09.368Z"
+generated_at: "2026-12-20T13:10:51.554Z"
 status: "repealed"
 ---
 

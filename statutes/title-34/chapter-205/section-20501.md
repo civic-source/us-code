@@ -3,9 +3,9 @@ title: "Section 20501 - National coordination of AMBER Alert communications netw
 usc_title: 34
 usc_section: "20501"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20501"
-generated_at: "2026-12-20T13:09:19.905Z"
+generated_at: "2026-12-20T13:11:01.604Z"
 status: "active"
 ---
 

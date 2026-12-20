@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 119–60, div. H, title LXXXIV, § 8408(a)
 usc_title: 33
 usc_section: "1"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:21.629Z"
+generated_at: "2026-12-20T13:11:03.158Z"
 status: "repealed"
 ---
 

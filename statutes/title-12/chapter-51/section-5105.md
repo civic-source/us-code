@@ -3,9 +3,9 @@ title: "Section 5105 - Standards for State license renewal"
 usc_title: 12
 usc_section: "5105"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5105"
-generated_at: "2026-12-20T13:08:55.757Z"
+generated_at: "2026-12-20T13:10:36.983Z"
 status: "active"
 ---
 

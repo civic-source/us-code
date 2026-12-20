@@ -3,9 +3,9 @@ title: "Section 3025 - Examination and audit"
 usc_title: 12
 usc_section: "3025"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3025"
-generated_at: "2026-12-20T13:08:55.675Z"
+generated_at: "2026-12-20T13:10:36.906Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60128 - Dumping within pipeline rights-of-way"
 usc_title: 49
 usc_section: "60128"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 60128"
-generated_at: "2026-12-20T13:09:43.090Z"
+generated_at: "2026-12-20T13:11:24.331Z"
 status: "active"
 ---
 

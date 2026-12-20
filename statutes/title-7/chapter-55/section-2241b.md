@@ -3,9 +3,9 @@ title: "Section 2241b - Purchase of seeds and plants for distribution"
 usc_title: 7
 usc_section: "2241b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2241b"
-generated_at: "2026-12-20T13:08:47.532Z"
+generated_at: "2026-12-20T13:10:28.900Z"
 status: "active"
 ---
 

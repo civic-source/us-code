@@ -3,9 +3,9 @@ title: "Section 971a - Alaskan lands within highway, telephone, and pipeline wit
 usc_title: 43
 usc_section: "971a"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 971a"
-generated_at: "2026-12-20T13:09:27.357Z"
+generated_at: "2026-12-20T13:11:09.372Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2763 - Credit sales"
 usc_title: 22
 usc_section: "2763"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2763"
-generated_at: "2026-12-20T13:09:09.800Z"
+generated_at: "2026-12-20T13:10:51.920Z"
 status: "active"
 ---
 

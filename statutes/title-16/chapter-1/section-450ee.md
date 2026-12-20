@@ -3,9 +3,9 @@ title: "Section 450ee - Fort Sumter National Monument; establishment"
 usc_title: 16
 usc_section: "450ee"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450ee"
-generated_at: "2026-12-20T13:09:04.636Z"
+generated_at: "2026-12-20T13:10:45.959Z"
 status: "active"
 ---
 

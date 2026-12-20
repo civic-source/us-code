@@ -3,9 +3,9 @@ title: "Section 1397e - Administrative and fiscal accountability"
 usc_title: 42
 usc_section: "1397e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397e"
-generated_at: "2026-12-20T13:09:35.166Z"
+generated_at: "2026-12-20T13:11:16.581Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11111 - Establishment"
 usc_title: 34
 usc_section: "11111"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11111"
-generated_at: "2026-12-20T13:09:19.834Z"
+generated_at: "2026-12-20T13:11:01.533Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3556 - Federal information security incident center"
 usc_title: 44
 usc_section: "3556"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3556"
-generated_at: "2026-12-20T13:09:28.262Z"
+generated_at: "2026-12-20T13:11:09.820Z"
 status: "active"
 ---
 

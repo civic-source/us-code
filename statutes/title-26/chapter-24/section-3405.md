@@ -3,9 +3,9 @@ title: "Section 3405 - Special rules for pensions, annuities, and certain other 
 usc_title: 26
 usc_section: "3405"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3405"
-generated_at: "2026-12-20T13:09:17.615Z"
+generated_at: "2026-12-20T13:10:59.017Z"
 status: "active"
 ---
 

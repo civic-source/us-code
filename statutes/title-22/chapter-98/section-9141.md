@@ -3,9 +3,9 @@ title: "Section 9141 - Authorization for judicial training on international pare
 usc_title: 22
 usc_section: "9141"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9141"
-generated_at: "2026-12-20T13:09:10.100Z"
+generated_at: "2026-12-20T13:10:52.203Z"
 status: "active"
 ---
 

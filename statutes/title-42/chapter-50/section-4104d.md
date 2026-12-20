@@ -3,9 +3,9 @@ title: "Section 4104d - National Flood Mitigation Fund"
 usc_title: 42
 usc_section: "4104d"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4104d"
-generated_at: "2026-12-20T13:09:35.654Z"
+generated_at: "2026-12-20T13:11:17.065Z"
 status: "active"
 ---
 

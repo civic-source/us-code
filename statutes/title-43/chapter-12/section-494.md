@@ -3,9 +3,9 @@ title: "Section 494 - Pecuniary penalty for nonpayment of operation charge"
 usc_title: 43
 usc_section: "494"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 494"
-generated_at: "2026-12-20T13:09:27.313Z"
+generated_at: "2026-12-20T13:11:09.331Z"
 status: "active"
 ---
 

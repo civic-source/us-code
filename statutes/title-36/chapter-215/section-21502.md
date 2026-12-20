@@ -3,9 +3,9 @@ title: "Section 21502 - Purpose"
 usc_title: 36
 usc_section: "21502"
 chapter: 215
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21502"
-generated_at: "2026-12-20T13:09:25.291Z"
+generated_at: "2026-12-20T13:11:04.954Z"
 status: "active"
 ---
 

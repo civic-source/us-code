@@ -3,9 +3,9 @@ title: "Section 2341 - Definitions"
 usc_title: 18
 usc_section: "2341"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2341"
-generated_at: "2026-12-20T13:09:02.908Z"
+generated_at: "2026-12-20T13:10:41.389Z"
 status: "active"
 ---
 

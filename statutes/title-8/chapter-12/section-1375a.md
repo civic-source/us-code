@@ -3,9 +3,9 @@ title: "Section 1375a - Domestic violence information and resources for immigran
 usc_title: 8
 usc_section: "1375a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1375a"
-generated_at: "2026-12-20T13:08:45.360Z"
+generated_at: "2026-12-20T13:10:26.681Z"
 status: "active"
 ---
 

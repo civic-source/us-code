@@ -3,9 +3,9 @@ title: "Section 5235 - Bottling of alcohol for industrial purposes"
 usc_title: 26
 usc_section: "5235"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5235"
-generated_at: "2026-12-20T13:09:17.764Z"
+generated_at: "2026-12-20T13:10:59.128Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 212a - Restriction of passports for sex tourism"
 usc_title: 22
 usc_section: "212a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 212a"
-generated_at: "2026-12-20T13:09:09.370Z"
+generated_at: "2026-12-20T13:10:51.556Z"
 status: "active"
 ---
 

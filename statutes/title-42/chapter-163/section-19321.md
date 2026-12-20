@@ -3,9 +3,9 @@ title: "Section 19321 - Special hiring authority for scientific, engineering, an
 usc_title: 42
 usc_section: "19321"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19321"
-generated_at: "2026-12-20T13:09:36.508Z"
+generated_at: "2026-12-20T13:11:17.959Z"
 status: "active"
 ---
 

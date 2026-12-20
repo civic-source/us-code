@@ -3,9 +3,9 @@ title: "Section 5817 - Powers of Administrator"
 usc_title: 42
 usc_section: "5817"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5817"
-generated_at: "2026-12-20T13:09:35.799Z"
+generated_at: "2026-12-20T13:11:17.212Z"
 status: "active"
 ---
 

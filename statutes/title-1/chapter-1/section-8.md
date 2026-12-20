@@ -3,9 +3,9 @@ title: "Section 8 - “Person”, “human being”, “child”, and “individ
 usc_title: 1
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 8"
-generated_at: "2026-12-20T13:08:41.424Z"
+generated_at: "2026-12-20T13:10:23.651Z"
 status: "active"
 ---
 

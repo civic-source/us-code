@@ -3,9 +3,9 @@ title: "Section 4 - Institute for Rural Partnerships"
 usc_title: 7
 usc_section: "4"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4"
-generated_at: "2026-12-20T13:08:47.525Z"
+generated_at: "2026-12-20T13:10:28.893Z"
 status: "active"
 ---
 

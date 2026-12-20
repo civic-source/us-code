@@ -3,9 +3,9 @@ title: "Section 5205 - Disaster grant closeout procedures"
 usc_title: 42
 usc_section: "5205"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5205"
-generated_at: "2026-12-20T13:09:35.761Z"
+generated_at: "2026-12-20T13:11:17.173Z"
 status: "active"
 ---
 

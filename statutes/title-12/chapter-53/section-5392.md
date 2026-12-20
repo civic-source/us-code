@@ -3,9 +3,9 @@ title: "Section 5392 - Prohibition of circumvention and prevention of conflicts 
 usc_title: 12
 usc_section: "5392"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5392"
-generated_at: "2026-12-20T13:08:55.783Z"
+generated_at: "2026-12-20T13:10:37.011Z"
 status: "active"
 ---
 

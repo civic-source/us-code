@@ -3,9 +3,9 @@ title: "Section 1063 - Obstruction of settlement on or transit over public lands
 usc_title: 43
 usc_section: "1063"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1063"
-generated_at: "2026-12-20T13:09:27.359Z"
+generated_at: "2026-12-20T13:11:09.374Z"
 status: "active"
 ---
 

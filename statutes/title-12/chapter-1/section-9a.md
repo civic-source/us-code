@@ -3,9 +3,9 @@ title: "Section 9a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat
 usc_title: 12
 usc_section: "9a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 9a"
-generated_at: "2026-12-20T13:08:55.288Z"
+generated_at: "2026-12-20T13:10:36.520Z"
 status: "repealed"
 ---
 

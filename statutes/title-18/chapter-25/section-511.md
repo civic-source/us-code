@@ -3,9 +3,9 @@ title: "Section 511 - Altering or removing motor vehicle identification numbers"
 usc_title: 18
 usc_section: "511"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 511"
-generated_at: "2026-12-20T13:09:02.765Z"
+generated_at: "2026-12-20T13:10:41.250Z"
 status: "active"
 ---
 

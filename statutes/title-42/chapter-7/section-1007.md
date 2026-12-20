@@ -3,9 +3,9 @@ title: "Section 1007 - Representative payees"
 usc_title: 42
 usc_section: "1007"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1007"
-generated_at: "2026-12-20T13:09:34.629Z"
+generated_at: "2026-12-20T13:11:15.980Z"
 status: "active"
 ---
 

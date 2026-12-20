@@ -3,9 +3,9 @@ title: "Section 4713a - Guarantees for bonds and notes issued for community or e
 usc_title: 12
 usc_section: "4713a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4713a"
-generated_at: "2026-12-20T13:08:55.737Z"
+generated_at: "2026-12-20T13:10:36.972Z"
 status: "active"
 ---
 

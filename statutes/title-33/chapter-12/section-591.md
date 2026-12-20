@@ -3,9 +3,9 @@ title: "Section 591 - Condemnation, purchase, and donation of land and materials
 usc_title: 33
 usc_section: "591"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 591"
-generated_at: "2026-12-20T13:09:21.406Z"
+generated_at: "2026-12-20T13:11:02.934Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9034 - Repayment of loans"
 usc_title: 7
 usc_section: "9034"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9034"
-generated_at: "2026-12-20T13:08:47.756Z"
+generated_at: "2026-12-20T13:10:29.119Z"
 status: "active"
 ---
 

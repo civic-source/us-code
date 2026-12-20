@@ -3,9 +3,9 @@ title: "Section 1395 - Tax laws continued; tax on sugar"
 usc_title: 48
 usc_section: "1395"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1395"
-generated_at: "2026-12-20T13:09:38.688Z"
+generated_at: "2026-12-20T13:11:20.106Z"
 status: "active"
 ---
 

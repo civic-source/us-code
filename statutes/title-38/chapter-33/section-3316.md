@@ -3,9 +3,9 @@ title: "Section 3316 - Supplemental educational assistance: members with critica
 usc_title: 38
 usc_section: "3316"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3316"
-generated_at: "2026-12-20T13:09:24.669Z"
+generated_at: "2026-12-20T13:11:06.690Z"
 status: "active"
 ---
 

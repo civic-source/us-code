@@ -3,9 +3,9 @@ title: "Section 10411 - AUKUS partnership oversight and accountability framework
 usc_title: 22
 usc_section: "10411"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10411"
-generated_at: "2026-12-20T13:09:10.143Z"
+generated_at: "2026-12-20T13:10:52.242Z"
 status: "active"
 ---
 

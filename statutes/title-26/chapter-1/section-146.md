@@ -3,9 +3,9 @@ title: "Section 146 - Volume cap"
 usc_title: 26
 usc_section: "146"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 146"
-generated_at: "2026-12-20T13:09:17.007Z"
+generated_at: "2026-12-20T13:10:58.348Z"
 status: "active"
 ---
 

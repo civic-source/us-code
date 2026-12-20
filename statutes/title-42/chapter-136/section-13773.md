@@ -3,9 +3,9 @@ title: "Section 13773 - Transferred"
 usc_title: 42
 usc_section: "13773"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13773"
-generated_at: "2026-12-20T13:09:36.322Z"
+generated_at: "2026-12-20T13:11:17.773Z"
 status: "transferred"
 ---
 

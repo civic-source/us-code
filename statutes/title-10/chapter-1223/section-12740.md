@@ -3,9 +3,9 @@ title: "Section 12740 - Eligibility: denial upon certain punitive discharges or 
 usc_title: 10
 usc_section: "12740"
 chapter: 1223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12740"
-generated_at: "2026-12-20T13:08:52.134Z"
+generated_at: "2026-12-20T13:10:33.365Z"
 status: "active"
 ---
 

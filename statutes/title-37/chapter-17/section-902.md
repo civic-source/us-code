@@ -3,9 +3,9 @@ title: "Section 902 - Pay of crews of wrecked or lost naval vessels"
 usc_title: 37
 usc_section: "902"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 902"
-generated_at: "2026-12-20T13:09:23.059Z"
+generated_at: "2026-12-20T13:11:05.376Z"
 status: "active"
 ---
 

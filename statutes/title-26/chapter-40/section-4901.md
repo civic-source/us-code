@@ -3,9 +3,9 @@ title: "Section 4901 - Payment of tax"
 usc_title: 26
 usc_section: "4901"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4901"
-generated_at: "2026-12-20T13:09:17.709Z"
+generated_at: "2026-12-20T13:10:59.073Z"
 status: "active"
 ---
 

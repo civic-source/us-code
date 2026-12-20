@@ -3,9 +3,9 @@ title: "Section 76k - Powers of Board"
 usc_title: 20
 usc_section: "76k"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76k"
-generated_at: "2026-12-20T13:09:01.597Z"
+generated_at: "2026-12-20T13:10:43.725Z"
 status: "active"
 ---
 

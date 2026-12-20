@@ -3,9 +3,9 @@ title: "Section 3414 - Office of Elementary and Secondary Education; inclusion o
 usc_title: 20
 usc_section: "3414"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3414"
-generated_at: "2026-12-20T13:09:01.910Z"
+generated_at: "2026-12-20T13:10:44.137Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6108 - Statistical publications and studies"
 usc_title: 26
 usc_section: "6108"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6108"
-generated_at: "2026-12-20T13:09:17.849Z"
+generated_at: "2026-12-20T13:10:59.213Z"
 status: "active"
 ---
 

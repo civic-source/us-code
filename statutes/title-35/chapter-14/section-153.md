@@ -3,9 +3,9 @@ title: "Section 153 - How issued"
 usc_title: 35
 usc_section: "153"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 153"
-generated_at: "2026-12-20T13:09:20.768Z"
+generated_at: "2026-12-20T13:11:00.833Z"
 status: "active"
 ---
 

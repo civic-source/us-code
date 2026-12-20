@@ -3,9 +3,9 @@ title: "Section 788a - Omitted"
 usc_title: 25
 usc_section: "788a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 788a"
-generated_at: "2026-12-20T13:09:10.725Z"
+generated_at: "2026-12-20T13:10:48.616Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153713 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "153713"
 chapter: 1537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153713"
-generated_at: "2026-12-20T13:09:25.381Z"
+generated_at: "2026-12-20T13:11:05.053Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3704 - Health and safety standards in building trades and constr
 usc_title: 40
 usc_section: "3704"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3704"
-generated_at: "2026-12-20T13:09:23.405Z"
+generated_at: "2026-12-20T13:11:07.244Z"
 status: "active"
 ---
 

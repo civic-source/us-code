@@ -3,9 +3,9 @@ title: "Section 12211 - Officers: Army National Guard of the United States"
 usc_title: 10
 usc_section: "12211"
 chapter: 1205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12211"
-generated_at: "2026-12-20T13:08:52.114Z"
+generated_at: "2026-12-20T13:10:33.342Z"
 status: "active"
 ---
 

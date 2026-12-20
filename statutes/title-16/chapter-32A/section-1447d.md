@@ -3,9 +3,9 @@ title: "Section 1447d - Research grant program"
 usc_title: 16
 usc_section: "1447d"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1447d"
-generated_at: "2026-12-20T13:09:05.049Z"
+generated_at: "2026-12-20T13:10:46.335Z"
 status: "active"
 ---
 

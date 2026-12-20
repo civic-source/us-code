@@ -3,9 +3,9 @@ title: "Section 216d - Severability"
 usc_title: 12
 usc_section: "216d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 216d"
-generated_at: "2026-12-20T13:08:55.308Z"
+generated_at: "2026-12-20T13:10:36.540Z"
 status: "active"
 ---
 

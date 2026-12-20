@@ -3,9 +3,9 @@ title: "Section 931 - Benefits under State workmen’s compensation laws"
 usc_title: 30
 usc_section: "931"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 931"
-generated_at: "2026-12-20T13:09:13.046Z"
+generated_at: "2026-12-20T13:10:55.436Z"
 status: "active"
 ---
 

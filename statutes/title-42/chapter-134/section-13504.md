@@ -3,9 +3,9 @@ title: "Section 13504 - Math and science education program"
 usc_title: 42
 usc_section: "13504"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13504"
-generated_at: "2026-12-20T13:09:36.316Z"
+generated_at: "2026-12-20T13:11:17.767Z"
 status: "active"
 ---
 

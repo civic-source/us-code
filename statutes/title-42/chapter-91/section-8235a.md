@@ -3,9 +3,9 @@ title: "Section 8235a - Approval of plans for prototype residential energy effic
 usc_title: 42
 usc_section: "8235a"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8235a"
-generated_at: "2026-12-20T13:09:36.042Z"
+generated_at: "2026-12-20T13:11:17.456Z"
 status: "active"
 ---
 

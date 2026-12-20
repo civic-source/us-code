@@ -3,9 +3,9 @@ title: "Section 773 - Transferred"
 usc_title: 33
 usc_section: "773"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 773"
-generated_at: "2026-12-20T13:09:21.435Z"
+generated_at: "2026-12-20T13:11:02.963Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5872 - Transfer of personnel"
 usc_title: 42
 usc_section: "5872"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5872"
-generated_at: "2026-12-20T13:09:35.805Z"
+generated_at: "2026-12-20T13:11:17.217Z"
 status: "active"
 ---
 

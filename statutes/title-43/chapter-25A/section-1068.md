@@ -3,9 +3,9 @@ title: "Section 1068 - Lands held in adverse possession; issuance of patent; res
 usc_title: 43
 usc_section: "1068"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1068"
-generated_at: "2026-12-20T13:09:27.359Z"
+generated_at: "2026-12-20T13:11:09.374Z"
 status: "active"
 ---
 

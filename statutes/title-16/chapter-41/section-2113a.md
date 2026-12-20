@@ -3,9 +3,9 @@ title: "Section 2113a - Good neighbor authority"
 usc_title: 16
 usc_section: "2113a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2113a"
-generated_at: "2026-12-20T13:09:05.138Z"
+generated_at: "2026-12-20T13:10:46.413Z"
 status: "active"
 ---
 

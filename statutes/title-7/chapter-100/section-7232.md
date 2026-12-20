@@ -3,9 +3,9 @@ title: "Section 7232 - Loan rates for marketing assistance loans"
 usc_title: 7
 usc_section: "7232"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7232"
-generated_at: "2026-12-20T13:08:47.672Z"
+generated_at: "2026-12-20T13:10:29.039Z"
 status: "active"
 ---
 

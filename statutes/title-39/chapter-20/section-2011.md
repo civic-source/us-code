@@ -3,9 +3,9 @@ title: "Section 2011 - Provisions relating to competitive products"
 usc_title: 39
 usc_section: "2011"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2011"
-generated_at: "2026-12-20T13:09:25.557Z"
+generated_at: "2026-12-20T13:11:04.540Z"
 status: "active"
 ---
 

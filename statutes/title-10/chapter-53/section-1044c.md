@@ -3,9 +3,9 @@ title: "Section 1044c - Advance medical directives of members and dependents: re
 usc_title: 10
 usc_section: "1044c"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1044c"
-generated_at: "2026-12-20T13:08:51.185Z"
+generated_at: "2026-12-20T13:10:32.425Z"
 status: "active"
 ---
 

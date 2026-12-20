@@ -3,9 +3,9 @@ title: "Section 9702 - Definitions"
 usc_title: 42
 usc_section: "9702"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9702"
-generated_at: "2026-12-20T13:09:36.109Z"
+generated_at: "2026-12-20T13:11:17.561Z"
 status: "active"
 ---
 

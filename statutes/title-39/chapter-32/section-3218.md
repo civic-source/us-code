@@ -3,9 +3,9 @@ title: "Section 3218 - Franked mail for survivors of Members of Congress"
 usc_title: 39
 usc_section: "3218"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3218"
-generated_at: "2026-12-20T13:09:25.567Z"
+generated_at: "2026-12-20T13:11:04.550Z"
 status: "active"
 ---
 

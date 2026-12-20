@@ -3,9 +3,9 @@ title: "Section 1692l - Administrative enforcement"
 usc_title: 15
 usc_section: "1692l"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1692l"
-generated_at: "2026-12-20T13:08:57.532Z"
+generated_at: "2026-12-20T13:10:38.909Z"
 status: "active"
 ---
 

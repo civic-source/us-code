@@ -3,9 +3,9 @@ title: "Section 1663 - Acknowledgment of deeds"
 usc_title: 48
 usc_section: "1663"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1663"
-generated_at: "2026-12-20T13:09:38.710Z"
+generated_at: "2026-12-20T13:11:20.130Z"
 status: "active"
 ---
 

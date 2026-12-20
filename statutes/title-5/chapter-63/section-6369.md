@@ -3,9 +3,9 @@ title: "Section 6369 - Restoration of transferred leave"
 usc_title: 5
 usc_section: "6369"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6369"
-generated_at: "2026-12-20T13:08:43.487Z"
+generated_at: "2026-12-20T13:10:24.841Z"
 status: "active"
 ---
 

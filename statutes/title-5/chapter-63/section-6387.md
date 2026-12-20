@@ -3,9 +3,9 @@ title: "Section 6387 - Regulations"
 usc_title: 5
 usc_section: "6387"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6387"
-generated_at: "2026-12-20T13:08:43.488Z"
+generated_at: "2026-12-20T13:10:24.842Z"
 status: "active"
 ---
 

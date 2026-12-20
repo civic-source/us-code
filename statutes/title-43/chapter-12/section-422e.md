@@ -3,9 +3,9 @@ title: "Section 422e - Contract requirements"
 usc_title: 43
 usc_section: "422e"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422e"
-generated_at: "2026-12-20T13:09:27.300Z"
+generated_at: "2026-12-20T13:11:09.323Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1522 - Limitations on export provisions of section 185(u) of tit
 usc_title: 33
 usc_section: "1522"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1522"
-generated_at: "2026-12-20T13:09:21.544Z"
+generated_at: "2026-12-20T13:11:03.074Z"
 status: "active"
 ---
 

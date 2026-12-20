@@ -3,9 +3,9 @@ title: "Section 30124 - Nonuse of safety belts"
 usc_title: 49
 usc_section: "30124"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30124"
-generated_at: "2026-12-20T13:09:42.672Z"
+generated_at: "2026-12-20T13:11:23.951Z"
 status: "active"
 ---
 

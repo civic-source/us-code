@@ -3,9 +3,9 @@ title: "Section 300110 - Annual report and audit"
 usc_title: 36
 usc_section: "300110"
 chapter: 3001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 300110"
-generated_at: "2026-12-20T13:09:25.422Z"
+generated_at: "2026-12-20T13:11:05.096Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 24 - Duties of the Secretary"
 usc_title: 16
 usc_section: "24"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 24"
-generated_at: "2026-12-20T13:09:05.197Z"
+generated_at: "2026-12-20T13:10:46.475Z"
 status: "active"
 ---
 

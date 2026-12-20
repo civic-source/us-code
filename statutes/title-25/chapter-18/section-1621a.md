@@ -3,9 +3,9 @@ title: "Section 1621a - Catastrophic Health Emergency Fund"
 usc_title: 25
 usc_section: "1621a"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1621a"
-generated_at: "2026-12-20T13:09:10.756Z"
+generated_at: "2026-12-20T13:10:48.646Z"
 status: "active"
 ---
 

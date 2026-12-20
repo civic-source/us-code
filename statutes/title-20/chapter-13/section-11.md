@@ -3,9 +3,9 @@ title: "Section 11 - Repealed. Pub. L. 95–561, title I, § 101(c), Nov. 1, 197
 usc_title: 20
 usc_section: "11"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 11"
-generated_at: "2026-12-20T13:09:01.622Z"
+generated_at: "2026-12-20T13:10:43.752Z"
 status: "repealed"
 ---
 

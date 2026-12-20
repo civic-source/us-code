@@ -3,9 +3,9 @@ title: "Section 3527 - Additional authority of Attorney General"
 usc_title: 18
 usc_section: "3527"
 chapter: 224
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3527"
-generated_at: "2026-12-20T13:09:02.966Z"
+generated_at: "2026-12-20T13:10:41.446Z"
 status: "active"
 ---
 

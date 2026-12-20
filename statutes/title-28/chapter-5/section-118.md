@@ -3,9 +3,9 @@ title: "Section 118 - Pennsylvania"
 usc_title: 28
 usc_section: "118"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 118"
-generated_at: "2026-12-20T13:09:12.620Z"
+generated_at: "2026-12-20T13:10:53.974Z"
 status: "active"
 ---
 

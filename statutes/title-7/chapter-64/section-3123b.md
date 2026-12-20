@@ -3,9 +3,9 @@ title: "Section 3123b - Repealed. Pub. L. 115–334, title VII, § 7105, Dec. 20
 usc_title: 7
 usc_section: "3123b"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3123b"
-generated_at: "2026-12-20T13:08:47.563Z"
+generated_at: "2026-12-20T13:10:28.931Z"
 status: "repealed"
 ---
 

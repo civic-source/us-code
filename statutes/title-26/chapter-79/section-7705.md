@@ -3,9 +3,9 @@ title: "Section 7705 - Certified professional employer organizations"
 usc_title: 26
 usc_section: "7705"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7705"
-generated_at: "2026-12-20T13:09:18.025Z"
+generated_at: "2026-12-20T13:10:59.389Z"
 status: "active"
 ---
 

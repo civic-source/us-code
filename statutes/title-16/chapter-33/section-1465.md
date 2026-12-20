@@ -3,9 +3,9 @@ title: "Section 1465 - Appeals to the Secretary"
 usc_title: 16
 usc_section: "1465"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1465"
-generated_at: "2026-12-20T13:09:05.056Z"
+generated_at: "2026-12-20T13:10:46.343Z"
 status: "active"
 ---
 

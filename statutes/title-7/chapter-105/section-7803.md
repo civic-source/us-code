@@ -3,9 +3,9 @@ title: "Section 7803 - Issuance of orders"
 usc_title: 7
 usc_section: "7803"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7803"
-generated_at: "2026-12-20T13:08:47.707Z"
+generated_at: "2026-12-20T13:10:29.075Z"
 status: "active"
 ---
 

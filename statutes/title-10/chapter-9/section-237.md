@@ -3,9 +3,9 @@ title: "Section 237 - Embedded mental health providers of the reserve components
 usc_title: 10
 usc_section: "237"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 237"
-generated_at: "2026-12-20T13:08:50.985Z"
+generated_at: "2026-12-20T13:10:32.204Z"
 status: "active"
 ---
 

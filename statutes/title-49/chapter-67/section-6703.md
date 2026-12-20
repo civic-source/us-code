@@ -3,9 +3,9 @@ title: "Section 6703 - National culvert removal, replacement, and restoration gr
 usc_title: 49
 usc_section: "6703"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 6703"
-generated_at: "2026-12-20T13:09:42.546Z"
+generated_at: "2026-12-20T13:11:23.801Z"
 status: "active"
 ---
 

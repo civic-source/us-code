@@ -3,9 +3,9 @@ title: "Section 6642 - Comprehensive literacy State development grants"
 usc_title: 20
 usc_section: "6642"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6642"
-generated_at: "2026-12-20T13:09:01.982Z"
+generated_at: "2026-12-20T13:10:44.217Z"
 status: "active"
 ---
 

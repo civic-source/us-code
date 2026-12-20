@@ -3,9 +3,9 @@ title: "Section 14502 - Demonstration health projects"
 usc_title: 40
 usc_section: "14502"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14502"
-generated_at: "2026-12-20T13:09:23.455Z"
+generated_at: "2026-12-20T13:11:07.294Z"
 status: "active"
 ---
 

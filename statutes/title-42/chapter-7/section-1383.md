@@ -3,9 +3,9 @@ title: "Section 1383 - Procedure for payment of benefits"
 usc_title: 42
 usc_section: "1383"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1383"
-generated_at: "2026-12-20T13:09:34.724Z"
+generated_at: "2026-12-20T13:11:16.079Z"
 status: "active"
 ---
 

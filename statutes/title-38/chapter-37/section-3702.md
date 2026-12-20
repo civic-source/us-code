@@ -3,9 +3,9 @@ title: "Section 3702 - Basic entitlement"
 usc_title: 38
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3702"
-generated_at: "2026-12-20T13:09:24.713Z"
+generated_at: "2026-12-20T13:11:06.736Z"
 status: "active"
 ---
 

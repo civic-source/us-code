@@ -3,9 +3,9 @@ title: "Section 1585a - Special agents of the Defense Criminal Investigative Ser
 usc_title: 10
 usc_section: "1585a"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1585a"
-generated_at: "2026-12-20T13:08:51.377Z"
+generated_at: "2026-12-20T13:10:32.610Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46318 - Interference with cabin or flight crew"
 usc_title: 49
 usc_section: "46318"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46318"
-generated_at: "2026-12-20T13:09:43.002Z"
+generated_at: "2026-12-20T13:11:24.242Z"
 status: "active"
 ---
 

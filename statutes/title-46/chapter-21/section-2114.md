@@ -3,9 +3,9 @@ title: "Section 2114 - Protection of seamen against discrimination"
 usc_title: 46
 usc_section: "2114"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 2114"
-generated_at: "2026-12-20T13:09:40.880Z"
+generated_at: "2026-12-20T13:11:21.801Z"
 status: "active"
 ---
 

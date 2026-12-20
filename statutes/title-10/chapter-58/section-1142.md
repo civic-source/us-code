@@ -3,9 +3,9 @@ title: "Section 1142 - Preseparation counseling; transmittal of certain records 
 usc_title: 10
 usc_section: "1142"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1142"
-generated_at: "2026-12-20T13:08:51.275Z"
+generated_at: "2026-12-20T13:10:32.513Z"
 status: "active"
 ---
 

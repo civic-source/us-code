@@ -3,9 +3,9 @@ title: "Section 617 - Exportation of unprocessed timber from Federal lands"
 usc_title: 16
 usc_section: "617"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 617"
-generated_at: "2026-12-20T13:09:04.805Z"
+generated_at: "2026-12-20T13:10:46.122Z"
 status: "active"
 ---
 

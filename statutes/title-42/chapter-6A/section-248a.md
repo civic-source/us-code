@@ -3,9 +3,9 @@ title: "Section 248a - Closing or transfer of hospitals; reduction of services; 
 usc_title: 42
 usc_section: "248a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 248a"
-generated_at: "2026-12-20T13:09:33.965Z"
+generated_at: "2026-12-20T13:11:15.375Z"
 status: "active"
 ---
 

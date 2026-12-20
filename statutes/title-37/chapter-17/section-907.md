@@ -3,9 +3,9 @@ title: "Section 907 - Enlisted members and warrant officers appointed as officer
 usc_title: 37
 usc_section: "907"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 907"
-generated_at: "2026-12-20T13:09:23.060Z"
+generated_at: "2026-12-20T13:11:05.377Z"
 status: "active"
 ---
 

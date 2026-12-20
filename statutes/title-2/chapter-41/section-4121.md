@@ -3,9 +3,9 @@ title: "Section 4121 - Monies received by Attending Physician from sale of presc
 usc_title: 2
 usc_section: "4121"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4121"
-generated_at: "2026-12-20T13:08:42.279Z"
+generated_at: "2026-12-20T13:10:23.567Z"
 status: "active"
 ---
 

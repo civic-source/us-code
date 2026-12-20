@@ -3,9 +3,9 @@ title: "Section 117d - Forfeiture of property used for unlawful purpose"
 usc_title: 16
 usc_section: "117d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 117d"
-generated_at: "2026-12-20T13:09:04.499Z"
+generated_at: "2026-12-20T13:10:45.821Z"
 status: "active"
 ---
 

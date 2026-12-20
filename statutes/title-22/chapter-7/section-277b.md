@@ -3,9 +3,9 @@ title: "Section 277b - Works or projects under treaty"
 usc_title: 22
 usc_section: "277b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 277b"
-generated_at: "2026-12-20T13:09:09.401Z"
+generated_at: "2026-12-20T13:10:51.585Z"
 status: "active"
 ---
 

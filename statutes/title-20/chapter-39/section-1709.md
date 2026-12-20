@@ -3,9 +3,9 @@ title: "Section 1709 - Intervention by Attorney General"
 usc_title: 20
 usc_section: "1709"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1709"
-generated_at: "2026-12-20T13:09:01.873Z"
+generated_at: "2026-12-20T13:10:44.093Z"
 status: "active"
 ---
 

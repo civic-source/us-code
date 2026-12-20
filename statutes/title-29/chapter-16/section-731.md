@@ -3,9 +3,9 @@ title: "Section 731 - Payments to States"
 usc_title: 29
 usc_section: "731"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 731"
-generated_at: "2026-12-20T13:09:13.809Z"
+generated_at: "2026-12-20T13:10:54.834Z"
 status: "active"
 ---
 

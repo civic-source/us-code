@@ -3,9 +3,9 @@ title: "Section 1202 - Application for visas"
 usc_title: 8
 usc_section: "1202"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1202"
-generated_at: "2026-12-20T13:08:45.311Z"
+generated_at: "2026-12-20T13:10:26.629Z"
 status: "active"
 ---
 

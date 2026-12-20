@@ -3,9 +3,9 @@ title: "Section 1505 - Obstruction of proceedings before departments, agencies, 
 usc_title: 18
 usc_section: "1505"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1505"
-generated_at: "2026-12-20T13:09:02.841Z"
+generated_at: "2026-12-20T13:10:41.325Z"
 status: "active"
 ---
 

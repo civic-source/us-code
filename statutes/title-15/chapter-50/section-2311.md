@@ -3,9 +3,9 @@ title: "Section 2311 - Applicability to other laws"
 usc_title: 15
 usc_section: "2311"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2311"
-generated_at: "2026-12-20T13:08:57.579Z"
+generated_at: "2026-12-20T13:10:38.959Z"
 status: "active"
 ---
 

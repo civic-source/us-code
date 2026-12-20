@@ -3,9 +3,9 @@ title: "Section 2661 - Administration"
 usc_title: 26
 usc_section: "2661"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2661"
-generated_at: "2026-12-20T13:09:17.559Z"
+generated_at: "2026-12-20T13:10:58.958Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 64c - Omitted"
 usc_title: 42
 usc_section: "64c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 64c"
-generated_at: "2026-12-20T13:09:33.871Z"
+generated_at: "2026-12-20T13:11:15.254Z"
 status: "omitted"
 ---
 

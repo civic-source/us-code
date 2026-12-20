@@ -3,9 +3,9 @@ title: "Section 42306 - Know Your Rights posters"
 usc_title: 49
 usc_section: "42306"
 chapter: 423
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 42306"
-generated_at: "2026-12-20T13:09:42.830Z"
+generated_at: "2026-12-20T13:11:24.115Z"
 status: "active"
 ---
 

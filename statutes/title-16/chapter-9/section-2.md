@@ -3,9 +3,9 @@ title: "Section 2 - Uniform allowance"
 usc_title: 16
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-12-20T13:09:04.875Z"
+generated_at: "2026-12-20T13:10:46.174Z"
 status: "active"
 ---
 

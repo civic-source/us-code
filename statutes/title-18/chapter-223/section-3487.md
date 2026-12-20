@@ -3,9 +3,9 @@ title: "Section 3487 - Refusal to pay as evidence of embezzlement"
 usc_title: 18
 usc_section: "3487"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3487"
-generated_at: "2026-12-20T13:09:02.959Z"
+generated_at: "2026-12-20T13:10:41.441Z"
 status: "active"
 ---
 

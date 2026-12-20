@@ -3,9 +3,9 @@ title: "Section 299 - Mission and duties"
 usc_title: 42
 usc_section: "299"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 299"
-generated_at: "2026-12-20T13:09:34.194Z"
+generated_at: "2026-12-20T13:11:15.596Z"
 status: "active"
 ---
 

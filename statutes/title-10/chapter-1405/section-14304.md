@@ -3,9 +3,9 @@ title: "Section 14304 - Eligibility for consideration for promotion: maximum yea
 usc_title: 10
 usc_section: "14304"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14304"
-generated_at: "2026-12-20T13:08:52.138Z"
+generated_at: "2026-12-20T13:10:33.370Z"
 status: "active"
 ---
 

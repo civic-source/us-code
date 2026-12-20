@@ -3,9 +3,9 @@ title: "Section 1903 - Definitions"
 usc_title: 25
 usc_section: "1903"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1903"
-generated_at: "2026-12-20T13:09:10.795Z"
+generated_at: "2026-12-20T13:10:48.684Z"
 status: "active"
 ---
 

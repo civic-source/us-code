@@ -3,9 +3,9 @@ title: "Section 2056 - Administration"
 usc_title: 22
 usc_section: "2056"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2056"
-generated_at: "2026-12-20T13:09:09.540Z"
+generated_at: "2026-12-20T13:10:51.705Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1474a - Emergency Department of the Interior Firefighting Fund; 
 usc_title: 43
 usc_section: "1474a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1474a"
-generated_at: "2026-12-20T13:09:27.383Z"
+generated_at: "2026-12-20T13:11:09.400Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6726 - Prohibited acts relating to inspections"
 usc_title: 22
 usc_section: "6726"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6726"
-generated_at: "2026-12-20T13:09:10.006Z"
+generated_at: "2026-12-20T13:10:52.098Z"
 status: "active"
 ---
 

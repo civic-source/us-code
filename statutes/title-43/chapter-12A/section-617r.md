@@ -3,9 +3,9 @@ title: "Section 617r - Consent given States to negotiate supplemental compacts f
 usc_title: 43
 usc_section: "617r"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 617r"
-generated_at: "2026-12-20T13:09:27.326Z"
+generated_at: "2026-12-20T13:11:09.345Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 98 - Vessels for quarantine officers"
 usc_title: 42
 usc_section: "98"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 98"
-generated_at: "2026-12-20T13:09:33.874Z"
+generated_at: "2026-12-20T13:11:15.256Z"
 status: "active"
 ---
 

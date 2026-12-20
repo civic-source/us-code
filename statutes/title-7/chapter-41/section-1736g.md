@@ -3,9 +3,9 @@ title: "Section 1736g - Coordination of foreign assistance programs"
 usc_title: 7
 usc_section: "1736g"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1736g"
-generated_at: "2026-12-20T13:08:47.402Z"
+generated_at: "2026-12-20T13:10:28.772Z"
 status: "active"
 ---
 

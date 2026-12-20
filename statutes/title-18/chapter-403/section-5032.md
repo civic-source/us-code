@@ -3,9 +3,9 @@ title: "Section 5032 - Delinquency proceedings in district courts; transfer for 
 usc_title: 18
 usc_section: "5032"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5032"
-generated_at: "2026-12-20T13:09:03.011Z"
+generated_at: "2026-12-20T13:10:41.489Z"
 status: "active"
 ---
 

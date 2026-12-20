@@ -3,9 +3,9 @@ title: "Section 1752 - Authorization of appropriations; “Secretary” defined"
 usc_title: 42
 usc_section: "1752"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1752"
-generated_at: "2026-12-20T13:09:35.302Z"
+generated_at: "2026-12-20T13:11:16.715Z"
 status: "active"
 ---
 

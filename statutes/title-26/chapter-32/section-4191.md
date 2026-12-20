@@ -3,9 +3,9 @@ title: "Section 4191 - Repealed. Pub. L. 116–94, div. N, title I, § 501(a), D
 usc_title: 26
 usc_section: "4191"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4191"
-generated_at: "2026-12-20T13:09:17.674Z"
+generated_at: "2026-12-20T13:10:59.044Z"
 status: "repealed"
 ---
 

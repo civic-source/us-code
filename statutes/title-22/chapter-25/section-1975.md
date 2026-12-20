@@ -3,9 +3,9 @@ title: "Section 1975 - Claims for amounts expended because of seizure"
 usc_title: 22
 usc_section: "1975"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1975"
-generated_at: "2026-12-20T13:09:09.536Z"
+generated_at: "2026-12-20T13:10:51.700Z"
 status: "active"
 ---
 

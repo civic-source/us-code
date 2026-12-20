@@ -3,9 +3,9 @@ title: "Section 1754 - Digital discrimination"
 usc_title: 47
 usc_section: "1754"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1754"
-generated_at: "2026-12-20T13:09:39.235Z"
+generated_at: "2026-12-20T13:11:22.436Z"
 status: "active"
 ---
 

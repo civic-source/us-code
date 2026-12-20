@@ -3,9 +3,9 @@ title: "Section 3721 - Claims of personnel of agencies and the District of Colum
 usc_title: 31
 usc_section: "3721"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3721"
-generated_at: "2026-12-20T13:09:20.554Z"
+generated_at: "2026-12-20T13:11:02.202Z"
 status: "active"
 ---
 

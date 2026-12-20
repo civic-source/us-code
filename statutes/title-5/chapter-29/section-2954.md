@@ -3,9 +3,9 @@ title: "Section 2954 - Information to committees of Congress on request"
 usc_title: 5
 usc_section: "2954"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2954"
-generated_at: "2026-12-20T13:08:43.303Z"
+generated_at: "2026-12-20T13:10:24.655Z"
 status: "active"
 ---
 

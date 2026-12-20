@@ -3,9 +3,9 @@ title: "Section 5113 - Tolerances and testing of coins"
 usc_title: 31
 usc_section: "5113"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5113"
-generated_at: "2026-12-20T13:09:20.576Z"
+generated_at: "2026-12-20T13:11:02.227Z"
 status: "active"
 ---
 

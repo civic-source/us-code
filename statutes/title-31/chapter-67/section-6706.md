@@ -3,9 +3,9 @@ title: "Section 6706 - Income gap multiplier"
 usc_title: 31
 usc_section: "6706"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6706"
-generated_at: "2026-12-20T13:09:20.625Z"
+generated_at: "2026-12-20T13:11:02.274Z"
 status: "active"
 ---
 

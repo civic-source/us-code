@@ -3,9 +3,9 @@ title: "Section 5435 - Disposition of affairs"
 usc_title: 12
 usc_section: "5435"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5435"
-generated_at: "2026-12-20T13:08:55.786Z"
+generated_at: "2026-12-20T13:10:37.013Z"
 status: "active"
 ---
 

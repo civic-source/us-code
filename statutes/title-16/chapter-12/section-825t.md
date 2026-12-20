@@ -3,9 +3,9 @@ title: "Section 825t - Utilization of power revenues"
 usc_title: 16
 usc_section: "825t"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 825t"
-generated_at: "2026-12-20T13:09:04.916Z"
+generated_at: "2026-12-20T13:10:46.211Z"
 status: "active"
 ---
 

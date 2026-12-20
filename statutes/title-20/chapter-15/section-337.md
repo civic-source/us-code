@@ -3,9 +3,9 @@ title: "Section 337 - Repealed. Pub. L. 91–230, title I, § 143(b), Apr. 13, 1
 usc_title: 20
 usc_section: "337"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 337"
-generated_at: "2026-12-20T13:09:01.623Z"
+generated_at: "2026-12-20T13:10:43.754Z"
 status: "repealed"
 ---
 

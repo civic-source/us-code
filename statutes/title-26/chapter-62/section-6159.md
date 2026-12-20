@@ -3,9 +3,9 @@ title: "Section 6159 - Agreements for payment of tax liability in installments"
 usc_title: 26
 usc_section: "6159"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6159"
-generated_at: "2026-12-20T13:09:17.855Z"
+generated_at: "2026-12-20T13:10:59.221Z"
 status: "active"
 ---
 

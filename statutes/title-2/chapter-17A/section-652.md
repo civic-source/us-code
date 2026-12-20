@@ -3,9 +3,9 @@ title: "Section 652 - Repealed. Pub. L. 105–33, title X, § 10116(b), Aug. 5, 
 usc_title: 2
 usc_section: "652"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 652"
-generated_at: "2026-12-20T13:08:42.192Z"
+generated_at: "2026-12-20T13:10:23.471Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1959h - Repealed. Pub. L. 95–467, title IV, § 410(a), Oct. 17
 usc_title: 42
 usc_section: "1959h"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1959h"
-generated_at: "2026-12-20T13:09:35.384Z"
+generated_at: "2026-12-20T13:11:16.801Z"
 status: "repealed"
 ---
 

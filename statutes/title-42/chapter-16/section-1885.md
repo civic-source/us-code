@@ -3,9 +3,9 @@ title: "Section 1885 - Congressional statement of findings and declaration of po
 usc_title: 42
 usc_section: "1885"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1885"
-generated_at: "2026-12-20T13:09:35.381Z"
+generated_at: "2026-12-20T13:11:16.798Z"
 status: "active"
 ---
 

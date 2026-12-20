@@ -3,9 +3,9 @@ title: "Section 3272 - Omitted"
 usc_title: 20
 usc_section: "3272"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3272"
-generated_at: "2026-12-20T13:09:01.902Z"
+generated_at: "2026-12-20T13:10:44.126Z"
 status: "omitted"
 ---
 

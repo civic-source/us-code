@@ -3,9 +3,9 @@ title: "Section 2618 - Permissive terms and conditions of plans"
 usc_title: 7
 usc_section: "2618"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2618"
-generated_at: "2026-12-20T13:08:47.548Z"
+generated_at: "2026-12-20T13:10:28.918Z"
 status: "active"
 ---
 

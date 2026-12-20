@@ -3,9 +3,9 @@ title: "Section 9702 - Investment of trust funds"
 usc_title: 31
 usc_section: "9702"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9702"
-generated_at: "2026-12-20T13:09:20.643Z"
+generated_at: "2026-12-20T13:11:02.289Z"
 status: "active"
 ---
 

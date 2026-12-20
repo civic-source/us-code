@@ -3,9 +3,9 @@ title: "Section 4012 - Termination of appointments of consular agents and foreig
 usc_title: 22
 usc_section: "4012"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4012"
-generated_at: "2026-12-20T13:09:09.885Z"
+generated_at: "2026-12-20T13:10:51.991Z"
 status: "active"
 ---
 

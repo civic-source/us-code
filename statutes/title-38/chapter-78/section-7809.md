@@ -3,9 +3,9 @@ title: "Section 7809 - Child-care centers"
 usc_title: 38
 usc_section: "7809"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7809"
-generated_at: "2026-12-20T13:09:24.840Z"
+generated_at: "2026-12-20T13:11:06.866Z"
 status: "active"
 ---
 

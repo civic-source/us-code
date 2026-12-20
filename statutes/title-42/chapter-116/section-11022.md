@@ -3,9 +3,9 @@ title: "Section 11022 - Emergency and hazardous chemical inven­tory forms"
 usc_title: 42
 usc_section: "11022"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11022"
-generated_at: "2026-12-20T13:09:36.181Z"
+generated_at: "2026-12-20T13:11:17.633Z"
 status: "active"
 ---
 

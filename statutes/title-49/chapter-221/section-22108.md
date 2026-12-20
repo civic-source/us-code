@@ -3,9 +3,9 @@ title: "Section 22108 - Repealed. Pub. L. 114–94, div. A, title XI, § 11301(c
 usc_title: 49
 usc_section: "22108"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 22108"
-generated_at: "2026-12-20T13:09:42.617Z"
+generated_at: "2026-12-20T13:11:23.897Z"
 status: "repealed"
 ---
 

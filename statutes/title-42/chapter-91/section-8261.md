@@ -3,9 +3,9 @@ title: "Section 8261 - Omitted"
 usc_title: 42
 usc_section: "8261"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8261"
-generated_at: "2026-12-20T13:09:36.048Z"
+generated_at: "2026-12-20T13:11:17.465Z"
 status: "omitted"
 ---
 

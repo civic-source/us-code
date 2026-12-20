@@ -3,9 +3,9 @@ title: "Section 2246 - Evidence; depositions; affidavits"
 usc_title: 28
 usc_section: "2246"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2246"
-generated_at: "2026-12-20T13:09:12.777Z"
+generated_at: "2026-12-20T13:10:54.136Z"
 status: "active"
 ---
 

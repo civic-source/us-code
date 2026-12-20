@@ -3,9 +3,9 @@ title: "Section 1121 - Paper and envelopes for Government agencies in the Distri
 usc_title: 44
 usc_section: "1121"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1121"
-generated_at: "2026-12-20T13:09:28.204Z"
+generated_at: "2026-12-20T13:11:09.761Z"
 status: "active"
 ---
 

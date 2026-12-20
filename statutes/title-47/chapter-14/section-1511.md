@@ -3,9 +3,9 @@ title: "Section 1511 - Rules of construction"
 usc_title: 47
 usc_section: "1511"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1511"
-generated_at: "2026-12-20T13:09:39.225Z"
+generated_at: "2026-12-20T13:11:22.425Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15 - Omitted"
 usc_title: 7
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 15"
-generated_at: "2026-12-20T13:08:47.153Z"
+generated_at: "2026-12-20T13:10:28.523Z"
 status: "omitted"
 ---
 

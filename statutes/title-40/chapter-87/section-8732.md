@@ -3,9 +3,9 @@ title: "Section 8732 - Acquiring land subject to limited rights reserved to gran
 usc_title: 40
 usc_section: "8732"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8732"
-generated_at: "2026-12-20T13:09:23.432Z"
+generated_at: "2026-12-20T13:11:07.270Z"
 status: "active"
 ---
 

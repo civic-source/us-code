@@ -3,9 +3,9 @@ title: "Section 9028 - Grants for short-time compensation programs"
 usc_title: 15
 usc_section: "9028"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9028"
-generated_at: "2026-12-20T13:08:57.745Z"
+generated_at: "2026-12-20T13:10:39.123Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5703 - Liability for tax and method of payment"
 usc_title: 26
 usc_section: "5703"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5703"
-generated_at: "2026-12-20T13:09:17.782Z"
+generated_at: "2026-12-20T13:10:59.149Z"
 status: "active"
 ---
 

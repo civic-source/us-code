@@ -3,9 +3,9 @@ title: "Section 2461 - Findings and purpose"
 usc_title: 16
 usc_section: "2461"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2461"
-generated_at: "2026-12-20T13:09:05.143Z"
+generated_at: "2026-12-20T13:10:46.419Z"
 status: "active"
 ---
 

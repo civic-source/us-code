@@ -3,9 +3,9 @@ title: "Section 1665b - Memoranda of agreement with the Department of the Interi
 usc_title: 25
 usc_section: "1665b"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1665b"
-generated_at: "2026-12-20T13:09:10.772Z"
+generated_at: "2026-12-20T13:10:48.662Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1132 - Acquisition"
 usc_title: 14
 usc_section: "1132"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1132"
-generated_at: "2026-12-20T13:08:53.843Z"
+generated_at: "2026-12-20T13:10:35.358Z"
 status: "active"
 ---
 

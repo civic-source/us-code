@@ -3,9 +3,9 @@ title: "Section 2423 - Exchanges of certain materials"
 usc_title: 22
 usc_section: "2423"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2423"
-generated_at: "2026-12-20T13:09:09.697Z"
+generated_at: "2026-12-20T13:10:51.836Z"
 status: "active"
 ---
 

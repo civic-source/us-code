@@ -3,9 +3,9 @@ title: "Section 3690 - Overcharges by educational institutions; discontinuance o
 usc_title: 38
 usc_section: "3690"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3690"
-generated_at: "2026-12-20T13:09:24.706Z"
+generated_at: "2026-12-20T13:11:06.728Z"
 status: "active"
 ---
 

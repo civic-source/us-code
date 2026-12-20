@@ -3,9 +3,9 @@ title: "Section 221 - Accounts and records of business; punishment for failure t
 usc_title: 7
 usc_section: "221"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 221"
-generated_at: "2026-12-20T13:08:47.213Z"
+generated_at: "2026-12-20T13:10:28.580Z"
 status: "active"
 ---
 

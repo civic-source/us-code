@@ -3,9 +3,9 @@ title: "Section 6962 - Federal procurement"
 usc_title: 42
 usc_section: "6962"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6962"
-generated_at: "2026-12-20T13:09:35.905Z"
+generated_at: "2026-12-20T13:11:17.319Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1103e - Limitations"
 usc_title: 20
 usc_section: "1103e"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1103e"
-generated_at: "2026-12-20T13:09:01.802Z"
+generated_at: "2026-12-20T13:10:44.000Z"
 status: "active"
 ---
 

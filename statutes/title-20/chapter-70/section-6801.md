@@ -3,9 +3,9 @@ title: "Section 6801 - Authorization of appropriations"
 usc_title: 20
 usc_section: "6801"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6801"
-generated_at: "2026-12-20T13:09:01.985Z"
+generated_at: "2026-12-20T13:10:44.222Z"
 status: "active"
 ---
 

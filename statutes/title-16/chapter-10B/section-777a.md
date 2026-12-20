@@ -3,9 +3,9 @@ title: "Section 777a - Definitions"
 usc_title: 16
 usc_section: "777a"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777a"
-generated_at: "2026-12-20T13:09:04.888Z"
+generated_at: "2026-12-20T13:10:46.186Z"
 status: "active"
 ---
 

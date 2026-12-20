@@ -3,9 +3,9 @@ title: "Section 2347 - General authority"
 usc_title: 22
 usc_section: "2347"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2347"
-generated_at: "2026-12-20T13:09:09.648Z"
+generated_at: "2026-12-20T13:10:51.796Z"
 status: "active"
 ---
 

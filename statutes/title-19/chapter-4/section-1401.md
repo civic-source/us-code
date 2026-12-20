@@ -3,9 +3,9 @@ title: "Section 1401 - Miscellaneous"
 usc_title: 19
 usc_section: "1401"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1401"
-generated_at: "2026-12-20T13:09:00.121Z"
+generated_at: "2026-12-20T13:10:42.214Z"
 status: "active"
 ---
 

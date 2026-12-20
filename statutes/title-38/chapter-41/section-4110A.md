@@ -3,9 +3,9 @@ title: "Section 4110A - Special unemployment study"
 usc_title: 38
 usc_section: "4110A"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4110A"
-generated_at: "2026-12-20T13:09:24.745Z"
+generated_at: "2026-12-20T13:11:06.768Z"
 status: "active"
 ---
 

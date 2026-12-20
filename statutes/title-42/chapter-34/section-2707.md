@@ -3,9 +3,9 @@ title: "Section 2707 - Omitted"
 usc_title: 42
 usc_section: "2707"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2707"
-generated_at: "2026-12-20T13:09:35.503Z"
+generated_at: "2026-12-20T13:11:16.923Z"
 status: "omitted"
 ---
 

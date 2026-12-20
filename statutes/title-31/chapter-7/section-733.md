@@ -3,9 +3,9 @@ title: "Section 733 - Senior Executive Service"
 usc_title: 31
 usc_section: "733"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 733"
-generated_at: "2026-12-20T13:09:20.463Z"
+generated_at: "2026-12-20T13:11:02.118Z"
 status: "active"
 ---
 

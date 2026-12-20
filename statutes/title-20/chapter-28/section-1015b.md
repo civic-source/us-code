@@ -3,9 +3,9 @@ title: "Section 1015b - Textbook information"
 usc_title: 20
 usc_section: "1015b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1015b"
-generated_at: "2026-12-20T13:09:01.661Z"
+generated_at: "2026-12-20T13:10:43.813Z"
 status: "active"
 ---
 

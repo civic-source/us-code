@@ -3,9 +3,9 @@ title: "Section 3954 - Settlement of stayed cases relating to personal property"
 usc_title: 50
 usc_section: "3954"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3954"
-generated_at: "2026-12-20T13:09:40.329Z"
+generated_at: "2026-12-20T13:11:21.185Z"
 status: "active"
 ---
 

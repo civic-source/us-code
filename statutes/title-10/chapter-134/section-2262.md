@@ -3,9 +3,9 @@ title: "Section 2262 - Department of Defense conferences: collection of fees to 
 usc_title: 10
 usc_section: "2262"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2262"
-generated_at: "2026-12-20T13:08:51.480Z"
+generated_at: "2026-12-20T13:10:32.715Z"
 status: "active"
 ---
 

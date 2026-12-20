@@ -3,9 +3,9 @@ title: "Section 799 - Repealed. Pub. L. 95–281, § 1(b)(1), May 15, 1978, 92 S
 usc_title: 25
 usc_section: "799"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 799"
-generated_at: "2026-12-20T13:09:10.725Z"
+generated_at: "2026-12-20T13:10:48.617Z"
 status: "repealed"
 ---
 

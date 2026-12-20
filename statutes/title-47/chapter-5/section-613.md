@@ -3,9 +3,9 @@ title: "Section 613 - Video programming accessibility"
 usc_title: 47
 usc_section: "613"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 613"
-generated_at: "2026-12-20T13:09:39.192Z"
+generated_at: "2026-12-20T13:11:22.390Z"
 status: "active"
 ---
 

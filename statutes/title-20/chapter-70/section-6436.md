@@ -3,9 +3,9 @@ title: "Section 6436 - Institution-wide projects"
 usc_title: 20
 usc_section: "6436"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6436"
-generated_at: "2026-12-20T13:09:01.975Z"
+generated_at: "2026-12-20T13:10:44.208Z"
 status: "active"
 ---
 

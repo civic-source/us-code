@@ -3,9 +3,9 @@ title: "Section 544 - Repealed. Aug. 19, 1968, Pub. L. 88–448, § 402(a)(9), 7
 usc_title: 33
 usc_section: "544"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 544"
-generated_at: "2026-12-20T13:09:21.399Z"
+generated_at: "2026-12-20T13:11:02.927Z"
 status: "repealed"
 ---
 

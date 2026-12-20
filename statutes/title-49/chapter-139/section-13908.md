@@ -3,9 +3,9 @@ title: "Section 13908 - Registration and other reforms"
 usc_title: 49
 usc_section: "13908"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 13908"
-generated_at: "2026-12-20T13:09:42.573Z"
+generated_at: "2026-12-20T13:11:23.849Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 757f - Studies on pollution; recommendations to Secretary of Hea
 usc_title: 16
 usc_section: "757f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 757f"
-generated_at: "2026-12-20T13:09:04.879Z"
+generated_at: "2026-12-20T13:10:46.180Z"
 status: "active"
 ---
 

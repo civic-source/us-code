@@ -3,9 +3,9 @@ title: "Section 24303 - Officers"
 usc_title: 49
 usc_section: "24303"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24303"
-generated_at: "2026-12-20T13:09:42.634Z"
+generated_at: "2026-12-20T13:11:23.914Z"
 status: "active"
 ---
 

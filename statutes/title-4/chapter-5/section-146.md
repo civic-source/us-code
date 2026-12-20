@@ -3,9 +3,9 @@ title: "Section 146 - Authorization of appropriations"
 usc_title: 4
 usc_section: "146"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 146"
-generated_at: "2026-12-20T13:08:41.381Z"
+generated_at: "2026-12-20T13:10:22.739Z"
 status: "active"
 ---
 

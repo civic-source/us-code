@@ -3,9 +3,9 @@ title: "Section 159 - Transferred"
 usc_title: 50
 usc_section: "159"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 159"
-generated_at: "2026-12-20T13:09:40.055Z"
+generated_at: "2026-12-20T13:11:20.906Z"
 status: "transferred"
 ---
 

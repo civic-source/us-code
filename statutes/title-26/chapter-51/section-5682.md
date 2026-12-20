@@ -3,9 +3,9 @@ title: "Section 5682 - Penalty for breaking locks or gaining access"
 usc_title: 26
 usc_section: "5682"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5682"
-generated_at: "2026-12-20T13:09:17.778Z"
+generated_at: "2026-12-20T13:10:59.143Z"
 status: "active"
 ---
 

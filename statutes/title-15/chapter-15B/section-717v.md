@@ -3,9 +3,9 @@ title: "Section 717v - Separability"
 usc_title: 15
 usc_section: "717v"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 717v"
-generated_at: "2026-12-20T13:08:57.417Z"
+generated_at: "2026-12-20T13:10:38.794Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8221 - Chaplains: divine services"
 usc_title: 10
 usc_section: "8221"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8221"
-generated_at: "2026-12-20T13:08:51.938Z"
+generated_at: "2026-12-20T13:10:33.166Z"
 status: "active"
 ---
 

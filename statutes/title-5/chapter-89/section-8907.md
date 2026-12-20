@@ -3,9 +3,9 @@ title: "Section 8907 - Information to individuals eligible to enroll"
 usc_title: 5
 usc_section: "8907"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8907"
-generated_at: "2026-12-20T13:08:43.636Z"
+generated_at: "2026-12-20T13:10:25.039Z"
 status: "active"
 ---
 

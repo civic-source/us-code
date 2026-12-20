@@ -3,9 +3,9 @@ title: "Section 953 - General Advisory Committee and Scientific Advisory Subcomm
 usc_title: 16
 usc_section: "953"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 953"
-generated_at: "2026-12-20T13:09:04.950Z"
+generated_at: "2026-12-20T13:10:46.239Z"
 status: "active"
 ---
 

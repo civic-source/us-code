@@ -3,9 +3,9 @@ title: "Section 907 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(42),
 usc_title: 8
 usc_section: "907"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 907"
-generated_at: "2026-12-20T13:08:45.232Z"
+generated_at: "2026-12-20T13:10:26.546Z"
 status: "repealed"
 ---
 

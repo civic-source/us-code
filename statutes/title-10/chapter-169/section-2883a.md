@@ -3,9 +3,9 @@ title: "Section 2883a - Funds for housing allowances of members of the armed for
 usc_title: 10
 usc_section: "2883a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2883a"
-generated_at: "2026-12-20T13:08:51.634Z"
+generated_at: "2026-12-20T13:10:32.872Z"
 status: "active"
 ---
 

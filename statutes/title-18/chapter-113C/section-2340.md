@@ -3,9 +3,9 @@ title: "Section 2340 - Definitions"
 usc_title: 18
 usc_section: "2340"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2340"
-generated_at: "2026-12-20T13:09:02.908Z"
+generated_at: "2026-12-20T13:10:41.389Z"
 status: "active"
 ---
 

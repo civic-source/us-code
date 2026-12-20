@@ -3,9 +3,9 @@ title: "Section 366 - Withdrawn international application"
 usc_title: 35
 usc_section: "366"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 366"
-generated_at: "2026-12-20T13:09:20.811Z"
+generated_at: "2026-12-20T13:11:00.853Z"
 status: "active"
 ---
 

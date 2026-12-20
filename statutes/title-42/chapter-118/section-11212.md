@@ -3,9 +3,9 @@ title: "Section 11212 - Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(E), 
 usc_title: 42
 usc_section: "11212"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11212"
-generated_at: "2026-12-20T13:09:36.185Z"
+generated_at: "2026-12-20T13:11:17.637Z"
 status: "repealed"
 ---
 

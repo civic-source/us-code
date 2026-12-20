@@ -3,9 +3,9 @@ title: "Section 7362 - Recomputation of retired pay to reflect advancement on re
 usc_title: 10
 usc_section: "7362"
 chapter: 745
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7362"
-generated_at: "2026-12-20T13:08:51.878Z"
+generated_at: "2026-12-20T13:10:33.108Z"
 status: "active"
 ---
 

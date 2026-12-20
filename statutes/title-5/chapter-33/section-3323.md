@@ -3,9 +3,9 @@ title: "Section 3323 - Automatic separations; reappointment; re­employment of a
 usc_title: 5
 usc_section: "3323"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3323"
-generated_at: "2026-12-20T13:08:43.327Z"
+generated_at: "2026-12-20T13:10:24.678Z"
 status: "active"
 ---
 

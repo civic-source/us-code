@@ -3,9 +3,9 @@ title: "Section 1610 - Implementation of provisions by Secretary; utilization of
 usc_title: 16
 usc_section: "1610"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1610"
-generated_at: "2026-12-20T13:09:05.071Z"
+generated_at: "2026-12-20T13:10:46.357Z"
 status: "active"
 ---
 

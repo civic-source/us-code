@@ -3,9 +3,9 @@ title: "Section 557a - Publication of pamphlets, maps, brochures, and other mate
 usc_title: 33
 usc_section: "557a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 557a"
-generated_at: "2026-12-20T13:09:21.400Z"
+generated_at: "2026-12-20T13:11:02.928Z"
 status: "active"
 ---
 

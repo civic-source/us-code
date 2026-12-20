@@ -3,9 +3,9 @@ title: "Section 691i - Transferred"
 usc_title: 20
 usc_section: "691i"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 691i"
-generated_at: "2026-12-20T13:09:01.628Z"
+generated_at: "2026-12-20T13:10:43.764Z"
 status: "transferred"
 ---
 

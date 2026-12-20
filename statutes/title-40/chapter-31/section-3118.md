@@ -3,9 +3,9 @@ title: "Section 3118 - Right of taking as addition to existing rights"
 usc_title: 40
 usc_section: "3118"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3118"
-generated_at: "2026-12-20T13:09:23.394Z"
+generated_at: "2026-12-20T13:11:07.229Z"
 status: "active"
 ---
 

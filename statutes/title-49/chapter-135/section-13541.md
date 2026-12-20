@@ -3,9 +3,9 @@ title: "Section 13541 - Authority to exempt transportation or services"
 usc_title: 49
 usc_section: "13541"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 13541"
-generated_at: "2026-12-20T13:09:42.565Z"
+generated_at: "2026-12-20T13:11:23.818Z"
 status: "active"
 ---
 

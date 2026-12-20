@@ -3,9 +3,9 @@ title: "Section 1136a - Masters degree programs at historically Black colleges a
 usc_title: 20
 usc_section: "1136a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1136a"
-generated_at: "2026-12-20T13:09:01.814Z"
+generated_at: "2026-12-20T13:10:44.016Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50905 - License applications and requirements"
 usc_title: 51
 usc_section: "50905"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50905"
-generated_at: "2026-12-20T13:09:44.915Z"
+generated_at: "2026-12-20T13:11:25.820Z"
 status: "active"
 ---
 

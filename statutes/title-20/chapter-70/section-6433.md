@@ -3,9 +3,9 @@ title: "Section 6433 - State reallocation of funds"
 usc_title: 20
 usc_section: "6433"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6433"
-generated_at: "2026-12-20T13:09:01.974Z"
+generated_at: "2026-12-20T13:10:44.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3406 - Regulations"
 usc_title: 5
 usc_section: "3406"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3406"
-generated_at: "2026-12-20T13:08:43.341Z"
+generated_at: "2026-12-20T13:10:24.694Z"
 status: "active"
 ---
 

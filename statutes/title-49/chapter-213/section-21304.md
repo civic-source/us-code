@@ -3,9 +3,9 @@ title: "Section 21304 - Willfulness requirement for penalties against individual
 usc_title: 49
 usc_section: "21304"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 21304"
-generated_at: "2026-12-20T13:09:42.615Z"
+generated_at: "2026-12-20T13:11:23.894Z"
 status: "active"
 ---
 

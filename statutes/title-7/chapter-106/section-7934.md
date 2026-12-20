@@ -3,9 +3,9 @@ title: "Section 7934 - Repayment of loans"
 usc_title: 7
 usc_section: "7934"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7934"
-generated_at: "2026-12-20T13:08:47.711Z"
+generated_at: "2026-12-20T13:10:29.079Z"
 status: "active"
 ---
 

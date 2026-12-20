@@ -3,9 +3,9 @@ title: "Section 9303 - Use of eligible obligations instead of surety bonds"
 usc_title: 31
 usc_section: "9303"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9303"
-generated_at: "2026-12-20T13:09:20.641Z"
+generated_at: "2026-12-20T13:11:02.287Z"
 status: "active"
 ---
 

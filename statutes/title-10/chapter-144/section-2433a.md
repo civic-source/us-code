@@ -3,9 +3,9 @@ title: "Section 2433a - Repealed. Pub. L. 116–283, div. A, title XVIII, § 185
 usc_title: 10
 usc_section: "2433a"
 chapter: 144
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2433a"
-generated_at: "2026-12-20T13:08:51.512Z"
+generated_at: "2026-12-20T13:10:32.747Z"
 status: "repealed"
 ---
 

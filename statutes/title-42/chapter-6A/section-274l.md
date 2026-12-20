@@ -3,9 +3,9 @@ title: "Section 274l - Stem cell therapeutic outcomes database"
 usc_title: 42
 usc_section: "274l"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 274l"
-generated_at: "2026-12-20T13:09:34.028Z"
+generated_at: "2026-12-20T13:11:15.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3072 - Comptroller General assessment of acquisition programs an
 usc_title: 10
 usc_section: "3072"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3072"
-generated_at: "2026-12-20T13:08:51.664Z"
+generated_at: "2026-12-20T13:10:32.896Z"
 status: "active"
 ---
 

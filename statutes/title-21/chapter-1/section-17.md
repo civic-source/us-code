@@ -3,9 +3,9 @@ title: "Section 17 - Penalty for sale or introduction of falsely labeled dairy o
 usc_title: 21
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 17"
-generated_at: "2026-12-20T13:09:07.735Z"
+generated_at: "2026-12-20T13:10:49.919Z"
 status: "active"
 ---
 

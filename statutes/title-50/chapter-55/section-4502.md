@@ -3,9 +3,9 @@ title: "Section 4502 - Declaration of policy"
 usc_title: 50
 usc_section: "4502"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4502"
-generated_at: "2026-12-20T13:09:40.354Z"
+generated_at: "2026-12-20T13:11:21.213Z"
 status: "active"
 ---
 

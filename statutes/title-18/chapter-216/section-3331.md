@@ -3,9 +3,9 @@ title: "Section 3331 - Summoning and term"
 usc_title: 18
 usc_section: "3331"
 chapter: 216
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3331"
-generated_at: "2026-12-20T13:09:02.957Z"
+generated_at: "2026-12-20T13:10:41.439Z"
 status: "active"
 ---
 

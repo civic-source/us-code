@@ -3,9 +3,9 @@ title: "Section 3301 - General duties of the Secretary of the Treasury"
 usc_title: 31
 usc_section: "3301"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3301"
-generated_at: "2026-12-20T13:09:20.520Z"
+generated_at: "2026-12-20T13:11:02.169Z"
 status: "active"
 ---
 

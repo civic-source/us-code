@@ -3,9 +3,9 @@ title: "Section 303 - Secretary of Veterans Affairs"
 usc_title: 38
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 303"
-generated_at: "2026-12-20T13:09:24.448Z"
+generated_at: "2026-12-20T13:11:06.460Z"
 status: "active"
 ---
 

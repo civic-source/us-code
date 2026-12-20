@@ -3,9 +3,9 @@ title: "Section 940 - Applicability of amendments to part B of this subchapter t
 usc_title: 30
 usc_section: "940"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 940"
-generated_at: "2026-12-20T13:09:13.049Z"
+generated_at: "2026-12-20T13:10:55.438Z"
 status: "active"
 ---
 

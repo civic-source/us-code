@@ -3,9 +3,9 @@ title: "Section 1441 - State interagency coordinating council"
 usc_title: 20
 usc_section: "1441"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1441"
-generated_at: "2026-12-20T13:09:01.863Z"
+generated_at: "2026-12-20T13:10:44.079Z"
 status: "active"
 ---
 

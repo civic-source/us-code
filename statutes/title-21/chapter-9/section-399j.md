@@ -3,9 +3,9 @@ title: "Section 399j - Abraham Accords Office"
 usc_title: 21
 usc_section: "399j"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 399j"
-generated_at: "2026-12-20T13:09:07.916Z"
+generated_at: "2026-12-20T13:10:50.161Z"
 status: "active"
 ---
 

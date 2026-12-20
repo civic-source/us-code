@@ -3,9 +3,9 @@ title: "Section 2101 - Acquisition and adaptation of housing: eligible veterans"
 usc_title: 38
 usc_section: "2101"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2101"
-generated_at: "2026-12-20T13:09:24.626Z"
+generated_at: "2026-12-20T13:11:06.645Z"
 status: "active"
 ---
 

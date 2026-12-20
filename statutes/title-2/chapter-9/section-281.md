@@ -3,9 +3,9 @@ title: "Section 281 - Establishment"
 usc_title: 2
 usc_section: "281"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 281"
-generated_at: "2026-12-20T13:08:42.156Z"
+generated_at: "2026-12-20T13:10:23.446Z"
 status: "active"
 ---
 

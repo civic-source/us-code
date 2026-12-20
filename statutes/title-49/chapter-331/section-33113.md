@@ -3,9 +3,9 @@ title: "Section 33113 - Theft reports"
 usc_title: 49
 usc_section: "33113"
 chapter: 331
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 33113"
-generated_at: "2026-12-20T13:09:42.748Z"
+generated_at: "2026-12-20T13:11:24.030Z"
 status: "active"
 ---
 

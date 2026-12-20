@@ -3,9 +3,9 @@ title: "Section 12311 - Establishment of Administration on Children, Youth, and 
 usc_title: 42
 usc_section: "12311"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12311"
-generated_at: "2026-12-20T13:09:36.228Z"
+generated_at: "2026-12-20T13:11:17.680Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1445 - Correction of administrative deficiencies"
 usc_title: 10
 usc_section: "1445"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1445"
-generated_at: "2026-12-20T13:08:51.329Z"
+generated_at: "2026-12-20T13:10:32.562Z"
 status: "active"
 ---
 

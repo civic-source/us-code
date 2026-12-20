@@ -3,9 +3,9 @@ title: "Section 1319 - Federal participation in payments for repairs to home own
 usc_title: 42
 usc_section: "1319"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1319"
-generated_at: "2026-12-20T13:09:34.655Z"
+generated_at: "2026-12-20T13:11:16.009Z"
 status: "active"
 ---
 

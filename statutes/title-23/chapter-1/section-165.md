@@ -3,9 +3,9 @@ title: "Section 165 - Territorial and Puerto Rico highway program"
 usc_title: 23
 usc_section: "165"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 165"
-generated_at: "2026-12-20T13:09:07.090Z"
+generated_at: "2026-12-20T13:10:49.160Z"
 status: "active"
 ---
 

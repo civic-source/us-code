@@ -3,9 +3,9 @@ title: "Section 8667 - Changing category or type: limitations"
 usc_title: 10
 usc_section: "8667"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8667"
-generated_at: "2026-12-20T13:08:51.986Z"
+generated_at: "2026-12-20T13:10:33.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 322 - Odd jobs for part-time employees"
 usc_title: 15
 usc_section: "322"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 322"
-generated_at: "2026-12-20T13:08:57.290Z"
+generated_at: "2026-12-20T13:10:38.667Z"
 status: "active"
 ---
 

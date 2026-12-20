@@ -3,9 +3,9 @@ title: "Section 954 - Vacancy in clerk position; absence of clerk"
 usc_title: 28
 usc_section: "954"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 954"
-generated_at: "2026-12-20T13:09:12.719Z"
+generated_at: "2026-12-20T13:10:54.076Z"
 status: "active"
 ---
 

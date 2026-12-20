@@ -3,9 +3,9 @@ title: "Section 2702 - Reimbursement of States for expenses"
 usc_title: 43
 usc_section: "2702"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2702"
-generated_at: "2026-12-20T13:09:27.454Z"
+generated_at: "2026-12-20T13:11:09.469Z"
 status: "active"
 ---
 

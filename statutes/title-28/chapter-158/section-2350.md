@@ -3,9 +3,9 @@ title: "Section 2350 - Review in Supreme Court on certiorari or certification"
 usc_title: 28
 usc_section: "2350"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2350"
-generated_at: "2026-12-20T13:09:12.789Z"
+generated_at: "2026-12-20T13:10:54.148Z"
 status: "active"
 ---
 

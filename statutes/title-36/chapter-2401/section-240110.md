@@ -3,9 +3,9 @@ title: "Section 240110 - Service of process"
 usc_title: 36
 usc_section: "240110"
 chapter: 2401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 240110"
-generated_at: "2026-12-20T13:09:25.420Z"
+generated_at: "2026-12-20T13:11:05.093Z"
 status: "active"
 ---
 

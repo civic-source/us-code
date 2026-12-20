@@ -3,9 +3,9 @@ title: "Section 7442 - Cadets: appointment; numbers, territorial distribution"
 usc_title: 10
 usc_section: "7442"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7442"
-generated_at: "2026-12-20T13:08:51.888Z"
+generated_at: "2026-12-20T13:10:33.116Z"
 status: "active"
 ---
 

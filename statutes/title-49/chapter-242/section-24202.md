@@ -3,9 +3,9 @@ title: "Section 24202 - Railroad rights-of-way"
 usc_title: 49
 usc_section: "24202"
 chapter: 242
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24202"
-generated_at: "2026-12-20T13:09:42.632Z"
+generated_at: "2026-12-20T13:11:23.912Z"
 status: "active"
 ---
 

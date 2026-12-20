@@ -3,9 +3,9 @@ title: "Section 8321 - Liability of accountable employees"
 usc_title: 5
 usc_section: "8321"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8321"
-generated_at: "2026-12-20T13:08:43.532Z"
+generated_at: "2026-12-20T13:10:24.886Z"
 status: "active"
 ---
 

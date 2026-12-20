@@ -3,9 +3,9 @@ title: "Section 2354 - Procurement"
 usc_title: 22
 usc_section: "2354"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2354"
-generated_at: "2026-12-20T13:09:09.658Z"
+generated_at: "2026-12-20T13:10:51.803Z"
 status: "active"
 ---
 

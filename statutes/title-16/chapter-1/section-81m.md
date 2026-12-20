@@ -3,9 +3,9 @@ title: "Section 81m - Additional exchange of lands"
 usc_title: 16
 usc_section: "81m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 81m"
-generated_at: "2026-12-20T13:09:04.495Z"
+generated_at: "2026-12-20T13:10:45.817Z"
 status: "active"
 ---
 

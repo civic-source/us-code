@@ -3,9 +3,9 @@ title: "Section 1631 - Declaration of national emergency by Executive order; aut
 usc_title: 50
 usc_section: "1631"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1631"
-generated_at: "2026-12-20T13:09:40.090Z"
+generated_at: "2026-12-20T13:11:20.945Z"
 status: "active"
 ---
 

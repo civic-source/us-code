@@ -3,9 +3,9 @@ title: "Section 297 - Stamping plated articles"
 usc_title: 15
 usc_section: "297"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 297"
-generated_at: "2026-12-20T13:08:57.287Z"
+generated_at: "2026-12-20T13:10:38.663Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 296c - Matching requirement"
 usc_title: 42
 usc_section: "296c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 296c"
-generated_at: "2026-12-20T13:09:34.186Z"
+generated_at: "2026-12-20T13:11:15.588Z"
 status: "active"
 ---
 

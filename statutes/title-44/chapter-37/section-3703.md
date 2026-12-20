@@ -3,9 +3,9 @@ title: "Section 3703 - Rate of payment for advertisements, notices, and proposal
 usc_title: 44
 usc_section: "3703"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3703"
-generated_at: "2026-12-20T13:09:28.268Z"
+generated_at: "2026-12-20T13:11:09.826Z"
 status: "active"
 ---
 

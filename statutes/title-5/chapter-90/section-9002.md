@@ -3,9 +3,9 @@ title: "Section 9002 - Availability of insurance"
 usc_title: 5
 usc_section: "9002"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9002"
-generated_at: "2026-12-20T13:08:43.641Z"
+generated_at: "2026-12-20T13:10:25.045Z"
 status: "active"
 ---
 

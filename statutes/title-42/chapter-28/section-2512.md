@@ -3,9 +3,9 @@ title: "Section 2512 - Omitted"
 usc_title: 42
 usc_section: "2512"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2512"
-generated_at: "2026-12-20T13:09:35.497Z"
+generated_at: "2026-12-20T13:11:16.918Z"
 status: "omitted"
 ---
 

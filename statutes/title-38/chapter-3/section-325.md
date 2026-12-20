@@ -3,9 +3,9 @@ title: "Section 325 - Veterans experience office 1 1 So in original. Probably sh
 usc_title: 38
 usc_section: "325"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 325"
-generated_at: "2026-12-20T13:09:24.455Z"
+generated_at: "2026-12-20T13:11:06.467Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1404 - Omitted"
 usc_title: 42
 usc_section: "1404"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1404"
-generated_at: "2026-12-20T13:09:35.190Z"
+generated_at: "2026-12-20T13:11:16.604Z"
 status: "omitted"
 ---
 

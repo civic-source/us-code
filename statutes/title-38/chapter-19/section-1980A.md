@@ -3,9 +3,9 @@ title: "Section 1980A - Traumatic injury protection"
 usc_title: 38
 usc_section: "1980A"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1980A"
-generated_at: "2026-12-20T13:09:24.611Z"
+generated_at: "2026-12-20T13:11:06.630Z"
 status: "active"
 ---
 

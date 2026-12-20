@@ -3,9 +3,9 @@ title: "Section 77eee - Securities required to be registered under Securities Ac
 usc_title: 15
 usc_section: "77eee"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77eee"
-generated_at: "2026-12-20T13:08:57.153Z"
+generated_at: "2026-12-20T13:10:38.484Z"
 status: "active"
 ---
 

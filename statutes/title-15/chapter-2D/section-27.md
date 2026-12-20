@@ -3,9 +3,9 @@ title: "Section 27 - Periodic payment plans"
 usc_title: 15
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 27"
-generated_at: "2026-12-20T13:08:57.235Z"
+generated_at: "2026-12-20T13:10:38.621Z"
 status: "active"
 ---
 

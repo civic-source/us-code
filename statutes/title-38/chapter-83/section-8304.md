@@ -3,9 +3,9 @@ title: "Section 8304 - Disposition of property"
 usc_title: 38
 usc_section: "8304"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8304"
-generated_at: "2026-12-20T13:09:24.869Z"
+generated_at: "2026-12-20T13:11:06.898Z"
 status: "active"
 ---
 

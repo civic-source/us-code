@@ -3,9 +3,9 @@ title: "Section 110 - Saving clause of Revised Statutes"
 usc_title: 1
 usc_section: "110"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 110"
-generated_at: "2026-12-20T13:08:41.426Z"
+generated_at: "2026-12-20T13:10:23.654Z"
 status: "active"
 ---
 

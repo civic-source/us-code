@@ -3,9 +3,9 @@ title: "Section 1395c - Description of program"
 usc_title: 42
 usc_section: "1395c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395c"
-generated_at: "2026-12-20T13:09:34.747Z"
+generated_at: "2026-12-20T13:11:16.101Z"
 status: "active"
 ---
 

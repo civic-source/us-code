@@ -3,9 +3,9 @@ title: "Section 1150 - Applicability of State law to combat fraud and abuse"
 usc_title: 29
 usc_section: "1150"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1150"
-generated_at: "2026-12-20T13:09:13.886Z"
+generated_at: "2026-12-20T13:10:54.914Z"
 status: "active"
 ---
 

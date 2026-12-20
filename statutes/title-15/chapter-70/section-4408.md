@@ -3,9 +3,9 @@ title: "Section 4408 - Definitions"
 usc_title: 15
 usc_section: "4408"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4408"
-generated_at: "2026-12-20T13:08:57.647Z"
+generated_at: "2026-12-20T13:10:39.028Z"
 status: "active"
 ---
 

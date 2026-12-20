@@ -3,9 +3,9 @@ title: "Section 6015 - Relief from joint and several liability on joint return"
 usc_title: 26
 usc_section: "6015"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6015"
-generated_at: "2026-12-20T13:09:17.797Z"
+generated_at: "2026-12-20T13:10:59.163Z"
 status: "active"
 ---
 

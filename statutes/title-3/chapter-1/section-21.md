@@ -3,9 +3,9 @@ title: "Section 21 - Definitions"
 usc_title: 3
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 21"
-generated_at: "2026-12-20T13:08:41.494Z"
+generated_at: "2026-12-20T13:10:22.894Z"
 status: "active"
 ---
 

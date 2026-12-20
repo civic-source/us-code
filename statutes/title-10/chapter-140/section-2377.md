@@ -3,9 +3,9 @@ title: "Section 2377 - Renumbered § 3453]"
 usc_title: 10
 usc_section: "2377"
 chapter: 140
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2377"
-generated_at: "2026-12-20T13:08:51.505Z"
+generated_at: "2026-12-20T13:10:32.740Z"
 status: "renumbered"
 ---
 

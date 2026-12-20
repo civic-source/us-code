@@ -3,9 +3,9 @@ title: "Section 445d - Acquisition of additional lands, Pipestone School Reserve
 usc_title: 16
 usc_section: "445d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 445d"
-generated_at: "2026-12-20T13:09:04.629Z"
+generated_at: "2026-12-20T13:10:45.952Z"
 status: "active"
 ---
 

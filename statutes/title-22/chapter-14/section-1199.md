@@ -3,9 +3,9 @@ title: "Section 1199 - Repealed. Pub. L. 95–105, title I, § 111(a)(1), Aug. 1
 usc_title: 22
 usc_section: "1199"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1199"
-generated_at: "2026-12-20T13:09:09.481Z"
+generated_at: "2026-12-20T13:10:51.654Z"
 status: "repealed"
 ---
 

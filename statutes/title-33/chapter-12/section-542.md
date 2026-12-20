@@ -3,9 +3,9 @@ title: "Section 542 - Review by Board of Engineers of reports on examinations an
 usc_title: 33
 usc_section: "542"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 542"
-generated_at: "2026-12-20T13:09:21.398Z"
+generated_at: "2026-12-20T13:11:02.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1401 - Unauthorized use of pre-1972 sound recordings"
 usc_title: 17
 usc_section: "1401"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1401"
-generated_at: "2026-12-20T13:08:59.386Z"
+generated_at: "2026-12-20T13:10:40.566Z"
 status: "active"
 ---
 

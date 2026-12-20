@@ -3,9 +3,9 @@ title: "Section 8111 - Additional compensation for services of attendants or voc
 usc_title: 5
 usc_section: "8111"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8111"
-generated_at: "2026-12-20T13:08:43.518Z"
+generated_at: "2026-12-20T13:10:24.872Z"
 status: "active"
 ---
 

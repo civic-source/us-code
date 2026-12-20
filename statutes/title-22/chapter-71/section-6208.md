@@ -3,9 +3,9 @@ title: "Section 6208 - Radio Free Asia"
 usc_title: 22
 usc_section: "6208"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6208"
-generated_at: "2026-12-20T13:09:09.982Z"
+generated_at: "2026-12-20T13:10:52.080Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 285d - Purpose of Institute"
 usc_title: 42
 usc_section: "285d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 285d"
-generated_at: "2026-12-20T13:09:34.080Z"
+generated_at: "2026-12-20T13:11:15.483Z"
 status: "active"
 ---
 

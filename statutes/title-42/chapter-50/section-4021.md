@@ -3,9 +3,9 @@ title: "Section 4021 - Participation in State disaster claims mediation programs
 usc_title: 42
 usc_section: "4021"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4021"
-generated_at: "2026-12-20T13:09:35.643Z"
+generated_at: "2026-12-20T13:11:17.054Z"
 status: "active"
 ---
 

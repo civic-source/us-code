@@ -3,9 +3,9 @@ title: "Section 3419 - Repealed. Pub. L. 104–66, title I, § 1011(q), Dec. 21,
 usc_title: 16
 usc_section: "3419"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3419"
-generated_at: "2026-12-20T13:09:05.170Z"
+generated_at: "2026-12-20T13:10:46.445Z"
 status: "repealed"
 ---
 

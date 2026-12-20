@@ -3,9 +3,9 @@ title: "Section 15 - Non-Federal plans to provide additional flood risk reductio
 usc_title: 33
 usc_section: "15"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 15"
-generated_at: "2026-12-20T13:09:21.418Z"
+generated_at: "2026-12-20T13:11:02.946Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 79m - Annual reporting requirements; contents; comprehensive gen
 usc_title: 16
 usc_section: "79m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79m"
-generated_at: "2026-12-20T13:09:04.492Z"
+generated_at: "2026-12-20T13:10:45.815Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2612 - National Defense University: acceptance of gifts"
 usc_title: 10
 usc_section: "2612"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2612"
-generated_at: "2026-12-20T13:08:51.542Z"
+generated_at: "2026-12-20T13:10:32.777Z"
 status: "active"
 ---
 

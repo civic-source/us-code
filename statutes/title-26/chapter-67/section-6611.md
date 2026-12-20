@@ -3,9 +3,9 @@ title: "Section 6611 - Interest on overpayments"
 usc_title: 26
 usc_section: "6611"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6611"
-generated_at: "2026-12-20T13:09:17.926Z"
+generated_at: "2026-12-20T13:10:59.291Z"
 status: "active"
 ---
 

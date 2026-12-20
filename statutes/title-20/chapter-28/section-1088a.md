@@ -3,9 +3,9 @@ title: "Section 1088a - Clock and credit hour treatment of diploma nursing schoo
 usc_title: 20
 usc_section: "1088a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1088a"
-generated_at: "2026-12-20T13:09:01.773Z"
+generated_at: "2026-12-20T13:10:43.960Z"
 status: "active"
 ---
 

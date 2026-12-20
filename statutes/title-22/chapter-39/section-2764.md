@@ -3,9 +3,9 @@ title: "Section 2764 - Guaranties"
 usc_title: 22
 usc_section: "2764"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2764"
-generated_at: "2026-12-20T13:09:09.801Z"
+generated_at: "2026-12-20T13:10:51.921Z"
 status: "active"
 ---
 

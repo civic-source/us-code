@@ -3,9 +3,9 @@ title: "Section 1431 - Powers and duties of banks"
 usc_title: 12
 usc_section: "1431"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1431"
-generated_at: "2026-12-20T13:08:55.371Z"
+generated_at: "2026-12-20T13:10:36.601Z"
 status: "active"
 ---
 

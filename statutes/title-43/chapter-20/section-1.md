@@ -3,9 +3,9 @@ title: "Section 1 - Sale or lease to State or nonprofit organization; reservatio
 usc_title: 43
 usc_section: "1"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:27.346Z"
+generated_at: "2026-12-20T13:11:09.364Z"
 status: "active"
 ---
 

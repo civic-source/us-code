@@ -3,9 +3,9 @@ title: "Section 2642 - Inclusion ratio"
 usc_title: 26
 usc_section: "2642"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2642"
-generated_at: "2026-12-20T13:09:17.557Z"
+generated_at: "2026-12-20T13:10:58.956Z"
 status: "active"
 ---
 

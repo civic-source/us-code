@@ -3,9 +3,9 @@ title: "Section 2262 - Temporary cease and desist orders"
 usc_title: 12
 usc_section: "2262"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2262"
-generated_at: "2026-12-20T13:08:55.644Z"
+generated_at: "2026-12-20T13:10:36.874Z"
 status: "active"
 ---
 

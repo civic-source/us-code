@@ -3,9 +3,9 @@ title: "Section 1383 - Transfer of property by President of United States"
 usc_title: 22
 usc_section: "1383"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1383"
-generated_at: "2026-12-20T13:09:09.484Z"
+generated_at: "2026-12-20T13:10:51.657Z"
 status: "active"
 ---
 

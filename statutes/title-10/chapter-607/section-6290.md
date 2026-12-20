@@ -3,9 +3,9 @@ title: "Section 6290 - Improvements to cost estimates informing analyses of alte
 usc_title: 10
 usc_section: "6290"
 chapter: 607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6290"
-generated_at: "2026-12-20T13:08:51.843Z"
+generated_at: "2026-12-20T13:10:33.073Z"
 status: "active"
 ---
 

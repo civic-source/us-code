@@ -3,9 +3,9 @@ title: "Section 251l - Retrocession of lands to State; Quileute Indian Reservati
 usc_title: 16
 usc_section: "251l"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 251l"
-generated_at: "2026-12-20T13:09:04.514Z"
+generated_at: "2026-12-20T13:10:45.836Z"
 status: "active"
 ---
 

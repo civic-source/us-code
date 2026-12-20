@@ -3,9 +3,9 @@ title: "Section 1265 - C.O.D. shipments prohibited"
 usc_title: 18
 usc_section: "1265"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1265"
-generated_at: "2026-12-20T13:09:02.832Z"
+generated_at: "2026-12-20T13:10:41.314Z"
 status: "active"
 ---
 

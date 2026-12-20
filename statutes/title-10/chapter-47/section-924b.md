@@ -3,9 +3,9 @@ title: "Section 924b - Art. 124b. Graft"
 usc_title: 10
 usc_section: "924b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 924b"
-generated_at: "2026-12-20T13:08:51.154Z"
+generated_at: "2026-12-20T13:10:32.394Z"
 status: "active"
 ---
 

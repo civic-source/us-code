@@ -3,9 +3,9 @@ title: "Section 8120 - Expiration: rights of member"
 usc_title: 10
 usc_section: "8120"
 chapter: 813
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8120"
-generated_at: "2026-12-20T13:08:51.932Z"
+generated_at: "2026-12-20T13:10:33.159Z"
 status: "active"
 ---
 

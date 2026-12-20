@@ -3,9 +3,9 @@ title: "Section 526 - Protection of patent rights"
 usc_title: 22
 usc_section: "526"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 526"
-generated_at: "2026-12-20T13:09:09.465Z"
+generated_at: "2026-12-20T13:10:51.642Z"
 status: "active"
 ---
 

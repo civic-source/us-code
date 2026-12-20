@@ -3,9 +3,9 @@ title: "Section 44302a - Temporary insurance"
 usc_title: 49
 usc_section: "44302a"
 chapter: 443
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44302a"
-generated_at: "2026-12-20T13:09:42.836Z"
+generated_at: "2026-12-20T13:11:24.124Z"
 status: "active"
 ---
 

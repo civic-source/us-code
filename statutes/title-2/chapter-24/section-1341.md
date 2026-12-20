@@ -3,9 +3,9 @@ title: "Section 1341 - Rights and protections under Occupational Safety and Heal
 usc_title: 2
 usc_section: "1341"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1341"
-generated_at: "2026-12-20T13:08:42.227Z"
+generated_at: "2026-12-20T13:10:23.508Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 34 - Penalty when death results"
 usc_title: 18
 usc_section: "34"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 34"
-generated_at: "2026-12-20T13:09:02.725Z"
+generated_at: "2026-12-20T13:10:41.216Z"
 status: "active"
 ---
 

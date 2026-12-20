@@ -3,9 +3,9 @@ title: "Section 1685 - Service of traditional foods in public facilities"
 usc_title: 25
 usc_section: "1685"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1685"
-generated_at: "2026-12-20T13:09:10.782Z"
+generated_at: "2026-12-20T13:10:48.671Z"
 status: "active"
 ---
 

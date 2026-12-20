@@ -3,9 +3,9 @@ title: "Section 6680 - Repealed. Pub. L. 94–455, title XIX, § 1904(b)(10)(A)(
 usc_title: 26
 usc_section: "6680"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6680"
-generated_at: "2026-12-20T13:09:17.947Z"
+generated_at: "2026-12-20T13:10:59.310Z"
 status: "repealed"
 ---
 

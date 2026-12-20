@@ -3,9 +3,9 @@ title: "Section 9307 - Aviation cadets: discharge"
 usc_title: 10
 usc_section: "9307"
 chapter: 939
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9307"
-generated_at: "2026-12-20T13:08:52.049Z"
+generated_at: "2026-12-20T13:10:33.277Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 218 - National Advisory Councils on Migrant Health"
 usc_title: 42
 usc_section: "218"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 218"
-generated_at: "2026-12-20T13:09:33.902Z"
+generated_at: "2026-12-20T13:11:15.279Z"
 status: "active"
 ---
 

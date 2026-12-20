@@ -3,9 +3,9 @@ title: "Section 9311 - Twenty years or more: regular or reserve commissioned off
 usc_title: 10
 usc_section: "9311"
 chapter: 941
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9311"
-generated_at: "2026-12-20T13:08:52.049Z"
+generated_at: "2026-12-20T13:10:33.277Z"
 status: "active"
 ---
 

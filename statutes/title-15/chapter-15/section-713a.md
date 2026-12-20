@@ -3,9 +3,9 @@ title: "Section 713a - Repealed. June 30, 1947, ch. 166, title II, § 206(p), 61
 usc_title: 15
 usc_section: "713a"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 713a"
-generated_at: "2026-12-20T13:08:57.405Z"
+generated_at: "2026-12-20T13:10:38.784Z"
 status: "repealed"
 ---
 

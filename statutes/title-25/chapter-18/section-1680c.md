@@ -3,9 +3,9 @@ title: "Section 1680c - Health services for ineligible persons"
 usc_title: 25
 usc_section: "1680c"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1680c"
-generated_at: "2026-12-20T13:09:10.778Z"
+generated_at: "2026-12-20T13:10:48.668Z"
 status: "active"
 ---
 

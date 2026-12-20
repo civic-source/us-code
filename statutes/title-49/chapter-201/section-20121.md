@@ -3,9 +3,9 @@ title: "Section 20121 - Repair and replacement of damaged track inspection equip
 usc_title: 49
 usc_section: "20121"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20121"
-generated_at: "2026-12-20T13:09:42.596Z"
+generated_at: "2026-12-20T13:11:23.875Z"
 status: "active"
 ---
 

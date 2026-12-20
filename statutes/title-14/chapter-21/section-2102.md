@@ -3,9 +3,9 @@ title: "Section 2102 - Active duty promotion list"
 usc_title: 14
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2102"
-generated_at: "2026-12-20T13:08:53.851Z"
+generated_at: "2026-12-20T13:10:35.367Z"
 status: "active"
 ---
 

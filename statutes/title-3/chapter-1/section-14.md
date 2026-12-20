@@ -3,9 +3,9 @@ title: "Section 14 - Repealed. Pub. L. 117–328, div. P, title I, § 108(c)(1),
 usc_title: 3
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 14"
-generated_at: "2026-12-20T13:08:41.492Z"
+generated_at: "2026-12-20T13:10:22.892Z"
 status: "repealed"
 ---
 

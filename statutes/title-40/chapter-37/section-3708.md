@@ -3,9 +3,9 @@ title: "Section 3708 - Criminal penalties"
 usc_title: 40
 usc_section: "3708"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3708"
-generated_at: "2026-12-20T13:09:23.409Z"
+generated_at: "2026-12-20T13:11:07.245Z"
 status: "active"
 ---
 

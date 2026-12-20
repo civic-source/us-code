@@ -3,9 +3,9 @@ title: "Section 2123 - Members of the program: active duty obligation; failure t
 usc_title: 10
 usc_section: "2123"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2123"
-generated_at: "2026-12-20T13:08:51.431Z"
+generated_at: "2026-12-20T13:10:32.665Z"
 status: "active"
 ---
 

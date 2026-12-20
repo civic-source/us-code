@@ -3,9 +3,9 @@ title: "Section 3043a - National intelligence strategy"
 usc_title: 50
 usc_section: "3043a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3043a"
-generated_at: "2026-12-20T13:09:40.223Z"
+generated_at: "2026-12-20T13:11:21.080Z"
 status: "active"
 ---
 

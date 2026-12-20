@@ -3,9 +3,9 @@ title: "Section 4331 - Payment of debts"
 usc_title: 50
 usc_section: "4331"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4331"
-generated_at: "2026-12-20T13:09:40.351Z"
+generated_at: "2026-12-20T13:11:21.210Z"
 status: "active"
 ---
 

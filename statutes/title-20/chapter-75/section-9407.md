@@ -3,9 +3,9 @@ title: "Section 9407 - Uses of funds"
 usc_title: 20
 usc_section: "9407"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9407"
-generated_at: "2026-12-20T13:09:02.058Z"
+generated_at: "2026-12-20T13:10:44.302Z"
 status: "active"
 ---
 

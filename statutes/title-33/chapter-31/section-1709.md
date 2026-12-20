@@ -3,9 +3,9 @@ title: "Section 1709 - Repealed. Pub. L. 102–567, title II, § 204, Oct. 29, 1
 usc_title: 33
 usc_section: "1709"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1709"
-generated_at: "2026-12-20T13:09:21.545Z"
+generated_at: "2026-12-20T13:11:03.075Z"
 status: "repealed"
 ---
 

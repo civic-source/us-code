@@ -3,9 +3,9 @@ title: "Section 40315 - Enforcement and implementation"
 usc_title: 34
 usc_section: "40315"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40315"
-generated_at: "2026-12-20T13:09:19.933Z"
+generated_at: "2026-12-20T13:11:01.636Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 615 - Support for universal emergency telephone number"
 usc_title: 47
 usc_section: "615"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 615"
-generated_at: "2026-12-20T13:09:39.193Z"
+generated_at: "2026-12-20T13:11:22.392Z"
 status: "active"
 ---
 

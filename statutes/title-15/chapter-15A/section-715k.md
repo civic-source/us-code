@@ -3,9 +3,9 @@ title: "Section 715k - Saving clause"
 usc_title: 15
 usc_section: "715k"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 715k"
-generated_at: "2026-12-20T13:08:57.414Z"
+generated_at: "2026-12-20T13:10:38.791Z"
 status: "active"
 ---
 

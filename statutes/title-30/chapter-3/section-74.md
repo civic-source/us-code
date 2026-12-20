@@ -3,9 +3,9 @@ title: "Section 74 - Number of coal land entries; other entries upon noncomplian
 usc_title: 30
 usc_section: "74"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 74"
-generated_at: "2026-12-20T13:09:13.006Z"
+generated_at: "2026-12-20T13:10:55.392Z"
 status: "active"
 ---
 

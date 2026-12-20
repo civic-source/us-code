@@ -3,9 +3,9 @@ title: "Section 6r - Reporting and recordkeeping for uncleared swaps"
 usc_title: 7
 usc_section: "6r"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6r"
-generated_at: "2026-12-20T13:08:47.141Z"
+generated_at: "2026-12-20T13:10:28.508Z"
 status: "active"
 ---
 

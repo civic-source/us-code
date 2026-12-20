@@ -3,9 +3,9 @@ title: "Section 7785 - Relationship to other programs"
 usc_title: 7
 usc_section: "7785"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7785"
-generated_at: "2026-12-20T13:08:47.707Z"
+generated_at: "2026-12-20T13:10:29.074Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1551a - Bonded cartmen or lightermen"
 usc_title: 19
 usc_section: "1551a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1551a"
-generated_at: "2026-12-20T13:09:00.156Z"
+generated_at: "2026-12-20T13:10:42.248Z"
 status: "active"
 ---
 

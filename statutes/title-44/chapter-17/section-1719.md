@@ -3,9 +3,9 @@ title: "Section 1719 - International exchange of Government publications"
 usc_title: 44
 usc_section: "1719"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1719"
-generated_at: "2026-12-20T13:09:28.218Z"
+generated_at: "2026-12-20T13:11:09.768Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11332 - Local boards"
 usc_title: 42
 usc_section: "11332"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11332"
-generated_at: "2026-12-20T13:09:36.191Z"
+generated_at: "2026-12-20T13:11:17.644Z"
 status: "active"
 ---
 

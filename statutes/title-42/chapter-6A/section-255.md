@@ -3,9 +3,9 @@ title: "Section 255 - Home health services"
 usc_title: 42
 usc_section: "255"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 255"
-generated_at: "2026-12-20T13:09:34.002Z"
+generated_at: "2026-12-20T13:11:15.404Z"
 status: "active"
 ---
 

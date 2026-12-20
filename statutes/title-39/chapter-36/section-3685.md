@@ -3,9 +3,9 @@ title: "Section 3685 - Filing of information relating to periodical publications
 usc_title: 39
 usc_section: "3685"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3685"
-generated_at: "2026-12-20T13:09:25.573Z"
+generated_at: "2026-12-20T13:11:04.556Z"
 status: "active"
 ---
 

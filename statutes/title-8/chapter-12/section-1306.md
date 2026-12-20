@@ -3,9 +3,9 @@ title: "Section 1306 - Penalties"
 usc_title: 8
 usc_section: "1306"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1306"
-generated_at: "2026-12-20T13:08:45.340Z"
+generated_at: "2026-12-20T13:10:26.660Z"
 status: "active"
 ---
 

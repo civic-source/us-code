@@ -3,9 +3,9 @@ title: "Section 612 - Judiciary Information Technology Fund"
 usc_title: 28
 usc_section: "612"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 612"
-generated_at: "2026-12-20T13:09:12.706Z"
+generated_at: "2026-12-20T13:10:54.063Z"
 status: "active"
 ---
 

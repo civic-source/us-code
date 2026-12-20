@@ -3,9 +3,9 @@ title: "Section 499e - Liability to persons injured"
 usc_title: 7
 usc_section: "499e"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 499e"
-generated_at: "2026-12-20T13:08:47.236Z"
+generated_at: "2026-12-20T13:10:28.605Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1644 - Fraudulent use of credit cards; penalties"
 usc_title: 15
 usc_section: "1644"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1644"
-generated_at: "2026-12-20T13:08:57.502Z"
+generated_at: "2026-12-20T13:10:38.879Z"
 status: "active"
 ---
 

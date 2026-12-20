@@ -3,9 +3,9 @@ title: "Section 1801 - Findings, purposes and policy"
 usc_title: 16
 usc_section: "1801"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1801"
-generated_at: "2026-12-20T13:09:05.078Z"
+generated_at: "2026-12-20T13:10:46.366Z"
 status: "active"
 ---
 

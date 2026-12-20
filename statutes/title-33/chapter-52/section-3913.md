@@ -3,9 +3,9 @@ title: "Section 3913 - Reports on program implementation"
 usc_title: 33
 usc_section: "3913"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3913"
-generated_at: "2026-12-20T13:09:21.650Z"
+generated_at: "2026-12-20T13:11:03.179Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1948 - Marine safety curriculum"
 usc_title: 14
 usc_section: "1948"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1948"
-generated_at: "2026-12-20T13:08:53.851Z"
+generated_at: "2026-12-20T13:10:35.367Z"
 status: "active"
 ---
 

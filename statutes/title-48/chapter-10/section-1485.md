@@ -3,9 +3,9 @@ title: "Section 1485 - Repealed. Pub. L. 98–213, § 16(ff)–(jj), Dec. 8, 198
 usc_title: 48
 usc_section: "1485"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1485"
-generated_at: "2026-12-20T13:09:38.700Z"
+generated_at: "2026-12-20T13:11:20.119Z"
 status: "repealed"
 ---
 

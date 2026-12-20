@@ -3,9 +3,9 @@ title: "Section 8333 - Computation of retired and retainer pay"
 usc_title: 10
 usc_section: "8333"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8333"
-generated_at: "2026-12-20T13:08:51.953Z"
+generated_at: "2026-12-20T13:10:33.184Z"
 status: "active"
 ---
 

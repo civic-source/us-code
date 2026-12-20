@@ -3,9 +3,9 @@ title: "Section 2632 - Duties"
 usc_title: 29
 usc_section: "2632"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2632"
-generated_at: "2026-12-20T13:09:13.948Z"
+generated_at: "2026-12-20T13:10:54.978Z"
 status: "active"
 ---
 

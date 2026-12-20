@@ -3,9 +3,9 @@ title: "Section 46314 - Entering aircraft or airport area in violation of securi
 usc_title: 49
 usc_section: "46314"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46314"
-generated_at: "2026-12-20T13:09:42.999Z"
+generated_at: "2026-12-20T13:11:24.241Z"
 status: "active"
 ---
 

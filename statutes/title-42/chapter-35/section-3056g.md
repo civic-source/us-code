@@ -3,9 +3,9 @@ title: "Section 3056g - Employment assistance and Federal housing and supplement
 usc_title: 42
 usc_section: "3056g"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3056g"
-generated_at: "2026-12-20T13:09:35.573Z"
+generated_at: "2026-12-20T13:11:16.980Z"
 status: "active"
 ---
 

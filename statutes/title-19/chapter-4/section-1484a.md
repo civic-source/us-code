@@ -3,9 +3,9 @@ title: "Section 1484a - Articles returned from space not to be construed as impo
 usc_title: 19
 usc_section: "1484a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1484a"
-generated_at: "2026-12-20T13:09:00.139Z"
+generated_at: "2026-12-20T13:10:42.227Z"
 status: "active"
 ---
 

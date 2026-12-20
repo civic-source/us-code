@@ -3,9 +3,9 @@ title: "Section 6902 - Definitions"
 usc_title: 7
 usc_section: "6902"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6902"
-generated_at: "2026-12-20T13:08:47.654Z"
+generated_at: "2026-12-20T13:10:29.024Z"
 status: "active"
 ---
 

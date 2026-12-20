@@ -3,9 +3,9 @@ title: "Section 18795b - State-based home energy efficiency contractor training 
 usc_title: 42
 usc_section: "18795b"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18795b"
-generated_at: "2026-12-20T13:09:36.483Z"
+generated_at: "2026-12-20T13:11:17.934Z"
 status: "active"
 ---
 

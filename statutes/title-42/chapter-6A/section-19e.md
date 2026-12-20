@@ -3,9 +3,9 @@ title: "Section 19e - Water infrastructure and workforce investment"
 usc_title: 42
 usc_section: "19e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19e"
-generated_at: "2026-12-20T13:09:34.254Z"
+generated_at: "2026-12-20T13:11:15.654Z"
 status: "active"
 ---
 

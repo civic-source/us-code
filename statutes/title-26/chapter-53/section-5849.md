@@ -3,9 +3,9 @@ title: "Section 5849 - Citation of chapter"
 usc_title: 26
 usc_section: "5849"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5849"
-generated_at: "2026-12-20T13:09:17.789Z"
+generated_at: "2026-12-20T13:10:59.156Z"
 status: "active"
 ---
 

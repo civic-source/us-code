@@ -3,9 +3,9 @@ title: "Section 14 - Forest highways"
 usc_title: 16
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 14"
-generated_at: "2026-12-20T13:09:04.706Z"
+generated_at: "2026-12-20T13:10:46.034Z"
 status: "active"
 ---
 

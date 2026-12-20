@@ -3,9 +3,9 @@ title: "Section 785 - Repealed. Pub. L. 103–199, title VIII, § 803(1), Dec. 1
 usc_title: 50
 usc_section: "785"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 785"
-generated_at: "2026-12-20T13:09:40.071Z"
+generated_at: "2026-12-20T13:11:20.921Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2414 - Student assistance and other Federal programs"
 usc_title: 20
 usc_section: "2414"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2414"
-generated_at: "2026-12-20T13:09:01.893Z"
+generated_at: "2026-12-20T13:10:44.112Z"
 status: "active"
 ---
 

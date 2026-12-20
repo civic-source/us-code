@@ -3,9 +3,9 @@ title: "Section 2904 - No restrictions"
 usc_title: 25
 usc_section: "2904"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2904"
-generated_at: "2026-12-20T13:09:10.834Z"
+generated_at: "2026-12-20T13:10:48.720Z"
 status: "active"
 ---
 

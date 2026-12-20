@@ -3,9 +3,9 @@ title: "Section 3134 - Waivers for certain contracts"
 usc_title: 40
 usc_section: "3134"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3134"
-generated_at: "2026-12-20T13:09:23.394Z"
+generated_at: "2026-12-20T13:11:07.230Z"
 status: "active"
 ---
 

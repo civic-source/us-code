@@ -3,9 +3,9 @@ title: "Section 1164 - Repealed. Pub. L. 116–260, div. Z, title III, § 3002(i
 usc_title: 30
 usc_section: "1164"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1164"
-generated_at: "2026-12-20T13:09:13.059Z"
+generated_at: "2026-12-20T13:10:55.446Z"
 status: "repealed"
 ---
 

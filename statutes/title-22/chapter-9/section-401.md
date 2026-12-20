@@ -3,9 +3,9 @@ title: "Section 401 - Illegal exportation of war materials"
 usc_title: 22
 usc_section: "401"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 401"
-generated_at: "2026-12-20T13:09:09.461Z"
+generated_at: "2026-12-20T13:10:51.639Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4701 - Tax on issuer of registration-required obligation not in 
 usc_title: 26
 usc_section: "4701"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4701"
-generated_at: "2026-12-20T13:09:17.709Z"
+generated_at: "2026-12-20T13:10:59.073Z"
 status: "active"
 ---
 

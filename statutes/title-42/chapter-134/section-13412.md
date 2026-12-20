@@ -3,9 +3,9 @@ title: "Section 13412 - Oil shale"
 usc_title: 42
 usc_section: "13412"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13412"
-generated_at: "2026-12-20T13:09:36.309Z"
+generated_at: "2026-12-20T13:11:17.760Z"
 status: "active"
 ---
 

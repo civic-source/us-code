@@ -3,9 +3,9 @@ title: "Section 19h - Advanced drinking water technologies"
 usc_title: 42
 usc_section: "19h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19h"
-generated_at: "2026-12-20T13:09:34.255Z"
+generated_at: "2026-12-20T13:11:15.655Z"
 status: "active"
 ---
 

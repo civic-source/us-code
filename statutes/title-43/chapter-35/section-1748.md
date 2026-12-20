@@ -3,9 +3,9 @@ title: "Section 1748 - Funding requirements"
 usc_title: 43
 usc_section: "1748"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1748"
-generated_at: "2026-12-20T13:09:27.427Z"
+generated_at: "2026-12-20T13:11:09.443Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2545 - Contracts and grants"
 usc_title: 19
 usc_section: "2545"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2545"
-generated_at: "2026-12-20T13:09:00.297Z"
+generated_at: "2026-12-20T13:10:42.388Z"
 status: "active"
 ---
 

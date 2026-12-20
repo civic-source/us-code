@@ -3,9 +3,9 @@ title: "Section 2602 - Cooperative agreements with other agencies or private own
 usc_title: 43
 usc_section: "2602"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2602"
-generated_at: "2026-12-20T13:09:27.453Z"
+generated_at: "2026-12-20T13:11:09.466Z"
 status: "active"
 ---
 

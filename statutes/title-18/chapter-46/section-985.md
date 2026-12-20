@@ -3,9 +3,9 @@ title: "Section 985 - Civil forfeiture of real property"
 usc_title: 18
 usc_section: "985"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 985"
-generated_at: "2026-12-20T13:09:02.811Z"
+generated_at: "2026-12-20T13:10:41.296Z"
 status: "active"
 ---
 

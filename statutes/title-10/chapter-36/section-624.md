@@ -3,9 +3,9 @@ title: "Section 624 - Promotions: how made"
 usc_title: 10
 usc_section: "624"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 624"
-generated_at: "2026-12-20T13:08:51.076Z"
+generated_at: "2026-12-20T13:10:32.294Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 290d - Sale of standard reference data; cost recovery; proceeds 
 usc_title: 15
 usc_section: "290d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 290d"
-generated_at: "2026-12-20T13:08:57.286Z"
+generated_at: "2026-12-20T13:10:38.662Z"
 status: "active"
 ---
 

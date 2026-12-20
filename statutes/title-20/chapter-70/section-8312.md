@@ -3,9 +3,9 @@ title: "Section 8312 - Repealed. Pub. L. 107–110, title X, § 1011(5)(A), Jan.
 usc_title: 20
 usc_section: "8312"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 8312"
-generated_at: "2026-12-20T13:09:02.048Z"
+generated_at: "2026-12-20T13:10:44.290Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9514 - Indemnification of Department of Transportation for losse
 usc_title: 10
 usc_section: "9514"
 chapter: 961
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9514"
-generated_at: "2026-12-20T13:08:52.075Z"
+generated_at: "2026-12-20T13:10:33.302Z"
 status: "active"
 ---
 

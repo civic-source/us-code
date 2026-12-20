@@ -3,9 +3,9 @@ title: "Section 314 - Inks, glues, and other supplies furnished to other Governm
 usc_title: 44
 usc_section: "314"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 314"
-generated_at: "2026-12-20T13:09:28.194Z"
+generated_at: "2026-12-20T13:11:09.752Z"
 status: "active"
 ---
 

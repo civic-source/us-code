@@ -3,9 +3,9 @@ title: "Section 7292 - Effect on personnel"
 usc_title: 42
 usc_section: "7292"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7292"
-generated_at: "2026-12-20T13:09:35.937Z"
+generated_at: "2026-12-20T13:11:17.350Z"
 status: "active"
 ---
 

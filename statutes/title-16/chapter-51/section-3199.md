@@ -3,9 +3,9 @@ title: "Section 3199 - Navigation aids and other facilities"
 usc_title: 16
 usc_section: "3199"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3199"
-generated_at: "2026-12-20T13:09:05.161Z"
+generated_at: "2026-12-20T13:10:46.438Z"
 status: "active"
 ---
 

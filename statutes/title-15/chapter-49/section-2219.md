@@ -3,9 +3,9 @@ title: "Section 2219 - Assistance to Consumer Product Safety Commission"
 usc_title: 15
 usc_section: "2219"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2219"
-generated_at: "2026-12-20T13:08:57.573Z"
+generated_at: "2026-12-20T13:10:38.950Z"
 status: "active"
 ---
 

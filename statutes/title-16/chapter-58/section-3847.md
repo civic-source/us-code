@@ -3,9 +3,9 @@ title: "Section 3847 - Data on conservation practices"
 usc_title: 16
 usc_section: "3847"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3847"
-generated_at: "2026-12-20T13:09:05.206Z"
+generated_at: "2026-12-20T13:10:46.482Z"
 status: "active"
 ---
 

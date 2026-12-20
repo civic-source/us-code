@@ -3,9 +3,9 @@ title: "Section 1593A - Benefitting financially from peonage, slavery, and traff
 usc_title: 18
 usc_section: "1593A"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1593A"
-generated_at: "2026-12-20T13:09:02.848Z"
+generated_at: "2026-12-20T13:10:41.333Z"
 status: "active"
 ---
 

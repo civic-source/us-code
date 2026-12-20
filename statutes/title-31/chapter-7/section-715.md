@@ -3,9 +3,9 @@ title: "Section 715 - Audit of accounts and operations of the District of Columb
 usc_title: 31
 usc_section: "715"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 715"
-generated_at: "2026-12-20T13:09:20.457Z"
+generated_at: "2026-12-20T13:11:02.108Z"
 status: "active"
 ---
 

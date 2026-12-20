@@ -3,9 +3,9 @@ title: "Section 1225 - Inspection by immigration officers; expedited removal of 
 usc_title: 8
 usc_section: "1225"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1225"
-generated_at: "2026-12-20T13:08:45.314Z"
+generated_at: "2026-12-20T13:10:26.632Z"
 status: "active"
 ---
 

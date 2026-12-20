@@ -3,9 +3,9 @@ title: "Section 2611 - Purposes"
 usc_title: 16
 usc_section: "2611"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2611"
-generated_at: "2026-12-20T13:09:05.145Z"
+generated_at: "2026-12-20T13:10:46.420Z"
 status: "active"
 ---
 

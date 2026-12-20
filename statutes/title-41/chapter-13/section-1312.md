@@ -3,9 +3,9 @@ title: "Section 1312 - Functions"
 usc_title: 41
 usc_section: "1312"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1312"
-generated_at: "2026-12-20T13:09:27.807Z"
+generated_at: "2026-12-20T13:11:08.652Z"
 status: "active"
 ---
 

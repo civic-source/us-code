@@ -3,9 +3,9 @@ title: "Section 10202 - Regulations"
 usc_title: 10
 usc_section: "10202"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10202"
-generated_at: "2026-12-20T13:08:52.093Z"
+generated_at: "2026-12-20T13:10:33.323Z"
 status: "active"
 ---
 

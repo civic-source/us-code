@@ -3,9 +3,9 @@ title: "Section 1022c - Inclusion of priority policies and programs in President
 usc_title: 15
 usc_section: "1022c"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1022c"
-generated_at: "2026-12-20T13:08:57.433Z"
+generated_at: "2026-12-20T13:10:38.810Z"
 status: "active"
 ---
 

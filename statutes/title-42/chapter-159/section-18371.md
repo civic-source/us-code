@@ -3,9 +3,9 @@ title: "Section 18371 - Interagency collaboration implementation approach"
 usc_title: 42
 usc_section: "18371"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18371"
-generated_at: "2026-12-20T13:09:36.465Z"
+generated_at: "2026-12-20T13:11:17.916Z"
 status: "active"
 ---
 

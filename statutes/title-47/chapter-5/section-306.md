@@ -3,9 +3,9 @@ title: "Section 306 - Foreign ships; application of section 301"
 usc_title: 47
 usc_section: "306"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 306"
-generated_at: "2026-12-20T13:09:39.146Z"
+generated_at: "2026-12-20T13:11:22.342Z"
 status: "active"
 ---
 

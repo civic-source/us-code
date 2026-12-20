@@ -3,9 +3,9 @@ title: "Section 1905 - Disclosure of confidential information generally"
 usc_title: 18
 usc_section: "1905"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1905"
-generated_at: "2026-12-20T13:09:02.864Z"
+generated_at: "2026-12-20T13:10:41.346Z"
 status: "active"
 ---
 

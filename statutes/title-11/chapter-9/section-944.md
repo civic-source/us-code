@@ -3,9 +3,9 @@ title: "Section 944 - Effect of confirmation"
 usc_title: 11
 usc_section: "944"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 944"
-generated_at: "2026-12-20T13:08:54.144Z"
+generated_at: "2026-12-20T13:10:35.002Z"
 status: "active"
 ---
 

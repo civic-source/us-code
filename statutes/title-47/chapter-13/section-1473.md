@@ -3,9 +3,9 @@ title: "Section 1473 - Commission proceeding on autodialing"
 usc_title: 47
 usc_section: "1473"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1473"
-generated_at: "2026-12-20T13:09:39.224Z"
+generated_at: "2026-12-20T13:11:22.424Z"
 status: "active"
 ---
 

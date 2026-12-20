@@ -3,9 +3,9 @@ title: "Section 8909a - Postal Service Retiree Health Benefits Fund"
 usc_title: 5
 usc_section: "8909a"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8909a"
-generated_at: "2026-12-20T13:08:43.637Z"
+generated_at: "2026-12-20T13:10:25.041Z"
 status: "active"
 ---
 

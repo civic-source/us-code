@@ -3,9 +3,9 @@ title: "Section 948r - Exclusion of statements obtained by torture or cruel, inh
 usc_title: 10
 usc_section: "948r"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 948r"
-generated_at: "2026-12-20T13:08:51.163Z"
+generated_at: "2026-12-20T13:10:32.405Z"
 status: "active"
 ---
 

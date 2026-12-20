@@ -3,9 +3,9 @@ title: "Section 453 - Sale of maps, charts, and navigational publications: price
 usc_title: 10
 usc_section: "453"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 453"
-generated_at: "2026-12-20T13:08:51.032Z"
+generated_at: "2026-12-20T13:10:32.251Z"
 status: "active"
 ---
 

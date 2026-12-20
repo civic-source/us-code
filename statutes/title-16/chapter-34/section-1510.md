@@ -3,9 +3,9 @@ title: "Section 1510 - Repealed. Pub. L. 104–127, title III, § 336(d)(1), Apr
 usc_title: 16
 usc_section: "1510"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1510"
-generated_at: "2026-12-20T13:09:05.058Z"
+generated_at: "2026-12-20T13:10:46.344Z"
 status: "repealed"
 ---
 

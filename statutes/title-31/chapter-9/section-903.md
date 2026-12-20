@@ -3,9 +3,9 @@ title: "Section 903 - Establishment of agency Deputy Chief Financial Officers"
 usc_title: 31
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 903"
-generated_at: "2026-12-20T13:09:20.470Z"
+generated_at: "2026-12-20T13:11:02.125Z"
 status: "active"
 ---
 

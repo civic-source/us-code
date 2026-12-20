@@ -3,9 +3,9 @@ title: "Section 5113 - Unsatisfactory safety rating"
 usc_title: 49
 usc_section: "5113"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5113"
-generated_at: "2026-12-20T13:09:42.473Z"
+generated_at: "2026-12-20T13:11:23.728Z"
 status: "active"
 ---
 

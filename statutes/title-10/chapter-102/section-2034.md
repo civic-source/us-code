@@ -3,9 +3,9 @@ title: "Section 2034 - Educational institutions not maintaining units of Junior 
 usc_title: 10
 usc_section: "2034"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2034"
-generated_at: "2026-12-20T13:08:51.421Z"
+generated_at: "2026-12-20T13:10:32.656Z"
 status: "active"
 ---
 

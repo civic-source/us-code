@@ -3,9 +3,9 @@ title: "Section 1756a - Omitted"
 usc_title: 12
 usc_section: "1756a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1756a"
-generated_at: "2026-12-20T13:08:55.516Z"
+generated_at: "2026-12-20T13:10:36.745Z"
 status: "omitted"
 ---
 

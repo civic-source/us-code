@@ -3,9 +3,9 @@ title: "Section 17203 - International geothermal energy development"
 usc_title: 42
 usc_section: "17203"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17203"
-generated_at: "2026-12-20T13:09:36.428Z"
+generated_at: "2026-12-20T13:11:17.878Z"
 status: "active"
 ---
 

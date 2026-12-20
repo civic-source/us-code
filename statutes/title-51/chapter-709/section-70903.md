@@ -3,9 +3,9 @@ title: "Section 70903 - International Space Station research"
 usc_title: 51
 usc_section: "70903"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70903"
-generated_at: "2026-12-20T13:09:44.935Z"
+generated_at: "2026-12-20T13:11:25.844Z"
 status: "active"
 ---
 

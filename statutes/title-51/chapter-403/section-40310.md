@@ -3,9 +3,9 @@ title: "Section 40310 - Designation or award to be on competitive basis"
 usc_title: 51
 usc_section: "40310"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40310"
-generated_at: "2026-12-20T13:09:44.901Z"
+generated_at: "2026-12-20T13:11:25.809Z"
 status: "active"
 ---
 

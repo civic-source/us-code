@@ -3,9 +3,9 @@ title: "Section 2171a - Battery recharging stations for privately owned vehicles
 usc_title: 2
 usc_section: "2171a"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2171a"
-generated_at: "2026-12-20T13:08:42.275Z"
+generated_at: "2026-12-20T13:10:23.563Z"
 status: "active"
 ---
 

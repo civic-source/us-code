@@ -3,9 +3,9 @@ title: "Section 3414 - Repealed. Pub. L. 104–127, title III, § 336(f)(1), Apr
 usc_title: 16
 usc_section: "3414"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3414"
-generated_at: "2026-12-20T13:09:05.169Z"
+generated_at: "2026-12-20T13:10:46.445Z"
 status: "repealed"
 ---
 

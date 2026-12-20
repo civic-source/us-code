@@ -3,9 +3,9 @@ title: "Section 251 - Federal aid for State governments"
 usc_title: 10
 usc_section: "251"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 251"
-generated_at: "2026-12-20T13:08:50.988Z"
+generated_at: "2026-12-20T13:10:32.209Z"
 status: "active"
 ---
 

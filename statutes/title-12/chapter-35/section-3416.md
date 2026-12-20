@@ -3,9 +3,9 @@ title: "Section 3416 - Jurisdiction"
 usc_title: 12
 usc_section: "3416"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3416"
-generated_at: "2026-12-20T13:08:55.691Z"
+generated_at: "2026-12-20T13:10:36.921Z"
 status: "active"
 ---
 

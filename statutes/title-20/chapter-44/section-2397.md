@@ -3,9 +3,9 @@ title: "Section 2397 - Participation of private school personnel and children"
 usc_title: 20
 usc_section: "2397"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2397"
-generated_at: "2026-12-20T13:09:01.892Z"
+generated_at: "2026-12-20T13:10:44.111Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1395mm - Payments to health maintenance organizations and compet
 usc_title: 42
 usc_section: "1395mm"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395mm"
-generated_at: "2026-12-20T13:09:34.956Z"
+generated_at: "2026-12-20T13:11:16.317Z"
 status: "active"
 ---
 

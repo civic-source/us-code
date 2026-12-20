@@ -3,9 +3,9 @@ title: "Section 2454 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Sta
 usc_title: 42
 usc_section: "2454"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2454"
-generated_at: "2026-12-20T13:09:35.495Z"
+generated_at: "2026-12-20T13:11:16.915Z"
 status: "repealed"
 ---
 

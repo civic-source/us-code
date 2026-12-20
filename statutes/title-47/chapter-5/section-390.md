@@ -3,9 +3,9 @@ title: "Section 390 - Declaration of purpose"
 usc_title: 47
 usc_section: "390"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 390"
-generated_at: "2026-12-20T13:09:39.169Z"
+generated_at: "2026-12-20T13:11:22.364Z"
 status: "active"
 ---
 

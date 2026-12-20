@@ -3,9 +3,9 @@ title: "Section 2945 - Repealed. Pub. L. 113–128, title V, § 511(a), July 22,
 usc_title: 29
 usc_section: "2945"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2945"
-generated_at: "2026-12-20T13:09:13.951Z"
+generated_at: "2026-12-20T13:10:54.980Z"
 status: "repealed"
 ---
 

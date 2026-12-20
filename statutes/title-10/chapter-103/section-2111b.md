@@ -3,9 +3,9 @@ title: "Section 2111b - Senior military colleges: Department of Defense internat
 usc_title: 10
 usc_section: "2111b"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2111b"
-generated_at: "2026-12-20T13:08:51.428Z"
+generated_at: "2026-12-20T13:10:32.661Z"
 status: "active"
 ---
 

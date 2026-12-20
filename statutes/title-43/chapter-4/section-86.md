@@ -3,9 +3,9 @@ title: "Section 86 - Accounting for fees for notices of cancellation of entries"
 usc_title: 43
 usc_section: "86"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 86"
-generated_at: "2026-12-20T13:09:27.256Z"
+generated_at: "2026-12-20T13:11:09.282Z"
 status: "active"
 ---
 

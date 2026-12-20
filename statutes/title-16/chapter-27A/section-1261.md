@@ -3,9 +3,9 @@ title: "Section 1261 - Repealed. Pub. L. 105–178, title I, § 1112(c), June 9,
 usc_title: 16
 usc_section: "1261"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1261"
-generated_at: "2026-12-20T13:09:04.999Z"
+generated_at: "2026-12-20T13:10:46.286Z"
 status: "repealed"
 ---
 

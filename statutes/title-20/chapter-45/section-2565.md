@@ -3,9 +3,9 @@ title: "Section 2565 - Wayne Morse Chair of Law and Politics"
 usc_title: 20
 usc_section: "2565"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2565"
-generated_at: "2026-12-20T13:09:01.895Z"
+generated_at: "2026-12-20T13:10:44.114Z"
 status: "active"
 ---
 

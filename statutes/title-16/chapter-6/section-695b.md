@@ -3,9 +3,9 @@ title: "Section 695b - Applicability of certain statutes"
 usc_title: 16
 usc_section: "695b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 695b"
-generated_at: "2026-12-20T13:09:04.839Z"
+generated_at: "2026-12-20T13:10:46.152Z"
 status: "active"
 ---
 

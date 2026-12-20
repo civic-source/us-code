@@ -3,9 +3,9 @@ title: "Section 20505 - Mail registration"
 usc_title: 52
 usc_section: "20505"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20505"
-generated_at: "2026-12-20T13:09:44.410Z"
+generated_at: "2026-12-20T13:11:25.605Z"
 status: "active"
 ---
 

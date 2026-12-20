@@ -3,9 +3,9 @@ title: "Section 8475 - Investment policies"
 usc_title: 5
 usc_section: "8475"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8475"
-generated_at: "2026-12-20T13:08:43.607Z"
+generated_at: "2026-12-20T13:10:25.014Z"
 status: "active"
 ---
 

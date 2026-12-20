@@ -3,9 +3,9 @@ title: "Section 2768 - Annual audit of pay and allowances of members undergoing 
 usc_title: 14
 usc_section: "2768"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2768"
-generated_at: "2026-12-20T13:08:53.877Z"
+generated_at: "2026-12-20T13:10:35.392Z"
 status: "active"
 ---
 

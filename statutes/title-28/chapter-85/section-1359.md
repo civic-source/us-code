@@ -3,9 +3,9 @@ title: "Section 1359 - Parties collusively joined or made"
 usc_title: 28
 usc_section: "1359"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1359"
-generated_at: "2026-12-20T13:09:12.734Z"
+generated_at: "2026-12-20T13:10:54.089Z"
 status: "active"
 ---
 

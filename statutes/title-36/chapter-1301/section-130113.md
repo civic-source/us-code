@@ -3,9 +3,9 @@ title: "Section 130113 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "130113"
 chapter: 1301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130113"
-generated_at: "2026-12-20T13:09:25.343Z"
+generated_at: "2026-12-20T13:11:05.014Z"
 status: "active"
 ---
 

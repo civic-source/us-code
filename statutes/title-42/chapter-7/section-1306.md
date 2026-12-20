@@ -3,9 +3,9 @@ title: "Section 1306 - Disclosure of information in possession of Social Securit
 usc_title: 42
 usc_section: "1306"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1306"
-generated_at: "2026-12-20T13:09:34.644Z"
+generated_at: "2026-12-20T13:11:15.997Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18001 - Immediate access to insurance for uninsured individuals 
 usc_title: 42
 usc_section: "18001"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18001"
-generated_at: "2026-12-20T13:09:36.446Z"
+generated_at: "2026-12-20T13:11:17.897Z"
 status: "active"
 ---
 

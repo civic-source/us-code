@@ -3,9 +3,9 @@ title: "Section 5565 - Agency review"
 usc_title: 5
 usc_section: "5565"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5565"
-generated_at: "2026-12-20T13:08:43.441Z"
+generated_at: "2026-12-20T13:10:24.792Z"
 status: "active"
 ---
 

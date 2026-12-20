@@ -3,9 +3,9 @@ title: "Section 1997h - Notice to Federal departments"
 usc_title: 42
 usc_section: "1997h"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1997h"
-generated_at: "2026-12-20T13:09:35.404Z"
+generated_at: "2026-12-20T13:11:16.822Z"
 status: "active"
 ---
 

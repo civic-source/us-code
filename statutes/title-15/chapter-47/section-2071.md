@@ -3,9 +3,9 @@ title: "Section 2071 - Injunctive enforcement and seizure"
 usc_title: 15
 usc_section: "2071"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2071"
-generated_at: "2026-12-20T13:08:57.561Z"
+generated_at: "2026-12-20T13:10:38.938Z"
 status: "active"
 ---
 

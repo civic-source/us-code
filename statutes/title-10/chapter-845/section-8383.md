@@ -3,9 +3,9 @@ title: "Section 8383 - Retired members: grade"
 usc_title: 10
 usc_section: "8383"
 chapter: 845
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8383"
-generated_at: "2026-12-20T13:08:51.960Z"
+generated_at: "2026-12-20T13:10:33.188Z"
 status: "active"
 ---
 

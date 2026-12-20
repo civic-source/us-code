@@ -3,9 +3,9 @@ title: "Section 29 - Reports and financial statements of investment companies an
 usc_title: 15
 usc_section: "29"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 29"
-generated_at: "2026-12-20T13:08:57.235Z"
+generated_at: "2026-12-20T13:10:38.622Z"
 status: "active"
 ---
 

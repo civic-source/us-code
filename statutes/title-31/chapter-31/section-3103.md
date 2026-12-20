@@ -3,9 +3,9 @@ title: "Section 3103 - Notes"
 usc_title: 31
 usc_section: "3103"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3103"
-generated_at: "2026-12-20T13:09:20.510Z"
+generated_at: "2026-12-20T13:11:02.162Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 611 - Permits to cut and remove timber; citizens of Idaho and Wy
 usc_title: 16
 usc_section: "611"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 611"
-generated_at: "2026-12-20T13:09:04.804Z"
+generated_at: "2026-12-20T13:10:46.122Z"
 status: "active"
 ---
 

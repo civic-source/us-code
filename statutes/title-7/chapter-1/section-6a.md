@@ -3,9 +3,9 @@ title: "Section 6a - Excessive speculation"
 usc_title: 7
 usc_section: "6a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6a"
-generated_at: "2026-12-20T13:08:47.135Z"
+generated_at: "2026-12-20T13:10:28.502Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2009 - Division of Budget Analysis"
 usc_title: 25
 usc_section: "2009"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2009"
-generated_at: "2026-12-20T13:09:10.802Z"
+generated_at: "2026-12-20T13:10:48.690Z"
 status: "active"
 ---
 

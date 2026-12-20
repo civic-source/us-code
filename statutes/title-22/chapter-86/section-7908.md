@@ -3,9 +3,9 @@ title: "Section 7908 - Authorization of appropriations"
 usc_title: 22
 usc_section: "7908"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7908"
-generated_at: "2026-12-20T13:09:10.057Z"
+generated_at: "2026-12-20T13:10:52.146Z"
 status: "active"
 ---
 

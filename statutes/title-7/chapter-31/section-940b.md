@@ -3,9 +3,9 @@ title: "Section 940b - Use of funds"
 usc_title: 7
 usc_section: "940b"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 940b"
-generated_at: "2026-12-20T13:08:47.271Z"
+generated_at: "2026-12-20T13:10:28.640Z"
 status: "active"
 ---
 

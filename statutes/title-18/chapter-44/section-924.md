@@ -3,9 +3,9 @@ title: "Section 924 - Penalties"
 usc_title: 18
 usc_section: "924"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 924"
-generated_at: "2026-12-20T13:09:02.801Z"
+generated_at: "2026-12-20T13:10:41.282Z"
 status: "active"
 ---
 

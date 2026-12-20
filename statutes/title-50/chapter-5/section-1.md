@@ -3,9 +3,9 @@ title: "Section 1 - Strategic and Critical Materials Board of Directors"
 usc_title: 50
 usc_section: "1"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:40.046Z"
+generated_at: "2026-12-20T13:11:20.903Z"
 status: "active"
 ---
 

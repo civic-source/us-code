@@ -3,9 +3,9 @@ title: "Section 3551 - Authorized sentences"
 usc_title: 18
 usc_section: "3551"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3551"
-generated_at: "2026-12-20T13:09:02.967Z"
+generated_at: "2026-12-20T13:10:41.446Z"
 status: "active"
 ---
 

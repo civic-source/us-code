@@ -3,9 +3,9 @@ title: "Section 2075 - State standards"
 usc_title: 15
 usc_section: "2075"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2075"
-generated_at: "2026-12-20T13:08:57.562Z"
+generated_at: "2026-12-20T13:10:38.939Z"
 status: "active"
 ---
 

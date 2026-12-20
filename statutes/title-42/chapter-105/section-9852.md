@@ -3,9 +3,9 @@ title: "Section 9852 - Advance funding"
 usc_title: 42
 usc_section: "9852"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9852"
-generated_at: "2026-12-20T13:09:36.128Z"
+generated_at: "2026-12-20T13:11:17.580Z"
 status: "active"
 ---
 

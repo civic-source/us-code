@@ -3,9 +3,9 @@ title: "Section 2774 - Foreign military sales credit standards"
 usc_title: 22
 usc_section: "2774"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2774"
-generated_at: "2026-12-20T13:09:09.805Z"
+generated_at: "2026-12-20T13:10:51.925Z"
 status: "active"
 ---
 

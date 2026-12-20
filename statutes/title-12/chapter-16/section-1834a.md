@@ -3,9 +3,9 @@ title: "Section 1834a - Assessment credits for qualifying activities relating to
 usc_title: 12
 usc_section: "1834a"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1834a"
-generated_at: "2026-12-20T13:08:55.603Z"
+generated_at: "2026-12-20T13:10:36.832Z"
 status: "active"
 ---
 

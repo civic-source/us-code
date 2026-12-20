@@ -3,9 +3,9 @@ title: "Section 1871 - State laws and regulations"
 usc_title: 29
 usc_section: "1871"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1871"
-generated_at: "2026-12-20T13:09:13.937Z"
+generated_at: "2026-12-20T13:10:54.968Z"
 status: "active"
 ---
 

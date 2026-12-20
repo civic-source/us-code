@@ -3,9 +3,9 @@ title: "Section 8520 - United States Weather Research Program"
 usc_title: 15
 usc_section: "8520"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8520"
-generated_at: "2026-12-20T13:08:57.725Z"
+generated_at: "2026-12-20T13:10:39.105Z"
 status: "active"
 ---
 

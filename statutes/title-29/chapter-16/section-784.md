@@ -3,9 +3,9 @@ title: "Section 784 - Administrative powers of National Council"
 usc_title: 29
 usc_section: "784"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 784"
-generated_at: "2026-12-20T13:09:13.817Z"
+generated_at: "2026-12-20T13:10:54.842Z"
 status: "active"
 ---
 

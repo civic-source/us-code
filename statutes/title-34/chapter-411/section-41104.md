@@ -3,9 +3,9 @@ title: "Section 41104 - Processing of fingerprint identification records and nam
 usc_title: 34
 usc_section: "41104"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 41104"
-generated_at: "2026-12-20T13:09:19.945Z"
+generated_at: "2026-12-20T13:11:01.645Z"
 status: "active"
 ---
 

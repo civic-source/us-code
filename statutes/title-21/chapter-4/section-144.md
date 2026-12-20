@@ -3,9 +3,9 @@ title: "Section 144 - Unlawful receiving of imported milk or cream"
 usc_title: 21
 usc_section: "144"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 144"
-generated_at: "2026-12-20T13:09:07.739Z"
+generated_at: "2026-12-20T13:10:49.924Z"
 status: "active"
 ---
 

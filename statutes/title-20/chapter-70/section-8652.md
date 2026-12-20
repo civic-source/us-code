@@ -3,9 +3,9 @@ title: "Section 8652 - Transferred"
 usc_title: 20
 usc_section: "8652"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 8652"
-generated_at: "2026-12-20T13:09:02.049Z"
+generated_at: "2026-12-20T13:10:44.291Z"
 status: "transferred"
 ---
 

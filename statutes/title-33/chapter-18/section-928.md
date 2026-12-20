@@ -3,9 +3,9 @@ title: "Section 928 - Fees for services"
 usc_title: 33
 usc_section: "928"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 928"
-generated_at: "2026-12-20T13:09:21.454Z"
+generated_at: "2026-12-20T13:11:02.983Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 823a - Principal office in District of Columbia; proceedings hel
 usc_title: 30
 usc_section: "823a"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 823a"
-generated_at: "2026-12-20T13:09:13.039Z"
+generated_at: "2026-12-20T13:10:55.427Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2677 - Compromise"
 usc_title: 28
 usc_section: "2677"
 chapter: 171
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2677"
-generated_at: "2026-12-20T13:09:12.805Z"
+generated_at: "2026-12-20T13:10:54.162Z"
 status: "active"
 ---
 

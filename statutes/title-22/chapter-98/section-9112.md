@@ -3,9 +3,9 @@ title: "Section 9112 - Standards and assistance"
 usc_title: 22
 usc_section: "9112"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9112"
-generated_at: "2026-12-20T13:09:10.099Z"
+generated_at: "2026-12-20T13:10:52.202Z"
 status: "active"
 ---
 

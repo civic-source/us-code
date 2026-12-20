@@ -3,9 +3,9 @@ title: "Section 2285 - Operation of submersible vessel or semi-submersible vesse
 usc_title: 18
 usc_section: "2285"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2285"
-generated_at: "2026-12-20T13:09:02.896Z"
+generated_at: "2026-12-20T13:10:41.377Z"
 status: "active"
 ---
 

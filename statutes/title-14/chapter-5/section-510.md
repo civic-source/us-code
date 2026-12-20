@@ -3,9 +3,9 @@ title: "Section 510 - Conveyance of Coast Guard vessels for public purposes"
 usc_title: 14
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 510"
-generated_at: "2026-12-20T13:08:53.826Z"
+generated_at: "2026-12-20T13:10:35.342Z"
 status: "active"
 ---
 

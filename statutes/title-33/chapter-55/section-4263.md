@@ -3,9 +3,9 @@ title: "Section 4263 - United States leadership in international FORA"
 usc_title: 33
 usc_section: "4263"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4263"
-generated_at: "2026-12-20T13:09:21.654Z"
+generated_at: "2026-12-20T13:11:03.183Z"
 status: "active"
 ---
 

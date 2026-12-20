@@ -3,9 +3,9 @@ title: "Section 1305 - Filing and allowance of postpetition claims"
 usc_title: 11
 usc_section: "1305"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1305"
-generated_at: "2026-12-20T13:08:54.167Z"
+generated_at: "2026-12-20T13:10:35.024Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 262 - Total area; consent of Congress to acquisition of lands an
 usc_title: 16
 usc_section: "262"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 262"
-generated_at: "2026-12-20T13:09:04.515Z"
+generated_at: "2026-12-20T13:10:45.837Z"
 status: "active"
 ---
 

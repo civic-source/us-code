@@ -3,9 +3,9 @@ title: "Section 2486 - Trade relations with North American countries"
 usc_title: 19
 usc_section: "2486"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2486"
-generated_at: "2026-12-20T13:09:00.288Z"
+generated_at: "2026-12-20T13:10:42.379Z"
 status: "active"
 ---
 

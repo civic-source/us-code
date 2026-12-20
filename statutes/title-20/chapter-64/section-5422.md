@@ -3,9 +3,9 @@ title: "Section 5422 - Repealed. Pub. L. 103–382, title III, § 391(l), Oct. 2
 usc_title: 20
 usc_section: "5422"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5422"
-generated_at: "2026-12-20T13:09:01.943Z"
+generated_at: "2026-12-20T13:10:44.172Z"
 status: "repealed"
 ---
 

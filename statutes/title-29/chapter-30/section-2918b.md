@@ -3,9 +3,9 @@ title: "Section 2918b - Transferred"
 usc_title: 29
 usc_section: "2918b"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2918b"
-generated_at: "2026-12-20T13:09:13.950Z"
+generated_at: "2026-12-20T13:10:54.980Z"
 status: "transferred"
 ---
 

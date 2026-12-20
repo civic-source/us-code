@@ -3,9 +3,9 @@ title: "Section 220 - Illegal remunerations for referrals to recovery homes, cli
 usc_title: 18
 usc_section: "220"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 220"
-generated_at: "2026-12-20T13:09:02.751Z"
+generated_at: "2026-12-20T13:10:41.233Z"
 status: "active"
 ---
 

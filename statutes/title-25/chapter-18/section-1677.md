@@ -3,9 +3,9 @@ title: "Section 1677 - Nuclear resource development health hazards"
 usc_title: 25
 usc_section: "1677"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1677"
-generated_at: "2026-12-20T13:09:10.777Z"
+generated_at: "2026-12-20T13:10:48.667Z"
 status: "active"
 ---
 

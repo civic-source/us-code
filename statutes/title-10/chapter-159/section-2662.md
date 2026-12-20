@@ -3,9 +3,9 @@ title: "Section 2662 - Real property transactions: reports to congressional comm
 usc_title: 10
 usc_section: "2662"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2662"
-generated_at: "2026-12-20T13:08:51.551Z"
+generated_at: "2026-12-20T13:10:32.787Z"
 status: "active"
 ---
 

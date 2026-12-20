@@ -3,9 +3,9 @@ title: "Section 4370d - Percentage of Federal funding for organizations owned by
 usc_title: 42
 usc_section: "4370d"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4370d"
-generated_at: "2026-12-20T13:09:35.674Z"
+generated_at: "2026-12-20T13:11:17.085Z"
 status: "active"
 ---
 

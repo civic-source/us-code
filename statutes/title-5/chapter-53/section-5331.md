@@ -3,9 +3,9 @@ title: "Section 5331 - Definitions; application"
 usc_title: 5
 usc_section: "5331"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5331"
-generated_at: "2026-12-20T13:08:43.393Z"
+generated_at: "2026-12-20T13:10:24.747Z"
 status: "active"
 ---
 

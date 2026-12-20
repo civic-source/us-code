@@ -3,9 +3,9 @@ title: "Section 12n - Treatment of effluent from sanitation districts of Los Ang
 usc_title: 43
 usc_section: "12n"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 12n"
-generated_at: "2026-12-20T13:09:27.290Z"
+generated_at: "2026-12-20T13:11:09.309Z"
 status: "active"
 ---
 

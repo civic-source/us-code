@@ -3,9 +3,9 @@ title: "Section 1134 - Inspections and autopsies"
 usc_title: 49
 usc_section: "1134"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 1134"
-generated_at: "2026-12-20T13:09:42.460Z"
+generated_at: "2026-12-20T13:11:23.711Z"
 status: "active"
 ---
 

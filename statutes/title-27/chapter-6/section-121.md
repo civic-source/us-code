@@ -3,9 +3,9 @@ title: "Section 121 - State statutes as operative on termination of transportati
 usc_title: 27
 usc_section: "121"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 121"
-generated_at: "2026-12-20T13:09:13.120Z"
+generated_at: "2026-12-20T13:10:53.469Z"
 status: "active"
 ---
 

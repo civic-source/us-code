@@ -3,9 +3,9 @@ title: "Section 705 - Badge or medal of veterans’ organizations"
 usc_title: 18
 usc_section: "705"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 705"
-generated_at: "2026-12-20T13:09:02.780Z"
+generated_at: "2026-12-20T13:10:41.262Z"
 status: "active"
 ---
 

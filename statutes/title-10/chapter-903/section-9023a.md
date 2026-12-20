@@ -3,9 +3,9 @@ title: "Section 9023a - Legislative Liaison of the Space Force"
 usc_title: 10
 usc_section: "9023a"
 chapter: 903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9023a"
-generated_at: "2026-12-20T13:08:52.028Z"
+generated_at: "2026-12-20T13:10:33.259Z"
 status: "active"
 ---
 

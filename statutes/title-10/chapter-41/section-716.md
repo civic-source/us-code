@@ -3,9 +3,9 @@ title: "Section 716 - Commissioned officers: transfers among the armed forces, t
 usc_title: 10
 usc_section: "716"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 716"
-generated_at: "2026-12-20T13:08:51.100Z"
+generated_at: "2026-12-20T13:10:32.318Z"
 status: "active"
 ---
 

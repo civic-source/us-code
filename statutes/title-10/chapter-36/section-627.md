@@ -3,9 +3,9 @@ title: "Section 627 - Failure of selection for promotion"
 usc_title: 10
 usc_section: "627"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 627"
-generated_at: "2026-12-20T13:08:51.077Z"
+generated_at: "2026-12-20T13:10:32.295Z"
 status: "active"
 ---
 

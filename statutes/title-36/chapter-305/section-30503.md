@@ -3,9 +3,9 @@ title: "Section 30503 - Purposes"
 usc_title: 36
 usc_section: "30503"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30503"
-generated_at: "2026-12-20T13:09:25.305Z"
+generated_at: "2026-12-20T13:11:04.975Z"
 status: "active"
 ---
 

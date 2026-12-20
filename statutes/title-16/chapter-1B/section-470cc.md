@@ -3,9 +3,9 @@ title: "Section 470cc - Excavation and removal"
 usc_title: 16
 usc_section: "470cc"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 470cc"
-generated_at: "2026-12-20T13:09:04.734Z"
+generated_at: "2026-12-20T13:10:46.056Z"
 status: "active"
 ---
 

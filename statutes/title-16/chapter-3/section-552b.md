@@ -3,9 +3,9 @@ title: "Section 552b - Administration of withdrawn lands; rules and regulations"
 usc_title: 16
 usc_section: "552b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 552b"
-generated_at: "2026-12-20T13:09:04.777Z"
+generated_at: "2026-12-20T13:10:46.096Z"
 status: "active"
 ---
 

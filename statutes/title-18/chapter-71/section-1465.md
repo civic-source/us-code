@@ -3,9 +3,9 @@ title: "Section 1465 - Production and transportation of obscene matters for sale
 usc_title: 18
 usc_section: "1465"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1465"
-generated_at: "2026-12-20T13:09:02.840Z"
+generated_at: "2026-12-20T13:10:41.324Z"
 status: "active"
 ---
 

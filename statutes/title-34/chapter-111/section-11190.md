@@ -3,9 +3,9 @@ title: "Section 11190 - Issuance of rules"
 usc_title: 34
 usc_section: "11190"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11190"
-generated_at: "2026-12-20T13:09:19.845Z"
+generated_at: "2026-12-20T13:11:01.543Z"
 status: "active"
 ---
 

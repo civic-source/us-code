@@ -3,9 +3,9 @@ title: "Section 775 - Refunds"
 usc_title: 31
 usc_section: "775"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 775"
-generated_at: "2026-12-20T13:09:20.467Z"
+generated_at: "2026-12-20T13:11:02.122Z"
 status: "active"
 ---
 

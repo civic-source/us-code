@@ -3,9 +3,9 @@ title: "Section 337 - Proceedings in name of United States; provision as to subp
 usc_title: 21
 usc_section: "337"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 337"
-generated_at: "2026-12-20T13:09:07.760Z"
+generated_at: "2026-12-20T13:10:49.943Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 108 - Advance acquisition of real property"
 usc_title: 23
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 108"
-generated_at: "2026-12-20T13:09:07.027Z"
+generated_at: "2026-12-20T13:10:49.099Z"
 status: "active"
 ---
 

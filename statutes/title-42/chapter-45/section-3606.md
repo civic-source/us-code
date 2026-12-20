@@ -3,9 +3,9 @@ title: "Section 3606 - Discrimination in the provision of brokerage services"
 usc_title: 42
 usc_section: "3606"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3606"
-generated_at: "2026-12-20T13:09:35.615Z"
+generated_at: "2026-12-20T13:11:17.023Z"
 status: "active"
 ---
 

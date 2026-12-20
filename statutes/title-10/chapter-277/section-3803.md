@@ -3,9 +3,9 @@ title: "Section 3803 - Security for advance payments"
 usc_title: 10
 usc_section: "3803"
 chapter: 277
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3803"
-generated_at: "2026-12-20T13:08:51.708Z"
+generated_at: "2026-12-20T13:10:32.940Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1738 - Repealed. Pub. L. 106–578, § 4, Dec. 28, 2000, 114 Sta
 usc_title: 18
 usc_section: "1738"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1738"
-generated_at: "2026-12-20T13:09:02.858Z"
+generated_at: "2026-12-20T13:10:41.341Z"
 status: "repealed"
 ---
 

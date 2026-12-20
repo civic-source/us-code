@@ -3,9 +3,9 @@ title: "Section 1741 - Foreign official documents"
 usc_title: 28
 usc_section: "1741"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1741"
-generated_at: "2026-12-20T13:09:12.756Z"
+generated_at: "2026-12-20T13:10:54.114Z"
 status: "active"
 ---
 

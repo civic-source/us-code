@@ -3,9 +3,9 @@ title: "Section 652 - Duties of Secretary"
 usc_title: 42
 usc_section: "652"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 652"
-generated_at: "2026-12-20T13:09:34.564Z"
+generated_at: "2026-12-20T13:11:15.916Z"
 status: "active"
 ---
 

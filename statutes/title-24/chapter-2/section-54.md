@@ -3,9 +3,9 @@ title: "Section 54 - Repealed. Pub. L. 101–510, div. A, title XV, § 1532(b)(1
 usc_title: 24
 usc_section: "54"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 54"
-generated_at: "2026-12-20T13:09:08.043Z"
+generated_at: "2026-12-20T13:10:47.936Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 942 - Modification of plan"
 usc_title: 11
 usc_section: "942"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 942"
-generated_at: "2026-12-20T13:08:54.143Z"
+generated_at: "2026-12-20T13:10:35.002Z"
 status: "active"
 ---
 

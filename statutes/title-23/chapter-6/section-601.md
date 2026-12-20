@@ -3,9 +3,9 @@ title: "Section 601 - Generally applicable provisions"
 usc_title: 23
 usc_section: "601"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 601"
-generated_at: "2026-12-20T13:09:07.144Z"
+generated_at: "2026-12-20T13:10:49.215Z"
 status: "active"
 ---
 

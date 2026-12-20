@@ -3,9 +3,9 @@ title: "Section 1541 - Competent management and technical assistance for economi
 usc_title: 25
 usc_section: "1541"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1541"
-generated_at: "2026-12-20T13:09:10.747Z"
+generated_at: "2026-12-20T13:10:48.637Z"
 status: "active"
 ---
 

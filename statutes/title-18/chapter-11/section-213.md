@@ -3,9 +3,9 @@ title: "Section 213 - Acceptance of loan or gratuity by financial institution ex
 usc_title: 18
 usc_section: "213"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 213"
-generated_at: "2026-12-20T13:09:02.750Z"
+generated_at: "2026-12-20T13:10:41.231Z"
 status: "active"
 ---
 

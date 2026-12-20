@@ -3,9 +3,9 @@ title: "Section 12212 - Prohibition"
 usc_title: 34
 usc_section: "12212"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12212"
-generated_at: "2026-12-20T13:09:19.863Z"
+generated_at: "2026-12-20T13:11:01.564Z"
 status: "active"
 ---
 

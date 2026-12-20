@@ -3,9 +3,9 @@ title: "Section 210306 - Powers"
 usc_title: 36
 usc_section: "210306"
 chapter: 2103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 210306"
-generated_at: "2026-12-20T13:09:25.396Z"
+generated_at: "2026-12-20T13:11:05.070Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10710 - Reports on Russian and Chinese malign influence operatio
 usc_title: 22
 usc_section: "10710"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10710"
-generated_at: "2026-12-20T13:09:10.149Z"
+generated_at: "2026-12-20T13:10:52.247Z"
 status: "active"
 ---
 

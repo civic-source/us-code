@@ -3,9 +3,9 @@ title: "Section 1487 - Repealed. Pub. L. 95–432, § 2, Oct. 10, 1978, 92 Stat.
 usc_title: 8
 usc_section: "1487"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1487"
-generated_at: "2026-12-20T13:08:45.376Z"
+generated_at: "2026-12-20T13:10:26.698Z"
 status: "repealed"
 ---
 

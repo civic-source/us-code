@@ -3,9 +3,9 @@ title: "Section 1643l - Determination of ownership of claims referred by distric
 usc_title: 22
 usc_section: "1643l"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1643l"
-generated_at: "2026-12-20T13:09:09.515Z"
+generated_at: "2026-12-20T13:10:51.681Z"
 status: "active"
 ---
 

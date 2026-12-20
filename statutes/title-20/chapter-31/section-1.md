@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 98–511, title I, § 109(b), Oct. 19, 198
 usc_title: 20
 usc_section: "1"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:01.841Z"
+generated_at: "2026-12-20T13:10:44.051Z"
 status: "repealed"
 ---
 

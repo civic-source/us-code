@@ -3,9 +3,9 @@ title: "Section 2204 - Funding and administration"
 usc_title: 16
 usc_section: "2204"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2204"
-generated_at: "2026-12-20T13:09:05.139Z"
+generated_at: "2026-12-20T13:10:46.415Z"
 status: "active"
 ---
 

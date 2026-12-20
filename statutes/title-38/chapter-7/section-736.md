@@ -3,9 +3,9 @@ title: "Section 736 - Repealed. Pub. L. 115–41, title I, § 102(a)(1), June 23
 usc_title: 38
 usc_section: "736"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 736"
-generated_at: "2026-12-20T13:09:24.470Z"
+generated_at: "2026-12-20T13:11:06.482Z"
 status: "repealed"
 ---
 

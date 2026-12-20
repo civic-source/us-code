@@ -3,9 +3,9 @@ title: "Section 286ss - Acceptance of amendment to Articles of Agreement of Fund
 usc_title: 22
 usc_section: "286ss"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286ss"
-generated_at: "2026-12-20T13:09:09.427Z"
+generated_at: "2026-12-20T13:10:51.608Z"
 status: "active"
 ---
 

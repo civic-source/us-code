@@ -3,9 +3,9 @@ title: "Section 10283 - National programs for families of public safety officers
 usc_title: 34
 usc_section: "10283"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10283"
-generated_at: "2026-12-20T13:09:19.795Z"
+generated_at: "2026-12-20T13:11:01.494Z"
 status: "active"
 ---
 

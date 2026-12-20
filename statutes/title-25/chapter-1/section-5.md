@@ -3,9 +3,9 @@ title: "Section 5 - Record of deeds by Indians requiring approval"
 usc_title: 25
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5"
-generated_at: "2026-12-20T13:09:10.656Z"
+generated_at: "2026-12-20T13:10:48.555Z"
 status: "active"
 ---
 

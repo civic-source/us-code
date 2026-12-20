@@ -3,9 +3,9 @@ title: "Section 6763 - Federal funding prohibited"
 usc_title: 15
 usc_section: "6763"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6763"
-generated_at: "2026-12-20T13:08:57.690Z"
+generated_at: "2026-12-20T13:10:39.070Z"
 status: "active"
 ---
 

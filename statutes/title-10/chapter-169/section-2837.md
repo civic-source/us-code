@@ -3,9 +3,9 @@ title: "Section 2837 - Housing Requirements and Market Analysis"
 usc_title: 10
 usc_section: "2837"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2837"
-generated_at: "2026-12-20T13:08:51.623Z"
+generated_at: "2026-12-20T13:10:32.860Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 30141 - Extension of credit by regulated industries; regulations
 usc_title: 52
 usc_section: "30141"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30141"
-generated_at: "2026-12-20T13:09:44.438Z"
+generated_at: "2026-12-20T13:11:25.633Z"
 status: "active"
 ---
 

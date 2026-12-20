@@ -3,9 +3,9 @@ title: "Section 40505 - Reporting on National Missing and Unidentified Persons S
 usc_title: 34
 usc_section: "40505"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40505"
-generated_at: "2026-12-20T13:09:19.934Z"
+generated_at: "2026-12-20T13:11:01.637Z"
 status: "active"
 ---
 

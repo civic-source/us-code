@@ -3,9 +3,9 @@ title: "Section 6039 - Returns required in connection with certain options"
 usc_title: 26
 usc_section: "6039"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6039"
-generated_at: "2026-12-20T13:09:17.805Z"
+generated_at: "2026-12-20T13:10:59.171Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2397c - Repealed. Pub. L. 104–106, div. D, title XLIII, § 430
 usc_title: 10
 usc_section: "2397c"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2397c"
-generated_at: "2026-12-20T13:08:51.509Z"
+generated_at: "2026-12-20T13:10:32.744Z"
 status: "repealed"
 ---
 

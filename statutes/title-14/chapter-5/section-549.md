@@ -3,9 +3,9 @@ title: "Section 549 - Lighthouse and other sites; necessity and sufficiency of c
 usc_title: 14
 usc_section: "549"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 549"
-generated_at: "2026-12-20T13:08:53.830Z"
+generated_at: "2026-12-20T13:10:35.346Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 403c - Identity of lessor; period of lease"
 usc_title: 25
 usc_section: "403c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 403c"
-generated_at: "2026-12-20T13:09:10.700Z"
+generated_at: "2026-12-20T13:10:48.593Z"
 status: "active"
 ---
 

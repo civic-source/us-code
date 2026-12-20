@@ -3,9 +3,9 @@ title: "Section 3514a - Nonrecurring expenses fund"
 usc_title: 42
 usc_section: "3514a"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3514a"
-generated_at: "2026-12-20T13:09:35.606Z"
+generated_at: "2026-12-20T13:11:17.014Z"
 status: "active"
 ---
 

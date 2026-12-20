@@ -3,9 +3,9 @@ title: "Section 7471 - Suspension or termination"
 usc_title: 7
 usc_section: "7471"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7471"
-generated_at: "2026-12-20T13:08:47.686Z"
+generated_at: "2026-12-20T13:10:29.055Z"
 status: "active"
 ---
 

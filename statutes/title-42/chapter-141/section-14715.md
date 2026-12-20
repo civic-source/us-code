@@ -3,9 +3,9 @@ title: "Section 14715 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "14715"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14715"
-generated_at: "2026-12-20T13:09:36.331Z"
+generated_at: "2026-12-20T13:11:17.782Z"
 status: "repealed"
 ---
 

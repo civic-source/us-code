@@ -3,9 +3,9 @@ title: "Section 3152 - Reports by recipients"
 usc_title: 42
 usc_section: "3152"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3152"
-generated_at: "2026-12-20T13:09:35.589Z"
+generated_at: "2026-12-20T13:11:16.996Z"
 status: "active"
 ---
 

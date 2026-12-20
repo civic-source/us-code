@@ -3,9 +3,9 @@ title: "Section 101938 - Sunset"
 usc_title: 54
 usc_section: "101938"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101938"
-generated_at: "2026-12-20T13:09:44.700Z"
+generated_at: "2026-12-20T13:11:26.076Z"
 status: "active"
 ---
 

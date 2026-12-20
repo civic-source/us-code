@@ -3,9 +3,9 @@ title: "Section 629 - Delivery of notices required by State law; right to hearin
 usc_title: 43
 usc_section: "629"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 629"
-generated_at: "2026-12-20T13:09:27.335Z"
+generated_at: "2026-12-20T13:11:09.356Z"
 status: "active"
 ---
 

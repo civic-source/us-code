@@ -3,9 +3,9 @@ title: "Section 1665b - Advertising of open end consumer credit plans secured by
 usc_title: 15
 usc_section: "1665b"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1665b"
-generated_at: "2026-12-20T13:08:57.504Z"
+generated_at: "2026-12-20T13:10:38.882Z"
 status: "active"
 ---
 

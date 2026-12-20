@@ -3,9 +3,9 @@ title: "Section 322 - Determination on application"
 usc_title: 12
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 322"
-generated_at: "2026-12-20T13:08:55.321Z"
+generated_at: "2026-12-20T13:10:36.552Z"
 status: "active"
 ---
 

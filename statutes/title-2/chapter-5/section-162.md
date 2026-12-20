@@ -3,9 +3,9 @@ title: "Section 162 - Compensation of Library of Congress employees"
 usc_title: 2
 usc_section: "162"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 162"
-generated_at: "2026-12-20T13:08:42.144Z"
+generated_at: "2026-12-20T13:10:23.429Z"
 status: "active"
 ---
 

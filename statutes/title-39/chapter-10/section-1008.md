@@ -3,9 +3,9 @@ title: "Section 1008 - Temporary employees or carriers"
 usc_title: 39
 usc_section: "1008"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 1008"
-generated_at: "2026-12-20T13:09:25.553Z"
+generated_at: "2026-12-20T13:11:04.536Z"
 status: "active"
 ---
 

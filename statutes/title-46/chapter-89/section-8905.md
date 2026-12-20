@@ -3,9 +3,9 @@ title: "Section 8905 - Exemptions"
 usc_title: 46
 usc_section: "8905"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 8905"
-generated_at: "2026-12-20T13:09:40.930Z"
+generated_at: "2026-12-20T13:11:21.858Z"
 status: "active"
 ---
 

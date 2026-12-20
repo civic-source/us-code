@@ -3,9 +3,9 @@ title: "Section 481a - Workplace and gender relations issues: surveys of Departm
 usc_title: 10
 usc_section: "481a"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 481a"
-generated_at: "2026-12-20T13:08:51.034Z"
+generated_at: "2026-12-20T13:10:32.253Z"
 status: "active"
 ---
 

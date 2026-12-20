@@ -3,9 +3,9 @@ title: "Section 733 - Citizens; former Spanish subjects and children; body polit
 usc_title: 48
 usc_section: "733"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 733"
-generated_at: "2026-12-20T13:09:38.659Z"
+generated_at: "2026-12-20T13:11:20.086Z"
 status: "active"
 ---
 

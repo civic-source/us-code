@@ -3,9 +3,9 @@ title: "Section 2713 - Required preservation and disclosure of communications an
 usc_title: 18
 usc_section: "2713"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2713"
-generated_at: "2026-12-20T13:09:02.924Z"
+generated_at: "2026-12-20T13:10:41.407Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 975g - Repealed. Pub. L. 97–468, title VI, § 615(a)(1), Jan. 
 usc_title: 43
 usc_section: "975g"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 975g"
-generated_at: "2026-12-20T13:09:27.357Z"
+generated_at: "2026-12-20T13:11:09.372Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1629g - Open season for certain Alaska Native veterans for allot
 usc_title: 43
 usc_section: "1629g"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1629g"
-generated_at: "2026-12-20T13:09:27.414Z"
+generated_at: "2026-12-20T13:11:09.427Z"
 status: "active"
 ---
 

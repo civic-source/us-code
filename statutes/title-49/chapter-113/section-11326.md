@@ -3,9 +3,9 @@ title: "Section 11326 - Employee protective arrangements in transactions involvi
 usc_title: 49
 usc_section: "11326"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11326"
-generated_at: "2026-12-20T13:09:42.559Z"
+generated_at: "2026-12-20T13:11:23.811Z"
 status: "active"
 ---
 

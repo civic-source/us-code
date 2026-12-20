@@ -3,9 +3,9 @@ title: "Section 502 - Postage and revenue stamps of foreign governments"
 usc_title: 18
 usc_section: "502"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 502"
-generated_at: "2026-12-20T13:09:02.764Z"
+generated_at: "2026-12-20T13:10:41.245Z"
 status: "active"
 ---
 

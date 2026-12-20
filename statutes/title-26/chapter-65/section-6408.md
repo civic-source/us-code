@@ -3,9 +3,9 @@ title: "Section 6408 - State escheat laws not to apply"
 usc_title: 26
 usc_section: "6408"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6408"
-generated_at: "2026-12-20T13:09:17.889Z"
+generated_at: "2026-12-20T13:10:59.251Z"
 status: "active"
 ---
 

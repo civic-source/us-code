@@ -3,9 +3,9 @@ title: "Section 563d - Small business contracting goals"
 usc_title: 6
 usc_section: "563d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 563d"
-generated_at: "2026-12-20T13:08:45.803Z"
+generated_at: "2026-12-20T13:10:27.157Z"
 status: "active"
 ---
 

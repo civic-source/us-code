@@ -3,9 +3,9 @@ title: "Section 8548 - Liability"
 usc_title: 16
 usc_section: "8548"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8548"
-generated_at: "2026-12-20T13:09:05.298Z"
+generated_at: "2026-12-20T13:10:46.578Z"
 status: "active"
 ---
 

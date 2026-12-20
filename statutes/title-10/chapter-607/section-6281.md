@@ -3,9 +3,9 @@ title: "Section 6281 - Transfer of defense environmental cleanup funds"
 usc_title: 10
 usc_section: "6281"
 chapter: 607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6281"
-generated_at: "2026-12-20T13:08:51.842Z"
+generated_at: "2026-12-20T13:10:33.071Z"
 status: "active"
 ---
 

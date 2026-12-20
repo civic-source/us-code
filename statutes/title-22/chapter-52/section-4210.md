@@ -3,9 +3,9 @@ title: "Section 4210 - Liability for uncollected fees"
 usc_title: 22
 usc_section: "4210"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4210"
-generated_at: "2026-12-20T13:09:09.918Z"
+generated_at: "2026-12-20T13:10:52.019Z"
 status: "active"
 ---
 

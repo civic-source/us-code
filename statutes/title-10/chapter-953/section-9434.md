@@ -3,9 +3,9 @@ title: "Section 9434 - Command and supervision"
 usc_title: 10
 usc_section: "9434"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9434"
-generated_at: "2026-12-20T13:08:52.061Z"
+generated_at: "2026-12-20T13:10:33.291Z"
 status: "active"
 ---
 

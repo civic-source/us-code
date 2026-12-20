@@ -3,9 +3,9 @@ title: "Section 473 - Persons required to furnish information; request; failure 
 usc_title: 7
 usc_section: "473"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 473"
-generated_at: "2026-12-20T13:08:47.233Z"
+generated_at: "2026-12-20T13:10:28.602Z"
 status: "active"
 ---
 

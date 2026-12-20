@@ -3,9 +3,9 @@ title: "Section 8371 - Mandatory retirement: Superintendent of the United States
 usc_title: 10
 usc_section: "8371"
 chapter: 843
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8371"
-generated_at: "2026-12-20T13:08:51.954Z"
+generated_at: "2026-12-20T13:10:33.185Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6337 - Critical technology partnerships and cooperative research
 usc_title: 10
 usc_section: "6337"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6337"
-generated_at: "2026-12-20T13:08:51.845Z"
+generated_at: "2026-12-20T13:10:33.075Z"
 status: "active"
 ---
 

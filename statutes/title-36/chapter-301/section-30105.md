@@ -3,9 +3,9 @@ title: "Section 30105 - Powers"
 usc_title: 36
 usc_section: "30105"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30105"
-generated_at: "2026-12-20T13:09:25.303Z"
+generated_at: "2026-12-20T13:11:04.973Z"
 status: "active"
 ---
 

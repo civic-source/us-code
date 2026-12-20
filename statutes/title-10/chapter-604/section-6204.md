@@ -3,9 +3,9 @@ title: "Section 6204 - Notification regarding air release of radioactive or haza
 usc_title: 10
 usc_section: "6204"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6204"
-generated_at: "2026-12-20T13:08:51.837Z"
+generated_at: "2026-12-20T13:10:33.066Z"
 status: "active"
 ---
 

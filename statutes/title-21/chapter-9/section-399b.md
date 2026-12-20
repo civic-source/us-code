@@ -3,9 +3,9 @@ title: "Section 399b - Office of Women’s Health"
 usc_title: 21
 usc_section: "399b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 399b"
-generated_at: "2026-12-20T13:09:07.914Z"
+generated_at: "2026-12-20T13:10:50.160Z"
 status: "active"
 ---
 

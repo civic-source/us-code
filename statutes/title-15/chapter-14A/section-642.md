@@ -3,9 +3,9 @@ title: "Section 642 - Requirements for loans"
 usc_title: 15
 usc_section: "642"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 642"
-generated_at: "2026-12-20T13:08:57.357Z"
+generated_at: "2026-12-20T13:10:38.735Z"
 status: "active"
 ---
 

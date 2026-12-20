@@ -3,9 +3,9 @@ title: "Section 1490j - Conditions on rent increases in projects receiving assis
 usc_title: 42
 usc_section: "1490j"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490j"
-generated_at: "2026-12-20T13:09:35.276Z"
+generated_at: "2026-12-20T13:11:16.689Z"
 status: "active"
 ---
 

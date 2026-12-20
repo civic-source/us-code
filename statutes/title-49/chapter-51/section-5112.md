@@ -3,9 +3,9 @@ title: "Section 5112 - Highway routing of hazardous material"
 usc_title: 49
 usc_section: "5112"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5112"
-generated_at: "2026-12-20T13:09:42.473Z"
+generated_at: "2026-12-20T13:11:23.727Z"
 status: "active"
 ---
 

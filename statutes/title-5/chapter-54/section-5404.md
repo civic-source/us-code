@@ -3,9 +3,9 @@ title: "Section 5404 - Human capital performance payments"
 usc_title: 5
 usc_section: "5404"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5404"
-generated_at: "2026-12-20T13:08:43.415Z"
+generated_at: "2026-12-20T13:10:24.769Z"
 status: "active"
 ---
 

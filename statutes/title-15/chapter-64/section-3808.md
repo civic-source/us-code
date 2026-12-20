@@ -3,9 +3,9 @@ title: "Section 3808 - Repealed. Pub. L. 104–66, title I, § 1051(p), Dec. 21,
 usc_title: 15
 usc_section: "3808"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3808"
-generated_at: "2026-12-20T13:08:57.639Z"
+generated_at: "2026-12-20T13:10:39.017Z"
 status: "repealed"
 ---
 

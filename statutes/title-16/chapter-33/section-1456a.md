@@ -3,9 +3,9 @@ title: "Section 1456a - Coastal Zone Management Fund"
 usc_title: 16
 usc_section: "1456a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1456a"
-generated_at: "2026-12-20T13:09:05.053Z"
+generated_at: "2026-12-20T13:10:46.340Z"
 status: "active"
 ---
 

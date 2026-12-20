@@ -3,9 +3,9 @@ title: "Section 1584 - Civil actions under the United States-Canada Free-Trade A
 usc_title: 28
 usc_section: "1584"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1584"
-generated_at: "2026-12-20T13:09:12.747Z"
+generated_at: "2026-12-20T13:10:54.105Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2112 - Care and maintenance of Surrender Tree site"
 usc_title: 36
 usc_section: "2112"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2112"
-generated_at: "2026-12-20T13:09:25.272Z"
+generated_at: "2026-12-20T13:11:04.939Z"
 status: "active"
 ---
 

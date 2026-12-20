@@ -3,9 +3,9 @@ title: "Section 5116a - Eligibility"
 usc_title: 42
 usc_section: "5116a"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5116a"
-generated_at: "2026-12-20T13:09:35.725Z"
+generated_at: "2026-12-20T13:11:17.137Z"
 status: "active"
 ---
 

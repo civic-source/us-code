@@ -3,9 +3,9 @@ title: "Section 506 - Mass mailing sent by House Members"
 usc_title: 2
 usc_section: "506"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 506"
-generated_at: "2026-12-20T13:08:42.175Z"
+generated_at: "2026-12-20T13:10:23.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1665m - Domestic and sexual violence prevention and treatment"
 usc_title: 25
 usc_section: "1665m"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1665m"
-generated_at: "2026-12-20T13:09:10.773Z"
+generated_at: "2026-12-20T13:10:48.663Z"
 status: "active"
 ---
 

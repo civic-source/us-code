@@ -3,9 +3,9 @@ title: "Section 6986 - Grants for resource recovery systems and improved solid w
 usc_title: 42
 usc_section: "6986"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6986"
-generated_at: "2026-12-20T13:09:35.911Z"
+generated_at: "2026-12-20T13:11:17.325Z"
 status: "active"
 ---
 

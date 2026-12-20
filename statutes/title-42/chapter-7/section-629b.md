@@ -3,9 +3,9 @@ title: "Section 629b - State plans"
 usc_title: 42
 usc_section: "629b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 629b"
-generated_at: "2026-12-20T13:09:34.556Z"
+generated_at: "2026-12-20T13:11:15.906Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6803 - Public participation"
 usc_title: 16
 usc_section: "6803"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6803"
-generated_at: "2026-12-20T13:09:05.265Z"
+generated_at: "2026-12-20T13:10:46.545Z"
 status: "active"
 ---
 

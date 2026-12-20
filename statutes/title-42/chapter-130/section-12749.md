@@ -3,9 +3,9 @@ title: "Section 12749 - Repayment of investment"
 usc_title: 42
 usc_section: "12749"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12749"
-generated_at: "2026-12-20T13:09:36.282Z"
+generated_at: "2026-12-20T13:11:17.733Z"
 status: "active"
 ---
 

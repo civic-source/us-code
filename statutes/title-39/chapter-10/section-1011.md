@@ -3,9 +3,9 @@ title: "Section 1011 - Oath of office"
 usc_title: 39
 usc_section: "1011"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 1011"
-generated_at: "2026-12-20T13:09:25.554Z"
+generated_at: "2026-12-20T13:11:04.537Z"
 status: "active"
 ---
 

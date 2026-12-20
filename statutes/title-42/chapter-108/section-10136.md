@@ -3,9 +3,9 @@ title: "Section 10136 - Participation of States"
 usc_title: 42
 usc_section: "10136"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10136"
-generated_at: "2026-12-20T13:09:36.150Z"
+generated_at: "2026-12-20T13:11:17.602Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60603 - Sustaining and advancing critical space weather observat
 usc_title: 51
 usc_section: "60603"
 chapter: 606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60603"
-generated_at: "2026-12-20T13:09:44.930Z"
+generated_at: "2026-12-20T13:11:25.839Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4907 - Permissive terms in plans"
 usc_title: 7
 usc_section: "4907"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4907"
-generated_at: "2026-12-20T13:08:47.608Z"
+generated_at: "2026-12-20T13:10:28.976Z"
 status: "active"
 ---
 

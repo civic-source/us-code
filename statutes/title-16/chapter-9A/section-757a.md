@@ -3,9 +3,9 @@ title: "Section 757a - Anadromous, Great Lakes, and Lake Champlain fisheries"
 usc_title: 16
 usc_section: "757a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 757a"
-generated_at: "2026-12-20T13:09:04.878Z"
+generated_at: "2026-12-20T13:10:46.177Z"
 status: "active"
 ---
 

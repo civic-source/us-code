@@ -3,9 +3,9 @@ title: "Section 1110 - Year-ahead requests for authorizing legislation"
 usc_title: 31
 usc_section: "1110"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1110"
-generated_at: "2026-12-20T13:09:20.483Z"
+generated_at: "2026-12-20T13:11:02.132Z"
 status: "active"
 ---
 

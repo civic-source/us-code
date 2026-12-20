@@ -3,9 +3,9 @@ title: "Section 3154 - Repealed. Pub. L. 110–234, title VII, § 7110(a), May 2
 usc_title: 7
 usc_section: "3154"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3154"
-generated_at: "2026-12-20T13:08:47.567Z"
+generated_at: "2026-12-20T13:10:28.936Z"
 status: "repealed"
 ---
 

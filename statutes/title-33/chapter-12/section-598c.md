@@ -3,9 +3,9 @@ title: "Section 598c - Easements for hurricane and storm damage reduction projec
 usc_title: 33
 usc_section: "598c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 598c"
-generated_at: "2026-12-20T13:09:21.407Z"
+generated_at: "2026-12-20T13:11:02.935Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 198 - Purchase by receiver of property of bank; request to Compt
 usc_title: 12
 usc_section: "198"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 198"
-generated_at: "2026-12-20T13:08:55.305Z"
+generated_at: "2026-12-20T13:10:36.537Z"
 status: "active"
 ---
 

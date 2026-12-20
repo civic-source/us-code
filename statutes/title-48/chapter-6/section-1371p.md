@@ -3,9 +3,9 @@ title: "Section 1371p - Repealed. July 21, 1949, ch. 356, § 1(b), 63 Stat. 475"
 usc_title: 48
 usc_section: "1371p"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1371p"
-generated_at: "2026-12-20T13:09:38.687Z"
+generated_at: "2026-12-20T13:11:20.105Z"
 status: "repealed"
 ---
 

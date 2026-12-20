@@ -3,9 +3,9 @@ title: "Section 19 - Separability"
 usc_title: 15
 usc_section: "19"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 19"
-generated_at: "2026-12-20T13:08:57.249Z"
+generated_at: "2026-12-20T13:10:38.638Z"
 status: "active"
 ---
 

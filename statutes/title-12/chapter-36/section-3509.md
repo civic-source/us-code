@@ -3,9 +3,9 @@ title: "Section 3509 - Omitted"
 usc_title: 12
 usc_section: "3509"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3509"
-generated_at: "2026-12-20T13:08:55.692Z"
+generated_at: "2026-12-20T13:10:36.922Z"
 status: "omitted"
 ---
 

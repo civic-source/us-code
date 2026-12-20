@@ -3,9 +3,9 @@ title: "Section 11434 - Secretarial responsibilities"
 usc_title: 42
 usc_section: "11434"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11434"
-generated_at: "2026-12-20T13:09:36.207Z"
+generated_at: "2026-12-20T13:11:17.659Z"
 status: "active"
 ---
 

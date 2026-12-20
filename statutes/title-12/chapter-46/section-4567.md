@@ -3,9 +3,9 @@ title: "Section 4567 - Affordable housing allocations"
 usc_title: 12
 usc_section: "4567"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4567"
-generated_at: "2026-12-20T13:08:55.723Z"
+generated_at: "2026-12-20T13:10:36.956Z"
 status: "active"
 ---
 

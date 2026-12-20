@@ -3,9 +3,9 @@ title: "Section 1981a - Loan moratorium and policy on foreclosures"
 usc_title: 7
 usc_section: "1981a"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1981a"
-generated_at: "2026-12-20T13:08:47.437Z"
+generated_at: "2026-12-20T13:10:28.805Z"
 status: "active"
 ---
 

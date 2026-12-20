@@ -3,9 +3,9 @@ title: "Section 8322 - Effect on other statutes"
 usc_title: 5
 usc_section: "8322"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8322"
-generated_at: "2026-12-20T13:08:43.533Z"
+generated_at: "2026-12-20T13:10:24.886Z"
 status: "active"
 ---
 

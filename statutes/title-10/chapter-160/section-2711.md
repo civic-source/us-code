@@ -3,9 +3,9 @@ title: "Section 2711 - Annual report on defense environmental programs"
 usc_title: 10
 usc_section: "2711"
 chapter: 160
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2711"
-generated_at: "2026-12-20T13:08:51.592Z"
+generated_at: "2026-12-20T13:10:32.828Z"
 status: "active"
 ---
 

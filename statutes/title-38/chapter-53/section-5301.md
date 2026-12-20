@@ -3,9 +3,9 @@ title: "Section 5301 - Nonassignability and exempt status of benefits"
 usc_title: 38
 usc_section: "5301"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5301"
-generated_at: "2026-12-20T13:09:24.769Z"
+generated_at: "2026-12-20T13:11:06.793Z"
 status: "active"
 ---
 

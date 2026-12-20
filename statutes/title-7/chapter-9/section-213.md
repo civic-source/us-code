@@ -3,9 +3,9 @@ title: "Section 213 - Prevention of unfair, discriminatory, or deceptive practic
 usc_title: 7
 usc_section: "213"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 213"
-generated_at: "2026-12-20T13:08:47.212Z"
+generated_at: "2026-12-20T13:10:28.579Z"
 status: "active"
 ---
 

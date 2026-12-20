@@ -3,9 +3,9 @@ title: "Section 1901 - Findings and policy"
 usc_title: 21
 usc_section: "1901"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1901"
-generated_at: "2026-12-20T13:09:07.992Z"
+generated_at: "2026-12-20T13:10:50.236Z"
 status: "active"
 ---
 

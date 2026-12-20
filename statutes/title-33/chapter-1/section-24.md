@@ -3,9 +3,9 @@ title: "Section 24 - Big Tarkio River, Missouri"
 usc_title: 33
 usc_section: "24"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 24"
-generated_at: "2026-12-20T13:09:21.361Z"
+generated_at: "2026-12-20T13:11:02.889Z"
 status: "active"
 ---
 

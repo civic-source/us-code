@@ -3,9 +3,9 @@ title: "Section 1807 - Report of electronic surveillance"
 usc_title: 50
 usc_section: "1807"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1807"
-generated_at: "2026-12-20T13:09:40.134Z"
+generated_at: "2026-12-20T13:11:20.987Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2703 - Services and facilities for employees at posts abroad"
 usc_title: 22
 usc_section: "2703"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2703"
-generated_at: "2026-12-20T13:09:09.771Z"
+generated_at: "2026-12-20T13:10:51.895Z"
 status: "active"
 ---
 

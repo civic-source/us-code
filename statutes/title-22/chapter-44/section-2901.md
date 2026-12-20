@@ -3,9 +3,9 @@ title: "Section 2901 - Congressional statement of findings and declaration of pu
 usc_title: 22
 usc_section: "2901"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2901"
-generated_at: "2026-12-20T13:09:09.829Z"
+generated_at: "2026-12-20T13:10:51.945Z"
 status: "active"
 ---
 

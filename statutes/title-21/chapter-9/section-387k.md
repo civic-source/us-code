@@ -3,9 +3,9 @@ title: "Section 387k - Modified risk tobacco products"
 usc_title: 21
 usc_section: "387k"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 387k"
-generated_at: "2026-12-20T13:09:07.909Z"
+generated_at: "2026-12-20T13:10:50.152Z"
 status: "active"
 ---
 

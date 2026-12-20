@@ -3,9 +3,9 @@ title: "Section 12631 - Family and medical leave"
 usc_title: 42
 usc_section: "12631"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12631"
-generated_at: "2026-12-20T13:09:36.253Z"
+generated_at: "2026-12-20T13:11:17.705Z"
 status: "active"
 ---
 

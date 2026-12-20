@@ -3,9 +3,9 @@ title: "Section 10139 - Judicial review of agency actions"
 usc_title: 42
 usc_section: "10139"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10139"
-generated_at: "2026-12-20T13:09:36.151Z"
+generated_at: "2026-12-20T13:11:17.603Z"
 status: "active"
 ---
 

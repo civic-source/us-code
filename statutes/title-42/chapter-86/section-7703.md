@@ -3,9 +3,9 @@ title: "Section 7703 - Definitions"
 usc_title: 42
 usc_section: "7703"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7703"
-generated_at: "2026-12-20T13:09:36.023Z"
+generated_at: "2026-12-20T13:11:17.437Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1083 - Repealed. Pub. L. 109–135, title IV, § 402(a)(1), Dec.
 usc_title: 26
 usc_section: "1083"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1083"
-generated_at: "2026-12-20T13:09:17.455Z"
+generated_at: "2026-12-20T13:10:58.847Z"
 status: "repealed"
 ---
 

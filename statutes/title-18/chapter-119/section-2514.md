@@ -3,9 +3,9 @@ title: "Section 2514 - Repealed. Pub. L. 91–452, title II, § 227(a), Oct. 15,
 usc_title: 18
 usc_section: "2514"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2514"
-generated_at: "2026-12-20T13:09:02.915Z"
+generated_at: "2026-12-20T13:10:41.399Z"
 status: "repealed"
 ---
 

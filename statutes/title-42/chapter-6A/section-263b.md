@@ -3,9 +3,9 @@ title: "Section 263b - Certification of mammography facilities"
 usc_title: 42
 usc_section: "263b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 263b"
-generated_at: "2026-12-20T13:09:34.020Z"
+generated_at: "2026-12-20T13:11:15.419Z"
 status: "active"
 ---
 

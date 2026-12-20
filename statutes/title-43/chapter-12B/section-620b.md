@@ -3,9 +3,9 @@ title: "Section 620b - Congressional intent; additional undesignated projects no
 usc_title: 43
 usc_section: "620b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 620b"
-generated_at: "2026-12-20T13:09:27.332Z"
+generated_at: "2026-12-20T13:11:09.350Z"
 status: "active"
 ---
 

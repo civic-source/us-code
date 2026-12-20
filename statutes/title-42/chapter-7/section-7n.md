@@ -3,9 +3,9 @@ title: "Section 7n - Disclosure of predictive modeling and other analytics techn
 usc_title: 42
 usc_section: "7n"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7n"
-generated_at: "2026-12-20T13:09:34.673Z"
+generated_at: "2026-12-20T13:11:16.027Z"
 status: "active"
 ---
 

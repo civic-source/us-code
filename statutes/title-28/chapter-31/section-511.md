@@ -3,9 +3,9 @@ title: "Section 511 - Attorney General to advise the President"
 usc_title: 28
 usc_section: "511"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 511"
-generated_at: "2026-12-20T13:09:12.674Z"
+generated_at: "2026-12-20T13:10:54.029Z"
 status: "active"
 ---
 

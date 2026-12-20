@@ -3,9 +3,9 @@ title: "Section 424b - Application of laws to donated lands"
 usc_title: 16
 usc_section: "424b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 424b"
-generated_at: "2026-12-20T13:09:04.611Z"
+generated_at: "2026-12-20T13:10:45.933Z"
 status: "active"
 ---
 

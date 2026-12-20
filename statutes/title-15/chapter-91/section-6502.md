@@ -3,9 +3,9 @@ title: "Section 6502 - Regulation of unfair and deceptive acts and practices in 
 usc_title: 15
 usc_section: "6502"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6502"
-generated_at: "2026-12-20T13:08:57.680Z"
+generated_at: "2026-12-20T13:10:39.057Z"
 status: "active"
 ---
 

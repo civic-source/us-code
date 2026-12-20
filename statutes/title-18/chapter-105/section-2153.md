@@ -3,9 +3,9 @@ title: "Section 2153 - Destruction of war material, war premises, or war utiliti
 usc_title: 18
 usc_section: "2153"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2153"
-generated_at: "2026-12-20T13:09:02.877Z"
+generated_at: "2026-12-20T13:10:41.361Z"
 status: "active"
 ---
 

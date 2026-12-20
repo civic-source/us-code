@@ -3,9 +3,9 @@ title: "Section 280f - Fetal alcohol spectrum disorders prevention, intervention
 usc_title: 42
 usc_section: "280f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 280f"
-generated_at: "2026-12-20T13:09:34.037Z"
+generated_at: "2026-12-20T13:11:15.439Z"
 status: "active"
 ---
 

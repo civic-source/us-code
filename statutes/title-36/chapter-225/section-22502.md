@@ -3,9 +3,9 @@ title: "Section 22502 - Purposes"
 usc_title: 36
 usc_section: "22502"
 chapter: 225
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22502"
-generated_at: "2026-12-20T13:09:25.297Z"
+generated_at: "2026-12-20T13:11:04.966Z"
 status: "active"
 ---
 

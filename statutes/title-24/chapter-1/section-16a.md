@@ -3,9 +3,9 @@ title: "Section 16a - Additional personnel for patients of Department of Veteran
 usc_title: 24
 usc_section: "16a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 16a"
-generated_at: "2026-12-20T13:09:08.041Z"
+generated_at: "2026-12-20T13:10:47.933Z"
 status: "active"
 ---
 

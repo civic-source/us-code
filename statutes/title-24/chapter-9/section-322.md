@@ -3,9 +3,9 @@ title: "Section 322 - Reception of eligible persons at ports of entry or debarka
 usc_title: 24
 usc_section: "322"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 322"
-generated_at: "2026-12-20T13:09:08.052Z"
+generated_at: "2026-12-20T13:10:47.968Z"
 status: "active"
 ---
 

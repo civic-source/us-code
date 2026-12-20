@@ -3,9 +3,9 @@ title: "Section 353a - Repealed. Pub. L. 97–468, title VI, § 615(a)(1), Jan. 
 usc_title: 16
 usc_section: "353a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 353a"
-generated_at: "2026-12-20T13:09:04.528Z"
+generated_at: "2026-12-20T13:10:45.850Z"
 status: "repealed"
 ---
 

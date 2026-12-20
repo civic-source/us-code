@@ -3,9 +3,9 @@ title: "Section 2032A - Valuation of certain farm, etc., real property"
 usc_title: 26
 usc_section: "2032A"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2032A"
-generated_at: "2026-12-20T13:09:17.533Z"
+generated_at: "2026-12-20T13:10:58.932Z"
 status: "active"
 ---
 

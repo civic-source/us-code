@@ -3,9 +3,9 @@ title: "Section 102 - Compensation of the President"
 usc_title: 3
 usc_section: "102"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 102"
-generated_at: "2026-12-20T13:08:41.494Z"
+generated_at: "2026-12-20T13:10:22.895Z"
 status: "active"
 ---
 

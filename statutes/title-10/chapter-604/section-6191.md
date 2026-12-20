@@ -3,9 +3,9 @@ title: "Section 6191 - Reports in connection with permanent closures of Departme
 usc_title: 10
 usc_section: "6191"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6191"
-generated_at: "2026-12-20T13:08:51.836Z"
+generated_at: "2026-12-20T13:10:33.066Z"
 status: "active"
 ---
 

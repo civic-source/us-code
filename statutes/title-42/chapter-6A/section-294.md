@@ -3,9 +3,9 @@ title: "Section 294 - General provisions"
 usc_title: 42
 usc_section: "294"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294"
-generated_at: "2026-12-20T13:09:34.169Z"
+generated_at: "2026-12-20T13:11:15.570Z"
 status: "active"
 ---
 

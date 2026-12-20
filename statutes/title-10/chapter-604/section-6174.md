@@ -3,9 +3,9 @@ title: "Section 6174 - Future-years defense environmental cleanup plan"
 usc_title: 10
 usc_section: "6174"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6174"
-generated_at: "2026-12-20T13:08:51.835Z"
+generated_at: "2026-12-20T13:10:33.064Z"
 status: "active"
 ---
 

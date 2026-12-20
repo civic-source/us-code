@@ -3,9 +3,9 @@ title: "Section 40116 - University-based Centers for Research on Aviation Traini
 usc_title: 51
 usc_section: "40116"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40116"
-generated_at: "2026-12-20T13:09:44.899Z"
+generated_at: "2026-12-20T13:11:25.807Z"
 status: "active"
 ---
 

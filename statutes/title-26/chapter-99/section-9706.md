@@ -3,9 +3,9 @@ title: "Section 9706 - Assignment of eligible beneficiaries"
 usc_title: 26
 usc_section: "9706"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9706"
-generated_at: "2026-12-20T13:09:18.063Z"
+generated_at: "2026-12-20T13:10:59.426Z"
 status: "active"
 ---
 

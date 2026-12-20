@@ -3,9 +3,9 @@ title: "Section 1788 - Special assistance to avoid liquidation"
 usc_title: 12
 usc_section: "1788"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1788"
-generated_at: "2026-12-20T13:08:55.536Z"
+generated_at: "2026-12-20T13:10:36.765Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 66 - Rules and forms prescribed by Secretary"
 usc_title: 19
 usc_section: "66"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 66"
-generated_at: "2026-12-20T13:09:00.094Z"
+generated_at: "2026-12-20T13:10:42.187Z"
 status: "active"
 ---
 

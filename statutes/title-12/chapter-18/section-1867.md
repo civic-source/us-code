@@ -3,9 +3,9 @@ title: "Section 1867 - Regulation and examination of bank service companies"
 usc_title: 12
 usc_section: "1867"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1867"
-generated_at: "2026-12-20T13:08:55.616Z"
+generated_at: "2026-12-20T13:10:36.846Z"
 status: "active"
 ---
 

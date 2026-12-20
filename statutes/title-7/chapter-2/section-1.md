@@ -3,9 +3,9 @@ title: "Section 1 - Contracts with cooperatives furnishing classers; amount and 
 usc_title: 7
 usc_section: "1"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1"
-generated_at: "2026-12-20T13:08:47.161Z"
+generated_at: "2026-12-20T13:10:28.531Z"
 status: "active"
 ---
 

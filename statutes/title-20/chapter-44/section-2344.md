@@ -3,9 +3,9 @@ title: "Section 2344 - State leadership activities"
 usc_title: 20
 usc_section: "2344"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2344"
-generated_at: "2026-12-20T13:09:01.886Z"
+generated_at: "2026-12-20T13:10:44.108Z"
 status: "active"
 ---
 

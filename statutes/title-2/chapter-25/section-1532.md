@@ -3,9 +3,9 @@ title: "Section 1532 - Statements to accompany significant regulatory actions"
 usc_title: 2
 usc_section: "1532"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1532"
-generated_at: "2026-12-20T13:08:42.237Z"
+generated_at: "2026-12-20T13:10:23.519Z"
 status: "active"
 ---
 

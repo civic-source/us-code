@@ -3,9 +3,9 @@ title: "Section 1270 - Citizens suits"
 usc_title: 30
 usc_section: "1270"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1270"
-generated_at: "2026-12-20T13:09:13.074Z"
+generated_at: "2026-12-20T13:10:55.465Z"
 status: "active"
 ---
 

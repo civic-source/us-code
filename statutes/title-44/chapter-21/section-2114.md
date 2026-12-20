@@ -3,9 +3,9 @@ title: "Section 2114 - Preservation of audio and visual records"
 usc_title: 44
 usc_section: "2114"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2114"
-generated_at: "2026-12-20T13:09:28.229Z"
+generated_at: "2026-12-20T13:11:09.788Z"
 status: "active"
 ---
 

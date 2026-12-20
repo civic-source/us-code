@@ -3,9 +3,9 @@ title: "Section 18313 - Assurance of core capabilities"
 usc_title: 42
 usc_section: "18313"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18313"
-generated_at: "2026-12-20T13:09:36.463Z"
+generated_at: "2026-12-20T13:11:17.914Z"
 status: "active"
 ---
 

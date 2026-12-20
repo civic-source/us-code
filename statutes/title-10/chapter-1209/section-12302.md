@@ -3,9 +3,9 @@ title: "Section 12302 - Ready Reserve"
 usc_title: 10
 usc_section: "12302"
 chapter: 1209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12302"
-generated_at: "2026-12-20T13:08:52.116Z"
+generated_at: "2026-12-20T13:10:33.344Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 69b - Misbranded fur products"
 usc_title: 15
 usc_section: "69b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 69b"
-generated_at: "2026-12-20T13:08:57.133Z"
+generated_at: "2026-12-20T13:10:38.461Z"
 status: "active"
 ---
 

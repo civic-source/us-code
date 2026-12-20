@@ -3,9 +3,9 @@ title: "Section 13238 - Alternative fuel use in nonroad vehicles and engines"
 usc_title: 42
 usc_section: "13238"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13238"
-generated_at: "2026-12-20T13:09:36.300Z"
+generated_at: "2026-12-20T13:11:17.752Z"
 status: "active"
 ---
 

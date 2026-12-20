@@ -3,9 +3,9 @@ title: "Section 2021 - Civil penalties and disqualification of retail food store
 usc_title: 7
 usc_section: "2021"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2021"
-generated_at: "2026-12-20T13:08:47.494Z"
+generated_at: "2026-12-20T13:10:28.863Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10802 - Imposition of sanctions on certain persons affiliated wi
 usc_title: 22
 usc_section: "10802"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10802"
-generated_at: "2026-12-20T13:09:10.149Z"
+generated_at: "2026-12-20T13:10:52.248Z"
 status: "active"
 ---
 

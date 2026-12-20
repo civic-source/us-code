@@ -3,9 +3,9 @@ title: "Section 276 - Repealed. Pub. L. 93–43, § 7(a)(1)–(3), (61), June 18
 usc_title: 24
 usc_section: "276"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 276"
-generated_at: "2026-12-20T13:09:08.050Z"
+generated_at: "2026-12-20T13:10:47.966Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 636h - Disaster planning responsibilities"
 usc_title: 15
 usc_section: "636h"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 636h"
-generated_at: "2026-12-20T13:08:57.333Z"
+generated_at: "2026-12-20T13:10:38.712Z"
 status: "active"
 ---
 

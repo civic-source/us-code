@@ -3,9 +3,9 @@ title: "Section 1736p - Trade policy declaration"
 usc_title: 7
 usc_section: "1736p"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1736p"
-generated_at: "2026-12-20T13:08:47.405Z"
+generated_at: "2026-12-20T13:10:28.775Z"
 status: "active"
 ---
 

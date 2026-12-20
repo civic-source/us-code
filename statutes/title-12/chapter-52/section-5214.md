@@ -3,9 +3,9 @@ title: "Section 5214 - Financial Stability Oversight Board"
 usc_title: 12
 usc_section: "5214"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5214"
-generated_at: "2026-12-20T13:08:55.760Z"
+generated_at: "2026-12-20T13:10:36.986Z"
 status: "active"
 ---
 

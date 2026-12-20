@@ -3,9 +3,9 @@ title: "Section 720k - Alaska pipeline construction training program"
 usc_title: 15
 usc_section: "720k"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 720k"
-generated_at: "2026-12-20T13:08:57.423Z"
+generated_at: "2026-12-20T13:10:38.800Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4005 - Definitions applicable to Homeowner Flood Insurance Affor
 usc_title: 42
 usc_section: "4005"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4005"
-generated_at: "2026-12-20T13:09:35.634Z"
+generated_at: "2026-12-20T13:11:17.045Z"
 status: "active"
 ---
 

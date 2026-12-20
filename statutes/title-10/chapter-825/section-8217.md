@@ -3,9 +3,9 @@ title: "Section 8217 - Aviation training facilities"
 usc_title: 10
 usc_section: "8217"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8217"
-generated_at: "2026-12-20T13:08:51.938Z"
+generated_at: "2026-12-20T13:10:33.165Z"
 status: "active"
 ---
 

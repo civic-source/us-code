@@ -3,9 +3,9 @@ title: "Section 901 - Congressional Record: arrangement, style, contents, and in
 usc_title: 44
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 901"
-generated_at: "2026-12-20T13:09:28.201Z"
+generated_at: "2026-12-20T13:11:09.758Z"
 status: "active"
 ---
 

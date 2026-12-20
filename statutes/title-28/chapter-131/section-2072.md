@@ -3,9 +3,9 @@ title: "Section 2072 - Rules of procedure and evidence; power to prescribe"
 usc_title: 28
 usc_section: "2072"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2072"
-generated_at: "2026-12-20T13:09:12.772Z"
+generated_at: "2026-12-20T13:10:54.131Z"
 status: "active"
 ---
 

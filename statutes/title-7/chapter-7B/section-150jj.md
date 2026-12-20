@@ -3,9 +3,9 @@ title: "Section 150jj - Repealed. Pub. L. 106–224, title IV, § 438(a)(2), Jun
 usc_title: 7
 usc_section: "150jj"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 150jj"
-generated_at: "2026-12-20T13:08:47.205Z"
+generated_at: "2026-12-20T13:10:28.572Z"
 status: "repealed"
 ---
 

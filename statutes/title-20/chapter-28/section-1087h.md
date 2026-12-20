@@ -3,9 +3,9 @@ title: "Section 1087h - Funds for administrative expenses"
 usc_title: 20
 usc_section: "1087h"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087h"
-generated_at: "2026-12-20T13:09:01.754Z"
+generated_at: "2026-12-20T13:10:43.931Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 104 - Independent establishment"
 usc_title: 5
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 104"
-generated_at: "2026-12-20T13:08:43.205Z"
+generated_at: "2026-12-20T13:10:24.551Z"
 status: "active"
 ---
 

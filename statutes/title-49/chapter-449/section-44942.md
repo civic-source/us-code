@@ -3,9 +3,9 @@ title: "Section 44942 - Performance goals and objectives"
 usc_title: 49
 usc_section: "44942"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44942"
-generated_at: "2026-12-20T13:09:42.984Z"
+generated_at: "2026-12-20T13:11:24.224Z"
 status: "active"
 ---
 

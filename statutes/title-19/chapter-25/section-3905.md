@@ -3,9 +3,9 @@ title: "Section 3905 - Importing and exporting authorities"
 usc_title: 19
 usc_section: "3905"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3905"
-generated_at: "2026-12-20T13:09:00.394Z"
+generated_at: "2026-12-20T13:10:42.479Z"
 status: "active"
 ---
 

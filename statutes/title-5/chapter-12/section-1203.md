@@ -3,9 +3,9 @@ title: "Section 1203 - Chairman; Vice Chairman"
 usc_title: 5
 usc_section: "1203"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1203"
-generated_at: "2026-12-20T13:08:43.283Z"
+generated_at: "2026-12-20T13:10:24.634Z"
 status: "active"
 ---
 

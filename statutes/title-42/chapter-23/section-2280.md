@@ -3,9 +3,9 @@ title: "Section 2280 - Injunction proceedings"
 usc_title: 42
 usc_section: "2280"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2280"
-generated_at: "2026-12-20T13:09:35.478Z"
+generated_at: "2026-12-20T13:11:16.898Z"
 status: "active"
 ---
 

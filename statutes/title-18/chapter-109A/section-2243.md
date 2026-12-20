@@ -3,9 +3,9 @@ title: "Section 2243 - Sexual abuse of a minor, a ward, or an individual in Fede
 usc_title: 18
 usc_section: "2243"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2243"
-generated_at: "2026-12-20T13:09:02.880Z"
+generated_at: "2026-12-20T13:10:41.364Z"
 status: "active"
 ---
 

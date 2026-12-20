@@ -3,9 +3,9 @@ title: "Section 6607 - Pleading requirements"
 usc_title: 15
 usc_section: "6607"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6607"
-generated_at: "2026-12-20T13:08:57.682Z"
+generated_at: "2026-12-20T13:10:39.062Z"
 status: "active"
 ---
 

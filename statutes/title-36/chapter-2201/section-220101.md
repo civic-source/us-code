@@ -3,9 +3,9 @@ title: "Section 220101 - Organization"
 usc_title: 36
 usc_section: "220101"
 chapter: 2201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220101"
-generated_at: "2026-12-20T13:09:25.397Z"
+generated_at: "2026-12-20T13:11:05.070Z"
 status: "active"
 ---
 

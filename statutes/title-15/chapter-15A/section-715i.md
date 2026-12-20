@@ -3,9 +3,9 @@ title: "Section 715i - Restraining violations"
 usc_title: 15
 usc_section: "715i"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 715i"
-generated_at: "2026-12-20T13:08:57.413Z"
+generated_at: "2026-12-20T13:10:38.791Z"
 status: "active"
 ---
 

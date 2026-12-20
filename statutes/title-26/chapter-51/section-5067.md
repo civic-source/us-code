@@ -3,9 +3,9 @@ title: "Section 5067 - Reduced rates not allowed for smuggled or illegally produ
 usc_title: 26
 usc_section: "5067"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5067"
-generated_at: "2026-12-20T13:09:17.752Z"
+generated_at: "2026-12-20T13:10:59.118Z"
 status: "active"
 ---
 

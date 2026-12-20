@@ -3,9 +3,9 @@ title: "Section 1226a - Contingent extension of programs"
 usc_title: 20
 usc_section: "1226a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1226a"
-generated_at: "2026-12-20T13:09:01.838Z"
+generated_at: "2026-12-20T13:10:44.047Z"
 status: "active"
 ---
 

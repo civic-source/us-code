@@ -3,9 +3,9 @@ title: "Section 1221h - Repealed. Pub. L. 100–297, title V, § 5352(4), Apr. 2
 usc_title: 20
 usc_section: "1221h"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1221h"
-generated_at: "2026-12-20T13:09:01.837Z"
+generated_at: "2026-12-20T13:10:44.046Z"
 status: "repealed"
 ---
 

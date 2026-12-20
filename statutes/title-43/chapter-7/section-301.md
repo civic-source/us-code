@@ -3,9 +3,9 @@ title: "Section 301 - Rules and regulations"
 usc_title: 43
 usc_section: "301"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 301"
-generated_at: "2026-12-20T13:09:27.272Z"
+generated_at: "2026-12-20T13:11:09.292Z"
 status: "active"
 ---
 

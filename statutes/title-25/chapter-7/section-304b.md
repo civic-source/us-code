@@ -3,9 +3,9 @@ title: "Section 304b - Deposits of funds of students and student activity associ
 usc_title: 25
 usc_section: "304b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 304b"
-generated_at: "2026-12-20T13:09:10.681Z"
+generated_at: "2026-12-20T13:10:48.577Z"
 status: "active"
 ---
 

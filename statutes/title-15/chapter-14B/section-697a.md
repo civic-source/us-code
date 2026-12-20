@@ -3,9 +3,9 @@ title: "Section 697a - Private debenture sales"
 usc_title: 15
 usc_section: "697a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 697a"
-generated_at: "2026-12-20T13:08:57.401Z"
+generated_at: "2026-12-20T13:10:38.780Z"
 status: "active"
 ---
 

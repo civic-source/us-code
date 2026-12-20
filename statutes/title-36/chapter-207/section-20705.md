@@ -3,9 +3,9 @@ title: "Section 20705 - Governing body"
 usc_title: 36
 usc_section: "20705"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20705"
-generated_at: "2026-12-20T13:09:25.280Z"
+generated_at: "2026-12-20T13:11:04.948Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 441 - Surety company reports; contents; waiver or modification o
 usc_title: 29
 usc_section: "441"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 441"
-generated_at: "2026-12-20T13:09:13.784Z"
+generated_at: "2026-12-20T13:10:54.808Z"
 status: "active"
 ---
 

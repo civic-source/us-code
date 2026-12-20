@@ -3,9 +3,9 @@ title: "Section 2114a - Negotiating objectives with respect to trade in services
 usc_title: 19
 usc_section: "2114a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2114a"
-generated_at: "2026-12-20T13:09:00.227Z"
+generated_at: "2026-12-20T13:10:42.319Z"
 status: "active"
 ---
 

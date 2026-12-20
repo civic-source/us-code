@@ -3,9 +3,9 @@ title: "Section 2233 - Use of monies"
 usc_title: 2
 usc_section: "2233"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2233"
-generated_at: "2026-12-20T13:08:42.277Z"
+generated_at: "2026-12-20T13:10:23.565Z"
 status: "active"
 ---
 

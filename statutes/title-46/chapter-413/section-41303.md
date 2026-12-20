@@ -3,9 +3,9 @@ title: "Section 41303 - Discovery and subpoenas"
 usc_title: 46
 usc_section: "41303"
 chapter: 413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 41303"
-generated_at: "2026-12-20T13:09:40.990Z"
+generated_at: "2026-12-20T13:11:21.916Z"
 status: "active"
 ---
 

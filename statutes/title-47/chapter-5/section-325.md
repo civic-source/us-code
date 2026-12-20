@@ -3,9 +3,9 @@ title: "Section 325 - False, fraudulent, or unauthorized transmissions"
 usc_title: 47
 usc_section: "325"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 325"
-generated_at: "2026-12-20T13:09:39.154Z"
+generated_at: "2026-12-20T13:11:22.351Z"
 status: "active"
 ---
 

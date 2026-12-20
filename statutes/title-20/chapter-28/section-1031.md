@@ -3,9 +3,9 @@ title: "Section 1031 - Authorization of appropriations"
 usc_title: 20
 usc_section: "1031"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1031"
-generated_at: "2026-12-20T13:09:01.669Z"
+generated_at: "2026-12-20T13:10:43.826Z"
 status: "active"
 ---
 

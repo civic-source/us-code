@@ -3,9 +3,9 @@ title: "Section 59i - Patapsco River, Maryland"
 usc_title: 33
 usc_section: "59i"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59i"
-generated_at: "2026-12-20T13:09:21.364Z"
+generated_at: "2026-12-20T13:11:02.892Z"
 status: "active"
 ---
 

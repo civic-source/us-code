@@ -3,9 +3,9 @@ title: "Section 1471 - Appropriations; availability for payment of property dama
 usc_title: 43
 usc_section: "1471"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1471"
-generated_at: "2026-12-20T13:09:27.380Z"
+generated_at: "2026-12-20T13:11:09.398Z"
 status: "active"
 ---
 

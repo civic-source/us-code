@@ -3,9 +3,9 @@ title: "Section 701a - Declaration of policy of 1936 act"
 usc_title: 33
 usc_section: "701a"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701a"
-generated_at: "2026-12-20T13:09:21.416Z"
+generated_at: "2026-12-20T13:11:02.945Z"
 status: "active"
 ---
 

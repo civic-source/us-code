@@ -3,9 +3,9 @@ title: "Section 171 - Wildlife crossings pilot program"
 usc_title: 23
 usc_section: "171"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 171"
-generated_at: "2026-12-20T13:09:07.093Z"
+generated_at: "2026-12-20T13:10:49.163Z"
 status: "active"
 ---
 

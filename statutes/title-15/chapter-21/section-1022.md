@@ -3,9 +3,9 @@ title: "Section 1022 - Economic Report of President; coverage; supplementary rep
 usc_title: 15
 usc_section: "1022"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1022"
-generated_at: "2026-12-20T13:08:57.432Z"
+generated_at: "2026-12-20T13:10:38.809Z"
 status: "active"
 ---
 

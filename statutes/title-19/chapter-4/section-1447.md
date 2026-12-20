@@ -3,9 +3,9 @@ title: "Section 1447 - Place of entry and unlading"
 usc_title: 19
 usc_section: "1447"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1447"
-generated_at: "2026-12-20T13:09:00.129Z"
+generated_at: "2026-12-20T13:10:42.221Z"
 status: "active"
 ---
 

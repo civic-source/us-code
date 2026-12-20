@@ -3,9 +3,9 @@ title: "Section 22911 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "22911"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22911"
-generated_at: "2026-12-20T13:09:25.301Z"
+generated_at: "2026-12-20T13:11:04.970Z"
 status: "active"
 ---
 

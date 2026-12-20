@@ -3,9 +3,9 @@ title: "Section 829 - Art. 29. Assembly and impaneling of members; detail of new
 usc_title: 10
 usc_section: "829"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 829"
-generated_at: "2026-12-20T13:08:51.121Z"
+generated_at: "2026-12-20T13:10:32.362Z"
 status: "active"
 ---
 

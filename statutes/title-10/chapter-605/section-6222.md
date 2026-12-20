@@ -3,9 +3,9 @@ title: "Section 6222 - Restrictions on access to national security laboratories 
 usc_title: 10
 usc_section: "6222"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6222"
-generated_at: "2026-12-20T13:08:51.837Z"
+generated_at: "2026-12-20T13:10:33.067Z"
 status: "active"
 ---
 

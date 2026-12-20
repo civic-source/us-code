@@ -3,9 +3,9 @@ title: "Section 8354 - Terms and conditions; compliance plans"
 usc_title: 42
 usc_section: "8354"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8354"
-generated_at: "2026-12-20T13:09:36.056Z"
+generated_at: "2026-12-20T13:11:17.474Z"
 status: "active"
 ---
 

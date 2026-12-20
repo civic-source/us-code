@@ -3,9 +3,9 @@ title: "Section 1385 - Finality of payments and loans; substitution of beneficia
 usc_title: 7
 usc_section: "1385"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1385"
-generated_at: "2026-12-20T13:08:47.314Z"
+generated_at: "2026-12-20T13:10:28.681Z"
 status: "active"
 ---
 

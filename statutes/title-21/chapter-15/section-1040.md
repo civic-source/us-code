@@ -3,9 +3,9 @@ title: "Section 1040 - Recordkeeping requirements; persons required to maintain 
 usc_title: 21
 usc_section: "1040"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1040"
-generated_at: "2026-12-20T13:09:07.973Z"
+generated_at: "2026-12-20T13:10:50.215Z"
 status: "active"
 ---
 

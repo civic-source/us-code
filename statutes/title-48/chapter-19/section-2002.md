@@ -3,9 +3,9 @@ title: "Section 2002 - Reports"
 usc_title: 48
 usc_section: "2002"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2002"
-generated_at: "2026-12-20T13:09:38.783Z"
+generated_at: "2026-12-20T13:11:20.200Z"
 status: "active"
 ---
 

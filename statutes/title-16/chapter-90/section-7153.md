@@ -3,9 +3,9 @@ title: "Section 7153 - Treatment of funds and revenues"
 usc_title: 16
 usc_section: "7153"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7153"
-generated_at: "2026-12-20T13:09:05.279Z"
+generated_at: "2026-12-20T13:10:46.556Z"
 status: "active"
 ---
 

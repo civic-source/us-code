@@ -3,9 +3,9 @@ title: "Section 3303 - Inventory and inspection of levees"
 usc_title: 33
 usc_section: "3303"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3303"
-generated_at: "2026-12-20T13:09:21.633Z"
+generated_at: "2026-12-20T13:11:03.162Z"
 status: "active"
 ---
 

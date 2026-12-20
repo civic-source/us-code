@@ -3,9 +3,9 @@ title: "Section 7711 - Regulations"
 usc_title: 15
 usc_section: "7711"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7711"
-generated_at: "2026-12-20T13:08:57.715Z"
+generated_at: "2026-12-20T13:10:39.095Z"
 status: "active"
 ---
 

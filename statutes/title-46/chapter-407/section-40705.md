@@ -3,9 +3,9 @@ title: "Section 40705 - Presidential review of Commission orders"
 usc_title: 46
 usc_section: "40705"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 40705"
-generated_at: "2026-12-20T13:09:40.983Z"
+generated_at: "2026-12-20T13:11:21.912Z"
 status: "active"
 ---
 

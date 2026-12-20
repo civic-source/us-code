@@ -3,9 +3,9 @@ title: "Section 959 - Administrative provisions"
 usc_title: 20
 usc_section: "959"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 959"
-generated_at: "2026-12-20T13:09:01.647Z"
+generated_at: "2026-12-20T13:10:43.783Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7367 - Repealed. Pub. L. 107–14, § 8(a)(14)(A), June 5, 2001,
 usc_title: 38
 usc_section: "7367"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7367"
-generated_at: "2026-12-20T13:09:24.814Z"
+generated_at: "2026-12-20T13:11:06.840Z"
 status: "repealed"
 ---
 

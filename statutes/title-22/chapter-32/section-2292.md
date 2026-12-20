@@ -3,9 +3,9 @@ title: "Section 2292 - General provisions"
 usc_title: 22
 usc_section: "2292"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2292"
-generated_at: "2026-12-20T13:09:09.625Z"
+generated_at: "2026-12-20T13:10:51.776Z"
 status: "active"
 ---
 

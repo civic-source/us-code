@@ -3,9 +3,9 @@ title: "Section 3015 - Eligibility of cooperatives"
 usc_title: 12
 usc_section: "3015"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3015"
-generated_at: "2026-12-20T13:08:55.674Z"
+generated_at: "2026-12-20T13:10:36.905Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3016 - Chapter 137 legacy provisions"
 usc_title: 10
 usc_section: "3016"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3016"
-generated_at: "2026-12-20T13:08:51.662Z"
+generated_at: "2026-12-20T13:10:32.894Z"
 status: "active"
 ---
 

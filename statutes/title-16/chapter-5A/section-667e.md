@@ -3,9 +3,9 @@ title: "Section 667e - Repealed. Pub. L. 97–79, § 9(b)(2), Nov. 16, 1981, 95 
 usc_title: 16
 usc_section: "667e"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 667e"
-generated_at: "2026-12-20T13:09:04.813Z"
+generated_at: "2026-12-20T13:10:46.129Z"
 status: "repealed"
 ---
 

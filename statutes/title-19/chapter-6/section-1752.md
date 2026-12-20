@@ -3,9 +3,9 @@ title: "Section 1752 - Entry of articles for fairs"
 usc_title: 19
 usc_section: "1752"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1752"
-generated_at: "2026-12-20T13:09:00.203Z"
+generated_at: "2026-12-20T13:10:42.295Z"
 status: "active"
 ---
 

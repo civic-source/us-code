@@ -3,9 +3,9 @@ title: "Section 701m - Insufficient Congressional authorization; preparations fo
 usc_title: 33
 usc_section: "701m"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701m"
-generated_at: "2026-12-20T13:09:21.421Z"
+generated_at: "2026-12-20T13:11:02.949Z"
 status: "active"
 ---
 

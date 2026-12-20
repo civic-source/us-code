@@ -3,9 +3,9 @@ title: "Section 435 - Omitted"
 usc_title: 7
 usc_section: "435"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 435"
-generated_at: "2026-12-20T13:08:47.231Z"
+generated_at: "2026-12-20T13:10:28.600Z"
 status: "omitted"
 ---
 

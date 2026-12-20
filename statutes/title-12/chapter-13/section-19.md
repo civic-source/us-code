@@ -3,9 +3,9 @@ title: "Section 19 - Partial payment of claims on defaulted mortgages and in con
 usc_title: 12
 usc_section: "19"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 19"
-generated_at: "2026-12-20T13:08:55.502Z"
+generated_at: "2026-12-20T13:10:36.730Z"
 status: "active"
 ---
 

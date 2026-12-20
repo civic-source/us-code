@@ -3,9 +3,9 @@ title: "Section 410jj - Establishment"
 usc_title: 16
 usc_section: "410jj"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410jj"
-generated_at: "2026-12-20T13:09:04.562Z"
+generated_at: "2026-12-20T13:10:45.884Z"
 status: "active"
 ---
 

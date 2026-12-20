@@ -3,9 +3,9 @@ title: "Section 5224 - Market transparency"
 usc_title: 12
 usc_section: "5224"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5224"
-generated_at: "2026-12-20T13:08:55.762Z"
+generated_at: "2026-12-20T13:10:36.989Z"
 status: "active"
 ---
 

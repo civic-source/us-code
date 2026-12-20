@@ -3,9 +3,9 @@ title: "Section 1320 - Repealed. Aug. 8, 1953, ch. 397, § 6(b), 67 Stat. 510"
 usc_title: 19
 usc_section: "1320"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1320"
-generated_at: "2026-12-20T13:09:00.112Z"
+generated_at: "2026-12-20T13:10:42.204Z"
 status: "repealed"
 ---
 

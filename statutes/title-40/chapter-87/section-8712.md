@@ -3,9 +3,9 @@ title: "Section 8712 - Mayor of the District of Columbia"
 usc_title: 40
 usc_section: "8712"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8712"
-generated_at: "2026-12-20T13:09:23.430Z"
+generated_at: "2026-12-20T13:11:07.268Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 281f - Authorization of appropriations"
 usc_title: 16
 usc_section: "281f"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 281f"
-generated_at: "2026-12-20T13:09:04.522Z"
+generated_at: "2026-12-20T13:10:45.844Z"
 status: "active"
 ---
 

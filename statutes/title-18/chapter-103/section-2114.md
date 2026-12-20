@@ -3,9 +3,9 @@ title: "Section 2114 - Mail, money, or other property of United States"
 usc_title: 18
 usc_section: "2114"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2114"
-generated_at: "2026-12-20T13:09:02.876Z"
+generated_at: "2026-12-20T13:10:41.357Z"
 status: "active"
 ---
 

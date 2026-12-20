@@ -3,9 +3,9 @@ title: "Section 3111a - Federal internship programs"
 usc_title: 5
 usc_section: "3111a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3111a"
-generated_at: "2026-12-20T13:08:43.309Z"
+generated_at: "2026-12-20T13:10:24.661Z"
 status: "active"
 ---
 

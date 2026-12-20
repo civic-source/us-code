@@ -3,9 +3,9 @@ title: "Section 40311 - Findings"
 usc_title: 34
 usc_section: "40311"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40311"
-generated_at: "2026-12-20T13:09:19.932Z"
+generated_at: "2026-12-20T13:11:01.635Z"
 status: "active"
 ---
 

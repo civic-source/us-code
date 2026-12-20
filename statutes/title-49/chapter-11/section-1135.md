@@ -3,9 +3,9 @@ title: "Section 1135 - Secretary of Transportation’s responses to safety recom
 usc_title: 49
 usc_section: "1135"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 1135"
-generated_at: "2026-12-20T13:09:42.460Z"
+generated_at: "2026-12-20T13:11:23.711Z"
 status: "active"
 ---
 

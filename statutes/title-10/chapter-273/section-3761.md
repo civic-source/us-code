@@ -3,9 +3,9 @@ title: "Section 3761 - Restructuring costs"
 usc_title: 10
 usc_section: "3761"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3761"
-generated_at: "2026-12-20T13:08:51.702Z"
+generated_at: "2026-12-20T13:10:32.934Z"
 status: "active"
 ---
 

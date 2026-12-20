@@ -3,9 +3,9 @@ title: "Section 1166 - Effect of subtitle IV of title 49 and of Federal, State, 
 usc_title: 11
 usc_section: "1166"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1166"
-generated_at: "2026-12-20T13:08:54.157Z"
+generated_at: "2026-12-20T13:10:35.014Z"
 status: "active"
 ---
 

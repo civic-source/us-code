@@ -3,9 +3,9 @@ title: "Section 1606 - Repealed. Pub. L. 105–220, title I, § 199(b)(2), Aug. 
 usc_title: 29
 usc_section: "1606"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1606"
-generated_at: "2026-12-20T13:09:13.931Z"
+generated_at: "2026-12-20T13:10:54.960Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1365a - Integrated entry and exit data system"
 usc_title: 8
 usc_section: "1365a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1365a"
-generated_at: "2026-12-20T13:08:45.356Z"
+generated_at: "2026-12-20T13:10:26.677Z"
 status: "active"
 ---
 

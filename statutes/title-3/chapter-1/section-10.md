@@ -3,9 +3,9 @@ title: "Section 10 - Sealing and endorsing certificates"
 usc_title: 3
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 10"
-generated_at: "2026-12-20T13:08:41.492Z"
+generated_at: "2026-12-20T13:10:22.892Z"
 status: "active"
 ---
 

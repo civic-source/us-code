@@ -3,9 +3,9 @@ title: "Section 9503 - Highway Trust Fund"
 usc_title: 26
 usc_section: "9503"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9503"
-generated_at: "2026-12-20T13:09:18.050Z"
+generated_at: "2026-12-20T13:10:59.413Z"
 status: "active"
 ---
 

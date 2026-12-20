@@ -3,9 +3,9 @@ title: "Section 8386 - Members of the Fleet Reserve and Fleet Marine Corps Reser
 usc_title: 10
 usc_section: "8386"
 chapter: 845
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8386"
-generated_at: "2026-12-20T13:08:51.961Z"
+generated_at: "2026-12-20T13:10:33.189Z"
 status: "active"
 ---
 

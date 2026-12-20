@@ -3,9 +3,9 @@ title: "Section 4420 - Repealed. Pub. L. 93–288, title VII, § 703, formerly t
 usc_title: 42
 usc_section: "4420"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4420"
-generated_at: "2026-12-20T13:09:35.680Z"
+generated_at: "2026-12-20T13:11:17.092Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46108 - Enforcement of certificate requirements by interested pe
 usc_title: 49
 usc_section: "46108"
 chapter: 461
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46108"
-generated_at: "2026-12-20T13:09:42.992Z"
+generated_at: "2026-12-20T13:11:24.234Z"
 status: "active"
 ---
 

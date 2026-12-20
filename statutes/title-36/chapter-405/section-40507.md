@@ -3,9 +3,9 @@ title: "Section 40507 - Principal office"
 usc_title: 36
 usc_section: "40507"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40507"
-generated_at: "2026-12-20T13:09:25.313Z"
+generated_at: "2026-12-20T13:11:04.984Z"
 status: "active"
 ---
 

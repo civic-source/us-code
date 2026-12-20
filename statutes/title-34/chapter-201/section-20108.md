@@ -3,9 +3,9 @@ title: "Section 20108 - Crime victims notification grants"
 usc_title: 34
 usc_section: "20108"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20108"
-generated_at: "2026-12-20T13:09:19.891Z"
+generated_at: "2026-12-20T13:11:01.590Z"
 status: "active"
 ---
 

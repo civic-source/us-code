@@ -3,9 +3,9 @@ title: "Section 6426 - Credit for alcohol fuel, biodiesel, and alternative fuel 
 usc_title: 26
 usc_section: "6426"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6426"
-generated_at: "2026-12-20T13:09:17.901Z"
+generated_at: "2026-12-20T13:10:59.266Z"
 status: "active"
 ---
 

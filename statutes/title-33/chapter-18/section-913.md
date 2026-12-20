@@ -3,9 +3,9 @@ title: "Section 913 - Filing of claims"
 usc_title: 33
 usc_section: "913"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 913"
-generated_at: "2026-12-20T13:09:21.452Z"
+generated_at: "2026-12-20T13:11:02.980Z"
 status: "active"
 ---
 

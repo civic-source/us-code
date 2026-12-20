@@ -3,9 +3,9 @@ title: "Section 1011e - Financial responsibility of foreign students"
 usc_title: 20
 usc_section: "1011e"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1011e"
-generated_at: "2026-12-20T13:09:01.658Z"
+generated_at: "2026-12-20T13:10:43.809Z"
 status: "active"
 ---
 

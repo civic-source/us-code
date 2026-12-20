@@ -3,9 +3,9 @@ title: "Section 60110 - Excess flow valves"
 usc_title: 49
 usc_section: "60110"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 60110"
-generated_at: "2026-12-20T13:09:43.080Z"
+generated_at: "2026-12-20T13:11:24.320Z"
 status: "active"
 ---
 

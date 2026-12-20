@@ -3,9 +3,9 @@ title: "Section 3806 - Demonstrations"
 usc_title: 15
 usc_section: "3806"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3806"
-generated_at: "2026-12-20T13:08:57.639Z"
+generated_at: "2026-12-20T13:10:39.016Z"
 status: "active"
 ---
 

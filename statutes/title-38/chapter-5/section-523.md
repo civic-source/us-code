@@ -3,9 +3,9 @@ title: "Section 523 - Coordination and promotion of other programs affecting vet
 usc_title: 38
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 523"
-generated_at: "2026-12-20T13:09:24.458Z"
+generated_at: "2026-12-20T13:11:06.470Z"
 status: "active"
 ---
 

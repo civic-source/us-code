@@ -3,9 +3,9 @@ title: "Section 936 - Guaranteed loans; accommodations and subordination of lien
 usc_title: 7
 usc_section: "936"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 936"
-generated_at: "2026-12-20T13:08:47.268Z"
+generated_at: "2026-12-20T13:10:28.638Z"
 status: "active"
 ---
 

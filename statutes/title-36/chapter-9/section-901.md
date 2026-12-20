@@ -3,9 +3,9 @@ title: "Section 901 - Service flag and service lapel button"
 usc_title: 36
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 901"
-generated_at: "2026-12-20T13:09:25.267Z"
+generated_at: "2026-12-20T13:11:04.935Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12391 - Payment of cost of testing for sexually transmitted dise
 usc_title: 34
 usc_section: "12391"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12391"
-generated_at: "2026-12-20T13:09:19.873Z"
+generated_at: "2026-12-20T13:11:01.571Z"
 status: "active"
 ---
 

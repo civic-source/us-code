@@ -3,9 +3,9 @@ title: "Section 2773a - Departmental accountable officials"
 usc_title: 10
 usc_section: "2773a"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2773a"
-generated_at: "2026-12-20T13:08:51.599Z"
+generated_at: "2026-12-20T13:10:32.835Z"
 status: "active"
 ---
 

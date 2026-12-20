@@ -3,9 +3,9 @@ title: "Section 853a - Transferred"
 usc_title: 21
 usc_section: "853a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 853a"
-generated_at: "2026-12-20T13:09:07.956Z"
+generated_at: "2026-12-20T13:10:50.200Z"
 status: "transferred"
 ---
 

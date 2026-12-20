@@ -3,9 +3,9 @@ title: "Section 2532 - Requirement to maintain certain records"
 usc_title: 14
 usc_section: "2532"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2532"
-generated_at: "2026-12-20T13:08:53.871Z"
+generated_at: "2026-12-20T13:10:35.386Z"
 status: "active"
 ---
 

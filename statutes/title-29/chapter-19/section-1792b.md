@@ -3,9 +3,9 @@ title: "Section 1792b - Repealed. Pub. L. 105–220, title I, § 199(b)(2), Aug.
 usc_title: 29
 usc_section: "1792b"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1792b"
-generated_at: "2026-12-20T13:09:13.933Z"
+generated_at: "2026-12-20T13:10:54.962Z"
 status: "repealed"
 ---
 

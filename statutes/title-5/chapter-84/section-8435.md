@@ -3,9 +3,9 @@ title: "Section 8435 - Protections for spouses and former spouses"
 usc_title: 5
 usc_section: "8435"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8435"
-generated_at: "2026-12-20T13:08:43.595Z"
+generated_at: "2026-12-20T13:10:25.002Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1127 - Determining benchmark compensation amount"
 usc_title: 41
 usc_section: "1127"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1127"
-generated_at: "2026-12-20T13:09:27.804Z"
+generated_at: "2026-12-20T13:11:08.650Z"
 status: "active"
 ---
 

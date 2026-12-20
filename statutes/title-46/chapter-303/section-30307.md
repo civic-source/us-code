@@ -3,9 +3,9 @@ title: "Section 30307 - Commercial aviation accidents"
 usc_title: 46
 usc_section: "30307"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30307"
-generated_at: "2026-12-20T13:09:40.966Z"
+generated_at: "2026-12-20T13:11:21.891Z"
 status: "active"
 ---
 

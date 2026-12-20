@@ -3,9 +3,9 @@ title: "Section 2224 - Listings of places of public accommodation"
 usc_title: 15
 usc_section: "2224"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2224"
-generated_at: "2026-12-20T13:08:57.574Z"
+generated_at: "2026-12-20T13:10:38.951Z"
 status: "active"
 ---
 

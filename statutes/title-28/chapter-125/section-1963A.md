@@ -3,9 +3,9 @@ title: "Section 1963A - Repealed. Pub. L. 100–702, title X, § 1002(b)(2), Nov
 usc_title: 28
 usc_section: "1963A"
 chapter: 125
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1963A"
-generated_at: "2026-12-20T13:09:12.770Z"
+generated_at: "2026-12-20T13:10:54.126Z"
 status: "repealed"
 ---
 

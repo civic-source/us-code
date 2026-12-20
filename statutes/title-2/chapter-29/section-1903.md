@@ -3,9 +3,9 @@ title: "Section 1903 - Chief Administrative Officer"
 usc_title: 2
 usc_section: "1903"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1903"
-generated_at: "2026-12-20T13:08:42.252Z"
+generated_at: "2026-12-20T13:10:23.535Z"
 status: "active"
 ---
 

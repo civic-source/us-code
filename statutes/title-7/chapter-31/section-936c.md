@@ -3,9 +3,9 @@ title: "Section 936c - Refinancing and prepayment of FFB loans"
 usc_title: 7
 usc_section: "936c"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 936c"
-generated_at: "2026-12-20T13:08:47.269Z"
+generated_at: "2026-12-20T13:10:28.639Z"
 status: "active"
 ---
 

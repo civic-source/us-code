@@ -3,9 +3,9 @@ title: "Section 659 - National cybersecurity and communications integration cent
 usc_title: 6
 usc_section: "659"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 659"
-generated_at: "2026-12-20T13:08:45.818Z"
+generated_at: "2026-12-20T13:10:27.174Z"
 status: "active"
 ---
 

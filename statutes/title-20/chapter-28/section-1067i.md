@@ -3,9 +3,9 @@ title: "Section 1067i - Cross program and cross agency cooperation"
 usc_title: 20
 usc_section: "1067i"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1067i"
-generated_at: "2026-12-20T13:09:01.685Z"
+generated_at: "2026-12-20T13:10:43.845Z"
 status: "active"
 ---
 

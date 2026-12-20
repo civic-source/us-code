@@ -3,9 +3,9 @@ title: "Section 2192 - Resolutions disapproving certain actions"
 usc_title: 19
 usc_section: "2192"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2192"
-generated_at: "2026-12-20T13:09:00.236Z"
+generated_at: "2026-12-20T13:10:42.328Z"
 status: "active"
 ---
 

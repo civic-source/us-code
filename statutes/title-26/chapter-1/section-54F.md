@@ -3,9 +3,9 @@ title: "Section 54F - Repealed. Pub. L. 115–97, title I, § 13404(a), Dec. 22,
 usc_title: 26
 usc_section: "54F"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 54F"
-generated_at: "2026-12-20T13:09:16.922Z"
+generated_at: "2026-12-20T13:10:58.258Z"
 status: "repealed"
 ---
 

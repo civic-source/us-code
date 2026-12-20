@@ -3,9 +3,9 @@ title: "Section 3123 - Issuance of an order for a pen register or a trap and tra
 usc_title: 18
 usc_section: "3123"
 chapter: 206
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3123"
-generated_at: "2026-12-20T13:09:02.938Z"
+generated_at: "2026-12-20T13:10:41.418Z"
 status: "active"
 ---
 

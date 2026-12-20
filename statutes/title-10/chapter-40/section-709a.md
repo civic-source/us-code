@@ -3,9 +3,9 @@ title: "Section 709a - Expenses incurred in connection with leave canceled due t
 usc_title: 10
 usc_section: "709a"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 709a"
-generated_at: "2026-12-20T13:08:51.096Z"
+generated_at: "2026-12-20T13:10:32.316Z"
 status: "active"
 ---
 

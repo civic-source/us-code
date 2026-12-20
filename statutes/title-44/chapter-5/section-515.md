@@ -3,9 +3,9 @@ title: "Section 515 - Default of contractor; new contracts and purchase in open 
 usc_title: 44
 usc_section: "515"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 515"
-generated_at: "2026-12-20T13:09:28.196Z"
+generated_at: "2026-12-20T13:11:09.754Z"
 status: "active"
 ---
 

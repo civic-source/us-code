@@ -3,9 +3,9 @@ title: "Section 7108 - Payment of claims"
 usc_title: 41
 usc_section: "7108"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 7108"
-generated_at: "2026-12-20T13:09:27.872Z"
+generated_at: "2026-12-20T13:11:08.712Z"
 status: "active"
 ---
 

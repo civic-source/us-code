@@ -3,9 +3,9 @@ title: "Section 30a - Existing laws as affected"
 usc_title: 16
 usc_section: "30a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 30a"
-generated_at: "2026-12-20T13:09:04.486Z"
+generated_at: "2026-12-20T13:10:45.809Z"
 status: "active"
 ---
 

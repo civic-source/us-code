@@ -3,9 +3,9 @@ title: "Section 1733 - Supervision of program by the President"
 usc_title: 38
 usc_section: "1733"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1733"
-generated_at: "2026-12-20T13:09:24.589Z"
+generated_at: "2026-12-20T13:11:06.607Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1019a - Responsibilities of covered institutions, institution-af
 usc_title: 20
 usc_section: "1019a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1019a"
-generated_at: "2026-12-20T13:09:01.664Z"
+generated_at: "2026-12-20T13:10:43.820Z"
 status: "active"
 ---
 

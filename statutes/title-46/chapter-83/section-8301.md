@@ -3,9 +3,9 @@ title: "Section 8301 - Minimum number of licensed individuals"
 usc_title: 46
 usc_section: "8301"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 8301"
-generated_at: "2026-12-20T13:09:40.927Z"
+generated_at: "2026-12-20T13:11:21.850Z"
 status: "active"
 ---
 

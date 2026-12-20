@@ -3,9 +3,9 @@ title: "Section 3713 - Indian agricultural lands trespass"
 usc_title: 25
 usc_section: "3713"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3713"
-generated_at: "2026-12-20T13:09:10.855Z"
+generated_at: "2026-12-20T13:10:48.740Z"
 status: "active"
 ---
 

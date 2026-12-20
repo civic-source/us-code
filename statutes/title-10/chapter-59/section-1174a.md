@@ -3,9 +3,9 @@ title: "Section 1174a - Special separation benefits programs"
 usc_title: 10
 usc_section: "1174a"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1174a"
-generated_at: "2026-12-20T13:08:51.292Z"
+generated_at: "2026-12-20T13:10:32.526Z"
 status: "active"
 ---
 

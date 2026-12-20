@@ -3,9 +3,9 @@ title: "Section 30901 - Short title"
 usc_title: 46
 usc_section: "30901"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30901"
-generated_at: "2026-12-20T13:09:40.970Z"
+generated_at: "2026-12-20T13:11:21.898Z"
 status: "active"
 ---
 

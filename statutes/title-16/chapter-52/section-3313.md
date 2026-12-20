@@ -3,9 +3,9 @@ title: "Section 3313 - Grants for reports and plans for coordinated research, en
 usc_title: 16
 usc_section: "3313"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3313"
-generated_at: "2026-12-20T13:09:05.166Z"
+generated_at: "2026-12-20T13:10:46.441Z"
 status: "active"
 ---
 

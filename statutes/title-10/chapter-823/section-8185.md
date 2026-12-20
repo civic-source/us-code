@@ -3,9 +3,9 @@ title: "Section 8185 - Nautical Schools: detail of naval officers as superintend
 usc_title: 10
 usc_section: "8185"
 chapter: 823
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8185"
-generated_at: "2026-12-20T13:08:51.936Z"
+generated_at: "2026-12-20T13:10:33.164Z"
 status: "active"
 ---
 

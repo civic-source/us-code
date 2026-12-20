@@ -3,9 +3,9 @@ title: "Section 40127 - Prohibitions on discrimination"
 usc_title: 49
 usc_section: "40127"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40127"
-generated_at: "2026-12-20T13:09:42.789Z"
+generated_at: "2026-12-20T13:11:24.073Z"
 status: "active"
 ---
 

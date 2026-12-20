@@ -3,9 +3,9 @@ title: "Section 3445 - Transfers from Department of Justice"
 usc_title: 20
 usc_section: "3445"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3445"
-generated_at: "2026-12-20T13:09:01.913Z"
+generated_at: "2026-12-20T13:10:44.140Z"
 status: "active"
 ---
 

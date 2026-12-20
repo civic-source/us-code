@@ -3,9 +3,9 @@ title: "Section 7501 - Duplicates"
 usc_title: 46
 usc_section: "7501"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 7501"
-generated_at: "2026-12-20T13:09:40.921Z"
+generated_at: "2026-12-20T13:11:21.844Z"
 status: "active"
 ---
 

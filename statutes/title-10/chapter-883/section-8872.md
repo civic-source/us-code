@@ -3,9 +3,9 @@ title: "Section 8872 - Recaptures: award of salvage, costs, and expenses"
 usc_title: 10
 usc_section: "8872"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8872"
-generated_at: "2026-12-20T13:08:52.018Z"
+generated_at: "2026-12-20T13:10:33.248Z"
 status: "active"
 ---
 

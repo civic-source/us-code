@@ -3,9 +3,9 @@ title: "Section 2272 - Notice of service"
 usc_title: 12
 usc_section: "2272"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2272"
-generated_at: "2026-12-20T13:08:55.646Z"
+generated_at: "2026-12-20T13:10:36.875Z"
 status: "active"
 ---
 

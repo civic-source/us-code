@@ -3,9 +3,9 @@ title: "Section 3145 - Omitted"
 usc_title: 50
 usc_section: "3145"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3145"
-generated_at: "2026-12-20T13:09:40.241Z"
+generated_at: "2026-12-20T13:11:21.101Z"
 status: "omitted"
 ---
 

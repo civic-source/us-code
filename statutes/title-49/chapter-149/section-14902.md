@@ -3,9 +3,9 @@ title: "Section 14902 - Civil penalty for accepting rebates from carrier"
 usc_title: 49
 usc_section: "14902"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14902"
-generated_at: "2026-12-20T13:09:42.580Z"
+generated_at: "2026-12-20T13:11:23.863Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40506 - Restrictions"
 usc_title: 36
 usc_section: "40506"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40506"
-generated_at: "2026-12-20T13:09:25.313Z"
+generated_at: "2026-12-20T13:11:04.983Z"
 status: "active"
 ---
 

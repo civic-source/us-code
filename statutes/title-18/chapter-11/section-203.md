@@ -3,9 +3,9 @@ title: "Section 203 - Compensation to Members of Congress, officers, and others 
 usc_title: 18
 usc_section: "203"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 203"
-generated_at: "2026-12-20T13:09:02.744Z"
+generated_at: "2026-12-20T13:10:41.226Z"
 status: "active"
 ---
 

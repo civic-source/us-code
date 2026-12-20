@@ -3,9 +3,9 @@ title: "Section 5850 - Unresolved safety issues plan"
 usc_title: 42
 usc_section: "5850"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5850"
-generated_at: "2026-12-20T13:09:35.803Z"
+generated_at: "2026-12-20T13:11:17.216Z"
 status: "active"
 ---
 

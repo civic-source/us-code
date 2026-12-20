@@ -3,9 +3,9 @@ title: "Section 797j - Preemption"
 usc_title: 45
 usc_section: "797j"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 797j"
-generated_at: "2026-12-20T13:09:36.966Z"
+generated_at: "2026-12-20T13:11:18.334Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 263a - Certification of laboratories"
 usc_title: 42
 usc_section: "263a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 263a"
-generated_at: "2026-12-20T13:09:34.017Z"
+generated_at: "2026-12-20T13:11:15.417Z"
 status: "active"
 ---
 

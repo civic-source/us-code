@@ -3,9 +3,9 @@ title: "Section 463 - Bonds from armed vessels on clearing"
 usc_title: 22
 usc_section: "463"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 463"
-generated_at: "2026-12-20T13:09:09.464Z"
+generated_at: "2026-12-20T13:10:51.641Z"
 status: "active"
 ---
 

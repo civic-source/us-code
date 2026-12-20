@@ -3,9 +3,9 @@ title: "Section 7212 - Elements of contracts"
 usc_title: 7
 usc_section: "7212"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7212"
-generated_at: "2026-12-20T13:08:47.671Z"
+generated_at: "2026-12-20T13:10:29.038Z"
 status: "active"
 ---
 

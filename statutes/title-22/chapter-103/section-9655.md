@@ -3,9 +3,9 @@ title: "Section 9655 - Engagement with investors"
 usc_title: 22
 usc_section: "9655"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9655"
-generated_at: "2026-12-20T13:09:10.128Z"
+generated_at: "2026-12-20T13:10:52.228Z"
 status: "active"
 ---
 

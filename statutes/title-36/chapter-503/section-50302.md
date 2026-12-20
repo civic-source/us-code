@@ -3,9 +3,9 @@ title: "Section 50302 - Purposes"
 usc_title: 36
 usc_section: "50302"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 50302"
-generated_at: "2026-12-20T13:09:25.319Z"
+generated_at: "2026-12-20T13:11:04.990Z"
 status: "active"
 ---
 

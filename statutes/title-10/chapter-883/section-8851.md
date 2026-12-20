@@ -3,9 +3,9 @@ title: "Section 8851 - Scope of chapter"
 usc_title: 10
 usc_section: "8851"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8851"
-generated_at: "2026-12-20T13:08:52.014Z"
+generated_at: "2026-12-20T13:10:33.244Z"
 status: "active"
 ---
 

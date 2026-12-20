@@ -3,9 +3,9 @@ title: "Section 447 - Repealed. Pub. L. 94–429, § 3(d), Sept. 28, 1976, 90 St
 usc_title: 16
 usc_section: "447"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 447"
-generated_at: "2026-12-20T13:09:04.630Z"
+generated_at: "2026-12-20T13:10:45.952Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 629m - Data exchange standards for improved interoperability"
 usc_title: 42
 usc_section: "629m"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 629m"
-generated_at: "2026-12-20T13:09:34.563Z"
+generated_at: "2026-12-20T13:11:15.912Z"
 status: "active"
 ---
 

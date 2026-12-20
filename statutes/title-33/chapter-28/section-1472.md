@@ -3,9 +3,9 @@ title: "Section 1472 - Grave and imminent danger from oil pollution casualties t
 usc_title: 33
 usc_section: "1472"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1472"
-generated_at: "2026-12-20T13:09:21.538Z"
+generated_at: "2026-12-20T13:11:03.068Z"
 status: "active"
 ---
 

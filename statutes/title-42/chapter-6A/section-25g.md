@@ -3,9 +3,9 @@ title: "Section 25g - Awareness campaigns"
 usc_title: 42
 usc_section: "25g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 25g"
-generated_at: "2026-12-20T13:09:34.129Z"
+generated_at: "2026-12-20T13:11:15.530Z"
 status: "active"
 ---
 

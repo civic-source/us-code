@@ -3,9 +3,9 @@ title: "Section 7507 - State and local supplementation of commodities"
 usc_title: 7
 usc_section: "7507"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7507"
-generated_at: "2026-12-20T13:08:47.688Z"
+generated_at: "2026-12-20T13:10:29.057Z"
 status: "active"
 ---
 

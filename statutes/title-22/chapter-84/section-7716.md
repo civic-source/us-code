@@ -3,9 +3,9 @@ title: "Section 7716 - General personnel authorities"
 usc_title: 22
 usc_section: "7716"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7716"
-generated_at: "2026-12-20T13:09:10.052Z"
+generated_at: "2026-12-20T13:10:52.140Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 718s - Electronic stamp requirements; recognition of electronic 
 usc_title: 16
 usc_section: "718s"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 718s"
-generated_at: "2026-12-20T13:09:04.864Z"
+generated_at: "2026-12-20T13:10:46.167Z"
 status: "active"
 ---
 

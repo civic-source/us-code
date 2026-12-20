@@ -3,9 +3,9 @@ title: "Section 1173 - Omitted"
 usc_title: 48
 usc_section: "1173"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1173"
-generated_at: "2026-12-20T13:09:38.683Z"
+generated_at: "2026-12-20T13:11:20.096Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103501 - Establishment"
 usc_title: 54
 usc_section: "103501"
 chapter: 1035
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 103501"
-generated_at: "2026-12-20T13:09:44.706Z"
+generated_at: "2026-12-20T13:11:26.081Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9906 - Authorization of appropriations"
 usc_title: 20
 usc_section: "9906"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9906"
-generated_at: "2026-12-20T13:09:02.074Z"
+generated_at: "2026-12-20T13:10:44.317Z"
 status: "active"
 ---
 

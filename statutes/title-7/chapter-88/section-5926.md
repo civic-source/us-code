@@ -3,9 +3,9 @@ title: "Section 5926 - Centers of excellence"
 usc_title: 7
 usc_section: "5926"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5926"
-generated_at: "2026-12-20T13:08:47.629Z"
+generated_at: "2026-12-20T13:10:28.999Z"
 status: "active"
 ---
 

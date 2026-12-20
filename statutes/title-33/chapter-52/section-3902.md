@@ -3,9 +3,9 @@ title: "Section 3902 - Authority to provide assistance"
 usc_title: 33
 usc_section: "3902"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3902"
-generated_at: "2026-12-20T13:09:21.648Z"
+generated_at: "2026-12-20T13:11:03.177Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 124 - Homeland Security Advisory System"
 usc_title: 6
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 124"
-generated_at: "2026-12-20T13:08:45.735Z"
+generated_at: "2026-12-20T13:10:27.092Z"
 status: "active"
 ---
 

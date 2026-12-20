@@ -3,9 +3,9 @@ title: "Section 918 - Art. 118. Murder"
 usc_title: 10
 usc_section: "918"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 918"
-generated_at: "2026-12-20T13:08:51.151Z"
+generated_at: "2026-12-20T13:10:32.390Z"
 status: "active"
 ---
 

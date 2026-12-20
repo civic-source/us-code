@@ -3,9 +3,9 @@ title: "Section 276c - Designation of Senate delegates to Conferences of the Int
 usc_title: 22
 usc_section: "276c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 276c"
-generated_at: "2026-12-20T13:09:09.398Z"
+generated_at: "2026-12-20T13:10:51.582Z"
 status: "active"
 ---
 

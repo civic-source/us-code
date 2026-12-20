@@ -3,9 +3,9 @@ title: "Section 5721 - Inventories"
 usc_title: 26
 usc_section: "5721"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5721"
-generated_at: "2026-12-20T13:09:17.784Z"
+generated_at: "2026-12-20T13:10:59.151Z"
 status: "active"
 ---
 

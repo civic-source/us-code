@@ -3,9 +3,9 @@ title: "Section 7233 - Term of loans"
 usc_title: 7
 usc_section: "7233"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7233"
-generated_at: "2026-12-20T13:08:47.673Z"
+generated_at: "2026-12-20T13:10:29.040Z"
 status: "active"
 ---
 

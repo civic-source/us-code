@@ -3,9 +3,9 @@ title: "Section 5144 - Providing impressions of portraits and vignettes"
 usc_title: 31
 usc_section: "5144"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5144"
-generated_at: "2026-12-20T13:09:20.585Z"
+generated_at: "2026-12-20T13:11:02.235Z"
 status: "active"
 ---
 

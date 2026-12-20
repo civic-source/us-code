@@ -3,9 +3,9 @@ title: "Section 12336 - Independent State body"
 usc_title: 42
 usc_section: "12336"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12336"
-generated_at: "2026-12-20T13:09:36.229Z"
+generated_at: "2026-12-20T13:11:17.681Z"
 status: "active"
 ---
 

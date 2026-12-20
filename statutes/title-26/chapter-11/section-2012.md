@@ -3,9 +3,9 @@ title: "Section 2012 - Credit for gift tax"
 usc_title: 26
 usc_section: "2012"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2012"
-generated_at: "2026-12-20T13:09:17.530Z"
+generated_at: "2026-12-20T13:10:58.930Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2773b - Parking of funds: prohibition; penalties"
 usc_title: 10
 usc_section: "2773b"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2773b"
-generated_at: "2026-12-20T13:08:51.599Z"
+generated_at: "2026-12-20T13:10:32.836Z"
 status: "active"
 ---
 

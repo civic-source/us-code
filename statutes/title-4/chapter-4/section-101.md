@@ -3,9 +3,9 @@ title: "Section 101 - Oath by members of legislatures and officers"
 usc_title: 4
 usc_section: "101"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 101"
-generated_at: "2026-12-20T13:08:41.371Z"
+generated_at: "2026-12-20T13:10:22.733Z"
 status: "active"
 ---
 

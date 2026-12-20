@@ -3,9 +3,9 @@ title: "Section 3513 - Application"
 usc_title: 38
 usc_section: "3513"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3513"
-generated_at: "2026-12-20T13:09:24.684Z"
+generated_at: "2026-12-20T13:11:06.705Z"
 status: "active"
 ---
 

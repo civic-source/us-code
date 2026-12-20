@@ -3,9 +3,9 @@ title: "Section 2265 - Full faith and credit given to protection orders"
 usc_title: 18
 usc_section: "2265"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2265"
-generated_at: "2026-12-20T13:09:02.893Z"
+generated_at: "2026-12-20T13:10:41.374Z"
 status: "active"
 ---
 

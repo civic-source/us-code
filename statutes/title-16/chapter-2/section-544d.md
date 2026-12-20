@@ -3,9 +3,9 @@ title: "Section 544d - Scenic area management plan"
 usc_title: 16
 usc_section: "544d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 544d"
-generated_at: "2026-12-20T13:09:04.769Z"
+generated_at: "2026-12-20T13:10:46.089Z"
 status: "active"
 ---
 

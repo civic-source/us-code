@@ -3,9 +3,9 @@ title: "Section 8745 - Omitted"
 usc_title: 42
 usc_section: "8745"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8745"
-generated_at: "2026-12-20T13:09:36.070Z"
+generated_at: "2026-12-20T13:11:17.519Z"
 status: "omitted"
 ---
 

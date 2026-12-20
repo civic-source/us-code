@@ -3,9 +3,9 @@ title: "Section 19031 - Office of Research Security and Policy"
 usc_title: 42
 usc_section: "19031"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19031"
-generated_at: "2026-12-20T13:09:36.495Z"
+generated_at: "2026-12-20T13:11:17.946Z"
 status: "active"
 ---
 

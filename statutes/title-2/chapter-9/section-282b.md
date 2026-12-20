@@ -3,9 +3,9 @@ title: "Section 282b - Compensation"
 usc_title: 2
 usc_section: "282b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 282b"
-generated_at: "2026-12-20T13:08:42.156Z"
+generated_at: "2026-12-20T13:10:23.447Z"
 status: "active"
 ---
 

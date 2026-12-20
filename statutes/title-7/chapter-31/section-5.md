@@ -3,9 +3,9 @@ title: "Section 5 - Default and deobligation; deferral"
 usc_title: 7
 usc_section: "5"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-12-20T13:08:47.277Z"
+generated_at: "2026-12-20T13:10:28.644Z"
 status: "active"
 ---
 

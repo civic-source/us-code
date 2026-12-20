@@ -3,9 +3,9 @@ title: "Section 745 - Continuing reorganization; supplemental transactions"
 usc_title: 45
 usc_section: "745"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 745"
-generated_at: "2026-12-20T13:09:36.962Z"
+generated_at: "2026-12-20T13:11:18.330Z"
 status: "active"
 ---
 

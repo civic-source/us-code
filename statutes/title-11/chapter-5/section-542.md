@@ -3,9 +3,9 @@ title: "Section 542 - Turnover of property to the estate"
 usc_title: 11
 usc_section: "542"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 542"
-generated_at: "2026-12-20T13:08:54.125Z"
+generated_at: "2026-12-20T13:10:34.981Z"
 status: "active"
 ---
 

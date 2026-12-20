@@ -3,9 +3,9 @@ title: "Section 300q - Loan and loan guarantee authority"
 usc_title: 42
 usc_section: "300q"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300q"
-generated_at: "2026-12-20T13:09:34.260Z"
+generated_at: "2026-12-20T13:11:15.659Z"
 status: "active"
 ---
 

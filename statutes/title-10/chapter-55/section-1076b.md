@@ -3,9 +3,9 @@ title: "Section 1076b - Repealed. Pub. L. 109–364, div. A, title VII, § 706(d
 usc_title: 10
 usc_section: "1076b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1076b"
-generated_at: "2026-12-20T13:08:51.238Z"
+generated_at: "2026-12-20T13:10:32.479Z"
 status: "repealed"
 ---
 

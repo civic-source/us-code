@@ -3,9 +3,9 @@ title: "Section 2423 - Joint breeders"
 usc_title: 7
 usc_section: "2423"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2423"
-generated_at: "2026-12-20T13:08:47.544Z"
+generated_at: "2026-12-20T13:10:28.914Z"
 status: "active"
 ---
 

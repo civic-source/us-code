@@ -3,9 +3,9 @@ title: "Section 10102 - Purpose of reserve components"
 usc_title: 10
 usc_section: "10102"
 chapter: 1003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10102"
-generated_at: "2026-12-20T13:08:52.089Z"
+generated_at: "2026-12-20T13:10:33.319Z"
 status: "active"
 ---
 

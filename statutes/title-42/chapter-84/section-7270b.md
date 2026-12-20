@@ -3,9 +3,9 @@ title: "Section 7270b - Trespass on Strategic Petroleum Reserve facilities"
 usc_title: 42
 usc_section: "7270b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7270b"
-generated_at: "2026-12-20T13:09:35.933Z"
+generated_at: "2026-12-20T13:11:17.347Z"
 status: "active"
 ---
 

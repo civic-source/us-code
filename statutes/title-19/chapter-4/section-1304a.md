@@ -3,9 +3,9 @@ title: "Section 1304a - Technical assistance to U.S. Customs and Border Protecti
 usc_title: 19
 usc_section: "1304a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1304a"
-generated_at: "2026-12-20T13:09:00.103Z"
+generated_at: "2026-12-20T13:10:42.191Z"
 status: "active"
 ---
 

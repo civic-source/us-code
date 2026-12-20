@@ -3,9 +3,9 @@ title: "Section 9536 - Equipment: bakeries, schools, kitchens, and mess halls"
 usc_title: 10
 usc_section: "9536"
 chapter: 963
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9536"
-generated_at: "2026-12-20T13:08:52.076Z"
+generated_at: "2026-12-20T13:10:33.304Z"
 status: "active"
 ---
 

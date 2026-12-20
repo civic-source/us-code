@@ -3,9 +3,9 @@ title: "Section 5120 - Obsolete, mutilated, and worn coins and currency"
 usc_title: 31
 usc_section: "5120"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5120"
-generated_at: "2026-12-20T13:09:20.580Z"
+generated_at: "2026-12-20T13:11:02.230Z"
 status: "active"
 ---
 

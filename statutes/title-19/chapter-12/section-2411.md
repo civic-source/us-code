@@ -3,9 +3,9 @@ title: "Section 2411 - Actions by United States Trade Representative"
 usc_title: 19
 usc_section: "2411"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2411"
-generated_at: "2026-12-20T13:09:00.271Z"
+generated_at: "2026-12-20T13:10:42.363Z"
 status: "active"
 ---
 

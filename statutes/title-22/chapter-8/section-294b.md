@@ -3,9 +3,9 @@ title: "Section 294b - Support co-location with allied partner nations"
 usc_title: 22
 usc_section: "294b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 294b"
-generated_at: "2026-12-20T13:09:09.458Z"
+generated_at: "2026-12-20T13:10:51.637Z"
 status: "active"
 ---
 

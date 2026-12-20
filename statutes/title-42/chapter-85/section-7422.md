@@ -3,9 +3,9 @@ title: "Section 7422 - Listing of certain unregulated pollutants"
 usc_title: 42
 usc_section: "7422"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7422"
-generated_at: "2026-12-20T13:09:35.970Z"
+generated_at: "2026-12-20T13:11:17.384Z"
 status: "active"
 ---
 

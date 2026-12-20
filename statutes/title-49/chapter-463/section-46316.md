@@ -3,9 +3,9 @@ title: "Section 46316 - General criminal penalty when specific penalty not provi
 usc_title: 49
 usc_section: "46316"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46316"
-generated_at: "2026-12-20T13:09:42.999Z"
+generated_at: "2026-12-20T13:11:24.242Z"
 status: "active"
 ---
 

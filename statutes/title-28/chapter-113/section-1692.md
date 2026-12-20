@@ -3,9 +3,9 @@ title: "Section 1692 - Process and orders affecting property in different distri
 usc_title: 28
 usc_section: "1692"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1692"
-generated_at: "2026-12-20T13:09:12.753Z"
+generated_at: "2026-12-20T13:10:54.111Z"
 status: "active"
 ---
 

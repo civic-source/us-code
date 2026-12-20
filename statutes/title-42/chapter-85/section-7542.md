@@ -3,9 +3,9 @@ title: "Section 7542 - Information collection"
 usc_title: 42
 usc_section: "7542"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7542"
-generated_at: "2026-12-20T13:09:35.991Z"
+generated_at: "2026-12-20T13:11:17.402Z"
 status: "active"
 ---
 

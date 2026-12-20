@@ -3,9 +3,9 @@ title: "Section 144a - Incorporation fee for perpetual existence"
 usc_title: 15
 usc_section: "144a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 144a"
-generated_at: "2026-12-20T13:08:57.250Z"
+generated_at: "2026-12-20T13:10:38.639Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 394 - Establishment of National Endowment"
 usc_title: 47
 usc_section: "394"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 394"
-generated_at: "2026-12-20T13:09:39.171Z"
+generated_at: "2026-12-20T13:11:22.366Z"
 status: "active"
 ---
 

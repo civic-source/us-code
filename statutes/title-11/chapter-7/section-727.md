@@ -3,9 +3,9 @@ title: "Section 727 - Discharge"
 usc_title: 11
 usc_section: "727"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 727"
-generated_at: "2026-12-20T13:08:54.136Z"
+generated_at: "2026-12-20T13:10:34.991Z"
 status: "active"
 ---
 

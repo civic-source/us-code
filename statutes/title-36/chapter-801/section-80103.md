@@ -3,9 +3,9 @@ title: "Section 80103 - Constitution and bylaws"
 usc_title: 36
 usc_section: "80103"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 80103"
-generated_at: "2026-12-20T13:09:25.334Z"
+generated_at: "2026-12-20T13:11:05.005Z"
 status: "active"
 ---
 

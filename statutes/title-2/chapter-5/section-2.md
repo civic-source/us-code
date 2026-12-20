@@ -3,9 +3,9 @@ title: "Section 2 - Librarian of Congress and Deputy Librarian of Congress; comp
 usc_title: 2
 usc_section: "2"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2"
-generated_at: "2026-12-20T13:08:42.132Z"
+generated_at: "2026-12-20T13:10:23.423Z"
 status: "active"
 ---
 

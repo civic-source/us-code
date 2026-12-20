@@ -3,9 +3,9 @@ title: "Section 5318A - Special measures for jurisdictions, financial institutio
 usc_title: 31
 usc_section: "5318A"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5318A"
-generated_at: "2026-12-20T13:09:20.601Z"
+generated_at: "2026-12-20T13:11:02.248Z"
 status: "active"
 ---
 

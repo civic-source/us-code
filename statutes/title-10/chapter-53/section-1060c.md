@@ -3,9 +3,9 @@ title: "Section 1060c - Provision of veterinary services"
 usc_title: 10
 usc_section: "1060c"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1060c"
-generated_at: "2026-12-20T13:08:51.193Z"
+generated_at: "2026-12-20T13:10:32.432Z"
 status: "active"
 ---
 

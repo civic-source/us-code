@@ -3,9 +3,9 @@ title: "Section 4702 - Definitions"
 usc_title: 12
 usc_section: "4702"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4702"
-generated_at: "2026-12-20T13:08:55.733Z"
+generated_at: "2026-12-20T13:10:36.966Z"
 status: "active"
 ---
 

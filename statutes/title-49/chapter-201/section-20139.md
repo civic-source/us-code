@@ -3,9 +3,9 @@ title: "Section 20139 - Maintenance-of-way operations on railroad bridges"
 usc_title: 49
 usc_section: "20139"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20139"
-generated_at: "2026-12-20T13:09:42.597Z"
+generated_at: "2026-12-20T13:11:23.877Z"
 status: "active"
 ---
 

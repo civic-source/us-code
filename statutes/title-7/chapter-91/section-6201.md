@@ -3,9 +3,9 @@ title: "Section 6201 - Findings, purposes, and limitations"
 usc_title: 7
 usc_section: "6201"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6201"
-generated_at: "2026-12-20T13:08:47.637Z"
+generated_at: "2026-12-20T13:10:29.006Z"
 status: "active"
 ---
 

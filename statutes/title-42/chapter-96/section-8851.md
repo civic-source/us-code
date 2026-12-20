@@ -3,9 +3,9 @@ title: "Section 8851 - Model demonstration biomass energy facilities; establishm
 usc_title: 42
 usc_section: "8851"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8851"
-generated_at: "2026-12-20T13:09:36.074Z"
+generated_at: "2026-12-20T13:11:17.525Z"
 status: "active"
 ---
 

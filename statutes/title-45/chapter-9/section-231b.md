@@ -3,9 +3,9 @@ title: "Section 231b - Computation of annuities"
 usc_title: 45
 usc_section: "231b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231b"
-generated_at: "2026-12-20T13:09:36.923Z"
+generated_at: "2026-12-20T13:11:18.292Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7901 - Health service programs"
 usc_title: 5
 usc_section: "7901"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7901"
-generated_at: "2026-12-20T13:08:43.512Z"
+generated_at: "2026-12-20T13:10:24.864Z"
 status: "active"
 ---
 

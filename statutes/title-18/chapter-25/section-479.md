@@ -3,9 +3,9 @@ title: "Section 479 - Uttering counterfeit foreign obligations or securities"
 usc_title: 18
 usc_section: "479"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 479"
-generated_at: "2026-12-20T13:09:02.761Z"
+generated_at: "2026-12-20T13:10:41.243Z"
 status: "active"
 ---
 

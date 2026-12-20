@@ -3,9 +3,9 @@ title: "Section 1641 - Liability of assignees"
 usc_title: 15
 usc_section: "1641"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1641"
-generated_at: "2026-12-20T13:08:57.502Z"
+generated_at: "2026-12-20T13:10:38.879Z"
 status: "active"
 ---
 

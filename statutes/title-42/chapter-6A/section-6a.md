@@ -3,9 +3,9 @@ title: "Section 6a - Individual offices of minority health within the Department
 usc_title: 42
 usc_section: "6a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6a"
-generated_at: "2026-12-20T13:09:34.267Z"
+generated_at: "2026-12-20T13:11:15.666Z"
 status: "active"
 ---
 

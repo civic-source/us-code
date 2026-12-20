@@ -3,9 +3,9 @@ title: "Section 3505 - Liability of third parties paying or providing for wages"
 usc_title: 26
 usc_section: "3505"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3505"
-generated_at: "2026-12-20T13:09:17.618Z"
+generated_at: "2026-12-20T13:10:59.020Z"
 status: "active"
 ---
 

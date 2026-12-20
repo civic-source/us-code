@@ -3,9 +3,9 @@ title: "Section 158 - Investment of proceeds of lands"
 usc_title: 25
 usc_section: "158"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 158"
-generated_at: "2026-12-20T13:09:10.673Z"
+generated_at: "2026-12-20T13:10:48.570Z"
 status: "active"
 ---
 

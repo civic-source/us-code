@@ -3,9 +3,9 @@ title: "Section 1642f - Prevention of double benefits"
 usc_title: 22
 usc_section: "1642f"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1642f"
-generated_at: "2026-12-20T13:09:09.514Z"
+generated_at: "2026-12-20T13:10:51.679Z"
 status: "active"
 ---
 

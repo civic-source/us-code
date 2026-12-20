@@ -3,9 +3,9 @@ title: "Section 4374 - Unit cost reports: determinations by service acquisition 
 usc_title: 10
 usc_section: "4374"
 chapter: 325
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4374"
-generated_at: "2026-12-20T13:08:51.764Z"
+generated_at: "2026-12-20T13:10:32.996Z"
 status: "active"
 ---
 

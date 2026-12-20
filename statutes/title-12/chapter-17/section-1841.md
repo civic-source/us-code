@@ -3,9 +3,9 @@ title: "Section 1841 - Definitions"
 usc_title: 12
 usc_section: "1841"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1841"
-generated_at: "2026-12-20T13:08:55.605Z"
+generated_at: "2026-12-20T13:10:36.834Z"
 status: "active"
 ---
 

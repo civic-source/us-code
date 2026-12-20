@@ -3,9 +3,9 @@ title: "Section 1636c - Fees"
 usc_title: 7
 usc_section: "1636c"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1636c"
-generated_at: "2026-12-20T13:08:47.379Z"
+generated_at: "2026-12-20T13:10:28.749Z"
 status: "active"
 ---
 

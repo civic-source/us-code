@@ -3,9 +3,9 @@ title: "Section 20985 - Study and report on electronic voting and the electoral 
 usc_title: 52
 usc_section: "20985"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20985"
-generated_at: "2026-12-20T13:09:44.416Z"
+generated_at: "2026-12-20T13:11:25.610Z"
 status: "active"
 ---
 

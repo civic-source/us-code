@@ -3,9 +3,9 @@ title: "Section 3157 - Definitions; applicability"
 usc_title: 10
 usc_section: "3157"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3157"
-generated_at: "2026-12-20T13:08:51.669Z"
+generated_at: "2026-12-20T13:10:32.901Z"
 status: "active"
 ---
 

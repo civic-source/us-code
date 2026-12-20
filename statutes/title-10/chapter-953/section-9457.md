@@ -3,9 +3,9 @@ title: "Section 9457 - Grants for faculty research for scientific, literary, and
 usc_title: 10
 usc_section: "9457"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9457"
-generated_at: "2026-12-20T13:08:52.068Z"
+generated_at: "2026-12-20T13:10:33.298Z"
 status: "active"
 ---
 

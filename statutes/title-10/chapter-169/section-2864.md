@@ -3,9 +3,9 @@ title: "Section 2864 - Master plans for major military installations"
 usc_title: 10
 usc_section: "2864"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2864"
-generated_at: "2026-12-20T13:08:51.628Z"
+generated_at: "2026-12-20T13:10:32.866Z"
 status: "active"
 ---
 

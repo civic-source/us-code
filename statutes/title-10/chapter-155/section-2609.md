@@ -3,9 +3,9 @@ title: "Section 2609 - Repealed. Pub. L. 104–106, div. A, title II, § 253(9),
 usc_title: 10
 usc_section: "2609"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2609"
-generated_at: "2026-12-20T13:08:51.541Z"
+generated_at: "2026-12-20T13:10:32.776Z"
 status: "repealed"
 ---
 

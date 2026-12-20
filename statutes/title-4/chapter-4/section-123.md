@@ -3,9 +3,9 @@ title: "Section 123 - Scope; special rules"
 usc_title: 4
 usc_section: "123"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 123"
-generated_at: "2026-12-20T13:08:41.377Z"
+generated_at: "2026-12-20T13:10:22.737Z"
 status: "active"
 ---
 

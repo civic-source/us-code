@@ -3,9 +3,9 @@ title: "Section 294f - Advisory Committee on Interdisciplinary, Community-Based 
 usc_title: 42
 usc_section: "294f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294f"
-generated_at: "2026-12-20T13:09:34.172Z"
+generated_at: "2026-12-20T13:11:15.573Z"
 status: "active"
 ---
 

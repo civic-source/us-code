@@ -3,9 +3,9 @@ title: "Section 2362 - Renumbered § 4144]"
 usc_title: 10
 usc_section: "2362"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2362"
-generated_at: "2026-12-20T13:08:51.505Z"
+generated_at: "2026-12-20T13:10:32.739Z"
 status: "renumbered"
 ---
 

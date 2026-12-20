@@ -3,9 +3,9 @@ title: "Section 272d - Administration, protection, and development; report to Pr
 usc_title: 16
 usc_section: "272d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 272d"
-generated_at: "2026-12-20T13:09:04.517Z"
+generated_at: "2026-12-20T13:10:45.839Z"
 status: "active"
 ---
 

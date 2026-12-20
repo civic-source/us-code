@@ -3,9 +3,9 @@ title: "Section 220506 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "220506"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220506"
-generated_at: "2026-12-20T13:09:25.407Z"
+generated_at: "2026-12-20T13:11:05.076Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 622 - Omitted"
 usc_title: 7
 usc_section: "622"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 622"
-generated_at: "2026-12-20T13:08:47.260Z"
+generated_at: "2026-12-20T13:10:28.627Z"
 status: "omitted"
 ---
 

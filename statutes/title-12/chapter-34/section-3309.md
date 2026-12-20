@@ -3,9 +3,9 @@ title: "Section 3309 - Risk management training"
 usc_title: 12
 usc_section: "3309"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3309"
-generated_at: "2026-12-20T13:08:55.683Z"
+generated_at: "2026-12-20T13:10:36.913Z"
 status: "active"
 ---
 

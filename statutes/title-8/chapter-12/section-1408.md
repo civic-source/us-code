@@ -3,9 +3,9 @@ title: "Section 1408 - Nationals but not citizens of the United States at birth"
 usc_title: 8
 usc_section: "1408"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1408"
-generated_at: "2026-12-20T13:08:45.364Z"
+generated_at: "2026-12-20T13:10:26.686Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3507 - Public information collection activities; submission to D
 usc_title: 44
 usc_section: "3507"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3507"
-generated_at: "2026-12-20T13:09:28.250Z"
+generated_at: "2026-12-20T13:11:09.809Z"
 status: "active"
 ---
 

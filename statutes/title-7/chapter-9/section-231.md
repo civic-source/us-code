@@ -3,9 +3,9 @@ title: "Section 231 - Omitted"
 usc_title: 7
 usc_section: "231"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 231"
-generated_at: "2026-12-20T13:08:47.215Z"
+generated_at: "2026-12-20T13:10:28.582Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1616 - Joint Federal-State Land Use Planning Commission for Alas
 usc_title: 43
 usc_section: "1616"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1616"
-generated_at: "2026-12-20T13:09:27.407Z"
+generated_at: "2026-12-20T13:11:09.420Z"
 status: "active"
 ---
 

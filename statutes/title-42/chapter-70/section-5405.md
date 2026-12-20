@@ -3,9 +3,9 @@ title: "Section 5405 - Judicial review of orders establishing standards; petitio
 usc_title: 42
 usc_section: "5405"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5405"
-generated_at: "2026-12-20T13:09:35.788Z"
+generated_at: "2026-12-20T13:11:17.200Z"
 status: "active"
 ---
 

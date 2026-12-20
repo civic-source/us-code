@@ -3,9 +3,9 @@ title: "Section 8795 - Termination"
 usc_title: 22
 usc_section: "8795"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8795"
-generated_at: "2026-12-20T13:09:10.088Z"
+generated_at: "2026-12-20T13:10:52.190Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6724 - Waiver; definitions and special rules"
 usc_title: 26
 usc_section: "6724"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6724"
-generated_at: "2026-12-20T13:09:17.957Z"
+generated_at: "2026-12-20T13:10:59.320Z"
 status: "active"
 ---
 

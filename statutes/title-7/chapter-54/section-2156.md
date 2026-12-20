@@ -3,9 +3,9 @@ title: "Section 2156 - Animal fighting venture prohibition"
 usc_title: 7
 usc_section: "2156"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2156"
-generated_at: "2026-12-20T13:08:47.519Z"
+generated_at: "2026-12-20T13:10:28.889Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 294h - Repealed. Pub. L. 113–4, title V, § 501(b)(2), Mar. 7,
 usc_title: 42
 usc_section: "294h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294h"
-generated_at: "2026-12-20T13:09:34.173Z"
+generated_at: "2026-12-20T13:11:15.573Z"
 status: "repealed"
 ---
 

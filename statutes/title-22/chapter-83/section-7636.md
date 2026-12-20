@@ -3,9 +3,9 @@ title: "Section 7636 - Study on illegal diversions of prescription drugs"
 usc_title: 22
 usc_section: "7636"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7636"
-generated_at: "2026-12-20T13:09:10.048Z"
+generated_at: "2026-12-20T13:10:52.135Z"
 status: "active"
 ---
 

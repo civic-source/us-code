@@ -3,9 +3,9 @@ title: "Section 3905 - Disenrollment"
 usc_title: 14
 usc_section: "3905"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3905"
-generated_at: "2026-12-20T13:08:53.889Z"
+generated_at: "2026-12-20T13:10:35.404Z"
 status: "active"
 ---
 

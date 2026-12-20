@@ -3,9 +3,9 @@ title: "Section 1616 - Trial by jury"
 usc_title: 48
 usc_section: "1616"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1616"
-generated_at: "2026-12-20T13:09:38.709Z"
+generated_at: "2026-12-20T13:11:20.128Z"
 status: "active"
 ---
 

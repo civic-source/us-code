@@ -3,9 +3,9 @@ title: "Section 59aa - Nonnavigability of Wisconsin River"
 usc_title: 33
 usc_section: "59aa"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59aa"
-generated_at: "2026-12-20T13:09:21.366Z"
+generated_at: "2026-12-20T13:11:02.894Z"
 status: "active"
 ---
 

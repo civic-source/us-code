@@ -3,9 +3,9 @@ title: "Section 2395 - Renumbered § 3132]"
 usc_title: 10
 usc_section: "2395"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2395"
-generated_at: "2026-12-20T13:08:51.509Z"
+generated_at: "2026-12-20T13:10:32.744Z"
 status: "renumbered"
 ---
 

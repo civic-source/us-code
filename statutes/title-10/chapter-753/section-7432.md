@@ -3,9 +3,9 @@ title: "Section 7432 - Departments and professors: titles"
 usc_title: 10
 usc_section: "7432"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7432"
-generated_at: "2026-12-20T13:08:51.883Z"
+generated_at: "2026-12-20T13:10:33.113Z"
 status: "active"
 ---
 

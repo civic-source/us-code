@@ -3,9 +3,9 @@ title: "Section 1401 - Stockholder’s derivative action"
 usc_title: 28
 usc_section: "1401"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1401"
-generated_at: "2026-12-20T13:09:12.737Z"
+generated_at: "2026-12-20T13:10:54.095Z"
 status: "active"
 ---
 

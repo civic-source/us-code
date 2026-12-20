@@ -3,9 +3,9 @@ title: "Section 756 - Power to appoint"
 usc_title: 28
 usc_section: "756"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 756"
-generated_at: "2026-12-20T13:09:12.717Z"
+generated_at: "2026-12-20T13:10:54.074Z"
 status: "active"
 ---
 

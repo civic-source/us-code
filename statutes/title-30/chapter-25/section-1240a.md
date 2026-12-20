@@ -3,9 +3,9 @@ title: "Section 1240a - Certification"
 usc_title: 30
 usc_section: "1240a"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1240a"
-generated_at: "2026-12-20T13:09:13.066Z"
+generated_at: "2026-12-20T13:10:55.454Z"
 status: "active"
 ---
 

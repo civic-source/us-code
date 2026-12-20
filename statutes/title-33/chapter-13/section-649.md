@@ -3,9 +3,9 @@ title: "Section 649 - Vicksburg Harbor and Ohio River below Cache River"
 usc_title: 33
 usc_section: "649"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 649"
-generated_at: "2026-12-20T13:09:21.412Z"
+generated_at: "2026-12-20T13:11:02.940Z"
 status: "active"
 ---
 

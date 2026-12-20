@@ -3,9 +3,9 @@ title: "Section 1194 - Administration and enforcement"
 usc_title: 15
 usc_section: "1194"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1194"
-generated_at: "2026-12-20T13:08:57.457Z"
+generated_at: "2026-12-20T13:10:38.833Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 401 - Omitted"
 usc_title: 20
 usc_section: "401"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 401"
-generated_at: "2026-12-20T13:09:01.625Z"
+generated_at: "2026-12-20T13:10:43.756Z"
 status: "omitted"
 ---
 

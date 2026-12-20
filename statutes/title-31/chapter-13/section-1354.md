@@ -3,9 +3,9 @@ title: "Section 1354 - Limitation on use of appropriated funds for contracts wit
 usc_title: 31
 usc_section: "1354"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1354"
-generated_at: "2026-12-20T13:09:20.500Z"
+generated_at: "2026-12-20T13:11:02.149Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3471 - Payments for land removed from production for conservatio
 usc_title: 16
 usc_section: "3471"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3471"
-generated_at: "2026-12-20T13:09:05.171Z"
+generated_at: "2026-12-20T13:10:46.447Z"
 status: "active"
 ---
 

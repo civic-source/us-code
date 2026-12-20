@@ -3,9 +3,9 @@ title: "Section 2513 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "2513"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2513"
-generated_at: "2026-12-20T13:09:05.144Z"
+generated_at: "2026-12-20T13:10:46.420Z"
 status: "repealed"
 ---
 

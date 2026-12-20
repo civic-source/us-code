@@ -3,9 +3,9 @@ title: "Section 2276a - Special authority for provision of space launch support 
 usc_title: 10
 usc_section: "2276a"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2276a"
-generated_at: "2026-12-20T13:08:51.487Z"
+generated_at: "2026-12-20T13:10:32.723Z"
 status: "active"
 ---
 

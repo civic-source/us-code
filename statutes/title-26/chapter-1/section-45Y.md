@@ -3,9 +3,9 @@ title: "Section 45Y - Clean electricity production credit"
 usc_title: 26
 usc_section: "45Y"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45Y"
-generated_at: "2026-12-20T13:09:16.894Z"
+generated_at: "2026-12-20T13:10:58.229Z"
 status: "active"
 ---
 

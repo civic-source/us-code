@@ -3,9 +3,9 @@ title: "Section 2275 - Repealed. Pub. L. 118–159, div. A, title XVI, § 1603(b
 usc_title: 10
 usc_section: "2275"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2275"
-generated_at: "2026-12-20T13:08:51.486Z"
+generated_at: "2026-12-20T13:10:32.722Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(14), 6
 usc_title: 48
 usc_section: "1"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:38.659Z"
+generated_at: "2026-12-20T13:11:20.087Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1327 - Omitted"
 usc_title: 48
 usc_section: "1327"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1327"
-generated_at: "2026-12-20T13:09:38.686Z"
+generated_at: "2026-12-20T13:11:20.104Z"
 status: "omitted"
 ---
 

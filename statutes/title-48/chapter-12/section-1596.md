@@ -3,9 +3,9 @@ title: "Section 1596 - Repealed. Pub. L. 104–186, title II, § 224(3), Aug. 20
 usc_title: 48
 usc_section: "1596"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1596"
-generated_at: "2026-12-20T13:09:38.707Z"
+generated_at: "2026-12-20T13:11:20.127Z"
 status: "repealed"
 ---
 

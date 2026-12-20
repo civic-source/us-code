@@ -3,9 +3,9 @@ title: "Section 1332 - Definitions"
 usc_title: 16
 usc_section: "1332"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1332"
-generated_at: "2026-12-20T13:09:05.019Z"
+generated_at: "2026-12-20T13:10:46.306Z"
 status: "active"
 ---
 

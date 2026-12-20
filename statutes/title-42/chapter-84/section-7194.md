@@ -3,9 +3,9 @@ title: "Section 7194 - Requests for adjustments"
 usc_title: 42
 usc_section: "7194"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7194"
-generated_at: "2026-12-20T13:09:35.928Z"
+generated_at: "2026-12-20T13:11:17.341Z"
 status: "active"
 ---
 

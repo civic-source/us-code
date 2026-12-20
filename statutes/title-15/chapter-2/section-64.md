@@ -3,9 +3,9 @@ title: "Section 64 - Unfair methods of competition in export trade"
 usc_title: 15
 usc_section: "64"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 64"
-generated_at: "2026-12-20T13:08:57.131Z"
+generated_at: "2026-12-20T13:10:38.460Z"
 status: "active"
 ---
 

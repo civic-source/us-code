@@ -3,9 +3,9 @@ title: "Section 3531 - Repealed. Pub. L. 104–316, title I, § 115(f)(1), Oct. 
 usc_title: 31
 usc_section: "3531"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3531"
-generated_at: "2026-12-20T13:09:20.539Z"
+generated_at: "2026-12-20T13:11:02.191Z"
 status: "repealed"
 ---
 

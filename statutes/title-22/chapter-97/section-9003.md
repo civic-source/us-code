@@ -3,9 +3,9 @@ title: "Section 9003 - Judicial remedies"
 usc_title: 22
 usc_section: "9003"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9003"
-generated_at: "2026-12-20T13:09:10.096Z"
+generated_at: "2026-12-20T13:10:52.200Z"
 status: "active"
 ---
 

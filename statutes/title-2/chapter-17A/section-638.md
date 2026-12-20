@@ -3,9 +3,9 @@ title: "Section 638 - House committee action on all appropriation bills to be co
 usc_title: 2
 usc_section: "638"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 638"
-generated_at: "2026-12-20T13:08:42.185Z"
+generated_at: "2026-12-20T13:10:23.468Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10171 - Correctional options grants"
 usc_title: 34
 usc_section: "10171"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10171"
-generated_at: "2026-12-20T13:09:19.780Z"
+generated_at: "2026-12-20T13:11:01.479Z"
 status: "active"
 ---
 

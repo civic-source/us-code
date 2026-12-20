@@ -3,9 +3,9 @@ title: "Section 318 - National Advisory Council"
 usc_title: 6
 usc_section: "318"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 318"
-generated_at: "2026-12-20T13:08:45.772Z"
+generated_at: "2026-12-20T13:10:27.127Z"
 status: "active"
 ---
 

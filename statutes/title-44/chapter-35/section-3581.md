@@ -3,9 +3,9 @@ title: "Section 3581 - Presumption of accessibility for statistical agencies and
 usc_title: 44
 usc_section: "3581"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3581"
-generated_at: "2026-12-20T13:09:28.264Z"
+generated_at: "2026-12-20T13:11:09.822Z"
 status: "active"
 ---
 

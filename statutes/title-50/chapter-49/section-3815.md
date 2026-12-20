@@ -3,9 +3,9 @@ title: "Section 3815 - Repeals; appropriations; termination date"
 usc_title: 50
 usc_section: "3815"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3815"
-generated_at: "2026-12-20T13:09:40.324Z"
+generated_at: "2026-12-20T13:11:21.180Z"
 status: "active"
 ---
 

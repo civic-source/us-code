@@ -3,9 +3,9 @@ title: "Section 1472 - Deep Seabed Revenue Sharing Trust Fund; establishment"
 usc_title: 30
 usc_section: "1472"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1472"
-generated_at: "2026-12-20T13:09:13.083Z"
+generated_at: "2026-12-20T13:10:55.475Z"
 status: "active"
 ---
 

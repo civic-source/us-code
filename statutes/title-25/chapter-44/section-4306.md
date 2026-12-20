@@ -3,9 +3,9 @@ title: "Section 4306 - Report to Congress"
 usc_title: 25
 usc_section: "4306"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4306"
-generated_at: "2026-12-20T13:09:10.877Z"
+generated_at: "2026-12-20T13:10:48.762Z"
 status: "active"
 ---
 

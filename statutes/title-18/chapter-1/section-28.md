@@ -3,9 +3,9 @@ title: "Section 28 - Human trafficking defense"
 usc_title: 18
 usc_section: "28"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 28"
-generated_at: "2026-12-20T13:09:02.724Z"
+generated_at: "2026-12-20T13:10:41.215Z"
 status: "active"
 ---
 

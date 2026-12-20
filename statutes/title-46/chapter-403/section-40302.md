@@ -3,9 +3,9 @@ title: "Section 40302 - Filing requirements"
 usc_title: 46
 usc_section: "40302"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 40302"
-generated_at: "2026-12-20T13:09:40.980Z"
+generated_at: "2026-12-20T13:11:21.909Z"
 status: "active"
 ---
 

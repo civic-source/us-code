@@ -3,9 +3,9 @@ title: "Section 1148 - Authority to postpone certain deadlines by reason of Pres
 usc_title: 29
 usc_section: "1148"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1148"
-generated_at: "2026-12-20T13:09:13.886Z"
+generated_at: "2026-12-20T13:10:54.914Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12f - Southern Nevada Water Recycling Project"
 usc_title: 43
 usc_section: "12f"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 12f"
-generated_at: "2026-12-20T13:09:27.290Z"
+generated_at: "2026-12-20T13:11:09.308Z"
 status: "active"
 ---
 

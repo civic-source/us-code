@@ -3,9 +3,9 @@ title: "Section 1432 - Restrictions"
 usc_title: 50
 usc_section: "1432"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1432"
-generated_at: "2026-12-20T13:09:40.078Z"
+generated_at: "2026-12-20T13:11:20.933Z"
 status: "active"
 ---
 

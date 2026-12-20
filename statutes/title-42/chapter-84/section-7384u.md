@@ -3,9 +3,9 @@ title: "Section 7384u - Separate treatment of certain uranium employees"
 usc_title: 42
 usc_section: "7384u"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7384u"
-generated_at: "2026-12-20T13:09:35.945Z"
+generated_at: "2026-12-20T13:11:17.359Z"
 status: "active"
 ---
 

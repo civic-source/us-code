@@ -3,9 +3,9 @@ title: "Section 5a - Repealed. Pub. L. 100–203, title V, § 5201(d)(1), Dec. 2
 usc_title: 16
 usc_section: "5a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5a"
-generated_at: "2026-12-20T13:09:04.656Z"
+generated_at: "2026-12-20T13:10:45.980Z"
 status: "repealed"
 ---
 

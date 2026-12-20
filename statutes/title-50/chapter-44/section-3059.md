@@ -3,9 +3,9 @@ title: "Section 3059 - Foreign Malign Influence Center"
 usc_title: 50
 usc_section: "3059"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3059"
-generated_at: "2026-12-20T13:09:40.227Z"
+generated_at: "2026-12-20T13:11:21.087Z"
 status: "active"
 ---
 

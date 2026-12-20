@@ -3,9 +3,9 @@ title: "Section 1359cc - Establishment of flexible marketing allotments"
 usc_title: 7
 usc_section: "1359cc"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1359cc"
-generated_at: "2026-12-20T13:08:47.303Z"
+generated_at: "2026-12-20T13:10:28.673Z"
 status: "active"
 ---
 

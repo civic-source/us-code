@@ -3,9 +3,9 @@ title: "Section 1128 - Confirmation hearing"
 usc_title: 11
 usc_section: "1128"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1128"
-generated_at: "2026-12-20T13:08:54.151Z"
+generated_at: "2026-12-20T13:10:35.009Z"
 status: "active"
 ---
 

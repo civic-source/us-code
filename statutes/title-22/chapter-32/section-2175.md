@@ -3,9 +3,9 @@ title: "Section 2175 - Repealed. Pub. L. 95–424, title I, § 102(g)(1)(A), Oct
 usc_title: 22
 usc_section: "2175"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2175"
-generated_at: "2026-12-20T13:09:09.595Z"
+generated_at: "2026-12-20T13:10:51.750Z"
 status: "repealed"
 ---
 

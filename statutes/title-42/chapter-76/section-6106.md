@@ -3,9 +3,9 @@ title: "Section 6106 - Study of discrimination based on age"
 usc_title: 42
 usc_section: "6106"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6106"
-generated_at: "2026-12-20T13:09:35.815Z"
+generated_at: "2026-12-20T13:11:17.228Z"
 status: "active"
 ---
 

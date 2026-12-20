@@ -3,9 +3,9 @@ title: "Section 7259a - Activities of Department of Energy facilities"
 usc_title: 42
 usc_section: "7259a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7259a"
-generated_at: "2026-12-20T13:09:35.931Z"
+generated_at: "2026-12-20T13:11:17.345Z"
 status: "active"
 ---
 

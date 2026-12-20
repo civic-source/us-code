@@ -3,9 +3,9 @@ title: "Section 9021 - Space Acquisition Council"
 usc_title: 10
 usc_section: "9021"
 chapter: 903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9021"
-generated_at: "2026-12-20T13:08:52.028Z"
+generated_at: "2026-12-20T13:10:33.258Z"
 status: "active"
 ---
 

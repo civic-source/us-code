@@ -3,9 +3,9 @@ title: "Section 60502 - Definitions"
 usc_title: 34
 usc_section: "60502"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60502"
-generated_at: "2026-12-20T13:09:19.955Z"
+generated_at: "2026-12-20T13:11:01.655Z"
 status: "active"
 ---
 

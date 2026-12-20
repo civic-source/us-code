@@ -3,9 +3,9 @@ title: "Section 5509 - National Environmental Education and Training Foundation"
 usc_title: 20
 usc_section: "5509"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5509"
-generated_at: "2026-12-20T13:09:01.945Z"
+generated_at: "2026-12-20T13:10:44.174Z"
 status: "active"
 ---
 

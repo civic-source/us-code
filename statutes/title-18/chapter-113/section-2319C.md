@@ -3,9 +3,9 @@ title: "Section 2319C - Illicit digital transmission services"
 usc_title: 18
 usc_section: "2319C"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2319C"
-generated_at: "2026-12-20T13:09:02.900Z"
+generated_at: "2026-12-20T13:10:41.381Z"
 status: "active"
 ---
 

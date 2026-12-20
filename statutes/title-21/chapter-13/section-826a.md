@@ -3,9 +3,9 @@ title: "Section 826a - Attorney General report on drug shortages"
 usc_title: 21
 usc_section: "826a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 826a"
-generated_at: "2026-12-20T13:09:07.947Z"
+generated_at: "2026-12-20T13:10:50.189Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1395d - Scope of benefits"
 usc_title: 42
 usc_section: "1395d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395d"
-generated_at: "2026-12-20T13:09:34.748Z"
+generated_at: "2026-12-20T13:11:16.102Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1059 - Corporate shareholder’s basis in stock reduced by nonta
 usc_title: 26
 usc_section: "1059"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1059"
-generated_at: "2026-12-20T13:09:17.453Z"
+generated_at: "2026-12-20T13:10:58.844Z"
 status: "active"
 ---
 

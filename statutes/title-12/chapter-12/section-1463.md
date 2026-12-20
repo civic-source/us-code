@@ -3,9 +3,9 @@ title: "Section 1463 - Supervision of savings associations"
 usc_title: 12
 usc_section: "1463"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1463"
-generated_at: "2026-12-20T13:08:55.387Z"
+generated_at: "2026-12-20T13:10:36.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1395m - Special payment rules for particular items and services"
 usc_title: 42
 usc_section: "1395m"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395m"
-generated_at: "2026-12-20T13:09:34.797Z"
+generated_at: "2026-12-20T13:11:16.152Z"
 status: "active"
 ---
 

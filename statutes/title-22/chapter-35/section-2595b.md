@@ -3,9 +3,9 @@ title: "Section 2595b - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XI
 usc_title: 22
 usc_section: "2595b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2595b"
-generated_at: "2026-12-20T13:09:09.732Z"
+generated_at: "2026-12-20T13:10:51.866Z"
 status: "repealed"
 ---
 

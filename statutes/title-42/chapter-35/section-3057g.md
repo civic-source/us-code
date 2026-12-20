@@ -3,9 +3,9 @@ title: "Section 3057g - Findings"
 usc_title: 42
 usc_section: "3057g"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3057g"
-generated_at: "2026-12-20T13:09:35.577Z"
+generated_at: "2026-12-20T13:11:16.983Z"
 status: "active"
 ---
 

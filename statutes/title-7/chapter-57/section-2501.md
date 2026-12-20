@@ -3,9 +3,9 @@ title: "Section 2501 - Reexamination after issue"
 usc_title: 7
 usc_section: "2501"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2501"
-generated_at: "2026-12-20T13:08:47.545Z"
+generated_at: "2026-12-20T13:10:28.916Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 796 - Use of aircraft for photographing defense installations"
 usc_title: 18
 usc_section: "796"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 796"
-generated_at: "2026-12-20T13:09:02.784Z"
+generated_at: "2026-12-20T13:10:41.266Z"
 status: "active"
 ---
 

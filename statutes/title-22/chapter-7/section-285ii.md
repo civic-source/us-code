@@ -3,9 +3,9 @@ title: "Section 285ii - Asian Development Fund thirteenth replenishment"
 usc_title: 22
 usc_section: "285ii"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285ii"
-generated_at: "2026-12-20T13:09:09.418Z"
+generated_at: "2026-12-20T13:10:51.600Z"
 status: "active"
 ---
 

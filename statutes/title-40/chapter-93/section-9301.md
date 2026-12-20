@@ -3,9 +3,9 @@ title: "Section 9301 - Maintenance and administration"
 usc_title: 40
 usc_section: "9301"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 9301"
-generated_at: "2026-12-20T13:09:23.437Z"
+generated_at: "2026-12-20T13:11:07.276Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7221 - Purpose"
 usc_title: 20
 usc_section: "7221"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7221"
-generated_at: "2026-12-20T13:09:02.001Z"
+generated_at: "2026-12-20T13:10:44.236Z"
 status: "active"
 ---
 

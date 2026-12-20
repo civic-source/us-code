@@ -3,9 +3,9 @@ title: "Section 4081 - Travel and related expenses"
 usc_title: 22
 usc_section: "4081"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4081"
-generated_at: "2026-12-20T13:09:09.905Z"
+generated_at: "2026-12-20T13:10:52.010Z"
 status: "active"
 ---
 

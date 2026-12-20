@@ -3,9 +3,9 @@ title: "Section 21502 - Definitions"
 usc_title: 34
 usc_section: "21502"
 chapter: 215
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21502"
-generated_at: "2026-12-20T13:09:19.919Z"
+generated_at: "2026-12-20T13:11:01.619Z"
 status: "active"
 ---
 

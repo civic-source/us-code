@@ -3,9 +3,9 @@ title: "Section 1346 - Coastal recreation water quality monitoring and notificat
 usc_title: 33
 usc_section: "1346"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1346"
-generated_at: "2026-12-20T13:09:21.524Z"
+generated_at: "2026-12-20T13:11:03.053Z"
 status: "active"
 ---
 

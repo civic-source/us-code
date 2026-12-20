@@ -3,9 +3,9 @@ title: "Section 477 - Utilization of services of Library of Congress"
 usc_title: 2
 usc_section: "477"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 477"
-generated_at: "2026-12-20T13:08:42.173Z"
+generated_at: "2026-12-20T13:10:23.459Z"
 status: "active"
 ---
 

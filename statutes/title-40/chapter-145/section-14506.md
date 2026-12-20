@@ -3,9 +3,9 @@ title: "Section 14506 - Regional skills partnerships"
 usc_title: 40
 usc_section: "14506"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14506"
-generated_at: "2026-12-20T13:09:23.457Z"
+generated_at: "2026-12-20T13:11:07.296Z"
 status: "active"
 ---
 

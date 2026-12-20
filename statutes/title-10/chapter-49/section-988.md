@@ -3,9 +3,9 @@ title: "Section 988 - Prohibition on ownership or trading of stocks in certain c
 usc_title: 10
 usc_section: "988"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 988"
-generated_at: "2026-12-20T13:08:51.176Z"
+generated_at: "2026-12-20T13:10:32.415Z"
 status: "active"
 ---
 

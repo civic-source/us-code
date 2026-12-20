@@ -3,9 +3,9 @@ title: "Section 286qq - Quota increase to 4,973,100,000 Special Drawing Rights"
 usc_title: 22
 usc_section: "286qq"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286qq"
-generated_at: "2026-12-20T13:09:09.426Z"
+generated_at: "2026-12-20T13:10:51.608Z"
 status: "active"
 ---
 

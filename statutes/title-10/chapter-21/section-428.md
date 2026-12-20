@@ -3,9 +3,9 @@ title: "Section 428 - Defense industrial security"
 usc_title: 10
 usc_section: "428"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 428"
-generated_at: "2026-12-20T13:08:51.027Z"
+generated_at: "2026-12-20T13:10:32.246Z"
 status: "active"
 ---
 

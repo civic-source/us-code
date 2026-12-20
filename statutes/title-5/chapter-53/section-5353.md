@@ -3,9 +3,9 @@ title: "Section 5353 - Quarters, subsistence, and laundry"
 usc_title: 5
 usc_section: "5353"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5353"
-generated_at: "2026-12-20T13:08:43.409Z"
+generated_at: "2026-12-20T13:10:24.762Z"
 status: "active"
 ---
 

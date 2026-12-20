@@ -3,9 +3,9 @@ title: "Section 1024 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 50
 usc_section: "1024"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1024"
-generated_at: "2026-12-20T13:09:40.075Z"
+generated_at: "2026-12-20T13:11:20.930Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1204 - Coordination between the Department of the Treasury and t
 usc_title: 29
 usc_section: "1204"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1204"
-generated_at: "2026-12-20T13:09:13.900Z"
+generated_at: "2026-12-20T13:10:54.931Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 932 - Definitions and applications"
 usc_title: 2
 usc_section: "932"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 932"
-generated_at: "2026-12-20T13:08:42.215Z"
+generated_at: "2026-12-20T13:10:23.499Z"
 status: "active"
 ---
 

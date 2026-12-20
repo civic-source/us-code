@@ -3,9 +3,9 @@ title: "Section 1161d - Capacity for nursing students and faculty"
 usc_title: 20
 usc_section: "1161d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1161d"
-generated_at: "2026-12-20T13:09:01.825Z"
+generated_at: "2026-12-20T13:10:44.028Z"
 status: "active"
 ---
 

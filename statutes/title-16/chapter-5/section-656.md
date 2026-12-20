@@ -3,9 +3,9 @@ title: "Section 656 - Agents; administering oaths and taking testimony"
 usc_title: 16
 usc_section: "656"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 656"
-generated_at: "2026-12-20T13:09:04.809Z"
+generated_at: "2026-12-20T13:10:46.126Z"
 status: "active"
 ---
 

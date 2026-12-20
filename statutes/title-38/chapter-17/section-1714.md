@@ -3,9 +3,9 @@ title: "Section 1714 - Fitting and training in use of prosthetic appliances; gui
 usc_title: 38
 usc_section: "1714"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1714"
-generated_at: "2026-12-20T13:09:24.566Z"
+generated_at: "2026-12-20T13:11:06.577Z"
 status: "active"
 ---
 

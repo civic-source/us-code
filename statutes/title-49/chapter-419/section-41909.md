@@ -3,9 +3,9 @@ title: "Section 41909 - Renumbered § 41906]"
 usc_title: 49
 usc_section: "41909"
 chapter: 419
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41909"
-generated_at: "2026-12-20T13:09:42.827Z"
+generated_at: "2026-12-20T13:11:24.113Z"
 status: "renumbered"
 ---
 

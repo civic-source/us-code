@@ -3,9 +3,9 @@ title: "Section 201 - Establishment; boundaries; trespassers; entries under land
 usc_title: 16
 usc_section: "201"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 201"
-generated_at: "2026-12-20T13:09:04.506Z"
+generated_at: "2026-12-20T13:10:45.828Z"
 status: "active"
 ---
 

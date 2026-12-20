@@ -3,9 +3,9 @@ title: "Section 2602 - Transportation of international mail by air carriers of t
 usc_title: 39
 usc_section: "2602"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2602"
-generated_at: "2026-12-20T13:09:25.558Z"
+generated_at: "2026-12-20T13:11:04.541Z"
 status: "active"
 ---
 

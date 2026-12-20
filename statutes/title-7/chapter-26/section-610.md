@@ -3,9 +3,9 @@ title: "Section 610 - Administration"
 usc_title: 7
 usc_section: "610"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 610"
-generated_at: "2026-12-20T13:08:47.252Z"
+generated_at: "2026-12-20T13:10:28.619Z"
 status: "active"
 ---
 

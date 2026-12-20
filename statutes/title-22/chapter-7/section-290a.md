@@ -3,9 +3,9 @@ title: "Section 290a - Designation of representatives and alternates; compensati
 usc_title: 22
 usc_section: "290a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 290a"
-generated_at: "2026-12-20T13:09:09.444Z"
+generated_at: "2026-12-20T13:10:51.626Z"
 status: "active"
 ---
 

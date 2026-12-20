@@ -3,9 +3,9 @@ title: "Section 2736 - Omitted"
 usc_title: 42
 usc_section: "2736"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2736"
-generated_at: "2026-12-20T13:09:35.503Z"
+generated_at: "2026-12-20T13:11:16.924Z"
 status: "omitted"
 ---
 

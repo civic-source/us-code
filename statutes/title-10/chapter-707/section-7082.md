@@ -3,9 +3,9 @@ title: "Section 7082 - Renumbered § 8582]"
 usc_title: 10
 usc_section: "7082"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7082"
-generated_at: "2026-12-20T13:08:51.862Z"
+generated_at: "2026-12-20T13:10:33.089Z"
 status: "renumbered"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3352d - Reports on reciprocity for security clearances inside of
 usc_title: 50
 usc_section: "3352d"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3352d"
-generated_at: "2026-12-20T13:09:40.279Z"
+generated_at: "2026-12-20T13:11:21.138Z"
 status: "active"
 ---
 

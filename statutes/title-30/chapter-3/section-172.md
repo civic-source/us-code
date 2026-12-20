@@ -3,9 +3,9 @@ title: "Section 172 - Certain Alabama lands subject to homestead entry"
 usc_title: 30
 usc_section: "172"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 172"
-generated_at: "2026-12-20T13:09:13.008Z"
+generated_at: "2026-12-20T13:10:55.394Z"
 status: "active"
 ---
 

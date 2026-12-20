@@ -3,9 +3,9 @@ title: "Section 1523 - Definitions"
 usc_title: 21
 usc_section: "1523"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1523"
-generated_at: "2026-12-20T13:09:07.980Z"
+generated_at: "2026-12-20T13:10:50.222Z"
 status: "active"
 ---
 

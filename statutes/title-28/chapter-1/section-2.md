@@ -3,9 +3,9 @@ title: "Section 2 - Terms of court"
 usc_title: 28
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2"
-generated_at: "2026-12-20T13:09:12.603Z"
+generated_at: "2026-12-20T13:10:53.962Z"
 status: "active"
 ---
 

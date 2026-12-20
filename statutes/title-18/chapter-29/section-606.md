@@ -3,9 +3,9 @@ title: "Section 606 - Intimidation to secure political contributions"
 usc_title: 18
 usc_section: "606"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 606"
-generated_at: "2026-12-20T13:09:02.770Z"
+generated_at: "2026-12-20T13:10:41.255Z"
 status: "active"
 ---
 

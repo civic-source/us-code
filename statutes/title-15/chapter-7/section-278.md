@@ -3,9 +3,9 @@ title: "Section 278 - Visiting Committee on Advanced Technology"
 usc_title: 15
 usc_section: "278"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278"
-generated_at: "2026-12-20T13:08:57.266Z"
+generated_at: "2026-12-20T13:10:38.651Z"
 status: "active"
 ---
 

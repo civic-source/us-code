@@ -3,9 +3,9 @@ title: "Section 9423 - Sanctions to combat the proliferation of Iranian missiles
 usc_title: 22
 usc_section: "9423"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9423"
-generated_at: "2026-12-20T13:09:10.114Z"
+generated_at: "2026-12-20T13:10:52.214Z"
 status: "active"
 ---
 

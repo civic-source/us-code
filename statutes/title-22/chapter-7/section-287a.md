@@ -3,9 +3,9 @@ title: "Section 287a - Action by representatives in accordance with Presidential
 usc_title: 22
 usc_section: "287a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 287a"
-generated_at: "2026-12-20T13:09:09.431Z"
+generated_at: "2026-12-20T13:10:51.617Z"
 status: "active"
 ---
 

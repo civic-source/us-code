@@ -3,9 +3,9 @@ title: "Section 661 - Creation of commission; appointment of members; vacancies;
 usc_title: 33
 usc_section: "661"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 661"
-generated_at: "2026-12-20T13:09:21.414Z"
+generated_at: "2026-12-20T13:11:02.942Z"
 status: "active"
 ---
 

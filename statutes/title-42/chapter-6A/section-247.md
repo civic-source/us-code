@@ -3,9 +3,9 @@ title: "Section 247 - Assisting veterans with military emergency medical trainin
 usc_title: 42
 usc_section: "247"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 247"
-generated_at: "2026-12-20T13:09:33.928Z"
+generated_at: "2026-12-20T13:11:15.311Z"
 status: "active"
 ---
 

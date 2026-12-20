@@ -3,9 +3,9 @@ title: "Section 7652 - Shipments to the United States"
 usc_title: 26
 usc_section: "7652"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7652"
-generated_at: "2026-12-20T13:09:18.010Z"
+generated_at: "2026-12-20T13:10:59.375Z"
 status: "active"
 ---
 

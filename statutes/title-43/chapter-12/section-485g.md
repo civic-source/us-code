@@ -3,9 +3,9 @@ title: "Section 485g - Classification of lands"
 usc_title: 43
 usc_section: "485g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 485g"
-generated_at: "2026-12-20T13:09:27.310Z"
+generated_at: "2026-12-20T13:11:09.329Z"
 status: "active"
 ---
 

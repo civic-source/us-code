@@ -3,9 +3,9 @@ title: "Section 1151 - Aviation enforcement"
 usc_title: 49
 usc_section: "1151"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 1151"
-generated_at: "2026-12-20T13:09:42.462Z"
+generated_at: "2026-12-20T13:11:23.713Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1030 - Bonus to encourage Department of Defense personnel to ref
 usc_title: 10
 usc_section: "1030"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1030"
-generated_at: "2026-12-20T13:08:51.180Z"
+generated_at: "2026-12-20T13:10:32.419Z"
 status: "active"
 ---
 

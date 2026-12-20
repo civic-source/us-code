@@ -3,9 +3,9 @@ title: "Section 3175 - Repealed. Pub. L. 108–177, title III, § 313(a), Dec. 1
 usc_title: 50
 usc_section: "3175"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3175"
-generated_at: "2026-12-20T13:09:40.257Z"
+generated_at: "2026-12-20T13:11:21.114Z"
 status: "repealed"
 ---
 

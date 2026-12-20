@@ -3,9 +3,9 @@ title: "Section 175 - Repealed. Jan. 22, 1927, ch. 53, § 2, 44 Stat. 1024, eff.
 usc_title: 42
 usc_section: "175"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 175"
-generated_at: "2026-12-20T13:09:33.876Z"
+generated_at: "2026-12-20T13:11:15.258Z"
 status: "repealed"
 ---
 

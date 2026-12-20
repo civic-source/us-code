@@ -3,9 +3,9 @@ title: "Section 280C - Certain expenses for which credits are allowable"
 usc_title: 26
 usc_section: "280C"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 280C"
-generated_at: "2026-12-20T13:09:17.117Z"
+generated_at: "2026-12-20T13:10:58.465Z"
 status: "active"
 ---
 

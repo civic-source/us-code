@@ -3,9 +3,9 @@ title: "Section 4304 - Licenses to enemy or ally of enemy insurance or reinsuran
 usc_title: 50
 usc_section: "4304"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4304"
-generated_at: "2026-12-20T13:09:40.344Z"
+generated_at: "2026-12-20T13:11:21.203Z"
 status: "active"
 ---
 

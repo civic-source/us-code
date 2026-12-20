@@ -3,9 +3,9 @@ title: "Section 2103a - Forest Stewardship Program"
 usc_title: 16
 usc_section: "2103a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2103a"
-generated_at: "2026-12-20T13:09:05.132Z"
+generated_at: "2026-12-20T13:10:46.407Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80a - General Grant National Park abolished; lands added to King
 usc_title: 16
 usc_section: "80a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 80a"
-generated_at: "2026-12-20T13:09:04.493Z"
+generated_at: "2026-12-20T13:10:45.816Z"
 status: "active"
 ---
 

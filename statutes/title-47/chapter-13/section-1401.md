@@ -3,9 +3,9 @@ title: "Section 1401 - Definitions"
 usc_title: 47
 usc_section: "1401"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1401"
-generated_at: "2026-12-20T13:09:39.219Z"
+generated_at: "2026-12-20T13:11:22.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3193a - Transfer of administration of Job Corps program to Emplo
 usc_title: 29
 usc_section: "3193a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3193a"
-generated_at: "2026-12-20T13:09:13.970Z"
+generated_at: "2026-12-20T13:10:55.003Z"
 status: "active"
 ---
 

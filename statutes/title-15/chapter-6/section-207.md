@@ -3,9 +3,9 @@ title: "Section 207 - Preparation of standards by Secretary of Commerce"
 usc_title: 15
 usc_section: "207"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 207"
-generated_at: "2026-12-20T13:08:57.260Z"
+generated_at: "2026-12-20T13:10:38.646Z"
 status: "active"
 ---
 

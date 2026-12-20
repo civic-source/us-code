@@ -3,9 +3,9 @@ title: "Section 30105 - Restriction on lobbying activities"
 usc_title: 49
 usc_section: "30105"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30105"
-generated_at: "2026-12-20T13:09:42.659Z"
+generated_at: "2026-12-20T13:11:23.942Z"
 status: "active"
 ---
 

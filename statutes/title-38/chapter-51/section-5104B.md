@@ -3,9 +3,9 @@ title: "Section 5104B - Higher-level review by the agency of original jurisdicti
 usc_title: 38
 usc_section: "5104B"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5104B"
-generated_at: "2026-12-20T13:09:24.765Z"
+generated_at: "2026-12-20T13:11:06.788Z"
 status: "active"
 ---
 

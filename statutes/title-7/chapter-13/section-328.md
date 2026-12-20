@@ -3,9 +3,9 @@ title: "Section 328 - Power to amend, repeal, etc., reserved"
 usc_title: 7
 usc_section: "328"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 328"
-generated_at: "2026-12-20T13:08:47.221Z"
+generated_at: "2026-12-20T13:10:28.587Z"
 status: "active"
 ---
 

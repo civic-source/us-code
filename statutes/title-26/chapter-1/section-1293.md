@@ -3,9 +3,9 @@ title: "Section 1293 - Current taxation of income from qualified electing funds"
 usc_title: 26
 usc_section: "1293"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1293"
-generated_at: "2026-12-20T13:09:17.486Z"
+generated_at: "2026-12-20T13:10:58.880Z"
 status: "active"
 ---
 

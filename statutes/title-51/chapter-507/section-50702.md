@@ -3,9 +3,9 @@ title: "Section 50702 - Establishment"
 usc_title: 51
 usc_section: "50702"
 chapter: 507
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50702"
-generated_at: "2026-12-20T13:09:44.913Z"
+generated_at: "2026-12-20T13:11:25.817Z"
 status: "active"
 ---
 

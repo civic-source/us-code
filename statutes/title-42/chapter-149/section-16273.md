@@ -3,9 +3,9 @@ title: "Section 16273 - Fuel cycle research, development, demonstration, and com
 usc_title: 42
 usc_section: "16273"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16273"
-generated_at: "2026-12-20T13:09:36.378Z"
+generated_at: "2026-12-20T13:11:17.828Z"
 status: "active"
 ---
 

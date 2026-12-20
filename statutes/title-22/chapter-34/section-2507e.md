@@ -3,9 +3,9 @@ title: "Section 2507e - Volunteer feedback and Peace Corps review"
 usc_title: 22
 usc_section: "2507e"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2507e"
-generated_at: "2026-12-20T13:09:09.719Z"
+generated_at: "2026-12-20T13:10:51.854Z"
 status: "active"
 ---
 

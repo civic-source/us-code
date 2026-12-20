@@ -3,9 +3,9 @@ title: "Section 421 - Allowances: no increase while dependent is entitled to bas
 usc_title: 37
 usc_section: "421"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 421"
-generated_at: "2026-12-20T13:09:23.043Z"
+generated_at: "2026-12-20T13:11:05.355Z"
 status: "active"
 ---
 

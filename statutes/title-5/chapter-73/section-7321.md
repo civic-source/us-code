@@ -3,9 +3,9 @@ title: "Section 7321 - Political participation"
 usc_title: 5
 usc_section: "7321"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7321"
-generated_at: "2026-12-20T13:08:43.502Z"
+generated_at: "2026-12-20T13:10:24.856Z"
 status: "active"
 ---
 

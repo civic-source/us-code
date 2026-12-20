@@ -3,9 +3,9 @@ title: "Section 521c - Definitions"
 usc_title: 16
 usc_section: "521c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 521c"
-generated_at: "2026-12-20T13:09:04.749Z"
+generated_at: "2026-12-20T13:10:46.073Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 492 - Operation and maintenance charges generally"
 usc_title: 43
 usc_section: "492"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 492"
-generated_at: "2026-12-20T13:09:27.312Z"
+generated_at: "2026-12-20T13:11:09.331Z"
 status: "active"
 ---
 

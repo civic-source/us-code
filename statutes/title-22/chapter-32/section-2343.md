@@ -3,9 +3,9 @@ title: "Section 2343 - Repealed. Pub. L. 90–629, ch. 4, § 45(a), Oct. 22, 196
 usc_title: 22
 usc_section: "2343"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2343"
-generated_at: "2026-12-20T13:09:09.644Z"
+generated_at: "2026-12-20T13:10:51.791Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 37 - Immunity from antitrust laws"
 usc_title: 15
 usc_section: "37"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 37"
-generated_at: "2026-12-20T13:08:57.118Z"
+generated_at: "2026-12-20T13:10:38.447Z"
 status: "active"
 ---
 

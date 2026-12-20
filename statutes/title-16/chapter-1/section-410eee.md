@@ -3,9 +3,9 @@ title: "Section 410eee - Findings and purposes"
 usc_title: 16
 usc_section: "410eee"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410eee"
-generated_at: "2026-12-20T13:09:04.582Z"
+generated_at: "2026-12-20T13:10:45.904Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3715 - Use of contributions to Department of Defense Cooperative
 usc_title: 50
 usc_section: "3715"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3715"
-generated_at: "2026-12-20T13:09:40.311Z"
+generated_at: "2026-12-20T13:11:21.170Z"
 status: "active"
 ---
 

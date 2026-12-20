@@ -3,9 +3,9 @@ title: "Section 5503 - Office of Environmental Education"
 usc_title: 20
 usc_section: "5503"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5503"
-generated_at: "2026-12-20T13:09:01.944Z"
+generated_at: "2026-12-20T13:10:44.173Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8231 - Rule of construction"
 usc_title: 15
 usc_section: "8231"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8231"
-generated_at: "2026-12-20T13:08:57.720Z"
+generated_at: "2026-12-20T13:10:39.100Z"
 status: "active"
 ---
 

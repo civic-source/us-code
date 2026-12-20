@@ -3,9 +3,9 @@ title: "Section 1973ee - Transferred"
 usc_title: 42
 usc_section: "1973ee"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1973ee"
-generated_at: "2026-12-20T13:09:35.395Z"
+generated_at: "2026-12-20T13:11:16.812Z"
 status: "transferred"
 ---
 

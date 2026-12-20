@@ -3,9 +3,9 @@ title: "Section 1090b - Commanding officer and supervisor referrals of members f
 usc_title: 10
 usc_section: "1090b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1090b"
-generated_at: "2026-12-20T13:08:51.253Z"
+generated_at: "2026-12-20T13:10:32.492Z"
 status: "active"
 ---
 

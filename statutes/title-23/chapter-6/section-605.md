@@ -3,9 +3,9 @@ title: "Section 605 - Program administration"
 usc_title: 23
 usc_section: "605"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 605"
-generated_at: "2026-12-20T13:09:07.149Z"
+generated_at: "2026-12-20T13:10:49.219Z"
 status: "active"
 ---
 

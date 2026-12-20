@@ -3,9 +3,9 @@ title: "Section 7164 - Repealed. Pub. L. 114–95, title IV, § 4001(a)(5)(B), D
 usc_title: 20
 usc_section: "7164"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7164"
-generated_at: "2026-12-20T13:09:01.999Z"
+generated_at: "2026-12-20T13:10:44.234Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 716 - Printing of documents not provided for by law"
 usc_title: 44
 usc_section: "716"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 716"
-generated_at: "2026-12-20T13:09:28.198Z"
+generated_at: "2026-12-20T13:11:09.756Z"
 status: "active"
 ---
 

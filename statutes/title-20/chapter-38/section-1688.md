@@ -3,9 +3,9 @@ title: "Section 1688 - Neutrality with respect to abortion"
 usc_title: 20
 usc_section: "1688"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1688"
-generated_at: "2026-12-20T13:09:01.872Z"
+generated_at: "2026-12-20T13:10:44.092Z"
 status: "active"
 ---
 

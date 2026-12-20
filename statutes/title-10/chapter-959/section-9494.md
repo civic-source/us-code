@@ -3,9 +3,9 @@ title: "Section 9494 - Activities performed as auxiliary of the Air Force"
 usc_title: 10
 usc_section: "9494"
 chapter: 959
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9494"
-generated_at: "2026-12-20T13:08:52.073Z"
+generated_at: "2026-12-20T13:10:33.301Z"
 status: "active"
 ---
 

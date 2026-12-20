@@ -3,9 +3,9 @@ title: "Section 6862 - Jeopardy assessment of taxes other than income, estate, g
 usc_title: 26
 usc_section: "6862"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6862"
-generated_at: "2026-12-20T13:09:17.962Z"
+generated_at: "2026-12-20T13:10:59.327Z"
 status: "active"
 ---
 

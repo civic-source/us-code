@@ -3,9 +3,9 @@ title: "Section 5 - Exemption of Commodity Credit Corporation and its obligation
 usc_title: 15
 usc_section: "5"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5"
-generated_at: "2026-12-20T13:08:57.405Z"
+generated_at: "2026-12-20T13:10:38.784Z"
 status: "active"
 ---
 

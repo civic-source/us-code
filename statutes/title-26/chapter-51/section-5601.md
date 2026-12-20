@@ -3,9 +3,9 @@ title: "Section 5601 - Criminal penalties"
 usc_title: 26
 usc_section: "5601"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5601"
-generated_at: "2026-12-20T13:09:17.774Z"
+generated_at: "2026-12-20T13:10:59.139Z"
 status: "active"
 ---
 

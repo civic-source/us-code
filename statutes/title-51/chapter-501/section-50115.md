@@ -3,9 +3,9 @@ title: "Section 50115 - Sources of Earth science data"
 usc_title: 51
 usc_section: "50115"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50115"
-generated_at: "2026-12-20T13:09:44.910Z"
+generated_at: "2026-12-20T13:11:25.814Z"
 status: "active"
 ---
 

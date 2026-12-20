@@ -3,9 +3,9 @@ title: "Section 1095a - Wage garnishment requirement"
 usc_title: 20
 usc_section: "1095a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1095a"
-generated_at: "2026-12-20T13:09:01.792Z"
+generated_at: "2026-12-20T13:10:43.984Z"
 status: "active"
 ---
 

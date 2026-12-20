@@ -3,9 +3,9 @@ title: "Section 76q - Sole national memorial to the late John F. Kennedy within 
 usc_title: 20
 usc_section: "76q"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76q"
-generated_at: "2026-12-20T13:09:01.598Z"
+generated_at: "2026-12-20T13:10:43.727Z"
 status: "active"
 ---
 

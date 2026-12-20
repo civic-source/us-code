@@ -3,9 +3,9 @@ title: "Section 1795 - Congressional findings"
 usc_title: 12
 usc_section: "1795"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1795"
-generated_at: "2026-12-20T13:08:55.539Z"
+generated_at: "2026-12-20T13:10:36.767Z"
 status: "active"
 ---
 

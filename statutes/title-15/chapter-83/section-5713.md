@@ -3,9 +3,9 @@ title: "Section 5713 - Administration and applicability of subchapter"
 usc_title: 15
 usc_section: "5713"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5713"
-generated_at: "2026-12-20T13:08:57.671Z"
+generated_at: "2026-12-20T13:10:39.049Z"
 status: "active"
 ---
 

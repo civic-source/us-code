@@ -3,9 +3,9 @@ title: "Section 28 - Mining district regulations by miners: location, recordatio
 usc_title: 30
 usc_section: "28"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 28"
-generated_at: "2026-12-20T13:09:13.001Z"
+generated_at: "2026-12-20T13:10:55.386Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 208 - Interlocking directorates"
 usc_title: 27
 usc_section: "208"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 208"
-generated_at: "2026-12-20T13:09:13.123Z"
+generated_at: "2026-12-20T13:10:53.479Z"
 status: "active"
 ---
 

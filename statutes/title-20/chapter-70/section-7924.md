@@ -3,9 +3,9 @@ title: "Section 7924 - State control over standards"
 usc_title: 20
 usc_section: "7924"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7924"
-generated_at: "2026-12-20T13:09:02.044Z"
+generated_at: "2026-12-20T13:10:44.284Z"
 status: "active"
 ---
 

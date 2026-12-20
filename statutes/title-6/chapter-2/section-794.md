@@ -3,9 +3,9 @@ title: "Section 794 - Limitation on length of certain noncompetitive contracts"
 usc_title: 6
 usc_section: "794"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 794"
-generated_at: "2026-12-20T13:08:45.838Z"
+generated_at: "2026-12-20T13:10:27.191Z"
 status: "active"
 ---
 

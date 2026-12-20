@@ -3,9 +3,9 @@ title: "Section 7447 - Retirement"
 usc_title: 26
 usc_section: "7447"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7447"
-generated_at: "2026-12-20T13:09:17.984Z"
+generated_at: "2026-12-20T13:10:59.346Z"
 status: "active"
 ---
 

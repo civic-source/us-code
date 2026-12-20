@@ -3,9 +3,9 @@ title: "Section 1857l - Repealed. Pub. L. 95–95, title III, § 306, Aug. 7, 19
 usc_title: 42
 usc_section: "1857l"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1857l"
-generated_at: "2026-12-20T13:09:35.354Z"
+generated_at: "2026-12-20T13:11:16.770Z"
 status: "repealed"
 ---
 

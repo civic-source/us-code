@@ -3,9 +3,9 @@ title: "Section 5304 - Statement of activities and review"
 usc_title: 42
 usc_section: "5304"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5304"
-generated_at: "2026-12-20T13:09:35.766Z"
+generated_at: "2026-12-20T13:11:17.179Z"
 status: "active"
 ---
 

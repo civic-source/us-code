@@ -3,9 +3,9 @@ title: "Section 282b - Cooperative agreements with State of Washington and other
 usc_title: 16
 usc_section: "282b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 282b"
-generated_at: "2026-12-20T13:09:04.522Z"
+generated_at: "2026-12-20T13:10:45.844Z"
 status: "active"
 ---
 

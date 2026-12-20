@@ -3,9 +3,9 @@ title: "Section 9a - Assessment of money penalties"
 usc_title: 7
 usc_section: "9a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9a"
-generated_at: "2026-12-20T13:08:47.148Z"
+generated_at: "2026-12-20T13:10:28.515Z"
 status: "active"
 ---
 

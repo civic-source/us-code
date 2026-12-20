@@ -3,9 +3,9 @@ title: "Section 7405 - Grants for support of air pollution planning and control 
 usc_title: 42
 usc_section: "7405"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7405"
-generated_at: "2026-12-20T13:09:35.955Z"
+generated_at: "2026-12-20T13:11:17.366Z"
 status: "active"
 ---
 

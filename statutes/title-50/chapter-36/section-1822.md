@@ -3,9 +3,9 @@ title: "Section 1822 - Authorization of physical searches for foreign intelligen
 usc_title: 50
 usc_section: "1822"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1822"
-generated_at: "2026-12-20T13:09:40.136Z"
+generated_at: "2026-12-20T13:11:20.989Z"
 status: "active"
 ---
 

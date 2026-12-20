@@ -3,9 +3,9 @@ title: "Section 3293 - Educational assistance and training"
 usc_title: 29
 usc_section: "3293"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3293"
-generated_at: "2026-12-20T13:09:13.985Z"
+generated_at: "2026-12-20T13:10:55.015Z"
 status: "active"
 ---
 

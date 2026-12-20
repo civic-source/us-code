@@ -3,9 +3,9 @@ title: "Section 8441 - Strategy reports"
 usc_title: 22
 usc_section: "8441"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8441"
-generated_at: "2026-12-20T13:09:10.066Z"
+generated_at: "2026-12-20T13:10:52.162Z"
 status: "active"
 ---
 

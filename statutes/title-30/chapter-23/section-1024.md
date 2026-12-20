@@ -3,9 +3,9 @@ title: "Section 1024 - Inclusion of geothermal leasing under certain other laws"
 usc_title: 30
 usc_section: "1024"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1024"
-generated_at: "2026-12-20T13:09:13.058Z"
+generated_at: "2026-12-20T13:10:55.446Z"
 status: "active"
 ---
 

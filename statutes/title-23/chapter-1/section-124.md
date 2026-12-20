@@ -3,9 +3,9 @@ title: "Section 124 - Bridge investment program"
 usc_title: 23
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 124"
-generated_at: "2026-12-20T13:09:07.043Z"
+generated_at: "2026-12-20T13:10:49.117Z"
 status: "active"
 ---
 

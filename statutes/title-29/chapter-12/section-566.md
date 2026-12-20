@@ -3,9 +3,9 @@ title: "Section 566 - Employee drug and alcohol abuse assistance programs"
 usc_title: 29
 usc_section: "566"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 566"
-generated_at: "2026-12-20T13:09:13.789Z"
+generated_at: "2026-12-20T13:10:54.813Z"
 status: "active"
 ---
 

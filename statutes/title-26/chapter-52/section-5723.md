@@ -3,9 +3,9 @@ title: "Section 5723 - Packages, marks, labels, and notices"
 usc_title: 26
 usc_section: "5723"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5723"
-generated_at: "2026-12-20T13:09:17.784Z"
+generated_at: "2026-12-20T13:10:59.152Z"
 status: "active"
 ---
 

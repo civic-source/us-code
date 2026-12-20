@@ -3,9 +3,9 @@ title: "Section 714a - Omitted"
 usc_title: 25
 usc_section: "714a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 714a"
-generated_at: "2026-12-20T13:09:10.722Z"
+generated_at: "2026-12-20T13:10:48.614Z"
 status: "omitted"
 ---
 

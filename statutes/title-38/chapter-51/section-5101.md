@@ -3,9 +3,9 @@ title: "Section 5101 - Claims and forms"
 usc_title: 38
 usc_section: "5101"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5101"
-generated_at: "2026-12-20T13:09:24.757Z"
+generated_at: "2026-12-20T13:11:06.780Z"
 status: "active"
 ---
 

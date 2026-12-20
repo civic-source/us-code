@@ -3,9 +3,9 @@ title: "Section 286bb - Elimination of predatory agricultural export subsidies"
 usc_title: 22
 usc_section: "286bb"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286bb"
-generated_at: "2026-12-20T13:09:09.425Z"
+generated_at: "2026-12-20T13:10:51.606Z"
 status: "active"
 ---
 

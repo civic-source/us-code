@@ -3,9 +3,9 @@ title: "Section 225h - Buy American provisions"
 usc_title: 24
 usc_section: "225h"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 225h"
-generated_at: "2026-12-20T13:09:08.050Z"
+generated_at: "2026-12-20T13:10:47.966Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4053 - Barter arrangements"
 usc_title: 15
 usc_section: "4053"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4053"
-generated_at: "2026-12-20T13:08:57.642Z"
+generated_at: "2026-12-20T13:10:39.020Z"
 status: "active"
 ---
 

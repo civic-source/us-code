@@ -3,9 +3,9 @@ title: "Section 450f - Transferred"
 usc_title: 7
 usc_section: "450f"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 450f"
-generated_at: "2026-12-20T13:08:47.232Z"
+generated_at: "2026-12-20T13:10:28.601Z"
 status: "transferred"
 ---
 

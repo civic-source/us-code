@@ -3,9 +3,9 @@ title: "Section 53509 - Qualified withdrawals"
 usc_title: 46
 usc_section: "53509"
 chapter: 535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53509"
-generated_at: "2026-12-20T13:09:41.037Z"
+generated_at: "2026-12-20T13:11:21.964Z"
 status: "active"
 ---
 

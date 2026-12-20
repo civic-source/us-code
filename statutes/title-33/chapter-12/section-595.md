@@ -3,9 +3,9 @@ title: "Section 595 - Consideration of benefits in assessing compensation"
 usc_title: 33
 usc_section: "595"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 595"
-generated_at: "2026-12-20T13:09:21.406Z"
+generated_at: "2026-12-20T13:11:02.934Z"
 status: "active"
 ---
 

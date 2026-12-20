@@ -3,9 +3,9 @@ title: "Section 309 - Repealed. Pub. L. 93–406, title I, § 111(a)(1), Sept. 2
 usc_title: 29
 usc_section: "309"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 309"
-generated_at: "2026-12-20T13:09:13.783Z"
+generated_at: "2026-12-20T13:10:54.806Z"
 status: "repealed"
 ---
 

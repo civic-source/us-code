@@ -3,9 +3,9 @@ title: "Section 12006 - Strength limitations: authority to waive in time of war 
 usc_title: 10
 usc_section: "12006"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12006"
-generated_at: "2026-12-20T13:08:52.102Z"
+generated_at: "2026-12-20T13:10:33.333Z"
 status: "active"
 ---
 

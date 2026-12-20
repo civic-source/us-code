@@ -3,9 +3,9 @@ title: "Section 20503 - Grant program for notification and communications system
 usc_title: 34
 usc_section: "20503"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20503"
-generated_at: "2026-12-20T13:09:19.905Z"
+generated_at: "2026-12-20T13:11:01.604Z"
 status: "active"
 ---
 

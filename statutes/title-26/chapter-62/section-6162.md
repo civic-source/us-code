@@ -3,9 +3,9 @@ title: "Section 6162 - Repealed. Pub. L. 94–455, title XIX, § 1906(a)(12), Oc
 usc_title: 26
 usc_section: "6162"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6162"
-generated_at: "2026-12-20T13:09:17.856Z"
+generated_at: "2026-12-20T13:10:59.222Z"
 status: "repealed"
 ---
 

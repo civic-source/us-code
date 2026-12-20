@@ -3,9 +3,9 @@ title: "Section 1h - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat.
 usc_title: 16
 usc_section: "1h"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1h"
-generated_at: "2026-12-20T13:09:04.482Z"
+generated_at: "2026-12-20T13:10:45.800Z"
 status: "repealed"
 ---
 

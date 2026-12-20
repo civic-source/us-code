@@ -3,9 +3,9 @@ title: "Section 1764 - Repealed. Pub. L. 94–105, § 22, Oct. 7, 1975, 89 Stat.
 usc_title: 42
 usc_section: "1764"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1764"
-generated_at: "2026-12-20T13:09:35.320Z"
+generated_at: "2026-12-20T13:11:16.734Z"
 status: "repealed"
 ---
 

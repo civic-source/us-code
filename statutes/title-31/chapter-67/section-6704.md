@@ -3,9 +3,9 @@ title: "Section 6704 - State area allocations; allocations and payments to terri
 usc_title: 31
 usc_section: "6704"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6704"
-generated_at: "2026-12-20T13:09:20.624Z"
+generated_at: "2026-12-20T13:11:02.273Z"
 status: "active"
 ---
 

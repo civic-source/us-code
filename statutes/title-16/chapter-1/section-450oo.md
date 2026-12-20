@@ -3,9 +3,9 @@ title: "Section 450oo - Grand Portage National Monument; establishment; effectiv
 usc_title: 16
 usc_section: "450oo"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450oo"
-generated_at: "2026-12-20T13:09:04.640Z"
+generated_at: "2026-12-20T13:10:45.963Z"
 status: "active"
 ---
 

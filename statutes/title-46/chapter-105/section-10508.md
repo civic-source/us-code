@@ -3,9 +3,9 @@ title: "Section 10508 - General penalties"
 usc_title: 46
 usc_section: "10508"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10508"
-generated_at: "2026-12-20T13:09:40.938Z"
+generated_at: "2026-12-20T13:11:21.865Z"
 status: "active"
 ---
 

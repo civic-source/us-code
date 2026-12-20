@@ -3,9 +3,9 @@ title: "Section 640 - Deferment of retirement or separation for medical reasons"
 usc_title: 10
 usc_section: "640"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 640"
-generated_at: "2026-12-20T13:08:51.082Z"
+generated_at: "2026-12-20T13:10:32.300Z"
 status: "active"
 ---
 

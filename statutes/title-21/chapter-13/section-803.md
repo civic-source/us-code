@@ -3,9 +3,9 @@ title: "Section 803 - Repealed. Pub. L. 95–137, § 1(b), Oct. 18, 1977, 91 Sta
 usc_title: 21
 usc_section: "803"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 803"
-generated_at: "2026-12-20T13:09:07.938Z"
+generated_at: "2026-12-20T13:10:50.181Z"
 status: "repealed"
 ---
 

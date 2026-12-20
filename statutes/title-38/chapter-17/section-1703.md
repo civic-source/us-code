@@ -3,9 +3,9 @@ title: "Section 1703 - Veterans Community Care Program"
 usc_title: 38
 usc_section: "1703"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1703"
-generated_at: "2026-12-20T13:09:24.533Z"
+generated_at: "2026-12-20T13:11:06.545Z"
 status: "active"
 ---
 

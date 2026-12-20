@@ -3,9 +3,9 @@ title: "Section 6615 - National science and technology strategy"
 usc_title: 42
 usc_section: "6615"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6615"
-generated_at: "2026-12-20T13:09:35.872Z"
+generated_at: "2026-12-20T13:11:17.286Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 304 - Federal information centers"
 usc_title: 40
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 304"
-generated_at: "2026-12-20T13:09:23.356Z"
+generated_at: "2026-12-20T13:11:07.191Z"
 status: "active"
 ---
 

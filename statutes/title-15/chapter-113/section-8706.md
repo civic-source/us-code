@@ -3,9 +3,9 @@ title: "Section 8706 - Referenda"
 usc_title: 15
 usc_section: "8706"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8706"
-generated_at: "2026-12-20T13:08:57.731Z"
+generated_at: "2026-12-20T13:10:39.109Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2992 - Evaluation of projects"
 usc_title: 42
 usc_section: "2992"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2992"
-generated_at: "2026-12-20T13:09:35.516Z"
+generated_at: "2026-12-20T13:11:16.936Z"
 status: "active"
 ---
 

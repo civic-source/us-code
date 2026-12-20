@@ -3,9 +3,9 @@ title: "Section 539l - Designation of James Peak Protection Area, Colorado"
 usc_title: 16
 usc_section: "539l"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539l"
-generated_at: "2026-12-20T13:09:04.758Z"
+generated_at: "2026-12-20T13:10:46.079Z"
 status: "active"
 ---
 

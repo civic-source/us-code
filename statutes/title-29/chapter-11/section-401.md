@@ -3,9 +3,9 @@ title: "Section 401 - Congressional declaration of findings, purposes, and polic
 usc_title: 29
 usc_section: "401"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 401"
-generated_at: "2026-12-20T13:09:13.783Z"
+generated_at: "2026-12-20T13:10:54.807Z"
 status: "active"
 ---
 

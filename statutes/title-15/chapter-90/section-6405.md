@@ -3,9 +3,9 @@ title: "Section 6405 - Assessments"
 usc_title: 15
 usc_section: "6405"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6405"
-generated_at: "2026-12-20T13:08:57.679Z"
+generated_at: "2026-12-20T13:10:39.057Z"
 status: "active"
 ---
 

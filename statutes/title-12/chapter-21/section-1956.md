@@ -3,9 +3,9 @@ title: "Section 1956 - Criminal penalty"
 usc_title: 12
 usc_section: "1956"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1956"
-generated_at: "2026-12-20T13:08:55.618Z"
+generated_at: "2026-12-20T13:10:36.847Z"
 status: "active"
 ---
 

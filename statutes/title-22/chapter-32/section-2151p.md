@@ -3,9 +3,9 @@ title: "Section 2151p - Environmental and natural resources"
 usc_title: 22
 usc_section: "2151p"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2151p"
-generated_at: "2026-12-20T13:09:09.583Z"
+generated_at: "2026-12-20T13:10:51.739Z"
 status: "active"
 ---
 

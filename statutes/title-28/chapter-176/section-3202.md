@@ -3,9 +3,9 @@ title: "Section 3202 - Enforcement of judgments"
 usc_title: 28
 usc_section: "3202"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3202"
-generated_at: "2026-12-20T13:09:12.810Z"
+generated_at: "2026-12-20T13:10:54.169Z"
 status: "active"
 ---
 

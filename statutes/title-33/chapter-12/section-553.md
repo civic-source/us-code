@@ -3,9 +3,9 @@ title: "Section 553 - Freight statistics"
 usc_title: 33
 usc_section: "553"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 553"
-generated_at: "2026-12-20T13:09:21.400Z"
+generated_at: "2026-12-20T13:11:02.928Z"
 status: "active"
 ---
 

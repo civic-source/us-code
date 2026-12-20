@@ -3,9 +3,9 @@ title: "Section 14 - Repealed. Pub. L. 105–33, title VI, § 6201, Aug. 5, 1997
 usc_title: 20
 usc_section: "14"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 14"
-generated_at: "2026-12-20T13:09:01.590Z"
+generated_at: "2026-12-20T13:10:43.714Z"
 status: "repealed"
 ---
 

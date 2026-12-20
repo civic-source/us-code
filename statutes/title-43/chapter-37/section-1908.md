@@ -3,9 +3,9 @@ title: "Section 1908 - Experimental stewardship program"
 usc_title: 43
 usc_section: "1908"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1908"
-generated_at: "2026-12-20T13:09:27.444Z"
+generated_at: "2026-12-20T13:11:09.457Z"
 status: "active"
 ---
 

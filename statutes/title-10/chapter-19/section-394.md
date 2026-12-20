@@ -3,9 +3,9 @@ title: "Section 394 - Authorities concerning military cyber operations"
 usc_title: 10
 usc_section: "394"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 394"
-generated_at: "2026-12-20T13:08:51.016Z"
+generated_at: "2026-12-20T13:10:32.237Z"
 status: "active"
 ---
 

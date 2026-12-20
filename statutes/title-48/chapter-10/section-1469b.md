@@ -3,9 +3,9 @@ title: "Section 1469b - Auditing of transactions of territorial and local govern
 usc_title: 48
 usc_section: "1469b"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1469b"
-generated_at: "2026-12-20T13:09:38.699Z"
+generated_at: "2026-12-20T13:11:20.118Z"
 status: "active"
 ---
 

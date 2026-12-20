@@ -3,9 +3,9 @@ title: "Section 26 - Duties of commanders of warships"
 usc_title: 47
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 26"
-generated_at: "2026-12-20T13:09:39.108Z"
+generated_at: "2026-12-20T13:11:22.297Z"
 status: "active"
 ---
 

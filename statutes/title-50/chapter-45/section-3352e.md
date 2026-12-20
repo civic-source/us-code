@@ -3,9 +3,9 @@ title: "Section 3352e - Periodic report on positions in the intelligence communi
 usc_title: 50
 usc_section: "3352e"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3352e"
-generated_at: "2026-12-20T13:09:40.280Z"
+generated_at: "2026-12-20T13:11:21.138Z"
 status: "active"
 ---
 

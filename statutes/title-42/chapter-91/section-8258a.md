@@ -3,9 +3,9 @@ title: "Section 8258a - Demonstration of new technology"
 usc_title: 42
 usc_section: "8258a"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8258a"
-generated_at: "2026-12-20T13:09:36.047Z"
+generated_at: "2026-12-20T13:11:17.464Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 206 - Exchange of lands within exterior boundaries; removal of t
 usc_title: 16
 usc_section: "206"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 206"
-generated_at: "2026-12-20T13:09:04.507Z"
+generated_at: "2026-12-20T13:10:45.829Z"
 status: "active"
 ---
 

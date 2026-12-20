@@ -3,9 +3,9 @@ title: "Section 2153 - Power to borrow; issuance of notes, bonds, debentures, an
 usc_title: 12
 usc_section: "2153"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2153"
-generated_at: "2026-12-20T13:08:55.631Z"
+generated_at: "2026-12-20T13:10:36.863Z"
 status: "active"
 ---
 

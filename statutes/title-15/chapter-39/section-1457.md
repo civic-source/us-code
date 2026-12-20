@@ -3,9 +3,9 @@ title: "Section 1457 - Omitted"
 usc_title: 15
 usc_section: "1457"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1457"
-generated_at: "2026-12-20T13:08:57.472Z"
+generated_at: "2026-12-20T13:10:38.852Z"
 status: "omitted"
 ---
 

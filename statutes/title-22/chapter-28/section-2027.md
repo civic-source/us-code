@@ -3,9 +3,9 @@ title: "Section 2027 - Annual review by Secretary of State of programs and proje
 usc_title: 22
 usc_section: "2027"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2027"
-generated_at: "2026-12-20T13:09:09.540Z"
+generated_at: "2026-12-20T13:10:51.704Z"
 status: "active"
 ---
 

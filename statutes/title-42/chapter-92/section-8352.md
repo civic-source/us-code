@@ -3,9 +3,9 @@ title: "Section 8352 - Permanent exemptions"
 usc_title: 42
 usc_section: "8352"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8352"
-generated_at: "2026-12-20T13:09:36.055Z"
+generated_at: "2026-12-20T13:11:17.474Z"
 status: "active"
 ---
 

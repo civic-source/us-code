@@ -3,9 +3,9 @@ title: "Section 275 - International Hydrographic Bureau"
 usc_title: 22
 usc_section: "275"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 275"
-generated_at: "2026-12-20T13:09:09.397Z"
+generated_at: "2026-12-20T13:10:51.582Z"
 status: "active"
 ---
 

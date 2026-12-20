@@ -3,9 +3,9 @@ title: "Section 9221c - Prohibition on transactions with certain sanctioned pers
 usc_title: 22
 usc_section: "9221c"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9221c"
-generated_at: "2026-12-20T13:09:10.103Z"
+generated_at: "2026-12-20T13:10:52.206Z"
 status: "active"
 ---
 

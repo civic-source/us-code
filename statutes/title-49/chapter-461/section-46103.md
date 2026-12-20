@@ -3,9 +3,9 @@ title: "Section 46103 - Service of notice, process, and actions"
 usc_title: 49
 usc_section: "46103"
 chapter: 461
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46103"
-generated_at: "2026-12-20T13:09:42.990Z"
+generated_at: "2026-12-20T13:11:24.232Z"
 status: "active"
 ---
 

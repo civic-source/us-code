@@ -3,9 +3,9 @@ title: "Section 8723 - Imposition of sanctions with respect to purchase, subscri
 usc_title: 22
 usc_section: "8723"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8723"
-generated_at: "2026-12-20T13:09:10.083Z"
+generated_at: "2026-12-20T13:10:52.184Z"
 status: "active"
 ---
 

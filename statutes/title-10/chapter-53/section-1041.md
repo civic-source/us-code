@@ -3,9 +3,9 @@ title: "Section 1041 - Replacement of certificate of discharge"
 usc_title: 10
 usc_section: "1041"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1041"
-generated_at: "2026-12-20T13:08:51.184Z"
+generated_at: "2026-12-20T13:10:32.424Z"
 status: "active"
 ---
 

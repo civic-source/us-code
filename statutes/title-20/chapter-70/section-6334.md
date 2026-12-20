@@ -3,9 +3,9 @@ title: "Section 6334 - Concentration grants to local educational agencies"
 usc_title: 20
 usc_section: "6334"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6334"
-generated_at: "2026-12-20T13:09:01.968Z"
+generated_at: "2026-12-20T13:10:44.197Z"
 status: "active"
 ---
 

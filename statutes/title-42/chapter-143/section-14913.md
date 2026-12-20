@@ -3,9 +3,9 @@ title: "Section 14913 - Responsibilities of the Attorney General"
 usc_title: 42
 usc_section: "14913"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14913"
-generated_at: "2026-12-20T13:09:36.332Z"
+generated_at: "2026-12-20T13:11:17.783Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6083 - Repealed. Pub. L. 106–402, title IV, § 401(a), Oct. 30
 usc_title: 42
 usc_section: "6083"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6083"
-generated_at: "2026-12-20T13:09:35.814Z"
+generated_at: "2026-12-20T13:11:17.227Z"
 status: "repealed"
 ---
 

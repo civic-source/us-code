@@ -3,9 +3,9 @@ title: "Section 9819 - Evaluation of programs; implementation and funding, etc.;
 usc_title: 42
 usc_section: "9819"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9819"
-generated_at: "2026-12-20T13:09:36.112Z"
+generated_at: "2026-12-20T13:11:17.563Z"
 status: "active"
 ---
 

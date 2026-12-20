@@ -3,9 +3,9 @@ title: "Section 551 - Definitions"
 usc_title: 37
 usc_section: "551"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 551"
-generated_at: "2026-12-20T13:09:23.053Z"
+generated_at: "2026-12-20T13:11:05.367Z"
 status: "active"
 ---
 

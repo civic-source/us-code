@@ -3,9 +3,9 @@ title: "Section 13907 - Household goods agents"
 usc_title: 49
 usc_section: "13907"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 13907"
-generated_at: "2026-12-20T13:09:42.573Z"
+generated_at: "2026-12-20T13:11:23.848Z"
 status: "active"
 ---
 

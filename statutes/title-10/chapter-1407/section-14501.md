@@ -3,9 +3,9 @@ title: "Section 14501 - Failure of selection for promotion"
 usc_title: 10
 usc_section: "14501"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14501"
-generated_at: "2026-12-20T13:08:52.142Z"
+generated_at: "2026-12-20T13:10:33.372Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6932 - Farm Service Agency"
 usc_title: 7
 usc_section: "6932"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6932"
-generated_at: "2026-12-20T13:08:47.657Z"
+generated_at: "2026-12-20T13:10:29.027Z"
 status: "active"
 ---
 

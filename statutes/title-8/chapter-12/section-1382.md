@@ -3,9 +3,9 @@ title: "Section 1382 - Acceptance and administration of gifts for immigration in
 usc_title: 8
 usc_section: "1382"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1382"
-generated_at: "2026-12-20T13:08:45.363Z"
+generated_at: "2026-12-20T13:10:26.684Z"
 status: "active"
 ---
 

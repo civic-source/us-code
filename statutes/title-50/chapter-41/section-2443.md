@@ -3,9 +3,9 @@ title: "Section 2443 - Notification of employee practices affecting national sec
 usc_title: 50
 usc_section: "2443"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2443"
-generated_at: "2026-12-20T13:09:40.178Z"
+generated_at: "2026-12-20T13:11:21.036Z"
 status: "active"
 ---
 

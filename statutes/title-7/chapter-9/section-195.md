@@ -3,9 +3,9 @@ title: "Section 195 - Punishment for violation of order"
 usc_title: 7
 usc_section: "195"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 195"
-generated_at: "2026-12-20T13:08:47.209Z"
+generated_at: "2026-12-20T13:10:28.577Z"
 status: "active"
 ---
 

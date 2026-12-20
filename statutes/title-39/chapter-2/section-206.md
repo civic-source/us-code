@@ -3,9 +3,9 @@ title: "Section 206 - Advisory Council"
 usc_title: 39
 usc_section: "206"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 206"
-generated_at: "2026-12-20T13:09:25.539Z"
+generated_at: "2026-12-20T13:11:04.520Z"
 status: "active"
 ---
 

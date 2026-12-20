@@ -3,9 +3,9 @@ title: "Section 63 - Duplicate collection of statistics prohibited; access to av
 usc_title: 13
 usc_section: "63"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 63"
-generated_at: "2026-12-20T13:08:53.460Z"
+generated_at: "2026-12-20T13:10:35.074Z"
 status: "active"
 ---
 

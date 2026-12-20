@@ -3,9 +3,9 @@ title: "Section 423n - Acceptance of lands and funds; acquisition of lands"
 usc_title: 16
 usc_section: "423n"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 423n"
-generated_at: "2026-12-20T13:09:04.610Z"
+generated_at: "2026-12-20T13:10:45.932Z"
 status: "active"
 ---
 

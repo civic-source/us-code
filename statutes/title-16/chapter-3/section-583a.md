@@ -3,9 +3,9 @@ title: "Section 583a - Cooperative agreements with private owners; privileges of
 usc_title: 16
 usc_section: "583a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 583a"
-generated_at: "2026-12-20T13:09:04.793Z"
+generated_at: "2026-12-20T13:10:46.111Z"
 status: "active"
 ---
 

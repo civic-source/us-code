@@ -3,9 +3,9 @@ title: "Section 42503 - Administration"
 usc_title: 46
 usc_section: "42503"
 chapter: 425
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 42503"
-generated_at: "2026-12-20T13:09:40.994Z"
+generated_at: "2026-12-20T13:11:21.920Z"
 status: "active"
 ---
 

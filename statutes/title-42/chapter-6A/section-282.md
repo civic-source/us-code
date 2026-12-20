@@ -3,9 +3,9 @@ title: "Section 282 - Director of National Institutes of Health"
 usc_title: 42
 usc_section: "282"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 282"
-generated_at: "2026-12-20T13:09:34.057Z"
+generated_at: "2026-12-20T13:11:15.458Z"
 status: "active"
 ---
 

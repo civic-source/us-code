@@ -3,9 +3,9 @@ title: "Section 7628 - Airplane parts and accessories: civilian flying schools"
 usc_title: 10
 usc_section: "7628"
 chapter: 769
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7628"
-generated_at: "2026-12-20T13:08:51.904Z"
+generated_at: "2026-12-20T13:10:33.134Z"
 status: "active"
 ---
 

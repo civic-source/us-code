@@ -3,9 +3,9 @@ title: "Section 211 - Allowance of deductions"
 usc_title: 26
 usc_section: "211"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 211"
-generated_at: "2026-12-20T13:09:17.083Z"
+generated_at: "2026-12-20T13:10:58.430Z"
 status: "active"
 ---
 

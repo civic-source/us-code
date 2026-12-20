@@ -3,9 +3,9 @@ title: "Section 10704 - Sanctions relating to the Western Balkans"
 usc_title: 22
 usc_section: "10704"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10704"
-generated_at: "2026-12-20T13:09:10.148Z"
+generated_at: "2026-12-20T13:10:52.246Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8445 - Rights of a former spouse"
 usc_title: 5
 usc_section: "8445"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8445"
-generated_at: "2026-12-20T13:08:43.601Z"
+generated_at: "2026-12-20T13:10:25.010Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1276 - Enhanced aquifer use and recharge"
 usc_title: 33
 usc_section: "1276"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1276"
-generated_at: "2026-12-20T13:09:21.484Z"
+generated_at: "2026-12-20T13:11:03.013Z"
 status: "active"
 ---
 

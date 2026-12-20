@@ -3,9 +3,9 @@ title: "Section 5701 - Confidential nature of claims"
 usc_title: 38
 usc_section: "5701"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5701"
-generated_at: "2026-12-20T13:09:24.778Z"
+generated_at: "2026-12-20T13:11:06.802Z"
 status: "active"
 ---
 

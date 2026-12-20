@@ -3,9 +3,9 @@ title: "Section 1171 - Regular enlisted members: early discharge"
 usc_title: 10
 usc_section: "1171"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1171"
-generated_at: "2026-12-20T13:08:51.291Z"
+generated_at: "2026-12-20T13:10:32.525Z"
 status: "active"
 ---
 

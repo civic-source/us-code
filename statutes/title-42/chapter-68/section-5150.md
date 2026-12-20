@@ -3,9 +3,9 @@ title: "Section 5150 - Use of local firms and individuals"
 usc_title: 42
 usc_section: "5150"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5150"
-generated_at: "2026-12-20T13:09:35.733Z"
+generated_at: "2026-12-20T13:11:17.145Z"
 status: "active"
 ---
 

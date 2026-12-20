@@ -3,9 +3,9 @@ title: "Section 5823 - Funding for export promotion activities and capital proje
 usc_title: 22
 usc_section: "5823"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5823"
-generated_at: "2026-12-20T13:09:09.965Z"
+generated_at: "2026-12-20T13:10:52.061Z"
 status: "active"
 ---
 

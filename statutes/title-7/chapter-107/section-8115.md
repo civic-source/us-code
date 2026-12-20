@@ -3,9 +3,9 @@ title: "Section 8115 - Carbon utilization and biogas education program"
 usc_title: 7
 usc_section: "8115"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8115"
-generated_at: "2026-12-20T13:08:47.726Z"
+generated_at: "2026-12-20T13:10:29.094Z"
 status: "active"
 ---
 

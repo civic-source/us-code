@@ -3,9 +3,9 @@ title: "Section 1078 - Medical and dental care for dependents: charges"
 usc_title: 10
 usc_section: "1078"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1078"
-generated_at: "2026-12-20T13:08:51.242Z"
+generated_at: "2026-12-20T13:10:32.483Z"
 status: "active"
 ---
 

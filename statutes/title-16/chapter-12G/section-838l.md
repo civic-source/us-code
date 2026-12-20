@@ -3,9 +3,9 @@ title: "Section 838l - Bonneville Power Administration refinancing"
 usc_title: 16
 usc_section: "838l"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838l"
-generated_at: "2026-12-20T13:09:04.938Z"
+generated_at: "2026-12-20T13:10:46.228Z"
 status: "active"
 ---
 

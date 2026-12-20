@@ -3,9 +3,9 @@ title: "Section 1709 - Theft of mail matter by officer or employee"
 usc_title: 18
 usc_section: "1709"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1709"
-generated_at: "2026-12-20T13:09:02.854Z"
+generated_at: "2026-12-20T13:10:41.336Z"
 status: "active"
 ---
 

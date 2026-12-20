@@ -3,9 +3,9 @@ title: "Section 9843a - Staff qualifications and development"
 usc_title: 42
 usc_section: "9843a"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9843a"
-generated_at: "2026-12-20T13:09:36.125Z"
+generated_at: "2026-12-20T13:11:17.577Z"
 status: "active"
 ---
 

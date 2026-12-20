@@ -3,9 +3,9 @@ title: "Section 49 - Tennessee Valley Authority transfer funding"
 usc_title: 16
 usc_section: "49"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 49"
-generated_at: "2026-12-20T13:09:04.711Z"
+generated_at: "2026-12-20T13:10:46.037Z"
 status: "active"
 ---
 

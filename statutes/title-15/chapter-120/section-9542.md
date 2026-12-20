@@ -3,9 +3,9 @@ title: "Section 9542 - Agency study on alternative financing solutions"
 usc_title: 15
 usc_section: "9542"
 chapter: 120
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9542"
-generated_at: "2026-12-20T13:08:57.765Z"
+generated_at: "2026-12-20T13:10:39.144Z"
 status: "active"
 ---
 

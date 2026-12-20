@@ -3,9 +3,9 @@ title: "Section 4023 - Properties in violation of State and local law"
 usc_title: 42
 usc_section: "4023"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4023"
-generated_at: "2026-12-20T13:09:35.643Z"
+generated_at: "2026-12-20T13:11:17.055Z"
 status: "active"
 ---
 

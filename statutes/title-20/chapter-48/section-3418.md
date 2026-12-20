@@ -3,9 +3,9 @@ title: "Section 3418 - Repealed. Pub. L. 99–145, title XII, § 1204(a)(1), Nov
 usc_title: 20
 usc_section: "3418"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3418"
-generated_at: "2026-12-20T13:09:01.910Z"
+generated_at: "2026-12-20T13:10:44.137Z"
 status: "repealed"
 ---
 

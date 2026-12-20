@@ -3,9 +3,9 @@ title: "Section 8132 - Regular Navy: transfers, line and staff corps"
 usc_title: 10
 usc_section: "8132"
 chapter: 815
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8132"
-generated_at: "2026-12-20T13:08:51.932Z"
+generated_at: "2026-12-20T13:10:33.160Z"
 status: "active"
 ---
 

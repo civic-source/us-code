@@ -3,9 +3,9 @@ title: "Section 1877 - Protection of jurors"
 usc_title: 28
 usc_section: "1877"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1877"
-generated_at: "2026-12-20T13:09:12.764Z"
+generated_at: "2026-12-20T13:10:54.121Z"
 status: "active"
 ---
 

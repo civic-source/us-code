@@ -3,9 +3,9 @@ title: "Section 492a - Biennial report on the plan for the nuclear weapons stock
 usc_title: 10
 usc_section: "492a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 492a"
-generated_at: "2026-12-20T13:08:51.038Z"
+generated_at: "2026-12-20T13:10:32.257Z"
 status: "active"
 ---
 

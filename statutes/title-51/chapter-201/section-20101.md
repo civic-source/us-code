@@ -3,9 +3,9 @@ title: "Section 20101 - Short title"
 usc_title: 51
 usc_section: "20101"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20101"
-generated_at: "2026-12-20T13:09:44.873Z"
+generated_at: "2026-12-20T13:11:25.773Z"
 status: "active"
 ---
 

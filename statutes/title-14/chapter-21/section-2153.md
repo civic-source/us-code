@@ -3,9 +3,9 @@ title: "Section 2153 - Voluntary retirement after thirty years’ service"
 usc_title: 14
 usc_section: "2153"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2153"
-generated_at: "2026-12-20T13:08:53.863Z"
+generated_at: "2026-12-20T13:10:35.378Z"
 status: "active"
 ---
 

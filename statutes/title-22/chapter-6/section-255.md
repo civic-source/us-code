@@ -3,9 +3,9 @@ title: "Section 255 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff
 usc_title: 22
 usc_section: "255"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 255"
-generated_at: "2026-12-20T13:09:09.374Z"
+generated_at: "2026-12-20T13:10:51.560Z"
 status: "repealed"
 ---
 

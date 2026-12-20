@@ -3,9 +3,9 @@ title: "Section 17389 - Technology demonstration on the distribution grid"
 usc_title: 42
 usc_section: "17389"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17389"
-generated_at: "2026-12-20T13:09:36.440Z"
+generated_at: "2026-12-20T13:11:17.891Z"
 status: "active"
 ---
 

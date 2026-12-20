@@ -3,9 +3,9 @@ title: "Section 1552 - Procedure for appropriation accounts available for defini
 usc_title: 31
 usc_section: "1552"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1552"
-generated_at: "2026-12-20T13:09:20.505Z"
+generated_at: "2026-12-20T13:11:02.157Z"
 status: "active"
 ---
 

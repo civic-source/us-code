@@ -3,9 +3,9 @@ title: "Section 9417 - Degree granting authority for Air University"
 usc_title: 10
 usc_section: "9417"
 chapter: 951
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9417"
-generated_at: "2026-12-20T13:08:52.059Z"
+generated_at: "2026-12-20T13:10:33.290Z"
 status: "active"
 ---
 

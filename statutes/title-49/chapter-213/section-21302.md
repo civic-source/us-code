@@ -3,9 +3,9 @@ title: "Section 21302 - Chapter 201 accident and incident violations and chapter
 usc_title: 49
 usc_section: "21302"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 21302"
-generated_at: "2026-12-20T13:09:42.613Z"
+generated_at: "2026-12-20T13:11:23.893Z"
 status: "active"
 ---
 

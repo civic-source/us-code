@@ -3,9 +3,9 @@ title: "Section 5108 - Registration"
 usc_title: 49
 usc_section: "5108"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5108"
-generated_at: "2026-12-20T13:09:42.471Z"
+generated_at: "2026-12-20T13:11:23.725Z"
 status: "active"
 ---
 

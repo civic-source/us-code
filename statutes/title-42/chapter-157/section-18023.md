@@ -3,9 +3,9 @@ title: "Section 18023 - Special rules"
 usc_title: 42
 usc_section: "18023"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18023"
-generated_at: "2026-12-20T13:09:36.450Z"
+generated_at: "2026-12-20T13:11:17.901Z"
 status: "active"
 ---
 

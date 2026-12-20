@@ -3,9 +3,9 @@ title: "Section 719 - Comptroller General reports"
 usc_title: 31
 usc_section: "719"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 719"
-generated_at: "2026-12-20T13:09:20.459Z"
+generated_at: "2026-12-20T13:11:02.110Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1516 - Authorizations"
 usc_title: 30
 usc_section: "1516"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1516"
-generated_at: "2026-12-20T13:09:13.084Z"
+generated_at: "2026-12-20T13:10:55.475Z"
 status: "active"
 ---
 

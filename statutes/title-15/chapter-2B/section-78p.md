@@ -3,9 +3,9 @@ title: "Section 78p - Directors, officers, and principal stockholders"
 usc_title: 15
 usc_section: "78p"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78p"
-generated_at: "2026-12-20T13:08:57.198Z"
+generated_at: "2026-12-20T13:10:38.582Z"
 status: "active"
 ---
 

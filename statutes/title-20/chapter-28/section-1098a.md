@@ -3,9 +3,9 @@ title: "Section 1098a - Regional meetings and negotiated rulemaking"
 usc_title: 20
 usc_section: "1098a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1098a"
-generated_at: "2026-12-20T13:09:01.794Z"
+generated_at: "2026-12-20T13:10:43.987Z"
 status: "active"
 ---
 

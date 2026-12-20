@@ -3,9 +3,9 @@ title: "Section 536 - Income not placed on annual basis"
 usc_title: 26
 usc_section: "536"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 536"
-generated_at: "2026-12-20T13:09:17.304Z"
+generated_at: "2026-12-20T13:10:58.686Z"
 status: "active"
 ---
 

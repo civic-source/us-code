@@ -3,9 +3,9 @@ title: "Section 772 - Resurveys or retracements to mark boundaries of undisposed
 usc_title: 43
 usc_section: "772"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 772"
-generated_at: "2026-12-20T13:09:27.342Z"
+generated_at: "2026-12-20T13:11:09.360Z"
 status: "active"
 ---
 

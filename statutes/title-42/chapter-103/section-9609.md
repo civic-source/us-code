@@ -3,9 +3,9 @@ title: "Section 9609 - Civil penalties and awards"
 usc_title: 42
 usc_section: "9609"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9609"
-generated_at: "2026-12-20T13:09:36.093Z"
+generated_at: "2026-12-20T13:11:17.544Z"
 status: "active"
 ---
 

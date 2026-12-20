@@ -3,9 +3,9 @@ title: "Section 4302 - Definitions"
 usc_title: 16
 usc_section: "4302"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4302"
-generated_at: "2026-12-20T13:09:05.220Z"
+generated_at: "2026-12-20T13:10:46.495Z"
 status: "active"
 ---
 

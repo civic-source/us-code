@@ -3,9 +3,9 @@ title: "Section 12563 - Innovative and community-based service-learning programs
 usc_title: 42
 usc_section: "12563"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12563"
-generated_at: "2026-12-20T13:09:36.237Z"
+generated_at: "2026-12-20T13:11:17.689Z"
 status: "active"
 ---
 

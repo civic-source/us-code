@@ -3,9 +3,9 @@ title: "Section 3165 - Standards for granting certain authorizations"
 usc_title: 16
 usc_section: "3165"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3165"
-generated_at: "2026-12-20T13:09:05.158Z"
+generated_at: "2026-12-20T13:10:46.435Z"
 status: "active"
 ---
 

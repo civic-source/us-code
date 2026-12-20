@@ -3,9 +3,9 @@ title: "Section 8755 - Disclosures for offerors for certain shipbuilding major d
 usc_title: 10
 usc_section: "8755"
 chapter: 873
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8755"
-generated_at: "2026-12-20T13:08:52.007Z"
+generated_at: "2026-12-20T13:10:33.234Z"
 status: "active"
 ---
 

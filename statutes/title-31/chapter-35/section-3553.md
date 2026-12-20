@@ -3,9 +3,9 @@ title: "Section 3553 - Review of protests; effect on contracts pending decision"
 usc_title: 31
 usc_section: "3553"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3553"
-generated_at: "2026-12-20T13:09:20.541Z"
+generated_at: "2026-12-20T13:11:02.193Z"
 status: "active"
 ---
 

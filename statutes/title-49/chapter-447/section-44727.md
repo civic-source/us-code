@@ -3,9 +3,9 @@ title: "Section 44727 - Runway safety areas"
 usc_title: 49
 usc_section: "44727"
 chapter: 447
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44727"
-generated_at: "2026-12-20T13:09:42.888Z"
+generated_at: "2026-12-20T13:11:24.175Z"
 status: "active"
 ---
 

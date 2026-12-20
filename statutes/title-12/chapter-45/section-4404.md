@@ -3,9 +3,9 @@ title: "Section 4404 - Clearing organization netting"
 usc_title: 12
 usc_section: "4404"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4404"
-generated_at: "2026-12-20T13:08:55.714Z"
+generated_at: "2026-12-20T13:10:36.946Z"
 status: "active"
 ---
 

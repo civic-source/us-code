@@ -3,9 +3,9 @@ title: "Section 9462 - Support of athletic programs"
 usc_title: 10
 usc_section: "9462"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9462"
-generated_at: "2026-12-20T13:08:52.072Z"
+generated_at: "2026-12-20T13:10:33.299Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3526 - Vacant]"
 usc_title: 38
 usc_section: "3526"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3526"
-generated_at: "2026-12-20T13:09:24.685Z"
+generated_at: "2026-12-20T13:11:06.707Z"
 status: "active"
 ---
 

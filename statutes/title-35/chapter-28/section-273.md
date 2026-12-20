@@ -3,9 +3,9 @@ title: "Section 273 - Defense to infringement based on prior commercial use"
 usc_title: 35
 usc_section: "273"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 273"
-generated_at: "2026-12-20T13:09:20.779Z"
+generated_at: "2026-12-20T13:11:00.844Z"
 status: "active"
 ---
 

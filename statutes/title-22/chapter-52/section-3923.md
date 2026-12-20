@@ -3,9 +3,9 @@ title: "Section 3923 - Compatibility among agencies utilizing Foreign Service pe
 usc_title: 22
 usc_section: "3923"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3923"
-generated_at: "2026-12-20T13:09:09.873Z"
+generated_at: "2026-12-20T13:10:51.981Z"
 status: "active"
 ---
 

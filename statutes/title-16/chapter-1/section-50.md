@@ -3,9 +3,9 @@ title: "Section 50 - Authorization of appropriations"
 usc_title: 16
 usc_section: "50"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 50"
-generated_at: "2026-12-20T13:09:04.692Z"
+generated_at: "2026-12-20T13:10:46.016Z"
 status: "active"
 ---
 

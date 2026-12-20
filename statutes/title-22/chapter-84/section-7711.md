@@ -3,9 +3,9 @@ title: "Section 7711 - Disclosure"
 usc_title: 22
 usc_section: "7711"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7711"
-generated_at: "2026-12-20T13:09:10.051Z"
+generated_at: "2026-12-20T13:10:52.139Z"
 status: "active"
 ---
 

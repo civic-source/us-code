@@ -3,9 +3,9 @@ title: "Section 390 - Publication of international design application"
 usc_title: 35
 usc_section: "390"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 390"
-generated_at: "2026-12-20T13:09:20.814Z"
+generated_at: "2026-12-20T13:11:00.856Z"
 status: "active"
 ---
 

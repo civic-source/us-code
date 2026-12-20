@@ -3,9 +3,9 @@ title: "Section 1076e - TRICARE program: TRICARE Retired Reserve coverage for ce
 usc_title: 10
 usc_section: "1076e"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1076e"
-generated_at: "2026-12-20T13:08:51.240Z"
+generated_at: "2026-12-20T13:10:32.481Z"
 status: "active"
 ---
 

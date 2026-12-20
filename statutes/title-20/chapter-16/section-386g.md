@@ -3,9 +3,9 @@ title: "Section 386g - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [
 usc_title: 20
 usc_section: "386g"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 386g"
-generated_at: "2026-12-20T13:09:01.625Z"
+generated_at: "2026-12-20T13:10:43.755Z"
 status: "repealed"
 ---
 

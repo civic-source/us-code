@@ -3,9 +3,9 @@ title: "Section 14105 - Notice of convening of promotion board"
 usc_title: 10
 usc_section: "14105"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14105"
-generated_at: "2026-12-20T13:08:52.136Z"
+generated_at: "2026-12-20T13:10:33.367Z"
 status: "active"
 ---
 

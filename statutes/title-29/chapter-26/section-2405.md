@@ -3,9 +3,9 @@ title: "Section 2405 - Repealed. Pub. L. 105–332, § 6(b)(3), Oct. 31, 1998, 1
 usc_title: 29
 usc_section: "2405"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2405"
-generated_at: "2026-12-20T13:09:13.941Z"
+generated_at: "2026-12-20T13:10:54.973Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 504 - “Person” defined"
 usc_title: 7
 usc_section: "504"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 504"
-generated_at: "2026-12-20T13:08:47.239Z"
+generated_at: "2026-12-20T13:10:28.608Z"
 status: "active"
 ---
 

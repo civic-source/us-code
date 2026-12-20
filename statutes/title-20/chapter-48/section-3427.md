@@ -3,9 +3,9 @@ title: "Section 3427 - Coordinator for the outlying areas"
 usc_title: 20
 usc_section: "3427"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3427"
-generated_at: "2026-12-20T13:09:01.912Z"
+generated_at: "2026-12-20T13:10:44.139Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 34 - Description of vein claims on surveyed and unsurveyed lands
 usc_title: 30
 usc_section: "34"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 34"
-generated_at: "2026-12-20T13:09:13.003Z"
+generated_at: "2026-12-20T13:10:55.389Z"
 status: "active"
 ---
 

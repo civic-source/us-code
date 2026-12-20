@@ -3,9 +3,9 @@ title: "Section 504 - Administration"
 usc_title: 39
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 504"
-generated_at: "2026-12-20T13:09:25.551Z"
+generated_at: "2026-12-20T13:11:04.533Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1746a - Acquisition workforce educational partnerships"
 usc_title: 10
 usc_section: "1746a"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1746a"
-generated_at: "2026-12-20T13:08:51.399Z"
+generated_at: "2026-12-20T13:10:32.633Z"
 status: "active"
 ---
 

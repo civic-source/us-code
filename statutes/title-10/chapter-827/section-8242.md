@@ -3,9 +3,9 @@ title: "Section 8242 - Rations"
 usc_title: 10
 usc_section: "8242"
 chapter: 827
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8242"
-generated_at: "2026-12-20T13:08:51.940Z"
+generated_at: "2026-12-20T13:10:33.170Z"
 status: "active"
 ---
 

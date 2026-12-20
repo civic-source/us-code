@@ -3,9 +3,9 @@ title: "Section 11501 - Tax discrimination against rail transportation property"
 usc_title: 49
 usc_section: "11501"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11501"
-generated_at: "2026-12-20T13:09:42.559Z"
+generated_at: "2026-12-20T13:11:23.811Z"
 status: "active"
 ---
 

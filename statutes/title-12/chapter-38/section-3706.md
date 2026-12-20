@@ -3,9 +3,9 @@ title: "Section 3706 - Notice of default and foreclosure sale; condition and ter
 usc_title: 12
 usc_section: "3706"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3706"
-generated_at: "2026-12-20T13:08:55.693Z"
+generated_at: "2026-12-20T13:10:36.923Z"
 status: "active"
 ---
 

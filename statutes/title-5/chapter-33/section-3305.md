@@ -3,9 +3,9 @@ title: "Section 3305 - Competitive service; examinations; when held"
 usc_title: 5
 usc_section: "3305"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3305"
-generated_at: "2026-12-20T13:08:43.321Z"
+generated_at: "2026-12-20T13:10:24.673Z"
 status: "active"
 ---
 

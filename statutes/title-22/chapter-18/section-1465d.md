@@ -3,9 +3,9 @@ title: "Section 1465d - Assistance from other government agencies"
 usc_title: 22
 usc_section: "1465d"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1465d"
-generated_at: "2026-12-20T13:09:09.496Z"
+generated_at: "2026-12-20T13:10:51.664Z"
 status: "active"
 ---
 

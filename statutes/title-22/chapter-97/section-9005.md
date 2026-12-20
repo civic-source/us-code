@@ -3,9 +3,9 @@ title: "Section 9005 - Admissibility of documents"
 usc_title: 22
 usc_section: "9005"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9005"
-generated_at: "2026-12-20T13:09:10.097Z"
+generated_at: "2026-12-20T13:10:52.200Z"
 status: "active"
 ---
 

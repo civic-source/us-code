@@ -3,9 +3,9 @@ title: "Section 1229 - Initiation of removal proceedings"
 usc_title: 8
 usc_section: "1229"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1229"
-generated_at: "2026-12-20T13:08:45.319Z"
+generated_at: "2026-12-20T13:10:26.637Z"
 status: "active"
 ---
 

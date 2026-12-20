@@ -3,9 +3,9 @@ title: "Section 5842 - Identification of firearms"
 usc_title: 26
 usc_section: "5842"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5842"
-generated_at: "2026-12-20T13:09:17.788Z"
+generated_at: "2026-12-20T13:10:59.155Z"
 status: "active"
 ---
 

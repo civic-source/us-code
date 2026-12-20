@@ -3,9 +3,9 @@ title: "Section 5607b - Use of the National Center by Federal agency or other en
 usc_title: 20
 usc_section: "5607b"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5607b"
-generated_at: "2026-12-20T13:09:01.947Z"
+generated_at: "2026-12-20T13:10:44.176Z"
 status: "active"
 ---
 

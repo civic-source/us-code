@@ -3,9 +3,9 @@ title: "Section 8854 - Effect of failure to start proceedings"
 usc_title: 10
 usc_section: "8854"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8854"
-generated_at: "2026-12-20T13:08:52.015Z"
+generated_at: "2026-12-20T13:10:33.245Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 426h - Repealed. Pub. L. 110–114, title II, § 2038(b), Nov. 8
 usc_title: 33
 usc_section: "426h"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 426h"
-generated_at: "2026-12-20T13:09:21.380Z"
+generated_at: "2026-12-20T13:11:02.908Z"
 status: "repealed"
 ---
 

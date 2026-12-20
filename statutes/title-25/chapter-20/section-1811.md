@@ -3,9 +3,9 @@ title: "Section 1811 - Grant adjustments"
 usc_title: 25
 usc_section: "1811"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1811"
-generated_at: "2026-12-20T13:09:10.792Z"
+generated_at: "2026-12-20T13:10:48.681Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1404 - Acquisition of equipment; construction or alteration of f
 usc_title: 20
 usc_section: "1404"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1404"
-generated_at: "2026-12-20T13:09:01.850Z"
+generated_at: "2026-12-20T13:10:44.063Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 74 - Maintenance"
 usc_title: 20
 usc_section: "74"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 74"
-generated_at: "2026-12-20T13:09:01.595Z"
+generated_at: "2026-12-20T13:10:43.722Z"
 status: "active"
 ---
 

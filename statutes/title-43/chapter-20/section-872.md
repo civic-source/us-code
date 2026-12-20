@@ -3,9 +3,9 @@ title: "Section 872 - Conveyances to United States in connection with applicatio
 usc_title: 43
 usc_section: "872"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 872"
-generated_at: "2026-12-20T13:09:27.347Z"
+generated_at: "2026-12-20T13:11:09.365Z"
 status: "active"
 ---
 

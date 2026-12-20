@@ -3,9 +3,9 @@ title: "Section 6761 - Coordination with Financial Industry Regulatory Authority
 usc_title: 15
 usc_section: "6761"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6761"
-generated_at: "2026-12-20T13:08:57.690Z"
+generated_at: "2026-12-20T13:10:39.070Z"
 status: "active"
 ---
 

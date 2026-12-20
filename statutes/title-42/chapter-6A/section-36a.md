@@ -3,9 +3,9 @@ title: "Section 36a - Suicide prevention for youth"
 usc_title: 42
 usc_section: "36a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 36a"
-generated_at: "2026-12-20T13:09:34.132Z"
+generated_at: "2026-12-20T13:11:15.533Z"
 status: "active"
 ---
 

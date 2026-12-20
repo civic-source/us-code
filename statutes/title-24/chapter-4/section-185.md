@@ -3,9 +3,9 @@ title: "Section 185 - Repealed. Pub. L. 98–621, § 10(d)(1), Nov. 8, 1984, 98 
 usc_title: 24
 usc_section: "185"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 185"
-generated_at: "2026-12-20T13:09:08.046Z"
+generated_at: "2026-12-20T13:10:47.941Z"
 status: "repealed"
 ---
 

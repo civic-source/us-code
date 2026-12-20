@@ -3,9 +3,9 @@ title: "Section 9514 - Office of the Director"
 usc_title: 20
 usc_section: "9514"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9514"
-generated_at: "2026-12-20T13:09:02.059Z"
+generated_at: "2026-12-20T13:10:44.303Z"
 status: "active"
 ---
 

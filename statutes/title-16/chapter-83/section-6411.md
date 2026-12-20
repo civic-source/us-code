@@ -3,9 +3,9 @@ title: "Section 6411 - Coral reef research"
 usc_title: 16
 usc_section: "6411"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6411"
-generated_at: "2026-12-20T13:09:05.251Z"
+generated_at: "2026-12-20T13:10:46.528Z"
 status: "active"
 ---
 

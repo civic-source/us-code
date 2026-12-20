@@ -3,9 +3,9 @@ title: "Section 108 - Constitution Week"
 usc_title: 36
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 108"
-generated_at: "2026-12-20T13:09:25.259Z"
+generated_at: "2026-12-20T13:11:04.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 653a - State Directory of New Hires"
 usc_title: 42
 usc_section: "653a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 653a"
-generated_at: "2026-12-20T13:09:34.569Z"
+generated_at: "2026-12-20T13:11:15.921Z"
 status: "active"
 ---
 

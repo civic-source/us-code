@@ -3,9 +3,9 @@ title: "Section 4a - Supplemental grants for additional preventive health servic
 usc_title: 42
 usc_section: "4a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4a"
-generated_at: "2026-12-20T13:09:34.259Z"
+generated_at: "2026-12-20T13:11:15.658Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2393 - Payments in anticipation of services; withholding of paym
 usc_title: 42
 usc_section: "2393"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2393"
-generated_at: "2026-12-20T13:09:35.494Z"
+generated_at: "2026-12-20T13:11:16.914Z"
 status: "active"
 ---
 

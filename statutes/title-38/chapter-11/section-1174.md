@@ -3,9 +3,9 @@ title: "Section 1174 - Regulations regarding presumptions of service connection 
 usc_title: 38
 usc_section: "1174"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1174"
-generated_at: "2026-12-20T13:09:24.498Z"
+generated_at: "2026-12-20T13:11:06.512Z"
 status: "active"
 ---
 

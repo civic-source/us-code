@@ -3,9 +3,9 @@ title: "Section 13122 - Authority and functions"
 usc_title: 5
 usc_section: "13122"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 13122"
-generated_at: "2026-12-20T13:08:43.660Z"
+generated_at: "2026-12-20T13:10:25.063Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12709 - Energy efficiency standards"
 usc_title: 42
 usc_section: "12709"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12709"
-generated_at: "2026-12-20T13:09:36.274Z"
+generated_at: "2026-12-20T13:11:17.725Z"
 status: "active"
 ---
 

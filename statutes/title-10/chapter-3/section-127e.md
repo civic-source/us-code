@@ -3,9 +3,9 @@ title: "Section 127e - Support of special operations to combat terrorism"
 usc_title: 10
 usc_section: "127e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 127e"
-generated_at: "2026-12-20T13:08:50.932Z"
+generated_at: "2026-12-20T13:10:32.146Z"
 status: "active"
 ---
 

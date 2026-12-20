@@ -3,9 +3,9 @@ title: "Section 1983c - Provision of information to borrowers"
 usc_title: 7
 usc_section: "1983c"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1983c"
-generated_at: "2026-12-20T13:08:47.440Z"
+generated_at: "2026-12-20T13:10:28.810Z"
 status: "active"
 ---
 

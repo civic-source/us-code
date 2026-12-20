@@ -3,9 +3,9 @@ title: "Section 278h - Research program on security of computer systems"
 usc_title: 15
 usc_section: "278h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278h"
-generated_at: "2026-12-20T13:08:57.275Z"
+generated_at: "2026-12-20T13:10:38.656Z"
 status: "active"
 ---
 

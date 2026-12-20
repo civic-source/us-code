@@ -3,9 +3,9 @@ title: "Section 1222 - Availability of other remedies"
 usc_title: 5
 usc_section: "1222"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1222"
-generated_at: "2026-12-20T13:08:43.287Z"
+generated_at: "2026-12-20T13:10:24.639Z"
 status: "active"
 ---
 

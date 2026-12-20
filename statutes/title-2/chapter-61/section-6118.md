@@ -3,9 +3,9 @@ title: "Section 6118 - Long-distance telephone calls for Vice President"
 usc_title: 2
 usc_section: "6118"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6118"
-generated_at: "2026-12-20T13:08:42.317Z"
+generated_at: "2026-12-20T13:10:23.605Z"
 status: "active"
 ---
 

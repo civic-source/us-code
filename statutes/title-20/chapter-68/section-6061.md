@@ -3,9 +3,9 @@ title: "Section 6061 - School prayer"
 usc_title: 20
 usc_section: "6061"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6061"
-generated_at: "2026-12-20T13:09:01.953Z"
+generated_at: "2026-12-20T13:10:44.183Z"
 status: "active"
 ---
 

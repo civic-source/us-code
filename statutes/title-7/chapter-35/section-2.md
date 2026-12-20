@@ -3,9 +3,9 @@ title: "Section 2 - Denial of program benefits"
 usc_title: 7
 usc_section: "2"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-12-20T13:08:47.289Z"
+generated_at: "2026-12-20T13:10:28.656Z"
 status: "active"
 ---
 

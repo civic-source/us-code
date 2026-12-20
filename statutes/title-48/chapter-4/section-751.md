@@ -3,9 +3,9 @@ title: "Section 751 - Interstate commerce and certain other laws inapplicable to
 usc_title: 48
 usc_section: "751"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 751"
-generated_at: "2026-12-20T13:09:38.662Z"
+generated_at: "2026-12-20T13:11:20.091Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 136i - Use of restricted use pesticides; applicators"
 usc_title: 7
 usc_section: "136i"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 136i"
-generated_at: "2026-12-20T13:08:47.185Z"
+generated_at: "2026-12-20T13:10:28.552Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80o - Director, officers, and employees; appointment, compensati
 usc_title: 20
 usc_section: "80o"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80o"
-generated_at: "2026-12-20T13:09:01.602Z"
+generated_at: "2026-12-20T13:10:43.734Z"
 status: "active"
 ---
 

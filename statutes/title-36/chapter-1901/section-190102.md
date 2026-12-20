@@ -3,9 +3,9 @@ title: "Section 190102 - Purposes"
 usc_title: 36
 usc_section: "190102"
 chapter: 1901
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 190102"
-generated_at: "2026-12-20T13:09:25.390Z"
+generated_at: "2026-12-20T13:11:05.063Z"
 status: "active"
 ---
 

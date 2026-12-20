@@ -3,9 +3,9 @@ title: "Section 3 - Community partnership enhancement"
 usc_title: 16
 usc_section: "3"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3"
-generated_at: "2026-12-20T13:09:04.882Z"
+generated_at: "2026-12-20T13:10:46.182Z"
 status: "active"
 ---
 

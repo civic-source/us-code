@@ -3,9 +3,9 @@ title: "Section 17102 - Prohibition on acquisition or purchase of motor vehicles
 usc_title: 40
 usc_section: "17102"
 chapter: 171
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17102"
-generated_at: "2026-12-20T13:09:23.465Z"
+generated_at: "2026-12-20T13:11:07.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 649b - Selection for promotion"
 usc_title: 10
 usc_section: "649b"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 649b"
-generated_at: "2026-12-20T13:08:51.084Z"
+generated_at: "2026-12-20T13:10:32.302Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 129a - General policy for total force management"
 usc_title: 10
 usc_section: "129a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 129a"
-generated_at: "2026-12-20T13:08:50.933Z"
+generated_at: "2026-12-20T13:10:32.148Z"
 status: "active"
 ---
 

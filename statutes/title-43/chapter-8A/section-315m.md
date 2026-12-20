@@ -3,9 +3,9 @@ title: "Section 315m - Lease of isolated or disconnected tracts for grazing; pre
 usc_title: 43
 usc_section: "315m"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315m"
-generated_at: "2026-12-20T13:09:27.274Z"
+generated_at: "2026-12-20T13:11:09.293Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3133 - Exercise of rulemaking powers"
 usc_title: 15
 usc_section: "3133"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3133"
-generated_at: "2026-12-20T13:08:57.615Z"
+generated_at: "2026-12-20T13:10:38.995Z"
 status: "active"
 ---
 

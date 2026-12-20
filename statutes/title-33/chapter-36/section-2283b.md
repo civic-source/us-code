@@ -3,9 +3,9 @@ title: "Section 2283b - Clarification of mitigation authority"
 usc_title: 33
 usc_section: "2283b"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2283b"
-generated_at: "2026-12-20T13:09:21.585Z"
+generated_at: "2026-12-20T13:11:03.114Z"
 status: "active"
 ---
 

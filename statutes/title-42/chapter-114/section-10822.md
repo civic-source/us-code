@@ -3,9 +3,9 @@ title: "Section 10822 - Allotment formula and reallotments"
 usc_title: 42
 usc_section: "10822"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10822"
-generated_at: "2026-12-20T13:09:36.178Z"
+generated_at: "2026-12-20T13:11:17.630Z"
 status: "active"
 ---
 

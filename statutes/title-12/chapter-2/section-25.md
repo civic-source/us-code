@@ -3,9 +3,9 @@ title: "Section 25 - Omitted"
 usc_title: 12
 usc_section: "25"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 25"
-generated_at: "2026-12-20T13:08:55.292Z"
+generated_at: "2026-12-20T13:10:36.524Z"
 status: "omitted"
 ---
 

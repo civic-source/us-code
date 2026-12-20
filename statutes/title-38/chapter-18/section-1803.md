@@ -3,9 +3,9 @@ title: "Section 1803 - Health care"
 usc_title: 38
 usc_section: "1803"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1803"
-generated_at: "2026-12-20T13:09:24.595Z"
+generated_at: "2026-12-20T13:11:06.612Z"
 status: "active"
 ---
 

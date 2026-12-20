@@ -3,9 +3,9 @@ title: "Section 10 - Equal facilities to connecting lines; discrimination in rat
 usc_title: 47
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 10"
-generated_at: "2026-12-20T13:09:39.108Z"
+generated_at: "2026-12-20T13:11:22.297Z"
 status: "active"
 ---
 

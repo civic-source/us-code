@@ -3,9 +3,9 @@ title: "Section 2262 - Employee liability insurance on motor vehicles in foreign
 usc_title: 7
 usc_section: "2262"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2262"
-generated_at: "2026-12-20T13:08:47.534Z"
+generated_at: "2026-12-20T13:10:28.903Z"
 status: "active"
 ---
 

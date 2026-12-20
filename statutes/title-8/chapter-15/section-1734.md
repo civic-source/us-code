@@ -3,9 +3,9 @@ title: "Section 1734 - Improved training for consular officers"
 usc_title: 8
 usc_section: "1734"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1734"
-generated_at: "2026-12-20T13:08:45.396Z"
+generated_at: "2026-12-20T13:10:26.719Z"
 status: "active"
 ---
 

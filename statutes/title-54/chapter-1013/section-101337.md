@@ -3,9 +3,9 @@ title: "Section 101337 - Leasing of seasonal employee quarters"
 usc_title: 54
 usc_section: "101337"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101337"
-generated_at: "2026-12-20T13:09:44.693Z"
+generated_at: "2026-12-20T13:11:26.069Z"
 status: "active"
 ---
 

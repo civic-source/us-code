@@ -3,9 +3,9 @@ title: "Section 8905 - Democracy, civil society, governance, and technical assis
 usc_title: 22
 usc_section: "8905"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8905"
-generated_at: "2026-12-20T13:09:10.092Z"
+generated_at: "2026-12-20T13:10:52.193Z"
 status: "active"
 ---
 

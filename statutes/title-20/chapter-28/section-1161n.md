@@ -3,9 +3,9 @@ title: "Section 1161n - Statement of purpose; definition"
 usc_title: 20
 usc_section: "1161n"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1161n"
-generated_at: "2026-12-20T13:09:01.829Z"
+generated_at: "2026-12-20T13:10:44.034Z"
 status: "active"
 ---
 

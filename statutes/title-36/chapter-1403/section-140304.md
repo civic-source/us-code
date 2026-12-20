@@ -3,9 +3,9 @@ title: "Section 140304 - Exclusive right to name"
 usc_title: 36
 usc_section: "140304"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140304"
-generated_at: "2026-12-20T13:09:25.347Z"
+generated_at: "2026-12-20T13:11:05.018Z"
 status: "active"
 ---
 

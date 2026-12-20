@@ -3,9 +3,9 @@ title: "Section 6979a - Transferred"
 usc_title: 42
 usc_section: "6979a"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6979a"
-generated_at: "2026-12-20T13:09:35.909Z"
+generated_at: "2026-12-20T13:11:17.323Z"
 status: "transferred"
 ---
 

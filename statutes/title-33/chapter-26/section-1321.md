@@ -3,9 +3,9 @@ title: "Section 1321 - Oil and hazardous substance liability"
 usc_title: 33
 usc_section: "1321"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1321"
-generated_at: "2026-12-20T13:09:21.503Z"
+generated_at: "2026-12-20T13:11:03.032Z"
 status: "active"
 ---
 

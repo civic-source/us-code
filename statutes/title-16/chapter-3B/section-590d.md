@@ -3,9 +3,9 @@ title: "Section 590d - Cooperation of governmental agencies; officers and employ
 usc_title: 16
 usc_section: "590d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 590d"
-generated_at: "2026-12-20T13:09:04.796Z"
+generated_at: "2026-12-20T13:10:46.114Z"
 status: "active"
 ---
 

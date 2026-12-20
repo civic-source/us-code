@@ -3,9 +3,9 @@ title: "Section 215 - Detail of Service personnel"
 usc_title: 42
 usc_section: "215"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 215"
-generated_at: "2026-12-20T13:09:33.900Z"
+generated_at: "2026-12-20T13:11:15.277Z"
 status: "active"
 ---
 

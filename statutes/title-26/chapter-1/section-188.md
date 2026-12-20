@@ -3,9 +3,9 @@ title: "Section 188 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(13), No
 usc_title: 26
 usc_section: "188"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 188"
-generated_at: "2026-12-20T13:09:17.077Z"
+generated_at: "2026-12-20T13:10:58.424Z"
 status: "repealed"
 ---
 

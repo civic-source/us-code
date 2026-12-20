@@ -3,9 +3,9 @@ title: "Section 1004 - Computation of pay and allowances for month or part of mo
 usc_title: 37
 usc_section: "1004"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 1004"
-generated_at: "2026-12-20T13:09:23.062Z"
+generated_at: "2026-12-20T13:11:05.380Z"
 status: "active"
 ---
 

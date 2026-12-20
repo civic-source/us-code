@@ -3,9 +3,9 @@ title: "Section 12186 - Regulations"
 usc_title: 42
 usc_section: "12186"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12186"
-generated_at: "2026-12-20T13:09:36.224Z"
+generated_at: "2026-12-20T13:11:17.676Z"
 status: "active"
 ---
 

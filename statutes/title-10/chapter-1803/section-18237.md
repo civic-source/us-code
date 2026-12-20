@@ -3,9 +3,9 @@ title: "Section 18237 - Supervision of construction: compliance with State law"
 usc_title: 10
 usc_section: "18237"
 chapter: 1803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18237"
-generated_at: "2026-12-20T13:08:52.161Z"
+generated_at: "2026-12-20T13:10:33.391Z"
 status: "active"
 ---
 

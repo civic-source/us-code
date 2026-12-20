@@ -3,9 +3,9 @@ title: "Section 50106 - Studies on the operation of vessels"
 usc_title: 46
 usc_section: "50106"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50106"
-generated_at: "2026-12-20T13:09:40.998Z"
+generated_at: "2026-12-20T13:11:21.924Z"
 status: "active"
 ---
 

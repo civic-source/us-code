@@ -3,9 +3,9 @@ title: "Section 302h - Special pay: accession bonus for dental officers"
 usc_title: 37
 usc_section: "302h"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 302h"
-generated_at: "2026-12-20T13:09:22.996Z"
+generated_at: "2026-12-20T13:11:05.309Z"
 status: "active"
 ---
 

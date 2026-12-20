@@ -3,9 +3,9 @@ title: "Section 282 - Repealed. Pub. L. 93–43, § 7(a)(6), (8), (10)–(12), (
 usc_title: 24
 usc_section: "282"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 282"
-generated_at: "2026-12-20T13:09:08.051Z"
+generated_at: "2026-12-20T13:10:47.967Z"
 status: "repealed"
 ---
 

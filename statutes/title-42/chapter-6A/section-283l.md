@@ -3,9 +3,9 @@ title: "Section 283l - Construction of regional centers for research on primates
 usc_title: 42
 usc_section: "283l"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 283l"
-generated_at: "2026-12-20T13:09:34.065Z"
+generated_at: "2026-12-20T13:11:15.468Z"
 status: "active"
 ---
 

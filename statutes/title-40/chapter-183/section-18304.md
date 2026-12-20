@@ -3,9 +3,9 @@ title: "Section 18304 - Procedures for enforcement of awards"
 usc_title: 40
 usc_section: "18304"
 chapter: 183
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 18304"
-generated_at: "2026-12-20T13:09:23.470Z"
+generated_at: "2026-12-20T13:11:07.310Z"
 status: "active"
 ---
 

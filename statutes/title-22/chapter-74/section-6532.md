@@ -3,9 +3,9 @@ title: "Section 6532 - Transfer of functions"
 usc_title: 22
 usc_section: "6532"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6532"
-generated_at: "2026-12-20T13:09:09.999Z"
+generated_at: "2026-12-20T13:10:52.092Z"
 status: "active"
 ---
 

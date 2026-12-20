@@ -3,9 +3,9 @@ title: "Section 2795a - Use and transfer of items procured by Fund"
 usc_title: 22
 usc_section: "2795a"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2795a"
-generated_at: "2026-12-20T13:09:09.818Z"
+generated_at: "2026-12-20T13:10:51.938Z"
 status: "active"
 ---
 

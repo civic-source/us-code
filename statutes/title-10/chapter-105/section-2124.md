@@ -3,9 +3,9 @@ title: "Section 2124 - Members of the program: numbers appointed"
 usc_title: 10
 usc_section: "2124"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2124"
-generated_at: "2026-12-20T13:08:51.432Z"
+generated_at: "2026-12-20T13:10:32.665Z"
 status: "active"
 ---
 

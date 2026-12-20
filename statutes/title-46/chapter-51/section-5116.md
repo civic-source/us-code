@@ -3,9 +3,9 @@ title: "Section 5116 - Penalties"
 usc_title: 46
 usc_section: "5116"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 5116"
-generated_at: "2026-12-20T13:09:40.913Z"
+generated_at: "2026-12-20T13:11:21.836Z"
 status: "active"
 ---
 

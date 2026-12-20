@@ -3,9 +3,9 @@ title: "Section 3142 - Rate of wages for laborers and mechanics"
 usc_title: 40
 usc_section: "3142"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3142"
-generated_at: "2026-12-20T13:09:23.395Z"
+generated_at: "2026-12-20T13:11:07.231Z"
 status: "active"
 ---
 

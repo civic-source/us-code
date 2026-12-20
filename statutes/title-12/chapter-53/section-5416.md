@@ -3,9 +3,9 @@ title: "Section 5416 - Contracting and leasing authority"
 usc_title: 12
 usc_section: "5416"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5416"
-generated_at: "2026-12-20T13:08:55.785Z"
+generated_at: "2026-12-20T13:10:37.012Z"
 status: "active"
 ---
 

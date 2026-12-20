@@ -3,9 +3,9 @@ title: "Section 8467 - Court orders"
 usc_title: 5
 usc_section: "8467"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8467"
-generated_at: "2026-12-20T13:08:43.604Z"
+generated_at: "2026-12-20T13:10:25.012Z"
 status: "active"
 ---
 

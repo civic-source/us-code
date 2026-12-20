@@ -3,9 +3,9 @@ title: "Section 1315 - Demonstration projects"
 usc_title: 42
 usc_section: "1315"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1315"
-generated_at: "2026-12-20T13:09:34.651Z"
+generated_at: "2026-12-20T13:11:16.005Z"
 status: "active"
 ---
 

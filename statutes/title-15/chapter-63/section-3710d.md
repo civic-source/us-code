@@ -3,9 +3,9 @@ title: "Section 3710d - Employee activities"
 usc_title: 15
 usc_section: "3710d"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3710d"
-generated_at: "2026-12-20T13:08:57.632Z"
+generated_at: "2026-12-20T13:10:39.009Z"
 status: "active"
 ---
 

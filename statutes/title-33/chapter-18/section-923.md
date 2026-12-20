@@ -3,9 +3,9 @@ title: "Section 923 - Procedure before deputy commissioner or Board"
 usc_title: 33
 usc_section: "923"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 923"
-generated_at: "2026-12-20T13:09:21.453Z"
+generated_at: "2026-12-20T13:11:02.982Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9343 - Highest grade held satisfactorily: Reserve enlisted membe
 usc_title: 10
 usc_section: "9343"
 chapter: 943
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9343"
-generated_at: "2026-12-20T13:08:52.052Z"
+generated_at: "2026-12-20T13:10:33.283Z"
 status: "active"
 ---
 

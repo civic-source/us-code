@@ -3,9 +3,9 @@ title: "Section 121 - Divisional applications"
 usc_title: 35
 usc_section: "121"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 121"
-generated_at: "2026-12-20T13:09:20.764Z"
+generated_at: "2026-12-20T13:11:00.829Z"
 status: "active"
 ---
 

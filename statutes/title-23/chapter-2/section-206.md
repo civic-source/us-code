@@ -3,9 +3,9 @@ title: "Section 206 - Recreational trails program"
 usc_title: 23
 usc_section: "206"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 206"
-generated_at: "2026-12-20T13:09:07.102Z"
+generated_at: "2026-12-20T13:10:49.171Z"
 status: "active"
 ---
 

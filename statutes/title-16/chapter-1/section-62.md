@@ -3,9 +3,9 @@ title: "Section 62 - Administration of Wilderness Area"
 usc_title: 16
 usc_section: "62"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 62"
-generated_at: "2026-12-20T13:09:04.716Z"
+generated_at: "2026-12-20T13:10:46.040Z"
 status: "active"
 ---
 

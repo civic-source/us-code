@@ -3,9 +3,9 @@ title: "Section 1408 - Payment of retired or retainer pay in compliance with cou
 usc_title: 10
 usc_section: "1408"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1408"
-generated_at: "2026-12-20T13:08:51.318Z"
+generated_at: "2026-12-20T13:10:32.553Z"
 status: "active"
 ---
 

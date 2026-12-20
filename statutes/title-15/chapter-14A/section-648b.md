@@ -3,9 +3,9 @@ title: "Section 648b - Grants for SBDCs"
 usc_title: 15
 usc_section: "648b"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 648b"
-generated_at: "2026-12-20T13:08:57.368Z"
+generated_at: "2026-12-20T13:10:38.748Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 150513 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "150513"
 chapter: 1505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150513"
-generated_at: "2026-12-20T13:09:25.354Z"
+generated_at: "2026-12-20T13:11:05.026Z"
 status: "active"
 ---
 

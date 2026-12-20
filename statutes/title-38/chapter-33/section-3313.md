@@ -3,9 +3,9 @@ title: "Section 3313 - Educational assistance: amount; payment"
 usc_title: 38
 usc_section: "3313"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3313"
-generated_at: "2026-12-20T13:09:24.667Z"
+generated_at: "2026-12-20T13:11:06.687Z"
 status: "active"
 ---
 

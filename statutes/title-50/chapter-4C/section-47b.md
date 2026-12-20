@@ -3,9 +3,9 @@ title: "Section 47b - Determination by Attorney General of entitlement and amoun
 usc_title: 50
 usc_section: "47b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 47b"
-generated_at: "2026-12-20T13:09:40.038Z"
+generated_at: "2026-12-20T13:11:20.897Z"
 status: "active"
 ---
 

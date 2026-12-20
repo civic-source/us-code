@@ -3,9 +3,9 @@ title: "Section 251 - Transfer of functions"
 usc_title: 6
 usc_section: "251"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 251"
-generated_at: "2026-12-20T13:08:45.764Z"
+generated_at: "2026-12-20T13:10:27.120Z"
 status: "active"
 ---
 

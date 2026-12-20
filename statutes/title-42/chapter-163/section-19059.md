@@ -3,9 +3,9 @@ title: "Section 19059 - Sustainable chemistry research and education"
 usc_title: 42
 usc_section: "19059"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19059"
-generated_at: "2026-12-20T13:09:36.496Z"
+generated_at: "2026-12-20T13:11:17.947Z"
 status: "active"
 ---
 

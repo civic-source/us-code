@@ -3,9 +3,9 @@ title: "Section 398c - Addition of lands"
 usc_title: 16
 usc_section: "398c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 398c"
-generated_at: "2026-12-20T13:09:04.534Z"
+generated_at: "2026-12-20T13:10:45.857Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1510 - Limited jurisdiction"
 usc_title: 11
 usc_section: "1510"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1510"
-generated_at: "2026-12-20T13:08:54.172Z"
+generated_at: "2026-12-20T13:10:35.031Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8684 - Overhaul of naval vessels: competition between public and
 usc_title: 10
 usc_section: "8684"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8684"
-generated_at: "2026-12-20T13:08:51.991Z"
+generated_at: "2026-12-20T13:10:33.221Z"
 status: "active"
 ---
 

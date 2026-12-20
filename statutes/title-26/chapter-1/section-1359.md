@@ -3,9 +3,9 @@ title: "Section 1359 - Disposition of qualifying vessels"
 usc_title: 26
 usc_section: "1359"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1359"
-generated_at: "2026-12-20T13:09:17.493Z"
+generated_at: "2026-12-20T13:10:58.888Z"
 status: "active"
 ---
 

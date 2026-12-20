@@ -3,9 +3,9 @@ title: "Section 426a - Transitional provision on eligibility of uninsured indivi
 usc_title: 42
 usc_section: "426a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 426a"
-generated_at: "2026-12-20T13:09:34.517Z"
+generated_at: "2026-12-20T13:11:15.868Z"
 status: "active"
 ---
 

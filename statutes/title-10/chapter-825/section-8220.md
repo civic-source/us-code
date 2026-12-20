@@ -3,9 +3,9 @@ title: "Section 8220 - Dental services: responsibilities of senior dental office
 usc_title: 10
 usc_section: "8220"
 chapter: 825
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8220"
-generated_at: "2026-12-20T13:08:51.938Z"
+generated_at: "2026-12-20T13:10:33.166Z"
 status: "active"
 ---
 

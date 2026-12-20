@@ -3,9 +3,9 @@ title: "Section 1535 - Agency agreements"
 usc_title: 31
 usc_section: "1535"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1535"
-generated_at: "2026-12-20T13:09:20.503Z"
+generated_at: "2026-12-20T13:11:02.155Z"
 status: "active"
 ---
 

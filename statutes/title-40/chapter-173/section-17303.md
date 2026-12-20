@@ -3,9 +3,9 @@ title: "Section 17303 - Fund for the payment of Government losses in shipment"
 usc_title: 40
 usc_section: "17303"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17303"
-generated_at: "2026-12-20T13:09:23.466Z"
+generated_at: "2026-12-20T13:11:07.305Z"
 status: "active"
 ---
 

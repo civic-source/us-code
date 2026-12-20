@@ -3,9 +3,9 @@ title: "Section 5349 - Prevailing rate employees; legislative, judicial, Bureau 
 usc_title: 5
 usc_section: "5349"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5349"
-generated_at: "2026-12-20T13:08:43.408Z"
+generated_at: "2026-12-20T13:10:24.761Z"
 status: "active"
 ---
 

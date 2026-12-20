@@ -3,9 +3,9 @@ title: "Section 1396v - References to laws directly affecting medicaid program"
 usc_title: 42
 usc_section: "1396v"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396v"
-generated_at: "2026-12-20T13:09:35.159Z"
+generated_at: "2026-12-20T13:11:16.575Z"
 status: "active"
 ---
 

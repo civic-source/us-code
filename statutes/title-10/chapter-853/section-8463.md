@@ -3,9 +3,9 @@ title: "Section 8463 - Midshipmen: discharge for deficiency"
 usc_title: 10
 usc_section: "8463"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8463"
-generated_at: "2026-12-20T13:08:51.968Z"
+generated_at: "2026-12-20T13:10:33.195Z"
 status: "active"
 ---
 

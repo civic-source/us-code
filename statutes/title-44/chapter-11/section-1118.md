@@ -3,9 +3,9 @@ title: "Section 1118 - Documents beyond scope of ordinary departmental business"
 usc_title: 44
 usc_section: "1118"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1118"
-generated_at: "2026-12-20T13:09:28.204Z"
+generated_at: "2026-12-20T13:11:09.761Z"
 status: "active"
 ---
 

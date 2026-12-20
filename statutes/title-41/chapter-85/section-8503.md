@@ -3,9 +3,9 @@ title: "Section 8503 - Duties and powers of the Committee"
 usc_title: 41
 usc_section: "8503"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8503"
-generated_at: "2026-12-20T13:09:27.880Z"
+generated_at: "2026-12-20T13:11:08.720Z"
 status: "active"
 ---
 

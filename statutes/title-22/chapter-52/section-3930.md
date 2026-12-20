@@ -3,9 +3,9 @@ title: "Section 3930 - Board of Foreign Service"
 usc_title: 22
 usc_section: "3930"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3930"
-generated_at: "2026-12-20T13:09:09.874Z"
+generated_at: "2026-12-20T13:10:51.982Z"
 status: "active"
 ---
 

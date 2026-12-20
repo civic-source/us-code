@@ -3,9 +3,9 @@ title: "Section 358 - Contributions"
 usc_title: 45
 usc_section: "358"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 358"
-generated_at: "2026-12-20T13:09:36.940Z"
+generated_at: "2026-12-20T13:11:18.308Z"
 status: "active"
 ---
 

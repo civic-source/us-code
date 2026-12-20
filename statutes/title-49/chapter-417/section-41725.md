@@ -3,9 +3,9 @@ title: "Section 41725 - Prohibition on certain cell phone voice communications"
 usc_title: 49
 usc_section: "41725"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41725"
-generated_at: "2026-12-20T13:09:42.815Z"
+generated_at: "2026-12-20T13:11:24.100Z"
 status: "active"
 ---
 

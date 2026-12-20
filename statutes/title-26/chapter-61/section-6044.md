@@ -3,9 +3,9 @@ title: "Section 6044 - Returns regarding payments of patronage dividends"
 usc_title: 26
 usc_section: "6044"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6044"
-generated_at: "2026-12-20T13:09:17.811Z"
+generated_at: "2026-12-20T13:10:59.176Z"
 status: "active"
 ---
 

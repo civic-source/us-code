@@ -3,9 +3,9 @@ title: "Section 690c - Selection of Renewable Fuel Capital Investment companies"
 usc_title: 15
 usc_section: "690c"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 690c"
-generated_at: "2026-12-20T13:08:57.395Z"
+generated_at: "2026-12-20T13:10:38.773Z"
 status: "active"
 ---
 

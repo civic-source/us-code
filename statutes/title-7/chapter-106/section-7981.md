@@ -3,9 +3,9 @@ title: "Section 7981 - Milk price support program"
 usc_title: 7
 usc_section: "7981"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7981"
-generated_at: "2026-12-20T13:08:47.716Z"
+generated_at: "2026-12-20T13:10:29.082Z"
 status: "active"
 ---
 

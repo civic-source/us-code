@@ -3,9 +3,9 @@ title: "Section 7433 - Assistance to international efforts"
 usc_title: 22
 usc_section: "7433"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7433"
-generated_at: "2026-12-20T13:09:10.037Z"
+generated_at: "2026-12-20T13:10:52.126Z"
 status: "active"
 ---
 

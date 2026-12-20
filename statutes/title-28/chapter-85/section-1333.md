@@ -3,9 +3,9 @@ title: "Section 1333 - Admiralty, maritime and prize cases"
 usc_title: 28
 usc_section: "1333"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1333"
-generated_at: "2026-12-20T13:09:12.730Z"
+generated_at: "2026-12-20T13:10:54.085Z"
 status: "active"
 ---
 

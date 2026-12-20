@@ -3,9 +3,9 @@ title: "Section 1165 - Repealed. Pub. L. 98–509, title III, § 301(d), Oct. 19
 usc_title: 21
 usc_section: "1165"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1165"
-generated_at: "2026-12-20T13:09:07.976Z"
+generated_at: "2026-12-20T13:10:50.218Z"
 status: "repealed"
 ---
 

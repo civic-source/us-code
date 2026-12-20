@@ -3,9 +3,9 @@ title: "Section 1795f - Powers of Board"
 usc_title: 12
 usc_section: "1795f"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1795f"
-generated_at: "2026-12-20T13:08:55.540Z"
+generated_at: "2026-12-20T13:10:36.768Z"
 status: "active"
 ---
 

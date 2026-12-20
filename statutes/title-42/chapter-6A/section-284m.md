@@ -3,9 +3,9 @@ title: "Section 284m - Program for pediatric studies of drugs"
 usc_title: 42
 usc_section: "284m"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284m"
-generated_at: "2026-12-20T13:09:34.071Z"
+generated_at: "2026-12-20T13:11:15.474Z"
 status: "active"
 ---
 

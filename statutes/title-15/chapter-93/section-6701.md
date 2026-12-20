@@ -3,9 +3,9 @@ title: "Section 6701 - Operation of State law"
 usc_title: 15
 usc_section: "6701"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6701"
-generated_at: "2026-12-20T13:08:57.683Z"
+generated_at: "2026-12-20T13:10:39.063Z"
 status: "active"
 ---
 

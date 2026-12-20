@@ -3,9 +3,9 @@ title: "Section 40907 - Museums"
 usc_title: 51
 usc_section: "40907"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40907"
-generated_at: "2026-12-20T13:09:44.907Z"
+generated_at: "2026-12-20T13:11:25.812Z"
 status: "active"
 ---
 

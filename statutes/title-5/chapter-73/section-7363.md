@@ -3,9 +3,9 @@ title: "Section 7363 - Reports to Congress"
 usc_title: 5
 usc_section: "7363"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7363"
-generated_at: "2026-12-20T13:08:43.508Z"
+generated_at: "2026-12-20T13:10:24.859Z"
 status: "active"
 ---
 

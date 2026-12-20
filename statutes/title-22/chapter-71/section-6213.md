@@ -3,9 +3,9 @@ title: "Section 6213 - Definitions"
 usc_title: 22
 usc_section: "6213"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6213"
-generated_at: "2026-12-20T13:09:09.984Z"
+generated_at: "2026-12-20T13:10:52.082Z"
 status: "active"
 ---
 

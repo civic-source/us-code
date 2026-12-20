@@ -3,9 +3,9 @@ title: "Section 7674 - Assistance from the United States private sector to preve
 usc_title: 22
 usc_section: "7674"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7674"
-generated_at: "2026-12-20T13:09:10.049Z"
+generated_at: "2026-12-20T13:10:52.136Z"
 status: "active"
 ---
 

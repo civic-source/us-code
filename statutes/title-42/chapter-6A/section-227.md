@@ -3,9 +3,9 @@ title: "Section 227 - Transferred"
 usc_title: 42
 usc_section: "227"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 227"
-generated_at: "2026-12-20T13:09:33.903Z"
+generated_at: "2026-12-20T13:11:15.280Z"
 status: "transferred"
 ---
 

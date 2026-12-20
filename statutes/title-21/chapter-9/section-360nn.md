@@ -3,9 +3,9 @@ title: "Section 360nn - Inspection, records, and reports"
 usc_title: 21
 usc_section: "360nn"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360nn"
-generated_at: "2026-12-20T13:09:07.842Z"
+generated_at: "2026-12-20T13:10:50.089Z"
 status: "active"
 ---
 

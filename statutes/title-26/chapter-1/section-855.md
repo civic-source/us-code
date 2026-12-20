@@ -3,9 +3,9 @@ title: "Section 855 - Dividends paid by regulated investment company after close
 usc_title: 26
 usc_section: "855"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 855"
-generated_at: "2026-12-20T13:09:17.364Z"
+generated_at: "2026-12-20T13:10:58.751Z"
 status: "active"
 ---
 

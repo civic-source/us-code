@@ -3,9 +3,9 @@ title: "Section 1779 - Omitted"
 usc_title: 25
 usc_section: "1779"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1779"
-generated_at: "2026-12-20T13:09:10.786Z"
+generated_at: "2026-12-20T13:10:48.675Z"
 status: "omitted"
 ---
 

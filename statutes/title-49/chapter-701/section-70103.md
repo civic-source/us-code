@@ -3,9 +3,9 @@ title: "Section 70103 - National Multimodal Freight Network"
 usc_title: 49
 usc_section: "70103"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 70103"
-generated_at: "2026-12-20T13:09:43.094Z"
+generated_at: "2026-12-20T13:11:24.335Z"
 status: "active"
 ---
 

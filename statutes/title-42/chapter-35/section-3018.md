@@ -3,9 +3,9 @@ title: "Section 3018 - Reports to Congress"
 usc_title: 42
 usc_section: "3018"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3018"
-generated_at: "2026-12-20T13:09:35.530Z"
+generated_at: "2026-12-20T13:11:16.951Z"
 status: "active"
 ---
 

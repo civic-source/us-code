@@ -3,9 +3,9 @@ title: "Section 1424 - Eligibility for membership"
 usc_title: 12
 usc_section: "1424"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1424"
-generated_at: "2026-12-20T13:08:55.366Z"
+generated_at: "2026-12-20T13:10:36.597Z"
 status: "active"
 ---
 

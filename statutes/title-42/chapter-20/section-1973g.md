@@ -3,9 +3,9 @@ title: "Section 1973g - Repealed. Pub. L. 109–246, § 3(c), July 27, 2006, 120
 usc_title: 42
 usc_section: "1973g"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1973g"
-generated_at: "2026-12-20T13:09:35.394Z"
+generated_at: "2026-12-20T13:11:16.811Z"
 status: "repealed"
 ---
 

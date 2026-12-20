@@ -3,9 +3,9 @@ title: "Section 7842 - Eligibility for refugee or asylum consideration"
 usc_title: 22
 usc_section: "7842"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7842"
-generated_at: "2026-12-20T13:09:10.055Z"
+generated_at: "2026-12-20T13:10:52.145Z"
 status: "active"
 ---
 

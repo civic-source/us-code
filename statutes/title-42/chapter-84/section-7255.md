@@ -3,9 +3,9 @@ title: "Section 7255 - Subpoena"
 usc_title: 42
 usc_section: "7255"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7255"
-generated_at: "2026-12-20T13:09:35.930Z"
+generated_at: "2026-12-20T13:11:17.343Z"
 status: "active"
 ---
 

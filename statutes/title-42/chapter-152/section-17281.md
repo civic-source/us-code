@@ -3,9 +3,9 @@ title: "Section 17281 - National media campaign"
 usc_title: 42
 usc_section: "17281"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17281"
-generated_at: "2026-12-20T13:09:36.433Z"
+generated_at: "2026-12-20T13:11:17.884Z"
 status: "active"
 ---
 

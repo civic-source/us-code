@@ -3,9 +3,9 @@ title: "Section 1501 - Definitions"
 usc_title: 47
 usc_section: "1501"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1501"
-generated_at: "2026-12-20T13:09:39.224Z"
+generated_at: "2026-12-20T13:11:22.424Z"
 status: "active"
 ---
 

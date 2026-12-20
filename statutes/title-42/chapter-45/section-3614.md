@@ -3,9 +3,9 @@ title: "Section 3614 - Enforcement by Attorney General"
 usc_title: 42
 usc_section: "3614"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3614"
-generated_at: "2026-12-20T13:09:35.618Z"
+generated_at: "2026-12-20T13:11:17.026Z"
 status: "active"
 ---
 

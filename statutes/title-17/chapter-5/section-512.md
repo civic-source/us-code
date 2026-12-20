@@ -3,9 +3,9 @@ title: "Section 512 - Limitations on liability relating to material online"
 usc_title: 17
 usc_section: "512"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 512"
-generated_at: "2026-12-20T13:08:59.374Z"
+generated_at: "2026-12-20T13:10:40.551Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2521a - Nonpartisan appointments"
 usc_title: 22
 usc_section: "2521a"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2521a"
-generated_at: "2026-12-20T13:09:09.723Z"
+generated_at: "2026-12-20T13:10:51.857Z"
 status: "active"
 ---
 

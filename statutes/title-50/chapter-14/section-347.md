@@ -3,9 +3,9 @@ title: "Section 347 - Repealed. Apr. 19, 1946, ch. 142, 60 Stat. 96"
 usc_title: 50
 usc_section: "347"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 347"
-generated_at: "2026-12-20T13:09:40.062Z"
+generated_at: "2026-12-20T13:11:20.913Z"
 status: "repealed"
 ---
 

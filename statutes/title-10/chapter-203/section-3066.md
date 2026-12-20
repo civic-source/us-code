@@ -3,9 +3,9 @@ title: "Section 3066 - Assignment and delegation of procurement functions and re
 usc_title: 10
 usc_section: "3066"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3066"
-generated_at: "2026-12-20T13:08:51.664Z"
+generated_at: "2026-12-20T13:10:32.895Z"
 status: "active"
 ---
 

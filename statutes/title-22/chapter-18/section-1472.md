@@ -3,9 +3,9 @@ title: "Section 1472 - Department of State and other Government agencies"
 usc_title: 22
 usc_section: "1472"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1472"
-generated_at: "2026-12-20T13:09:09.499Z"
+generated_at: "2026-12-20T13:10:51.667Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1037 - Prohibited acts"
 usc_title: 21
 usc_section: "1037"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1037"
-generated_at: "2026-12-20T13:09:07.972Z"
+generated_at: "2026-12-20T13:10:50.214Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5138 - Title in trust to United States"
 usc_title: 25
 usc_section: "5138"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5138"
-generated_at: "2026-12-20T13:09:10.882Z"
+generated_at: "2026-12-20T13:10:48.767Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1130 - Effect of division on other law"
 usc_title: 41
 usc_section: "1130"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1130"
-generated_at: "2026-12-20T13:09:27.805Z"
+generated_at: "2026-12-20T13:11:08.651Z"
 status: "active"
 ---
 

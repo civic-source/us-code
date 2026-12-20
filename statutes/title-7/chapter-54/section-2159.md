@@ -3,9 +3,9 @@ title: "Section 2159 - Authority to apply for injunctions"
 usc_title: 7
 usc_section: "2159"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2159"
-generated_at: "2026-12-20T13:08:47.519Z"
+generated_at: "2026-12-20T13:10:28.890Z"
 status: "active"
 ---
 

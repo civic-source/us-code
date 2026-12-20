@@ -3,9 +3,9 @@ title: "Section 422j - Appropriations; notice to Congress of receipt of proposal
 usc_title: 43
 usc_section: "422j"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422j"
-generated_at: "2026-12-20T13:09:27.301Z"
+generated_at: "2026-12-20T13:11:09.323Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10491 - Duties"
 usc_title: 34
 usc_section: "10491"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10491"
-generated_at: "2026-12-20T13:09:19.815Z"
+generated_at: "2026-12-20T13:11:01.514Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47510 - Tradeoff allowance"
 usc_title: 49
 usc_section: "47510"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47510"
-generated_at: "2026-12-20T13:09:43.049Z"
+generated_at: "2026-12-20T13:11:24.290Z"
 status: "active"
 ---
 

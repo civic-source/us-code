@@ -3,9 +3,9 @@ title: "Section 216 - Preemption"
 usc_title: 27
 usc_section: "216"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 216"
-generated_at: "2026-12-20T13:09:13.124Z"
+generated_at: "2026-12-20T13:10:53.480Z"
 status: "active"
 ---
 

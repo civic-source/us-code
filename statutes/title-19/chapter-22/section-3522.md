@@ -3,9 +3,9 @@ title: "Section 3522 - Liquidation or reliquidation and refund of duty paid on c
 usc_title: 19
 usc_section: "3522"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3522"
-generated_at: "2026-12-20T13:09:00.332Z"
+generated_at: "2026-12-20T13:10:42.422Z"
 status: "active"
 ---
 

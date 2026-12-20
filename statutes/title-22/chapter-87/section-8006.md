@@ -3,9 +3,9 @@ title: "Section 8006 - MTCR adherent status"
 usc_title: 22
 usc_section: "8006"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8006"
-generated_at: "2026-12-20T13:09:10.059Z"
+generated_at: "2026-12-20T13:10:52.150Z"
 status: "active"
 ---
 

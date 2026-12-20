@@ -3,9 +3,9 @@ title: "Section 412 - Civil action for infringement of rights; jurisdiction"
 usc_title: 29
 usc_section: "412"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 412"
-generated_at: "2026-12-20T13:09:13.783Z"
+generated_at: "2026-12-20T13:10:54.807Z"
 status: "active"
 ---
 

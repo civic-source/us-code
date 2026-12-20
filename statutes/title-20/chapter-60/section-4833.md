@@ -3,9 +3,9 @@ title: "Section 4833 - Repealed. Pub. L. 103–382, title III, § 365, Oct. 20, 
 usc_title: 20
 usc_section: "4833"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4833"
-generated_at: "2026-12-20T13:09:01.941Z"
+generated_at: "2026-12-20T13:10:44.170Z"
 status: "repealed"
 ---
 

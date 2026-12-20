@@ -3,9 +3,9 @@ title: "Section 3743 - Eligibility for promotion"
 usc_title: 14
 usc_section: "3743"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3743"
-generated_at: "2026-12-20T13:08:53.886Z"
+generated_at: "2026-12-20T13:10:35.401Z"
 status: "active"
 ---
 

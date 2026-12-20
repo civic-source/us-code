@@ -3,9 +3,9 @@ title: "Section 1861b - Fisheries enforcement plans and reporting"
 usc_title: 16
 usc_section: "1861b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1861b"
-generated_at: "2026-12-20T13:09:05.111Z"
+generated_at: "2026-12-20T13:10:46.399Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4022 - Foreign language requirements"
 usc_title: 22
 usc_section: "4022"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4022"
-generated_at: "2026-12-20T13:09:09.886Z"
+generated_at: "2026-12-20T13:10:51.992Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4817 - Requirements to identify and control the export of emergi
 usc_title: 50
 usc_section: "4817"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4817"
-generated_at: "2026-12-20T13:09:40.386Z"
+generated_at: "2026-12-20T13:11:21.246Z"
 status: "active"
 ---
 

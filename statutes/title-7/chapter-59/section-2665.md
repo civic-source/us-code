@@ -3,9 +3,9 @@ title: "Section 2665 - Withholding funds"
 usc_title: 7
 usc_section: "2665"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2665"
-generated_at: "2026-12-20T13:08:47.551Z"
+generated_at: "2026-12-20T13:10:28.922Z"
 status: "active"
 ---
 

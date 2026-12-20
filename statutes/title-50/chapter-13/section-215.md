@@ -3,9 +3,9 @@ title: "Section 215 - Institution of confiscation proceedings"
 usc_title: 50
 usc_section: "215"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 215"
-generated_at: "2026-12-20T13:09:40.060Z"
+generated_at: "2026-12-20T13:11:20.911Z"
 status: "active"
 ---
 

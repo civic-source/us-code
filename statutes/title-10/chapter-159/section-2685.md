@@ -3,9 +3,9 @@ title: "Section 2685 - Adjustment of or surcharge on selling prices in commissar
 usc_title: 10
 usc_section: "2685"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2685"
-generated_at: "2026-12-20T13:08:51.563Z"
+generated_at: "2026-12-20T13:10:32.799Z"
 status: "active"
 ---
 

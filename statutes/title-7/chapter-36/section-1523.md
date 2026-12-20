@@ -3,9 +3,9 @@ title: "Section 1523 - Pilot programs"
 usc_title: 7
 usc_section: "1523"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1523"
-generated_at: "2026-12-20T13:08:47.360Z"
+generated_at: "2026-12-20T13:10:28.728Z"
 status: "active"
 ---
 

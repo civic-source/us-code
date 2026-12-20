@@ -3,9 +3,9 @@ title: "Section 12645e - Audits and reports"
 usc_title: 42
 usc_section: "12645e"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12645e"
-generated_at: "2026-12-20T13:09:36.258Z"
+generated_at: "2026-12-20T13:11:17.709Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7515 - Repealed. Pub. L. 94–455, title XII, § 1202(h)(4), Oct
 usc_title: 26
 usc_section: "7515"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7515"
-generated_at: "2026-12-20T13:09:17.997Z"
+generated_at: "2026-12-20T13:10:59.362Z"
 status: "repealed"
 ---
 

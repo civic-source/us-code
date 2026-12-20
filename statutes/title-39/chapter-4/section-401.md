@@ -3,9 +3,9 @@ title: "Section 401 - General powers of the Postal Service"
 usc_title: 39
 usc_section: "401"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 401"
-generated_at: "2026-12-20T13:09:25.540Z"
+generated_at: "2026-12-20T13:11:04.520Z"
 status: "active"
 ---
 

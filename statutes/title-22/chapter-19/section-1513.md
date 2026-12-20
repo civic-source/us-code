@@ -3,9 +3,9 @@ title: "Section 1513 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(4), 
 usc_title: 22
 usc_section: "1513"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1513"
-generated_at: "2026-12-20T13:09:09.502Z"
+generated_at: "2026-12-20T13:10:51.670Z"
 status: "repealed"
 ---
 

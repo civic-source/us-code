@@ -3,9 +3,9 @@ title: "Section 2083 - Capitol Preservation Fund"
 usc_title: 2
 usc_section: "2083"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2083"
-generated_at: "2026-12-20T13:08:42.270Z"
+generated_at: "2026-12-20T13:10:23.558Z"
 status: "active"
 ---
 

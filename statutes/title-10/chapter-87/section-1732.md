@@ -3,9 +3,9 @@ title: "Section 1732 - Portfolio acquisition executive"
 usc_title: 10
 usc_section: "1732"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1732"
-generated_at: "2026-12-20T13:08:51.396Z"
+generated_at: "2026-12-20T13:10:32.629Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 140 - Stephen Foster Memorial Day"
 usc_title: 36
 usc_section: "140"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140"
-generated_at: "2026-12-20T13:09:25.264Z"
+generated_at: "2026-12-20T13:11:04.931Z"
 status: "active"
 ---
 

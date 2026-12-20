@@ -3,9 +3,9 @@ title: "Section 116 - Rules for determining State and local government treatment
 usc_title: 4
 usc_section: "116"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 116"
-generated_at: "2026-12-20T13:08:41.375Z"
+generated_at: "2026-12-20T13:10:22.736Z"
 status: "active"
 ---
 

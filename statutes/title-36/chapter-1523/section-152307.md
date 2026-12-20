@@ -3,9 +3,9 @@ title: "Section 152307 - Restrictions"
 usc_title: 36
 usc_section: "152307"
 chapter: 1523
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152307"
-generated_at: "2026-12-20T13:09:25.371Z"
+generated_at: "2026-12-20T13:11:05.042Z"
 status: "active"
 ---
 

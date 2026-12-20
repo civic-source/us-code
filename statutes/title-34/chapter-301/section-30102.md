@@ -3,9 +3,9 @@ title: "Section 30102 - Development and support of cybersecurity forensic capabi
 usc_title: 34
 usc_section: "30102"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30102"
-generated_at: "2026-12-20T13:09:19.923Z"
+generated_at: "2026-12-20T13:11:01.622Z"
 status: "active"
 ---
 

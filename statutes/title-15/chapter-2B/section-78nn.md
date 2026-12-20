@@ -3,9 +3,9 @@ title: "Section 78nn - Tennessee Valley Authority"
 usc_title: 15
 usc_section: "78nn"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78nn"
-generated_at: "2026-12-20T13:08:57.215Z"
+generated_at: "2026-12-20T13:10:38.604Z"
 status: "active"
 ---
 

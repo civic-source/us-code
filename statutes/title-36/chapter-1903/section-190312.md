@@ -3,9 +3,9 @@ title: "Section 190312 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "190312"
 chapter: 1903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 190312"
-generated_at: "2026-12-20T13:09:25.392Z"
+generated_at: "2026-12-20T13:11:05.066Z"
 status: "active"
 ---
 

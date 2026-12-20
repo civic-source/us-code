@@ -3,9 +3,9 @@ title: "Section 1516 - Statistical information"
 usc_title: 15
 usc_section: "1516"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1516"
-generated_at: "2026-12-20T13:08:57.479Z"
+generated_at: "2026-12-20T13:10:38.859Z"
 status: "active"
 ---
 

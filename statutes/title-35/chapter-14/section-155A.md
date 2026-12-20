@@ -3,9 +3,9 @@ title: "Section 155A - Repealed. Pub. L. 112–29, § 20(k), Sept. 16, 2011, 125
 usc_title: 35
 usc_section: "155A"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 155A"
-generated_at: "2026-12-20T13:09:20.770Z"
+generated_at: "2026-12-20T13:11:00.835Z"
 status: "repealed"
 ---
 

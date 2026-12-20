@@ -3,9 +3,9 @@ title: "Section 20504 - Inspection, testing, and investigation"
 usc_title: 49
 usc_section: "20504"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20504"
-generated_at: "2026-12-20T13:09:42.608Z"
+generated_at: "2026-12-20T13:11:23.887Z"
 status: "active"
 ---
 

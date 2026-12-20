@@ -3,9 +3,9 @@ title: "Section 2803 - National Aquaculture Development Plan"
 usc_title: 16
 usc_section: "2803"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2803"
-generated_at: "2026-12-20T13:09:05.150Z"
+generated_at: "2026-12-20T13:10:46.425Z"
 status: "active"
 ---
 

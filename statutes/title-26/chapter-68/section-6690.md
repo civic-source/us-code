@@ -3,9 +3,9 @@ title: "Section 6690 - Fraudulent statement or failure to furnish statement to p
 usc_title: 26
 usc_section: "6690"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6690"
-generated_at: "2026-12-20T13:09:17.949Z"
+generated_at: "2026-12-20T13:10:59.311Z"
 status: "active"
 ---
 

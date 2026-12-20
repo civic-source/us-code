@@ -3,9 +3,9 @@ title: "Section 548 - Salaries"
 usc_title: 28
 usc_section: "548"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 548"
-generated_at: "2026-12-20T13:09:12.688Z"
+generated_at: "2026-12-20T13:10:54.044Z"
 status: "active"
 ---
 

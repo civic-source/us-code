@@ -3,9 +3,9 @@ title: "Section 524 - Effect of discharge"
 usc_title: 11
 usc_section: "524"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 524"
-generated_at: "2026-12-20T13:08:54.122Z"
+generated_at: "2026-12-20T13:10:34.977Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6180 - Policy of Department of Energy regarding future defense e
 usc_title: 10
 usc_section: "6180"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6180"
-generated_at: "2026-12-20T13:08:51.836Z"
+generated_at: "2026-12-20T13:10:33.065Z"
 status: "active"
 ---
 

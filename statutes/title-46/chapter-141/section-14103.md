@@ -3,9 +3,9 @@ title: "Section 14103 - Delegation of authority"
 usc_title: 46
 usc_section: "14103"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 14103"
-generated_at: "2026-12-20T13:09:40.960Z"
+generated_at: "2026-12-20T13:11:21.885Z"
 status: "active"
 ---
 

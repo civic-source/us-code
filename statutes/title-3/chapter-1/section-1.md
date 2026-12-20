@@ -3,9 +3,9 @@ title: "Section 1 - Time of appointing electors"
 usc_title: 3
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 1"
-generated_at: "2026-12-20T13:08:41.490Z"
+generated_at: "2026-12-20T13:10:22.890Z"
 status: "active"
 ---
 

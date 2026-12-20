@@ -3,9 +3,9 @@ title: "Section 280h - Grants to promote childhood nutrition and physical activi
 usc_title: 42
 usc_section: "280h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 280h"
-generated_at: "2026-12-20T13:09:34.047Z"
+generated_at: "2026-12-20T13:11:15.449Z"
 status: "active"
 ---
 

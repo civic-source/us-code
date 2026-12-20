@@ -3,9 +3,9 @@ title: "Section 276ee - Powers of board; personal liability of members; compensa
 usc_title: 22
 usc_section: "276ee"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 276ee"
-generated_at: "2026-12-20T13:09:09.400Z"
+generated_at: "2026-12-20T13:10:51.584Z"
 status: "active"
 ---
 

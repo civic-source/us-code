@@ -3,9 +3,9 @@ title: "Section 1294 - Circuits in which decisions reviewable"
 usc_title: 28
 usc_section: "1294"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1294"
-generated_at: "2026-12-20T13:09:12.725Z"
+generated_at: "2026-12-20T13:10:54.082Z"
 status: "active"
 ---
 

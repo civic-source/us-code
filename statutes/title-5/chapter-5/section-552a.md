@@ -3,9 +3,9 @@ title: "Section 552a - Records maintained on individuals"
 usc_title: 5
 usc_section: "552a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 552a"
-generated_at: "2026-12-20T13:08:43.241Z"
+generated_at: "2026-12-20T13:10:24.590Z"
 status: "active"
 ---
 

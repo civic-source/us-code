@@ -3,9 +3,9 @@ title: "Section 2160b - Authority to suspend nuclear cooperation with nations wh
 usc_title: 42
 usc_section: "2160b"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2160b"
-generated_at: "2026-12-20T13:09:35.455Z"
+generated_at: "2026-12-20T13:11:16.873Z"
 status: "active"
 ---
 

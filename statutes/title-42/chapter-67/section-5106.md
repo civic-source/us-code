@@ -3,9 +3,9 @@ title: "Section 5106 - Grants to States, Indian tribes or tribal organizations, 
 usc_title: 42
 usc_section: "5106"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5106"
-generated_at: "2026-12-20T13:09:35.717Z"
+generated_at: "2026-12-20T13:11:17.129Z"
 status: "active"
 ---
 

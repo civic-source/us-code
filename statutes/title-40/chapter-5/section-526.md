@@ -3,9 +3,9 @@ title: "Section 526 - Temporary assignment of excess real property"
 usc_title: 40
 usc_section: "526"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 526"
-generated_at: "2026-12-20T13:09:23.362Z"
+generated_at: "2026-12-20T13:11:07.197Z"
 status: "active"
 ---
 

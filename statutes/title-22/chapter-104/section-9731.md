@@ -3,9 +3,9 @@ title: "Section 9731 - Support for international election observation and democr
 usc_title: 22
 usc_section: "9731"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9731"
-generated_at: "2026-12-20T13:09:10.131Z"
+generated_at: "2026-12-20T13:10:52.230Z"
 status: "active"
 ---
 

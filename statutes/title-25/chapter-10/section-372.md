@@ -3,9 +3,9 @@ title: "Section 372 - Ascertainment of heirs of deceased allottees; settlement o
 usc_title: 25
 usc_section: "372"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 372"
-generated_at: "2026-12-20T13:09:10.695Z"
+generated_at: "2026-12-20T13:10:48.588Z"
 status: "active"
 ---
 

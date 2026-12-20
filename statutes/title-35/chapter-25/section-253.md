@@ -3,9 +3,9 @@ title: "Section 253 - Disclaimer"
 usc_title: 35
 usc_section: "253"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 253"
-generated_at: "2026-12-20T13:09:20.777Z"
+generated_at: "2026-12-20T13:11:00.842Z"
 status: "active"
 ---
 

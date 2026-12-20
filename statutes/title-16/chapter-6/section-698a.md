@@ -3,9 +3,9 @@ title: "Section 698a - Acquisition of property for Big Thicket Preserve"
 usc_title: 16
 usc_section: "698a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 698a"
-generated_at: "2026-12-20T13:09:04.841Z"
+generated_at: "2026-12-20T13:10:46.153Z"
 status: "active"
 ---
 

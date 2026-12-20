@@ -3,9 +3,9 @@ title: "Section 124 - National Freedom Day"
 usc_title: 36
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 124"
-generated_at: "2026-12-20T13:09:25.262Z"
+generated_at: "2026-12-20T13:11:04.929Z"
 status: "active"
 ---
 

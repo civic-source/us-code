@@ -3,9 +3,9 @@ title: "Section 8 - Repealed. Pub. L. 89–675, § 2(b), Oct. 15, 1966, 80 Stat.
 usc_title: 42
 usc_section: "8"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8"
-generated_at: "2026-12-20T13:09:35.354Z"
+generated_at: "2026-12-20T13:11:16.770Z"
 status: "repealed"
 ---
 

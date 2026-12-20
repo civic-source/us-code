@@ -3,9 +3,9 @@ title: "Section 4094 - Enhanced pay authority for certain research and technolog
 usc_title: 10
 usc_section: "4094"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4094"
-generated_at: "2026-12-20T13:08:51.737Z"
+generated_at: "2026-12-20T13:10:32.969Z"
 status: "active"
 ---
 

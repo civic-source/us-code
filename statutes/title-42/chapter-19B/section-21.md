@@ -3,9 +3,9 @@ title: "Section 21 - John Glenn Great Lakes basin program"
 usc_title: 42
 usc_section: "21"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 21"
-generated_at: "2026-12-20T13:09:35.393Z"
+generated_at: "2026-12-20T13:11:16.810Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3206 - Administration and enforcement"
 usc_title: 12
 usc_section: "3206"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3206"
-generated_at: "2026-12-20T13:08:55.682Z"
+generated_at: "2026-12-20T13:10:36.912Z"
 status: "active"
 ---
 

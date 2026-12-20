@@ -3,9 +3,9 @@ title: "Section 497a - Notification required for reduction or consolidation of d
 usc_title: 10
 usc_section: "497a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 497a"
-generated_at: "2026-12-20T13:08:51.041Z"
+generated_at: "2026-12-20T13:10:32.260Z"
 status: "active"
 ---
 

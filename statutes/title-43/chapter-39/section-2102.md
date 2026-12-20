@@ -3,9 +3,9 @@ title: "Section 2102 - Definitions"
 usc_title: 43
 usc_section: "2102"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2102"
-generated_at: "2026-12-20T13:09:27.445Z"
+generated_at: "2026-12-20T13:11:09.458Z"
 status: "active"
 ---
 

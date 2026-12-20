@@ -3,9 +3,9 @@ title: "Section 212 - Disposition of rights in educational awards"
 usc_title: 35
 usc_section: "212"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 212"
-generated_at: "2026-12-20T13:09:20.776Z"
+generated_at: "2026-12-20T13:11:00.842Z"
 status: "active"
 ---
 

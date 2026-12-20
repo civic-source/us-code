@@ -3,9 +3,9 @@ title: "Section 5545 - Night, standby, irregular, and hazardous duty differentia
 usc_title: 5
 usc_section: "5545"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5545"
-generated_at: "2026-12-20T13:08:43.429Z"
+generated_at: "2026-12-20T13:10:24.783Z"
 status: "active"
 ---
 

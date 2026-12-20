@@ -3,9 +3,9 @@ title: "Section 904 - Duration of protection"
 usc_title: 17
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 904"
-generated_at: "2026-12-20T13:08:59.380Z"
+generated_at: "2026-12-20T13:10:40.557Z"
 status: "active"
 ---
 

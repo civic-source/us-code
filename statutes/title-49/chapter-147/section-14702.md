@@ -3,9 +3,9 @@ title: "Section 14702 - Enforcement by the regulatory authority"
 usc_title: 49
 usc_section: "14702"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14702"
-generated_at: "2026-12-20T13:09:42.578Z"
+generated_at: "2026-12-20T13:11:23.854Z"
 status: "active"
 ---
 

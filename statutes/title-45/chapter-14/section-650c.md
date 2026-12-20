@@ -3,9 +3,9 @@ title: "Section 650c - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 S
 usc_title: 45
 usc_section: "650c"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 650c"
-generated_at: "2026-12-20T13:09:36.947Z"
+generated_at: "2026-12-20T13:11:18.319Z"
 status: "repealed"
 ---
 

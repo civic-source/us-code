@@ -3,9 +3,9 @@ title: "Section 5151 - Conversion of currency of foreign countries"
 usc_title: 31
 usc_section: "5151"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5151"
-generated_at: "2026-12-20T13:09:20.585Z"
+generated_at: "2026-12-20T13:11:02.235Z"
 status: "active"
 ---
 

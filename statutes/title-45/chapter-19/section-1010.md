@@ -3,9 +3,9 @@ title: "Section 1010 - Applicability of National Environmental Policy Act and se
 usc_title: 45
 usc_section: "1010"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1010"
-generated_at: "2026-12-20T13:09:36.973Z"
+generated_at: "2026-12-20T13:11:18.340Z"
 status: "active"
 ---
 

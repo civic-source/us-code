@@ -3,9 +3,9 @@ title: "Section 934 - Limitation on reduction in income tax liability incurred t
 usc_title: 26
 usc_section: "934"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 934"
-generated_at: "2026-12-20T13:09:17.417Z"
+generated_at: "2026-12-20T13:10:58.807Z"
 status: "active"
 ---
 

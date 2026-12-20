@@ -3,9 +3,9 @@ title: "Section 7724 - Executive Director"
 usc_title: 10
 usc_section: "7724"
 chapter: 776
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7724"
-generated_at: "2026-12-20T13:08:51.908Z"
+generated_at: "2026-12-20T13:10:33.138Z"
 status: "active"
 ---
 

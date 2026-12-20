@@ -3,9 +3,9 @@ title: "Section 6065 - Verification of returns"
 usc_title: 26
 usc_section: "6065"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6065"
-generated_at: "2026-12-20T13:09:17.830Z"
+generated_at: "2026-12-20T13:10:59.195Z"
 status: "active"
 ---
 

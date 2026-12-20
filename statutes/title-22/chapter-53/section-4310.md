@@ -3,9 +3,9 @@ title: "Section 4310 - Privileges and immunities"
 usc_title: 22
 usc_section: "4310"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4310"
-generated_at: "2026-12-20T13:09:09.924Z"
+generated_at: "2026-12-20T13:10:52.023Z"
 status: "active"
 ---
 

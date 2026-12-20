@@ -3,9 +3,9 @@ title: "Section 1229 - Modification of plan after confirmation"
 usc_title: 11
 usc_section: "1229"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1229"
-generated_at: "2026-12-20T13:08:54.165Z"
+generated_at: "2026-12-20T13:10:35.022Z"
 status: "active"
 ---
 

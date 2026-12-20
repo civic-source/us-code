@@ -3,9 +3,9 @@ title: "Section 2503 - Patents surrendered and new ones issued"
 usc_title: 43
 usc_section: "2503"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2503"
-generated_at: "2026-12-20T13:09:27.452Z"
+generated_at: "2026-12-20T13:11:09.465Z"
 status: "active"
 ---
 

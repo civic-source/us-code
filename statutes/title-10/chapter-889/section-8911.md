@@ -3,9 +3,9 @@ title: "Section 8911 - Custody of departmental records and property"
 usc_title: 10
 usc_section: "8911"
 chapter: 889
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8911"
-generated_at: "2026-12-20T13:08:52.022Z"
+generated_at: "2026-12-20T13:10:33.253Z"
 status: "active"
 ---
 

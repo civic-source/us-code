@@ -3,9 +3,9 @@ title: "Section 3865 - Establishment and purposes"
 usc_title: 16
 usc_section: "3865"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3865"
-generated_at: "2026-12-20T13:09:05.207Z"
+generated_at: "2026-12-20T13:10:46.483Z"
 status: "active"
 ---
 

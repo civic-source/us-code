@@ -3,9 +3,9 @@ title: "Section 1771 - General Accounting Office study"
 usc_title: 8
 usc_section: "1771"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1771"
-generated_at: "2026-12-20T13:08:45.397Z"
+generated_at: "2026-12-20T13:10:26.720Z"
 status: "active"
 ---
 

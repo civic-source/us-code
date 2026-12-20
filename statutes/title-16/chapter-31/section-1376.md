@@ -3,9 +3,9 @@ title: "Section 1376 - Seizure and forfeiture of cargo"
 usc_title: 16
 usc_section: "1376"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1376"
-generated_at: "2026-12-20T13:09:05.025Z"
+generated_at: "2026-12-20T13:10:46.312Z"
 status: "active"
 ---
 

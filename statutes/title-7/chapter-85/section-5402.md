@@ -3,9 +3,9 @@ title: "Section 5402 - Office of Agricultural Environmental Quality"
 usc_title: 7
 usc_section: "5402"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5402"
-generated_at: "2026-12-20T13:08:47.612Z"
+generated_at: "2026-12-20T13:10:28.981Z"
 status: "active"
 ---
 

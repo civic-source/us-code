@@ -3,9 +3,9 @@ title: "Section 46b - Repealed. Pub. L. 101–510, div. A, title XV, § 1532(b)(
 usc_title: 24
 usc_section: "46b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 46b"
-generated_at: "2026-12-20T13:09:08.043Z"
+generated_at: "2026-12-20T13:10:47.935Z"
 status: "repealed"
 ---
 

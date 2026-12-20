@@ -3,9 +3,9 @@ title: "Section 23107 - Principal office"
 usc_title: 36
 usc_section: "23107"
 chapter: 231
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 23107"
-generated_at: "2026-12-20T13:09:25.302Z"
+generated_at: "2026-12-20T13:11:04.972Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6216 - Special authority for surge capacity"
 usc_title: 22
 usc_section: "6216"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6216"
-generated_at: "2026-12-20T13:09:09.984Z"
+generated_at: "2026-12-20T13:10:52.082Z"
 status: "active"
 ---
 

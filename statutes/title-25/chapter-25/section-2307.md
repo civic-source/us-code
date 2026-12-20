@@ -3,9 +3,9 @@ title: "Section 2307 - Treatment of funds"
 usc_title: 25
 usc_section: "2307"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2307"
-generated_at: "2026-12-20T13:09:10.817Z"
+generated_at: "2026-12-20T13:10:48.703Z"
 status: "active"
 ---
 

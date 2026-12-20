@@ -3,9 +3,9 @@ title: "Section 1583 - Enticement into slavery"
 usc_title: 18
 usc_section: "1583"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1583"
-generated_at: "2026-12-20T13:09:02.847Z"
+generated_at: "2026-12-20T13:10:41.331Z"
 status: "active"
 ---
 

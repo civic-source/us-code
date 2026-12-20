@@ -3,9 +3,9 @@ title: "Section 6101 - Definitions and application"
 usc_title: 40
 usc_section: "6101"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6101"
-generated_at: "2026-12-20T13:09:23.414Z"
+generated_at: "2026-12-20T13:11:07.251Z"
 status: "active"
 ---
 

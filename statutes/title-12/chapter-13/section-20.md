@@ -3,9 +3,9 @@ title: "Section 20 - Authorization of appropriations for General and Special Ris
 usc_title: 12
 usc_section: "20"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 20"
-generated_at: "2026-12-20T13:08:55.502Z"
+generated_at: "2026-12-20T13:10:36.731Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 399a - Use of business or institutional logograms"
 usc_title: 47
 usc_section: "399a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 399a"
-generated_at: "2026-12-20T13:09:39.175Z"
+generated_at: "2026-12-20T13:11:22.370Z"
 status: "active"
 ---
 

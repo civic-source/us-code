@@ -3,9 +3,9 @@ title: "Section 1321a - Prevention of small oil spills"
 usc_title: 33
 usc_section: "1321a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1321a"
-generated_at: "2026-12-20T13:09:21.511Z"
+generated_at: "2026-12-20T13:11:03.041Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2331 - Definitions"
 usc_title: 18
 usc_section: "2331"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2331"
-generated_at: "2026-12-20T13:09:02.902Z"
+generated_at: "2026-12-20T13:10:41.383Z"
 status: "active"
 ---
 

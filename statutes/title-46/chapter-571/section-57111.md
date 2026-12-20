@@ -3,9 +3,9 @@ title: "Section 57111 - Definition of obsolete vessel"
 usc_title: 46
 usc_section: "57111"
 chapter: 571
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57111"
-generated_at: "2026-12-20T13:09:41.072Z"
+generated_at: "2026-12-20T13:11:22.001Z"
 status: "active"
 ---
 

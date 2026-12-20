@@ -3,9 +3,9 @@ title: "Section 328 - Payment for care and treatment"
 usc_title: 24
 usc_section: "328"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 328"
-generated_at: "2026-12-20T13:09:08.052Z"
+generated_at: "2026-12-20T13:10:47.969Z"
 status: "active"
 ---
 

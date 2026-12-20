@@ -3,9 +3,9 @@ title: "Section 3019 - Taxation by State, county, etc., taxing authority; Federa
 usc_title: 12
 usc_section: "3019"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3019"
-generated_at: "2026-12-20T13:08:55.675Z"
+generated_at: "2026-12-20T13:10:36.905Z"
 status: "active"
 ---
 

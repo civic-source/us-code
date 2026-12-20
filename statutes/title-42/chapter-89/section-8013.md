@@ -3,9 +3,9 @@ title: "Section 8013 - Supportive housing for persons with disabilities"
 usc_title: 42
 usc_section: "8013"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8013"
-generated_at: "2026-12-20T13:09:36.037Z"
+generated_at: "2026-12-20T13:11:17.451Z"
 status: "active"
 ---
 

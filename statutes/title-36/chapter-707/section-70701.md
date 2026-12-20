@@ -3,9 +3,9 @@ title: "Section 70701 - Organization"
 usc_title: 36
 usc_section: "70701"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70701"
-generated_at: "2026-12-20T13:09:25.330Z"
+generated_at: "2026-12-20T13:11:04.996Z"
 status: "active"
 ---
 

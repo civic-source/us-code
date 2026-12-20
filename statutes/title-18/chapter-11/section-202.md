@@ -3,9 +3,9 @@ title: "Section 202 - Definitions"
 usc_title: 18
 usc_section: "202"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 202"
-generated_at: "2026-12-20T13:09:02.743Z"
+generated_at: "2026-12-20T13:10:41.226Z"
 status: "active"
 ---
 

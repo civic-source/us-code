@@ -3,9 +3,9 @@ title: "Section 3004 - Head of an agency"
 usc_title: 10
 usc_section: "3004"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3004"
-generated_at: "2026-12-20T13:08:51.661Z"
+generated_at: "2026-12-20T13:10:32.891Z"
 status: "active"
 ---
 

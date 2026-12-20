@@ -3,9 +3,9 @@ title: "Section 6410 - Petition and review"
 usc_title: 7
 usc_section: "6410"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6410"
-generated_at: "2026-12-20T13:08:47.643Z"
+generated_at: "2026-12-20T13:10:29.011Z"
 status: "active"
 ---
 

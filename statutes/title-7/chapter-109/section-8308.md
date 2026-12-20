@@ -3,9 +3,9 @@ title: "Section 8308 - Detection, control, and eradication of diseases and pests
 usc_title: 7
 usc_section: "8308"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8308"
-generated_at: "2026-12-20T13:08:47.728Z"
+generated_at: "2026-12-20T13:10:29.096Z"
 status: "active"
 ---
 

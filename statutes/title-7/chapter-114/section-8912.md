@@ -3,9 +3,9 @@ title: "Section 8912 - Agricultural biosecurity communication center"
 usc_title: 7
 usc_section: "8912"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8912"
-generated_at: "2026-12-20T13:08:47.749Z"
+generated_at: "2026-12-20T13:10:29.112Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 634 - General powers"
 usc_title: 15
 usc_section: "634"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 634"
-generated_at: "2026-12-20T13:08:57.311Z"
+generated_at: "2026-12-20T13:10:38.688Z"
 status: "active"
 ---
 

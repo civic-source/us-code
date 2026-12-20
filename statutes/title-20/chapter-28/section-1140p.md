@@ -3,9 +3,9 @@ title: "Section 1140p - Purpose"
 usc_title: 20
 usc_section: "1140p"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1140p"
-generated_at: "2026-12-20T13:09:01.821Z"
+generated_at: "2026-12-20T13:10:44.022Z"
 status: "active"
 ---
 

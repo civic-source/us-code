@@ -3,9 +3,9 @@ title: "Section 2691 - Restoration of land used by permit or damaged by mishap; 
 usc_title: 10
 usc_section: "2691"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2691"
-generated_at: "2026-12-20T13:08:51.579Z"
+generated_at: "2026-12-20T13:10:32.814Z"
 status: "active"
 ---
 

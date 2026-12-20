@@ -3,9 +3,9 @@ title: "Section 7427 - Student eligibility forms"
 usc_title: 20
 usc_section: "7427"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7427"
-generated_at: "2026-12-20T13:09:02.016Z"
+generated_at: "2026-12-20T13:10:44.254Z"
 status: "active"
 ---
 

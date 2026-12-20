@@ -3,9 +3,9 @@ title: "Section 27 - Antioch recycled water project"
 usc_title: 43
 usc_section: "27"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 27"
-generated_at: "2026-12-20T13:09:27.292Z"
+generated_at: "2026-12-20T13:11:09.315Z"
 status: "active"
 ---
 

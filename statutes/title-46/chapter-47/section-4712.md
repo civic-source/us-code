@@ -3,9 +3,9 @@ title: "Section 4712 - Inventory of abandoned vessels"
 usc_title: 46
 usc_section: "4712"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 4712"
-generated_at: "2026-12-20T13:09:40.911Z"
+generated_at: "2026-12-20T13:11:21.834Z"
 status: "active"
 ---
 

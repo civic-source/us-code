@@ -3,9 +3,9 @@ title: "Section 1423e - Prohibition against acceptance of salary increases or ne
 usc_title: 48
 usc_section: "1423e"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1423e"
-generated_at: "2026-12-20T13:09:38.696Z"
+generated_at: "2026-12-20T13:11:20.114Z"
 status: "active"
 ---
 

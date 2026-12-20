@@ -3,9 +3,9 @@ title: "Section 15943 - Certain gathering lines located on Federal land and Indi
 usc_title: 42
 usc_section: "15943"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15943"
-generated_at: "2026-12-20T13:09:36.358Z"
+generated_at: "2026-12-20T13:11:17.809Z"
 status: "active"
 ---
 

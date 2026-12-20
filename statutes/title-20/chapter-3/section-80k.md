@@ -3,9 +3,9 @@ title: "Section 80k - Donation and transfer of lands and improvements, works of 
 usc_title: 20
 usc_section: "80k"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80k"
-generated_at: "2026-12-20T13:09:01.602Z"
+generated_at: "2026-12-20T13:10:43.733Z"
 status: "active"
 ---
 

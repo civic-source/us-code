@@ -3,9 +3,9 @@ title: "Section 42 - Court review of orders"
 usc_title: 15
 usc_section: "42"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 42"
-generated_at: "2026-12-20T13:08:57.238Z"
+generated_at: "2026-12-20T13:10:38.624Z"
 status: "active"
 ---
 

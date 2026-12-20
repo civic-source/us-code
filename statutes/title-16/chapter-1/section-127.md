@@ -3,9 +3,9 @@ title: "Section 127 - Hunting and fishing; rules and regulations; punishment"
 usc_title: 16
 usc_section: "127"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 127"
-generated_at: "2026-12-20T13:09:04.500Z"
+generated_at: "2026-12-20T13:10:45.822Z"
 status: "active"
 ---
 

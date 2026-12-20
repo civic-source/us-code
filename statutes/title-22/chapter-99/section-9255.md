@@ -3,9 +3,9 @@ title: "Section 9255 - Authority to consolidate reports"
 usc_title: 22
 usc_section: "9255"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9255"
-generated_at: "2026-12-20T13:09:10.108Z"
+generated_at: "2026-12-20T13:10:52.208Z"
 status: "active"
 ---
 

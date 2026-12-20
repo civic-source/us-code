@@ -3,9 +3,9 @@ title: "Section 3615 - Nonexclusion of other statutory rights and remedies"
 usc_title: 15
 usc_section: "3615"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3615"
-generated_at: "2026-12-20T13:08:57.625Z"
+generated_at: "2026-12-20T13:10:39.002Z"
 status: "active"
 ---
 

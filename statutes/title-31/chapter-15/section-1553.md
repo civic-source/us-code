@@ -3,9 +3,9 @@ title: "Section 1553 - Availability of appropriation accounts to pay obligations
 usc_title: 31
 usc_section: "1553"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1553"
-generated_at: "2026-12-20T13:09:20.505Z"
+generated_at: "2026-12-20T13:11:02.158Z"
 status: "active"
 ---
 

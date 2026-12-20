@@ -3,9 +3,9 @@ title: "Section 975 - Claims for losses"
 usc_title: 20
 usc_section: "975"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 975"
-generated_at: "2026-12-20T13:09:01.649Z"
+generated_at: "2026-12-20T13:10:43.787Z"
 status: "active"
 ---
 

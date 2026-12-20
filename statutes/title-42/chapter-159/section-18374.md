@@ -3,9 +3,9 @@ title: "Section 18374 - Instrument test-beds and venture class missions"
 usc_title: 42
 usc_section: "18374"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18374"
-generated_at: "2026-12-20T13:09:36.465Z"
+generated_at: "2026-12-20T13:11:17.916Z"
 status: "active"
 ---
 

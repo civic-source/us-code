@@ -3,9 +3,9 @@ title: "Section 3903 - Members of Service"
 usc_title: 22
 usc_section: "3903"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3903"
-generated_at: "2026-12-20T13:09:09.871Z"
+generated_at: "2026-12-20T13:10:51.979Z"
 status: "active"
 ---
 

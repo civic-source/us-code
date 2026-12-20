@@ -3,9 +3,9 @@ title: "Section 1141l - Assignment of an extension of protection"
 usc_title: 15
 usc_section: "1141l"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1141l"
-generated_at: "2026-12-20T13:08:57.453Z"
+generated_at: "2026-12-20T13:10:38.830Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7651b - Sulfur dioxide allowance program for existing and new un
 usc_title: 42
 usc_section: "7651b"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7651b"
-generated_at: "2026-12-20T13:09:36.010Z"
+generated_at: "2026-12-20T13:11:17.424Z"
 status: "active"
 ---
 

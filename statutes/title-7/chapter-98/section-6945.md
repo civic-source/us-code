@@ -3,9 +3,9 @@ title: "Section 6945 - Rural Development Disaster Assistance Fund"
 usc_title: 7
 usc_section: "6945"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6945"
-generated_at: "2026-12-20T13:08:47.661Z"
+generated_at: "2026-12-20T13:10:29.030Z"
 status: "active"
 ---
 

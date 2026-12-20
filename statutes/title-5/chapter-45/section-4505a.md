@@ -3,9 +3,9 @@ title: "Section 4505a - Performance-based cash awards"
 usc_title: 5
 usc_section: "4505a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4505a"
-generated_at: "2026-12-20T13:08:43.357Z"
+generated_at: "2026-12-20T13:10:24.711Z"
 status: "active"
 ---
 

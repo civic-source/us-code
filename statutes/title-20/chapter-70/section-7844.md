@@ -3,9 +3,9 @@ title: "Section 7844 - General applicability of State educational agency assuran
 usc_title: 20
 usc_section: "7844"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7844"
-generated_at: "2026-12-20T13:09:02.038Z"
+generated_at: "2026-12-20T13:10:44.277Z"
 status: "active"
 ---
 

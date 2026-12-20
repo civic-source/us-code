@@ -3,9 +3,9 @@ title: "Section 3683 - Conflicting interests"
 usc_title: 38
 usc_section: "3683"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3683"
-generated_at: "2026-12-20T13:09:24.702Z"
+generated_at: "2026-12-20T13:11:06.724Z"
 status: "active"
 ---
 

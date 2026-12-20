@@ -3,9 +3,9 @@ title: "Section 2542 - Grandfather clause"
 usc_title: 7
 usc_section: "2542"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2542"
-generated_at: "2026-12-20T13:08:47.546Z"
+generated_at: "2026-12-20T13:10:28.917Z"
 status: "active"
 ---
 

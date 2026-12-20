@@ -3,9 +3,9 @@ title: "Section 9562 - Commissioner for Education Evaluation and Regional Assist
 usc_title: 20
 usc_section: "9562"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9562"
-generated_at: "2026-12-20T13:09:02.062Z"
+generated_at: "2026-12-20T13:10:44.306Z"
 status: "active"
 ---
 

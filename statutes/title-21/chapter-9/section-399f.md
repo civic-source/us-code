@@ -3,9 +3,9 @@ title: "Section 399f - Ensuring adequate information regarding pharmaceuticals f
 usc_title: 21
 usc_section: "399f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 399f"
-generated_at: "2026-12-20T13:09:07.915Z"
+generated_at: "2026-12-20T13:10:50.160Z"
 status: "active"
 ---
 

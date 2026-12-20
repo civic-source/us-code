@@ -3,9 +3,9 @@ title: "Section 7502 - Purposes and agreements"
 usc_title: 16
 usc_section: "7502"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7502"
-generated_at: "2026-12-20T13:09:05.281Z"
+generated_at: "2026-12-20T13:10:46.559Z"
 status: "active"
 ---
 

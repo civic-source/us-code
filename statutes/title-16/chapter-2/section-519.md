@@ -3,9 +3,9 @@ title: "Section 519 - Agricultural lands included in tracts acquired; sale for h
 usc_title: 16
 usc_section: "519"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 519"
-generated_at: "2026-12-20T13:09:04.749Z"
+generated_at: "2026-12-20T13:10:46.072Z"
 status: "active"
 ---
 

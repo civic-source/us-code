@@ -3,9 +3,9 @@ title: "Section 3334a - Transfer of National Intelligence University to the Offi
 usc_title: 50
 usc_section: "3334a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334a"
-generated_at: "2026-12-20T13:09:40.270Z"
+generated_at: "2026-12-20T13:11:21.129Z"
 status: "active"
 ---
 

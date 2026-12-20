@@ -3,9 +3,9 @@ title: "Section 1957 - Engaging in monetary transactions in property derived fro
 usc_title: 18
 usc_section: "1957"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1957"
-generated_at: "2026-12-20T13:09:02.870Z"
+generated_at: "2026-12-20T13:10:41.352Z"
 status: "active"
 ---
 

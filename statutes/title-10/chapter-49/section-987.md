@@ -3,9 +3,9 @@ title: "Section 987 - Terms of consumer credit extended to members and dependent
 usc_title: 10
 usc_section: "987"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 987"
-generated_at: "2026-12-20T13:08:51.175Z"
+generated_at: "2026-12-20T13:10:32.415Z"
 status: "active"
 ---
 

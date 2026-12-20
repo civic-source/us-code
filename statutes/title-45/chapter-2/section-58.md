@@ -3,9 +3,9 @@ title: "Section 58 - Duty or liability of common carriers and rights of employee
 usc_title: 45
 usc_section: "58"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 58"
-generated_at: "2026-12-20T13:09:36.907Z"
+generated_at: "2026-12-20T13:11:18.275Z"
 status: "active"
 ---
 

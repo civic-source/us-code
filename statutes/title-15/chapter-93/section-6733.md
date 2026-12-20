@@ -3,9 +3,9 @@ title: "Section 6733 - Effect on State laws restricting redomestication"
 usc_title: 15
 usc_section: "6733"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6733"
-generated_at: "2026-12-20T13:08:57.688Z"
+generated_at: "2026-12-20T13:10:39.067Z"
 status: "active"
 ---
 

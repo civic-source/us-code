@@ -3,9 +3,9 @@ title: "Section 11274 - Federal and non-Federal share; methods of payment"
 usc_title: 34
 usc_section: "11274"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11274"
-generated_at: "2026-12-20T13:09:19.849Z"
+generated_at: "2026-12-20T13:11:01.548Z"
 status: "active"
 ---
 

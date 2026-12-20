@@ -3,9 +3,9 @@ title: "Section 8619 - Leases of waterfront property from States or municipaliti
 usc_title: 10
 usc_section: "8619"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8619"
-generated_at: "2026-12-20T13:08:51.981Z"
+generated_at: "2026-12-20T13:10:33.211Z"
 status: "active"
 ---
 

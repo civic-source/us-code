@@ -3,9 +3,9 @@ title: "Section 3018 - Hazardous material"
 usc_title: 39
 usc_section: "3018"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3018"
-generated_at: "2026-12-20T13:09:25.563Z"
+generated_at: "2026-12-20T13:11:04.546Z"
 status: "active"
 ---
 

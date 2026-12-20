@@ -3,9 +3,9 @@ title: "Section 8758 - Adjustments of loans"
 usc_title: 7
 usc_section: "8758"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8758"
-generated_at: "2026-12-20T13:08:47.746Z"
+generated_at: "2026-12-20T13:10:29.109Z"
 status: "active"
 ---
 

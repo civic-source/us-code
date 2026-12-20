@@ -3,9 +3,9 @@ title: "Section 8585 - Computation of life annuity"
 usc_title: 10
 usc_section: "8585"
 chapter: 857
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8585"
-generated_at: "2026-12-20T13:08:51.977Z"
+generated_at: "2026-12-20T13:10:33.207Z"
 status: "active"
 ---
 

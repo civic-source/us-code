@@ -3,9 +3,9 @@ title: "Section 1705 - Advocates for competition"
 usc_title: 41
 usc_section: "1705"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1705"
-generated_at: "2026-12-20T13:09:27.816Z"
+generated_at: "2026-12-20T13:11:08.660Z"
 status: "active"
 ---
 

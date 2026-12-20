@@ -3,9 +3,9 @@ title: "Section 6210 - Suspension and termination"
 usc_title: 7
 usc_section: "6210"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6210"
-generated_at: "2026-12-20T13:08:47.639Z"
+generated_at: "2026-12-20T13:10:29.007Z"
 status: "active"
 ---
 

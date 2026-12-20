@@ -3,9 +3,9 @@ title: "Section 922 - National spectrum allocation planning"
 usc_title: 47
 usc_section: "922"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 922"
-generated_at: "2026-12-20T13:09:39.209Z"
+generated_at: "2026-12-20T13:11:22.405Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70505 - Lunar outpost"
 usc_title: 51
 usc_section: "70505"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70505"
-generated_at: "2026-12-20T13:09:44.933Z"
+generated_at: "2026-12-20T13:11:25.841Z"
 status: "active"
 ---
 

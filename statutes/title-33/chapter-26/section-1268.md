@@ -3,9 +3,9 @@ title: "Section 1268 - Great Lakes"
 usc_title: 33
 usc_section: "1268"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1268"
-generated_at: "2026-12-20T13:09:21.477Z"
+generated_at: "2026-12-20T13:11:03.006Z"
 status: "active"
 ---
 

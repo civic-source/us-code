@@ -3,9 +3,9 @@ title: "Section 17054 - Biofuels distribution and advanced biofuels infrastructu
 usc_title: 42
 usc_section: "17054"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17054"
-generated_at: "2026-12-20T13:09:36.413Z"
+generated_at: "2026-12-20T13:11:17.864Z"
 status: "active"
 ---
 

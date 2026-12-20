@@ -3,9 +3,9 @@ title: "Section 12a - Ukraine debt payment relief"
 usc_title: 22
 usc_section: "12a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 12a"
-generated_at: "2026-12-20T13:09:09.387Z"
+generated_at: "2026-12-20T13:10:51.572Z"
 status: "active"
 ---
 

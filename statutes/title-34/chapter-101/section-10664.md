@@ -3,9 +3,9 @@ title: "Section 10664 - Authority to award competitive grants to address methamp
 usc_title: 34
 usc_section: "10664"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10664"
-generated_at: "2026-12-20T13:09:19.829Z"
+generated_at: "2026-12-20T13:11:01.528Z"
 status: "active"
 ---
 

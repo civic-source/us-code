@@ -3,9 +3,9 @@ title: "Section 11505 - Disposal of forfeitures"
 usc_title: 46
 usc_section: "11505"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 11505"
-generated_at: "2026-12-20T13:09:40.943Z"
+generated_at: "2026-12-20T13:11:21.871Z"
 status: "active"
 ---
 

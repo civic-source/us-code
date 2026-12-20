@@ -3,9 +3,9 @@ title: "Section 2906 - Management of the Friendship Trust Fund"
 usc_title: 22
 usc_section: "2906"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2906"
-generated_at: "2026-12-20T13:09:09.830Z"
+generated_at: "2026-12-20T13:10:51.946Z"
 status: "active"
 ---
 

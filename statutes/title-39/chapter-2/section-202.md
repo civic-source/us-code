@@ -3,9 +3,9 @@ title: "Section 202 - Board of Governors"
 usc_title: 39
 usc_section: "202"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 202"
-generated_at: "2026-12-20T13:09:25.539Z"
+generated_at: "2026-12-20T13:11:04.519Z"
 status: "active"
 ---
 

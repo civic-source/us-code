@@ -3,9 +3,9 @@ title: "Section 1605 - Alaska Native Fund"
 usc_title: 43
 usc_section: "1605"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1605"
-generated_at: "2026-12-20T13:09:27.399Z"
+generated_at: "2026-12-20T13:11:09.413Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1671d - Final determinations"
 usc_title: 19
 usc_section: "1671d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1671d"
-generated_at: "2026-12-20T13:09:00.183Z"
+generated_at: "2026-12-20T13:10:42.274Z"
 status: "active"
 ---
 

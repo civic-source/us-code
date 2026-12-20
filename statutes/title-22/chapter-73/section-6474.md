@@ -3,9 +3,9 @@ title: "Section 6474 - Studies on effect of expedited removal provisions on asyl
 usc_title: 22
 usc_section: "6474"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6474"
-generated_at: "2026-12-20T13:09:09.997Z"
+generated_at: "2026-12-20T13:10:52.091Z"
 status: "active"
 ---
 

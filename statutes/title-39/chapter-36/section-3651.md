@@ -3,9 +3,9 @@ title: "Section 3651 - Annual reports by the Commission"
 usc_title: 39
 usc_section: "3651"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3651"
-generated_at: "2026-12-20T13:09:25.571Z"
+generated_at: "2026-12-20T13:11:04.555Z"
 status: "active"
 ---
 

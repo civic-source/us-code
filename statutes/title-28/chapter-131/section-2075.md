@@ -3,9 +3,9 @@ title: "Section 2075 - Bankruptcy rules"
 usc_title: 28
 usc_section: "2075"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2075"
-generated_at: "2026-12-20T13:09:12.773Z"
+generated_at: "2026-12-20T13:10:54.132Z"
 status: "active"
 ---
 

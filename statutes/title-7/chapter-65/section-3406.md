@@ -3,9 +3,9 @@ title: "Section 3406 - Exemption for retail bakers"
 usc_title: 7
 usc_section: "3406"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3406"
-generated_at: "2026-12-20T13:08:47.587Z"
+generated_at: "2026-12-20T13:10:28.958Z"
 status: "active"
 ---
 

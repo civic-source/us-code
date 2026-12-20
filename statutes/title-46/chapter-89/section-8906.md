@@ -3,9 +3,9 @@ title: "Section 8906 - Penalty"
 usc_title: 46
 usc_section: "8906"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 8906"
-generated_at: "2026-12-20T13:09:40.931Z"
+generated_at: "2026-12-20T13:11:21.858Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 53706 - Eligible purposes of obligations"
 usc_title: 46
 usc_section: "53706"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53706"
-generated_at: "2026-12-20T13:09:41.041Z"
+generated_at: "2026-12-20T13:11:21.968Z"
 status: "active"
 ---
 

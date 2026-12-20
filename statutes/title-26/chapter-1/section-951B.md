@@ -3,9 +3,9 @@ title: "Section 951B - Amounts included in gross income of foreign controlled Un
 usc_title: 26
 usc_section: "951B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 951B"
-generated_at: "2026-12-20T13:09:17.419Z"
+generated_at: "2026-12-20T13:10:58.809Z"
 status: "active"
 ---
 

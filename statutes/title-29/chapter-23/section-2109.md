@@ -3,9 +3,9 @@ title: "Section 2109 - Report on employment and international competitiveness"
 usc_title: 29
 usc_section: "2109"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2109"
-generated_at: "2026-12-20T13:09:13.940Z"
+generated_at: "2026-12-20T13:10:54.972Z"
 status: "active"
 ---
 

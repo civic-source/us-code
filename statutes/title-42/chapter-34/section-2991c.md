@@ -3,9 +3,9 @@ title: "Section 2991c - Technical assistance and training"
 usc_title: 42
 usc_section: "2991c"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2991c"
-generated_at: "2026-12-20T13:09:35.515Z"
+generated_at: "2026-12-20T13:11:16.935Z"
 status: "active"
 ---
 

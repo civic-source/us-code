@@ -3,9 +3,9 @@ title: "Section 205 - Display of license in pharmacy"
 usc_title: 21
 usc_section: "205"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 205"
-generated_at: "2026-12-20T13:09:07.746Z"
+generated_at: "2026-12-20T13:10:49.926Z"
 status: "active"
 ---
 

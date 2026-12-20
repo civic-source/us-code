@@ -3,9 +3,9 @@ title: "Section 1613a - Appellate jurisdiction of District Court; procedure; rev
 usc_title: 48
 usc_section: "1613a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1613a"
-generated_at: "2026-12-20T13:09:38.708Z"
+generated_at: "2026-12-20T13:11:20.128Z"
 status: "active"
 ---
 

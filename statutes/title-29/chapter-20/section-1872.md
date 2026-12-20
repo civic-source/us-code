@@ -3,9 +3,9 @@ title: "Section 1872 - Transition provision"
 usc_title: 29
 usc_section: "1872"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1872"
-generated_at: "2026-12-20T13:09:13.937Z"
+generated_at: "2026-12-20T13:10:54.968Z"
 status: "active"
 ---
 

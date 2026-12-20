@@ -3,9 +3,9 @@ title: "Section 3748 - Penalties for submission of cost known as not allowable"
 usc_title: 10
 usc_section: "3748"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3748"
-generated_at: "2026-12-20T13:08:51.702Z"
+generated_at: "2026-12-20T13:10:32.934Z"
 status: "active"
 ---
 

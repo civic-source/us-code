@@ -3,9 +3,9 @@ title: "Section 2715b - Notification of next of kin; reports of death"
 usc_title: 22
 usc_section: "2715b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2715b"
-generated_at: "2026-12-20T13:09:09.777Z"
+generated_at: "2026-12-20T13:10:51.902Z"
 status: "active"
 ---
 

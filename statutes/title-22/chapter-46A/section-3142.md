@@ -3,9 +3,9 @@ title: "Section 3142 - Report by Secretary of Commerce"
 usc_title: 22
 usc_section: "3142"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3142"
-generated_at: "2026-12-20T13:09:09.833Z"
+generated_at: "2026-12-20T13:10:51.949Z"
 status: "active"
 ---
 

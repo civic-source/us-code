@@ -3,9 +3,9 @@ title: "Section 16981 - Transferred"
 usc_title: 42
 usc_section: "16981"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16981"
-generated_at: "2026-12-20T13:09:36.410Z"
+generated_at: "2026-12-20T13:11:17.860Z"
 status: "transferred"
 ---
 

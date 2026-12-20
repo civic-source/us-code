@@ -3,9 +3,9 @@ title: "Section 1304 - Reservation of right to amend or repeal"
 usc_title: 42
 usc_section: "1304"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1304"
-generated_at: "2026-12-20T13:09:34.640Z"
+generated_at: "2026-12-20T13:11:15.994Z"
 status: "active"
 ---
 

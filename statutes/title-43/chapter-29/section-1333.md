@@ -3,9 +3,9 @@ title: "Section 1333 - Laws and regulations governing lands"
 usc_title: 43
 usc_section: "1333"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1333"
-generated_at: "2026-12-20T13:09:27.366Z"
+generated_at: "2026-12-20T13:11:09.381Z"
 status: "active"
 ---
 

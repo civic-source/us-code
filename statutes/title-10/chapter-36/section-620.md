@@ -3,9 +3,9 @@ title: "Section 620 - Active-duty lists"
 usc_title: 10
 usc_section: "620"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 620"
-generated_at: "2026-12-20T13:08:51.075Z"
+generated_at: "2026-12-20T13:10:32.294Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3114 - Declaration of taking"
 usc_title: 40
 usc_section: "3114"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3114"
-generated_at: "2026-12-20T13:09:23.393Z"
+generated_at: "2026-12-20T13:11:07.229Z"
 status: "active"
 ---
 

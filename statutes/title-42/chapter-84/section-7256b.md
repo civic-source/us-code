@@ -3,9 +3,9 @@ title: "Section 7256b - Transferred"
 usc_title: 42
 usc_section: "7256b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7256b"
-generated_at: "2026-12-20T13:09:35.931Z"
+generated_at: "2026-12-20T13:11:17.344Z"
 status: "transferred"
 ---
 

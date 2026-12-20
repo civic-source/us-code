@@ -3,9 +3,9 @@ title: "Section 15733 - Northern Border Regional Commission"
 usc_title: 40
 usc_section: "15733"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 15733"
-generated_at: "2026-12-20T13:09:23.464Z"
+generated_at: "2026-12-20T13:11:07.303Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21752 - Best practices and model legislation for guardianship pr
 usc_title: 34
 usc_section: "21752"
 chapter: 217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21752"
-generated_at: "2026-12-20T13:09:19.922Z"
+generated_at: "2026-12-20T13:11:01.621Z"
 status: "active"
 ---
 

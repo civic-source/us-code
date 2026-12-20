@@ -3,9 +3,9 @@ title: "Section 812 - Schedules of controlled substances"
 usc_title: 21
 usc_section: "812"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 812"
-generated_at: "2026-12-20T13:09:07.939Z"
+generated_at: "2026-12-20T13:10:50.182Z"
 status: "active"
 ---
 

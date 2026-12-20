@@ -3,9 +3,9 @@ title: "Section 20112 - Functions of the Administration"
 usc_title: 51
 usc_section: "20112"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20112"
-generated_at: "2026-12-20T13:09:44.878Z"
+generated_at: "2026-12-20T13:11:25.778Z"
 status: "active"
 ---
 

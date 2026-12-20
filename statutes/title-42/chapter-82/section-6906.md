@@ -3,9 +3,9 @@ title: "Section 6906 - Financial disclosure"
 usc_title: 42
 usc_section: "6906"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6906"
-generated_at: "2026-12-20T13:09:35.892Z"
+generated_at: "2026-12-20T13:11:17.305Z"
 status: "active"
 ---
 

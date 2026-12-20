@@ -3,9 +3,9 @@ title: "Section 101301 - Maintenance management system"
 usc_title: 54
 usc_section: "101301"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101301"
-generated_at: "2026-12-20T13:09:44.685Z"
+generated_at: "2026-12-20T13:11:26.067Z"
 status: "active"
 ---
 

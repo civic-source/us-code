@@ -3,9 +3,9 @@ title: "Section 14507 - Removal from the reserve active-status list for years of
 usc_title: 10
 usc_section: "14507"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14507"
-generated_at: "2026-12-20T13:08:52.147Z"
+generated_at: "2026-12-20T13:10:33.374Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16391a - Technology transfer reports and evaluation"
 usc_title: 42
 usc_section: "16391a"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16391a"
-generated_at: "2026-12-20T13:09:36.397Z"
+generated_at: "2026-12-20T13:11:17.847Z"
 status: "active"
 ---
 

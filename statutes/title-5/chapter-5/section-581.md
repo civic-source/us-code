@@ -3,9 +3,9 @@ title: "Section 581 - Judicial Review 1 1 So in original. Probably should not be
 usc_title: 5
 usc_section: "581"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 581"
-generated_at: "2026-12-20T13:08:43.252Z"
+generated_at: "2026-12-20T13:10:24.600Z"
 status: "active"
 ---
 

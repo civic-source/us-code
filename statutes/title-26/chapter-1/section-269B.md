@@ -3,9 +3,9 @@ title: "Section 269B - Stapled entities"
 usc_title: 26
 usc_section: "269B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 269B"
-generated_at: "2026-12-20T13:09:17.110Z"
+generated_at: "2026-12-20T13:10:58.458Z"
 status: "active"
 ---
 

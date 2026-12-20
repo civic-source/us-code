@@ -3,9 +3,9 @@ title: "Section 1328 - Enforcement by Treasury and Postal Service"
 usc_title: 17
 usc_section: "1328"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1328"
-generated_at: "2026-12-20T13:08:59.386Z"
+generated_at: "2026-12-20T13:10:40.566Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1388 - Utilization of local agencies"
 usc_title: 7
 usc_section: "1388"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1388"
-generated_at: "2026-12-20T13:08:47.314Z"
+generated_at: "2026-12-20T13:10:28.682Z"
 status: "active"
 ---
 

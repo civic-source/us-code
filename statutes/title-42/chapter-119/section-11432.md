@@ -3,9 +3,9 @@ title: "Section 11432 - Grants for State and local activities for the education 
 usc_title: 42
 usc_section: "11432"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11432"
-generated_at: "2026-12-20T13:09:36.202Z"
+generated_at: "2026-12-20T13:11:17.655Z"
 status: "active"
 ---
 

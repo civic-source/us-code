@@ -3,9 +3,9 @@ title: "Section 22104 - Powers"
 usc_title: 36
 usc_section: "22104"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22104"
-generated_at: "2026-12-20T13:09:25.294Z"
+generated_at: "2026-12-20T13:11:04.964Z"
 status: "active"
 ---
 

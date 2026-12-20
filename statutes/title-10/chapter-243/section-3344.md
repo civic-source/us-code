@@ -3,9 +3,9 @@ title: "Section 3344 - Disclosure of identity of contractor"
 usc_title: 10
 usc_section: "3344"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3344"
-generated_at: "2026-12-20T13:08:51.683Z"
+generated_at: "2026-12-20T13:10:32.912Z"
 status: "active"
 ---
 

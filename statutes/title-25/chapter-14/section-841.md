@@ -3,9 +3,9 @@ title: "Section 841 - Repealed. Pub. L. 95–281, § 1(b)(3), May 15, 1978, 92 S
 usc_title: 25
 usc_section: "841"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 841"
-generated_at: "2026-12-20T13:09:10.726Z"
+generated_at: "2026-12-20T13:10:48.617Z"
 status: "repealed"
 ---
 

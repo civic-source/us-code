@@ -3,9 +3,9 @@ title: "Section 7447A - Retirement for special trial judges"
 usc_title: 26
 usc_section: "7447A"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7447A"
-generated_at: "2026-12-20T13:09:17.985Z"
+generated_at: "2026-12-20T13:10:59.348Z"
 status: "active"
 ---
 

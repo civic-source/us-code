@@ -3,9 +3,9 @@ title: "Section 602 - Eligible States; State plan"
 usc_title: 42
 usc_section: "602"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 602"
-generated_at: "2026-12-20T13:09:34.529Z"
+generated_at: "2026-12-20T13:11:15.880Z"
 status: "active"
 ---
 

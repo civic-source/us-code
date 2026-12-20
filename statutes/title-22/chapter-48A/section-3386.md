@@ -3,9 +3,9 @@ title: "Section 3386 - Taiwan fellows on detail from Government service"
 usc_title: 22
 usc_section: "3386"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3386"
-generated_at: "2026-12-20T13:09:09.847Z"
+generated_at: "2026-12-20T13:10:51.960Z"
 status: "active"
 ---
 

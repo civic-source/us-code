@@ -3,9 +3,9 @@ title: "Section 1135a - Institutional eligibility"
 usc_title: 20
 usc_section: "1135a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1135a"
-generated_at: "2026-12-20T13:09:01.812Z"
+generated_at: "2026-12-20T13:10:44.013Z"
 status: "active"
 ---
 

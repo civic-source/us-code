@@ -3,9 +3,9 @@ title: "Section 905a - Transferred"
 usc_title: 42
 usc_section: "905a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 905a"
-generated_at: "2026-12-20T13:09:34.624Z"
+generated_at: "2026-12-20T13:11:15.977Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 561a - Contributions from local interests; reduction to meet low
 usc_title: 33
 usc_section: "561a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 561a"
-generated_at: "2026-12-20T13:09:21.401Z"
+generated_at: "2026-12-20T13:11:02.929Z"
 status: "active"
 ---
 

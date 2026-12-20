@@ -3,9 +3,9 @@ title: "Section 1310 - American agriculture protection program"
 usc_title: 7
 usc_section: "1310"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1310"
-generated_at: "2026-12-20T13:08:47.291Z"
+generated_at: "2026-12-20T13:10:28.658Z"
 status: "active"
 ---
 

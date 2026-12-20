@@ -3,9 +3,9 @@ title: "Section 450bb - Harpers Ferry National Historical Park"
 usc_title: 16
 usc_section: "450bb"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450bb"
-generated_at: "2026-12-20T13:09:04.633Z"
+generated_at: "2026-12-20T13:10:45.957Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 576a - Authorization of appropriation for reforestation"
 usc_title: 16
 usc_section: "576a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 576a"
-generated_at: "2026-12-20T13:09:04.783Z"
+generated_at: "2026-12-20T13:10:46.102Z"
 status: "active"
 ---
 

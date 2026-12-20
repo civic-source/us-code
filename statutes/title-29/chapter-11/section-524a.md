@@ -3,9 +3,9 @@ title: "Section 524a - Elimination of racketeering activities threat; State legi
 usc_title: 29
 usc_section: "524a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 524a"
-generated_at: "2026-12-20T13:09:13.786Z"
+generated_at: "2026-12-20T13:10:54.810Z"
 status: "active"
 ---
 

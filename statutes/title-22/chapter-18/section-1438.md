@@ -3,9 +3,9 @@ title: "Section 1438 - Veterans’ preference"
 usc_title: 22
 usc_section: "1438"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1438"
-generated_at: "2026-12-20T13:09:09.488Z"
+generated_at: "2026-12-20T13:10:51.659Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8013 - Assistance by Federal agencies to improve law enforcement
 usc_title: 16
 usc_section: "8013"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8013"
-generated_at: "2026-12-20T13:09:05.287Z"
+generated_at: "2026-12-20T13:10:46.565Z"
 status: "active"
 ---
 

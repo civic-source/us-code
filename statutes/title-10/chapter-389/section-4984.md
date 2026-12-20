@@ -3,9 +3,9 @@ title: "Section 4984 - Transferability, additional limitations, and definition"
 usc_title: 10
 usc_section: "4984"
 chapter: 389
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4984"
-generated_at: "2026-12-20T13:08:51.820Z"
+generated_at: "2026-12-20T13:10:33.046Z"
 status: "active"
 ---
 

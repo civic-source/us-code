@@ -3,9 +3,9 @@ title: "Section 949a - Rules"
 usc_title: 10
 usc_section: "949a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 949a"
-generated_at: "2026-12-20T13:08:51.163Z"
+generated_at: "2026-12-20T13:10:32.405Z"
 status: "active"
 ---
 

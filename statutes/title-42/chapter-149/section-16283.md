@@ -3,9 +3,9 @@ title: "Section 16283 - International nuclear energy"
 usc_title: 42
 usc_section: "16283"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16283"
-generated_at: "2026-12-20T13:09:36.382Z"
+generated_at: "2026-12-20T13:11:17.833Z"
 status: "active"
 ---
 

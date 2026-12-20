@@ -3,9 +3,9 @@ title: "Section 6713 - Disclosure or use of information by preparers of returns"
 usc_title: 26
 usc_section: "6713"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6713"
-generated_at: "2026-12-20T13:09:17.955Z"
+generated_at: "2026-12-20T13:10:59.317Z"
 status: "active"
 ---
 

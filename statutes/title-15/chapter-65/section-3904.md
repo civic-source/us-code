@@ -3,9 +3,9 @@ title: "Section 3904 - Securities laws"
 usc_title: 15
 usc_section: "3904"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3904"
-generated_at: "2026-12-20T13:08:57.640Z"
+generated_at: "2026-12-20T13:10:39.018Z"
 status: "active"
 ---
 

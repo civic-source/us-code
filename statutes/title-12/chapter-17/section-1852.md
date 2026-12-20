@@ -3,9 +3,9 @@ title: "Section 1852 - Concentration limits on large financial firms"
 usc_title: 12
 usc_section: "1852"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1852"
-generated_at: "2026-12-20T13:08:55.615Z"
+generated_at: "2026-12-20T13:10:36.844Z"
 status: "active"
 ---
 

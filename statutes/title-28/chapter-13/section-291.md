@@ -3,9 +3,9 @@ title: "Section 291 - Circuit judges"
 usc_title: 28
 usc_section: "291"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 291"
-generated_at: "2026-12-20T13:09:12.647Z"
+generated_at: "2026-12-20T13:10:54.002Z"
 status: "active"
 ---
 

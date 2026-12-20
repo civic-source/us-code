@@ -3,9 +3,9 @@ title: "Section 1734 - Amendment, extension, or increase of commitment amounts"
 usc_title: 12
 usc_section: "1734"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1734"
-generated_at: "2026-12-20T13:08:55.497Z"
+generated_at: "2026-12-20T13:10:36.725Z"
 status: "active"
 ---
 

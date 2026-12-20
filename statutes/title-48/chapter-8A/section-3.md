@@ -3,9 +3,9 @@ title: "Section 3 - Appellate jurisdiction of District Court; procedure; review 
 usc_title: 48
 usc_section: "3"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 3"
-generated_at: "2026-12-20T13:09:38.697Z"
+generated_at: "2026-12-20T13:11:20.116Z"
 status: "active"
 ---
 

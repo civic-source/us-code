@@ -3,9 +3,9 @@ title: "Section 665 - Theft or embezzlement from employment and training funds; 
 usc_title: 18
 usc_section: "665"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 665"
-generated_at: "2026-12-20T13:09:02.778Z"
+generated_at: "2026-12-20T13:10:41.260Z"
 status: "active"
 ---
 

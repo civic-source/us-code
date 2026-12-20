@@ -3,9 +3,9 @@ title: "Section 8122 - Procedures for complementary access"
 usc_title: 22
 usc_section: "8122"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8122"
-generated_at: "2026-12-20T13:09:10.060Z"
+generated_at: "2026-12-20T13:10:52.151Z"
 status: "active"
 ---
 

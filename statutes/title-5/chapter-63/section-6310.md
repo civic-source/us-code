@@ -3,9 +3,9 @@ title: "Section 6310 - Leave of absence; aliens"
 usc_title: 5
 usc_section: "6310"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6310"
-generated_at: "2026-12-20T13:08:43.480Z"
+generated_at: "2026-12-20T13:10:24.835Z"
 status: "active"
 ---
 

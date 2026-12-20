@@ -3,9 +3,9 @@ title: "Section 12118 - Owners engaged primarily in manufacturing or mineral ind
 usc_title: 46
 usc_section: "12118"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12118"
-generated_at: "2026-12-20T13:09:40.951Z"
+generated_at: "2026-12-20T13:11:21.876Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2799b - Authorities"
 usc_title: 22
 usc_section: "2799b"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2799b"
-generated_at: "2026-12-20T13:09:09.825Z"
+generated_at: "2026-12-20T13:10:51.942Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 277g - Agreements to correct pollution of Rio Grande"
 usc_title: 22
 usc_section: "277g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 277g"
-generated_at: "2026-12-20T13:09:09.406Z"
+generated_at: "2026-12-20T13:10:51.589Z"
 status: "active"
 ---
 

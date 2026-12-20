@@ -3,9 +3,9 @@ title: "Section 3104 - Garnishment"
 usc_title: 28
 usc_section: "3104"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3104"
-generated_at: "2026-12-20T13:09:12.809Z"
+generated_at: "2026-12-20T13:10:54.169Z"
 status: "active"
 ---
 

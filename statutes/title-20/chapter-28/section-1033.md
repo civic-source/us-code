@@ -3,9 +3,9 @@ title: "Section 1033 - Definitions"
 usc_title: 20
 usc_section: "1033"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1033"
-generated_at: "2026-12-20T13:09:01.669Z"
+generated_at: "2026-12-20T13:10:43.827Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8305 - Commemorative or special medals: facsimiles and ribbons"
 usc_title: 10
 usc_section: "8305"
 chapter: 837
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8305"
-generated_at: "2026-12-20T13:08:51.947Z"
+generated_at: "2026-12-20T13:10:33.178Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41108 - Additional penalties"
 usc_title: 46
 usc_section: "41108"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 41108"
-generated_at: "2026-12-20T13:09:40.989Z"
+generated_at: "2026-12-20T13:11:21.914Z"
 status: "active"
 ---
 

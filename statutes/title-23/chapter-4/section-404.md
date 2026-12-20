@@ -3,9 +3,9 @@ title: "Section 404 - High-visibility enforcement program"
 usc_title: 23
 usc_section: "404"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 404"
-generated_at: "2026-12-20T13:09:07.125Z"
+generated_at: "2026-12-20T13:10:49.195Z"
 status: "active"
 ---
 

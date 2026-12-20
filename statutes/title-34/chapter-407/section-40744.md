@@ -3,9 +3,9 @@ title: "Section 40744 - Offset of funds appropriated"
 usc_title: 34
 usc_section: "40744"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40744"
-generated_at: "2026-12-20T13:09:19.941Z"
+generated_at: "2026-12-20T13:11:01.642Z"
 status: "active"
 ---
 

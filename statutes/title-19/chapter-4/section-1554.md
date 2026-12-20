@@ -3,9 +3,9 @@ title: "Section 1554 - Transportation through contiguous countries"
 usc_title: 19
 usc_section: "1554"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1554"
-generated_at: "2026-12-20T13:09:00.157Z"
+generated_at: "2026-12-20T13:10:42.248Z"
 status: "active"
 ---
 

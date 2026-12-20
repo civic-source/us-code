@@ -3,9 +3,9 @@ title: "Section 4355 - Monitoring, evaluation, and reporting"
 usc_title: 20
 usc_section: "4355"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4355"
-generated_at: "2026-12-20T13:09:01.932Z"
+generated_at: "2026-12-20T13:10:44.157Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 593 - Foreign standards; certification of compliance"
 usc_title: 7
 usc_section: "593"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 593"
-generated_at: "2026-12-20T13:08:47.245Z"
+generated_at: "2026-12-20T13:10:28.612Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8c - Patient participation in medical product discussion"
 usc_title: 21
 usc_section: "8c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 8c"
-generated_at: "2026-12-20T13:09:07.849Z"
+generated_at: "2026-12-20T13:10:50.096Z"
 status: "active"
 ---
 

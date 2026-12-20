@@ -3,9 +3,9 @@ title: "Section 13 - Powers and duties of bureau"
 usc_title: 29
 usc_section: "13"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 13"
-generated_at: "2026-12-20T13:09:13.749Z"
+generated_at: "2026-12-20T13:10:54.772Z"
 status: "active"
 ---
 

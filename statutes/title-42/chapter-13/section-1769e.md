@@ -3,9 +3,9 @@ title: "Section 1769e - State childhood hunger challenge grants"
 usc_title: 42
 usc_section: "1769e"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1769e"
-generated_at: "2026-12-20T13:09:35.333Z"
+generated_at: "2026-12-20T13:11:16.748Z"
 status: "active"
 ---
 

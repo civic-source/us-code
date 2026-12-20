@@ -3,9 +3,9 @@ title: "Section 14501 - Findings and purpose"
 usc_title: 42
 usc_section: "14501"
 chapter: 139
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14501"
-generated_at: "2026-12-20T13:09:36.330Z"
+generated_at: "2026-12-20T13:11:17.781Z"
 status: "active"
 ---
 

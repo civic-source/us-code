@@ -3,9 +3,9 @@ title: "Section 2026a - Healthy fluid milk incentives projects"
 usc_title: 7
 usc_section: "2026a"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2026a"
-generated_at: "2026-12-20T13:08:47.504Z"
+generated_at: "2026-12-20T13:10:28.873Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 242 - Duty of United States attorney to enforce law"
 usc_title: 15
 usc_section: "242"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 242"
-generated_at: "2026-12-20T13:08:57.261Z"
+generated_at: "2026-12-20T13:10:38.646Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2182a - Agricultural and productive credit and self-help communi
 usc_title: 22
 usc_section: "2182a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2182a"
-generated_at: "2026-12-20T13:09:09.596Z"
+generated_at: "2026-12-20T13:10:51.751Z"
 status: "active"
 ---
 

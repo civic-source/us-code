@@ -3,9 +3,9 @@ title: "Section 493 - Use of railroad bridges by other railroad companies"
 usc_title: 33
 usc_section: "493"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 493"
-generated_at: "2026-12-20T13:09:21.393Z"
+generated_at: "2026-12-20T13:11:02.921Z"
 status: "active"
 ---
 

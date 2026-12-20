@@ -3,9 +3,9 @@ title: "Section 7297 - Survivor annuities"
 usc_title: 38
 usc_section: "7297"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7297"
-generated_at: "2026-12-20T13:09:24.800Z"
+generated_at: "2026-12-20T13:11:06.825Z"
 status: "active"
 ---
 

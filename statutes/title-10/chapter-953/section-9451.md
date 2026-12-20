@@ -3,9 +3,9 @@ title: "Section 9451 - Cadets: deficiencies in conduct or studies; effect of fai
 usc_title: 10
 usc_section: "9451"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9451"
-generated_at: "2026-12-20T13:08:52.067Z"
+generated_at: "2026-12-20T13:10:33.296Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4608 - Independence and limitations"
 usc_title: 22
 usc_section: "4608"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4608"
-generated_at: "2026-12-20T13:09:09.931Z"
+generated_at: "2026-12-20T13:10:52.028Z"
 status: "active"
 ---
 

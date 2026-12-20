@@ -3,9 +3,9 @@ title: "Section 14331 - Purpose"
 usc_title: 42
 usc_section: "14331"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14331"
-generated_at: "2026-12-20T13:09:36.329Z"
+generated_at: "2026-12-20T13:11:17.780Z"
 status: "active"
 ---
 

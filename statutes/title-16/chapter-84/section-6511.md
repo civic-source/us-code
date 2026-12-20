@@ -3,9 +3,9 @@ title: "Section 6511 - Definitions"
 usc_title: 16
 usc_section: "6511"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6511"
-generated_at: "2026-12-20T13:09:05.253Z"
+generated_at: "2026-12-20T13:10:46.530Z"
 status: "active"
 ---
 

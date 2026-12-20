@@ -3,9 +3,9 @@ title: "Section 10 - Transferred"
 usc_title: 42
 usc_section: "10"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10"
-generated_at: "2026-12-20T13:09:35.626Z"
+generated_at: "2026-12-20T13:11:17.035Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1031 - Repeal and effective date"
 usc_title: 29
 usc_section: "1031"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1031"
-generated_at: "2026-12-20T13:09:13.849Z"
+generated_at: "2026-12-20T13:10:54.876Z"
 status: "active"
 ---
 

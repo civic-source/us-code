@@ -3,9 +3,9 @@ title: "Section 382 - Exports of certain unapproved products"
 usc_title: 21
 usc_section: "382"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 382"
-generated_at: "2026-12-20T13:09:07.900Z"
+generated_at: "2026-12-20T13:10:50.144Z"
 status: "active"
 ---
 

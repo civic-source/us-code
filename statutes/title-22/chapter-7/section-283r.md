@@ -3,9 +3,9 @@ title: "Section 283r - Expropriation of United States property; loan restriction
 usc_title: 22
 usc_section: "283r"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283r"
-generated_at: "2026-12-20T13:09:09.411Z"
+generated_at: "2026-12-20T13:10:51.594Z"
 status: "active"
 ---
 

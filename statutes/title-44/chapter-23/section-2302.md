@@ -3,9 +3,9 @@ title: "Section 2302 - Authority of the Board; seal; services; bylaws; rules; re
 usc_title: 44
 usc_section: "2302"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2302"
-generated_at: "2026-12-20T13:09:28.232Z"
+generated_at: "2026-12-20T13:11:09.791Z"
 status: "active"
 ---
 

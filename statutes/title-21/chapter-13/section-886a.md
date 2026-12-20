@@ -3,9 +3,9 @@ title: "Section 886a - Diversion Control Fee Account"
 usc_title: 21
 usc_section: "886a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 886a"
-generated_at: "2026-12-20T13:09:07.965Z"
+generated_at: "2026-12-20T13:10:50.207Z"
 status: "active"
 ---
 

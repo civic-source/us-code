@@ -3,9 +3,9 @@ title: "Section 9122 - Recordkeeping and public access to information"
 usc_title: 42
 usc_section: "9122"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9122"
-generated_at: "2026-12-20T13:09:36.079Z"
+generated_at: "2026-12-20T13:11:17.529Z"
 status: "active"
 ---
 

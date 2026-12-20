@@ -3,9 +3,9 @@ title: "Section 242o - Health conferences; publication of health educational inf
 usc_title: 42
 usc_section: "242o"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 242o"
-generated_at: "2026-12-20T13:09:33.922Z"
+generated_at: "2026-12-20T13:11:15.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9622 - Terms and conditions"
 usc_title: 22
 usc_section: "9622"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9622"
-generated_at: "2026-12-20T13:09:10.126Z"
+generated_at: "2026-12-20T13:10:52.226Z"
 status: "active"
 ---
 

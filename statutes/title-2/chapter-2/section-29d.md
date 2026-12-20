@@ -3,9 +3,9 @@ title: "Section 29d - Transferred"
 usc_title: 2
 usc_section: "29d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 29d"
-generated_at: "2026-12-20T13:08:42.108Z"
+generated_at: "2026-12-20T13:10:23.399Z"
 status: "transferred"
 ---
 

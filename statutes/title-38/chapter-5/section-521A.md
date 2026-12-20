@@ -3,9 +3,9 @@ title: "Section 521A - Adaptive sports programs for disabled veterans and member
 usc_title: 38
 usc_section: "521A"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 521A"
-generated_at: "2026-12-20T13:09:24.457Z"
+generated_at: "2026-12-20T13:11:06.469Z"
 status: "active"
 ---
 

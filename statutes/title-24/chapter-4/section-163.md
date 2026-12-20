@@ -3,9 +3,9 @@ title: "Section 163 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 24
 usc_section: "163"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 163"
-generated_at: "2026-12-20T13:09:08.045Z"
+generated_at: "2026-12-20T13:10:47.938Z"
 status: "repealed"
 ---
 

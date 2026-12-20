@@ -3,9 +3,9 @@ title: "Section 2214 - Repealed. Pub. L. 115–439, title I, § 101(b), Jan. 14,
 usc_title: 42
 usc_section: "2214"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2214"
-generated_at: "2026-12-20T13:09:35.472Z"
+generated_at: "2026-12-20T13:11:16.889Z"
 status: "repealed"
 ---
 

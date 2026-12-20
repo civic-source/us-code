@@ -3,9 +3,9 @@ title: "Section 2101 - Membership"
 usc_title: 36
 usc_section: "2101"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2101"
-generated_at: "2026-12-20T13:09:25.268Z"
+generated_at: "2026-12-20T13:11:04.935Z"
 status: "active"
 ---
 

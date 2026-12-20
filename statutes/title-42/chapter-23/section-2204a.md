@@ -3,9 +3,9 @@ title: "Section 2204a - Fission product contracts"
 usc_title: 42
 usc_section: "2204a"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2204a"
-generated_at: "2026-12-20T13:09:35.462Z"
+generated_at: "2026-12-20T13:11:16.881Z"
 status: "active"
 ---
 

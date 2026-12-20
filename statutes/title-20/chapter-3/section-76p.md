@@ -3,9 +3,9 @@ title: "Section 76p - Acceptance and disposition of gifts to the United States c
 usc_title: 20
 usc_section: "76p"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76p"
-generated_at: "2026-12-20T13:09:01.598Z"
+generated_at: "2026-12-20T13:10:43.727Z"
 status: "active"
 ---
 

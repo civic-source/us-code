@@ -3,9 +3,9 @@ title: "Section 10303 - Cybersecurity recruitment and retention"
 usc_title: 22
 usc_section: "10303"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10303"
-generated_at: "2026-12-20T13:09:10.139Z"
+generated_at: "2026-12-20T13:10:52.240Z"
 status: "active"
 ---
 

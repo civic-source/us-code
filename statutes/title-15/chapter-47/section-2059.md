@@ -3,9 +3,9 @@ title: "Section 2059 - Repealed. Pub. L. 97–35, title XII, § 1210, Aug. 13, 1
 usc_title: 15
 usc_section: "2059"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2059"
-generated_at: "2026-12-20T13:08:57.556Z"
+generated_at: "2026-12-20T13:10:38.934Z"
 status: "repealed"
 ---
 

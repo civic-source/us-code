@@ -3,9 +3,9 @@ title: "Section 902 - Enforcement and arrest authority of Department police offi
 usc_title: 38
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 902"
-generated_at: "2026-12-20T13:09:24.474Z"
+generated_at: "2026-12-20T13:11:06.482Z"
 status: "active"
 ---
 

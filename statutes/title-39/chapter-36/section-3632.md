@@ -3,9 +3,9 @@ title: "Section 3632 - Action of the Governors"
 usc_title: 39
 usc_section: "3632"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3632"
-generated_at: "2026-12-20T13:09:25.570Z"
+generated_at: "2026-12-20T13:11:04.554Z"
 status: "active"
 ---
 

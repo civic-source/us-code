@@ -3,9 +3,9 @@ title: "Section 4112 - Annual agency budget and spending report"
 usc_title: 15
 usc_section: "4112"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4112"
-generated_at: "2026-12-20T13:08:57.644Z"
+generated_at: "2026-12-20T13:10:39.025Z"
 status: "active"
 ---
 

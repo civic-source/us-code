@@ -3,9 +3,9 @@ title: "Section 322 - Exchanging radio communications between land and ship stat
 usc_title: 47
 usc_section: "322"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 322"
-generated_at: "2026-12-20T13:09:39.154Z"
+generated_at: "2026-12-20T13:11:22.351Z"
 status: "active"
 ---
 

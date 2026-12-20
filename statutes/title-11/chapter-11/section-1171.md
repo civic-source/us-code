@@ -3,9 +3,9 @@ title: "Section 1171 - Priority claims"
 usc_title: 11
 usc_section: "1171"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1171"
-generated_at: "2026-12-20T13:08:54.159Z"
+generated_at: "2026-12-20T13:10:35.015Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3552 - Definitions"
 usc_title: 44
 usc_section: "3552"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3552"
-generated_at: "2026-12-20T13:09:28.260Z"
+generated_at: "2026-12-20T13:11:09.815Z"
 status: "active"
 ---
 

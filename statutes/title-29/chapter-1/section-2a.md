@@ -3,9 +3,9 @@ title: "Section 2a - Omitted"
 usc_title: 29
 usc_section: "2a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2a"
-generated_at: "2026-12-20T13:09:13.748Z"
+generated_at: "2026-12-20T13:10:54.771Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3201 - Funds appropriated or otherwise made available pursuant t
 usc_title: 7
 usc_section: "3201"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3201"
-generated_at: "2026-12-20T13:08:47.574Z"
+generated_at: "2026-12-20T13:10:28.943Z"
 status: "active"
 ---
 

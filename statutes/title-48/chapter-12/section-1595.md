@@ -3,9 +3,9 @@ title: "Section 1595 - Vacancy in office of Governor or Lieutenant Governor"
 usc_title: 48
 usc_section: "1595"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1595"
-generated_at: "2026-12-20T13:09:38.707Z"
+generated_at: "2026-12-20T13:11:20.127Z"
 status: "active"
 ---
 

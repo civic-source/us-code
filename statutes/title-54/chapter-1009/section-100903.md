@@ -3,9 +3,9 @@ title: "Section 100903 - Solid waste disposal operations"
 usc_title: 54
 usc_section: "100903"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100903"
-generated_at: "2026-12-20T13:09:44.682Z"
+generated_at: "2026-12-20T13:11:26.057Z"
 status: "active"
 ---
 

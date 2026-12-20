@@ -3,9 +3,9 @@ title: "Section 1957 - Additional criminal penalty in certain cases"
 usc_title: 12
 usc_section: "1957"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1957"
-generated_at: "2026-12-20T13:08:55.618Z"
+generated_at: "2026-12-20T13:10:36.847Z"
 status: "active"
 ---
 

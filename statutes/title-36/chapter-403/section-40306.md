@@ -3,9 +3,9 @@ title: "Section 40306 - Exclusive right to name, insignia, copyrights, emblems, 
 usc_title: 36
 usc_section: "40306"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40306"
-generated_at: "2026-12-20T13:09:25.312Z"
+generated_at: "2026-12-20T13:11:04.983Z"
 status: "active"
 ---
 

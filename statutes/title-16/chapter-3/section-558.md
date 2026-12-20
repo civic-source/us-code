@@ -3,9 +3,9 @@ title: "Section 558 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 16
 usc_section: "558"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 558"
-generated_at: "2026-12-20T13:09:04.778Z"
+generated_at: "2026-12-20T13:10:46.098Z"
 status: "repealed"
 ---
 

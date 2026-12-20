@@ -3,9 +3,9 @@ title: "Section 10708 - Sale of property"
 usc_title: 46
 usc_section: "10708"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10708"
-generated_at: "2026-12-20T13:09:40.939Z"
+generated_at: "2026-12-20T13:11:21.866Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 329 - Debtor’s transactions with attorneys"
 usc_title: 11
 usc_section: "329"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 329"
-generated_at: "2026-12-20T13:08:54.096Z"
+generated_at: "2026-12-20T13:10:34.949Z"
 status: "active"
 ---
 

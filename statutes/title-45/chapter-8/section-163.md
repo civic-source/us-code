@@ -3,9 +3,9 @@ title: "Section 163 - Repeal of prior legislation; exception"
 usc_title: 45
 usc_section: "163"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 163"
-generated_at: "2026-12-20T13:09:36.911Z"
+generated_at: "2026-12-20T13:11:18.285Z"
 status: "active"
 ---
 

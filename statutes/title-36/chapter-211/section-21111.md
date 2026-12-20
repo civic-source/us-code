@@ -3,9 +3,9 @@ title: "Section 21111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "21111"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21111"
-generated_at: "2026-12-20T13:09:25.290Z"
+generated_at: "2026-12-20T13:11:04.953Z"
 status: "active"
 ---
 

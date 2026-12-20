@@ -3,9 +3,9 @@ title: "Section 2329 - Register of protected plant varieties"
 usc_title: 7
 usc_section: "2329"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2329"
-generated_at: "2026-12-20T13:08:47.542Z"
+generated_at: "2026-12-20T13:10:28.911Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6602 - Definitions"
 usc_title: 20
 usc_section: "6602"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6602"
-generated_at: "2026-12-20T13:09:01.979Z"
+generated_at: "2026-12-20T13:10:44.213Z"
 status: "active"
 ---
 

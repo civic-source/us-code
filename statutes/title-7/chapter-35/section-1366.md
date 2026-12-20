@@ -3,9 +3,9 @@ title: "Section 1366 - Court review"
 usc_title: 7
 usc_section: "1366"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1366"
-generated_at: "2026-12-20T13:08:47.307Z"
+generated_at: "2026-12-20T13:10:28.676Z"
 status: "active"
 ---
 

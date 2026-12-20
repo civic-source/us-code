@@ -3,9 +3,9 @@ title: "Section 3772 - Rights in technical data: provisions required in contract
 usc_title: 10
 usc_section: "3772"
 chapter: 275
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3772"
-generated_at: "2026-12-20T13:08:51.704Z"
+generated_at: "2026-12-20T13:10:32.936Z"
 status: "active"
 ---
 

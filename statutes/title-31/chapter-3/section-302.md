@@ -3,9 +3,9 @@ title: "Section 302 - Treasury of the United States"
 usc_title: 31
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 302"
-generated_at: "2026-12-20T13:09:20.424Z"
+generated_at: "2026-12-20T13:11:02.084Z"
 status: "active"
 ---
 

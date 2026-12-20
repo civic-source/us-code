@@ -3,9 +3,9 @@ title: "Section 1134 - Investigative authority"
 usc_title: 29
 usc_section: "1134"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1134"
-generated_at: "2026-12-20T13:09:13.882Z"
+generated_at: "2026-12-20T13:10:54.911Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6091 - Place for filing returns or other documents"
 usc_title: 26
 usc_section: "6091"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6091"
-generated_at: "2026-12-20T13:09:17.832Z"
+generated_at: "2026-12-20T13:10:59.197Z"
 status: "active"
 ---
 

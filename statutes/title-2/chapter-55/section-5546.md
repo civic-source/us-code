@@ -3,9 +3,9 @@ title: "Section 5546 - Support services for House during emergency; memorandum o
 usc_title: 2
 usc_section: "5546"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5546"
-generated_at: "2026-12-20T13:08:42.314Z"
+generated_at: "2026-12-20T13:10:23.602Z"
 status: "active"
 ---
 

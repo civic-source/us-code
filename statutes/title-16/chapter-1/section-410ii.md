@@ -3,9 +3,9 @@ title: "Section 410ii - Findings and purpose"
 usc_title: 16
 usc_section: "410ii"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410ii"
-generated_at: "2026-12-20T13:09:04.561Z"
+generated_at: "2026-12-20T13:10:45.883Z"
 status: "active"
 ---
 

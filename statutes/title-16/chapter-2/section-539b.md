@@ -3,9 +3,9 @@ title: "Section 539b - Fisheries on national forest lands in Alaska"
 usc_title: 16
 usc_section: "539b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539b"
-generated_at: "2026-12-20T13:09:04.755Z"
+generated_at: "2026-12-20T13:10:46.076Z"
 status: "active"
 ---
 

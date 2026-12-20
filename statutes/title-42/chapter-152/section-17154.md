@@ -3,9 +3,9 @@ title: "Section 17154 - Use of funds"
 usc_title: 42
 usc_section: "17154"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17154"
-generated_at: "2026-12-20T13:09:36.425Z"
+generated_at: "2026-12-20T13:11:17.875Z"
 status: "active"
 ---
 

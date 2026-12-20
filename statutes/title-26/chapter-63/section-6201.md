@@ -3,9 +3,9 @@ title: "Section 6201 - Assessment authority"
 usc_title: 26
 usc_section: "6201"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6201"
-generated_at: "2026-12-20T13:09:17.859Z"
+generated_at: "2026-12-20T13:10:59.224Z"
 status: "active"
 ---
 

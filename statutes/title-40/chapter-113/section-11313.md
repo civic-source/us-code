@@ -3,9 +3,9 @@ title: "Section 11313 - Performance and results-based management"
 usc_title: 40
 usc_section: "11313"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11313"
-generated_at: "2026-12-20T13:09:23.444Z"
+generated_at: "2026-12-20T13:11:07.286Z"
 status: "active"
 ---
 

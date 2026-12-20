@@ -3,9 +3,9 @@ title: "Section 539i - Fossil Ridge Recreation Management Area"
 usc_title: 16
 usc_section: "539i"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539i"
-generated_at: "2026-12-20T13:09:04.756Z"
+generated_at: "2026-12-20T13:10:46.077Z"
 status: "active"
 ---
 

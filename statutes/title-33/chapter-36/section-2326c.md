@@ -3,9 +3,9 @@ title: "Section 2326c - Reservoir sediment"
 usc_title: 33
 usc_section: "2326c"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2326c"
-generated_at: "2026-12-20T13:09:21.596Z"
+generated_at: "2026-12-20T13:11:03.125Z"
 status: "active"
 ---
 

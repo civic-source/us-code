@@ -3,9 +3,9 @@ title: "Section 1154 - Intoxicants dispensed in Indian country"
 usc_title: 18
 usc_section: "1154"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1154"
-generated_at: "2026-12-20T13:09:02.828Z"
+generated_at: "2026-12-20T13:10:41.310Z"
 status: "active"
 ---
 

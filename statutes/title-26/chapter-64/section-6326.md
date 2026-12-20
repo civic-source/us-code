@@ -3,9 +3,9 @@ title: "Section 6326 - Administrative appeal of liens"
 usc_title: 26
 usc_section: "6326"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6326"
-generated_at: "2026-12-20T13:09:17.878Z"
+generated_at: "2026-12-20T13:10:59.241Z"
 status: "active"
 ---
 

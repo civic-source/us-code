@@ -3,9 +3,9 @@ title: "Section 6901 - Findings"
 usc_title: 22
 usc_section: "6901"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6901"
-generated_at: "2026-12-20T13:09:10.009Z"
+generated_at: "2026-12-20T13:10:52.100Z"
 status: "active"
 ---
 

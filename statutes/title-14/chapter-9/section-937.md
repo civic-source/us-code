@@ -3,9 +3,9 @@ title: "Section 937 - Admiralty claims against the United States"
 usc_title: 14
 usc_section: "937"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 937"
-generated_at: "2026-12-20T13:08:53.838Z"
+generated_at: "2026-12-20T13:10:35.354Z"
 status: "active"
 ---
 

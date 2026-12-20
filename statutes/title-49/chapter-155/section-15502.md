@@ -3,9 +3,9 @@ title: "Section 15502 - Authority for pipeline carriers to establish rates, clas
 usc_title: 49
 usc_section: "15502"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 15502"
-generated_at: "2026-12-20T13:09:42.582Z"
+generated_at: "2026-12-20T13:11:23.865Z"
 status: "active"
 ---
 

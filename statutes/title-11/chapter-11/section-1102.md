@@ -3,9 +3,9 @@ title: "Section 1102 - Creditors’ and equity security holders’ committees"
 usc_title: 11
 usc_section: "1102"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1102"
-generated_at: "2026-12-20T13:08:54.144Z"
+generated_at: "2026-12-20T13:10:35.003Z"
 status: "active"
 ---
 

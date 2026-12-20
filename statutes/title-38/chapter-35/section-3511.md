@@ -3,9 +3,9 @@ title: "Section 3511 - Duration of educational assistance"
 usc_title: 38
 usc_section: "3511"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3511"
-generated_at: "2026-12-20T13:09:24.682Z"
+generated_at: "2026-12-20T13:11:06.703Z"
 status: "active"
 ---
 

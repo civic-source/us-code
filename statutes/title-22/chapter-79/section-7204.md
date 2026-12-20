@@ -3,9 +3,9 @@ title: "Section 7204 - Termination of sanctions"
 usc_title: 22
 usc_section: "7204"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7204"
-generated_at: "2026-12-20T13:09:10.034Z"
+generated_at: "2026-12-20T13:10:52.123Z"
 status: "active"
 ---
 

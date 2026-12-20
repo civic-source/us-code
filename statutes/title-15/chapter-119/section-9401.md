@@ -3,9 +3,9 @@ title: "Section 9401 - Definitions"
 usc_title: 15
 usc_section: "9401"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9401"
-generated_at: "2026-12-20T13:08:57.757Z"
+generated_at: "2026-12-20T13:10:39.138Z"
 status: "active"
 ---
 

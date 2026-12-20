@@ -3,9 +3,9 @@ title: "Section 631 - Timetable"
 usc_title: 2
 usc_section: "631"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 631"
-generated_at: "2026-12-20T13:08:42.182Z"
+generated_at: "2026-12-20T13:10:23.465Z"
 status: "active"
 ---
 

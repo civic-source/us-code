@@ -3,9 +3,9 @@ title: "Section 3503 - Fire-retardant materials"
 usc_title: 46
 usc_section: "3503"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3503"
-generated_at: "2026-12-20T13:09:40.892Z"
+generated_at: "2026-12-20T13:11:21.819Z"
 status: "active"
 ---
 

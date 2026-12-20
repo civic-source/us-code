@@ -3,9 +3,9 @@ title: "Section 10405 - Guidelines"
 usc_title: 34
 usc_section: "10405"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10405"
-generated_at: "2026-12-20T13:09:19.804Z"
+generated_at: "2026-12-20T13:11:01.503Z"
 status: "active"
 ---
 

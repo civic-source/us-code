@@ -3,9 +3,9 @@ title: "Section 6442 - Presidential actions in response to particularly severe v
 usc_title: 22
 usc_section: "6442"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6442"
-generated_at: "2026-12-20T13:09:09.995Z"
+generated_at: "2026-12-20T13:10:52.089Z"
 status: "active"
 ---
 

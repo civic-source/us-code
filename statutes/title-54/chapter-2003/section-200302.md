@@ -3,9 +3,9 @@ title: "Section 200302 - Establishment of Land and Water Conservation Fund"
 usc_title: 54
 usc_section: "200302"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200302"
-generated_at: "2026-12-20T13:09:44.713Z"
+generated_at: "2026-12-20T13:11:26.088Z"
 status: "active"
 ---
 

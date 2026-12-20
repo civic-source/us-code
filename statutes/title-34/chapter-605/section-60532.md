@@ -3,9 +3,9 @@ title: "Section 60532 - Repealed. Pub. L. 115–391, title V, § 504(a), Dec. 21
 usc_title: 34
 usc_section: "60532"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60532"
-generated_at: "2026-12-20T13:09:19.956Z"
+generated_at: "2026-12-20T13:11:01.656Z"
 status: "repealed"
 ---
 

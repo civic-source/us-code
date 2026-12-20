@@ -3,9 +3,9 @@ title: "Section 295p - Definitions"
 usc_title: 42
 usc_section: "295p"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 295p"
-generated_at: "2026-12-20T13:09:34.184Z"
+generated_at: "2026-12-20T13:11:15.587Z"
 status: "active"
 ---
 

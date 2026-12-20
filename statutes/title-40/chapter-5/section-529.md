@@ -3,9 +3,9 @@ title: "Section 529 - Annual executive agency reports on excess personal propert
 usc_title: 40
 usc_section: "529"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 529"
-generated_at: "2026-12-20T13:09:23.362Z"
+generated_at: "2026-12-20T13:11:07.198Z"
 status: "active"
 ---
 

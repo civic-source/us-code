@@ -3,9 +3,9 @@ title: "Section 335 - Environmental Compliance and Restoration Program"
 usc_title: 14
 usc_section: "335"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 335"
-generated_at: "2026-12-20T13:08:53.813Z"
+generated_at: "2026-12-20T13:10:35.329Z"
 status: "active"
 ---
 

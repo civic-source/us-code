@@ -3,9 +3,9 @@ title: "Section 4403 - Ingredient reporting"
 usc_title: 15
 usc_section: "4403"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4403"
-generated_at: "2026-12-20T13:08:57.647Z"
+generated_at: "2026-12-20T13:10:39.027Z"
 status: "active"
 ---
 

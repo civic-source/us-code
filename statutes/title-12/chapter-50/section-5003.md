@@ -3,9 +3,9 @@ title: "Section 5003 - General provisions governing substitute checks"
 usc_title: 12
 usc_section: "5003"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5003"
-generated_at: "2026-12-20T13:08:55.754Z"
+generated_at: "2026-12-20T13:10:36.980Z"
 status: "active"
 ---
 

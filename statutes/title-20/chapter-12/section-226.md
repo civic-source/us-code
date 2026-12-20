@@ -3,9 +3,9 @@ title: "Section 226 - Cooperative public and private sector program for providin
 usc_title: 20
 usc_section: "226"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 226"
-generated_at: "2026-12-20T13:09:01.620Z"
+generated_at: "2026-12-20T13:10:43.751Z"
 status: "active"
 ---
 

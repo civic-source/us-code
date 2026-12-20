@@ -3,9 +3,9 @@ title: "Section 8509 - Definitions"
 usc_title: 38
 usc_section: "8509"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8509"
-generated_at: "2026-12-20T13:09:24.870Z"
+generated_at: "2026-12-20T13:11:06.899Z"
 status: "active"
 ---
 

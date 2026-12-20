@@ -3,9 +3,9 @@ title: "Section 79b - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 43
 usc_section: "79b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 79b"
-generated_at: "2026-12-20T13:09:27.255Z"
+generated_at: "2026-12-20T13:11:09.281Z"
 status: "repealed"
 ---
 

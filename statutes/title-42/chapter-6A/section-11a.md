@@ -3,9 +3,9 @@ title: "Section 11a - Cancer survivorship programs"
 usc_title: 42
 usc_section: "11a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11a"
-generated_at: "2026-12-20T13:09:34.076Z"
+generated_at: "2026-12-20T13:11:15.479Z"
 status: "active"
 ---
 

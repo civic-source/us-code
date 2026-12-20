@@ -3,9 +3,9 @@ title: "Section 17951 - Relationship to other laws"
 usc_title: 42
 usc_section: "17951"
 chapter: 156
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17951"
-generated_at: "2026-12-20T13:09:36.446Z"
+generated_at: "2026-12-20T13:11:17.896Z"
 status: "active"
 ---
 

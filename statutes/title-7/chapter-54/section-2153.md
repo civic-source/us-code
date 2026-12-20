@@ -3,9 +3,9 @@ title: "Section 2153 - Fees and authorization of appropriations"
 usc_title: 7
 usc_section: "2153"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2153"
-generated_at: "2026-12-20T13:08:47.518Z"
+generated_at: "2026-12-20T13:10:28.889Z"
 status: "active"
 ---
 

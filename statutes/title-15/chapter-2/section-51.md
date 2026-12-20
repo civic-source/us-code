@@ -3,9 +3,9 @@ title: "Section 51 - Effect on other statutory provisions"
 usc_title: 15
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 51"
-generated_at: "2026-12-20T13:08:57.125Z"
+generated_at: "2026-12-20T13:10:38.454Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3109 - Breaking doors or windows for entry or exit"
 usc_title: 18
 usc_section: "3109"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3109"
-generated_at: "2026-12-20T13:09:02.937Z"
+generated_at: "2026-12-20T13:10:41.417Z"
 status: "active"
 ---
 

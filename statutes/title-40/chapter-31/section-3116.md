@@ -3,9 +3,9 @@ title: "Section 3116 - Interest as part of just compensation"
 usc_title: 40
 usc_section: "3116"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3116"
-generated_at: "2026-12-20T13:09:23.393Z"
+generated_at: "2026-12-20T13:11:07.229Z"
 status: "active"
 ---
 

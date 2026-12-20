@@ -3,9 +3,9 @@ title: "Section 517 - Purchase of paper in open market"
 usc_title: 44
 usc_section: "517"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 517"
-generated_at: "2026-12-20T13:09:28.197Z"
+generated_at: "2026-12-20T13:11:09.754Z"
 status: "active"
 ---
 

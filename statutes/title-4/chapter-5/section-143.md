@@ -3,9 +3,9 @@ title: "Section 143 - Employment and utilization of other personnel; cost of cop
 usc_title: 4
 usc_section: "143"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 143"
-generated_at: "2026-12-20T13:08:41.380Z"
+generated_at: "2026-12-20T13:10:22.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1735 - Sexually oriented advertisements"
 usc_title: 18
 usc_section: "1735"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1735"
-generated_at: "2026-12-20T13:09:02.858Z"
+generated_at: "2026-12-20T13:10:41.340Z"
 status: "active"
 ---
 

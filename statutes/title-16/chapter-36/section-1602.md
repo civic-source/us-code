@@ -3,9 +3,9 @@ title: "Section 1602 - Renewable Resource Program; preparation by Secretary and 
 usc_title: 16
 usc_section: "1602"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1602"
-generated_at: "2026-12-20T13:09:05.068Z"
+generated_at: "2026-12-20T13:10:46.354Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1888 - Repealed. Pub. L. 91–648, title IV, § 403, Jan. 5, 197
 usc_title: 7
 usc_section: "1888"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1888"
-generated_at: "2026-12-20T13:08:47.414Z"
+generated_at: "2026-12-20T13:10:28.785Z"
 status: "repealed"
 ---
 

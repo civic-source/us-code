@@ -3,9 +3,9 @@ title: "Section 3003 - Acceptance of interstate off-track wager"
 usc_title: 15
 usc_section: "3003"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3003"
-generated_at: "2026-12-20T13:08:57.610Z"
+generated_at: "2026-12-20T13:10:38.990Z"
 status: "active"
 ---
 

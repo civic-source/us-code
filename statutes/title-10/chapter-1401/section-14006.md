@@ -3,9 +3,9 @@ title: "Section 14006 - Determination of years in grade"
 usc_title: 10
 usc_section: "14006"
 chapter: 1401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14006"
-generated_at: "2026-12-20T13:08:52.135Z"
+generated_at: "2026-12-20T13:10:33.367Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 136t - Delegation and cooperation"
 usc_title: 7
 usc_section: "136t"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 136t"
-generated_at: "2026-12-20T13:08:47.188Z"
+generated_at: "2026-12-20T13:10:28.558Z"
 status: "active"
 ---
 

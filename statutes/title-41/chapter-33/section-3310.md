@@ -3,9 +3,9 @@ title: "Section 3310 - Quantities to order"
 usc_title: 41
 usc_section: "3310"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3310"
-generated_at: "2026-12-20T13:09:27.842Z"
+generated_at: "2026-12-20T13:11:08.682Z"
 status: "active"
 ---
 

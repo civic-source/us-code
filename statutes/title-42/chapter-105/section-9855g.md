@@ -3,9 +3,9 @@ title: "Section 9855g - Repealed. Pub. L. 105–285, title I, § 119, Oct. 27, 1
 usc_title: 42
 usc_section: "9855g"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9855g"
-generated_at: "2026-12-20T13:09:36.129Z"
+generated_at: "2026-12-20T13:11:17.581Z"
 status: "repealed"
 ---
 

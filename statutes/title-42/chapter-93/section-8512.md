@@ -3,9 +3,9 @@ title: "Section 8512 - State emergency conservation plan"
 usc_title: 42
 usc_section: "8512"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8512"
-generated_at: "2026-12-20T13:09:36.061Z"
+generated_at: "2026-12-20T13:11:17.480Z"
 status: "active"
 ---
 

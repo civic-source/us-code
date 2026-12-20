@@ -3,9 +3,9 @@ title: "Section 7808 - Investigations and power to subpoena"
 usc_title: 7
 usc_section: "7808"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7808"
-generated_at: "2026-12-20T13:08:47.709Z"
+generated_at: "2026-12-20T13:10:29.076Z"
 status: "active"
 ---
 

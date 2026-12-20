@@ -3,9 +3,9 @@ title: "Section 2692 - Repealed. Pub. L. 91–211, title I, § 104, Mar. 13, 197
 usc_title: 42
 usc_section: "2692"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2692"
-generated_at: "2026-12-20T13:09:35.502Z"
+generated_at: "2026-12-20T13:11:16.922Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1162 - Clothing allowance"
 usc_title: 38
 usc_section: "1162"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1162"
-generated_at: "2026-12-20T13:09:24.495Z"
+generated_at: "2026-12-20T13:11:06.509Z"
 status: "active"
 ---
 

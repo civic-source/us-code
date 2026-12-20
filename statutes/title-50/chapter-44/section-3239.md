@@ -3,9 +3,9 @@ title: "Section 3239 - Requirement to buy certain satellite component from Ameri
 usc_title: 50
 usc_section: "3239"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3239"
-generated_at: "2026-12-20T13:09:40.263Z"
+generated_at: "2026-12-20T13:11:21.120Z"
 status: "active"
 ---
 

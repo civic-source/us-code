@@ -3,9 +3,9 @@ title: "Section 4702 - Notification of post-employment restrictions for Members 
 usc_title: 2
 usc_section: "4702"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4702"
-generated_at: "2026-12-20T13:08:42.301Z"
+generated_at: "2026-12-20T13:10:23.587Z"
 status: "active"
 ---
 

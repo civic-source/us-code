@@ -3,9 +3,9 @@ title: "Section 6833 - Updating State building energy efficiency codes"
 usc_title: 42
 usc_section: "6833"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6833"
-generated_at: "2026-12-20T13:09:35.883Z"
+generated_at: "2026-12-20T13:11:17.294Z"
 status: "active"
 ---
 

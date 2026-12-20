@@ -3,9 +3,9 @@ title: "Section 1943 - Repealed. Pub. L. 111–145, § 6(b), Mar. 4, 2010, 124 S
 usc_title: 2
 usc_section: "1943"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1943"
-generated_at: "2026-12-20T13:08:42.257Z"
+generated_at: "2026-12-20T13:10:23.542Z"
 status: "repealed"
 ---
 

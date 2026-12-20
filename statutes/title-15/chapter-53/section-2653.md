@@ -3,9 +3,9 @@ title: "Section 2653 - EPA study of asbestos-containing material in public build
 usc_title: 15
 usc_section: "2653"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2653"
-generated_at: "2026-12-20T13:08:57.600Z"
+generated_at: "2026-12-20T13:10:38.977Z"
 status: "active"
 ---
 

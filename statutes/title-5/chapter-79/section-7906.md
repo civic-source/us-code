@@ -3,9 +3,9 @@ title: "Section 7906 - Services of post-combat case coordinators"
 usc_title: 5
 usc_section: "7906"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7906"
-generated_at: "2026-12-20T13:08:43.514Z"
+generated_at: "2026-12-20T13:10:24.868Z"
 status: "active"
 ---
 

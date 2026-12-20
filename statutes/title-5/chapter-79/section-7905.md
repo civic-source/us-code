@@ -3,9 +3,9 @@ title: "Section 7905 - Programs to encourage commuting by means other than singl
 usc_title: 5
 usc_section: "7905"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7905"
-generated_at: "2026-12-20T13:08:43.513Z"
+generated_at: "2026-12-20T13:10:24.867Z"
 status: "active"
 ---
 

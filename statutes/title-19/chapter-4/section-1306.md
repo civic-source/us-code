@@ -3,9 +3,9 @@ title: "Section 1306 - Repealed. Pub. L. 107–171, title X, § 10418(a)(5), May
 usc_title: 19
 usc_section: "1306"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1306"
-generated_at: "2026-12-20T13:09:00.104Z"
+generated_at: "2026-12-20T13:10:42.192Z"
 status: "repealed"
 ---
 

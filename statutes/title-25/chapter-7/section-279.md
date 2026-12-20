@@ -3,9 +3,9 @@ title: "Section 279 - Rations to mission schools"
 usc_title: 25
 usc_section: "279"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 279"
-generated_at: "2026-12-20T13:09:10.678Z"
+generated_at: "2026-12-20T13:10:48.575Z"
 status: "active"
 ---
 

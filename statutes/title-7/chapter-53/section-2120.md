@@ -3,9 +3,9 @@ title: "Section 2120 - Cotton; investigation of new uses; cooperation with State
 usc_title: 7
 usc_section: "2120"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2120"
-generated_at: "2026-12-20T13:08:47.514Z"
+generated_at: "2026-12-20T13:10:28.885Z"
 status: "active"
 ---
 

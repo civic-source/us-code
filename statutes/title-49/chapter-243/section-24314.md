@@ -3,9 +3,9 @@ title: "Section 24314 - Repealed. Pub. L. 105–134, title IV, § 404, Dec. 2, 1
 usc_title: 49
 usc_section: "24314"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24314"
-generated_at: "2026-12-20T13:09:42.640Z"
+generated_at: "2026-12-20T13:11:23.919Z"
 status: "repealed"
 ---
 

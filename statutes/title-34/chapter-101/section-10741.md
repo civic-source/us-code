@@ -3,9 +3,9 @@ title: "Section 10741 - Grant program to evaluate and improve educational method
 usc_title: 34
 usc_section: "10741"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10741"
-generated_at: "2026-12-20T13:09:19.832Z"
+generated_at: "2026-12-20T13:11:01.530Z"
 status: "active"
 ---
 

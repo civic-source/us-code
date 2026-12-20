@@ -3,9 +3,9 @@ title: "Section 206 - Suspension of commercial intercourse with part of State in
 usc_title: 50
 usc_section: "206"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 206"
-generated_at: "2026-12-20T13:09:40.060Z"
+generated_at: "2026-12-20T13:11:20.911Z"
 status: "active"
 ---
 

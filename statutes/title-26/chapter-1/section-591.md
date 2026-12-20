@@ -3,9 +3,9 @@ title: "Section 591 - Deduction for dividends paid on deposits"
 usc_title: 26
 usc_section: "591"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 591"
-generated_at: "2026-12-20T13:09:17.312Z"
+generated_at: "2026-12-20T13:10:58.694Z"
 status: "active"
 ---
 

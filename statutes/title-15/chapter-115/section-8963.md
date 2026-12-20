@@ -3,9 +3,9 @@ title: "Section 8963 - Interagency body on research related to per- and polyfluo
 usc_title: 15
 usc_section: "8963"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8963"
-generated_at: "2026-12-20T13:08:57.736Z"
+generated_at: "2026-12-20T13:10:39.114Z"
 status: "active"
 ---
 

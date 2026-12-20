@@ -3,9 +3,9 @@ title: "Section 5524a - Advance payments for new appointees and employees reloca
 usc_title: 5
 usc_section: "5524a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5524a"
-generated_at: "2026-12-20T13:08:43.422Z"
+generated_at: "2026-12-20T13:10:24.776Z"
 status: "active"
 ---
 

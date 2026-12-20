@@ -3,9 +3,9 @@ title: "Section 2872b - Treatment of breach of contract"
 usc_title: 10
 usc_section: "2872b"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2872b"
-generated_at: "2026-12-20T13:08:51.632Z"
+generated_at: "2026-12-20T13:10:32.870Z"
 status: "active"
 ---
 

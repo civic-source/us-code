@@ -3,9 +3,9 @@ title: "Section 2647 - Repealed. Pub. L. 98–620, title IV, § 402(29)(G), Nov.
 usc_title: 28
 usc_section: "2647"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2647"
-generated_at: "2026-12-20T13:09:12.804Z"
+generated_at: "2026-12-20T13:10:54.161Z"
 status: "repealed"
 ---
 

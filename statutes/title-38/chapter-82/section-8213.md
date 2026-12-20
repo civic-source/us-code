@@ -3,9 +3,9 @@ title: "Section 8213 - Pilot program assistance"
 usc_title: 38
 usc_section: "8213"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8213"
-generated_at: "2026-12-20T13:09:24.867Z"
+generated_at: "2026-12-20T13:11:06.894Z"
 status: "active"
 ---
 

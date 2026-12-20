@@ -3,9 +3,9 @@ title: "Section 2350n - North Atlantic Treaty Organization Joint Force Command"
 usc_title: 10
 usc_section: "2350n"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2350n"
-generated_at: "2026-12-20T13:08:51.503Z"
+generated_at: "2026-12-20T13:10:32.738Z"
 status: "active"
 ---
 

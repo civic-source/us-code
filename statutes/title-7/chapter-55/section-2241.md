@@ -3,9 +3,9 @@ title: "Section 2241 - Sale or exchange of animals or animal products"
 usc_title: 7
 usc_section: "2241"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2241"
-generated_at: "2026-12-20T13:08:47.531Z"
+generated_at: "2026-12-20T13:10:28.900Z"
 status: "active"
 ---
 

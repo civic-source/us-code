@@ -3,9 +3,9 @@ title: "Section 1442a - Repealed. Pub. L. 106–102, title VI, § 606(c), Nov. 1
 usc_title: 12
 usc_section: "1442a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1442a"
-generated_at: "2026-12-20T13:08:55.379Z"
+generated_at: "2026-12-20T13:10:36.610Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 141 - Prohibition of importation without permit"
 usc_title: 21
 usc_section: "141"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 141"
-generated_at: "2026-12-20T13:09:07.739Z"
+generated_at: "2026-12-20T13:10:49.923Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103302 - Camps for military instruction"
 usc_title: 54
 usc_section: "103302"
 chapter: 1033
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 103302"
-generated_at: "2026-12-20T13:09:44.705Z"
+generated_at: "2026-12-20T13:11:26.080Z"
 status: "active"
 ---
 

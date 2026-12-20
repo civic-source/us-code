@@ -3,9 +3,9 @@ title: "Section 78hhh - Examining authority functions"
 usc_title: 15
 usc_section: "78hhh"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78hhh"
-generated_at: "2026-12-20T13:08:57.222Z"
+generated_at: "2026-12-20T13:10:38.608Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5235 - Disclosures on exercise of loan authority"
 usc_title: 12
 usc_section: "5235"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5235"
-generated_at: "2026-12-20T13:08:55.765Z"
+generated_at: "2026-12-20T13:10:36.991Z"
 status: "active"
 ---
 

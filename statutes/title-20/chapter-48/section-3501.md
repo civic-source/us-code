@@ -3,9 +3,9 @@ title: "Section 3501 - Transfer and allocation of appropriations and personnel"
 usc_title: 20
 usc_section: "3501"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3501"
-generated_at: "2026-12-20T13:09:01.916Z"
+generated_at: "2026-12-20T13:10:44.143Z"
 status: "active"
 ---
 

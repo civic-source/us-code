@@ -3,9 +3,9 @@ title: "Section 2651 - Effect on other laws"
 usc_title: 29
 usc_section: "2651"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2651"
-generated_at: "2026-12-20T13:09:13.948Z"
+generated_at: "2026-12-20T13:10:54.978Z"
 status: "active"
 ---
 

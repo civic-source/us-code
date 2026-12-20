@@ -3,9 +3,9 @@ title: "Section 443 - Repealed. Nov. 17, 1941, ch. 473, § 1, 55 Stat. 764"
 usc_title: 22
 usc_section: "443"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 443"
-generated_at: "2026-12-20T13:09:09.463Z"
+generated_at: "2026-12-20T13:10:51.640Z"
 status: "repealed"
 ---
 

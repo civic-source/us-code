@@ -3,9 +3,9 @@ title: "Section 215 - Consolidation of banks within same State"
 usc_title: 12
 usc_section: "215"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 215"
-generated_at: "2026-12-20T13:08:55.307Z"
+generated_at: "2026-12-20T13:10:36.539Z"
 status: "active"
 ---
 

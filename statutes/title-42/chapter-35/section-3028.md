@@ -3,9 +3,9 @@ title: "Section 3028 - Cost of administration of State plans"
 usc_title: 42
 usc_section: "3028"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3028"
-generated_at: "2026-12-20T13:09:35.556Z"
+generated_at: "2026-12-20T13:11:16.962Z"
 status: "active"
 ---
 

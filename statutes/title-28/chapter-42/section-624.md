@@ -3,9 +3,9 @@ title: "Section 624 - Powers of the Board"
 usc_title: 28
 usc_section: "624"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 624"
-generated_at: "2026-12-20T13:09:12.708Z"
+generated_at: "2026-12-20T13:10:54.064Z"
 status: "active"
 ---
 

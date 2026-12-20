@@ -3,9 +3,9 @@ title: "Section 1634 - Effect of subsequent occurrence"
 usc_title: 15
 usc_section: "1634"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1634"
-generated_at: "2026-12-20T13:08:57.492Z"
+generated_at: "2026-12-20T13:10:38.869Z"
 status: "active"
 ---
 

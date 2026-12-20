@@ -3,9 +3,9 @@ title: "Section 954 - False statements influencing foreign government"
 usc_title: 18
 usc_section: "954"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 954"
-generated_at: "2026-12-20T13:09:02.806Z"
+generated_at: "2026-12-20T13:10:41.290Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 19c - Study on intractable water systems"
 usc_title: 42
 usc_section: "19c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19c"
-generated_at: "2026-12-20T13:09:34.254Z"
+generated_at: "2026-12-20T13:11:15.653Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 126 - Authorization of appropriations for construction of hospit
 usc_title: 20
 usc_section: "126"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 126"
-generated_at: "2026-12-20T13:09:01.618Z"
+generated_at: "2026-12-20T13:10:43.749Z"
 status: "active"
 ---
 

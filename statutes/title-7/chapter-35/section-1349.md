@@ -3,9 +3,9 @@ title: "Section 1349 - Export market acreage"
 usc_title: 7
 usc_section: "1349"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1349"
-generated_at: "2026-12-20T13:08:47.301Z"
+generated_at: "2026-12-20T13:10:28.671Z"
 status: "active"
 ---
 

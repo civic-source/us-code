@@ -3,9 +3,9 @@ title: "Section 1254 - Research, investigations, training, and information"
 usc_title: 33
 usc_section: "1254"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1254"
-generated_at: "2026-12-20T13:09:21.472Z"
+generated_at: "2026-12-20T13:11:03.001Z"
 status: "active"
 ---
 

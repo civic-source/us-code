@@ -3,9 +3,9 @@ title: "Section 3681 - Limitations on educational assistance"
 usc_title: 38
 usc_section: "3681"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3681"
-generated_at: "2026-12-20T13:09:24.701Z"
+generated_at: "2026-12-20T13:11:06.723Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6178 - Report on defense environmental cleanup expenditures"
 usc_title: 10
 usc_section: "6178"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6178"
-generated_at: "2026-12-20T13:08:51.836Z"
+generated_at: "2026-12-20T13:10:33.065Z"
 status: "active"
 ---
 

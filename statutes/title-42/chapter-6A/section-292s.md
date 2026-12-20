@@ -3,9 +3,9 @@ title: "Section 292s - Medical schools and primary health care"
 usc_title: 42
 usc_section: "292s"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292s"
-generated_at: "2026-12-20T13:09:34.161Z"
+generated_at: "2026-12-20T13:11:15.564Z"
 status: "active"
 ---
 

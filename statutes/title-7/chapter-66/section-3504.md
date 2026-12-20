@@ -3,9 +3,9 @@ title: "Section 3504 - Repealed. Pub. L. 105–362, title I, § 101(f), Nov. 10,
 usc_title: 7
 usc_section: "3504"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3504"
-generated_at: "2026-12-20T13:08:47.589Z"
+generated_at: "2026-12-20T13:10:28.959Z"
 status: "repealed"
 ---
 

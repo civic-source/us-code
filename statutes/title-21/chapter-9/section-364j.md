@@ -3,9 +3,9 @@ title: "Section 364j - Preemption"
 usc_title: 21
 usc_section: "364j"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 364j"
-generated_at: "2026-12-20T13:09:07.861Z"
+generated_at: "2026-12-20T13:10:50.106Z"
 status: "active"
 ---
 

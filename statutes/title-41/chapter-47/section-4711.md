@@ -3,9 +3,9 @@ title: "Section 4711 - Linking of award and incentive fees to acquisition outcom
 usc_title: 41
 usc_section: "4711"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4711"
-generated_at: "2026-12-20T13:09:27.856Z"
+generated_at: "2026-12-20T13:11:08.695Z"
 status: "active"
 ---
 

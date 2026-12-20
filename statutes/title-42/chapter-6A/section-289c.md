@@ -3,9 +3,9 @@ title: "Section 289c - Research on public health emergencies"
 usc_title: 42
 usc_section: "289c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 289c"
-generated_at: "2026-12-20T13:09:34.105Z"
+generated_at: "2026-12-20T13:11:15.508Z"
 status: "active"
 ---
 

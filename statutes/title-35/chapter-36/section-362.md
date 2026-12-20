@@ -3,9 +3,9 @@ title: "Section 362 - International Searching Authority and International Prelim
 usc_title: 35
 usc_section: "362"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 362"
-generated_at: "2026-12-20T13:09:20.787Z"
+generated_at: "2026-12-20T13:11:00.852Z"
 status: "active"
 ---
 

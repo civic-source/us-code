@@ -3,9 +3,9 @@ title: "Section 4531 - Definitions"
 usc_title: 7
 usc_section: "4531"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4531"
-generated_at: "2026-12-20T13:08:47.599Z"
+generated_at: "2026-12-20T13:10:28.968Z"
 status: "active"
 ---
 

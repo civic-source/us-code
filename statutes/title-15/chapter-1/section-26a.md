@@ -3,9 +3,9 @@ title: "Section 26a - Restrictions on the purchase of gasohol and synthetic moto
 usc_title: 15
 usc_section: "26a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 26a"
-generated_at: "2026-12-20T13:08:57.117Z"
+generated_at: "2026-12-20T13:10:38.445Z"
 status: "active"
 ---
 

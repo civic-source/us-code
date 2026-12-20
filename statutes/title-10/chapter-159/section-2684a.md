@@ -3,9 +3,9 @@ title: "Section 2684a - Agreements to limit encroachments and other constraints 
 usc_title: 10
 usc_section: "2684a"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2684a"
-generated_at: "2026-12-20T13:08:51.562Z"
+generated_at: "2026-12-20T13:10:32.798Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8456 - Midshipmen: nomination and selection to fill vacancies"
 usc_title: 10
 usc_section: "8456"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8456"
-generated_at: "2026-12-20T13:08:51.966Z"
+generated_at: "2026-12-20T13:10:33.193Z"
 status: "active"
 ---
 

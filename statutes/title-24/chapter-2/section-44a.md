@@ -3,9 +3,9 @@ title: "Section 44a - Repealed. Pub. L. 94–454, § 2(b), Oct. 2, 1976, 90 Stat
 usc_title: 24
 usc_section: "44a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 44a"
-generated_at: "2026-12-20T13:09:08.042Z"
+generated_at: "2026-12-20T13:10:47.935Z"
 status: "repealed"
 ---
 

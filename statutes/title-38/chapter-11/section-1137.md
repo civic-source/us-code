@@ -3,9 +3,9 @@ title: "Section 1137 - Wartime presumptions for certain veterans"
 usc_title: 38
 usc_section: "1137"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1137"
-generated_at: "2026-12-20T13:09:24.491Z"
+generated_at: "2026-12-20T13:11:06.505Z"
 status: "active"
 ---
 

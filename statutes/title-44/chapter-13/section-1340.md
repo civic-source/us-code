@@ -3,9 +3,9 @@ title: "Section 1340 - Director of the Government Publishing Office: annual repo
 usc_title: 44
 usc_section: "1340"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1340"
-generated_at: "2026-12-20T13:09:28.207Z"
+generated_at: "2026-12-20T13:11:09.764Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 137 - Division of business among district judges"
 usc_title: 28
 usc_section: "137"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 137"
-generated_at: "2026-12-20T13:09:12.636Z"
+generated_at: "2026-12-20T13:10:53.992Z"
 status: "active"
 ---
 

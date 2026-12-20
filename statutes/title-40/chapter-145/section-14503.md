@@ -3,9 +3,9 @@ title: "Section 14503 - Assistance for proposed low- and middle-income housing p
 usc_title: 40
 usc_section: "14503"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14503"
-generated_at: "2026-12-20T13:09:23.456Z"
+generated_at: "2026-12-20T13:11:07.295Z"
 status: "active"
 ---
 

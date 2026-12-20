@@ -3,9 +3,9 @@ title: "Section 46 - Omitted"
 usc_title: 43
 usc_section: "46"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 46"
-generated_at: "2026-12-20T13:09:27.249Z"
+generated_at: "2026-12-20T13:11:09.276Z"
 status: "omitted"
 ---
 

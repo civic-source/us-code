@@ -3,9 +3,9 @@ title: "Section 81 - Administration by Regents of Smithsonian Institution"
 usc_title: 20
 usc_section: "81"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 81"
-generated_at: "2026-12-20T13:09:01.613Z"
+generated_at: "2026-12-20T13:10:43.741Z"
 status: "active"
 ---
 

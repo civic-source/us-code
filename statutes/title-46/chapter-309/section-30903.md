@@ -3,9 +3,9 @@ title: "Section 30903 - Waiver of immunity"
 usc_title: 46
 usc_section: "30903"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30903"
-generated_at: "2026-12-20T13:09:40.970Z"
+generated_at: "2026-12-20T13:11:21.898Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2537 - Accountability and transparency relating to allegations o
 usc_title: 14
 usc_section: "2537"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2537"
-generated_at: "2026-12-20T13:08:53.872Z"
+generated_at: "2026-12-20T13:10:35.387Z"
 status: "active"
 ---
 

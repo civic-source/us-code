@@ -3,9 +3,9 @@ title: "Section 5105 - Joint applications for social security and dependency and
 usc_title: 38
 usc_section: "5105"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5105"
-generated_at: "2026-12-20T13:09:24.765Z"
+generated_at: "2026-12-20T13:11:06.788Z"
 status: "active"
 ---
 

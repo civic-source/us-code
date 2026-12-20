@@ -3,9 +3,9 @@ title: "Section 117b - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, ef
 usc_title: 16
 usc_section: "117b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 117b"
-generated_at: "2026-12-20T13:09:04.498Z"
+generated_at: "2026-12-20T13:10:45.821Z"
 status: "repealed"
 ---
 

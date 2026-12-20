@@ -3,9 +3,9 @@ title: "Section 521 - Criminal street gangs"
 usc_title: 18
 usc_section: "521"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 521"
-generated_at: "2026-12-20T13:09:02.766Z"
+generated_at: "2026-12-20T13:10:41.251Z"
 status: "active"
 ---
 

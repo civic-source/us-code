@@ -3,9 +3,9 @@ title: "Section 9660a - Grant program"
 usc_title: 42
 usc_section: "9660a"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9660a"
-generated_at: "2026-12-20T13:09:36.108Z"
+generated_at: "2026-12-20T13:11:17.559Z"
 status: "active"
 ---
 

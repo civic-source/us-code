@@ -3,9 +3,9 @@ title: "Section 241bb - Repealed. Pub. L. 100–297, title V, § 5352(1), Apr. 2
 usc_title: 20
 usc_section: "241bb"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 241bb"
-generated_at: "2026-12-20T13:09:01.622Z"
+generated_at: "2026-12-20T13:10:43.753Z"
 status: "repealed"
 ---
 

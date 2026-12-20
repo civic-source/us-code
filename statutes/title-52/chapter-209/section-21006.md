@@ -3,9 +3,9 @@ title: "Section 21006 - Requirement for public notice and comment"
 usc_title: 52
 usc_section: "21006"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21006"
-generated_at: "2026-12-20T13:09:44.417Z"
+generated_at: "2026-12-20T13:11:25.611Z"
 status: "active"
 ---
 

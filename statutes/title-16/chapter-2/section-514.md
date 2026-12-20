@@ -3,9 +3,9 @@ title: "Section 514 - Repealed. Pub. L. 94–588, § 17(a)(6), Oct. 22, 1976, 90
 usc_title: 16
 usc_section: "514"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 514"
-generated_at: "2026-12-20T13:09:04.748Z"
+generated_at: "2026-12-20T13:10:46.072Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Mission of United States Information Agency"
 usc_title: 22
 usc_section: "1"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:09.493Z"
+generated_at: "2026-12-20T13:10:51.662Z"
 status: "active"
 ---
 

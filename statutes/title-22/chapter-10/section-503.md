@@ -3,9 +3,9 @@ title: "Section 503 - Facilitating work of foreign traveling salesmen; licenses 
 usc_title: 22
 usc_section: "503"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 503"
-generated_at: "2026-12-20T13:09:09.464Z"
+generated_at: "2026-12-20T13:10:51.641Z"
 status: "active"
 ---
 

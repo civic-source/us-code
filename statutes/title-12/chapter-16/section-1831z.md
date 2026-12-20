@@ -3,9 +3,9 @@ title: "Section 1831z - Bi-annual FDIC survey and report on encouraging use of d
 usc_title: 12
 usc_section: "1831z"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1831z"
-generated_at: "2026-12-20T13:08:55.600Z"
+generated_at: "2026-12-20T13:10:36.830Z"
 status: "active"
 ---
 

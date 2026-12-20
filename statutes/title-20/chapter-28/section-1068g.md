@@ -3,9 +3,9 @@ title: "Section 1068g - Continuation awards"
 usc_title: 20
 usc_section: "1068g"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1068g"
-generated_at: "2026-12-20T13:09:01.688Z"
+generated_at: "2026-12-20T13:10:43.847Z"
 status: "active"
 ---
 

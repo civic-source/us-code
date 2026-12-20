@@ -3,9 +3,9 @@ title: "Section 291i - Recovery of expenditures under certain conditions"
 usc_title: 42
 usc_section: "291i"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 291i"
-generated_at: "2026-12-20T13:09:34.153Z"
+generated_at: "2026-12-20T13:11:15.557Z"
 status: "active"
 ---
 

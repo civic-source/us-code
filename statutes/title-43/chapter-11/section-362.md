@@ -3,9 +3,9 @@ title: "Section 362 - Injury to signposts and filling up or fouling water supply
 usc_title: 43
 usc_section: "362"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 362"
-generated_at: "2026-12-20T13:09:27.278Z"
+generated_at: "2026-12-20T13:11:09.298Z"
 status: "active"
 ---
 

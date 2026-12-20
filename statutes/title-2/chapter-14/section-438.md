@@ -3,9 +3,9 @@ title: "Section 438 - Transferred"
 usc_title: 2
 usc_section: "438"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 438"
-generated_at: "2026-12-20T13:08:42.170Z"
+generated_at: "2026-12-20T13:10:23.458Z"
 status: "transferred"
 ---
 

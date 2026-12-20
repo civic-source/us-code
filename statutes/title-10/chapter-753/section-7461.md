@@ -3,9 +3,9 @@ title: "Section 7461 - Policy on sexual harassment and sexual violence"
 usc_title: 10
 usc_section: "7461"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7461"
-generated_at: "2026-12-20T13:08:51.895Z"
+generated_at: "2026-12-20T13:10:33.122Z"
 status: "active"
 ---
 

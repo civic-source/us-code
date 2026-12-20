@@ -3,9 +3,9 @@ title: "Section 7f - Coordination of medicare and medicaid surety bond provision
 usc_title: 42
 usc_section: "7f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7f"
-generated_at: "2026-12-20T13:09:34.669Z"
+generated_at: "2026-12-20T13:11:16.020Z"
 status: "active"
 ---
 

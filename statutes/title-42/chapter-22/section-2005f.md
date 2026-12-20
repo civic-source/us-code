@@ -3,9 +3,9 @@ title: "Section 2005f - Supervision or control of assisted hospitals"
 usc_title: 42
 usc_section: "2005f"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2005f"
-generated_at: "2026-12-20T13:09:35.426Z"
+generated_at: "2026-12-20T13:11:16.845Z"
 status: "active"
 ---
 

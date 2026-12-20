@@ -3,9 +3,9 @@ title: "Section 7689 - Transfer of material and equipment to the Architect of th
 usc_title: 10
 usc_section: "7689"
 chapter: 773
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7689"
-generated_at: "2026-12-20T13:08:51.907Z"
+generated_at: "2026-12-20T13:10:33.137Z"
 status: "active"
 ---
 

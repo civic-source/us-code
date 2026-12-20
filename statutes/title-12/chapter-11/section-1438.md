@@ -3,9 +3,9 @@ title: "Section 1438 - Omitted"
 usc_title: 12
 usc_section: "1438"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1438"
-generated_at: "2026-12-20T13:08:55.374Z"
+generated_at: "2026-12-20T13:10:36.605Z"
 status: "omitted"
 ---
 

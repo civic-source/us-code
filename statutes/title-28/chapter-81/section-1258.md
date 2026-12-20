@@ -3,9 +3,9 @@ title: "Section 1258 - Supreme Court of Puerto Rico; certiorari"
 usc_title: 28
 usc_section: "1258"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1258"
-generated_at: "2026-12-20T13:09:12.723Z"
+generated_at: "2026-12-20T13:10:54.080Z"
 status: "active"
 ---
 

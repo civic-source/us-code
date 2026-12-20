@@ -3,9 +3,9 @@ title: "Section 21307 - Allocation of increased formula grant funds"
 usc_title: 34
 usc_section: "21307"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21307"
-generated_at: "2026-12-20T13:09:19.919Z"
+generated_at: "2026-12-20T13:11:01.618Z"
 status: "active"
 ---
 

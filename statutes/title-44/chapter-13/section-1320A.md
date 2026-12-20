@@ -3,9 +3,9 @@ title: "Section 1320A - Historical societies’ publications"
 usc_title: 44
 usc_section: "1320A"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1320A"
-generated_at: "2026-12-20T13:09:28.206Z"
+generated_at: "2026-12-20T13:11:09.763Z"
 status: "active"
 ---
 

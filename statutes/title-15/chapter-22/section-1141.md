@@ -3,9 +3,9 @@ title: "Section 1141 - Definitions"
 usc_title: 15
 usc_section: "1141"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1141"
-generated_at: "2026-12-20T13:08:57.452Z"
+generated_at: "2026-12-20T13:10:38.829Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1207a - Members with over eight years of active service: eligibi
 usc_title: 10
 usc_section: "1207a"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1207a"
-generated_at: "2026-12-20T13:08:51.299Z"
+generated_at: "2026-12-20T13:10:32.532Z"
 status: "active"
 ---
 

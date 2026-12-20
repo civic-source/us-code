@@ -3,9 +3,9 @@ title: "Section 6710 - Authorization of appropriations"
 usc_title: 7
 usc_section: "6710"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6710"
-generated_at: "2026-12-20T13:08:47.650Z"
+generated_at: "2026-12-20T13:10:29.020Z"
 status: "active"
 ---
 

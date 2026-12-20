@@ -3,9 +3,9 @@ title: "Section 2151z - Targeted assistance"
 usc_title: 22
 usc_section: "2151z"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2151z"
-generated_at: "2026-12-20T13:09:09.587Z"
+generated_at: "2026-12-20T13:10:51.743Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16457 - Effect on other regulations"
 usc_title: 42
 usc_section: "16457"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16457"
-generated_at: "2026-12-20T13:09:36.400Z"
+generated_at: "2026-12-20T13:11:17.851Z"
 status: "active"
 ---
 

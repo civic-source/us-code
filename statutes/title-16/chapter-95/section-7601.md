@@ -3,9 +3,9 @@ title: "Section 7601 - Definitions"
 usc_title: 16
 usc_section: "7601"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7601"
-generated_at: "2026-12-20T13:09:05.282Z"
+generated_at: "2026-12-20T13:10:46.559Z"
 status: "active"
 ---
 

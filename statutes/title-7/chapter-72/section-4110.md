@@ -3,9 +3,9 @@ title: "Section 4110 - Omitted"
 usc_title: 7
 usc_section: "4110"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4110"
-generated_at: "2026-12-20T13:08:47.592Z"
+generated_at: "2026-12-20T13:10:28.963Z"
 status: "omitted"
 ---
 

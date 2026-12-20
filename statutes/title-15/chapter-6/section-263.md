@@ -3,9 +3,9 @@ title: "Section 263 - Designation of zone standard times"
 usc_title: 15
 usc_section: "263"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 263"
-generated_at: "2026-12-20T13:08:57.262Z"
+generated_at: "2026-12-20T13:10:38.648Z"
 status: "active"
 ---
 

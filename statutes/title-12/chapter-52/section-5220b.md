@@ -3,9 +3,9 @@ title: "Section 5220b - Multifamily mortgage resolution program"
 usc_title: 12
 usc_section: "5220b"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5220b"
-generated_at: "2026-12-20T13:08:55.761Z"
+generated_at: "2026-12-20T13:10:36.988Z"
 status: "active"
 ---
 

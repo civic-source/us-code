@@ -3,9 +3,9 @@ title: "Section 606 - State and local permits"
 usc_title: 23
 usc_section: "606"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 606"
-generated_at: "2026-12-20T13:09:07.149Z"
+generated_at: "2026-12-20T13:10:49.220Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9306 - Emergency Food Security Program"
 usc_title: 22
 usc_section: "9306"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9306"
-generated_at: "2026-12-20T13:09:10.111Z"
+generated_at: "2026-12-20T13:10:52.211Z"
 status: "active"
 ---
 

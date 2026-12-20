@@ -3,9 +3,9 @@ title: "Section 1131b - Repealed. July 26, 1956, ch. 741, title I, § 105(c), 70
 usc_title: 12
 usc_section: "1131b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1131b"
-generated_at: "2026-12-20T13:08:55.363Z"
+generated_at: "2026-12-20T13:10:36.594Z"
 status: "repealed"
 ---
 

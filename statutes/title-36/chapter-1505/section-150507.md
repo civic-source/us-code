@@ -3,9 +3,9 @@ title: "Section 150507 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "150507"
 chapter: 1505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150507"
-generated_at: "2026-12-20T13:09:25.354Z"
+generated_at: "2026-12-20T13:11:05.025Z"
 status: "active"
 ---
 

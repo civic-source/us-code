@@ -3,9 +3,9 @@ title: "Section 21906 - Training and educational programs"
 usc_title: 34
 usc_section: "21906"
 chapter: 219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21906"
-generated_at: "2026-12-20T13:09:19.923Z"
+generated_at: "2026-12-20T13:11:01.622Z"
 status: "active"
 ---
 

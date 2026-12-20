@@ -3,9 +3,9 @@ title: "Section 228d - Acquisition of State of Arizona or local lands by donatio
 usc_title: 16
 usc_section: "228d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 228d"
-generated_at: "2026-12-20T13:09:04.509Z"
+generated_at: "2026-12-20T13:10:45.832Z"
 status: "active"
 ---
 

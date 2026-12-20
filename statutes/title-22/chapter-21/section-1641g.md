@@ -3,9 +3,9 @@ title: "Section 1641g - Certification of awards"
 usc_title: 22
 usc_section: "1641g"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1641g"
-generated_at: "2026-12-20T13:09:09.513Z"
+generated_at: "2026-12-20T13:10:51.678Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20125 - Grants to combat violent crimes on campuses"
 usc_title: 34
 usc_section: "20125"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20125"
-generated_at: "2026-12-20T13:09:19.893Z"
+generated_at: "2026-12-20T13:11:01.595Z"
 status: "active"
 ---
 

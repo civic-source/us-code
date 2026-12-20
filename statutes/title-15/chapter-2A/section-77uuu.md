@@ -3,9 +3,9 @@ title: "Section 77uuu - Special powers of the Commission"
 usc_title: 15
 usc_section: "77uuu"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77uuu"
-generated_at: "2026-12-20T13:08:57.157Z"
+generated_at: "2026-12-20T13:10:38.489Z"
 status: "active"
 ---
 

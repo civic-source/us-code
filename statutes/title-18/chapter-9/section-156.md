@@ -3,9 +3,9 @@ title: "Section 156 - Knowing disregard of bankruptcy law or rule"
 usc_title: 18
 usc_section: "156"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 156"
-generated_at: "2026-12-20T13:09:02.740Z"
+generated_at: "2026-12-20T13:10:41.222Z"
 status: "active"
 ---
 

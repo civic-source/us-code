@@ -3,9 +3,9 @@ title: "Section 2528a - Repealed. Pub. L. 110–181, div. C, title XXXI, § 3112
 usc_title: 50
 usc_section: "2528a"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2528a"
-generated_at: "2026-12-20T13:09:40.183Z"
+generated_at: "2026-12-20T13:11:21.041Z"
 status: "repealed"
 ---
 

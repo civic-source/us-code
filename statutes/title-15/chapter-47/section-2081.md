@@ -3,9 +3,9 @@ title: "Section 2081 - Authorization of appropriations"
 usc_title: 15
 usc_section: "2081"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2081"
-generated_at: "2026-12-20T13:08:57.564Z"
+generated_at: "2026-12-20T13:10:38.941Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1978 - Restriction on importation of fishery or wildlife product
 usc_title: 22
 usc_section: "1978"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1978"
-generated_at: "2026-12-20T13:09:09.537Z"
+generated_at: "2026-12-20T13:10:51.701Z"
 status: "active"
 ---
 

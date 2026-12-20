@@ -3,9 +3,9 @@ title: "Section 537 - Sales of cable systems"
 usc_title: 47
 usc_section: "537"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 537"
-generated_at: "2026-12-20T13:09:39.182Z"
+generated_at: "2026-12-20T13:11:22.380Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6125 - Selected acquisition reports 1 1 So in original. Probably
 usc_title: 10
 usc_section: "6125"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6125"
-generated_at: "2026-12-20T13:08:51.831Z"
+generated_at: "2026-12-20T13:10:33.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3a - Grants for access and persistence"
 usc_title: 20
 usc_section: "3a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3a"
-generated_at: "2026-12-20T13:09:01.701Z"
+generated_at: "2026-12-20T13:10:43.866Z"
 status: "active"
 ---
 

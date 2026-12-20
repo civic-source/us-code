@@ -3,9 +3,9 @@ title: "Section 757 - Cost of survey of private land claims to be reported and p
 usc_title: 43
 usc_section: "757"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 757"
-generated_at: "2026-12-20T13:09:27.340Z"
+generated_at: "2026-12-20T13:11:09.360Z"
 status: "active"
 ---
 

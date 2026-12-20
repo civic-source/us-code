@@ -3,9 +3,9 @@ title: "Section 315i - Disposition of moneys received; availability for improvem
 usc_title: 43
 usc_section: "315i"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315i"
-generated_at: "2026-12-20T13:09:27.273Z"
+generated_at: "2026-12-20T13:11:09.293Z"
 status: "active"
 ---
 

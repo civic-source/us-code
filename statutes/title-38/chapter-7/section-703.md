@@ -3,9 +3,9 @@ title: "Section 703 - Miscellaneous authorities respecting employees"
 usc_title: 38
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 703"
-generated_at: "2026-12-20T13:09:24.465Z"
+generated_at: "2026-12-20T13:11:06.477Z"
 status: "active"
 ---
 

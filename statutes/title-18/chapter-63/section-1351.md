@@ -3,9 +3,9 @@ title: "Section 1351 - Fraud in foreign labor contracting"
 usc_title: 18
 usc_section: "1351"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1351"
-generated_at: "2026-12-20T13:09:02.835Z"
+generated_at: "2026-12-20T13:10:41.316Z"
 status: "active"
 ---
 

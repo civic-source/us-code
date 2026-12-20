@@ -3,9 +3,9 @@ title: "Section 30907 - Annual and special meetings"
 usc_title: 36
 usc_section: "30907"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30907"
-generated_at: "2026-12-20T13:09:25.309Z"
+generated_at: "2026-12-20T13:11:04.979Z"
 status: "active"
 ---
 

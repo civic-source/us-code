@@ -3,9 +3,9 @@ title: "Section 3394 - Noncareer and limited appointments"
 usc_title: 5
 usc_section: "3394"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3394"
-generated_at: "2026-12-20T13:08:43.339Z"
+generated_at: "2026-12-20T13:10:24.692Z"
 status: "active"
 ---
 

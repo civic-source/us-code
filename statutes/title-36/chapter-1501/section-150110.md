@@ -3,9 +3,9 @@ title: "Section 150110 - Records and inspection"
 usc_title: 36
 usc_section: "150110"
 chapter: 1501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150110"
-generated_at: "2026-12-20T13:09:25.351Z"
+generated_at: "2026-12-20T13:11:05.022Z"
 status: "active"
 ---
 

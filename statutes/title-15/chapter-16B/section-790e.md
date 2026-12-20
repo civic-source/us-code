@@ -3,9 +3,9 @@ title: "Section 790e - Coordination by Director of energy information gathering 
 usc_title: 15
 usc_section: "790e"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 790e"
-generated_at: "2026-12-20T13:08:57.428Z"
+generated_at: "2026-12-20T13:10:38.805Z"
 status: "active"
 ---
 

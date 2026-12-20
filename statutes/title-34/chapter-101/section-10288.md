@@ -3,9 +3,9 @@ title: "Section 10288 - Due diligence in paying benefit claims"
 usc_title: 34
 usc_section: "10288"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10288"
-generated_at: "2026-12-20T13:09:19.797Z"
+generated_at: "2026-12-20T13:11:01.496Z"
 status: "active"
 ---
 

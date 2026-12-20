@@ -3,9 +3,9 @@ title: "Section 3356 - Improving the use of data by executive agencies for curbi
 usc_title: 31
 usc_section: "3356"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3356"
-generated_at: "2026-12-20T13:09:20.531Z"
+generated_at: "2026-12-20T13:11:02.180Z"
 status: "active"
 ---
 

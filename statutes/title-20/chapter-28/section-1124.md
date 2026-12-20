@@ -3,9 +3,9 @@ title: "Section 1124 - Undergraduate international studies and foreign language 
 usc_title: 20
 usc_section: "1124"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1124"
-generated_at: "2026-12-20T13:09:01.805Z"
+generated_at: "2026-12-20T13:10:44.004Z"
 status: "active"
 ---
 

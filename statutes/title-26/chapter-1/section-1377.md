@@ -3,9 +3,9 @@ title: "Section 1377 - Definitions and special rule"
 usc_title: 26
 usc_section: "1377"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1377"
-generated_at: "2026-12-20T13:09:17.500Z"
+generated_at: "2026-12-20T13:10:58.898Z"
 status: "active"
 ---
 

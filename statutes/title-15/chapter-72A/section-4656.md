@@ -3,9 +3,9 @@ title: "Section 4656 - Advanced microelectronics research and development"
 usc_title: 15
 usc_section: "4656"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4656"
-generated_at: "2026-12-20T13:08:57.653Z"
+generated_at: "2026-12-20T13:10:39.034Z"
 status: "active"
 ---
 

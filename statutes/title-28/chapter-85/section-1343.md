@@ -3,9 +3,9 @@ title: "Section 1343 - Civil rights and elective franchise"
 usc_title: 28
 usc_section: "1343"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1343"
-generated_at: "2026-12-20T13:09:12.732Z"
+generated_at: "2026-12-20T13:10:54.087Z"
 status: "active"
 ---
 

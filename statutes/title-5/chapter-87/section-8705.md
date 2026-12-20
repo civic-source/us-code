@@ -3,9 +3,9 @@ title: "Section 8705 - Death claims; order of precedence; escheat"
 usc_title: 5
 usc_section: "8705"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8705"
-generated_at: "2026-12-20T13:08:43.621Z"
+generated_at: "2026-12-20T13:10:25.022Z"
 status: "active"
 ---
 

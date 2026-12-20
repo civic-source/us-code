@@ -3,9 +3,9 @@ title: "Section 971g - Cooperation in carrying out Convention"
 usc_title: 16
 usc_section: "971g"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 971g"
-generated_at: "2026-12-20T13:09:04.954Z"
+generated_at: "2026-12-20T13:10:46.242Z"
 status: "active"
 ---
 

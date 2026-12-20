@@ -3,9 +3,9 @@ title: "Section 1708 - Jurisdiction of district courts"
 usc_title: 20
 usc_section: "1708"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1708"
-generated_at: "2026-12-20T13:09:01.873Z"
+generated_at: "2026-12-20T13:10:44.093Z"
 status: "active"
 ---
 

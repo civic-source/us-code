@@ -3,9 +3,9 @@ title: "Section 1036 - Repealed. Pub. L. 87–353, § 3(m), Oct. 4, 1961, 75 Sta
 usc_title: 7
 usc_section: "1036"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1036"
-generated_at: "2026-12-20T13:08:47.282Z"
+generated_at: "2026-12-20T13:10:28.650Z"
 status: "repealed"
 ---
 

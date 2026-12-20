@@ -3,9 +3,9 @@ title: "Section 18362 - Retirement of Space Shuttle orbiters and transition of S
 usc_title: 42
 usc_section: "18362"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18362"
-generated_at: "2026-12-20T13:09:36.465Z"
+generated_at: "2026-12-20T13:11:17.916Z"
 status: "active"
 ---
 

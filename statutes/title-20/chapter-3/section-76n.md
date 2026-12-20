@@ -3,9 +3,9 @@ title: "Section 76n - Repealed. Pub. L. 101–449, § 3, Oct. 22, 1990, 104 Stat
 usc_title: 20
 usc_section: "76n"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76n"
-generated_at: "2026-12-20T13:09:01.598Z"
+generated_at: "2026-12-20T13:10:43.727Z"
 status: "repealed"
 ---
 

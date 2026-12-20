@@ -3,9 +3,9 @@ title: "Section 112b - United States international agreements and non-binding in
 usc_title: 1
 usc_section: "112b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 112b"
-generated_at: "2026-12-20T13:08:41.427Z"
+generated_at: "2026-12-20T13:10:23.655Z"
 status: "active"
 ---
 

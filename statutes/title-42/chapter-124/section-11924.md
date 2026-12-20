@@ -3,9 +3,9 @@ title: "Section 11924 - Definitions"
 usc_title: 42
 usc_section: "11924"
 chapter: 124
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11924"
-generated_at: "2026-12-20T13:09:36.217Z"
+generated_at: "2026-12-20T13:11:17.669Z"
 status: "active"
 ---
 

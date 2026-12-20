@@ -3,9 +3,9 @@ title: "Section 40901 - Science, Space, and Technology Education Trust Fund"
 usc_title: 51
 usc_section: "40901"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40901"
-generated_at: "2026-12-20T13:09:44.906Z"
+generated_at: "2026-12-20T13:11:25.811Z"
 status: "active"
 ---
 

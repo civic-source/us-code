@@ -3,9 +3,9 @@ title: "Section 583b - Establishment of sustained-yield units to stabilize sale 
 usc_title: 16
 usc_section: "583b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 583b"
-generated_at: "2026-12-20T13:09:04.793Z"
+generated_at: "2026-12-20T13:10:46.111Z"
 status: "active"
 ---
 

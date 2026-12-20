@@ -3,9 +3,9 @@ title: "Section 1305 - Reevaluation of dependency and indemnity compensation det
 usc_title: 38
 usc_section: "1305"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1305"
-generated_at: "2026-12-20T13:09:24.499Z"
+generated_at: "2026-12-20T13:11:06.514Z"
 status: "active"
 ---
 

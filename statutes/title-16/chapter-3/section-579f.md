@@ -3,9 +3,9 @@ title: "Section 579f - Forest Service Nonrecurring Expenses Fund"
 usc_title: 16
 usc_section: "579f"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 579f"
-generated_at: "2026-12-20T13:09:04.785Z"
+generated_at: "2026-12-20T13:10:46.104Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1349 - Corporation organized under federal law as party"
 usc_title: 28
 usc_section: "1349"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1349"
-generated_at: "2026-12-20T13:09:12.733Z"
+generated_at: "2026-12-20T13:10:54.088Z"
 status: "active"
 ---
 

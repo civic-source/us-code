@@ -3,9 +3,9 @@ title: "Section 9504 - Review and recommendations"
 usc_title: 31
 usc_section: "9504"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9504"
-generated_at: "2026-12-20T13:09:20.643Z"
+generated_at: "2026-12-20T13:11:02.289Z"
 status: "active"
 ---
 

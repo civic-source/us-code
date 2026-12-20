@@ -3,9 +3,9 @@ title: "Section 174A - Domestic research or experimental expenditures"
 usc_title: 26
 usc_section: "174A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 174A"
-generated_at: "2026-12-20T13:09:17.070Z"
+generated_at: "2026-12-20T13:10:58.416Z"
 status: "active"
 ---
 

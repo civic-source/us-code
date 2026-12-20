@@ -3,9 +3,9 @@ title: "Section 4292 - Contracts: limitations on lead system integrators"
 usc_title: 10
 usc_section: "4292"
 chapter: 322
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4292"
-generated_at: "2026-12-20T13:08:51.759Z"
+generated_at: "2026-12-20T13:10:32.989Z"
 status: "active"
 ---
 

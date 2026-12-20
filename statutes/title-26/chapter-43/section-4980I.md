@@ -3,9 +3,9 @@ title: "Section 4980I - Repealed. Pub. L. 116–94, div. N, title I, § 503(a), 
 usc_title: 26
 usc_section: "4980I"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4980I"
-generated_at: "2026-12-20T13:09:17.737Z"
+generated_at: "2026-12-20T13:10:59.100Z"
 status: "repealed"
 ---
 

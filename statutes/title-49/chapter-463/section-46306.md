@@ -3,9 +3,9 @@ title: "Section 46306 - Registration violations involving aircraft not providing
 usc_title: 49
 usc_section: "46306"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46306"
-generated_at: "2026-12-20T13:09:42.997Z"
+generated_at: "2026-12-20T13:11:24.239Z"
 status: "active"
 ---
 

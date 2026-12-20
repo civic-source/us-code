@@ -3,9 +3,9 @@ title: "Section 110309 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "110309"
 chapter: 1103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 110309"
-generated_at: "2026-12-20T13:09:25.341Z"
+generated_at: "2026-12-20T13:11:05.012Z"
 status: "active"
 ---
 

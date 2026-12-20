@@ -3,9 +3,9 @@ title: "Section 1241 - Congressional statement of policy and declaration of purp
 usc_title: 16
 usc_section: "1241"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1241"
-generated_at: "2026-12-20T13:09:04.992Z"
+generated_at: "2026-12-20T13:10:46.278Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2991e - Announcement of research, demonstration, or pilot projec
 usc_title: 42
 usc_section: "2991e"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2991e"
-generated_at: "2026-12-20T13:09:35.516Z"
+generated_at: "2026-12-20T13:11:16.936Z"
 status: "active"
 ---
 

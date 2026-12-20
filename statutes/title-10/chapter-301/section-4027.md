@@ -3,9 +3,9 @@ title: "Section 4027 - Disclosure requirements for recipients of research and de
 usc_title: 10
 usc_section: "4027"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4027"
-generated_at: "2026-12-20T13:08:51.733Z"
+generated_at: "2026-12-20T13:10:32.965Z"
 status: "active"
 ---
 

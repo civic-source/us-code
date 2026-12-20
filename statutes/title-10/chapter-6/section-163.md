@@ -3,9 +3,9 @@ title: "Section 163 - Role of Chairman of Joint Chiefs of Staff"
 usc_title: 10
 usc_section: "163"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 163"
-generated_at: "2026-12-20T13:08:50.959Z"
+generated_at: "2026-12-20T13:10:32.175Z"
 status: "active"
 ---
 

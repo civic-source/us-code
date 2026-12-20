@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Pub. L. 95–313, § 16(a)(3), formerly § 13(a)(3
 usc_title: 16
 usc_section: "5"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5"
-generated_at: "2026-12-20T13:09:04.803Z"
+generated_at: "2026-12-20T13:10:46.121Z"
 status: "repealed"
 ---
 

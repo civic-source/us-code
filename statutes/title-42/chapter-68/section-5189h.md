@@ -3,9 +3,9 @@ title: "Section 5189h - Agency accountability"
 usc_title: 42
 usc_section: "5189h"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5189h"
-generated_at: "2026-12-20T13:09:35.748Z"
+generated_at: "2026-12-20T13:11:17.161Z"
 status: "active"
 ---
 

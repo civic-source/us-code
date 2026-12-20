@@ -3,9 +3,9 @@ title: "Section 4 - Repealed. Pub. L. 113–79, title II, § 2709(a), Feb. 7, 20
 usc_title: 16
 usc_section: "4"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4"
-generated_at: "2026-12-20T13:09:05.201Z"
+generated_at: "2026-12-20T13:10:46.476Z"
 status: "repealed"
 ---
 

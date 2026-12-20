@@ -3,9 +3,9 @@ title: "Section 8323 - Rulemaking on conflict of interest"
 usc_title: 15
 usc_section: "8323"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8323"
-generated_at: "2026-12-20T13:08:57.722Z"
+generated_at: "2026-12-20T13:10:39.102Z"
 status: "active"
 ---
 

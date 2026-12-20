@@ -3,9 +3,9 @@ title: "Section 603 - Omitted"
 usc_title: 25
 usc_section: "603"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 603"
-generated_at: "2026-12-20T13:09:10.715Z"
+generated_at: "2026-12-20T13:10:48.607Z"
 status: "omitted"
 ---
 

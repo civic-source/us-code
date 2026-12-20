@@ -3,9 +3,9 @@ title: "Section 6317 - Energy conservation standards for high-intensity discharg
 usc_title: 42
 usc_section: "6317"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6317"
-generated_at: "2026-12-20T13:09:35.851Z"
+generated_at: "2026-12-20T13:11:17.264Z"
 status: "active"
 ---
 

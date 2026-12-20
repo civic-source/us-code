@@ -3,9 +3,9 @@ title: "Section 9502 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 1
 usc_title: 42
 usc_section: "9502"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9502"
-generated_at: "2026-12-20T13:09:36.084Z"
+generated_at: "2026-12-20T13:11:17.534Z"
 status: "repealed"
 ---
 

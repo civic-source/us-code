@@ -3,9 +3,9 @@ title: "Section 3537b - Designation of environmental review procedure"
 usc_title: 42
 usc_section: "3537b"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3537b"
-generated_at: "2026-12-20T13:09:35.611Z"
+generated_at: "2026-12-20T13:11:17.019Z"
 status: "active"
 ---
 

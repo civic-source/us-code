@@ -3,9 +3,9 @@ title: "Section 278a - Repealed. Pub. L. 88–611, § 4(a)(1), Oct. 2, 1964, 78 
 usc_title: 15
 usc_section: "278a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278a"
-generated_at: "2026-12-20T13:08:57.266Z"
+generated_at: "2026-12-20T13:10:38.651Z"
 status: "repealed"
 ---
 

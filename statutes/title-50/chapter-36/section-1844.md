@@ -3,9 +3,9 @@ title: "Section 1844 - Authorization during time of war"
 usc_title: 50
 usc_section: "1844"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1844"
-generated_at: "2026-12-20T13:09:40.140Z"
+generated_at: "2026-12-20T13:11:20.992Z"
 status: "active"
 ---
 

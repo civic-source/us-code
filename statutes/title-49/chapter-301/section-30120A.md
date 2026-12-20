@@ -3,9 +3,9 @@ title: "Section 30120A - Recall obligations and bankruptcy of a manufacturer"
 usc_title: 49
 usc_section: "30120A"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30120A"
-generated_at: "2026-12-20T13:09:42.670Z"
+generated_at: "2026-12-20T13:11:23.950Z"
 status: "active"
 ---
 

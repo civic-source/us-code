@@ -3,9 +3,9 @@ title: "Section 235 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff
 usc_title: 22
 usc_section: "235"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 235"
-generated_at: "2026-12-20T13:09:09.373Z"
+generated_at: "2026-12-20T13:10:51.558Z"
 status: "repealed"
 ---
 

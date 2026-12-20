@@ -3,9 +3,9 @@ title: "Section 12741 - Retirement for service in an active status performed in 
 usc_title: 10
 usc_section: "12741"
 chapter: 1223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12741"
-generated_at: "2026-12-20T13:08:52.134Z"
+generated_at: "2026-12-20T13:10:33.365Z"
 status: "active"
 ---
 

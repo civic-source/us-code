@@ -3,9 +3,9 @@ title: "Section 56 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(7), (51
 usc_title: 22
 usc_section: "56"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 56"
-generated_at: "2026-12-20T13:09:09.367Z"
+generated_at: "2026-12-20T13:10:51.553Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3952 - Protection under installment contracts for purchase or le
 usc_title: 50
 usc_section: "3952"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3952"
-generated_at: "2026-12-20T13:09:40.328Z"
+generated_at: "2026-12-20T13:11:21.185Z"
 status: "active"
 ---
 

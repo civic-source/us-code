@@ -3,9 +3,9 @@ title: "Section 165 - Omitted"
 usc_title: 21
 usc_section: "165"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 165"
-generated_at: "2026-12-20T13:09:07.746Z"
+generated_at: "2026-12-20T13:10:49.926Z"
 status: "omitted"
 ---
 

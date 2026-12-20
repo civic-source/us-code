@@ -3,9 +3,9 @@ title: "Section 495 - Authorization of appropriations"
 usc_title: 7
 usc_section: "495"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 495"
-generated_at: "2026-12-20T13:08:47.234Z"
+generated_at: "2026-12-20T13:10:28.603Z"
 status: "active"
 ---
 

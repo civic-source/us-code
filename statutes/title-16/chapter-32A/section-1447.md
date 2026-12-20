@@ -3,9 +3,9 @@ title: "Section 1447 - Purposes"
 usc_title: 16
 usc_section: "1447"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1447"
-generated_at: "2026-12-20T13:09:05.048Z"
+generated_at: "2026-12-20T13:10:46.334Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16a - Service fees and National Futures Association study"
 usc_title: 7
 usc_section: "16a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 16a"
-generated_at: "2026-12-20T13:08:47.155Z"
+generated_at: "2026-12-20T13:10:28.525Z"
 status: "active"
 ---
 

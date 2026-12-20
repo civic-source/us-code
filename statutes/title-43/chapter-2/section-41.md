@@ -3,9 +3,9 @@ title: "Section 41 - Publications and reports; preparation and sale"
 usc_title: 43
 usc_section: "41"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 41"
-generated_at: "2026-12-20T13:09:27.247Z"
+generated_at: "2026-12-20T13:11:09.275Z"
 status: "active"
 ---
 

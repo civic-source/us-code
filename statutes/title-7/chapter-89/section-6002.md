@@ -3,9 +3,9 @@ title: "Section 6002 - Definitions"
 usc_title: 7
 usc_section: "6002"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6002"
-generated_at: "2026-12-20T13:08:47.634Z"
+generated_at: "2026-12-20T13:10:29.002Z"
 status: "active"
 ---
 

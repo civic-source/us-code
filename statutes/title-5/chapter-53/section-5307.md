@@ -3,9 +3,9 @@ title: "Section 5307 - Limitation on certain payments"
 usc_title: 5
 usc_section: "5307"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5307"
-generated_at: "2026-12-20T13:08:43.377Z"
+generated_at: "2026-12-20T13:10:24.730Z"
 status: "active"
 ---
 

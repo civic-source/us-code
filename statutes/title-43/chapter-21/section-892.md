@@ -3,9 +3,9 @@ title: "Section 892 - Entries after expiration of grant"
 usc_title: 43
 usc_section: "892"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 892"
-generated_at: "2026-12-20T13:09:27.348Z"
+generated_at: "2026-12-20T13:11:09.366Z"
 status: "active"
 ---
 

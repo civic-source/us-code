@@ -3,9 +3,9 @@ title: "Section 12463 - Saving money and reducing tragedies through prevention (
 usc_title: 34
 usc_section: "12463"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12463"
-generated_at: "2026-12-20T13:09:19.875Z"
+generated_at: "2026-12-20T13:11:01.574Z"
 status: "active"
 ---
 

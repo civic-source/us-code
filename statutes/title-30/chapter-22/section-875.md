@@ -3,9 +3,9 @@ title: "Section 875 - Emergency shelters; construction; contents; implementation
 usc_title: 30
 usc_section: "875"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 875"
-generated_at: "2026-12-20T13:09:13.042Z"
+generated_at: "2026-12-20T13:10:55.431Z"
 status: "active"
 ---
 

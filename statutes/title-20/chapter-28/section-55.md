@@ -3,9 +3,9 @@ title: "Section 55 - Flexible use of funds"
 usc_title: 20
 usc_section: "55"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 55"
-generated_at: "2026-12-20T13:09:01.744Z"
+generated_at: "2026-12-20T13:10:43.922Z"
 status: "active"
 ---
 

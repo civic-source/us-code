@@ -3,9 +3,9 @@ title: "Section 20123 - Grants for outreach and services to underserved populati
 usc_title: 34
 usc_section: "20123"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20123"
-generated_at: "2026-12-20T13:09:19.893Z"
+generated_at: "2026-12-20T13:11:01.594Z"
 status: "active"
 ---
 

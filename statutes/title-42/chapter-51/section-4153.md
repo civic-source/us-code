@@ -3,9 +3,9 @@ title: "Section 4153 - Standards for design, construction, and alteration of bui
 usc_title: 42
 usc_section: "4153"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4153"
-generated_at: "2026-12-20T13:09:35.657Z"
+generated_at: "2026-12-20T13:11:17.068Z"
 status: "active"
 ---
 

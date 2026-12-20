@@ -3,9 +3,9 @@ title: "Section 1847 - Repealed. Pub. L. 97–212, § 6(a), June 30, 1982, 96 St
 usc_title: 43
 usc_section: "1847"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1847"
-generated_at: "2026-12-20T13:09:27.442Z"
+generated_at: "2026-12-20T13:11:09.455Z"
 status: "repealed"
 ---
 

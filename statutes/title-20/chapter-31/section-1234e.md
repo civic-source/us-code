@@ -3,9 +3,9 @@ title: "Section 1234e - Cease and desist orders"
 usc_title: 20
 usc_section: "1234e"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1234e"
-generated_at: "2026-12-20T13:09:01.846Z"
+generated_at: "2026-12-20T13:10:44.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1185e - Preventing surprise medical bills"
 usc_title: 29
 usc_section: "1185e"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1185e"
-generated_at: "2026-12-20T13:09:13.894Z"
+generated_at: "2026-12-20T13:10:54.922Z"
 status: "active"
 ---
 

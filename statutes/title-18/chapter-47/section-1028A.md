@@ -3,9 +3,9 @@ title: "Section 1028A - Aggravated identity theft"
 usc_title: 18
 usc_section: "1028A"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1028A"
-generated_at: "2026-12-20T13:09:02.820Z"
+generated_at: "2026-12-20T13:10:41.302Z"
 status: "active"
 ---
 

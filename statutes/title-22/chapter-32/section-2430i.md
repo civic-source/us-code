@@ -3,9 +3,9 @@ title: "Section 2430i - Annual reports to Congress"
 usc_title: 22
 usc_section: "2430i"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2430i"
-generated_at: "2026-12-20T13:09:09.701Z"
+generated_at: "2026-12-20T13:10:51.839Z"
 status: "active"
 ---
 

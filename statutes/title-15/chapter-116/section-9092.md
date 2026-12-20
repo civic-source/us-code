@@ -3,9 +3,9 @@ title: "Section 9092 - Pandemic relief for aviation workers"
 usc_title: 15
 usc_section: "9092"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9092"
-generated_at: "2026-12-20T13:08:57.753Z"
+generated_at: "2026-12-20T13:10:39.134Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3405 - Task order contracts: advisory and assistance services"
 usc_title: 10
 usc_section: "3405"
 chapter: 245
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3405"
-generated_at: "2026-12-20T13:08:51.685Z"
+generated_at: "2026-12-20T13:10:32.915Z"
 status: "active"
 ---
 

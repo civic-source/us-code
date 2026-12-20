@@ -3,9 +3,9 @@ title: "Section 5205 - Regulations"
 usc_title: 16
 usc_section: "5205"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5205"
-generated_at: "2026-12-20T13:09:05.237Z"
+generated_at: "2026-12-20T13:10:46.513Z"
 status: "active"
 ---
 

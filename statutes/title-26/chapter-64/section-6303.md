@@ -3,9 +3,9 @@ title: "Section 6303 - Notice and demand for tax"
 usc_title: 26
 usc_section: "6303"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6303"
-generated_at: "2026-12-20T13:09:17.873Z"
+generated_at: "2026-12-20T13:10:59.236Z"
 status: "active"
 ---
 

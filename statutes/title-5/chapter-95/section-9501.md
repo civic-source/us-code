@@ -3,9 +3,9 @@ title: "Section 9501 - Internal Revenue Service personnel flexibilities"
 usc_title: 5
 usc_section: "9501"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9501"
-generated_at: "2026-12-20T13:08:43.643Z"
+generated_at: "2026-12-20T13:10:25.047Z"
 status: "active"
 ---
 

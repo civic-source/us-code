@@ -3,9 +3,9 @@ title: "Section 8502 - Compensation under State agreement"
 usc_title: 5
 usc_section: "8502"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8502"
-generated_at: "2026-12-20T13:08:43.611Z"
+generated_at: "2026-12-20T13:10:25.016Z"
 status: "active"
 ---
 

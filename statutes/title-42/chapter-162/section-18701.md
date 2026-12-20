@@ -3,9 +3,9 @@ title: "Section 18701 - Definitions"
 usc_title: 42
 usc_section: "18701"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18701"
-generated_at: "2026-12-20T13:09:36.473Z"
+generated_at: "2026-12-20T13:11:17.924Z"
 status: "active"
 ---
 

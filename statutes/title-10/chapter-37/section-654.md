@@ -3,9 +3,9 @@ title: "Section 654 - Minimum service requirement for certain cyberspace occupat
 usc_title: 10
 usc_section: "654"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 654"
-generated_at: "2026-12-20T13:08:51.085Z"
+generated_at: "2026-12-20T13:10:32.304Z"
 status: "active"
 ---
 

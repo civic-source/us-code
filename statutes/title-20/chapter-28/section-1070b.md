@@ -3,9 +3,9 @@ title: "Section 1070b - Purpose; appropriations authorized"
 usc_title: 20
 usc_section: "1070b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1070b"
-generated_at: "2026-12-20T13:09:01.698Z"
+generated_at: "2026-12-20T13:10:43.863Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10408 - Subgrants and uses of funds"
 usc_title: 42
 usc_section: "10408"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10408"
-generated_at: "2026-12-20T13:09:36.171Z"
+generated_at: "2026-12-20T13:11:17.623Z"
 status: "active"
 ---
 

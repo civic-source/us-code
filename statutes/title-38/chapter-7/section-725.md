@@ -3,9 +3,9 @@ title: "Section 725 - Annual performance plan for political appointees"
 usc_title: 38
 usc_section: "725"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 725"
-generated_at: "2026-12-20T13:09:24.469Z"
+generated_at: "2026-12-20T13:11:06.481Z"
 status: "active"
 ---
 

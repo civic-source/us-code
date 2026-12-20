@@ -3,9 +3,9 @@ title: "Section 3003 - Calendars—(Rule)"
 usc_title: 18
 usc_section: "3003"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3003"
-generated_at: "2026-12-20T13:09:02.927Z"
+generated_at: "2026-12-20T13:10:41.408Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11707 - Liability when property is delivered in violation of rou
 usc_title: 49
 usc_section: "11707"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11707"
-generated_at: "2026-12-20T13:09:42.560Z"
+generated_at: "2026-12-20T13:11:23.813Z"
 status: "active"
 ---
 

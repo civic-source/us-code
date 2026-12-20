@@ -3,9 +3,9 @@ title: "Section 304a - Accelerated decisionmaking in environmental reviews"
 usc_title: 49
 usc_section: "304a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 304a"
-generated_at: "2026-12-20T13:09:42.432Z"
+generated_at: "2026-12-20T13:11:23.689Z"
 status: "active"
 ---
 

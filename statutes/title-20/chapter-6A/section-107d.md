@@ -3,9 +3,9 @@ title: "Section 107d - Expenditures"
 usc_title: 20
 usc_section: "107d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 107d"
-generated_at: "2026-12-20T13:09:01.616Z"
+generated_at: "2026-12-20T13:10:43.747Z"
 status: "active"
 ---
 

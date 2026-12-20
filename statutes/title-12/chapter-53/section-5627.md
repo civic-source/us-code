@@ -3,9 +3,9 @@ title: "Section 5627 - Regulations"
 usc_title: 12
 usc_section: "5627"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5627"
-generated_at: "2026-12-20T13:08:55.803Z"
+generated_at: "2026-12-20T13:10:37.031Z"
 status: "active"
 ---
 

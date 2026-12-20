@@ -3,9 +3,9 @@ title: "Section 84 - Plans for buildings and bridges"
 usc_title: 20
 usc_section: "84"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 84"
-generated_at: "2026-12-20T13:09:01.613Z"
+generated_at: "2026-12-20T13:10:43.741Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5906 - Availability of legal assistance at Department facilities
 usc_title: 38
 usc_section: "5906"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5906"
-generated_at: "2026-12-20T13:09:24.783Z"
+generated_at: "2026-12-20T13:11:06.807Z"
 status: "active"
 ---
 

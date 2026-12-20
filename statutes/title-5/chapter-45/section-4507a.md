@@ -3,9 +3,9 @@ title: "Section 4507a - Awarding of ranks to other senior career employees"
 usc_title: 5
 usc_section: "4507a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4507a"
-generated_at: "2026-12-20T13:08:43.358Z"
+generated_at: "2026-12-20T13:10:24.711Z"
 status: "active"
 ---
 

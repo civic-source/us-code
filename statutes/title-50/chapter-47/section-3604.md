@@ -3,9 +3,9 @@ title: "Section 3604 - Additional compensation"
 usc_title: 50
 usc_section: "3604"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3604"
-generated_at: "2026-12-20T13:09:40.308Z"
+generated_at: "2026-12-20T13:11:21.167Z"
 status: "active"
 ---
 

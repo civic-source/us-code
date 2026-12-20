@@ -3,9 +3,9 @@ title: "Section 1652 - Repealed. Pub. L. 117–328, div. H, title III, § 313, D
 usc_title: 20
 usc_section: "1652"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1652"
-generated_at: "2026-12-20T13:09:01.870Z"
+generated_at: "2026-12-20T13:10:44.090Z"
 status: "repealed"
 ---
 

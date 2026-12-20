@@ -3,9 +3,9 @@ title: "Section 7921 - Local governance"
 usc_title: 20
 usc_section: "7921"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7921"
-generated_at: "2026-12-20T13:09:02.044Z"
+generated_at: "2026-12-20T13:10:44.283Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2191 - Graduate fellowships"
 usc_title: 10
 usc_section: "2191"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2191"
-generated_at: "2026-12-20T13:08:51.442Z"
+generated_at: "2026-12-20T13:10:32.676Z"
 status: "active"
 ---
 

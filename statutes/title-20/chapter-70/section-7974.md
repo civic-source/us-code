@@ -3,9 +3,9 @@ title: "Section 7974 - Preemption"
 usc_title: 20
 usc_section: "7974"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7974"
-generated_at: "2026-12-20T13:09:02.047Z"
+generated_at: "2026-12-20T13:10:44.289Z"
 status: "active"
 ---
 

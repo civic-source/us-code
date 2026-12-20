@@ -3,9 +3,9 @@ title: "Section 9253 - Flying officer rating: qualifications"
 usc_title: 10
 usc_section: "9253"
 chapter: 933
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9253"
-generated_at: "2026-12-20T13:08:52.045Z"
+generated_at: "2026-12-20T13:10:33.273Z"
 status: "active"
 ---
 

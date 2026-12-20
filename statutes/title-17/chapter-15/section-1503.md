@@ -3,9 +3,9 @@ title: "Section 1503 - Authority and duties of the Copyright Claims Board"
 usc_title: 17
 usc_section: "1503"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1503"
-generated_at: "2026-12-20T13:08:59.387Z"
+generated_at: "2026-12-20T13:10:40.567Z"
 status: "active"
 ---
 

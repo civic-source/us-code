@@ -3,9 +3,9 @@ title: "Section 403 - Appropriation to railroad unemployment insurance account; 
 usc_title: 45
 usc_section: "403"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 403"
-generated_at: "2026-12-20T13:09:36.945Z"
+generated_at: "2026-12-20T13:11:18.314Z"
 status: "active"
 ---
 

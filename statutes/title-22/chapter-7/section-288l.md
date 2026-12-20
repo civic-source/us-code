@@ -3,9 +3,9 @@ title: "Section 288l - The Holy See"
 usc_title: 22
 usc_section: "288l"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 288l"
-generated_at: "2026-12-20T13:09:09.443Z"
+generated_at: "2026-12-20T13:10:51.625Z"
 status: "active"
 ---
 

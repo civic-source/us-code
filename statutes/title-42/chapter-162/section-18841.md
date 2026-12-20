@@ -3,9 +3,9 @@ title: "Section 18841 - Survey, analysis, and report on employment and demograph
 usc_title: 42
 usc_section: "18841"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18841"
-generated_at: "2026-12-20T13:09:36.485Z"
+generated_at: "2026-12-20T13:11:17.936Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11223 - Omitted"
 usc_title: 42
 usc_section: "11223"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11223"
-generated_at: "2026-12-20T13:09:36.185Z"
+generated_at: "2026-12-20T13:11:17.637Z"
 status: "omitted"
 ---
 

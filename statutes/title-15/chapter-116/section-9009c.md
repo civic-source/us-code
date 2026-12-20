@@ -3,9 +3,9 @@ title: "Section 9009c - Support for restaurants"
 usc_title: 15
 usc_section: "9009c"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9009c"
-generated_at: "2026-12-20T13:08:57.740Z"
+generated_at: "2026-12-20T13:10:39.119Z"
 status: "active"
 ---
 

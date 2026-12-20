@@ -3,9 +3,9 @@ title: "Section 1650 - Preventing unfair and deceptive private educational lendi
 usc_title: 15
 usc_section: "1650"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1650"
-generated_at: "2026-12-20T13:08:57.503Z"
+generated_at: "2026-12-20T13:10:38.880Z"
 status: "active"
 ---
 

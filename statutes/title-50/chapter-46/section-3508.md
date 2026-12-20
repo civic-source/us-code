@@ -3,9 +3,9 @@ title: "Section 3508 - Admission of essential aliens; limitation on number"
 usc_title: 50
 usc_section: "3508"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3508"
-generated_at: "2026-12-20T13:09:40.296Z"
+generated_at: "2026-12-20T13:11:21.153Z"
 status: "active"
 ---
 

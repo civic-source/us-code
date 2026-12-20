@@ -3,9 +3,9 @@ title: "Section 25B - Elective deferrals and IRA contributions by certain indivi
 usc_title: 26
 usc_section: "25B"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 25B"
-generated_at: "2026-12-20T13:09:16.829Z"
+generated_at: "2026-12-20T13:10:58.160Z"
 status: "active"
 ---
 

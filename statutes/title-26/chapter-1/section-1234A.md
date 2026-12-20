@@ -3,9 +3,9 @@ title: "Section 1234A - Gains or losses from certain terminations"
 usc_title: 26
 usc_section: "1234A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1234A"
-generated_at: "2026-12-20T13:09:17.464Z"
+generated_at: "2026-12-20T13:10:58.859Z"
 status: "active"
 ---
 

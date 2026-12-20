@@ -3,9 +3,9 @@ title: "Section 214 - Presentation of United States flag upon retirement"
 usc_title: 42
 usc_section: "214"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 214"
-generated_at: "2026-12-20T13:09:33.900Z"
+generated_at: "2026-12-20T13:11:15.277Z"
 status: "active"
 ---
 

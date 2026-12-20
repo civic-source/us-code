@@ -3,9 +3,9 @@ title: "Section 1962a - Establishment; composition; other Federal agency partici
 usc_title: 42
 usc_section: "1962a"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1962a"
-generated_at: "2026-12-20T13:09:35.386Z"
+generated_at: "2026-12-20T13:11:16.803Z"
 status: "active"
 ---
 

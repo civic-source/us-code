@@ -3,9 +3,9 @@ title: "Section 290e - United States copyright and renewal rights"
 usc_title: 15
 usc_section: "290e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 290e"
-generated_at: "2026-12-20T13:08:57.286Z"
+generated_at: "2026-12-20T13:10:38.662Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13571 - Purposes"
 usc_title: 42
 usc_section: "13571"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13571"
-generated_at: "2026-12-20T13:09:36.318Z"
+generated_at: "2026-12-20T13:11:17.769Z"
 status: "active"
 ---
 

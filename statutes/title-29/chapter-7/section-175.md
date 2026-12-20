@@ -3,9 +3,9 @@ title: "Section 175 - National Labor-Management Panel; creation and composition;
 usc_title: 29
 usc_section: "175"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 175"
-generated_at: "2026-12-20T13:09:13.763Z"
+generated_at: "2026-12-20T13:10:54.790Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7361 - Computation of retired pay"
 usc_title: 10
 usc_section: "7361"
 chapter: 745
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7361"
-generated_at: "2026-12-20T13:08:51.877Z"
+generated_at: "2026-12-20T13:10:33.106Z"
 status: "active"
 ---
 

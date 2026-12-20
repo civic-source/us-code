@@ -3,9 +3,9 @@ title: "Section 2593e - Measures against persons involved in activities that vio
 usc_title: 22
 usc_section: "2593e"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2593e"
-generated_at: "2026-12-20T13:09:09.730Z"
+generated_at: "2026-12-20T13:10:51.865Z"
 status: "active"
 ---
 

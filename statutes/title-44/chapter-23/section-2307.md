@@ -3,9 +3,9 @@ title: "Section 2307 - Trust fund account; disbursements; sales of publications 
 usc_title: 44
 usc_section: "2307"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2307"
-generated_at: "2026-12-20T13:09:28.233Z"
+generated_at: "2026-12-20T13:11:09.792Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3819 - Authority of President to order Reserve components to act
 usc_title: 50
 usc_section: "3819"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3819"
-generated_at: "2026-12-20T13:09:40.325Z"
+generated_at: "2026-12-20T13:11:21.181Z"
 status: "active"
 ---
 

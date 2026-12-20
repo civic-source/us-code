@@ -3,9 +3,9 @@ title: "Section 1869 - Restoration study"
 usc_title: 16
 usc_section: "1869"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1869"
-generated_at: "2026-12-20T13:09:05.113Z"
+generated_at: "2026-12-20T13:10:46.400Z"
 status: "active"
 ---
 

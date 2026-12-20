@@ -3,9 +3,9 @@ title: "Section 1423d - Commission appointments; compensation, travel expenses, 
 usc_title: 16
 usc_section: "1423d"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1423d"
-generated_at: "2026-12-20T13:09:05.039Z"
+generated_at: "2026-12-20T13:10:46.325Z"
 status: "active"
 ---
 

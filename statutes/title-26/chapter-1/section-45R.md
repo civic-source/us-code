@@ -3,9 +3,9 @@ title: "Section 45R - Employee health insurance expenses of small employers"
 usc_title: 26
 usc_section: "45R"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45R"
-generated_at: "2026-12-20T13:09:16.890Z"
+generated_at: "2026-12-20T13:10:58.225Z"
 status: "active"
 ---
 

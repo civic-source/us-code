@@ -3,9 +3,9 @@ title: "Section 411 - Establishment of the Armed Forces Retirement Home"
 usc_title: 24
 usc_section: "411"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 411"
-generated_at: "2026-12-20T13:09:08.053Z"
+generated_at: "2026-12-20T13:10:47.970Z"
 status: "active"
 ---
 

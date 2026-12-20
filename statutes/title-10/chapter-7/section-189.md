@@ -3,9 +3,9 @@ title: "Section 189 - Communications Security Review and Advisory Board"
 usc_title: 10
 usc_section: "189"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 189"
-generated_at: "2026-12-20T13:08:50.973Z"
+generated_at: "2026-12-20T13:10:32.190Z"
 status: "active"
 ---
 

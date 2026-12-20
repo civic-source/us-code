@@ -3,9 +3,9 @@ title: "Section 1185n - Reporting on pharmacy benefits and drug costs"
 usc_title: 29
 usc_section: "1185n"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1185n"
-generated_at: "2026-12-20T13:09:13.897Z"
+generated_at: "2026-12-20T13:10:54.925Z"
 status: "active"
 ---
 

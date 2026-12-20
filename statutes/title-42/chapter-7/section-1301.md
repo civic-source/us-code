@@ -3,9 +3,9 @@ title: "Section 1301 - Definitions"
 usc_title: 42
 usc_section: "1301"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1301"
-generated_at: "2026-12-20T13:09:34.638Z"
+generated_at: "2026-12-20T13:11:15.992Z"
 status: "active"
 ---
 

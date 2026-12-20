@@ -3,9 +3,9 @@ title: "Section 1716 - Declaration of purposes of subchapter"
 usc_title: 12
 usc_section: "1716"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1716"
-generated_at: "2026-12-20T13:08:55.484Z"
+generated_at: "2026-12-20T13:10:36.713Z"
 status: "active"
 ---
 

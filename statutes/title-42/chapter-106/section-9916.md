@@ -3,9 +3,9 @@ title: "Section 9916 - Fiscal controls, audits, and withholding"
 usc_title: 42
 usc_section: "9916"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9916"
-generated_at: "2026-12-20T13:09:36.144Z"
+generated_at: "2026-12-20T13:11:17.596Z"
 status: "active"
 ---
 

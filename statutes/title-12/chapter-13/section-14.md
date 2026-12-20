@@ -3,9 +3,9 @@ title: "Section 14 - Civil money penalties against mortgagees, lenders, and othe
 usc_title: 12
 usc_section: "14"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 14"
-generated_at: "2026-12-20T13:08:55.500Z"
+generated_at: "2026-12-20T13:10:36.729Z"
 status: "active"
 ---
 

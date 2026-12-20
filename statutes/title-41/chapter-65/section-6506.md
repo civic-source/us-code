@@ -3,9 +3,9 @@ title: "Section 6506 - Administrative provisions"
 usc_title: 41
 usc_section: "6506"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6506"
-generated_at: "2026-12-20T13:09:27.863Z"
+generated_at: "2026-12-20T13:11:08.706Z"
 status: "active"
 ---
 

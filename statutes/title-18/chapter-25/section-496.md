@@ -3,9 +3,9 @@ title: "Section 496 - Customs matters"
 usc_title: 18
 usc_section: "496"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 496"
-generated_at: "2026-12-20T13:09:02.763Z"
+generated_at: "2026-12-20T13:10:41.244Z"
 status: "active"
 ---
 

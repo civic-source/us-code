@@ -3,9 +3,9 @@ title: "Section 104 - Subject matter of copyright: National origin"
 usc_title: 17
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 104"
-generated_at: "2026-12-20T13:08:59.336Z"
+generated_at: "2026-12-20T13:10:40.512Z"
 status: "active"
 ---
 

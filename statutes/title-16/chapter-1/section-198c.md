@@ -3,9 +3,9 @@ title: "Section 198c - Prohibited acts; rules and regulations; penalties for off
 usc_title: 16
 usc_section: "198c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 198c"
-generated_at: "2026-12-20T13:09:04.506Z"
+generated_at: "2026-12-20T13:10:45.828Z"
 status: "active"
 ---
 

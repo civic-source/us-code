@@ -3,9 +3,9 @@ title: "Section 572 - General authority"
 usc_title: 5
 usc_section: "572"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 572"
-generated_at: "2026-12-20T13:08:43.248Z"
+generated_at: "2026-12-20T13:10:24.599Z"
 status: "active"
 ---
 

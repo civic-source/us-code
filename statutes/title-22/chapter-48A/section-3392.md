@@ -3,9 +3,9 @@ title: "Section 3392 - Rule of construction regarding the use of military force"
 usc_title: 22
 usc_section: "3392"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3392"
-generated_at: "2026-12-20T13:09:09.847Z"
+generated_at: "2026-12-20T13:10:51.961Z"
 status: "active"
 ---
 

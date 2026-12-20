@@ -3,9 +3,9 @@ title: "Section 8587 - Election of annuity for self and beneficiary"
 usc_title: 10
 usc_section: "8587"
 chapter: 857
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8587"
-generated_at: "2026-12-20T13:08:51.978Z"
+generated_at: "2026-12-20T13:10:33.208Z"
 status: "active"
 ---
 

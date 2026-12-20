@@ -3,9 +3,9 @@ title: "Section 57103 - Donation of vessels in the National Defense Reserve Flee
 usc_title: 46
 usc_section: "57103"
 chapter: 571
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57103"
-generated_at: "2026-12-20T13:09:41.071Z"
+generated_at: "2026-12-20T13:11:21.999Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4909 - Enforcement"
 usc_title: 12
 usc_section: "4909"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4909"
-generated_at: "2026-12-20T13:08:55.753Z"
+generated_at: "2026-12-20T13:10:36.980Z"
 status: "active"
 ---
 

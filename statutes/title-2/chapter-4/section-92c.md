@@ -3,9 +3,9 @@ title: "Section 92c - Transferred"
 usc_title: 2
 usc_section: "92c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 92c"
-generated_at: "2026-12-20T13:08:42.125Z"
+generated_at: "2026-12-20T13:10:23.416Z"
 status: "transferred"
 ---
 

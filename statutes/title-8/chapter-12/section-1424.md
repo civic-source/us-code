@@ -3,9 +3,9 @@ title: "Section 1424 - Prohibition upon the naturalization of persons opposed to
 usc_title: 8
 usc_section: "1424"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1424"
-generated_at: "2026-12-20T13:08:45.366Z"
+generated_at: "2026-12-20T13:10:26.687Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 163 - Roll of membership of Indian tribes"
 usc_title: 25
 usc_section: "163"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 163"
-generated_at: "2026-12-20T13:09:10.675Z"
+generated_at: "2026-12-20T13:10:48.571Z"
 status: "active"
 ---
 

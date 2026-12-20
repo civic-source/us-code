@@ -3,9 +3,9 @@ title: "Section 1703 - Superintendent of Documents: assistants, blanks, printing
 usc_title: 44
 usc_section: "1703"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1703"
-generated_at: "2026-12-20T13:09:28.210Z"
+generated_at: "2026-12-20T13:11:09.767Z"
 status: "active"
 ---
 

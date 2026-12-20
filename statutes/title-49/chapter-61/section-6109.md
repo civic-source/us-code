@@ -3,9 +3,9 @@ title: "Section 6109 - Public education and awareness"
 usc_title: 49
 usc_section: "6109"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 6109"
-generated_at: "2026-12-20T13:09:42.540Z"
+generated_at: "2026-12-20T13:11:23.792Z"
 status: "active"
 ---
 

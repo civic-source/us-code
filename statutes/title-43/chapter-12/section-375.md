@@ -3,9 +3,9 @@ title: "Section 375 - Sale of land improved at expense of reclamation fund"
 usc_title: 43
 usc_section: "375"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 375"
-generated_at: "2026-12-20T13:09:27.281Z"
+generated_at: "2026-12-20T13:11:09.301Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31l - Earth Mapping Resources Initiative"
 usc_title: 43
 usc_section: "31l"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 31l"
-generated_at: "2026-12-20T13:09:27.244Z"
+generated_at: "2026-12-20T13:11:09.274Z"
 status: "active"
 ---
 

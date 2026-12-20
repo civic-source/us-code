@@ -3,9 +3,9 @@ title: "Section 15522 - Transferred"
 usc_title: 42
 usc_section: "15522"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15522"
-generated_at: "2026-12-20T13:09:36.345Z"
+generated_at: "2026-12-20T13:11:17.795Z"
 status: "transferred"
 ---
 

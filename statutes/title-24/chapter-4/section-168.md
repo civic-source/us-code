@@ -3,9 +3,9 @@ title: "Section 168 - Repealed. Pub. L. 98–621, § 10(c), Nov. 8, 1984, 98 Sta
 usc_title: 24
 usc_section: "168"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 168"
-generated_at: "2026-12-20T13:09:08.045Z"
+generated_at: "2026-12-20T13:10:47.939Z"
 status: "repealed"
 ---
 

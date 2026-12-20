@@ -3,9 +3,9 @@ title: "Section 45104 - Testing and laboratory requirements"
 usc_title: 49
 usc_section: "45104"
 chapter: 451
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 45104"
-generated_at: "2026-12-20T13:09:42.986Z"
+generated_at: "2026-12-20T13:11:24.226Z"
 status: "active"
 ---
 

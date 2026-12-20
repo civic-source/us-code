@@ -3,9 +3,9 @@ title: "Section 703 - Successor trustee"
 usc_title: 11
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 703"
-generated_at: "2026-12-20T13:08:54.132Z"
+generated_at: "2026-12-20T13:10:34.988Z"
 status: "active"
 ---
 

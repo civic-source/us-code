@@ -3,9 +3,9 @@ title: "Section 23 - Testimony in Patent and Trademark Office cases"
 usc_title: 35
 usc_section: "23"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 23"
-generated_at: "2026-12-20T13:09:20.749Z"
+generated_at: "2026-12-20T13:11:00.813Z"
 status: "active"
 ---
 

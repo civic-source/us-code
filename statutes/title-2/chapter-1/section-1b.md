@@ -3,9 +3,9 @@ title: "Section 1b - Countersignature of certificate of election"
 usc_title: 2
 usc_section: "1b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1b"
-generated_at: "2026-12-20T13:08:42.105Z"
+generated_at: "2026-12-20T13:10:23.395Z"
 status: "active"
 ---
 

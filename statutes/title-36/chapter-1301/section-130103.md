@@ -3,9 +3,9 @@ title: "Section 130103 - Membership"
 usc_title: 36
 usc_section: "130103"
 chapter: 1301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130103"
-generated_at: "2026-12-20T13:09:25.342Z"
+generated_at: "2026-12-20T13:11:05.013Z"
 status: "active"
 ---
 

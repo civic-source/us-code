@@ -3,9 +3,9 @@ title: "Section 695j - Conformity of water use with California laws; constructio
 usc_title: 16
 usc_section: "695j"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 695j"
-generated_at: "2026-12-20T13:09:04.840Z"
+generated_at: "2026-12-20T13:10:46.152Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1861 - Repealed. Pub. L. 99–367, § 2(b), July 31, 1986, 100 S
 usc_title: 43
 usc_section: "1861"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1861"
-generated_at: "2026-12-20T13:09:27.442Z"
+generated_at: "2026-12-20T13:11:09.455Z"
 status: "repealed"
 ---
 

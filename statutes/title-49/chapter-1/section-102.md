@@ -3,9 +3,9 @@ title: "Section 102 - Department of Transportation"
 usc_title: 49
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 102"
-generated_at: "2026-12-20T13:09:42.397Z"
+generated_at: "2026-12-20T13:11:23.656Z"
 status: "active"
 ---
 

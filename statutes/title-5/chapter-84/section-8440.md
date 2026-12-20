@@ -3,9 +3,9 @@ title: "Section 8440 - Tax treatment of the Thrift Savings Fund"
 usc_title: 5
 usc_section: "8440"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8440"
-generated_at: "2026-12-20T13:08:43.598Z"
+generated_at: "2026-12-20T13:10:25.006Z"
 status: "active"
 ---
 

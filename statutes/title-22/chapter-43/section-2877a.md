@@ -3,9 +3,9 @@ title: "Section 2877a - Repealed. Pub. L. 101–302, title III, § 320(a)(2), Ma
 usc_title: 22
 usc_section: "2877a"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2877a"
-generated_at: "2026-12-20T13:09:09.829Z"
+generated_at: "2026-12-20T13:10:51.945Z"
 status: "repealed"
 ---
 

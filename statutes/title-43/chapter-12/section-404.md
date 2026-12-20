@@ -3,9 +3,9 @@ title: "Section 404 - Repealed. June 30, 1947, ch. 166, title II, § 206(c), 61 
 usc_title: 43
 usc_section: "404"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 404"
-generated_at: "2026-12-20T13:09:27.296Z"
+generated_at: "2026-12-20T13:11:09.319Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 686 - Transferred"
 usc_title: 20
 usc_section: "686"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 686"
-generated_at: "2026-12-20T13:09:01.628Z"
+generated_at: "2026-12-20T13:10:43.764Z"
 status: "transferred"
 ---
 

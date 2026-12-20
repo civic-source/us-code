@@ -3,9 +3,9 @@ title: "Section 5917 - Repealed. Pub. L. 109–58, title X, § 1009(b)(12), Aug.
 usc_title: 42
 usc_section: "5917"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5917"
-generated_at: "2026-12-20T13:09:35.812Z"
+generated_at: "2026-12-20T13:11:17.222Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6861 - Jeopardy assessments of income, estate, gift, and certain
 usc_title: 26
 usc_section: "6861"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6861"
-generated_at: "2026-12-20T13:09:17.962Z"
+generated_at: "2026-12-20T13:10:59.327Z"
 status: "active"
 ---
 

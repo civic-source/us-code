@@ -3,9 +3,9 @@ title: "Section 1929 - Extraordinary expenses not expressly authorized"
 usc_title: 28
 usc_section: "1929"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1929"
-generated_at: "2026-12-20T13:09:12.767Z"
+generated_at: "2026-12-20T13:10:54.124Z"
 status: "active"
 ---
 

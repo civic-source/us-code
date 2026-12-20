@@ -3,9 +3,9 @@ title: "Section 95 - Omitted"
 usc_title: 50
 usc_section: "95"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 95"
-generated_at: "2026-12-20T13:09:40.040Z"
+generated_at: "2026-12-20T13:11:20.898Z"
 status: "omitted"
 ---
 

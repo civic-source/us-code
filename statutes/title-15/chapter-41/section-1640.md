@@ -3,9 +3,9 @@ title: "Section 1640 - Civil liability"
 usc_title: 15
 usc_section: "1640"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1640"
-generated_at: "2026-12-20T13:08:57.501Z"
+generated_at: "2026-12-20T13:10:38.878Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6687 - Repealed. Pub. L. 101–239, title VII, § 7711(b)(1), De
 usc_title: 26
 usc_section: "6687"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6687"
-generated_at: "2026-12-20T13:09:17.948Z"
+generated_at: "2026-12-20T13:10:59.311Z"
 status: "repealed"
 ---
 

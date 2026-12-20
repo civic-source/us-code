@@ -3,9 +3,9 @@ title: "Section 6694 - Understatement of taxpayer’s liability by tax return pr
 usc_title: 26
 usc_section: "6694"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6694"
-generated_at: "2026-12-20T13:09:17.950Z"
+generated_at: "2026-12-20T13:10:59.312Z"
 status: "active"
 ---
 

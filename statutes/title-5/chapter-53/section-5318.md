@@ -3,9 +3,9 @@ title: "Section 5318 - Adjustments in rates of pay"
 usc_title: 5
 usc_section: "5318"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5318"
-generated_at: "2026-12-20T13:08:43.392Z"
+generated_at: "2026-12-20T13:10:24.746Z"
 status: "active"
 ---
 

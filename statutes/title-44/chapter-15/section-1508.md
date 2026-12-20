@@ -3,9 +3,9 @@ title: "Section 1508 - Publication in Federal Register as notice of hearing"
 usc_title: 44
 usc_section: "1508"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1508"
-generated_at: "2026-12-20T13:09:28.209Z"
+generated_at: "2026-12-20T13:11:09.766Z"
 status: "active"
 ---
 

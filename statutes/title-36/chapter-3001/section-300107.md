@@ -3,9 +3,9 @@ title: "Section 300107 - Annual meeting"
 usc_title: 36
 usc_section: "300107"
 chapter: 3001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 300107"
-generated_at: "2026-12-20T13:09:25.422Z"
+generated_at: "2026-12-20T13:11:05.095Z"
 status: "active"
 ---
 

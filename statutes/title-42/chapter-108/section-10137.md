@@ -3,9 +3,9 @@ title: "Section 10137 - Consultation with States and affected Indian tribes"
 usc_title: 42
 usc_section: "10137"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10137"
-generated_at: "2026-12-20T13:09:36.150Z"
+generated_at: "2026-12-20T13:11:17.602Z"
 status: "active"
 ---
 

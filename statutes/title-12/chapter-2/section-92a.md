@@ -3,9 +3,9 @@ title: "Section 92a - Trust powers"
 usc_title: 12
 usc_section: "92a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 92a"
-generated_at: "2026-12-20T13:08:55.300Z"
+generated_at: "2026-12-20T13:10:36.532Z"
 status: "active"
 ---
 

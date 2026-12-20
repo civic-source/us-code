@@ -3,9 +3,9 @@ title: "Section 5936a - Support for farm stress programs"
 usc_title: 7
 usc_section: "5936a"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5936a"
-generated_at: "2026-12-20T13:08:47.630Z"
+generated_at: "2026-12-20T13:10:29.000Z"
 status: "active"
 ---
 

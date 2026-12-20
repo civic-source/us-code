@@ -3,9 +3,9 @@ title: "Section 6303 - Boxing matches in States without boxing commissions"
 usc_title: 15
 usc_section: "6303"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6303"
-generated_at: "2026-12-20T13:08:57.676Z"
+generated_at: "2026-12-20T13:10:39.054Z"
 status: "active"
 ---
 

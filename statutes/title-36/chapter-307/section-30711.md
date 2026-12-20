@@ -3,9 +3,9 @@ title: "Section 30711 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "30711"
 chapter: 307
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30711"
-generated_at: "2026-12-20T13:09:25.308Z"
+generated_at: "2026-12-20T13:11:04.978Z"
 status: "active"
 ---
 

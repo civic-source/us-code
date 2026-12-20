@@ -3,9 +3,9 @@ title: "Section 2056a - Standards and consumer registration of durable nursery p
 usc_title: 15
 usc_section: "2056a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2056a"
-generated_at: "2026-12-20T13:08:57.553Z"
+generated_at: "2026-12-20T13:10:38.930Z"
 status: "active"
 ---
 

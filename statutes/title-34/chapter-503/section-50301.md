@@ -3,9 +3,9 @@ title: "Section 50301 - Definitions"
 usc_title: 34
 usc_section: "50301"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 50301"
-generated_at: "2026-12-20T13:09:19.949Z"
+generated_at: "2026-12-20T13:11:01.650Z"
 status: "active"
 ---
 

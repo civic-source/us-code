@@ -3,9 +3,9 @@ title: "Section 218d - Breastfeeding accommodations in the workplace"
 usc_title: 29
 usc_section: "218d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 218d"
-generated_at: "2026-12-20T13:09:13.781Z"
+generated_at: "2026-12-20T13:10:54.804Z"
 status: "active"
 ---
 

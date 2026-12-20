@@ -3,9 +3,9 @@ title: "Section 856 - Repealed. Pub. L. 97–79, § 9(b)(1), Nov. 16, 1981, 95 S
 usc_title: 16
 usc_section: "856"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 856"
-generated_at: "2026-12-20T13:09:04.944Z"
+generated_at: "2026-12-20T13:10:46.234Z"
 status: "repealed"
 ---
 

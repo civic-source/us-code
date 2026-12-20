@@ -3,9 +3,9 @@ title: "Section 7806 - Settlement or compromise: final and conclusive"
 usc_title: 10
 usc_section: "7806"
 chapter: 781
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7806"
-generated_at: "2026-12-20T13:08:51.911Z"
+generated_at: "2026-12-20T13:10:33.141Z"
 status: "active"
 ---
 

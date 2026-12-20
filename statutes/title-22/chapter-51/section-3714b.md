@@ -3,9 +3,9 @@ title: "Section 3714b - Printing"
 usc_title: 22
 usc_section: "3714b"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3714b"
-generated_at: "2026-12-20T13:09:09.861Z"
+generated_at: "2026-12-20T13:10:51.973Z"
 status: "active"
 ---
 

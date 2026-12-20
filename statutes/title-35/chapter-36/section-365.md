@@ -3,9 +3,9 @@ title: "Section 365 - Right of priority; benefit of the filing date of a prior a
 usc_title: 35
 usc_section: "365"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 365"
-generated_at: "2026-12-20T13:09:20.788Z"
+generated_at: "2026-12-20T13:11:00.853Z"
 status: "active"
 ---
 

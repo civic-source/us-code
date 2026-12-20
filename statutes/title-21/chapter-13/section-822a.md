@@ -3,9 +3,9 @@ title: "Section 822a - Prescription drug take back expansion"
 usc_title: 21
 usc_section: "822a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 822a"
-generated_at: "2026-12-20T13:09:07.942Z"
+generated_at: "2026-12-20T13:10:50.185Z"
 status: "active"
 ---
 

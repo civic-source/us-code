@@ -3,9 +3,9 @@ title: "Section 31504 - Cooperative unmanned aerial vehicle activities"
 usc_title: 51
 usc_section: "31504"
 chapter: 315
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 31504"
-generated_at: "2026-12-20T13:09:44.896Z"
+generated_at: "2026-12-20T13:11:25.805Z"
 status: "active"
 ---
 

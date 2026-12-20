@@ -3,9 +3,9 @@ title: "Section 8802 - Sense of Congress relating to violations of human rights 
 usc_title: 22
 usc_section: "8802"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8802"
-generated_at: "2026-12-20T13:09:10.089Z"
+generated_at: "2026-12-20T13:10:52.191Z"
 status: "active"
 ---
 

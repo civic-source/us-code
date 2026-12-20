@@ -3,9 +3,9 @@ title: "Section 3152 - Grants and fellowships for food and agricultural sciences
 usc_title: 7
 usc_section: "3152"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3152"
-generated_at: "2026-12-20T13:08:47.566Z"
+generated_at: "2026-12-20T13:10:28.935Z"
 status: "active"
 ---
 

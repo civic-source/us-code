@@ -3,9 +3,9 @@ title: "Section 466 - Transferred"
 usc_title: 48
 usc_section: "466"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 466"
-generated_at: "2026-12-20T13:09:38.655Z"
+generated_at: "2026-12-20T13:11:20.078Z"
 status: "transferred"
 ---
 

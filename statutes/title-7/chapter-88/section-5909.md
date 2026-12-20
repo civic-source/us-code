@@ -3,9 +3,9 @@ title: "Section 5909 - Repealed. Pub. L. 107–171, title VI, § 6201(a), May 13
 usc_title: 7
 usc_section: "5909"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5909"
-generated_at: "2026-12-20T13:08:47.624Z"
+generated_at: "2026-12-20T13:10:28.994Z"
 status: "repealed"
 ---
 

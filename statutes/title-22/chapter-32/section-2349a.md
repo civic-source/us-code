@@ -3,9 +3,9 @@ title: "Section 2349a - Authorization and utilization of funds"
 usc_title: 22
 usc_section: "2349a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2349a"
-generated_at: "2026-12-20T13:09:09.653Z"
+generated_at: "2026-12-20T13:10:51.799Z"
 status: "active"
 ---
 

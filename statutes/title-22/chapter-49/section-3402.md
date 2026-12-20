@@ -3,9 +3,9 @@ title: "Section 3402 - Supplemental authorization of foreign military sales loan
 usc_title: 22
 usc_section: "3402"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3402"
-generated_at: "2026-12-20T13:09:09.848Z"
+generated_at: "2026-12-20T13:10:51.961Z"
 status: "active"
 ---
 

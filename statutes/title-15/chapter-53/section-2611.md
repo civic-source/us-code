@@ -3,9 +3,9 @@ title: "Section 2611 - Exports"
 usc_title: 15
 usc_section: "2611"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2611"
-generated_at: "2026-12-20T13:08:57.592Z"
+generated_at: "2026-12-20T13:10:38.969Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1738 - Identification documents for certain newly admitted alien
 usc_title: 8
 usc_section: "1738"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1738"
-generated_at: "2026-12-20T13:08:45.397Z"
+generated_at: "2026-12-20T13:10:26.719Z"
 status: "active"
 ---
 

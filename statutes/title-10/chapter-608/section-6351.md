@@ -3,9 +3,9 @@ title: "Section 6351 - Transfers of real property at certain Department of Energ
 usc_title: 10
 usc_section: "6351"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6351"
-generated_at: "2026-12-20T13:08:51.846Z"
+generated_at: "2026-12-20T13:10:33.075Z"
 status: "active"
 ---
 

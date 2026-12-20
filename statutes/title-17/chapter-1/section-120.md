@@ -3,9 +3,9 @@ title: "Section 120 - Scope of exclusive rights in architectural works"
 usc_title: 17
 usc_section: "120"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 120"
-generated_at: "2026-12-20T13:08:59.363Z"
+generated_at: "2026-12-20T13:10:40.540Z"
 status: "active"
 ---
 

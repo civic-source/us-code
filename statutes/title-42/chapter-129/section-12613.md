@@ -3,9 +3,9 @@ title: "Section 12613 - National service program"
 usc_title: 42
 usc_section: "12613"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12613"
-generated_at: "2026-12-20T13:09:36.249Z"
+generated_at: "2026-12-20T13:11:17.701Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 254 - Universal service"
 usc_title: 47
 usc_section: "254"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 254"
-generated_at: "2026-12-20T13:09:39.136Z"
+generated_at: "2026-12-20T13:11:22.328Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3074 - Repealed. Pub. L. 91–646, title II, § 220(a)(8), title
 usc_title: 42
 usc_section: "3074"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3074"
-generated_at: "2026-12-20T13:09:35.582Z"
+generated_at: "2026-12-20T13:11:16.989Z"
 status: "repealed"
 ---
 

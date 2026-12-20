@@ -3,9 +3,9 @@ title: "Section 2200i - Model authorities"
 usc_title: 10
 usc_section: "2200i"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2200i"
-generated_at: "2026-12-20T13:08:51.447Z"
+generated_at: "2026-12-20T13:10:32.681Z"
 status: "active"
 ---
 

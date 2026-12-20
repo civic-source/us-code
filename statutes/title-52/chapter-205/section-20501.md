@@ -3,9 +3,9 @@ title: "Section 20501 - Findings and purposes"
 usc_title: 52
 usc_section: "20501"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20501"
-generated_at: "2026-12-20T13:09:44.410Z"
+generated_at: "2026-12-20T13:11:25.604Z"
 status: "active"
 ---
 

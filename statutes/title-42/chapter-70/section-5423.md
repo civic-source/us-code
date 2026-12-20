@@ -3,9 +3,9 @@ title: "Section 5423 - Grants to States"
 usc_title: 42
 usc_section: "5423"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5423"
-generated_at: "2026-12-20T13:09:35.791Z"
+generated_at: "2026-12-20T13:11:17.203Z"
 status: "active"
 ---
 

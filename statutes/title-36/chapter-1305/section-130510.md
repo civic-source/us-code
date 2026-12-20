@@ -3,9 +3,9 @@ title: "Section 130510 - Statement required in audit report"
 usc_title: 36
 usc_section: "130510"
 chapter: 1305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130510"
-generated_at: "2026-12-20T13:09:25.345Z"
+generated_at: "2026-12-20T13:11:05.016Z"
 status: "active"
 ---
 

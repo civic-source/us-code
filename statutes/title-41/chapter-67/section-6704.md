@@ -3,9 +3,9 @@ title: "Section 6704 - Limitation on minimum wage"
 usc_title: 41
 usc_section: "6704"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6704"
-generated_at: "2026-12-20T13:09:27.865Z"
+generated_at: "2026-12-20T13:11:08.708Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6513 - Per diem and subsistence expenses from Senate contingent 
 usc_title: 2
 usc_section: "6513"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6513"
-generated_at: "2026-12-20T13:08:42.325Z"
+generated_at: "2026-12-20T13:10:23.612Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1433b - Processing of surplus agricultural commodities into liqu
 usc_title: 7
 usc_section: "1433b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1433b"
-generated_at: "2026-12-20T13:08:47.324Z"
+generated_at: "2026-12-20T13:10:28.692Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4214 - Baseline description"
 usc_title: 10
 usc_section: "4214"
 chapter: 322
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4214"
-generated_at: "2026-12-20T13:08:51.754Z"
+generated_at: "2026-12-20T13:10:32.984Z"
 status: "active"
 ---
 

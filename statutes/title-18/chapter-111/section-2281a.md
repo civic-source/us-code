@@ -3,9 +3,9 @@ title: "Section 2281a - Additional offenses against maritime fixed platforms"
 usc_title: 18
 usc_section: "2281a"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2281a"
-generated_at: "2026-12-20T13:09:02.895Z"
+generated_at: "2026-12-20T13:10:41.377Z"
 status: "active"
 ---
 

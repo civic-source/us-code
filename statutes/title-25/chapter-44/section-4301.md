@@ -3,9 +3,9 @@ title: "Section 4301 - Findings; purposes"
 usc_title: 25
 usc_section: "4301"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4301"
-generated_at: "2026-12-20T13:09:10.875Z"
+generated_at: "2026-12-20T13:10:48.760Z"
 status: "active"
 ---
 

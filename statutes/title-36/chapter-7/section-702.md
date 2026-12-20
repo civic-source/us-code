@@ -3,9 +3,9 @@ title: "Section 702 - Definition"
 usc_title: 36
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 702"
-generated_at: "2026-12-20T13:09:25.267Z"
+generated_at: "2026-12-20T13:11:04.934Z"
 status: "active"
 ---
 

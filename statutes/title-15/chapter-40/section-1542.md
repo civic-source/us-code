@@ -3,9 +3,9 @@ title: "Section 1542 - Establishment of the Ernest F. Hollings Scholarship Progr
 usc_title: 15
 usc_section: "1542"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1542"
-generated_at: "2026-12-20T13:08:57.484Z"
+generated_at: "2026-12-20T13:10:38.861Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1453 - Lading and unlading of merchandise or baggage; penalties"
 usc_title: 19
 usc_section: "1453"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1453"
-generated_at: "2026-12-20T13:09:00.130Z"
+generated_at: "2026-12-20T13:10:42.222Z"
 status: "active"
 ---
 

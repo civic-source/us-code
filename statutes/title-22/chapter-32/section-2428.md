@@ -3,9 +3,9 @@ title: "Section 2428 - Repealed. Pub. L. 97–113, title VII, § 734(a)(1), Dec.
 usc_title: 22
 usc_section: "2428"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2428"
-generated_at: "2026-12-20T13:09:09.698Z"
+generated_at: "2026-12-20T13:10:51.837Z"
 status: "repealed"
 ---
 

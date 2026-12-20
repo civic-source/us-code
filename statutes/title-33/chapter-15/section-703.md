@@ -3,9 +3,9 @@ title: "Section 703 - Sacramento River, California"
 usc_title: 33
 usc_section: "703"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 703"
-generated_at: "2026-12-20T13:09:21.430Z"
+generated_at: "2026-12-20T13:11:02.959Z"
 status: "active"
 ---
 

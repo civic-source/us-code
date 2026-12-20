@@ -3,9 +3,9 @@ title: "Section 3206 - Reimbursement for penalty mail service"
 usc_title: 39
 usc_section: "3206"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3206"
-generated_at: "2026-12-20T13:09:25.564Z"
+generated_at: "2026-12-20T13:11:04.547Z"
 status: "active"
 ---
 

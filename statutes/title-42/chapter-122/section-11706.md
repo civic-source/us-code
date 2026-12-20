@@ -3,9 +3,9 @@ title: "Section 11706 - Administrative grant for Papa Ola Lokahi"
 usc_title: 42
 usc_section: "11706"
 chapter: 122
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11706"
-generated_at: "2026-12-20T13:09:36.211Z"
+generated_at: "2026-12-20T13:11:17.664Z"
 status: "active"
 ---
 

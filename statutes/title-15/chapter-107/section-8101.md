@@ -3,9 +3,9 @@ title: "Section 8101 - Definition"
 usc_title: 15
 usc_section: "8101"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8101"
-generated_at: "2026-12-20T13:08:57.718Z"
+generated_at: "2026-12-20T13:10:39.098Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3115a - Tribal forest assets protection"
 usc_title: 25
 usc_section: "3115a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3115a"
-generated_at: "2026-12-20T13:09:10.842Z"
+generated_at: "2026-12-20T13:10:48.727Z"
 status: "active"
 ---
 

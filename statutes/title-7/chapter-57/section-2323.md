@@ -3,9 +3,9 @@ title: "Section 2323 - Organization"
 usc_title: 7
 usc_section: "2323"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2323"
-generated_at: "2026-12-20T13:08:47.542Z"
+generated_at: "2026-12-20T13:10:28.911Z"
 status: "active"
 ---
 

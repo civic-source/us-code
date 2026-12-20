@@ -3,9 +3,9 @@ title: "Section 2396 - Advances for payments for compliance with foreign laws, r
 usc_title: 10
 usc_section: "2396"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2396"
-generated_at: "2026-12-20T13:08:51.509Z"
+generated_at: "2026-12-20T13:10:32.744Z"
 status: "active"
 ---
 

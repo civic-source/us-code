@@ -3,9 +3,9 @@ title: "Section 12113 - Fishery endorsement"
 usc_title: 46
 usc_section: "12113"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12113"
-generated_at: "2026-12-20T13:09:40.949Z"
+generated_at: "2026-12-20T13:11:21.874Z"
 status: "active"
 ---
 

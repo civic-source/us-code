@@ -3,9 +3,9 @@ title: "Section 8454 - Study of compliance problem of small electric utility sys
 usc_title: 42
 usc_section: "8454"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8454"
-generated_at: "2026-12-20T13:09:36.059Z"
+generated_at: "2026-12-20T13:11:17.478Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7634 - Malaria response Coordinator"
 usc_title: 22
 usc_section: "7634"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7634"
-generated_at: "2026-12-20T13:09:10.047Z"
+generated_at: "2026-12-20T13:10:52.134Z"
 status: "active"
 ---
 

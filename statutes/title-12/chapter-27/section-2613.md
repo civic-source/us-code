@@ -3,9 +3,9 @@ title: "Section 2613 - Repealed. Pub. L. 104–208, div. A, title II, § 2103(h)
 usc_title: 12
 usc_section: "2613"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2613"
-generated_at: "2026-12-20T13:08:55.665Z"
+generated_at: "2026-12-20T13:10:36.897Z"
 status: "repealed"
 ---
 

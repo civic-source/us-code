@@ -3,9 +3,9 @@ title: "Section 13109 - Confidential reports and other additional requirements"
 usc_title: 5
 usc_section: "13109"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 13109"
-generated_at: "2026-12-20T13:08:43.660Z"
+generated_at: "2026-12-20T13:10:25.063Z"
 status: "active"
 ---
 

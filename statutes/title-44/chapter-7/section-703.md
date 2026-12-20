@@ -3,9 +3,9 @@ title: "Section 703 - Printing extra copies"
 usc_title: 44
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 703"
-generated_at: "2026-12-20T13:09:28.197Z"
+generated_at: "2026-12-20T13:11:09.754Z"
 status: "active"
 ---
 

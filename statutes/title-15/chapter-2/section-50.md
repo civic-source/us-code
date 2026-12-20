@@ -3,9 +3,9 @@ title: "Section 50 - Offenses and penalties"
 usc_title: 15
 usc_section: "50"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 50"
-generated_at: "2026-12-20T13:08:57.125Z"
+generated_at: "2026-12-20T13:10:38.454Z"
 status: "active"
 ---
 

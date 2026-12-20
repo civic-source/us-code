@@ -3,9 +3,9 @@ title: "Section 50701 - Information on suicide in law enforcement"
 usc_title: 34
 usc_section: "50701"
 chapter: 507
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 50701"
-generated_at: "2026-12-20T13:09:19.951Z"
+generated_at: "2026-12-20T13:11:01.652Z"
 status: "active"
 ---
 

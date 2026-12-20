@@ -3,9 +3,9 @@ title: "Section 3282 - Offenses not capital"
 usc_title: 18
 usc_section: "3282"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3282"
-generated_at: "2026-12-20T13:09:02.954Z"
+generated_at: "2026-12-20T13:10:41.436Z"
 status: "active"
 ---
 

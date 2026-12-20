@@ -3,9 +3,9 @@ title: "Section 922 - Automatic stay of enforcement of claims against the debtor
 usc_title: 11
 usc_section: "922"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 922"
-generated_at: "2026-12-20T13:08:54.142Z"
+generated_at: "2026-12-20T13:10:35.001Z"
 status: "active"
 ---
 

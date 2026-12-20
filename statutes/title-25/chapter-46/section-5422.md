@@ -3,9 +3,9 @@ title: "Section 5422 - Administrative services and support"
 usc_title: 25
 usc_section: "5422"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5422"
-generated_at: "2026-12-20T13:09:10.906Z"
+generated_at: "2026-12-20T13:10:48.790Z"
 status: "active"
 ---
 

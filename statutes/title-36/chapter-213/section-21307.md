@@ -3,9 +3,9 @@ title: "Section 21307 - Annual report"
 usc_title: 36
 usc_section: "21307"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21307"
-generated_at: "2026-12-20T13:09:25.291Z"
+generated_at: "2026-12-20T13:11:04.954Z"
 status: "active"
 ---
 

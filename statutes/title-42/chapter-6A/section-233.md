@@ -3,9 +3,9 @@ title: "Section 233 - Civil actions or proceedings against commissioned officers
 usc_title: 42
 usc_section: "233"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 233"
-generated_at: "2026-12-20T13:09:33.904Z"
+generated_at: "2026-12-20T13:11:15.281Z"
 status: "active"
 ---
 

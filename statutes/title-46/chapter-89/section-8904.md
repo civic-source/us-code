@@ -3,9 +3,9 @@ title: "Section 8904 - Towing vessels"
 usc_title: 46
 usc_section: "8904"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 8904"
-generated_at: "2026-12-20T13:09:40.930Z"
+generated_at: "2026-12-20T13:11:21.857Z"
 status: "active"
 ---
 

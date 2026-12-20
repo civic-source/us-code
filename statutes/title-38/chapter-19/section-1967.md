@@ -3,9 +3,9 @@ title: "Section 1967 - Persons insured; amount"
 usc_title: 38
 usc_section: "1967"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1967"
-generated_at: "2026-12-20T13:09:24.606Z"
+generated_at: "2026-12-20T13:11:06.624Z"
 status: "active"
 ---
 

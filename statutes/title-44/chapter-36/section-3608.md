@@ -3,9 +3,9 @@ title: "Section 3608 - Federal risk and authorization management program"
 usc_title: 44
 usc_section: "3608"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3608"
-generated_at: "2026-12-20T13:09:28.266Z"
+generated_at: "2026-12-20T13:11:09.825Z"
 status: "active"
 ---
 

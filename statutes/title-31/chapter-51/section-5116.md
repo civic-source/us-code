@@ -3,9 +3,9 @@ title: "Section 5116 - Buying and selling gold and silver"
 usc_title: 31
 usc_section: "5116"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5116"
-generated_at: "2026-12-20T13:09:20.578Z"
+generated_at: "2026-12-20T13:11:02.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 905a - Art. 105a. False or unauthorized pass offenses"
 usc_title: 10
 usc_section: "905a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 905a"
-generated_at: "2026-12-20T13:08:51.148Z"
+generated_at: "2026-12-20T13:10:32.388Z"
 status: "active"
 ---
 

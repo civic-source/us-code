@@ -3,9 +3,9 @@ title: "Section 18301 - Findings and purposes"
 usc_title: 40
 usc_section: "18301"
 chapter: 183
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 18301"
-generated_at: "2026-12-20T13:09:23.470Z"
+generated_at: "2026-12-20T13:11:07.309Z"
 status: "active"
 ---
 

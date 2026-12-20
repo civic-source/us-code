@@ -3,9 +3,9 @@ title: "Section 163 - Interest"
 usc_title: 26
 usc_section: "163"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 163"
-generated_at: "2026-12-20T13:09:17.023Z"
+generated_at: "2026-12-20T13:10:58.365Z"
 status: "active"
 ---
 

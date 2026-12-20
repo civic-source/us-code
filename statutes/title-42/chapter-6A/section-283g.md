@@ -3,9 +3,9 @@ title: "Section 283g - Muscular dystrophy; initiative through Director of Nation
 usc_title: 42
 usc_section: "283g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 283g"
-generated_at: "2026-12-20T13:09:34.063Z"
+generated_at: "2026-12-20T13:11:15.464Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9547 - Termination"
 usc_title: 22
 usc_section: "9547"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9547"
-generated_at: "2026-12-20T13:09:10.122Z"
+generated_at: "2026-12-20T13:10:52.222Z"
 status: "active"
 ---
 

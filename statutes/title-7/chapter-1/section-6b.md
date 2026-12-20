@@ -3,9 +3,9 @@ title: "Section 6b - Contracts designed to defraud or mislead"
 usc_title: 7
 usc_section: "6b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6b"
-generated_at: "2026-12-20T13:08:47.136Z"
+generated_at: "2026-12-20T13:10:28.503Z"
 status: "active"
 ---
 

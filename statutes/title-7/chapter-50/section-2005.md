@@ -3,9 +3,9 @@ title: "Section 2005 - Payment of losses on guaranteed loans"
 usc_title: 7
 usc_section: "2005"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2005"
-generated_at: "2026-12-20T13:08:47.449Z"
+generated_at: "2026-12-20T13:10:28.819Z"
 status: "active"
 ---
 

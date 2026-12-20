@@ -3,9 +3,9 @@ title: "Section 794 - Official reports"
 usc_title: 48
 usc_section: "794"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 794"
-generated_at: "2026-12-20T13:09:38.663Z"
+generated_at: "2026-12-20T13:11:20.092Z"
 status: "active"
 ---
 

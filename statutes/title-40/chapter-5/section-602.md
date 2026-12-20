@@ -3,9 +3,9 @@ title: "Section 602 - Authority to establish motor vehicle pools and transportat
 usc_title: 40
 usc_section: "602"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 602"
-generated_at: "2026-12-20T13:09:23.381Z"
+generated_at: "2026-12-20T13:11:07.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 238h - Biennial report"
 usc_title: 42
 usc_section: "238h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 238h"
-generated_at: "2026-12-20T13:09:33.911Z"
+generated_at: "2026-12-20T13:11:15.292Z"
 status: "active"
 ---
 

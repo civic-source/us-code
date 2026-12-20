@@ -3,9 +3,9 @@ title: "Section 7144b - Office of Intelligence and Counterintelligence"
 usc_title: 42
 usc_section: "7144b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7144b"
-generated_at: "2026-12-20T13:09:35.923Z"
+generated_at: "2026-12-20T13:11:17.336Z"
 status: "active"
 ---
 

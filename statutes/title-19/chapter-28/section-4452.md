@@ -3,9 +3,9 @@ title: "Section 4452 - United States-Israel trade and commercial enhancement"
 usc_title: 19
 usc_section: "4452"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 4452"
-generated_at: "2026-12-20T13:09:00.414Z"
+generated_at: "2026-12-20T13:10:42.502Z"
 status: "active"
 ---
 

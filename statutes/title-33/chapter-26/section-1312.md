@@ -3,9 +3,9 @@ title: "Section 1312 - Water quality related effluent limitations"
 usc_title: 33
 usc_section: "1312"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1312"
-generated_at: "2026-12-20T13:09:21.497Z"
+generated_at: "2026-12-20T13:11:03.026Z"
 status: "active"
 ---
 

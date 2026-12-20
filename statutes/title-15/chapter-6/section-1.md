@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 104–66, title III, § 3001(e), Dec. 21, 
 usc_title: 15
 usc_section: "1"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-12-20T13:08:57.258Z"
+generated_at: "2026-12-20T13:10:38.644Z"
 status: "repealed"
 ---
 

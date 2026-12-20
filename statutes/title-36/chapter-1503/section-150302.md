@@ -3,9 +3,9 @@ title: "Section 150302 - Powers"
 usc_title: 36
 usc_section: "150302"
 chapter: 1503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150302"
-generated_at: "2026-12-20T13:09:25.351Z"
+generated_at: "2026-12-20T13:11:05.023Z"
 status: "active"
 ---
 

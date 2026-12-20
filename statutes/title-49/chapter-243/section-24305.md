@@ -3,9 +3,9 @@ title: "Section 24305 - General authority"
 usc_title: 49
 usc_section: "24305"
 chapter: 243
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24305"
-generated_at: "2026-12-20T13:09:42.635Z"
+generated_at: "2026-12-20T13:11:23.914Z"
 status: "active"
 ---
 

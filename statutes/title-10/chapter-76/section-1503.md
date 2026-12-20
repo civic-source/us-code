@@ -3,9 +3,9 @@ title: "Section 1503 - Actions of Secretary concerned; initial board inquiry"
 usc_title: 10
 usc_section: "1503"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1503"
-generated_at: "2026-12-20T13:08:51.352Z"
+generated_at: "2026-12-20T13:10:32.586Z"
 status: "active"
 ---
 

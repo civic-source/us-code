@@ -3,9 +3,9 @@ title: "Section 1011j - Prior rights and obligations"
 usc_title: 20
 usc_section: "1011j"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1011j"
-generated_at: "2026-12-20T13:09:01.658Z"
+generated_at: "2026-12-20T13:10:43.810Z"
 status: "active"
 ---
 

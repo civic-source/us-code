@@ -3,9 +3,9 @@ title: "Section 389a - Declaring lands to be temporarily nonirrigable"
 usc_title: 25
 usc_section: "389a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 389a"
-generated_at: "2026-12-20T13:09:10.697Z"
+generated_at: "2026-12-20T13:10:48.590Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 604 - Removal of snags, etc., from Mississippi River"
 usc_title: 33
 usc_section: "604"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 604"
-generated_at: "2026-12-20T13:09:21.407Z"
+generated_at: "2026-12-20T13:11:02.936Z"
 status: "active"
 ---
 

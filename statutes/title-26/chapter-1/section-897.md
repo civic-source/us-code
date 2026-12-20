@@ -3,9 +3,9 @@ title: "Section 897 - Disposition of investment in United States real property"
 usc_title: 26
 usc_section: "897"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 897"
-generated_at: "2026-12-20T13:09:17.397Z"
+generated_at: "2026-12-20T13:10:58.787Z"
 status: "active"
 ---
 

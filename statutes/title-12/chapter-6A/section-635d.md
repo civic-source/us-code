@@ -3,9 +3,9 @@ title: "Section 635d - Issuance of debentures, bonds, etc.; obligations redeemab
 usc_title: 12
 usc_section: "635d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 635d"
-generated_at: "2026-12-20T13:08:55.356Z"
+generated_at: "2026-12-20T13:10:36.587Z"
 status: "active"
 ---
 

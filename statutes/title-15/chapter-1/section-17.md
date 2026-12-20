@@ -3,9 +3,9 @@ title: "Section 17 - Antitrust laws not applicable to labor organizations"
 usc_title: 15
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 17"
-generated_at: "2026-12-20T13:08:57.109Z"
+generated_at: "2026-12-20T13:10:38.442Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3309 - Prohibition on release of contractor proposals"
 usc_title: 10
 usc_section: "3309"
 chapter: 241
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3309"
-generated_at: "2026-12-20T13:08:51.682Z"
+generated_at: "2026-12-20T13:10:32.912Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 59jj - Designation of nonnavigability for portions of Gloucester
 usc_title: 33
 usc_section: "59jj"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59jj"
-generated_at: "2026-12-20T13:09:21.367Z"
+generated_at: "2026-12-20T13:11:02.895Z"
 status: "active"
 ---
 

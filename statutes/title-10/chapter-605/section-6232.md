@@ -3,9 +3,9 @@ title: "Section 6232 - Protection against inadvertent release of restricted data
 usc_title: 10
 usc_section: "6232"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6232"
-generated_at: "2026-12-20T13:08:51.839Z"
+generated_at: "2026-12-20T13:10:33.068Z"
 status: "active"
 ---
 

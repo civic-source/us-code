@@ -3,9 +3,9 @@ title: "Section 7445 - Assessments"
 usc_title: 7
 usc_section: "7445"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7445"
-generated_at: "2026-12-20T13:08:47.683Z"
+generated_at: "2026-12-20T13:10:29.050Z"
 status: "active"
 ---
 

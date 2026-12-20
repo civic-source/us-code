@@ -3,9 +3,9 @@ title: "Section 819 - Posting of orders and decisions"
 usc_title: 30
 usc_section: "819"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 819"
-generated_at: "2026-12-20T13:09:13.037Z"
+generated_at: "2026-12-20T13:10:55.426Z"
 status: "active"
 ---
 

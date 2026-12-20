@@ -3,9 +3,9 @@ title: "Section 886 - Repealed. Pub. L. 91–230, title IV, § 401(d)(4), Apr. 1
 usc_title: 20
 usc_section: "886"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 886"
-generated_at: "2026-12-20T13:09:01.633Z"
+generated_at: "2026-12-20T13:10:43.769Z"
 status: "repealed"
 ---
 

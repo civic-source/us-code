@@ -3,9 +3,9 @@ title: "Section 6227 - Administrative adjustment request by partnership"
 usc_title: 26
 usc_section: "6227"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6227"
-generated_at: "2026-12-20T13:09:17.869Z"
+generated_at: "2026-12-20T13:10:59.233Z"
 status: "active"
 ---
 

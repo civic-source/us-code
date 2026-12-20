@@ -3,9 +3,9 @@ title: "Section 241c - Repealed. Pub. L. 95–561, title I, § 101(c), Nov. 1, 1
 usc_title: 20
 usc_section: "241c"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 241c"
-generated_at: "2026-12-20T13:09:01.621Z"
+generated_at: "2026-12-20T13:10:43.752Z"
 status: "repealed"
 ---
 

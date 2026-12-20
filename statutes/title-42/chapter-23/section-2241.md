@@ -3,9 +3,9 @@ title: "Section 2241 - Atomic safety and licensing boards; establishment; member
 usc_title: 42
 usc_section: "2241"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2241"
-generated_at: "2026-12-20T13:09:35.476Z"
+generated_at: "2026-12-20T13:11:16.895Z"
 status: "active"
 ---
 

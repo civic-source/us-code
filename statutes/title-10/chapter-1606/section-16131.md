@@ -3,9 +3,9 @@ title: "Section 16131 - Educational assistance program: establishment; amount"
 usc_title: 10
 usc_section: "16131"
 chapter: 1606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 16131"
-generated_at: "2026-12-20T13:08:52.151Z"
+generated_at: "2026-12-20T13:10:33.378Z"
 status: "active"
 ---
 

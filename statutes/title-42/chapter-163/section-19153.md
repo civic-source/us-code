@@ -3,9 +3,9 @@ title: "Section 19153 - Policies for review of Federal research awards"
 usc_title: 42
 usc_section: "19153"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19153"
-generated_at: "2026-12-20T13:09:36.501Z"
+generated_at: "2026-12-20T13:11:17.952Z"
 status: "active"
 ---
 

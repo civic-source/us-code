@@ -3,9 +3,9 @@ title: "Section 654 - Duties of employers and employees"
 usc_title: 29
 usc_section: "654"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 654"
-generated_at: "2026-12-20T13:09:13.795Z"
+generated_at: "2026-12-20T13:10:54.819Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10301 - United States international cyberspace policy"
 usc_title: 22
 usc_section: "10301"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10301"
-generated_at: "2026-12-20T13:09:10.139Z"
+generated_at: "2026-12-20T13:10:52.239Z"
 status: "active"
 ---
 

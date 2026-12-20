@@ -3,9 +3,9 @@ title: "Section 4505 - Reports"
 usc_title: 15
 usc_section: "4505"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4505"
-generated_at: "2026-12-20T13:08:57.648Z"
+generated_at: "2026-12-20T13:10:39.028Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 777f - Payments by United States"
 usc_title: 16
 usc_section: "777f"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777f"
-generated_at: "2026-12-20T13:09:04.891Z"
+generated_at: "2026-12-20T13:10:46.188Z"
 status: "active"
 ---
 

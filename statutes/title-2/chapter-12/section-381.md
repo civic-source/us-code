@@ -3,9 +3,9 @@ title: "Section 381 - Definitions"
 usc_title: 2
 usc_section: "381"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 381"
-generated_at: "2026-12-20T13:08:42.166Z"
+generated_at: "2026-12-20T13:10:23.455Z"
 status: "active"
 ---
 

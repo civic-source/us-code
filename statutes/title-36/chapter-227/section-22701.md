@@ -3,9 +3,9 @@ title: "Section 22701 - Organization"
 usc_title: 36
 usc_section: "22701"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22701"
-generated_at: "2026-12-20T13:09:25.298Z"
+generated_at: "2026-12-20T13:11:04.967Z"
 status: "active"
 ---
 

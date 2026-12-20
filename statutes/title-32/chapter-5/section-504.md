@@ -3,9 +3,9 @@ title: "Section 504 - National Guard schools and small arms competitions"
 usc_title: 32
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 504"
-generated_at: "2026-12-20T13:09:20.013Z"
+generated_at: "2026-12-20T13:11:00.913Z"
 status: "active"
 ---
 

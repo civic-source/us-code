@@ -3,9 +3,9 @@ title: "Section 2830 - Repealed. Pub. L. 116–283, div. B, title XXVIII, § 281
 usc_title: 10
 usc_section: "2830"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2830"
-generated_at: "2026-12-20T13:08:51.621Z"
+generated_at: "2026-12-20T13:10:32.858Z"
 status: "repealed"
 ---
 

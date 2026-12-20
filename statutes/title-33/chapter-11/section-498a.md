@@ -3,9 +3,9 @@ title: "Section 498a - Repealed. Pub. L. 100–17, title I, § 135(b), Apr. 2, 1
 usc_title: 33
 usc_section: "498a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 498a"
-generated_at: "2026-12-20T13:09:21.394Z"
+generated_at: "2026-12-20T13:11:02.922Z"
 status: "repealed"
 ---
 

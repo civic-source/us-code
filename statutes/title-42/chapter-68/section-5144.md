@@ -3,9 +3,9 @@ title: "Section 5144 - Emergency support and response teams"
 usc_title: 42
 usc_section: "5144"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5144"
-generated_at: "2026-12-20T13:09:35.732Z"
+generated_at: "2026-12-20T13:11:17.144Z"
 status: "active"
 ---
 

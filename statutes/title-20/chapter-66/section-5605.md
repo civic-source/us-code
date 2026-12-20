@@ -3,9 +3,9 @@ title: "Section 5605 - Authority of Foundation"
 usc_title: 20
 usc_section: "5605"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5605"
-generated_at: "2026-12-20T13:09:01.946Z"
+generated_at: "2026-12-20T13:10:44.175Z"
 status: "active"
 ---
 

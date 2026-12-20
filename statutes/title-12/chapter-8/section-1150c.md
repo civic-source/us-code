@@ -3,9 +3,9 @@ title: "Section 1150c - Self-hauling of hay or other roughages under hay transpo
 usc_title: 12
 usc_section: "1150c"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1150c"
-generated_at: "2026-12-20T13:08:55.365Z"
+generated_at: "2026-12-20T13:10:36.596Z"
 status: "active"
 ---
 

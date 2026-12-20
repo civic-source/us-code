@@ -3,9 +3,9 @@ title: "Section 737 - Unrestricted deeds for townsite lands held by Alaska nativ
 usc_title: 43
 usc_section: "737"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 737"
-generated_at: "2026-12-20T13:09:27.339Z"
+generated_at: "2026-12-20T13:11:09.359Z"
 status: "active"
 ---
 

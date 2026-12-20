@@ -3,9 +3,9 @@ title: "Section 2711 - Management contracts"
 usc_title: 25
 usc_section: "2711"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2711"
-generated_at: "2026-12-20T13:09:10.827Z"
+generated_at: "2026-12-20T13:10:48.713Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3254f - Omitted"
 usc_title: 42
 usc_section: "3254f"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3254f"
-generated_at: "2026-12-20T13:09:35.598Z"
+generated_at: "2026-12-20T13:11:17.006Z"
 status: "omitted"
 ---
 

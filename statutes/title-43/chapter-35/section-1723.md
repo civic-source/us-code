@@ -3,9 +3,9 @@ title: "Section 1723 - Temporary revocation authority"
 usc_title: 43
 usc_section: "1723"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1723"
-generated_at: "2026-12-20T13:09:27.424Z"
+generated_at: "2026-12-20T13:11:09.440Z"
 status: "active"
 ---
 

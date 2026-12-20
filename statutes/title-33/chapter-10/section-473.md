@@ -3,9 +3,9 @@ title: "Section 473 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 33
 usc_section: "473"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 473"
-generated_at: "2026-12-20T13:09:21.393Z"
+generated_at: "2026-12-20T13:11:02.921Z"
 status: "repealed"
 ---
 

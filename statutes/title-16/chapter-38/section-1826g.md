@@ -3,9 +3,9 @@ title: "Section 1826g - Enforcement"
 usc_title: 16
 usc_section: "1826g"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1826g"
-generated_at: "2026-12-20T13:09:05.091Z"
+generated_at: "2026-12-20T13:10:46.377Z"
 status: "active"
 ---
 

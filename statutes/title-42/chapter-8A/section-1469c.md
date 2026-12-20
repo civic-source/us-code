@@ -3,9 +3,9 @@ title: "Section 1469c - Omitted"
 usc_title: 42
 usc_section: "1469c"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1469c"
-generated_at: "2026-12-20T13:09:35.256Z"
+generated_at: "2026-12-20T13:11:16.672Z"
 status: "omitted"
 ---
 

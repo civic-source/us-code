@@ -3,9 +3,9 @@ title: "Section 2325 - Assistance for the outlying areas"
 usc_title: 20
 usc_section: "2325"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2325"
-generated_at: "2026-12-20T13:09:01.883Z"
+generated_at: "2026-12-20T13:10:44.104Z"
 status: "active"
 ---
 

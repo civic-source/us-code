@@ -3,9 +3,9 @@ title: "Section 7037 - Judge Advocate General, Deputy Judge Advocate General, an
 usc_title: 10
 usc_section: "7037"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7037"
-generated_at: "2026-12-20T13:08:51.857Z"
+generated_at: "2026-12-20T13:10:33.085Z"
 status: "active"
 ---
 

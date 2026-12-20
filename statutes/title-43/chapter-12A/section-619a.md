@@ -3,9 +3,9 @@ title: "Section 619a - Renewal contracts for power"
 usc_title: 43
 usc_section: "619a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 619a"
-generated_at: "2026-12-20T13:09:27.328Z"
+generated_at: "2026-12-20T13:11:09.347Z"
 status: "active"
 ---
 

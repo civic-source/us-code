@@ -3,9 +3,9 @@ title: "Section 2144 - Regular Coast Guard; officers serving under temporary app
 usc_title: 14
 usc_section: "2144"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2144"
-generated_at: "2026-12-20T13:08:53.861Z"
+generated_at: "2026-12-20T13:10:35.376Z"
 status: "active"
 ---
 

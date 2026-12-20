@@ -3,9 +3,9 @@ title: "Section 77 - Discrimination against neutral Americans in time of war"
 usc_title: 15
 usc_section: "77"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77"
-generated_at: "2026-12-20T13:08:57.135Z"
+generated_at: "2026-12-20T13:10:38.464Z"
 status: "active"
 ---
 

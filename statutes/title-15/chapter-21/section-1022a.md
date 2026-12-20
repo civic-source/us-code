@@ -3,9 +3,9 @@ title: "Section 1022a - Medium-term economic goals and policies respecting full 
 usc_title: 15
 usc_section: "1022a"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1022a"
-generated_at: "2026-12-20T13:08:57.432Z"
+generated_at: "2026-12-20T13:10:38.809Z"
 status: "active"
 ---
 

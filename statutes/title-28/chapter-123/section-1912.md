@@ -3,9 +3,9 @@ title: "Section 1912 - Damages and costs on affirmance"
 usc_title: 28
 usc_section: "1912"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1912"
-generated_at: "2026-12-20T13:09:12.765Z"
+generated_at: "2026-12-20T13:10:54.121Z"
 status: "active"
 ---
 

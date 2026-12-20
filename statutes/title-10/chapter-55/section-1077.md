@@ -3,9 +3,9 @@ title: "Section 1077 - Medical care for dependents: authorized care in facilitie
 usc_title: 10
 usc_section: "1077"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1077"
-generated_at: "2026-12-20T13:08:51.240Z"
+generated_at: "2026-12-20T13:10:32.481Z"
 status: "active"
 ---
 

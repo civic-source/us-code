@@ -3,9 +3,9 @@ title: "Section 78aa - Jurisdiction of offenses and suits"
 usc_title: 15
 usc_section: "78aa"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78aa"
-generated_at: "2026-12-20T13:08:57.210Z"
+generated_at: "2026-12-20T13:10:38.595Z"
 status: "active"
 ---
 

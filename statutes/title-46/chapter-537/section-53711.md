@@ -3,9 +3,9 @@ title: "Section 53711 - Security interest"
 usc_title: 46
 usc_section: "53711"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53711"
-generated_at: "2026-12-20T13:09:41.044Z"
+generated_at: "2026-12-20T13:11:21.971Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4501 - Authority of executive agency"
 usc_title: 41
 usc_section: "4501"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4501"
-generated_at: "2026-12-20T13:09:27.852Z"
+generated_at: "2026-12-20T13:11:08.692Z"
 status: "active"
 ---
 

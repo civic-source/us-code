@@ -3,9 +3,9 @@ title: "Section 2323a - Interagency and international support authority"
 usc_title: 33
 usc_section: "2323a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2323a"
-generated_at: "2026-12-20T13:09:21.593Z"
+generated_at: "2026-12-20T13:11:03.122Z"
 status: "active"
 ---
 

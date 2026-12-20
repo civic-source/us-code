@@ -3,9 +3,9 @@ title: "Section 768 - Omitted"
 usc_title: 25
 usc_section: "768"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 768"
-generated_at: "2026-12-20T13:09:10.724Z"
+generated_at: "2026-12-20T13:10:48.616Z"
 status: "omitted"
 ---
 

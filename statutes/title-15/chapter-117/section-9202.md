@@ -3,9 +3,9 @@ title: "Section 9202 - NSF support of research on manipulated or synthesized con
 usc_title: 15
 usc_section: "9202"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9202"
-generated_at: "2026-12-20T13:08:57.756Z"
+generated_at: "2026-12-20T13:10:39.137Z"
 status: "active"
 ---
 

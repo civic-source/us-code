@@ -3,9 +3,9 @@ title: "Section 1222 - Authorization of suits against manufacturers; amount of r
 usc_title: 15
 usc_section: "1222"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1222"
-generated_at: "2026-12-20T13:08:57.459Z"
+generated_at: "2026-12-20T13:10:38.835Z"
 status: "active"
 ---
 

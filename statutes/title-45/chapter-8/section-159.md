@@ -3,9 +3,9 @@ title: "Section 159 - Award and judgment thereon; effect of chapter on individua
 usc_title: 45
 usc_section: "159"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 159"
-generated_at: "2026-12-20T13:09:36.910Z"
+generated_at: "2026-12-20T13:11:18.285Z"
 status: "active"
 ---
 

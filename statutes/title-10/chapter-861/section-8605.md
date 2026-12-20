@@ -3,9 +3,9 @@ title: "Section 8605 - Promotion of health and prevention of accidents"
 usc_title: 10
 usc_section: "8605"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8605"
-generated_at: "2026-12-20T13:08:51.979Z"
+generated_at: "2026-12-20T13:10:33.209Z"
 status: "active"
 ---
 

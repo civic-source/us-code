@@ -3,9 +3,9 @@ title: "Section 1675 - Authorization of appropriations; criteria for eligibility
 usc_title: 16
 usc_section: "1675"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1675"
-generated_at: "2026-12-20T13:09:05.074Z"
+generated_at: "2026-12-20T13:10:46.360Z"
 status: "active"
 ---
 

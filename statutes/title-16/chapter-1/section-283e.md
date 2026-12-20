@@ -3,9 +3,9 @@ title: "Section 283e - Authorization of appropriations; expenditure for improvem
 usc_title: 16
 usc_section: "283e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 283e"
-generated_at: "2026-12-20T13:09:04.522Z"
+generated_at: "2026-12-20T13:10:45.845Z"
 status: "active"
 ---
 

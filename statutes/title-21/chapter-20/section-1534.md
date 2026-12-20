@@ -3,9 +3,9 @@ title: "Section 1534 - Technical assistance and training"
 usc_title: 21
 usc_section: "1534"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1534"
-generated_at: "2026-12-20T13:09:07.982Z"
+generated_at: "2026-12-20T13:10:50.223Z"
 status: "active"
 ---
 

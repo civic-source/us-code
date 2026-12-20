@@ -3,9 +3,9 @@ title: "Section 1087uu - Disregard of student aid in other programs"
 usc_title: 20
 usc_section: "1087uu"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087uu"
-generated_at: "2026-12-20T13:09:01.769Z"
+generated_at: "2026-12-20T13:10:43.956Z"
 status: "active"
 ---
 

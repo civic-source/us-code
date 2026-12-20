@@ -3,9 +3,9 @@ title: "Section 3146 - Penalty for failure to appear"
 usc_title: 18
 usc_section: "3146"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3146"
-generated_at: "2026-12-20T13:09:02.941Z"
+generated_at: "2026-12-20T13:10:41.421Z"
 status: "active"
 ---
 

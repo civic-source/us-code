@@ -3,9 +3,9 @@ title: "Section 522 - Monopolies or restraints of trade; service of complaint by
 usc_title: 15
 usc_section: "522"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 522"
-generated_at: "2026-12-20T13:08:57.295Z"
+generated_at: "2026-12-20T13:10:38.674Z"
 status: "active"
 ---
 

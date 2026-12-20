@@ -3,9 +3,9 @@ title: "Section 3316c - Development of definitions for certain terms relating to
 usc_title: 50
 usc_section: "3316c"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3316c"
-generated_at: "2026-12-20T13:09:40.267Z"
+generated_at: "2026-12-20T13:11:21.126Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8933 - Ocean Research Advisory Panel"
 usc_title: 10
 usc_section: "8933"
 chapter: 893
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8933"
-generated_at: "2026-12-20T13:08:52.024Z"
+generated_at: "2026-12-20T13:10:33.254Z"
 status: "active"
 ---
 

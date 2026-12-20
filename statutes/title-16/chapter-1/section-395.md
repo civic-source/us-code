@@ -3,9 +3,9 @@ title: "Section 395 - Exclusive jurisdiction in United States; exceptions; laws 
 usc_title: 16
 usc_section: "395"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 395"
-generated_at: "2026-12-20T13:09:04.531Z"
+generated_at: "2026-12-20T13:10:45.854Z"
 status: "active"
 ---
 

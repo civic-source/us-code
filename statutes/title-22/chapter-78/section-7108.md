@@ -3,9 +3,9 @@ title: "Section 7108 - Actions against significant traffickers in persons"
 usc_title: 22
 usc_section: "7108"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7108"
-generated_at: "2026-12-20T13:09:10.027Z"
+generated_at: "2026-12-20T13:10:52.119Z"
 status: "active"
 ---
 

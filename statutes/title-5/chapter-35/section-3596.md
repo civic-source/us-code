@@ -3,9 +3,9 @@ title: "Section 3596 - Regulations"
 usc_title: 5
 usc_section: "3596"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3596"
-generated_at: "2026-12-20T13:08:43.346Z"
+generated_at: "2026-12-20T13:10:24.699Z"
 status: "active"
 ---
 

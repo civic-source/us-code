@@ -3,9 +3,9 @@ title: "Section 8345 - Payment of benefits; commencement, termination, and waive
 usc_title: 5
 usc_section: "8345"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8345"
-generated_at: "2026-12-20T13:08:43.572Z"
+generated_at: "2026-12-20T13:10:24.924Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1885a - Procedures for implementing statutory defenses"
 usc_title: 50
 usc_section: "1885a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1885a"
-generated_at: "2026-12-20T13:09:40.148Z"
+generated_at: "2026-12-20T13:11:21.001Z"
 status: "active"
 ---
 

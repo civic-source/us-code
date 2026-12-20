@@ -3,9 +3,9 @@ title: "Section 106b - Amendments to Constitution"
 usc_title: 1
 usc_section: "106b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 106b"
-generated_at: "2026-12-20T13:08:41.426Z"
+generated_at: "2026-12-20T13:10:23.653Z"
 status: "active"
 ---
 

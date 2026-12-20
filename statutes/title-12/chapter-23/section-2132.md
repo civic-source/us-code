@@ -3,9 +3,9 @@ title: "Section 2132 - Earnings and reserves; application of savings"
 usc_title: 12
 usc_section: "2132"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2132"
-generated_at: "2026-12-20T13:08:55.630Z"
+generated_at: "2026-12-20T13:10:36.859Z"
 status: "active"
 ---
 

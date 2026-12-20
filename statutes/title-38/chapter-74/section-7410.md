@@ -3,9 +3,9 @@ title: "Section 7410 - Additional pay authorities"
 usc_title: 38
 usc_section: "7410"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7410"
-generated_at: "2026-12-20T13:09:24.819Z"
+generated_at: "2026-12-20T13:11:06.845Z"
 status: "active"
 ---
 

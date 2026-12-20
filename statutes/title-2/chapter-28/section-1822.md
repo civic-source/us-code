@@ -3,9 +3,9 @@ title: "Section 1822 - Leasing of space"
 usc_title: 2
 usc_section: "1822"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1822"
-generated_at: "2026-12-20T13:08:42.246Z"
+generated_at: "2026-12-20T13:10:23.528Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1302 - Purposes"
 usc_title: 45
 usc_section: "1302"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1302"
-generated_at: "2026-12-20T13:09:36.982Z"
+generated_at: "2026-12-20T13:11:18.346Z"
 status: "active"
 ---
 

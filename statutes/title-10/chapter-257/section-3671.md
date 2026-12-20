@@ -3,9 +3,9 @@ title: "Section 3671 - Requirement for authorization by law of certain contracts
 usc_title: 10
 usc_section: "3671"
 chapter: 257
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3671"
-generated_at: "2026-12-20T13:08:51.695Z"
+generated_at: "2026-12-20T13:10:32.925Z"
 status: "active"
 ---
 

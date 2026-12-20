@@ -3,9 +3,9 @@ title: "Section 3a - Definitions"
 usc_title: 15
 usc_section: "3a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3a"
-generated_at: "2026-12-20T13:08:57.269Z"
+generated_at: "2026-12-20T13:10:38.654Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284e - Payment of subscription to Association by United States"
 usc_title: 22
 usc_section: "284e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 284e"
-generated_at: "2026-12-20T13:09:09.414Z"
+generated_at: "2026-12-20T13:10:51.596Z"
 status: "active"
 ---
 

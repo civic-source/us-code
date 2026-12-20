@@ -3,9 +3,9 @@ title: "Section 3296 - Counts dismissed pursuant to a plea agreement"
 usc_title: 18
 usc_section: "3296"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3296"
-generated_at: "2026-12-20T13:09:02.956Z"
+generated_at: "2026-12-20T13:10:41.438Z"
 status: "active"
 ---
 

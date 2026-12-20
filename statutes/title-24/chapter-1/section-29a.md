@@ -3,9 +3,9 @@ title: "Section 29a - Repealed. Oct. 31, 1951, ch. 654, § 1(45), 65 Stat. 703"
 usc_title: 24
 usc_section: "29a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 29a"
-generated_at: "2026-12-20T13:09:08.042Z"
+generated_at: "2026-12-20T13:10:47.934Z"
 status: "repealed"
 ---
 

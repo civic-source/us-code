@@ -3,9 +3,9 @@ title: "Section 8142 - Peace Corps volunteers"
 usc_title: 5
 usc_section: "8142"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8142"
-generated_at: "2026-12-20T13:08:43.526Z"
+generated_at: "2026-12-20T13:10:24.879Z"
 status: "active"
 ---
 

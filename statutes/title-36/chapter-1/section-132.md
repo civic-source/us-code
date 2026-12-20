@@ -3,9 +3,9 @@ title: "Section 132 - National School Lunch Week"
 usc_title: 36
 usc_section: "132"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 132"
-generated_at: "2026-12-20T13:09:25.263Z"
+generated_at: "2026-12-20T13:11:04.930Z"
 status: "active"
 ---
 

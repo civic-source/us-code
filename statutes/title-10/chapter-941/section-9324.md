@@ -3,9 +3,9 @@ title: "Section 9324 - Forty years or more: Air Force officers and Space Force o
 usc_title: 10
 usc_section: "9324"
 chapter: 941
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9324"
-generated_at: "2026-12-20T13:08:52.050Z"
+generated_at: "2026-12-20T13:10:33.281Z"
 status: "active"
 ---
 

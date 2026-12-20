@@ -3,9 +3,9 @@ title: "Section 7642 - Anti-trafficking programs"
 usc_title: 16
 usc_section: "7642"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7642"
-generated_at: "2026-12-20T13:09:05.283Z"
+generated_at: "2026-12-20T13:10:46.560Z"
 status: "active"
 ---
 

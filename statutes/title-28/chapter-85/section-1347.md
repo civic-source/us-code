@@ -3,9 +3,9 @@ title: "Section 1347 - Partition action where United States is joint tenant"
 usc_title: 28
 usc_section: "1347"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1347"
-generated_at: "2026-12-20T13:09:12.733Z"
+generated_at: "2026-12-20T13:10:54.088Z"
 status: "active"
 ---
 

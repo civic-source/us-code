@@ -3,9 +3,9 @@ title: "Section 615jjjj - Omitted"
 usc_title: 43
 usc_section: "615jjjj"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 615jjjj"
-generated_at: "2026-12-20T13:09:27.322Z"
+generated_at: "2026-12-20T13:11:09.341Z"
 status: "omitted"
 ---
 

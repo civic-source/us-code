@@ -3,9 +3,9 @@ title: "Section 6052 - Returns regarding payment of wages in the form of group-t
 usc_title: 26
 usc_section: "6052"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6052"
-generated_at: "2026-12-20T13:09:17.824Z"
+generated_at: "2026-12-20T13:10:59.192Z"
 status: "active"
 ---
 

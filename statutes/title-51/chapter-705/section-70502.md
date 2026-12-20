@@ -3,9 +3,9 @@ title: "Section 70502 - Exploration plan and programs"
 usc_title: 51
 usc_section: "70502"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70502"
-generated_at: "2026-12-20T13:09:44.932Z"
+generated_at: "2026-12-20T13:11:25.841Z"
 status: "active"
 ---
 

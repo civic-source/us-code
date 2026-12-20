@@ -3,9 +3,9 @@ title: "Section 5307 - Certification of salary and mileage accounts"
 usc_title: 2
 usc_section: "5307"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5307"
-generated_at: "2026-12-20T13:08:42.308Z"
+generated_at: "2026-12-20T13:10:23.595Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1523 - Authorization of appropriations"
 usc_title: 25
 usc_section: "1523"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1523"
-generated_at: "2026-12-20T13:09:10.747Z"
+generated_at: "2026-12-20T13:10:48.637Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1559 - Warehouse goods deemed abandoned after 5 years"
 usc_title: 19
 usc_section: "1559"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1559"
-generated_at: "2026-12-20T13:09:00.159Z"
+generated_at: "2026-12-20T13:10:42.250Z"
 status: "active"
 ---
 

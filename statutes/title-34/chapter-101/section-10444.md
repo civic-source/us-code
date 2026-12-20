@@ -3,9 +3,9 @@ title: "Section 10444 - Duties and functions of Director of Office on Violence A
 usc_title: 34
 usc_section: "10444"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10444"
-generated_at: "2026-12-20T13:09:19.807Z"
+generated_at: "2026-12-20T13:11:01.506Z"
 status: "active"
 ---
 

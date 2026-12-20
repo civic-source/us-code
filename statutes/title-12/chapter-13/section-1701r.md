@@ -3,9 +3,9 @@ title: "Section 1701r - Congressional findings respecting housing for senior cit
 usc_title: 12
 usc_section: "1701r"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701r"
-generated_at: "2026-12-20T13:08:55.413Z"
+generated_at: "2026-12-20T13:10:36.643Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6158 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(44), N
 usc_title: 26
 usc_section: "6158"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6158"
-generated_at: "2026-12-20T13:09:17.855Z"
+generated_at: "2026-12-20T13:10:59.221Z"
 status: "repealed"
 ---
 

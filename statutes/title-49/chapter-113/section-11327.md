@@ -3,9 +3,9 @@ title: "Section 11327 - Supplemental orders"
 usc_title: 49
 usc_section: "11327"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11327"
-generated_at: "2026-12-20T13:09:42.559Z"
+generated_at: "2026-12-20T13:11:23.811Z"
 status: "active"
 ---
 

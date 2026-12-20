@@ -3,9 +3,9 @@ title: "Section 44520 - Center of Excellence for Alternative Jet Fuels and Envir
 usc_title: 49
 usc_section: "44520"
 chapter: 445
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44520"
-generated_at: "2026-12-20T13:09:42.854Z"
+generated_at: "2026-12-20T13:11:24.140Z"
 status: "active"
 ---
 

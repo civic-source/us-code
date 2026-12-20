@@ -3,9 +3,9 @@ title: "Section 8372 - Repealed. Pub. L. 100–42, § 1(a)(3), (4), May 21, 1987
 usc_title: 42
 usc_section: "8372"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8372"
-generated_at: "2026-12-20T13:09:36.056Z"
+generated_at: "2026-12-20T13:11:17.475Z"
 status: "repealed"
 ---
 

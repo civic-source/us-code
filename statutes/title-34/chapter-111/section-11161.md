@@ -3,9 +3,9 @@ title: "Section 11161 - Research and evaluation; statistical analyses; informati
 usc_title: 34
 usc_section: "11161"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11161"
-generated_at: "2026-12-20T13:09:19.842Z"
+generated_at: "2026-12-20T13:11:01.541Z"
 status: "active"
 ---
 

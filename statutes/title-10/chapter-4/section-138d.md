@@ -3,9 +3,9 @@ title: "Section 138d - Repealed. Pub. L. 113–291, div. A, title IX, § 901(h)(
 usc_title: 10
 usc_section: "138d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 138d"
-generated_at: "2026-12-20T13:08:50.948Z"
+generated_at: "2026-12-20T13:10:32.164Z"
 status: "repealed"
 ---
 

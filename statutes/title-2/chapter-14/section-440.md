@@ -3,9 +3,9 @@ title: "Section 440 - Repealed. Pub. L. 93–443, title I, § 101(f)(4), Oct. 15
 usc_title: 2
 usc_section: "440"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 440"
-generated_at: "2026-12-20T13:08:42.170Z"
+generated_at: "2026-12-20T13:10:23.458Z"
 status: "repealed"
 ---
 

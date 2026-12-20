@@ -3,9 +3,9 @@ title: "Section 5309 - Fixed guideway capital investment grants"
 usc_title: 49
 usc_section: "5309"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5309"
-generated_at: "2026-12-20T13:09:42.496Z"
+generated_at: "2026-12-20T13:11:23.747Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8012 - Engagement of diplomatic missions of the United States"
 usc_title: 16
 usc_section: "8012"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8012"
-generated_at: "2026-12-20T13:09:05.287Z"
+generated_at: "2026-12-20T13:10:46.565Z"
 status: "active"
 ---
 

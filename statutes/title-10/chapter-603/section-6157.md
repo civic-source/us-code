@@ -3,9 +3,9 @@ title: "Section 6157 - International agreements on nuclear weapons data"
 usc_title: 10
 usc_section: "6157"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6157"
-generated_at: "2026-12-20T13:08:51.834Z"
+generated_at: "2026-12-20T13:10:33.063Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 944 - Right of way in Oklahoma and Arizona"
 usc_title: 43
 usc_section: "944"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 944"
-generated_at: "2026-12-20T13:09:27.351Z"
+generated_at: "2026-12-20T13:11:09.369Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1132 - Civil enforcement"
 usc_title: 29
 usc_section: "1132"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1132"
-generated_at: "2026-12-20T13:09:13.881Z"
+generated_at: "2026-12-20T13:10:54.909Z"
 status: "active"
 ---
 

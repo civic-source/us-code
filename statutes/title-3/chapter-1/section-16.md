@@ -3,9 +3,9 @@ title: "Section 16 - Same; seats for officers and Members of two Houses in joint
 usc_title: 3
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 16"
-generated_at: "2026-12-20T13:08:41.493Z"
+generated_at: "2026-12-20T13:10:22.893Z"
 status: "active"
 ---
 

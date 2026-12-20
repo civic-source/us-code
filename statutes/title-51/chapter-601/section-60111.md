@@ -3,9 +3,9 @@ title: "Section 60111 - Landsat Program Management"
 usc_title: 51
 usc_section: "60111"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60111"
-generated_at: "2026-12-20T13:09:44.924Z"
+generated_at: "2026-12-20T13:11:25.829Z"
 status: "active"
 ---
 

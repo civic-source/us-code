@@ -3,9 +3,9 @@ title: "Section 6581 - Reorganization of Agency for International Development"
 usc_title: 22
 usc_section: "6581"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6581"
-generated_at: "2026-12-20T13:09:10.001Z"
+generated_at: "2026-12-20T13:10:52.094Z"
 status: "active"
 ---
 

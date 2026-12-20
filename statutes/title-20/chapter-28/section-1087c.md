@@ -3,9 +3,9 @@ title: "Section 1087c - Selection of institutions for participation and originat
 usc_title: 20
 usc_section: "1087c"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087c"
-generated_at: "2026-12-20T13:09:01.746Z"
+generated_at: "2026-12-20T13:10:43.925Z"
 status: "active"
 ---
 

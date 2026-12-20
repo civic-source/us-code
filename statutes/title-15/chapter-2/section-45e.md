@@ -3,9 +3,9 @@ title: "Section 45e - Office for the prevention of fraud targeting seniors"
 usc_title: 15
 usc_section: "45e"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 45e"
-generated_at: "2026-12-20T13:08:57.123Z"
+generated_at: "2026-12-20T13:10:38.451Z"
 status: "active"
 ---
 

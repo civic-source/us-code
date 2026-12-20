@@ -3,9 +3,9 @@ title: "Section 6994 - Notice and opportunity for hearing"
 usc_title: 7
 usc_section: "6994"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6994"
-generated_at: "2026-12-20T13:08:47.664Z"
+generated_at: "2026-12-20T13:10:29.033Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5385 - Orderly liquidation of covered brokers and dealers"
 usc_title: 12
 usc_section: "5385"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5385"
-generated_at: "2026-12-20T13:08:55.776Z"
+generated_at: "2026-12-20T13:10:37.005Z"
 status: "active"
 ---
 

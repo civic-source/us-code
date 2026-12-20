@@ -3,9 +3,9 @@ title: "Section 805 - Regional award directors of program; appointment criteria"
 usc_title: 2
 usc_section: "805"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 805"
-generated_at: "2026-12-20T13:08:42.198Z"
+generated_at: "2026-12-20T13:10:23.484Z"
 status: "active"
 ---
 

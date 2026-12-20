@@ -3,9 +3,9 @@ title: "Section 114a - Medicare coverage gap discount program"
 usc_title: 42
 usc_section: "114a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 114a"
-generated_at: "2026-12-20T13:09:34.899Z"
+generated_at: "2026-12-20T13:11:16.259Z"
 status: "active"
 ---
 

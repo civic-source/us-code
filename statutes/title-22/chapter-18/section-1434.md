@@ -3,9 +3,9 @@ title: "Section 1434 - Repealed. Pub. L. 96–60, title II, § 203(a)(1), Aug. 1
 usc_title: 22
 usc_section: "1434"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1434"
-generated_at: "2026-12-20T13:09:09.487Z"
+generated_at: "2026-12-20T13:10:51.659Z"
 status: "repealed"
 ---
 

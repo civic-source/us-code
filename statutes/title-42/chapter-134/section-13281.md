@@ -3,9 +3,9 @@ title: "Section 13281 - Program and solicitation"
 usc_title: 42
 usc_section: "13281"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13281"
-generated_at: "2026-12-20T13:09:36.303Z"
+generated_at: "2026-12-20T13:11:17.754Z"
 status: "active"
 ---
 

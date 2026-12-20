@@ -3,9 +3,9 @@ title: "Section 5494 - Relation of provisions of this chapter to certain provisi
 usc_title: 22
 usc_section: "5494"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5494"
-generated_at: "2026-12-20T13:09:09.952Z"
+generated_at: "2026-12-20T13:10:52.049Z"
 status: "active"
 ---
 

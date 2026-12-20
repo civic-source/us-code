@@ -3,9 +3,9 @@ title: "Section 6611 - Findings and purposes"
 usc_title: 7
 usc_section: "6611"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6611"
-generated_at: "2026-12-20T13:08:47.648Z"
+generated_at: "2026-12-20T13:10:29.016Z"
 status: "active"
 ---
 

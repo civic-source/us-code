@@ -3,9 +3,9 @@ title: "Section 12131 - Ounce of Prevention Council"
 usc_title: 34
 usc_section: "12131"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12131"
-generated_at: "2026-12-20T13:09:19.860Z"
+generated_at: "2026-12-20T13:11:01.561Z"
 status: "active"
 ---
 

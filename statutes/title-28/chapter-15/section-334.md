@@ -3,9 +3,9 @@ title: "Section 334 - Institutes and joint councils on sentencing"
 usc_title: 28
 usc_section: "334"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 334"
-generated_at: "2026-12-20T13:09:12.650Z"
+generated_at: "2026-12-20T13:10:54.006Z"
 status: "active"
 ---
 

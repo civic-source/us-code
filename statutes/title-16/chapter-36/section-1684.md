@@ -3,9 +3,9 @@ title: "Section 1684 - Annual reports"
 usc_title: 16
 usc_section: "1684"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1684"
-generated_at: "2026-12-20T13:09:05.075Z"
+generated_at: "2026-12-20T13:10:46.361Z"
 status: "active"
 ---
 

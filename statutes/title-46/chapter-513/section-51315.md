@@ -3,9 +3,9 @@ title: "Section 51315 - Gifts to the Merchant Marine Academy"
 usc_title: 46
 usc_section: "51315"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51315"
-generated_at: "2026-12-20T13:09:41.012Z"
+generated_at: "2026-12-20T13:11:21.941Z"
 status: "active"
 ---
 

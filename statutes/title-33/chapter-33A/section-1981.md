@@ -3,9 +3,9 @@ title: "Section 1981 - Definitions"
 usc_title: 33
 usc_section: "1981"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1981"
-generated_at: "2026-12-20T13:09:21.555Z"
+generated_at: "2026-12-20T13:11:03.085Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8462 - Parking and restroom opportunities for Federal recreation
 usc_title: 16
 usc_section: "8462"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8462"
-generated_at: "2026-12-20T13:09:05.294Z"
+generated_at: "2026-12-20T13:10:46.572Z"
 status: "active"
 ---
 

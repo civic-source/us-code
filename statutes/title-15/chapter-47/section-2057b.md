@@ -3,9 +3,9 @@ title: "Section 2057b - Banning of isopropal nitrite and other nitrites"
 usc_title: 15
 usc_section: "2057b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2057b"
-generated_at: "2026-12-20T13:08:57.555Z"
+generated_at: "2026-12-20T13:10:38.932Z"
 status: "active"
 ---
 

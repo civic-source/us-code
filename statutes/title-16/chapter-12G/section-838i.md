@@ -3,9 +3,9 @@ title: "Section 838i - Bonneville Power Administration fund"
 usc_title: 16
 usc_section: "838i"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838i"
-generated_at: "2026-12-20T13:09:04.937Z"
+generated_at: "2026-12-20T13:10:46.228Z"
 status: "active"
 ---
 

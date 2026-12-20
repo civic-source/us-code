@@ -3,9 +3,9 @@ title: "Section 18b - Custody of client accounts"
 usc_title: 15
 usc_section: "18b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 18b"
-generated_at: "2026-12-20T13:08:57.249Z"
+generated_at: "2026-12-20T13:10:38.638Z"
 status: "active"
 ---
 

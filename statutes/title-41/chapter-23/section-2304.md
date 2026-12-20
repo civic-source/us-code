@@ -3,9 +3,9 @@ title: "Section 2304 - Conflict of interest standards for consultants"
 usc_title: 41
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2304"
-generated_at: "2026-12-20T13:09:27.833Z"
+generated_at: "2026-12-20T13:11:08.674Z"
 status: "active"
 ---
 

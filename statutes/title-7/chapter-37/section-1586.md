@@ -3,9 +3,9 @@ title: "Section 1586 - Certain acts prohibited"
 usc_title: 7
 usc_section: "1586"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1586"
-generated_at: "2026-12-20T13:08:47.367Z"
+generated_at: "2026-12-20T13:10:28.734Z"
 status: "active"
 ---
 

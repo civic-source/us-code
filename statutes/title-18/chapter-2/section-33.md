@@ -3,9 +3,9 @@ title: "Section 33 - Destruction of motor vehicles or motor vehicle facilities"
 usc_title: 18
 usc_section: "33"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 33"
-generated_at: "2026-12-20T13:09:02.724Z"
+generated_at: "2026-12-20T13:10:41.216Z"
 status: "active"
 ---
 

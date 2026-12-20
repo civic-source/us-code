@@ -3,9 +3,9 @@ title: "Section 3528 - Compensation and professional standards for certain medic
 usc_title: 50
 usc_section: "3528"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3528"
-generated_at: "2026-12-20T13:09:40.305Z"
+generated_at: "2026-12-20T13:11:21.164Z"
 status: "active"
 ---
 

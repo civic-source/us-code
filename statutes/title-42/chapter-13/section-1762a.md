@@ -3,9 +3,9 @@ title: "Section 1762a - Commodity distribution program"
 usc_title: 42
 usc_section: "1762a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1762a"
-generated_at: "2026-12-20T13:09:35.319Z"
+generated_at: "2026-12-20T13:11:16.733Z"
 status: "active"
 ---
 

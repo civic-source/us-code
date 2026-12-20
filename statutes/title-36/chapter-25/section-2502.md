@@ -3,9 +3,9 @@ title: "Section 2502 - Authorization of appropriations"
 usc_title: 36
 usc_section: "2502"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2502"
-generated_at: "2026-12-20T13:09:25.274Z"
+generated_at: "2026-12-20T13:11:04.941Z"
 status: "active"
 ---
 

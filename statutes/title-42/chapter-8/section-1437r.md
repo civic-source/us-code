@@ -3,9 +3,9 @@ title: "Section 1437r - Public housing resident management"
 usc_title: 42
 usc_section: "1437r"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437r"
-generated_at: "2026-12-20T13:09:35.238Z"
+generated_at: "2026-12-20T13:11:16.653Z"
 status: "active"
 ---
 

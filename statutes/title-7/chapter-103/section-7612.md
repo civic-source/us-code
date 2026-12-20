@@ -3,9 +3,9 @@ title: "Section 7612 - Priority setting process"
 usc_title: 7
 usc_section: "7612"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7612"
-generated_at: "2026-12-20T13:08:47.692Z"
+generated_at: "2026-12-20T13:10:29.061Z"
 status: "active"
 ---
 

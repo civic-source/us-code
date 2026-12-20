@@ -3,9 +3,9 @@ title: "Section 1523 - Congressional reports"
 usc_title: 8
 usc_section: "1523"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1523"
-generated_at: "2026-12-20T13:08:45.383Z"
+generated_at: "2026-12-20T13:10:26.703Z"
 status: "active"
 ---
 

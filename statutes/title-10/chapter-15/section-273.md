@@ -3,9 +3,9 @@ title: "Section 273 - Training and advising civilian law enforcement officials"
 usc_title: 10
 usc_section: "273"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 273"
-generated_at: "2026-12-20T13:08:50.993Z"
+generated_at: "2026-12-20T13:10:32.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 285b - Purpose of Institute"
 usc_title: 42
 usc_section: "285b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 285b"
-generated_at: "2026-12-20T13:09:34.077Z"
+generated_at: "2026-12-20T13:11:15.480Z"
 status: "active"
 ---
 

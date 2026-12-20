@@ -3,9 +3,9 @@ title: "Section 8703 - Settlement of claims"
 usc_title: 10
 usc_section: "8703"
 chapter: 865
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8703"
-generated_at: "2026-12-20T13:08:51.994Z"
+generated_at: "2026-12-20T13:10:33.224Z"
 status: "active"
 ---
 

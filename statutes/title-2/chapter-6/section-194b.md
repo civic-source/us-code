@@ -3,9 +3,9 @@ title: "Section 194b - Omitted"
 usc_title: 2
 usc_section: "194b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 194b"
-generated_at: "2026-12-20T13:08:42.154Z"
+generated_at: "2026-12-20T13:10:23.444Z"
 status: "omitted"
 ---
 

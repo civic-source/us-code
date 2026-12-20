@@ -3,9 +3,9 @@ title: "Section 376 - Oaths in investigations"
 usc_title: 25
 usc_section: "376"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 376"
-generated_at: "2026-12-20T13:09:10.696Z"
+generated_at: "2026-12-20T13:10:48.589Z"
 status: "active"
 ---
 

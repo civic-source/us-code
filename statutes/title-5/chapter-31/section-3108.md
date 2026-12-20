@@ -3,9 +3,9 @@ title: "Section 3108 - Employment of detective agencies; restrictions"
 usc_title: 5
 usc_section: "3108"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3108"
-generated_at: "2026-12-20T13:08:43.307Z"
+generated_at: "2026-12-20T13:10:24.659Z"
 status: "active"
 ---
 

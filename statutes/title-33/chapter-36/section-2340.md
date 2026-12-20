@@ -3,9 +3,9 @@ title: "Section 2340 - Revision of project partnership agreement; cost sharing"
 usc_title: 33
 usc_section: "2340"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2340"
-generated_at: "2026-12-20T13:09:21.601Z"
+generated_at: "2026-12-20T13:11:03.130Z"
 status: "active"
 ---
 

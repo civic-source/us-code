@@ -3,9 +3,9 @@ title: "Section 4206 - Grants, contracts, etc., authority"
 usc_title: 7
 usc_section: "4206"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4206"
-generated_at: "2026-12-20T13:08:47.593Z"
+generated_at: "2026-12-20T13:10:28.964Z"
 status: "active"
 ---
 

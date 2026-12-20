@@ -3,9 +3,9 @@ title: "Section 283aa - Acceptance of membership"
 usc_title: 22
 usc_section: "283aa"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283aa"
-generated_at: "2026-12-20T13:09:09.413Z"
+generated_at: "2026-12-20T13:10:51.595Z"
 status: "active"
 ---
 

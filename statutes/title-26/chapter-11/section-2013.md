@@ -3,9 +3,9 @@ title: "Section 2013 - Credit for tax on prior transfers"
 usc_title: 26
 usc_section: "2013"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2013"
-generated_at: "2026-12-20T13:09:17.531Z"
+generated_at: "2026-12-20T13:10:58.930Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3735 - Transferred"
 usc_title: 42
 usc_section: "3735"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3735"
-generated_at: "2026-12-20T13:09:35.621Z"
+generated_at: "2026-12-20T13:11:17.029Z"
 status: "transferred"
 ---
 

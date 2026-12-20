@@ -3,9 +3,9 @@ title: "Section 946 - Right of way to canal ditch companies and irrigation or dr
 usc_title: 43
 usc_section: "946"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 946"
-generated_at: "2026-12-20T13:09:27.355Z"
+generated_at: "2026-12-20T13:11:09.370Z"
 status: "active"
 ---
 

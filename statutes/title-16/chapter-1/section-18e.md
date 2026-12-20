@@ -3,9 +3,9 @@ title: "Section 18e - Repealed. Sept. 20, 1941, ch. 412, title V, § 541(c), 55 
 usc_title: 16
 usc_section: "18e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 18e"
-generated_at: "2026-12-20T13:09:04.484Z"
+generated_at: "2026-12-20T13:10:45.807Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7101 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "7101"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7101"
-generated_at: "2026-12-20T13:08:47.666Z"
+generated_at: "2026-12-20T13:10:29.035Z"
 status: "active"
 ---
 

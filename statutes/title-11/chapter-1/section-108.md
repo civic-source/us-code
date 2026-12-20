@@ -3,9 +3,9 @@ title: "Section 108 - Extension of time"
 usc_title: 11
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 108"
-generated_at: "2026-12-20T13:08:54.090Z"
+generated_at: "2026-12-20T13:10:34.943Z"
 status: "active"
 ---
 

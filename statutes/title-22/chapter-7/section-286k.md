@@ -3,9 +3,9 @@ title: "Section 286k - Further promotion of international economic relations"
 usc_title: 22
 usc_section: "286k"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286k"
-generated_at: "2026-12-20T13:09:09.422Z"
+generated_at: "2026-12-20T13:10:51.604Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 842 - Prohibited acts B"
 usc_title: 21
 usc_section: "842"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 842"
-generated_at: "2026-12-20T13:09:07.952Z"
+generated_at: "2026-12-20T13:10:50.196Z"
 status: "active"
 ---
 

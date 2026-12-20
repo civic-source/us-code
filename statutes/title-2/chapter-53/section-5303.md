@@ -3,9 +3,9 @@ title: "Section 5303 - End-of-the-month salary payment schedule inapplicable to 
 usc_title: 2
 usc_section: "5303"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5303"
-generated_at: "2026-12-20T13:08:42.307Z"
+generated_at: "2026-12-20T13:10:23.595Z"
 status: "active"
 ---
 

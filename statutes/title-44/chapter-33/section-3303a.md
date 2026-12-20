@@ -3,9 +3,9 @@ title: "Section 3303a - Examination by Archivist of lists and schedules of recor
 usc_title: 44
 usc_section: "3303a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3303a"
-generated_at: "2026-12-20T13:09:28.239Z"
+generated_at: "2026-12-20T13:11:09.798Z"
 status: "active"
 ---
 

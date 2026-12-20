@@ -3,9 +3,9 @@ title: "Section 3233 - Misuse of the Office of the Director of National Intellig
 usc_title: 50
 usc_section: "3233"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3233"
-generated_at: "2026-12-20T13:09:40.262Z"
+generated_at: "2026-12-20T13:11:21.118Z"
 status: "active"
 ---
 

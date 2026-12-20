@@ -3,9 +3,9 @@ title: "Section 4134 - Types of investments"
 usc_title: 25
 usc_section: "4134"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4134"
-generated_at: "2026-12-20T13:09:10.865Z"
+generated_at: "2026-12-20T13:10:48.752Z"
 status: "active"
 ---
 

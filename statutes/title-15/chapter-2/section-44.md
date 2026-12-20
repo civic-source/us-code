@@ -3,9 +3,9 @@ title: "Section 44 - Definitions"
 usc_title: 15
 usc_section: "44"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 44"
-generated_at: "2026-12-20T13:08:57.119Z"
+generated_at: "2026-12-20T13:10:38.448Z"
 status: "active"
 ---
 

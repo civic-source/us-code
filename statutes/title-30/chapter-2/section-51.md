@@ -3,9 +3,9 @@ title: "Section 51 - Water users’ vested and accrued rights; enumeration of us
 usc_title: 30
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 51"
-generated_at: "2026-12-20T13:09:13.005Z"
+generated_at: "2026-12-20T13:10:55.391Z"
 status: "active"
 ---
 

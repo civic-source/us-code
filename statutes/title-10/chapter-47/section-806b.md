@@ -3,9 +3,9 @@ title: "Section 806b - Art. 6b. Rights of the victim of an offense under this ch
 usc_title: 10
 usc_section: "806b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 806b"
-generated_at: "2026-12-20T13:08:51.114Z"
+generated_at: "2026-12-20T13:10:32.355Z"
 status: "active"
 ---
 

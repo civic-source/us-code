@@ -3,9 +3,9 @@ title: "Section 5 - Appointment of arbitrators or umpire"
 usc_title: 9
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 5"
-generated_at: "2026-12-20T13:08:47.880Z"
+generated_at: "2026-12-20T13:10:29.171Z"
 status: "active"
 ---
 

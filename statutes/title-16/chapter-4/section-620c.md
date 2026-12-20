@@ -3,9 +3,9 @@ title: "Section 620c - Restriction on exports of unprocessed timber from State a
 usc_title: 16
 usc_section: "620c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 620c"
-generated_at: "2026-12-20T13:09:04.806Z"
+generated_at: "2026-12-20T13:10:46.124Z"
 status: "active"
 ---
 

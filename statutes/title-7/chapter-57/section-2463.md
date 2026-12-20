@@ -3,9 +3,9 @@ title: "Section 2463 - Repealed. Pub. L. 103–349, § 8(c)(2), Oct. 6, 1994, 10
 usc_title: 7
 usc_section: "2463"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2463"
-generated_at: "2026-12-20T13:08:47.544Z"
+generated_at: "2026-12-20T13:10:28.915Z"
 status: "repealed"
 ---
 

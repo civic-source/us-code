@@ -3,9 +3,9 @@ title: "Section 846 - Noise standards; promulgation of new standards; tests; pro
 usc_title: 30
 usc_section: "846"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 846"
-generated_at: "2026-12-20T13:09:13.040Z"
+generated_at: "2026-12-20T13:10:55.429Z"
 status: "active"
 ---
 

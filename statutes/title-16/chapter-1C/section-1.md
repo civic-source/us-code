@@ -3,9 +3,9 @@ title: "Section 1 - Management"
 usc_title: 16
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:04.735Z"
+generated_at: "2026-12-20T13:10:46.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 240i - Annual report on unfunded priorities"
 usc_title: 10
 usc_section: "240i"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240i"
-generated_at: "2026-12-20T13:08:50.988Z"
+generated_at: "2026-12-20T13:10:32.208Z"
 status: "active"
 ---
 

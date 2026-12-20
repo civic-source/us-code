@@ -3,9 +3,9 @@ title: "Section 2606 - Audits of U.S. funds received by the United Nations High 
 usc_title: 22
 usc_section: "2606"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2606"
-generated_at: "2026-12-20T13:09:09.736Z"
+generated_at: "2026-12-20T13:10:51.868Z"
 status: "active"
 ---
 

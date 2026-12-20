@@ -3,9 +3,9 @@ title: "Section 60112 - Annual report"
 usc_title: 36
 usc_section: "60112"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 60112"
-generated_at: "2026-12-20T13:09:25.321Z"
+generated_at: "2026-12-20T13:11:04.992Z"
 status: "active"
 ---
 

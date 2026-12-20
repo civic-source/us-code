@@ -3,9 +3,9 @@ title: "Section 3622 - Modern rate regulation"
 usc_title: 39
 usc_section: "3622"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3622"
-generated_at: "2026-12-20T13:09:25.568Z"
+generated_at: "2026-12-20T13:11:04.552Z"
 status: "active"
 ---
 

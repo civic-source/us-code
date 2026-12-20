@@ -3,9 +3,9 @@ title: "Section 7653 - Shipments from the United States"
 usc_title: 26
 usc_section: "7653"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7653"
-generated_at: "2026-12-20T13:09:18.014Z"
+generated_at: "2026-12-20T13:10:59.377Z"
 status: "active"
 ---
 

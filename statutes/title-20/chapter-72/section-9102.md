@@ -3,9 +3,9 @@ title: "Section 9102 - Institute of Museum and Library Services"
 usc_title: 20
 usc_section: "9102"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9102"
-generated_at: "2026-12-20T13:09:02.050Z"
+generated_at: "2026-12-20T13:10:44.293Z"
 status: "active"
 ---
 

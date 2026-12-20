@@ -3,9 +3,9 @@ title: "Section 5171 - Establishment"
 usc_title: 26
 usc_section: "5171"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5171"
-generated_at: "2026-12-20T13:09:17.757Z"
+generated_at: "2026-12-20T13:10:59.121Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20986 - Children’s safety online awareness campaigns"
 usc_title: 34
 usc_section: "20986"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20986"
-generated_at: "2026-12-20T13:09:19.916Z"
+generated_at: "2026-12-20T13:11:01.615Z"
 status: "active"
 ---
 

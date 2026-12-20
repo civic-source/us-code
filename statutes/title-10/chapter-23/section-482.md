@@ -3,9 +3,9 @@ title: "Section 482 - Readiness reports"
 usc_title: 10
 usc_section: "482"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 482"
-generated_at: "2026-12-20T13:08:51.034Z"
+generated_at: "2026-12-20T13:10:32.254Z"
 status: "active"
 ---
 

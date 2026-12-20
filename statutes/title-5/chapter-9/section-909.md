@@ -3,9 +3,9 @@ title: "Section 909 - Terms of resolution"
 usc_title: 5
 usc_section: "909"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 909"
-generated_at: "2026-12-20T13:08:43.274Z"
+generated_at: "2026-12-20T13:10:24.625Z"
 status: "active"
 ---
 

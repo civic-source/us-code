@@ -3,9 +3,9 @@ title: "Section 1306 - Disposition of abandoned or forfeited personal property"
 usc_title: 40
 usc_section: "1306"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 1306"
-generated_at: "2026-12-20T13:09:23.389Z"
+generated_at: "2026-12-20T13:11:07.224Z"
 status: "active"
 ---
 

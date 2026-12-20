@@ -3,9 +3,9 @@ title: "Section 3723 - STEM apprenticeship programs"
 usc_title: 15
 usc_section: "3723"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3723"
-generated_at: "2026-12-20T13:08:57.637Z"
+generated_at: "2026-12-20T13:10:39.015Z"
 status: "active"
 ---
 

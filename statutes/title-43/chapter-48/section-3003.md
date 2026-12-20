@@ -3,9 +3,9 @@ title: "Section 3003 - Increasing economic certainty"
 usc_title: 43
 usc_section: "3003"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 3003"
-generated_at: "2026-12-20T13:09:27.457Z"
+generated_at: "2026-12-20T13:11:09.473Z"
 status: "active"
 ---
 

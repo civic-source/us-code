@@ -3,9 +3,9 @@ title: "Section 604 - Final regulatory flexibility analysis"
 usc_title: 5
 usc_section: "604"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 604"
-generated_at: "2026-12-20T13:08:43.267Z"
+generated_at: "2026-12-20T13:10:24.618Z"
 status: "active"
 ---
 

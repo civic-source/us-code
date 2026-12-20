@@ -3,9 +3,9 @@ title: "Section 391 - Establishment of bureau; appointment of chief; duties"
 usc_title: 7
 usc_section: "391"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 391"
-generated_at: "2026-12-20T13:08:47.228Z"
+generated_at: "2026-12-20T13:10:28.597Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 138e - Reporting"
 usc_title: 7
 usc_section: "138e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 138e"
-generated_at: "2026-12-20T13:08:47.204Z"
+generated_at: "2026-12-20T13:10:28.571Z"
 status: "active"
 ---
 

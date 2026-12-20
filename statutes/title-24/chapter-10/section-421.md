@@ -3,9 +3,9 @@ title: "Section 421 - Payment of residents for services"
 usc_title: 24
 usc_section: "421"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 421"
-generated_at: "2026-12-20T13:09:08.060Z"
+generated_at: "2026-12-20T13:10:47.974Z"
 status: "active"
 ---
 

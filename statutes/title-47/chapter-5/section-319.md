@@ -3,9 +3,9 @@ title: "Section 319 - Construction permits"
 usc_title: 47
 usc_section: "319"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 319"
-generated_at: "2026-12-20T13:09:39.153Z"
+generated_at: "2026-12-20T13:11:22.350Z"
 status: "active"
 ---
 

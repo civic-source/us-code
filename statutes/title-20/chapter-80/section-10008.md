@@ -3,9 +3,9 @@ title: "Section 10008 - State reports"
 usc_title: 20
 usc_section: "10008"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 10008"
-generated_at: "2026-12-20T13:09:02.076Z"
+generated_at: "2026-12-20T13:10:44.318Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1307 - Payment of premiums"
 usc_title: 29
 usc_section: "1307"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1307"
-generated_at: "2026-12-20T13:09:13.907Z"
+generated_at: "2026-12-20T13:10:54.938Z"
 status: "active"
 ---
 

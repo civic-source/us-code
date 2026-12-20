@@ -3,9 +3,9 @@ title: "Section 3357b - Establishment of training, advising, and institutional c
 usc_title: 22
 usc_section: "3357b"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3357b"
-generated_at: "2026-12-20T13:09:09.845Z"
+generated_at: "2026-12-20T13:10:51.958Z"
 status: "active"
 ---
 

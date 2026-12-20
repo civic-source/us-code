@@ -3,9 +3,9 @@ title: "Section 1770 - Allotment of space in Federal buildings or Federal land"
 usc_title: 12
 usc_section: "1770"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1770"
-generated_at: "2026-12-20T13:08:55.522Z"
+generated_at: "2026-12-20T13:10:36.750Z"
 status: "active"
 ---
 

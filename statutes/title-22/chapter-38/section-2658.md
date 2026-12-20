@@ -3,9 +3,9 @@ title: "Section 2658 - Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30,
 usc_title: 22
 usc_section: "2658"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2658"
-generated_at: "2026-12-20T13:09:09.757Z"
+generated_at: "2026-12-20T13:10:51.885Z"
 status: "repealed"
 ---
 

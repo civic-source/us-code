@@ -3,9 +3,9 @@ title: "Section 44309 - Civil actions"
 usc_title: 49
 usc_section: "44309"
 chapter: 443
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44309"
-generated_at: "2026-12-20T13:09:42.838Z"
+generated_at: "2026-12-20T13:11:24.127Z"
 status: "active"
 ---
 

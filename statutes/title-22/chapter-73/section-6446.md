@@ -3,9 +3,9 @@ title: "Section 6446 - Effects on existing contracts"
 usc_title: 22
 usc_section: "6446"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6446"
-generated_at: "2026-12-20T13:09:09.996Z"
+generated_at: "2026-12-20T13:10:52.090Z"
 status: "active"
 ---
 

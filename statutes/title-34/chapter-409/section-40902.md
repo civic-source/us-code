@@ -3,9 +3,9 @@ title: "Section 40902 - Findings"
 usc_title: 34
 usc_section: "40902"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40902"
-generated_at: "2026-12-20T13:09:19.942Z"
+generated_at: "2026-12-20T13:11:01.643Z"
 status: "active"
 ---
 

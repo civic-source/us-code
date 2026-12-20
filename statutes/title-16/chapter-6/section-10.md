@@ -3,9 +3,9 @@ title: "Section 10 - Repealed. Pub. L. 113–291, div. B, title XXX, § 3043(d)(
 usc_title: 16
 usc_section: "10"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 10"
-generated_at: "2026-12-20T13:09:04.848Z"
+generated_at: "2026-12-20T13:10:46.157Z"
 status: "repealed"
 ---
 

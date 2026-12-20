@@ -3,9 +3,9 @@ title: "Section 10813 - Duties on countries that purchase Russian-origin crude o
 usc_title: 22
 usc_section: "10813"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10813"
-generated_at: "2026-12-20T13:09:10.151Z"
+generated_at: "2026-12-20T13:10:52.249Z"
 status: "active"
 ---
 

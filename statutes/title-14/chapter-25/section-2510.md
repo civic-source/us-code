@@ -3,9 +3,9 @@ title: "Section 2510 - Sea service letters"
 usc_title: 14
 usc_section: "2510"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2510"
-generated_at: "2026-12-20T13:08:53.869Z"
+generated_at: "2026-12-20T13:10:35.384Z"
 status: "active"
 ---
 

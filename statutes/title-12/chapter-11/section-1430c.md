@@ -3,9 +3,9 @@ title: "Section 1430c - Housing goals"
 usc_title: 12
 usc_section: "1430c"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1430c"
-generated_at: "2026-12-20T13:08:55.371Z"
+generated_at: "2026-12-20T13:10:36.601Z"
 status: "active"
 ---
 

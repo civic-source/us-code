@@ -3,9 +3,9 @@ title: "Section 40103 - Sovereignty and use of airspace"
 usc_title: 49
 usc_section: "40103"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40103"
-generated_at: "2026-12-20T13:09:42.770Z"
+generated_at: "2026-12-20T13:11:24.057Z"
 status: "active"
 ---
 

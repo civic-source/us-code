@@ -3,9 +3,9 @@ title: "Section 10110 - Air Force Reserve: composition"
 usc_title: 10
 usc_section: "10110"
 chapter: 1003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10110"
-generated_at: "2026-12-20T13:08:52.090Z"
+generated_at: "2026-12-20T13:10:33.320Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 36a - Acquisition of scientific or technical books, maps, etc., 
 usc_title: 43
 usc_section: "36a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 36a"
-generated_at: "2026-12-20T13:09:27.246Z"
+generated_at: "2026-12-20T13:11:09.275Z"
 status: "active"
 ---
 

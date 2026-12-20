@@ -3,9 +3,9 @@ title: "Section 181 - Treatment of certain qualified productions"
 usc_title: 26
 usc_section: "181"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 181"
-generated_at: "2026-12-20T13:09:17.076Z"
+generated_at: "2026-12-20T13:10:58.421Z"
 status: "active"
 ---
 

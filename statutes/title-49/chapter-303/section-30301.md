@@ -3,9 +3,9 @@ title: "Section 30301 - Definitions"
 usc_title: 49
 usc_section: "30301"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30301"
-generated_at: "2026-12-20T13:09:42.681Z"
+generated_at: "2026-12-20T13:11:23.961Z"
 status: "active"
 ---
 

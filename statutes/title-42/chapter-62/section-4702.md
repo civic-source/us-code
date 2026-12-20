@@ -3,9 +3,9 @@ title: "Section 4702 - Administration of authorities"
 usc_title: 42
 usc_section: "4702"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4702"
-generated_at: "2026-12-20T13:09:35.689Z"
+generated_at: "2026-12-20T13:11:17.100Z"
 status: "active"
 ---
 

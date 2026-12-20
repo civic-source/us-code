@@ -3,9 +3,9 @@ title: "Section 2111 - Special maritime and territorial jurisdiction"
 usc_title: 18
 usc_section: "2111"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2111"
-generated_at: "2026-12-20T13:09:02.875Z"
+generated_at: "2026-12-20T13:10:41.356Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1340 - Cigarettes for export"
 usc_title: 15
 usc_section: "1340"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1340"
-generated_at: "2026-12-20T13:08:57.469Z"
+generated_at: "2026-12-20T13:10:38.847Z"
 status: "active"
 ---
 

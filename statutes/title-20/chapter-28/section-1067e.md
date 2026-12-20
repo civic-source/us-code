@@ -3,9 +3,9 @@ title: "Section 1067e - YES partnerships grant program"
 usc_title: 20
 usc_section: "1067e"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1067e"
-generated_at: "2026-12-20T13:09:01.684Z"
+generated_at: "2026-12-20T13:10:43.844Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 708 - State or Territorial laws or regulations"
 usc_title: 16
 usc_section: "708"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 708"
-generated_at: "2026-12-20T13:09:04.854Z"
+generated_at: "2026-12-20T13:10:46.161Z"
 status: "active"
 ---
 

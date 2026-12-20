@@ -3,9 +3,9 @@ title: "Section 8111 - Biomass Crop Assistance Program"
 usc_title: 7
 usc_section: "8111"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8111"
-generated_at: "2026-12-20T13:08:47.724Z"
+generated_at: "2026-12-20T13:10:29.092Z"
 status: "active"
 ---
 

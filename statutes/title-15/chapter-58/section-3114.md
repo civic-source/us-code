@@ -3,9 +3,9 @@ title: "Section 3114 - Regional and structural employment policies and programs"
 usc_title: 15
 usc_section: "3114"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3114"
-generated_at: "2026-12-20T13:08:57.614Z"
+generated_at: "2026-12-20T13:10:38.994Z"
 status: "active"
 ---
 

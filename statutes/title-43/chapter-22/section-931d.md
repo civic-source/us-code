@@ -3,9 +3,9 @@ title: "Section 931d - Additional authority of department or agency head"
 usc_title: 43
 usc_section: "931d"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 931d"
-generated_at: "2026-12-20T13:09:27.349Z"
+generated_at: "2026-12-20T13:11:09.367Z"
 status: "active"
 ---
 

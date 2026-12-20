@@ -3,9 +3,9 @@ title: "Section 295o - Matching requirement"
 usc_title: 42
 usc_section: "295o"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 295o"
-generated_at: "2026-12-20T13:09:34.184Z"
+generated_at: "2026-12-20T13:11:15.586Z"
 status: "active"
 ---
 

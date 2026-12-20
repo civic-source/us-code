@@ -3,9 +3,9 @@ title: "Section 815 - Procedure for enforcement"
 usc_title: 30
 usc_section: "815"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 815"
-generated_at: "2026-12-20T13:09:13.036Z"
+generated_at: "2026-12-20T13:10:55.425Z"
 status: "active"
 ---
 

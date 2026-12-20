@@ -3,9 +3,9 @@ title: "Section 7511b - Federal ozone measures"
 usc_title: 42
 usc_section: "7511b"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7511b"
-generated_at: "2026-12-20T13:09:35.980Z"
+generated_at: "2026-12-20T13:11:17.394Z"
 status: "active"
 ---
 

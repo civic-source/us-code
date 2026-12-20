@@ -3,9 +3,9 @@ title: "Section 1231a - Collection and dissemination of information"
 usc_title: 20
 usc_section: "1231a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1231a"
-generated_at: "2026-12-20T13:09:01.840Z"
+generated_at: "2026-12-20T13:10:44.050Z"
 status: "active"
 ---
 

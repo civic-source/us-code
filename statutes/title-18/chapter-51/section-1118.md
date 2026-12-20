@@ -3,9 +3,9 @@ title: "Section 1118 - Murder by a Federal prisoner"
 usc_title: 18
 usc_section: "1118"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1118"
-generated_at: "2026-12-20T13:09:02.827Z"
+generated_at: "2026-12-20T13:10:41.309Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1314a - Wastewater technology clearinghouse"
 usc_title: 33
 usc_section: "1314a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1314a"
-generated_at: "2026-12-20T13:09:21.501Z"
+generated_at: "2026-12-20T13:11:03.028Z"
 status: "active"
 ---
 

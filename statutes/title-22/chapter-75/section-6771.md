@@ -3,9 +3,9 @@ title: "Section 6771 - Prohibition"
 usc_title: 22
 usc_section: "6771"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6771"
-generated_at: "2026-12-20T13:09:10.007Z"
+generated_at: "2026-12-20T13:10:52.099Z"
 status: "active"
 ---
 

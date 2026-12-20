@@ -3,9 +3,9 @@ title: "Section 80510 - Service of process"
 usc_title: 36
 usc_section: "80510"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 80510"
-generated_at: "2026-12-20T13:09:25.336Z"
+generated_at: "2026-12-20T13:11:05.007Z"
 status: "active"
 ---
 

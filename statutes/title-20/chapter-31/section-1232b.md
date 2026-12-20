@@ -3,9 +3,9 @@ title: "Section 1232b - Labor standards"
 usc_title: 20
 usc_section: "1232b"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1232b"
-generated_at: "2026-12-20T13:09:01.842Z"
+generated_at: "2026-12-20T13:10:44.052Z"
 status: "active"
 ---
 

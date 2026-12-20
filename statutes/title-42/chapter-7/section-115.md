@@ -3,9 +3,9 @@ title: "Section 115 - Subsidies for part D eligible individuals for qualified pr
 usc_title: 42
 usc_section: "115"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 115"
-generated_at: "2026-12-20T13:09:34.901Z"
+generated_at: "2026-12-20T13:11:16.262Z"
 status: "active"
 ---
 

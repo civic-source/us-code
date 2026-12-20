@@ -3,9 +3,9 @@ title: "Section 1396a - State plans for medical assistance"
 usc_title: 42
 usc_section: "1396a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396a"
-generated_at: "2026-12-20T13:09:35.040Z"
+generated_at: "2026-12-20T13:11:16.463Z"
 status: "active"
 ---
 

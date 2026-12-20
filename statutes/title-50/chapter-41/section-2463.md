@@ -3,9 +3,9 @@ title: "Section 2463 - Sharing of technology with Department of Defense"
 usc_title: 50
 usc_section: "2463"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2463"
-generated_at: "2026-12-20T13:09:40.181Z"
+generated_at: "2026-12-20T13:11:21.038Z"
 status: "active"
 ---
 

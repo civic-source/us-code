@@ -3,9 +3,9 @@ title: "Section 2604 - United Seamen’s Service: cooperation and assistance"
 usc_title: 10
 usc_section: "2604"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2604"
-generated_at: "2026-12-20T13:08:51.541Z"
+generated_at: "2026-12-20T13:10:32.776Z"
 status: "active"
 ---
 

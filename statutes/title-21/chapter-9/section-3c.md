@@ -3,9 +3,9 @@ title: "Section 3c - Expedited development and review of medical products for em
 usc_title: 21
 usc_section: "3c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 3c"
-generated_at: "2026-12-20T13:09:07.846Z"
+generated_at: "2026-12-20T13:10:50.093Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1556 - Authorization of appropriations"
 usc_title: 2
 usc_section: "1556"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1556"
-generated_at: "2026-12-20T13:08:42.238Z"
+generated_at: "2026-12-20T13:10:23.520Z"
 status: "active"
 ---
 

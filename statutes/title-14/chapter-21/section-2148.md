@@ -3,9 +3,9 @@ title: "Section 2148 - Separation for failure of selection for promotion or cont
 usc_title: 14
 usc_section: "2148"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2148"
-generated_at: "2026-12-20T13:08:53.861Z"
+generated_at: "2026-12-20T13:10:35.377Z"
 status: "active"
 ---
 

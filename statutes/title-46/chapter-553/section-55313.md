@@ -3,9 +3,9 @@ title: "Section 55313 - Exemption of certain agricultural exports from cargo pre
 usc_title: 46
 usc_section: "55313"
 chapter: 553
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55313"
-generated_at: "2026-12-20T13:09:41.063Z"
+generated_at: "2026-12-20T13:11:21.991Z"
 status: "active"
 ---
 

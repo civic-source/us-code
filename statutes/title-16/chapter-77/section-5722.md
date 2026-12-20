@@ -3,9 +3,9 @@ title: "Section 5722 - Advisory committee"
 usc_title: 16
 usc_section: "5722"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5722"
-generated_at: "2026-12-20T13:09:05.243Z"
+generated_at: "2026-12-20T13:10:46.519Z"
 status: "active"
 ---
 

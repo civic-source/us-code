@@ -3,9 +3,9 @@ title: "Section 410mm - Establishment"
 usc_title: 16
 usc_section: "410mm"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410mm"
-generated_at: "2026-12-20T13:09:04.564Z"
+generated_at: "2026-12-20T13:10:45.886Z"
 status: "active"
 ---
 

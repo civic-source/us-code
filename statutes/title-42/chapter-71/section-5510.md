@@ -3,9 +3,9 @@ title: "Section 5510 - Dissemination of information to promote practical use of 
 usc_title: 42
 usc_section: "5510"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5510"
-generated_at: "2026-12-20T13:09:35.792Z"
+generated_at: "2026-12-20T13:11:17.205Z"
 status: "active"
 ---
 

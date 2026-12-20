@@ -3,9 +3,9 @@ title: "Section 3912 - Funding"
 usc_title: 33
 usc_section: "3912"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3912"
-generated_at: "2026-12-20T13:09:21.650Z"
+generated_at: "2026-12-20T13:11:03.178Z"
 status: "active"
 ---
 

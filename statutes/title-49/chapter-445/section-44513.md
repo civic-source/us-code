@@ -3,9 +3,9 @@ title: "Section 44513 - Regional centers of air transportation excellence"
 usc_title: 49
 usc_section: "44513"
 chapter: 445
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44513"
-generated_at: "2026-12-20T13:09:42.853Z"
+generated_at: "2026-12-20T13:11:24.139Z"
 status: "active"
 ---
 

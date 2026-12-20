@@ -3,9 +3,9 @@ title: "Section 204 - Venue"
 usc_title: 9
 usc_section: "204"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 204"
-generated_at: "2026-12-20T13:08:47.881Z"
+generated_at: "2026-12-20T13:10:29.172Z"
 status: "active"
 ---
 

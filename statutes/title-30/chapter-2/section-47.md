@@ -3,9 +3,9 @@ title: "Section 47 - Impairment of rights or interests in certain mining propert
 usc_title: 30
 usc_section: "47"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 47"
-generated_at: "2026-12-20T13:09:13.004Z"
+generated_at: "2026-12-20T13:10:55.390Z"
 status: "active"
 ---
 

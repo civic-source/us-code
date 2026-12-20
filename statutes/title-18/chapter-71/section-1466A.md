@@ -3,9 +3,9 @@ title: "Section 1466A - Obscene visual representations of the sexual abuse of ch
 usc_title: 18
 usc_section: "1466A"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1466A"
-generated_at: "2026-12-20T13:09:02.840Z"
+generated_at: "2026-12-20T13:10:41.324Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2010 - Expenditures and audit of Trust Fund"
 usc_title: 20
 usc_section: "2010"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2010"
-generated_at: "2026-12-20T13:09:01.876Z"
+generated_at: "2026-12-20T13:10:44.096Z"
 status: "active"
 ---
 

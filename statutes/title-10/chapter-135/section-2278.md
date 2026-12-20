@@ -3,9 +3,9 @@ title: "Section 2278 - Notification of foreign interference of national security
 usc_title: 10
 usc_section: "2278"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2278"
-generated_at: "2026-12-20T13:08:51.487Z"
+generated_at: "2026-12-20T13:10:32.723Z"
 status: "active"
 ---
 

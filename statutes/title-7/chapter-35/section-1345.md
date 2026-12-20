@@ -3,9 +3,9 @@ title: "Section 1345 - Farm marketing quotas; farm marketing excess"
 usc_title: 7
 usc_section: "1345"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1345"
-generated_at: "2026-12-20T13:08:47.301Z"
+generated_at: "2026-12-20T13:10:28.670Z"
 status: "active"
 ---
 

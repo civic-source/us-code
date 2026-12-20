@@ -3,9 +3,9 @@ title: "Section 44904 - Domestic air transportation system security"
 usc_title: 49
 usc_section: "44904"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44904"
-generated_at: "2026-12-20T13:09:42.969Z"
+generated_at: "2026-12-20T13:11:24.209Z"
 status: "active"
 ---
 

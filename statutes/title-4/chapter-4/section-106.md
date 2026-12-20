@@ -3,9 +3,9 @@ title: "Section 106 - Same; income tax"
 usc_title: 4
 usc_section: "106"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 106"
-generated_at: "2026-12-20T13:08:41.372Z"
+generated_at: "2026-12-20T13:10:22.733Z"
 status: "active"
 ---
 

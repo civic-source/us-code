@@ -3,9 +3,9 @@ title: "Section 407g - State right-of-way for park-type road; reconveyance of in
 usc_title: 16
 usc_section: "407g"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 407g"
-generated_at: "2026-12-20T13:09:04.541Z"
+generated_at: "2026-12-20T13:10:45.863Z"
 status: "active"
 ---
 

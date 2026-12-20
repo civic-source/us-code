@@ -3,9 +3,9 @@ title: "Section 111 - Study in certain schools of effect of alcoholic drinks and
 usc_title: 20
 usc_section: "111"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 111"
-generated_at: "2026-12-20T13:09:01.618Z"
+generated_at: "2026-12-20T13:10:43.748Z"
 status: "active"
 ---
 

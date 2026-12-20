@@ -3,9 +3,9 @@ title: "Section 7916 - Acquisition of land by Secretary; transfer of public land
 usc_title: 42
 usc_section: "7916"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7916"
-generated_at: "2026-12-20T13:09:36.032Z"
+generated_at: "2026-12-20T13:11:17.447Z"
 status: "active"
 ---
 

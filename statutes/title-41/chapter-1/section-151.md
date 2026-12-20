@@ -3,9 +3,9 @@ title: "Section 151 - Agency head"
 usc_title: 41
 usc_section: "151"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 151"
-generated_at: "2026-12-20T13:09:27.799Z"
+generated_at: "2026-12-20T13:11:08.646Z"
 status: "active"
 ---
 

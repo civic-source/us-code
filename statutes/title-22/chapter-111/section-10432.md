@@ -3,9 +3,9 @@ title: "Section 10432 - Acceptance of contributions in support of Australia, Uni
 usc_title: 22
 usc_section: "10432"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10432"
-generated_at: "2026-12-20T13:09:10.144Z"
+generated_at: "2026-12-20T13:10:52.243Z"
 status: "active"
 ---
 

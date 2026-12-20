@@ -3,9 +3,9 @@ title: "Section 4025 - Prizes for advanced technology achievements"
 usc_title: 10
 usc_section: "4025"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4025"
-generated_at: "2026-12-20T13:08:51.732Z"
+generated_at: "2026-12-20T13:10:32.963Z"
 status: "active"
 ---
 

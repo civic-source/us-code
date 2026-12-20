@@ -3,9 +3,9 @@ title: "Section 311 - Repealed. Pub. L. 99–145, title VI, § 639(b), Nov. 8, 1
 usc_title: 37
 usc_section: "311"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 311"
-generated_at: "2026-12-20T13:09:23.012Z"
+generated_at: "2026-12-20T13:11:05.324Z"
 status: "repealed"
 ---
 

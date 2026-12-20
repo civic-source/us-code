@@ -3,9 +3,9 @@ title: "Section 907 - Relationship to State duty"
 usc_title: 32
 usc_section: "907"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 907"
-generated_at: "2026-12-20T13:09:20.021Z"
+generated_at: "2026-12-20T13:11:00.926Z"
 status: "active"
 ---
 

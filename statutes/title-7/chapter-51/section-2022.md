@@ -3,9 +3,9 @@ title: "Section 2022 - Disposition of claims"
 usc_title: 7
 usc_section: "2022"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2022"
-generated_at: "2026-12-20T13:08:47.495Z"
+generated_at: "2026-12-20T13:10:28.864Z"
 status: "active"
 ---
 

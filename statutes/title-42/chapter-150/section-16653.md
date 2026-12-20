@@ -3,9 +3,9 @@ title: "Section 16653 - Omitted"
 usc_title: 42
 usc_section: "16653"
 chapter: 150
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16653"
-generated_at: "2026-12-20T13:09:36.407Z"
+generated_at: "2026-12-20T13:11:17.858Z"
 status: "omitted"
 ---
 

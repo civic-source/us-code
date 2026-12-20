@@ -3,9 +3,9 @@ title: "Section 9622 - Settlements"
 usc_title: 42
 usc_section: "9622"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9622"
-generated_at: "2026-12-20T13:09:36.102Z"
+generated_at: "2026-12-20T13:11:17.554Z"
 status: "active"
 ---
 

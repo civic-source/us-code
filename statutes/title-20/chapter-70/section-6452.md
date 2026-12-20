@@ -3,9 +3,9 @@ title: "Section 6452 - Programs operated by local educational agencies"
 usc_title: 20
 usc_section: "6452"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6452"
-generated_at: "2026-12-20T13:09:01.976Z"
+generated_at: "2026-12-20T13:10:44.209Z"
 status: "active"
 ---
 

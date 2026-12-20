@@ -3,9 +3,9 @@ title: "Section 42301 - Emergency contingency plans"
 usc_title: 49
 usc_section: "42301"
 chapter: 423
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 42301"
-generated_at: "2026-12-20T13:09:42.829Z"
+generated_at: "2026-12-20T13:11:24.114Z"
 status: "active"
 ---
 

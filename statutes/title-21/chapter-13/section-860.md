@@ -3,9 +3,9 @@ title: "Section 860 - Distribution or manufacturing in or near schools and colle
 usc_title: 21
 usc_section: "860"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 860"
-generated_at: "2026-12-20T13:09:07.957Z"
+generated_at: "2026-12-20T13:10:50.201Z"
 status: "active"
 ---
 

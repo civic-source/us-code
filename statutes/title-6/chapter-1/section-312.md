@@ -3,9 +3,9 @@ title: "Section 312 - Definition"
 usc_title: 6
 usc_section: "312"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 312"
-generated_at: "2026-12-20T13:08:45.770Z"
+generated_at: "2026-12-20T13:10:27.125Z"
 status: "active"
 ---
 

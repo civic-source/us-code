@@ -3,9 +3,9 @@ title: "Section 2515 - Foreign Currency Fluctuations Account"
 usc_title: 22
 usc_section: "2515"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2515"
-generated_at: "2026-12-20T13:09:09.722Z"
+generated_at: "2026-12-20T13:10:51.856Z"
 status: "active"
 ---
 

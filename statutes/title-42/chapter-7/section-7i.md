@@ -3,9 +3,9 @@ title: "Section 7i - Reporting of information relating to drug samples"
 usc_title: 42
 usc_section: "7i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7i"
-generated_at: "2026-12-20T13:09:34.670Z"
+generated_at: "2026-12-20T13:11:16.021Z"
 status: "active"
 ---
 

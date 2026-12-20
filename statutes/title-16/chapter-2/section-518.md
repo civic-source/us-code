@@ -3,9 +3,9 @@ title: "Section 518 - Acquisition of lands not defeated by rights-of-way, easeme
 usc_title: 16
 usc_section: "518"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 518"
-generated_at: "2026-12-20T13:09:04.749Z"
+generated_at: "2026-12-20T13:10:46.072Z"
 status: "active"
 ---
 

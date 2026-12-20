@@ -3,9 +3,9 @@ title: "Section 1701 - Short title"
 usc_title: 12
 usc_section: "1701"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701"
-generated_at: "2026-12-20T13:08:55.401Z"
+generated_at: "2026-12-20T13:10:36.632Z"
 status: "active"
 ---
 

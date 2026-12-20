@@ -3,9 +3,9 @@ title: "Section 234 - Health care professionals assisting during a public health
 usc_title: 42
 usc_section: "234"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 234"
-generated_at: "2026-12-20T13:09:33.906Z"
+generated_at: "2026-12-20T13:11:15.283Z"
 status: "active"
 ---
 

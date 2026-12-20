@@ -3,9 +3,9 @@ title: "Section 1674 - Restriction on discharge from employment by reason of gar
 usc_title: 15
 usc_section: "1674"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1674"
-generated_at: "2026-12-20T13:08:57.508Z"
+generated_at: "2026-12-20T13:10:38.888Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50308 - Maritime transportation system emergency relief program"
 usc_title: 46
 usc_section: "50308"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50308"
-generated_at: "2026-12-20T13:09:41.003Z"
+generated_at: "2026-12-20T13:11:21.929Z"
 status: "active"
 ---
 

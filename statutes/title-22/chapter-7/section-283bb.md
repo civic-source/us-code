@@ -3,9 +3,9 @@ title: "Section 283bb - Governor, Director, and alternates"
 usc_title: 22
 usc_section: "283bb"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283bb"
-generated_at: "2026-12-20T13:09:09.413Z"
+generated_at: "2026-12-20T13:10:51.595Z"
 status: "active"
 ---
 

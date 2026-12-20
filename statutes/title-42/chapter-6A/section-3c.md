@@ -3,9 +3,9 @@ title: "Section 3c - National assistance program for water infrastructure and wa
 usc_title: 42
 usc_section: "3c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3c"
-generated_at: "2026-12-20T13:09:34.246Z"
+generated_at: "2026-12-20T13:11:15.642Z"
 status: "active"
 ---
 

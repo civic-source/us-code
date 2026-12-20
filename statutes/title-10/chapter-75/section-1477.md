@@ -3,9 +3,9 @@ title: "Section 1477 - Death gratuity: eligible survivors"
 usc_title: 10
 usc_section: "1477"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1477"
-generated_at: "2026-12-20T13:08:51.345Z"
+generated_at: "2026-12-20T13:10:32.577Z"
 status: "active"
 ---
 

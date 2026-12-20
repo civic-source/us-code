@@ -3,9 +3,9 @@ title: "Section 3043 - Repealed. Pub. L. 98–473, title II, § 204(c), Oct. 12,
 usc_title: 18
 usc_section: "3043"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3043"
-generated_at: "2026-12-20T13:09:02.931Z"
+generated_at: "2026-12-20T13:10:41.412Z"
 status: "repealed"
 ---
 

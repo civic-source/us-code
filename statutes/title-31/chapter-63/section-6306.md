@@ -3,9 +3,9 @@ title: "Section 6306 - Authority to vest title in tangible personal property for
 usc_title: 31
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6306"
-generated_at: "2026-12-20T13:09:20.619Z"
+generated_at: "2026-12-20T13:11:02.268Z"
 status: "active"
 ---
 

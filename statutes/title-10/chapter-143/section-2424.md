@@ -3,9 +3,9 @@ title: "Section 2424 - Procurement of supplies and services from exchange stores
 usc_title: 10
 usc_section: "2424"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2424"
-generated_at: "2026-12-20T13:08:51.511Z"
+generated_at: "2026-12-20T13:10:32.746Z"
 status: "active"
 ---
 

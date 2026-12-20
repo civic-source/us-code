@@ -3,9 +3,9 @@ title: "Section 207 - Copies of acts and resolutions in slip form; additional nu
 usc_title: 1
 usc_section: "207"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 207"
-generated_at: "2026-12-20T13:08:41.429Z"
+generated_at: "2026-12-20T13:10:23.657Z"
 status: "active"
 ---
 

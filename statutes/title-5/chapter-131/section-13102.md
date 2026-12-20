@@ -3,9 +3,9 @@ title: "Section 13102 - Administration of provisions"
 usc_title: 5
 usc_section: "13102"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 13102"
-generated_at: "2026-12-20T13:08:43.655Z"
+generated_at: "2026-12-20T13:10:25.058Z"
 status: "active"
 ---
 

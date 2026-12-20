@@ -3,9 +3,9 @@ title: "Section 422a - Declaration of purpose"
 usc_title: 43
 usc_section: "422a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422a"
-generated_at: "2026-12-20T13:09:27.299Z"
+generated_at: "2026-12-20T13:11:09.322Z"
 status: "active"
 ---
 

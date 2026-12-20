@@ -3,9 +3,9 @@ title: "Section 79o - Repealed. Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 St
 usc_title: 16
 usc_section: "79o"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79o"
-generated_at: "2026-12-20T13:09:04.493Z"
+generated_at: "2026-12-20T13:10:45.815Z"
 status: "repealed"
 ---
 

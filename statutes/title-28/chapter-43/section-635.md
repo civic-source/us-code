@@ -3,9 +3,9 @@ title: "Section 635 - Expenses"
 usc_title: 28
 usc_section: "635"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 635"
-generated_at: "2026-12-20T13:09:12.711Z"
+generated_at: "2026-12-20T13:10:54.067Z"
 status: "active"
 ---
 

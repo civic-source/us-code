@@ -3,9 +3,9 @@ title: "Section 202 - Common carriers; limitations of lease or permit"
 usc_title: 30
 usc_section: "202"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 202"
-generated_at: "2026-12-20T13:09:13.015Z"
+generated_at: "2026-12-20T13:10:55.402Z"
 status: "active"
 ---
 

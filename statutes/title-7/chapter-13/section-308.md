@@ -3,9 +3,9 @@ title: "Section 308 - Reports by State governors of sale of scrip"
 usc_title: 7
 usc_section: "308"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 308"
-generated_at: "2026-12-20T13:08:47.219Z"
+generated_at: "2026-12-20T13:10:28.586Z"
 status: "active"
 ---
 

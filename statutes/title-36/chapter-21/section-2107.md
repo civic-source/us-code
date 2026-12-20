@@ -3,9 +3,9 @@ title: "Section 2107 - National Memorial Cemetery of the Pacific"
 usc_title: 36
 usc_section: "2107"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2107"
-generated_at: "2026-12-20T13:09:25.270Z"
+generated_at: "2026-12-20T13:11:04.938Z"
 status: "active"
 ---
 

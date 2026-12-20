@@ -3,9 +3,9 @@ title: "Section 8702 - Prohibited conduct"
 usc_title: 41
 usc_section: "8702"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8702"
-generated_at: "2026-12-20T13:09:27.881Z"
+generated_at: "2026-12-20T13:11:08.720Z"
 status: "active"
 ---
 

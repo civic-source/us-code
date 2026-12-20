@@ -3,9 +3,9 @@ title: "Section 175 - Lease or sublease of unsuitable lands; disposal of water s
 usc_title: 7
 usc_section: "175"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 175"
-generated_at: "2026-12-20T13:08:47.206Z"
+generated_at: "2026-12-20T13:10:28.573Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15n - Omitted"
 usc_title: 20
 usc_section: "15n"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 15n"
-generated_at: "2026-12-20T13:09:01.590Z"
+generated_at: "2026-12-20T13:10:43.715Z"
 status: "omitted"
 ---
 

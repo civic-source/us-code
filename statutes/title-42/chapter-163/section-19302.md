@@ -3,9 +3,9 @@ title: "Section 19302 - Clean Energy Technology University Prize competition"
 usc_title: 42
 usc_section: "19302"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19302"
-generated_at: "2026-12-20T13:09:36.507Z"
+generated_at: "2026-12-20T13:11:17.959Z"
 status: "active"
 ---
 

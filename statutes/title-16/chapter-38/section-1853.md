@@ -3,9 +3,9 @@ title: "Section 1853 - Contents of fishery management plans"
 usc_title: 16
 usc_section: "1853"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1853"
-generated_at: "2026-12-20T13:09:05.100Z"
+generated_at: "2026-12-20T13:10:46.386Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9501 - Black Lung Disability Trust Fund"
 usc_title: 26
 usc_section: "9501"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9501"
-generated_at: "2026-12-20T13:09:18.044Z"
+generated_at: "2026-12-20T13:10:59.409Z"
 status: "active"
 ---
 

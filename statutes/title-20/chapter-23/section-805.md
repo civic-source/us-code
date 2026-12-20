@@ -3,9 +3,9 @@ title: "Section 805 - Technical assistance, studies, and publication of informat
 usc_title: 20
 usc_section: "805"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 805"
-generated_at: "2026-12-20T13:09:01.630Z"
+generated_at: "2026-12-20T13:10:43.766Z"
 status: "active"
 ---
 

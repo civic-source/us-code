@@ -3,9 +3,9 @@ title: "Section 2163 - Removal of officer from active duty; action by Secretary"
 usc_title: 14
 usc_section: "2163"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2163"
-generated_at: "2026-12-20T13:08:53.863Z"
+generated_at: "2026-12-20T13:10:35.379Z"
 status: "active"
 ---
 

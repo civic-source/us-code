@@ -3,9 +3,9 @@ title: "Section 4236 - Individual compensation of eligible Aleuts"
 usc_title: 50
 usc_section: "4236"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4236"
-generated_at: "2026-12-20T13:09:40.343Z"
+generated_at: "2026-12-20T13:11:21.202Z"
 status: "active"
 ---
 

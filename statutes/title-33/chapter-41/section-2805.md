@@ -3,9 +3,9 @@ title: "Section 2805 - Authorization of appropriations"
 usc_title: 33
 usc_section: "2805"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2805"
-generated_at: "2026-12-20T13:09:21.622Z"
+generated_at: "2026-12-20T13:11:03.151Z"
 status: "active"
 ---
 

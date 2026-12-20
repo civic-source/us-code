@@ -3,9 +3,9 @@ title: "Section 543 - Personal holding company income"
 usc_title: 26
 usc_section: "543"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 543"
-generated_at: "2026-12-20T13:09:17.306Z"
+generated_at: "2026-12-20T13:10:58.687Z"
 status: "active"
 ---
 

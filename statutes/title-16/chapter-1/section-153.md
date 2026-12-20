@@ -3,9 +3,9 @@ title: "Section 153 - Existing laws unaffected by admission of Oklahoma; rights 
 usc_title: 16
 usc_section: "153"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 153"
-generated_at: "2026-12-20T13:09:04.501Z"
+generated_at: "2026-12-20T13:10:45.823Z"
 status: "active"
 ---
 

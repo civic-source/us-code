@@ -3,9 +3,9 @@ title: "Section 20157 - Implementation of positive train control systems"
 usc_title: 49
 usc_section: "20157"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20157"
-generated_at: "2026-12-20T13:09:42.602Z"
+generated_at: "2026-12-20T13:11:23.882Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 76j - Duties of Board"
 usc_title: 20
 usc_section: "76j"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76j"
-generated_at: "2026-12-20T13:09:01.597Z"
+generated_at: "2026-12-20T13:10:43.725Z"
 status: "active"
 ---
 

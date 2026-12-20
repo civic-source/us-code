@@ -3,9 +3,9 @@ title: "Section 6984 - Authorization of appropriations"
 usc_title: 22
 usc_section: "6984"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6984"
-generated_at: "2026-12-20T13:09:10.015Z"
+generated_at: "2026-12-20T13:10:52.106Z"
 status: "active"
 ---
 

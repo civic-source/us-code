@@ -3,9 +3,9 @@ title: "Section 16274a - University Nuclear Leadership Program"
 usc_title: 42
 usc_section: "16274a"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16274a"
-generated_at: "2026-12-20T13:09:36.379Z"
+generated_at: "2026-12-20T13:11:17.829Z"
 status: "active"
 ---
 

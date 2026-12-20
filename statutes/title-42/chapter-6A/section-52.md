@@ -3,9 +3,9 @@ title: "Section 52 - World Trade Center Health Registry"
 usc_title: 42
 usc_section: "52"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 52"
-generated_at: "2026-12-20T13:09:34.377Z"
+generated_at: "2026-12-20T13:11:15.776Z"
 status: "active"
 ---
 

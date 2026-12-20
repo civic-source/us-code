@@ -3,9 +3,9 @@ title: "Section 1131 - Authorization of appropriations"
 usc_title: 33
 usc_section: "1131"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1131"
-generated_at: "2026-12-20T13:09:21.467Z"
+generated_at: "2026-12-20T13:11:02.996Z"
 status: "active"
 ---
 

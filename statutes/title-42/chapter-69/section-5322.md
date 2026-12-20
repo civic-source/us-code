@@ -3,9 +3,9 @@ title: "Section 5322 - Funds made available for administrative costs without reg
 usc_title: 42
 usc_section: "5322"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5322"
-generated_at: "2026-12-20T13:09:35.783Z"
+generated_at: "2026-12-20T13:11:17.196Z"
 status: "active"
 ---
 

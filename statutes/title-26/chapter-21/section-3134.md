@@ -3,9 +3,9 @@ title: "Section 3134 - Employee retention credit for employers subject to closur
 usc_title: 26
 usc_section: "3134"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3134"
-generated_at: "2026-12-20T13:09:17.580Z"
+generated_at: "2026-12-20T13:10:58.980Z"
 status: "active"
 ---
 

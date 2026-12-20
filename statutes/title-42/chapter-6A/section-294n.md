@@ -3,9 +3,9 @@ title: "Section 294n - Health professions workforce information and analysis"
 usc_title: 42
 usc_section: "294n"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 294n"
-generated_at: "2026-12-20T13:09:34.174Z"
+generated_at: "2026-12-20T13:11:15.575Z"
 status: "active"
 ---
 

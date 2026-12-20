@@ -3,9 +3,9 @@ title: "Section 360kk - Performance standards for electronic products"
 usc_title: 21
 usc_section: "360kk"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360kk"
-generated_at: "2026-12-20T13:09:07.841Z"
+generated_at: "2026-12-20T13:10:50.088Z"
 status: "active"
 ---
 

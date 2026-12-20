@@ -3,9 +3,9 @@ title: "Section 1361 - Amounts payable by corporation"
 usc_title: 29
 usc_section: "1361"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1361"
-generated_at: "2026-12-20T13:09:13.918Z"
+generated_at: "2026-12-20T13:10:54.947Z"
 status: "active"
 ---
 

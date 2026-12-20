@@ -3,9 +3,9 @@ title: "Section 668 - Definitions"
 usc_title: 10
 usc_section: "668"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 668"
-generated_at: "2026-12-20T13:08:51.089Z"
+generated_at: "2026-12-20T13:10:32.309Z"
 status: "active"
 ---
 

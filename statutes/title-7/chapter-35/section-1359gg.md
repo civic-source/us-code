@@ -3,9 +3,9 @@ title: "Section 1359gg - Special rules"
 usc_title: 7
 usc_section: "1359gg"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1359gg"
-generated_at: "2026-12-20T13:08:47.305Z"
+generated_at: "2026-12-20T13:10:28.674Z"
 status: "active"
 ---
 

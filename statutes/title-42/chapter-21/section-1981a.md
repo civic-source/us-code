@@ -3,9 +3,9 @@ title: "Section 1981a - Damages in cases of intentional discrimination in employ
 usc_title: 42
 usc_section: "1981a"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1981a"
-generated_at: "2026-12-20T13:09:35.400Z"
+generated_at: "2026-12-20T13:11:16.815Z"
 status: "active"
 ---
 

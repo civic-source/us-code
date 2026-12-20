@@ -3,9 +3,9 @@ title: "Section 2707 - Required terms and conditions in orders"
 usc_title: 7
 usc_section: "2707"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2707"
-generated_at: "2026-12-20T13:08:47.552Z"
+generated_at: "2026-12-20T13:10:28.923Z"
 status: "active"
 ---
 

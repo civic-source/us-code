@@ -3,9 +3,9 @@ title: "Section 5891a - Definitions"
 usc_title: 20
 usc_section: "5891a"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5891a"
-generated_at: "2026-12-20T13:09:01.949Z"
+generated_at: "2026-12-20T13:10:44.179Z"
 status: "active"
 ---
 

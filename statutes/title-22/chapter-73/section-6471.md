@@ -3,9 +3,9 @@ title: "Section 6471 - Use of Annual Report"
 usc_title: 22
 usc_section: "6471"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6471"
-generated_at: "2026-12-20T13:09:09.997Z"
+generated_at: "2026-12-20T13:10:52.091Z"
 status: "active"
 ---
 

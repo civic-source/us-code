@@ -3,9 +3,9 @@ title: "Section 2506 - Functions of National Advisory Council for Career Educati
 usc_title: 20
 usc_section: "2506"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2506"
-generated_at: "2026-12-20T13:09:01.894Z"
+generated_at: "2026-12-20T13:10:44.114Z"
 status: "active"
 ---
 

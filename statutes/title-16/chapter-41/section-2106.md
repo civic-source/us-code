@@ -3,9 +3,9 @@ title: "Section 2106 - Rural fire prevention and control"
 usc_title: 16
 usc_section: "2106"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2106"
-generated_at: "2026-12-20T13:09:05.135Z"
+generated_at: "2026-12-20T13:10:46.411Z"
 status: "active"
 ---
 

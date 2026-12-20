@@ -3,9 +3,9 @@ title: "Section 1131a - Study abroad program"
 usc_title: 20
 usc_section: "1131a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1131a"
-generated_at: "2026-12-20T13:09:01.808Z"
+generated_at: "2026-12-20T13:10:44.008Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284h - Pediatric Research Initiative"
 usc_title: 42
 usc_section: "284h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284h"
-generated_at: "2026-12-20T13:09:34.069Z"
+generated_at: "2026-12-20T13:11:15.472Z"
 status: "active"
 ---
 

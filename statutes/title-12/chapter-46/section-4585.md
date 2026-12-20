@@ -3,9 +3,9 @@ title: "Section 4585 - Civil money penalties"
 usc_title: 12
 usc_section: "4585"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4585"
-generated_at: "2026-12-20T13:08:55.725Z"
+generated_at: "2026-12-20T13:10:36.958Z"
 status: "active"
 ---
 

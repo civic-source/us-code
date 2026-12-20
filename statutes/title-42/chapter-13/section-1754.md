@@ -3,9 +3,9 @@ title: "Section 1754 - Nutrition promotion"
 usc_title: 42
 usc_section: "1754"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1754"
-generated_at: "2026-12-20T13:09:35.303Z"
+generated_at: "2026-12-20T13:11:16.716Z"
 status: "active"
 ---
 

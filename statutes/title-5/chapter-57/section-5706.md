@@ -3,9 +3,9 @@ title: "Section 5706 - Allowable travel expenses"
 usc_title: 5
 usc_section: "5706"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5706"
-generated_at: "2026-12-20T13:08:43.450Z"
+generated_at: "2026-12-20T13:10:24.804Z"
 status: "active"
 ---
 

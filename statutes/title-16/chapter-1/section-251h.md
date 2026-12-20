@@ -3,9 +3,9 @@ title: "Section 251h - Property retention rights; compensation at fair market va
 usc_title: 16
 usc_section: "251h"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 251h"
-generated_at: "2026-12-20T13:09:04.514Z"
+generated_at: "2026-12-20T13:10:45.836Z"
 status: "active"
 ---
 

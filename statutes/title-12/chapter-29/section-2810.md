@@ -3,9 +3,9 @@ title: "Section 2810 - Disclosure by Secretary; commencement, scope, etc."
 usc_title: 12
 usc_section: "2810"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2810"
-generated_at: "2026-12-20T13:08:55.672Z"
+generated_at: "2026-12-20T13:10:36.902Z"
 status: "active"
 ---
 

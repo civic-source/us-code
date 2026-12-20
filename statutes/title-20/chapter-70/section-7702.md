@@ -3,9 +3,9 @@ title: "Section 7702 - Payments relating to Federal acquisition of real property
 usc_title: 20
 usc_section: "7702"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7702"
-generated_at: "2026-12-20T13:09:02.023Z"
+generated_at: "2026-12-20T13:10:44.262Z"
 status: "active"
 ---
 

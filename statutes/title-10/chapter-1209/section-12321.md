@@ -3,9 +3,9 @@ title: "Section 12321 - Reserve Officer Training Corps units: limitation on numb
 usc_title: 10
 usc_section: "12321"
 chapter: 1209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12321"
-generated_at: "2026-12-20T13:08:52.122Z"
+generated_at: "2026-12-20T13:10:33.350Z"
 status: "active"
 ---
 

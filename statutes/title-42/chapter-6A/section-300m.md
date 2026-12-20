@@ -3,9 +3,9 @@ title: "Section 300m - Requirements with respect to type and quality of services
 usc_title: 42
 usc_section: "300m"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300m"
-generated_at: "2026-12-20T13:09:34.258Z"
+generated_at: "2026-12-20T13:11:15.657Z"
 status: "active"
 ---
 

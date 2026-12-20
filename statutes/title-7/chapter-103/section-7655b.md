@@ -3,9 +3,9 @@ title: "Section 7655b - Forestry products advanced utilization research"
 usc_title: 7
 usc_section: "7655b"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7655b"
-generated_at: "2026-12-20T13:08:47.698Z"
+generated_at: "2026-12-20T13:10:29.067Z"
 status: "active"
 ---
 

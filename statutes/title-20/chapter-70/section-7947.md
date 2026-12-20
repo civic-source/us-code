@@ -3,9 +3,9 @@ title: "Section 7947 - Allocation of responsibility for noneconomic loss"
 usc_title: 20
 usc_section: "7947"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7947"
-generated_at: "2026-12-20T13:09:02.046Z"
+generated_at: "2026-12-20T13:10:44.288Z"
 status: "active"
 ---
 

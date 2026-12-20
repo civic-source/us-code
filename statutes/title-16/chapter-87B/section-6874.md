@@ -3,9 +3,9 @@ title: "Section 6874 - Cooperation and coordination"
 usc_title: 16
 usc_section: "6874"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6874"
-generated_at: "2026-12-20T13:09:05.269Z"
+generated_at: "2026-12-20T13:10:46.548Z"
 status: "active"
 ---
 

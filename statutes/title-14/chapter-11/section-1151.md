@@ -3,9 +3,9 @@ title: "Section 1151 - Restriction on acquisition, procurement, or construction 
 usc_title: 14
 usc_section: "1151"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1151"
-generated_at: "2026-12-20T13:08:53.844Z"
+generated_at: "2026-12-20T13:10:35.360Z"
 status: "active"
 ---
 

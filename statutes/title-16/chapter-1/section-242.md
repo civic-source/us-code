@@ -3,9 +3,9 @@ title: "Section 242 - Condemnation of land; acceptance of donations"
 usc_title: 16
 usc_section: "242"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 242"
-generated_at: "2026-12-20T13:09:04.512Z"
+generated_at: "2026-12-20T13:10:45.835Z"
 status: "active"
 ---
 

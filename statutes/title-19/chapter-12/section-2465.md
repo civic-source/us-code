@@ -3,9 +3,9 @@ title: "Section 2465 - Date of termination"
 usc_title: 19
 usc_section: "2465"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2465"
-generated_at: "2026-12-20T13:09:00.285Z"
+generated_at: "2026-12-20T13:10:42.374Z"
 status: "active"
 ---
 

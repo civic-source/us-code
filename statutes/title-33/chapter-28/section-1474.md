@@ -3,9 +3,9 @@ title: "Section 1474 - Federal intervention actions"
 usc_title: 33
 usc_section: "1474"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1474"
-generated_at: "2026-12-20T13:09:21.538Z"
+generated_at: "2026-12-20T13:11:03.068Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 22305 - Powers"
 usc_title: 36
 usc_section: "22305"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 22305"
-generated_at: "2026-12-20T13:09:25.296Z"
+generated_at: "2026-12-20T13:11:04.965Z"
 status: "active"
 ---
 

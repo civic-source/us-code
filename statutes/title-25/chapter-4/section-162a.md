@@ -3,9 +3,9 @@ title: "Section 162a - Deposit of tribal funds in banks; bond or collateral secu
 usc_title: 25
 usc_section: "162a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 162a"
-generated_at: "2026-12-20T13:09:10.674Z"
+generated_at: "2026-12-20T13:10:48.571Z"
 status: "active"
 ---
 

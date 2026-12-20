@@ -3,9 +3,9 @@ title: "Section 47175 - Definitions"
 usc_title: 49
 usc_section: "47175"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47175"
-generated_at: "2026-12-20T13:09:43.045Z"
+generated_at: "2026-12-20T13:11:24.286Z"
 status: "active"
 ---
 

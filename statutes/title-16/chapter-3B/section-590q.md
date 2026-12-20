@@ -3,9 +3,9 @@ title: "Section 590q - Coverage; “State” defined; short title"
 usc_title: 16
 usc_section: "590q"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 590q"
-generated_at: "2026-12-20T13:09:04.801Z"
+generated_at: "2026-12-20T13:10:46.118Z"
 status: "active"
 ---
 

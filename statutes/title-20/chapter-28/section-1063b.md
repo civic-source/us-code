@@ -3,9 +3,9 @@ title: "Section 1063b - Professional or graduate institutions"
 usc_title: 20
 usc_section: "1063b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1063b"
-generated_at: "2026-12-20T13:09:01.679Z"
+generated_at: "2026-12-20T13:10:43.837Z"
 status: "active"
 ---
 

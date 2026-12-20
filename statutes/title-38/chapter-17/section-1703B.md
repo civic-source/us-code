@@ -3,9 +3,9 @@ title: "Section 1703B - Access standards"
 usc_title: 38
 usc_section: "1703B"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1703B"
-generated_at: "2026-12-20T13:09:24.538Z"
+generated_at: "2026-12-20T13:11:06.550Z"
 status: "active"
 ---
 

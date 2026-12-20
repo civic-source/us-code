@@ -3,9 +3,9 @@ title: "Section 1 - Postbaccalaureate programs"
 usc_title: 20
 usc_section: "1"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1"
-generated_at: "2026-12-20T13:09:01.833Z"
+generated_at: "2026-12-20T13:10:44.039Z"
 status: "active"
 ---
 

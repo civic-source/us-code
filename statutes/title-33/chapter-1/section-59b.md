@@ -3,9 +3,9 @@ title: "Section 59b - Bayous Terrebonne and LeCarpe, Louisiana"
 usc_title: 33
 usc_section: "59b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59b"
-generated_at: "2026-12-20T13:09:21.363Z"
+generated_at: "2026-12-20T13:11:02.891Z"
 status: "active"
 ---
 

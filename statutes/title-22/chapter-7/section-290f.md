@@ -3,9 +3,9 @@ title: "Section 290f - Inter-American Foundation"
 usc_title: 22
 usc_section: "290f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 290f"
-generated_at: "2026-12-20T13:09:09.445Z"
+generated_at: "2026-12-20T13:10:51.626Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46506 - Application of certain criminal laws to acts on aircraft
 usc_title: 49
 usc_section: "46506"
 chapter: 465
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46506"
-generated_at: "2026-12-20T13:09:43.004Z"
+generated_at: "2026-12-20T13:11:24.244Z"
 status: "active"
 ---
 

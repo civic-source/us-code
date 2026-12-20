@@ -3,9 +3,9 @@ title: "Section 935 - Calculating a sequestration"
 usc_title: 2
 usc_section: "935"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 935"
-generated_at: "2026-12-20T13:08:42.216Z"
+generated_at: "2026-12-20T13:10:23.500Z"
 status: "active"
 ---
 

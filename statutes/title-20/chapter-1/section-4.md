@@ -3,9 +3,9 @@ title: "Section 4 - Repealed. Pub. L. 91–230, title IV, § 401(d)(1), (2), Apr
 usc_title: 20
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4"
-generated_at: "2026-12-20T13:09:01.590Z"
+generated_at: "2026-12-20T13:10:43.714Z"
 status: "repealed"
 ---
 

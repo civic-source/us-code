@@ -3,9 +3,9 @@ title: "Section 398a - Pilot program for sharing cyber capabilities and related 
 usc_title: 10
 usc_section: "398a"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 398a"
-generated_at: "2026-12-20T13:08:51.020Z"
+generated_at: "2026-12-20T13:10:32.242Z"
 status: "active"
 ---
 

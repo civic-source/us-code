@@ -3,9 +3,9 @@ title: "Section 1312 - Bonded smelting and refining warehouses"
 usc_title: 19
 usc_section: "1312"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1312"
-generated_at: "2026-12-20T13:09:00.106Z"
+generated_at: "2026-12-20T13:10:42.194Z"
 status: "active"
 ---
 

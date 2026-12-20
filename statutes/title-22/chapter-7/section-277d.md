@@ -3,9 +3,9 @@ title: "Section 277d - Funds received from Mexico; expenditure"
 usc_title: 22
 usc_section: "277d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 277d"
-generated_at: "2026-12-20T13:09:09.401Z"
+generated_at: "2026-12-20T13:10:51.585Z"
 status: "active"
 ---
 

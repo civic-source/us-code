@@ -3,9 +3,9 @@ title: "Section 3075 - “Function” and “Department of Defense” defined"
 usc_title: 50
 usc_section: "3075"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3075"
-generated_at: "2026-12-20T13:09:40.231Z"
+generated_at: "2026-12-20T13:11:21.090Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 152410 - Immunity of United States Government"
 usc_title: 36
 usc_section: "152410"
 chapter: 1524
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152410"
-generated_at: "2026-12-20T13:09:25.372Z"
+generated_at: "2026-12-20T13:11:05.044Z"
 status: "active"
 ---
 

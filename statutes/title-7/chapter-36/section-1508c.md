@@ -3,9 +3,9 @@ title: "Section 1508c - Peanut revenue crop insurance"
 usc_title: 7
 usc_section: "1508c"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1508c"
-generated_at: "2026-12-20T13:08:47.355Z"
+generated_at: "2026-12-20T13:10:28.723Z"
 status: "active"
 ---
 

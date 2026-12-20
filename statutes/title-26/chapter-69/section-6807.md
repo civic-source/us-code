@@ -3,9 +3,9 @@ title: "Section 6807 - Stamping, marking, and branding seized goods"
 usc_title: 26
 usc_section: "6807"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6807"
-generated_at: "2026-12-20T13:09:17.961Z"
+generated_at: "2026-12-20T13:10:59.326Z"
 status: "active"
 ---
 

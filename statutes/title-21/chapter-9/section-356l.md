@@ -3,9 +3,9 @@ title: "Section 356l - Advanced manufacturing technologies designation program"
 usc_title: 21
 usc_section: "356l"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 356l"
-generated_at: "2026-12-20T13:09:07.814Z"
+generated_at: "2026-12-20T13:10:50.013Z"
 status: "active"
 ---
 

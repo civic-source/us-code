@@ -3,9 +3,9 @@ title: "Section 8787 - Hard white wheat development program"
 usc_title: 7
 usc_section: "8787"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8787"
-generated_at: "2026-12-20T13:08:47.748Z"
+generated_at: "2026-12-20T13:10:29.111Z"
 status: "active"
 ---
 

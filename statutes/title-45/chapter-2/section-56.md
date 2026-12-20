@@ -3,9 +3,9 @@ title: "Section 56 - Actions; limitation; concurrent jurisdiction of courts"
 usc_title: 45
 usc_section: "56"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 56"
-generated_at: "2026-12-20T13:09:36.906Z"
+generated_at: "2026-12-20T13:11:18.275Z"
 status: "active"
 ---
 

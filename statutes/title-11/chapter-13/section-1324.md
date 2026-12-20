@@ -3,9 +3,9 @@ title: "Section 1324 - Confirmation hearing"
 usc_title: 11
 usc_section: "1324"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1324"
-generated_at: "2026-12-20T13:08:54.169Z"
+generated_at: "2026-12-20T13:10:35.025Z"
 status: "active"
 ---
 

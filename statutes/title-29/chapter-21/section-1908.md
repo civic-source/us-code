@@ -3,9 +3,9 @@ title: "Section 1908 - Registry"
 usc_title: 29
 usc_section: "1908"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1908"
-generated_at: "2026-12-20T13:09:13.938Z"
+generated_at: "2026-12-20T13:10:54.969Z"
 status: "active"
 ---
 

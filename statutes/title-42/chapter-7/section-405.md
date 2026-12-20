@@ -3,9 +3,9 @@ title: "Section 405 - Evidence, procedure, and certification for payments"
 usc_title: 42
 usc_section: "405"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 405"
-generated_at: "2026-12-20T13:09:34.412Z"
+generated_at: "2026-12-20T13:11:15.811Z"
 status: "active"
 ---
 

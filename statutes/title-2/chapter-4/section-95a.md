@@ -3,9 +3,9 @@ title: "Section 95a - Transferred"
 usc_title: 2
 usc_section: "95a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 95a"
-generated_at: "2026-12-20T13:08:42.126Z"
+generated_at: "2026-12-20T13:10:23.417Z"
 status: "transferred"
 ---
 

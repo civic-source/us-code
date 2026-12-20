@@ -3,9 +3,9 @@ title: "Section 1369 - Treatment of transactions to evade liability; effect of c
 usc_title: 29
 usc_section: "1369"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1369"
-generated_at: "2026-12-20T13:09:13.921Z"
+generated_at: "2026-12-20T13:10:54.950Z"
 status: "active"
 ---
 

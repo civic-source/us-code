@@ -3,9 +3,9 @@ title: "Section 3702 - Unlawful sports gambling"
 usc_title: 28
 usc_section: "3702"
 chapter: 178
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3702"
-generated_at: "2026-12-20T13:09:12.812Z"
+generated_at: "2026-12-20T13:10:54.172Z"
 status: "active"
 ---
 

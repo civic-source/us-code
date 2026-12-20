@@ -3,9 +3,9 @@ title: "Section 2297 - Job search allowances"
 usc_title: 19
 usc_section: "2297"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2297"
-generated_at: "2026-12-20T13:09:00.255Z"
+generated_at: "2026-12-20T13:10:42.346Z"
 status: "active"
 ---
 

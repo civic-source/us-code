@@ -3,9 +3,9 @@ title: "Section 907 - Rights of original grantees to forfeited lands"
 usc_title: 43
 usc_section: "907"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 907"
-generated_at: "2026-12-20T13:09:27.348Z"
+generated_at: "2026-12-20T13:11:09.367Z"
 status: "active"
 ---
 

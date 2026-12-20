@@ -3,9 +3,9 @@ title: "Section 2293 - Long-term development assistance for sub-Saharan Africa"
 usc_title: 22
 usc_section: "2293"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2293"
-generated_at: "2026-12-20T13:09:09.627Z"
+generated_at: "2026-12-20T13:10:51.777Z"
 status: "active"
 ---
 

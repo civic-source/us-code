@@ -3,9 +3,9 @@ title: "Section 2560 - Aircraft and vehicles: limitation on leasing to non-Feder
 usc_title: 10
 usc_section: "2560"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2560"
-generated_at: "2026-12-20T13:08:51.533Z"
+generated_at: "2026-12-20T13:10:32.767Z"
 status: "active"
 ---
 

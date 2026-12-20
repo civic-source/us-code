@@ -3,9 +3,9 @@ title: "Section 1382i - Medical and social services for certain handicapped pers
 usc_title: 42
 usc_section: "1382i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1382i"
-generated_at: "2026-12-20T13:09:34.724Z"
+generated_at: "2026-12-20T13:11:16.078Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 100504 - Study and planning of park, parkway, and recreational-a
 usc_title: 54
 usc_section: "100504"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100504"
-generated_at: "2026-12-20T13:09:44.676Z"
+generated_at: "2026-12-20T13:11:26.052Z"
 status: "active"
 ---
 

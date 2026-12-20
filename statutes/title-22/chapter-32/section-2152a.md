@@ -3,9 +3,9 @@ title: "Section 2152a - Repealed. Pub. L. 108–484, § 8(a), Dec. 23, 2004, 118
 usc_title: 22
 usc_section: "2152a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2152a"
-generated_at: "2026-12-20T13:09:09.588Z"
+generated_at: "2026-12-20T13:10:51.744Z"
 status: "repealed"
 ---
 

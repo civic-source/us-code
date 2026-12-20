@@ -3,9 +3,9 @@ title: "Section 20106 - Orders to active duty: without consent of member"
 usc_title: 10
 usc_section: "20106"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20106"
-generated_at: "2026-12-20T13:08:52.164Z"
+generated_at: "2026-12-20T13:10:33.394Z"
 status: "active"
 ---
 

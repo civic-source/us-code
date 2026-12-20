@@ -3,9 +3,9 @@ title: "Section 4844 - Manufacturing experts in the classroom"
 usc_title: 10
 usc_section: "4844"
 chapter: 384
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4844"
-generated_at: "2026-12-20T13:08:51.800Z"
+generated_at: "2026-12-20T13:10:33.030Z"
 status: "active"
 ---
 

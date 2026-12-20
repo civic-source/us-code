@@ -3,9 +3,9 @@ title: "Section 2822 - Automotive fuel rating testing and disclosure requirement
 usc_title: 15
 usc_section: "2822"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2822"
-generated_at: "2026-12-20T13:08:57.607Z"
+generated_at: "2026-12-20T13:10:38.985Z"
 status: "active"
 ---
 

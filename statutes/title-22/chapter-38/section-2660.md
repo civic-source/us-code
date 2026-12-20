@@ -3,9 +3,9 @@ title: "Section 2660 - Copies of treaties furnished to Director of the Governmen
 usc_title: 22
 usc_section: "2660"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2660"
-generated_at: "2026-12-20T13:09:09.758Z"
+generated_at: "2026-12-20T13:10:51.886Z"
 status: "active"
 ---
 

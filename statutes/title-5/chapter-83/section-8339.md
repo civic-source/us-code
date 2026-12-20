@@ -3,9 +3,9 @@ title: "Section 8339 - Computation of annuity"
 usc_title: 5
 usc_section: "8339"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8339"
-generated_at: "2026-12-20T13:08:43.559Z"
+generated_at: "2026-12-20T13:10:24.912Z"
 status: "active"
 ---
 

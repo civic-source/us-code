@@ -3,9 +3,9 @@ title: "Section 115 - Repeal of conflicting acts"
 usc_title: 29
 usc_section: "115"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 115"
-generated_at: "2026-12-20T13:09:13.758Z"
+generated_at: "2026-12-20T13:10:54.781Z"
 status: "active"
 ---
 

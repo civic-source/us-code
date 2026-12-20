@@ -3,9 +3,9 @@ title: "Section 852a - Applications for unsurveyed lands; regulations; acreage r
 usc_title: 43
 usc_section: "852a"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 852a"
-generated_at: "2026-12-20T13:09:27.344Z"
+generated_at: "2026-12-20T13:11:09.363Z"
 status: "active"
 ---
 

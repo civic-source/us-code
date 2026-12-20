@@ -3,9 +3,9 @@ title: "Section 1723 - Service of members; meetings"
 usc_title: 2
 usc_section: "1723"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1723"
-generated_at: "2026-12-20T13:08:42.241Z"
+generated_at: "2026-12-20T13:10:23.524Z"
 status: "active"
 ---
 

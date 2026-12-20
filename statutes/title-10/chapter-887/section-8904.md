@@ -3,9 +3,9 @@ title: "Section 8904 - Availability of material for Naval Militia"
 usc_title: 10
 usc_section: "8904"
 chapter: 887
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8904"
-generated_at: "2026-12-20T13:08:52.022Z"
+generated_at: "2026-12-20T13:10:33.252Z"
 status: "active"
 ---
 

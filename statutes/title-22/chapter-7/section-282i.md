@@ -3,9 +3,9 @@ title: "Section 282i - Increase in capital stock of Corporation; subscription to
 usc_title: 22
 usc_section: "282i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 282i"
-generated_at: "2026-12-20T13:09:09.409Z"
+generated_at: "2026-12-20T13:10:51.592Z"
 status: "active"
 ---
 

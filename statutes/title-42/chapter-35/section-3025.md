@@ -3,9 +3,9 @@ title: "Section 3025 - Designation of State agencies"
 usc_title: 42
 usc_section: "3025"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3025"
-generated_at: "2026-12-20T13:09:35.535Z"
+generated_at: "2026-12-20T13:11:16.956Z"
 status: "active"
 ---
 

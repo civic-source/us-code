@@ -3,9 +3,9 @@ title: "Section 3202 - Deduction of tax from compensation"
 usc_title: 26
 usc_section: "3202"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3202"
-generated_at: "2026-12-20T13:09:17.582Z"
+generated_at: "2026-12-20T13:10:58.982Z"
 status: "active"
 ---
 

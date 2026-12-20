@@ -3,9 +3,9 @@ title: "Section 1376 - Temporary disability retired lists"
 usc_title: 10
 usc_section: "1376"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1376"
-generated_at: "2026-12-20T13:08:51.308Z"
+generated_at: "2026-12-20T13:10:32.541Z"
 status: "active"
 ---
 

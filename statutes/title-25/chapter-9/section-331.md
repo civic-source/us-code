@@ -3,9 +3,9 @@ title: "Section 331 - Repealed. Pub. L. 106–462, title I, § 106(a)(1), Nov. 7
 usc_title: 25
 usc_section: "331"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 331"
-generated_at: "2026-12-20T13:09:10.685Z"
+generated_at: "2026-12-20T13:10:48.580Z"
 status: "repealed"
 ---
 

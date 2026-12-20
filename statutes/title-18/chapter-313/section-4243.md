@@ -3,9 +3,9 @@ title: "Section 4243 - Hospitalization of a person found not guilty only by reas
 usc_title: 18
 usc_section: "4243"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4243"
-generated_at: "2026-12-20T13:09:03.007Z"
+generated_at: "2026-12-20T13:10:41.485Z"
 status: "active"
 ---
 

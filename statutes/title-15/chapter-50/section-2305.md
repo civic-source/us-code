@@ -3,9 +3,9 @@ title: "Section 2305 - Full and limited warranting of a consumer product"
 usc_title: 15
 usc_section: "2305"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2305"
-generated_at: "2026-12-20T13:08:57.579Z"
+generated_at: "2026-12-20T13:10:38.958Z"
 status: "active"
 ---
 

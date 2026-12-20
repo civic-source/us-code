@@ -3,9 +3,9 @@ title: "Section 8075 - Bureau Chiefs: succession to duties"
 usc_title: 10
 usc_section: "8075"
 chapter: 809
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8075"
-generated_at: "2026-12-20T13:08:51.926Z"
+generated_at: "2026-12-20T13:10:33.153Z"
 status: "active"
 ---
 

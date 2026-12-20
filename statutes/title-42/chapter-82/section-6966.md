@@ -3,9 +3,9 @@ title: "Section 6966 - Increased use of recovered mineral component in federally
 usc_title: 42
 usc_section: "6966"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6966"
-generated_at: "2026-12-20T13:09:35.906Z"
+generated_at: "2026-12-20T13:11:17.320Z"
 status: "active"
 ---
 

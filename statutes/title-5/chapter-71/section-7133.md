@@ -3,9 +3,9 @@ title: "Section 7133 - Compilation and publication of data"
 usc_title: 5
 usc_section: "7133"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7133"
-generated_at: "2026-12-20T13:08:43.497Z"
+generated_at: "2026-12-20T13:10:24.851Z"
 status: "active"
 ---
 

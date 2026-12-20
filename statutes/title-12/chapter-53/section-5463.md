@@ -3,9 +3,9 @@ title: "Section 5463 - Designation of systemic importance"
 usc_title: 12
 usc_section: "5463"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5463"
-generated_at: "2026-12-20T13:08:55.787Z"
+generated_at: "2026-12-20T13:10:37.015Z"
 status: "active"
 ---
 

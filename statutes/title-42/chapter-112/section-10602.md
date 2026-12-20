@@ -3,9 +3,9 @@ title: "Section 10602 - Transferred"
 usc_title: 42
 usc_section: "10602"
 chapter: 112
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10602"
-generated_at: "2026-12-20T13:09:36.173Z"
+generated_at: "2026-12-20T13:11:17.625Z"
 status: "transferred"
 ---
 

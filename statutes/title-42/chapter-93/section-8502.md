@@ -3,9 +3,9 @@ title: "Section 8502 - Definitions"
 usc_title: 42
 usc_section: "8502"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8502"
-generated_at: "2026-12-20T13:09:36.061Z"
+generated_at: "2026-12-20T13:11:17.479Z"
 status: "active"
 ---
 

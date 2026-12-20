@@ -3,9 +3,9 @@ title: "Section 77l - Civil liabilities arising in connection with prospectuses 
 usc_title: 15
 usc_section: "77l"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77l"
-generated_at: "2026-12-20T13:08:57.143Z"
+generated_at: "2026-12-20T13:10:38.476Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 720f - State jurisdiction over in-State delivery of natural gas"
 usc_title: 15
 usc_section: "720f"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 720f"
-generated_at: "2026-12-20T13:08:57.423Z"
+generated_at: "2026-12-20T13:10:38.800Z"
 status: "active"
 ---
 

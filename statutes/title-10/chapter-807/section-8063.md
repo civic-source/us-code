@@ -3,9 +3,9 @@ title: "Section 8063 - United States Marine Corps: composition; functions"
 usc_title: 10
 usc_section: "8063"
 chapter: 807
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8063"
-generated_at: "2026-12-20T13:08:51.925Z"
+generated_at: "2026-12-20T13:10:33.152Z"
 status: "active"
 ---
 

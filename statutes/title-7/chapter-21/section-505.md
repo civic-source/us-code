@@ -3,9 +3,9 @@ title: "Section 505 - Access to internal-revenue records"
 usc_title: 7
 usc_section: "505"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 505"
-generated_at: "2026-12-20T13:08:47.239Z"
+generated_at: "2026-12-20T13:10:28.608Z"
 status: "active"
 ---
 

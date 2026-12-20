@@ -3,9 +3,9 @@ title: "Section 292 - Acquisition of sites and buildings for diplomatic and cons
 usc_title: 22
 usc_section: "292"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 292"
-generated_at: "2026-12-20T13:09:09.457Z"
+generated_at: "2026-12-20T13:10:51.636Z"
 status: "active"
 ---
 

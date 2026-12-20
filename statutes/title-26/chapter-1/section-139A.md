@@ -3,9 +3,9 @@ title: "Section 139A - Federal subsidies for prescription drug plans"
 usc_title: 26
 usc_section: "139A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 139A"
-generated_at: "2026-12-20T13:09:16.987Z"
+generated_at: "2026-12-20T13:10:58.327Z"
 status: "active"
 ---
 

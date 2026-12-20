@@ -3,9 +3,9 @@ title: "Section 3756 - Grade on entry upon active duty"
 usc_title: 14
 usc_section: "3756"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3756"
-generated_at: "2026-12-20T13:08:53.888Z"
+generated_at: "2026-12-20T13:10:35.403Z"
 status: "active"
 ---
 

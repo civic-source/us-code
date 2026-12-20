@@ -3,9 +3,9 @@ title: "Section 496 - Disposition of funds"
 usc_title: 16
 usc_section: "496"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 496"
-generated_at: "2026-12-20T13:09:04.744Z"
+generated_at: "2026-12-20T13:10:46.066Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 467h - Reports"
 usc_title: 33
 usc_section: "467h"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 467h"
-generated_at: "2026-12-20T13:09:21.392Z"
+generated_at: "2026-12-20T13:11:02.916Z"
 status: "active"
 ---
 

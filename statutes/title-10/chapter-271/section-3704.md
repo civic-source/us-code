@@ -3,9 +3,9 @@ title: "Section 3704 - Cost or pricing data on below-threshold contracts"
 usc_title: 10
 usc_section: "3704"
 chapter: 271
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3704"
-generated_at: "2026-12-20T13:08:51.698Z"
+generated_at: "2026-12-20T13:10:32.930Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 841 - Omitted"
 usc_title: 20
 usc_section: "841"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 841"
-generated_at: "2026-12-20T13:09:01.631Z"
+generated_at: "2026-12-20T13:10:43.767Z"
 status: "omitted"
 ---
 

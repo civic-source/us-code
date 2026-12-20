@@ -3,9 +3,9 @@ title: "Section 282d - Official mail matter"
 usc_title: 2
 usc_section: "282d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 282d"
-generated_at: "2026-12-20T13:08:42.157Z"
+generated_at: "2026-12-20T13:10:23.447Z"
 status: "active"
 ---
 

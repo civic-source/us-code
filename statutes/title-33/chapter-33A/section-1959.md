@@ -3,9 +3,9 @@ title: "Section 1959 - Transferred"
 usc_title: 33
 usc_section: "1959"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1959"
-generated_at: "2026-12-20T13:09:21.552Z"
+generated_at: "2026-12-20T13:11:03.083Z"
 status: "transferred"
 ---
 

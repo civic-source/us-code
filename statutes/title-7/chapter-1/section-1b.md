@@ -3,9 +3,9 @@ title: "Section 1b - Requirements of Secretary of the Treasury regarding exempti
 usc_title: 7
 usc_section: "1b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1b"
-generated_at: "2026-12-20T13:08:47.124Z"
+generated_at: "2026-12-20T13:10:28.496Z"
 status: "active"
 ---
 

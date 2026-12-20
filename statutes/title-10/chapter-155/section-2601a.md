@@ -3,9 +3,9 @@ title: "Section 2601a - Direct acceptance of gifts by members of the armed force
 usc_title: 10
 usc_section: "2601a"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2601a"
-generated_at: "2026-12-20T13:08:51.540Z"
+generated_at: "2026-12-20T13:10:32.775Z"
 status: "active"
 ---
 

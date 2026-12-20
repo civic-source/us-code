@@ -3,9 +3,9 @@ title: "Section 1324 - Labor Statistics, Bureau of: bulletins"
 usc_title: 44
 usc_section: "1324"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1324"
-generated_at: "2026-12-20T13:09:28.206Z"
+generated_at: "2026-12-20T13:11:09.763Z"
 status: "active"
 ---
 

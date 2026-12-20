@@ -3,9 +3,9 @@ title: "Section 390ii - Disposition of excess lands"
 usc_title: 43
 usc_section: "390ii"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390ii"
-generated_at: "2026-12-20T13:09:27.294Z"
+generated_at: "2026-12-20T13:11:09.316Z"
 status: "active"
 ---
 

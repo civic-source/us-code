@@ -3,9 +3,9 @@ title: "Section 2511 - Transfers in general"
 usc_title: 26
 usc_section: "2511"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2511"
-generated_at: "2026-12-20T13:09:17.551Z"
+generated_at: "2026-12-20T13:10:58.950Z"
 status: "active"
 ---
 

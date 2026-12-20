@@ -3,9 +3,9 @@ title: "Section 6177 - Other programs relating to technology development"
 usc_title: 10
 usc_section: "6177"
 chapter: 604
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6177"
-generated_at: "2026-12-20T13:08:51.835Z"
+generated_at: "2026-12-20T13:10:33.065Z"
 status: "active"
 ---
 

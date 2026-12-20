@@ -3,9 +3,9 @@ title: "Section 508 - Disclosure of payments to individuals connected with broad
 usc_title: 47
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 508"
-generated_at: "2026-12-20T13:09:39.179Z"
+generated_at: "2026-12-20T13:11:22.374Z"
 status: "active"
 ---
 

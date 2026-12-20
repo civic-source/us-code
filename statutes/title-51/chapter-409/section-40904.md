@@ -3,9 +3,9 @@ title: "Section 40904 - Microgravity research"
 usc_title: 51
 usc_section: "40904"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40904"
-generated_at: "2026-12-20T13:09:44.907Z"
+generated_at: "2026-12-20T13:11:25.811Z"
 status: "active"
 ---
 

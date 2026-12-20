@@ -3,9 +3,9 @@ title: "Section 1437y - Provision of information to law enforcement and other ag
 usc_title: 42
 usc_section: "1437y"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437y"
-generated_at: "2026-12-20T13:09:35.243Z"
+generated_at: "2026-12-20T13:11:16.659Z"
 status: "active"
 ---
 

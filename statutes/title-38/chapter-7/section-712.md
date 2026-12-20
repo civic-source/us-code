@@ -3,9 +3,9 @@ title: "Section 712 - Repealed. Pub. L. 107–103, title V, § 509(a)(1), Dec. 2
 usc_title: 38
 usc_section: "712"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 712"
-generated_at: "2026-12-20T13:09:24.467Z"
+generated_at: "2026-12-20T13:11:06.479Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1161o - College partnership grants authorized"
 usc_title: 20
 usc_section: "1161o"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1161o"
-generated_at: "2026-12-20T13:09:01.830Z"
+generated_at: "2026-12-20T13:10:44.035Z"
 status: "active"
 ---
 

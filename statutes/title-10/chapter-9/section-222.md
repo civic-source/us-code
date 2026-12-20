@@ -3,9 +3,9 @@ title: "Section 222 - Future-years mission budget"
 usc_title: 10
 usc_section: "222"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 222"
-generated_at: "2026-12-20T13:08:50.980Z"
+generated_at: "2026-12-20T13:10:32.198Z"
 status: "active"
 ---
 

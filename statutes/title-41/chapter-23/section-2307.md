@@ -3,9 +3,9 @@ title: "Section 2307 - Comptroller General’s access to information"
 usc_title: 41
 usc_section: "2307"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2307"
-generated_at: "2026-12-20T13:09:27.834Z"
+generated_at: "2026-12-20T13:11:08.674Z"
 status: "active"
 ---
 

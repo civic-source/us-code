@@ -3,9 +3,9 @@ title: "Section 3742 - Repealed. Pub. L. 115–91, div. A, title X, § 1051(t)(7
 usc_title: 50
 usc_section: "3742"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3742"
-generated_at: "2026-12-20T13:09:40.312Z"
+generated_at: "2026-12-20T13:11:21.171Z"
 status: "repealed"
 ---
 

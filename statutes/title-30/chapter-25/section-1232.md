@@ -3,9 +3,9 @@ title: "Section 1232 - Reclamation fee"
 usc_title: 30
 usc_section: "1232"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1232"
-generated_at: "2026-12-20T13:09:13.063Z"
+generated_at: "2026-12-20T13:10:55.451Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 217b - Abraham Lincoln Birthplace National Historical Park"
 usc_title: 16
 usc_section: "217b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 217b"
-generated_at: "2026-12-20T13:09:04.508Z"
+generated_at: "2026-12-20T13:10:45.830Z"
 status: "active"
 ---
 

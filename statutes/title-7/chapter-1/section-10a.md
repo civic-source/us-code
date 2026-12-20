@@ -3,9 +3,9 @@ title: "Section 10a - Cooperative associations and corporations, exclusion from 
 usc_title: 7
 usc_section: "10a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 10a"
-generated_at: "2026-12-20T13:08:47.149Z"
+generated_at: "2026-12-20T13:10:28.515Z"
 status: "active"
 ---
 

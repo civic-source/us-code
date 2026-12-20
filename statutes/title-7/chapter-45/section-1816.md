@@ -3,9 +3,9 @@ title: "Section 1816 - Repealed. Pub. L. 89–321, title VI, § 601, Nov. 3, 196
 usc_title: 7
 usc_section: "1816"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1816"
-generated_at: "2026-12-20T13:08:47.412Z"
+generated_at: "2026-12-20T13:10:28.783Z"
 status: "repealed"
 ---
 

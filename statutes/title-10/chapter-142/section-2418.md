@@ -3,9 +3,9 @@ title: "Section 2418 - Renumbered § 4958]"
 usc_title: 10
 usc_section: "2418"
 chapter: 142
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2418"
-generated_at: "2026-12-20T13:08:51.511Z"
+generated_at: "2026-12-20T13:10:32.746Z"
 status: "renumbered"
 ---
 

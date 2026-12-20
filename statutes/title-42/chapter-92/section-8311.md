@@ -3,9 +3,9 @@ title: "Section 8311 - Coal capability of new electric powerplants; certificatio
 usc_title: 42
 usc_section: "8311"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8311"
-generated_at: "2026-12-20T13:09:36.054Z"
+generated_at: "2026-12-20T13:11:17.472Z"
 status: "active"
 ---
 

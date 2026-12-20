@@ -3,9 +3,9 @@ title: "Section 1213 - Effect of separation on benefits and claims"
 usc_title: 10
 usc_section: "1213"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1213"
-generated_at: "2026-12-20T13:08:51.302Z"
+generated_at: "2026-12-20T13:10:32.535Z"
 status: "active"
 ---
 

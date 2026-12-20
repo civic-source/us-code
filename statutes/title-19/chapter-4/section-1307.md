@@ -3,9 +3,9 @@ title: "Section 1307 - Convict-made goods; importation prohibited"
 usc_title: 19
 usc_section: "1307"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1307"
-generated_at: "2026-12-20T13:09:00.104Z"
+generated_at: "2026-12-20T13:10:42.192Z"
 status: "active"
 ---
 

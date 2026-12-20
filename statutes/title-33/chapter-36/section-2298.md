@@ -3,9 +3,9 @@ title: "Section 2298 - Impact of proposed projects on existing recreation facili
 usc_title: 33
 usc_section: "2298"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2298"
-generated_at: "2026-12-20T13:09:21.587Z"
+generated_at: "2026-12-20T13:11:03.116Z"
 status: "active"
 ---
 

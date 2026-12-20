@@ -3,9 +3,9 @@ title: "Section 4107 - Repealed. Pub. L. 117–328, div. S, title II, § 204(a),
 usc_title: 16
 usc_section: "4107"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4107"
-generated_at: "2026-12-20T13:09:05.217Z"
+generated_at: "2026-12-20T13:10:46.492Z"
 status: "repealed"
 ---
 

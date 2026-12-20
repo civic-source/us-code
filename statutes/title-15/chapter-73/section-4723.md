@@ -3,9 +3,9 @@ title: "Section 4723 - Market Development Cooperator Program"
 usc_title: 15
 usc_section: "4723"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4723"
-generated_at: "2026-12-20T13:08:57.655Z"
+generated_at: "2026-12-20T13:10:39.036Z"
 status: "active"
 ---
 

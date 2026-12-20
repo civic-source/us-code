@@ -3,9 +3,9 @@ title: "Section 720 - VHF communications services"
 usc_title: 14
 usc_section: "720"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 720"
-generated_at: "2026-12-20T13:08:53.835Z"
+generated_at: "2026-12-20T13:10:35.350Z"
 status: "active"
 ---
 

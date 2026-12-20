@@ -3,9 +3,9 @@ title: "Section 14504 - Telecommunications and technology initiative"
 usc_title: 40
 usc_section: "14504"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14504"
-generated_at: "2026-12-20T13:09:23.456Z"
+generated_at: "2026-12-20T13:11:07.295Z"
 status: "active"
 ---
 

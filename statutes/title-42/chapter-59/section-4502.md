@@ -3,9 +3,9 @@ title: "Section 4502 - Congressional findings and declaration of policy"
 usc_title: 42
 usc_section: "4502"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4502"
-generated_at: "2026-12-20T13:09:35.681Z"
+generated_at: "2026-12-20T13:11:17.092Z"
 status: "active"
 ---
 

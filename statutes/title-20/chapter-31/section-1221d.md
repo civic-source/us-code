@@ -3,9 +3,9 @@ title: "Section 1221d - Repealed. Pub. L. 96–374, title X, § 1001(c), Oct. 3,
 usc_title: 20
 usc_section: "1221d"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1221d"
-generated_at: "2026-12-20T13:09:01.836Z"
+generated_at: "2026-12-20T13:10:44.045Z"
 status: "repealed"
 ---
 

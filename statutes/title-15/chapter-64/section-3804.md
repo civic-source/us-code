@@ -3,9 +3,9 @@ title: "Section 3804 - Coordination with other Federal departments and agencies"
 usc_title: 15
 usc_section: "3804"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3804"
-generated_at: "2026-12-20T13:08:57.638Z"
+generated_at: "2026-12-20T13:10:39.016Z"
 status: "active"
 ---
 

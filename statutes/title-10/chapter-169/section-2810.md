@@ -3,9 +3,9 @@ title: "Section 2810 - Military construction projects for innovation, research, 
 usc_title: 10
 usc_section: "2810"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2810"
-generated_at: "2026-12-20T13:08:51.613Z"
+generated_at: "2026-12-20T13:10:32.848Z"
 status: "active"
 ---
 

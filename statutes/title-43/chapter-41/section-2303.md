@@ -3,9 +3,9 @@ title: "Section 2303 - Identification of inholdings"
 usc_title: 43
 usc_section: "2303"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2303"
-generated_at: "2026-12-20T13:09:27.448Z"
+generated_at: "2026-12-20T13:11:09.461Z"
 status: "active"
 ---
 

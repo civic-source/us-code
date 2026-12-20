@@ -3,9 +3,9 @@ title: "Section 284 - Damages"
 usc_title: 35
 usc_section: "284"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 284"
-generated_at: "2026-12-20T13:09:20.780Z"
+generated_at: "2026-12-20T13:11:00.845Z"
 status: "active"
 ---
 

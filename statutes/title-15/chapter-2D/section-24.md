@@ -3,9 +3,9 @@ title: "Section 24 - Registration of securities under Securities Act of 1933"
 usc_title: 15
 usc_section: "24"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 24"
-generated_at: "2026-12-20T13:08:57.234Z"
+generated_at: "2026-12-20T13:10:38.620Z"
 status: "active"
 ---
 

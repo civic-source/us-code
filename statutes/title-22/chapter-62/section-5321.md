@@ -3,9 +3,9 @@ title: "Section 5321 - Short title"
 usc_title: 22
 usc_section: "5321"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5321"
-generated_at: "2026-12-20T13:09:09.945Z"
+generated_at: "2026-12-20T13:10:52.044Z"
 status: "active"
 ---
 

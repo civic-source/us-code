@@ -3,9 +3,9 @@ title: "Section 109 - Same; exception of Indians"
 usc_title: 4
 usc_section: "109"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 109"
-generated_at: "2026-12-20T13:08:41.372Z"
+generated_at: "2026-12-20T13:10:22.734Z"
 status: "active"
 ---
 

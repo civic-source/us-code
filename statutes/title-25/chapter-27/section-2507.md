@@ -3,9 +3,9 @@ title: "Section 2507 - Application with respect to Indian Self-Determination and
 usc_title: 25
 usc_section: "2507"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2507"
-generated_at: "2026-12-20T13:09:10.824Z"
+generated_at: "2026-12-20T13:10:48.710Z"
 status: "active"
 ---
 

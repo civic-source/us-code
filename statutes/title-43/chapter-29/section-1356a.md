@@ -3,9 +3,9 @@ title: "Section 1356a - Coastal impact assistance program"
 usc_title: 43
 usc_section: "1356a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1356a"
-generated_at: "2026-12-20T13:09:27.374Z"
+generated_at: "2026-12-20T13:11:09.388Z"
 status: "active"
 ---
 

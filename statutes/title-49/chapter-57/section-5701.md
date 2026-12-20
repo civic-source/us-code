@@ -3,9 +3,9 @@ title: "Section 5701 - Food transportation safety inspections"
 usc_title: 49
 usc_section: "5701"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5701"
-generated_at: "2026-12-20T13:09:42.537Z"
+generated_at: "2026-12-20T13:11:23.789Z"
 status: "active"
 ---
 

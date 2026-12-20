@@ -3,9 +3,9 @@ title: "Section 322 - Petitions"
 usc_title: 35
 usc_section: "322"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 322"
-generated_at: "2026-12-20T13:09:20.786Z"
+generated_at: "2026-12-20T13:11:00.851Z"
 status: "active"
 ---
 

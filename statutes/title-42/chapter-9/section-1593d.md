@@ -3,9 +3,9 @@ title: "Section 1593d - Repealed. June 30, 1953, ch. 170, § 19, 67 Stat. 126"
 usc_title: 42
 usc_section: "1593d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1593d"
-generated_at: "2026-12-20T13:09:35.295Z"
+generated_at: "2026-12-20T13:11:16.707Z"
 status: "repealed"
 ---
 

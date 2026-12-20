@@ -3,9 +3,9 @@ title: "Section 41307 - Presidential review of actions about foreign air transpo
 usc_title: 49
 usc_section: "41307"
 chapter: 413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41307"
-generated_at: "2026-12-20T13:09:42.799Z"
+generated_at: "2026-12-20T13:11:24.087Z"
 status: "active"
 ---
 

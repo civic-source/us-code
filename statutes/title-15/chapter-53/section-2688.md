@@ -3,9 +3,9 @@ title: "Section 2688 - Control of lead-based paint hazards at Federal facilities
 usc_title: 15
 usc_section: "2688"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2688"
-generated_at: "2026-12-20T13:08:57.603Z"
+generated_at: "2026-12-20T13:10:38.980Z"
 status: "active"
 ---
 

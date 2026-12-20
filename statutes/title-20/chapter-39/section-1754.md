@@ -3,9 +3,9 @@ title: "Section 1754 - Provisions respecting transportation of pupils to achieve
 usc_title: 20
 usc_section: "1754"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1754"
-generated_at: "2026-12-20T13:09:01.874Z"
+generated_at: "2026-12-20T13:10:44.094Z"
 status: "active"
 ---
 

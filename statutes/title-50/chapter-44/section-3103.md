@@ -3,9 +3,9 @@ title: "Section 3103 - Future budget projections"
 usc_title: 50
 usc_section: "3103"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3103"
-generated_at: "2026-12-20T13:09:40.236Z"
+generated_at: "2026-12-20T13:11:21.095Z"
 status: "active"
 ---
 

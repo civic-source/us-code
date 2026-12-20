@@ -3,9 +3,9 @@ title: "Section 3048 - Cooperation with Federal agencies offering programs for c
 usc_title: 12
 usc_section: "3048"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3048"
-generated_at: "2026-12-20T13:08:55.676Z"
+generated_at: "2026-12-20T13:10:36.906Z"
 status: "active"
 ---
 

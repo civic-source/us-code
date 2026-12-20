@@ -3,9 +3,9 @@ title: "Section 580o - Forest Service appropriations"
 usc_title: 16
 usc_section: "580o"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580o"
-generated_at: "2026-12-20T13:09:04.787Z"
+generated_at: "2026-12-20T13:10:46.108Z"
 status: "active"
 ---
 

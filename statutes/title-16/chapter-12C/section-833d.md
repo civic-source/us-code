@@ -3,9 +3,9 @@ title: "Section 833d - Rate schedules; preparation, approval, and uniformity"
 usc_title: 16
 usc_section: "833d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 833d"
-generated_at: "2026-12-20T13:09:04.930Z"
+generated_at: "2026-12-20T13:10:46.222Z"
 status: "active"
 ---
 

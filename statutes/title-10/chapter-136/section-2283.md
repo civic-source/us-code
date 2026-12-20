@@ -3,9 +3,9 @@ title: "Section 2283 - Renumbered § 4901]"
 usc_title: 10
 usc_section: "2283"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2283"
-generated_at: "2026-12-20T13:08:51.490Z"
+generated_at: "2026-12-20T13:10:32.727Z"
 status: "renumbered"
 ---
 

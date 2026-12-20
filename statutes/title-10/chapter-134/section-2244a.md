@@ -3,9 +3,9 @@ title: "Section 2244a - Equipment scheduled for retirement or disposal: limitati
 usc_title: 10
 usc_section: "2244a"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2244a"
-generated_at: "2026-12-20T13:08:51.478Z"
+generated_at: "2026-12-20T13:10:32.713Z"
 status: "active"
 ---
 

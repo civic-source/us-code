@@ -3,9 +3,9 @@ title: "Section 1915 - Highest State appellate court libraries as depository lib
 usc_title: 44
 usc_section: "1915"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1915"
-generated_at: "2026-12-20T13:09:28.220Z"
+generated_at: "2026-12-20T13:11:09.769Z"
 status: "active"
 ---
 

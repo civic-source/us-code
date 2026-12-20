@@ -3,9 +3,9 @@ title: "Section 249 - Transfer of stored agricultural products"
 usc_title: 7
 usc_section: "249"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 249"
-generated_at: "2026-12-20T13:08:47.216Z"
+generated_at: "2026-12-20T13:10:28.583Z"
 status: "active"
 ---
 

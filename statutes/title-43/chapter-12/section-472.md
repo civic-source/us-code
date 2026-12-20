@@ -3,9 +3,9 @@ title: "Section 472 - Installments on entries or applications made after August 
 usc_title: 43
 usc_section: "472"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 472"
-generated_at: "2026-12-20T13:09:27.305Z"
+generated_at: "2026-12-20T13:11:09.328Z"
 status: "active"
 ---
 

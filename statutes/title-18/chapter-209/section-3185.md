@@ -3,9 +3,9 @@ title: "Section 3185 - Fugitives from country under control of United States int
 usc_title: 18
 usc_section: "3185"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3185"
-generated_at: "2026-12-20T13:09:02.951Z"
+generated_at: "2026-12-20T13:10:41.433Z"
 status: "active"
 ---
 

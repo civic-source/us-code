@@ -3,9 +3,9 @@ title: "Section 6716 - Repealed. Pub. L. 111–312, title III, § 301(a), Dec. 1
 usc_title: 26
 usc_section: "6716"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6716"
-generated_at: "2026-12-20T13:09:17.955Z"
+generated_at: "2026-12-20T13:10:59.318Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4704 - Allocation of funds"
 usc_title: 5
 usc_section: "4704"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4704"
-generated_at: "2026-12-20T13:08:43.359Z"
+generated_at: "2026-12-20T13:10:24.713Z"
 status: "active"
 ---
 

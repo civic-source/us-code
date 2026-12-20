@@ -3,9 +3,9 @@ title: "Section 3020a - Application of other laws; costs of projects under this 
 usc_title: 42
 usc_section: "3020a"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3020a"
-generated_at: "2026-12-20T13:09:35.531Z"
+generated_at: "2026-12-20T13:11:16.952Z"
 status: "active"
 ---
 

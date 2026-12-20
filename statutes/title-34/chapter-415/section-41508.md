@@ -3,9 +3,9 @@ title: "Section 41508 - Grants to States for threat assessment databases"
 usc_title: 34
 usc_section: "41508"
 chapter: 415
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 41508"
-generated_at: "2026-12-20T13:09:19.948Z"
+generated_at: "2026-12-20T13:11:01.649Z"
 status: "active"
 ---
 

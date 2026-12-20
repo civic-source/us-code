@@ -3,9 +3,9 @@ title: "Section 51302a - Nomination in event of death, resignation, or expulsion
 usc_title: 46
 usc_section: "51302a"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51302a"
-generated_at: "2026-12-20T13:09:41.008Z"
+generated_at: "2026-12-20T13:11:21.938Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3723 - Audits"
 usc_title: 22
 usc_section: "3723"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3723"
-generated_at: "2026-12-20T13:09:09.862Z"
+generated_at: "2026-12-20T13:10:51.974Z"
 status: "active"
 ---
 

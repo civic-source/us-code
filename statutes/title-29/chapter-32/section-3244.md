@@ -3,9 +3,9 @@ title: "Section 3244 - Fiscal controls; sanctions"
 usc_title: 29
 usc_section: "3244"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3244"
-generated_at: "2026-12-20T13:09:13.981Z"
+generated_at: "2026-12-20T13:10:55.012Z"
 status: "active"
 ---
 

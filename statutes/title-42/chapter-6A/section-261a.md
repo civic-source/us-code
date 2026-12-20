@@ -3,9 +3,9 @@ title: "Section 261a - Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405
 usc_title: 42
 usc_section: "261a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 261a"
-generated_at: "2026-12-20T13:09:34.010Z"
+generated_at: "2026-12-20T13:11:15.412Z"
 status: "repealed"
 ---
 

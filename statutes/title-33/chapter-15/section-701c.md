@@ -3,9 +3,9 @@ title: "Section 701c - Rights-of-way, easements, etc.; acquisition by local auth
 usc_title: 33
 usc_section: "701c"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701c"
-generated_at: "2026-12-20T13:09:21.418Z"
+generated_at: "2026-12-20T13:11:02.947Z"
 status: "active"
 ---
 

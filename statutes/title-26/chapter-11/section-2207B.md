@@ -3,9 +3,9 @@ title: "Section 2207B - Right of recovery where decedent retained interest"
 usc_title: 26
 usc_section: "2207B"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2207B"
-generated_at: "2026-12-20T13:09:17.549Z"
+generated_at: "2026-12-20T13:10:58.947Z"
 status: "active"
 ---
 

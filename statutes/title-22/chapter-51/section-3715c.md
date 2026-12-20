@@ -3,9 +3,9 @@ title: "Section 3715c - Final evaluation of Fund; deficiency or surplus in Fund"
 usc_title: 22
 usc_section: "3715c"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3715c"
-generated_at: "2026-12-20T13:09:09.861Z"
+generated_at: "2026-12-20T13:10:51.973Z"
 status: "active"
 ---
 

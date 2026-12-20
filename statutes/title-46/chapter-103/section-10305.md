@@ -3,9 +3,9 @@ title: "Section 10305 - Manner of signing agreement"
 usc_title: 46
 usc_section: "10305"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10305"
-generated_at: "2026-12-20T13:09:40.934Z"
+generated_at: "2026-12-20T13:11:21.862Z"
 status: "active"
 ---
 

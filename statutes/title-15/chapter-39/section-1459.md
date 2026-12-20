@@ -3,9 +3,9 @@ title: "Section 1459 - Definitions"
 usc_title: 15
 usc_section: "1459"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1459"
-generated_at: "2026-12-20T13:08:57.473Z"
+generated_at: "2026-12-20T13:10:38.852Z"
 status: "active"
 ---
 

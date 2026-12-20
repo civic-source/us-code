@@ -3,9 +3,9 @@ title: "Section 526a - Renumbered § 526]"
 usc_title: 10
 usc_section: "526a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 526a"
-generated_at: "2026-12-20T13:08:51.057Z"
+generated_at: "2026-12-20T13:10:32.277Z"
 status: "renumbered"
 ---
 

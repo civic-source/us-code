@@ -3,9 +3,9 @@ title: "Section 5514 - Supervision of nondepository covered persons"
 usc_title: 12
 usc_section: "5514"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5514"
-generated_at: "2026-12-20T13:08:55.793Z"
+generated_at: "2026-12-20T13:10:37.021Z"
 status: "active"
 ---
 

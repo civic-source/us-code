@@ -3,9 +3,9 @@ title: "Section 1756 - Regulations"
 usc_title: 19
 usc_section: "1756"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1756"
-generated_at: "2026-12-20T13:09:00.203Z"
+generated_at: "2026-12-20T13:10:42.295Z"
 status: "active"
 ---
 

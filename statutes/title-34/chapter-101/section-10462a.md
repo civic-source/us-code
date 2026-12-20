@@ -3,9 +3,9 @@ title: "Section 10462a - Grants to State and Tribal courts to implement protecti
 usc_title: 34
 usc_section: "10462a"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10462a"
-generated_at: "2026-12-20T13:09:19.812Z"
+generated_at: "2026-12-20T13:11:01.511Z"
 status: "active"
 ---
 

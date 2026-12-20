@@ -3,9 +3,9 @@ title: "Section 299a - General authorities"
 usc_title: 42
 usc_section: "299a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 299a"
-generated_at: "2026-12-20T13:09:34.195Z"
+generated_at: "2026-12-20T13:11:15.597Z"
 status: "active"
 ---
 

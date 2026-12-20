@@ -3,9 +3,9 @@ title: "Section 3194 - Archeological and paleontological sites"
 usc_title: 16
 usc_section: "3194"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3194"
-generated_at: "2026-12-20T13:09:05.160Z"
+generated_at: "2026-12-20T13:10:46.437Z"
 status: "active"
 ---
 

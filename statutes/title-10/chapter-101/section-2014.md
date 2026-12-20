@@ -3,9 +3,9 @@ title: "Section 2014 - Administrative actions adversely affecting military train
 usc_title: 10
 usc_section: "2014"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2014"
-generated_at: "2026-12-20T13:08:51.417Z"
+generated_at: "2026-12-20T13:10:32.653Z"
 status: "active"
 ---
 

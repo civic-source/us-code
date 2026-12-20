@@ -3,9 +3,9 @@ title: "Section 1116 - Agency performance reporting"
 usc_title: 31
 usc_section: "1116"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1116"
-generated_at: "2026-12-20T13:09:20.487Z"
+generated_at: "2026-12-20T13:11:02.137Z"
 status: "active"
 ---
 

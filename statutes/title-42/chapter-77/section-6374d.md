@@ -3,9 +3,9 @@ title: "Section 6374d - Studies and reports"
 usc_title: 42
 usc_section: "6374d"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6374d"
-generated_at: "2026-12-20T13:09:35.862Z"
+generated_at: "2026-12-20T13:11:17.275Z"
 status: "active"
 ---
 

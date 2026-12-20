@@ -3,9 +3,9 @@ title: "Section 153 - Embezzlement against estate"
 usc_title: 18
 usc_section: "153"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 153"
-generated_at: "2026-12-20T13:09:02.739Z"
+generated_at: "2026-12-20T13:10:41.222Z"
 status: "active"
 ---
 

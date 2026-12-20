@@ -3,9 +3,9 @@ title: "Section 3022 - Personnel boards"
 usc_title: 33
 usc_section: "3022"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3022"
-generated_at: "2026-12-20T13:09:21.625Z"
+generated_at: "2026-12-20T13:11:03.154Z"
 status: "active"
 ---
 

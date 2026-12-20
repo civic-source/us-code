@@ -3,9 +3,9 @@ title: "Section 1066d - Authority of Secretary"
 usc_title: 20
 usc_section: "1066d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1066d"
-generated_at: "2026-12-20T13:09:01.682Z"
+generated_at: "2026-12-20T13:10:43.841Z"
 status: "active"
 ---
 

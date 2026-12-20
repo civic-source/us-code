@@ -3,9 +3,9 @@ title: "Section 10103 - Office of Weed and Seed Strategies"
 usc_title: 34
 usc_section: "10103"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10103"
-generated_at: "2026-12-20T13:09:19.772Z"
+generated_at: "2026-12-20T13:11:01.471Z"
 status: "active"
 ---
 

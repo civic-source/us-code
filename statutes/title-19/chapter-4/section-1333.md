@@ -3,9 +3,9 @@ title: "Section 1333 - Testimony and production of papers"
 usc_title: 19
 usc_section: "1333"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1333"
-generated_at: "2026-12-20T13:09:00.116Z"
+generated_at: "2026-12-20T13:10:42.208Z"
 status: "active"
 ---
 

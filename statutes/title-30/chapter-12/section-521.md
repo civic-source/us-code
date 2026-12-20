@@ -3,9 +3,9 @@ title: "Section 521 - Mineral leasing claims"
 usc_title: 30
 usc_section: "521"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 521"
-generated_at: "2026-12-20T13:09:13.028Z"
+generated_at: "2026-12-20T13:10:55.412Z"
 status: "active"
 ---
 

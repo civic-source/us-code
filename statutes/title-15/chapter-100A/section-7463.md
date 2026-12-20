@@ -3,9 +3,9 @@ title: "Section 7463 - Cloud computing strategy"
 usc_title: 15
 usc_section: "7463"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7463"
-generated_at: "2026-12-20T13:08:57.710Z"
+generated_at: "2026-12-20T13:10:39.088Z"
 status: "active"
 ---
 

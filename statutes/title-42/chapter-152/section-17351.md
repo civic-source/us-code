@@ -3,9 +3,9 @@ title: "Section 17351 - Definitions"
 usc_title: 42
 usc_section: "17351"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17351"
-generated_at: "2026-12-20T13:09:36.436Z"
+generated_at: "2026-12-20T13:11:17.887Z"
 status: "active"
 ---
 

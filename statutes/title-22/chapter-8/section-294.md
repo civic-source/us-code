@@ -3,9 +3,9 @@ title: "Section 294 - Manner of use of buildings; contracts for construction, et
 usc_title: 22
 usc_section: "294"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 294"
-generated_at: "2026-12-20T13:09:09.458Z"
+generated_at: "2026-12-20T13:10:51.636Z"
 status: "active"
 ---
 

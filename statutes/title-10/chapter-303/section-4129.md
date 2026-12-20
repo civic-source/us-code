@@ -3,9 +3,9 @@ title: "Section 4129 - Joint Federated Assurance Center"
 usc_title: 10
 usc_section: "4129"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4129"
-generated_at: "2026-12-20T13:08:51.740Z"
+generated_at: "2026-12-20T13:10:32.972Z"
 status: "active"
 ---
 

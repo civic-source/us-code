@@ -3,9 +3,9 @@ title: "Section 6050R - Returns relating to certain purchases of fish"
 usc_title: 26
 usc_section: "6050R"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6050R"
-generated_at: "2026-12-20T13:09:17.820Z"
+generated_at: "2026-12-20T13:10:59.188Z"
 status: "active"
 ---
 

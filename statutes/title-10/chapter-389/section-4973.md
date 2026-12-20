@@ -3,9 +3,9 @@ title: "Section 4973 - Limitations"
 usc_title: 10
 usc_section: "4973"
 chapter: 389
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4973"
-generated_at: "2026-12-20T13:08:51.819Z"
+generated_at: "2026-12-20T13:10:33.045Z"
 status: "active"
 ---
 

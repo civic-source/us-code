@@ -3,9 +3,9 @@ title: "Section 876 - Art. 76. Finality of proceedings, findings, and sentences"
 usc_title: 10
 usc_section: "876"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 876"
-generated_at: "2026-12-20T13:08:51.143Z"
+generated_at: "2026-12-20T13:10:32.383Z"
 status: "active"
 ---
 

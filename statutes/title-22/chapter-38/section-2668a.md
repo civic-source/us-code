@@ -3,9 +3,9 @@ title: "Section 2668a - Disposition of trust funds received from foreign governm
 usc_title: 22
 usc_section: "2668a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2668a"
-generated_at: "2026-12-20T13:09:09.760Z"
+generated_at: "2026-12-20T13:10:51.887Z"
 status: "active"
 ---
 

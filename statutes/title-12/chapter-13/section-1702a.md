@@ -3,9 +3,9 @@ title: "Section 1702a - Repealed. June 28, 1955, ch. 189, § 12(c)(14), 69 Stat.
 usc_title: 12
 usc_section: "1702a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1702a"
-generated_at: "2026-12-20T13:08:55.427Z"
+generated_at: "2026-12-20T13:10:36.657Z"
 status: "repealed"
 ---
 

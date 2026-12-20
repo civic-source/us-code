@@ -3,9 +3,9 @@ title: "Section 1067l - Repealed. Pub. L. 105–244, title III, § 301(a)(8), Oc
 usc_title: 20
 usc_section: "1067l"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1067l"
-generated_at: "2026-12-20T13:09:01.685Z"
+generated_at: "2026-12-20T13:10:43.845Z"
 status: "repealed"
 ---
 

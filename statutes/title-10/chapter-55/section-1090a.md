@@ -3,9 +3,9 @@ title: "Section 1090a - Identifying and treating eating disorders"
 usc_title: 10
 usc_section: "1090a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1090a"
-generated_at: "2026-12-20T13:08:51.253Z"
+generated_at: "2026-12-20T13:10:32.492Z"
 status: "active"
 ---
 

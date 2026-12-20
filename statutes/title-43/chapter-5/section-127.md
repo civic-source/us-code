@@ -3,9 +3,9 @@ title: "Section 127 - Change of boundaries of land districts"
 usc_title: 43
 usc_section: "127"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 127"
-generated_at: "2026-12-20T13:09:27.260Z"
+generated_at: "2026-12-20T13:11:09.285Z"
 status: "active"
 ---
 

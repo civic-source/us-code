@@ -3,9 +3,9 @@ title: "Section 1808 - Annual asylum fee"
 usc_title: 8
 usc_section: "1808"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1808"
-generated_at: "2026-12-20T13:08:45.400Z"
+generated_at: "2026-12-20T13:10:26.722Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7104 - Contractor’s right of appeal from decision by contracti
 usc_title: 41
 usc_section: "7104"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 7104"
-generated_at: "2026-12-20T13:09:27.867Z"
+generated_at: "2026-12-20T13:11:08.710Z"
 status: "active"
 ---
 

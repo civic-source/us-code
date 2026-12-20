@@ -3,9 +3,9 @@ title: "Section 2208 - Certain residents of possessions considered citizens of t
 usc_title: 26
 usc_section: "2208"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2208"
-generated_at: "2026-12-20T13:09:17.549Z"
+generated_at: "2026-12-20T13:10:58.947Z"
 status: "active"
 ---
 

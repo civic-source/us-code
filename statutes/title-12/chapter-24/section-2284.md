@@ -3,9 +3,9 @@ title: "Section 2284 - Board of Directors"
 usc_title: 12
 usc_section: "2284"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2284"
-generated_at: "2026-12-20T13:08:55.660Z"
+generated_at: "2026-12-20T13:10:36.890Z"
 status: "active"
 ---
 

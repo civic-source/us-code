@@ -3,9 +3,9 @@ title: "Section 2306 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "2306"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2306"
-generated_at: "2026-12-20T13:09:05.140Z"
+generated_at: "2026-12-20T13:10:46.415Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 305 - Government owned stations"
 usc_title: 47
 usc_section: "305"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 305"
-generated_at: "2026-12-20T13:09:39.144Z"
+generated_at: "2026-12-20T13:11:22.337Z"
 status: "active"
 ---
 

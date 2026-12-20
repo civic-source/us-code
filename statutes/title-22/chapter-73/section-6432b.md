@@ -3,9 +3,9 @@ title: "Section 6432b - Commission personnel matters"
 usc_title: 22
 usc_section: "6432b"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6432b"
-generated_at: "2026-12-20T13:09:09.993Z"
+generated_at: "2026-12-20T13:10:52.087Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1335 - Validation and maintenance of prior leases"
 usc_title: 43
 usc_section: "1335"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1335"
-generated_at: "2026-12-20T13:09:27.367Z"
+generated_at: "2026-12-20T13:11:09.382Z"
 status: "active"
 ---
 

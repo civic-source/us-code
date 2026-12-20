@@ -3,9 +3,9 @@ title: "Section 7312 - Special medical advisory group"
 usc_title: 38
 usc_section: "7312"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7312"
-generated_at: "2026-12-20T13:09:24.806Z"
+generated_at: "2026-12-20T13:11:06.831Z"
 status: "active"
 ---
 

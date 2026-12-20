@@ -3,9 +3,9 @@ title: "Section 103 - Patents for oil or gas lands not denied because of transfe
 usc_title: 30
 usc_section: "103"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 103"
-generated_at: "2026-12-20T13:09:13.007Z"
+generated_at: "2026-12-20T13:10:55.393Z"
 status: "active"
 ---
 

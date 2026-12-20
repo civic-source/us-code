@@ -3,9 +3,9 @@ title: "Section 20160 - National crossing inventory"
 usc_title: 49
 usc_section: "20160"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20160"
-generated_at: "2026-12-20T13:09:42.603Z"
+generated_at: "2026-12-20T13:11:23.883Z"
 status: "active"
 ---
 

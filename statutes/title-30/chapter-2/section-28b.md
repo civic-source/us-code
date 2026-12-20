@@ -3,9 +3,9 @@ title: "Section 28b - Annual assessment work on mining claims; temporary deferme
 usc_title: 30
 usc_section: "28b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 28b"
-generated_at: "2026-12-20T13:09:13.001Z"
+generated_at: "2026-12-20T13:10:55.386Z"
 status: "active"
 ---
 

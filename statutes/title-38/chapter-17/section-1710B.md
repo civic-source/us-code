@@ -3,9 +3,9 @@ title: "Section 1710B - Extended care services"
 usc_title: 38
 usc_section: "1710B"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1710B"
-generated_at: "2026-12-20T13:09:24.554Z"
+generated_at: "2026-12-20T13:11:06.561Z"
 status: "active"
 ---
 

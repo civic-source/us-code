@@ -3,9 +3,9 @@ title: "Section 15a - Suits by United States; amount of recovery; prejudgment in
 usc_title: 15
 usc_section: "15a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 15a"
-generated_at: "2026-12-20T13:08:57.108Z"
+generated_at: "2026-12-20T13:10:38.441Z"
 status: "active"
 ---
 

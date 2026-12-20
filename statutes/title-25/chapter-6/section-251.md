@@ -3,9 +3,9 @@ title: "Section 251 - Repealed. Pub. L. 115–304, § 1, Dec. 11, 2018, 132 Stat
 usc_title: 25
 usc_section: "251"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 251"
-generated_at: "2026-12-20T13:09:10.677Z"
+generated_at: "2026-12-20T13:10:48.574Z"
 status: "repealed"
 ---
 

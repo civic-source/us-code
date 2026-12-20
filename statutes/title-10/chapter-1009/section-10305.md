@@ -3,9 +3,9 @@ title: "Section 10305 - Air Force Reserve Forces Policy Committee"
 usc_title: 10
 usc_section: "10305"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10305"
-generated_at: "2026-12-20T13:08:52.097Z"
+generated_at: "2026-12-20T13:10:33.327Z"
 status: "active"
 ---
 

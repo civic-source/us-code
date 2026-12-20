@@ -3,9 +3,9 @@ title: "Section 396b - Public auction of oil and gas leases; requirements"
 usc_title: 25
 usc_section: "396b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 396b"
-generated_at: "2026-12-20T13:09:10.698Z"
+generated_at: "2026-12-20T13:10:48.591Z"
 status: "active"
 ---
 

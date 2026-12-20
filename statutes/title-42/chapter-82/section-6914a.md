@@ -3,9 +3,9 @@ title: "Section 6914a - Labeling of lubricating oil"
 usc_title: 42
 usc_section: "6914a"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6914a"
-generated_at: "2026-12-20T13:09:35.893Z"
+generated_at: "2026-12-20T13:11:17.307Z"
 status: "active"
 ---
 

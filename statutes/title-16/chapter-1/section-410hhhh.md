@@ -3,9 +3,9 @@ title: "Section 410hhhh - Establishment of Jimmy Carter National Historic Site 1
 usc_title: 16
 usc_section: "410hhhh"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410hhhh"
-generated_at: "2026-12-20T13:09:04.604Z"
+generated_at: "2026-12-20T13:10:45.926Z"
 status: "active"
 ---
 

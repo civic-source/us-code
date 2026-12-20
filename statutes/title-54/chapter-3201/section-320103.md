@@ -3,9 +3,9 @@ title: "Section 320103 - Cooperation with governmental and private agencies and 
 usc_title: 54
 usc_section: "320103"
 chapter: 3201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 320103"
-generated_at: "2026-12-20T13:09:44.723Z"
+generated_at: "2026-12-20T13:11:26.097Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 302 - Repealed. Pub. L. 117–317, § 2(11), Dec. 27, 2022, 136 
 usc_title: 25
 usc_section: "302"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 302"
-generated_at: "2026-12-20T13:09:10.681Z"
+generated_at: "2026-12-20T13:10:48.577Z"
 status: "repealed"
 ---
 

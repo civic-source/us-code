@@ -3,9 +3,9 @@ title: "Section 3406 - Search warrants"
 usc_title: 12
 usc_section: "3406"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3406"
-generated_at: "2026-12-20T13:08:55.688Z"
+generated_at: "2026-12-20T13:10:36.918Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3105 - Elements of the defense acquisition system: performance a
 usc_title: 10
 usc_section: "3105"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3105"
-generated_at: "2026-12-20T13:08:51.666Z"
+generated_at: "2026-12-20T13:10:32.897Z"
 status: "active"
 ---
 

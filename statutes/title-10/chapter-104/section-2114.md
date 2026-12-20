@@ -3,9 +3,9 @@ title: "Section 2114 - Students: selection; status; obligation"
 usc_title: 10
 usc_section: "2114"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2114"
-generated_at: "2026-12-20T13:08:51.429Z"
+generated_at: "2026-12-20T13:10:32.663Z"
 status: "active"
 ---
 

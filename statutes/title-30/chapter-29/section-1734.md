@@ -3,9 +3,9 @@ title: "Section 1734 - State suits under Federal law"
 usc_title: 30
 usc_section: "1734"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1734"
-generated_at: "2026-12-20T13:09:13.093Z"
+generated_at: "2026-12-20T13:10:55.483Z"
 status: "active"
 ---
 

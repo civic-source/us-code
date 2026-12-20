@@ -3,9 +3,9 @@ title: "Section 9009 - Repealed. Pub. L. 107–279, title IV, § 403(1), Nov. 5,
 usc_title: 20
 usc_section: "9009"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9009"
-generated_at: "2026-12-20T13:09:02.050Z"
+generated_at: "2026-12-20T13:10:44.292Z"
 status: "repealed"
 ---
 

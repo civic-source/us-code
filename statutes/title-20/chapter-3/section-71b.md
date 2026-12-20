@@ -3,9 +3,9 @@ title: "Section 71b - Status of completed addition"
 usc_title: 20
 usc_section: "71b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 71b"
-generated_at: "2026-12-20T13:09:01.594Z"
+generated_at: "2026-12-20T13:10:43.722Z"
 status: "active"
 ---
 

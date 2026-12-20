@@ -3,9 +3,9 @@ title: "Section 458 - Prohibited acts"
 usc_title: 21
 usc_section: "458"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 458"
-generated_at: "2026-12-20T13:09:07.918Z"
+generated_at: "2026-12-20T13:10:50.163Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 712 - Services to individuals with a postpartum condition and th
 usc_title: 42
 usc_section: "712"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 712"
-generated_at: "2026-12-20T13:09:34.616Z"
+generated_at: "2026-12-20T13:11:15.969Z"
 status: "active"
 ---
 

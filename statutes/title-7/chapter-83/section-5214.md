@@ -3,9 +3,9 @@ title: "Section 5214 - Reorganization evaluation"
 usc_title: 7
 usc_section: "5214"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5214"
-generated_at: "2026-12-20T13:08:47.610Z"
+generated_at: "2026-12-20T13:10:28.979Z"
 status: "active"
 ---
 

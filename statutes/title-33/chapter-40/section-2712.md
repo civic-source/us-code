@@ -3,9 +3,9 @@ title: "Section 2712 - Uses of Fund"
 usc_title: 33
 usc_section: "2712"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2712"
-generated_at: "2026-12-20T13:09:21.615Z"
+generated_at: "2026-12-20T13:11:03.144Z"
 status: "active"
 ---
 

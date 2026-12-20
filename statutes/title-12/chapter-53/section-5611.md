@@ -3,9 +3,9 @@ title: "Section 5611 - Liquidity event determination"
 usc_title: 12
 usc_section: "5611"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5611"
-generated_at: "2026-12-20T13:08:55.802Z"
+generated_at: "2026-12-20T13:10:37.030Z"
 status: "active"
 ---
 

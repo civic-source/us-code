@@ -3,9 +3,9 @@ title: "Section 2669 - Printing and binding outside continental United States; s
 usc_title: 22
 usc_section: "2669"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2669"
-generated_at: "2026-12-20T13:09:09.760Z"
+generated_at: "2026-12-20T13:10:51.887Z"
 status: "active"
 ---
 

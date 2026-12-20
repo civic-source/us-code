@@ -3,9 +3,9 @@ title: "Section 131 - Application to Medicare Advantage program and related mana
 usc_title: 42
 usc_section: "131"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 131"
-generated_at: "2026-12-20T13:09:34.903Z"
+generated_at: "2026-12-20T13:11:16.263Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 53516 - Termination of agreement after change in regulations"
 usc_title: 46
 usc_section: "53516"
 chapter: 535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53516"
-generated_at: "2026-12-20T13:09:41.038Z"
+generated_at: "2026-12-20T13:11:21.965Z"
 status: "active"
 ---
 

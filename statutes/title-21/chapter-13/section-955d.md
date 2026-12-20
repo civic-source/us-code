@@ -3,9 +3,9 @@ title: "Section 955d - Transferred"
 usc_title: 21
 usc_section: "955d"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 955d"
-generated_at: "2026-12-20T13:09:07.967Z"
+generated_at: "2026-12-20T13:10:50.209Z"
 status: "transferred"
 ---
 

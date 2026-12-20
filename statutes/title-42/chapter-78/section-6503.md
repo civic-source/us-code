@@ -3,9 +3,9 @@ title: "Section 6503 - Transfer of jurisdiction, duties, property, etc., to Secr
 usc_title: 42
 usc_section: "6503"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6503"
-generated_at: "2026-12-20T13:09:35.865Z"
+generated_at: "2026-12-20T13:11:17.278Z"
 status: "active"
 ---
 

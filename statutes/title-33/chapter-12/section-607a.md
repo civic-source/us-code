@@ -3,9 +3,9 @@ title: "Section 607a - Appropriations; separate project"
 usc_title: 33
 usc_section: "607a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 607a"
-generated_at: "2026-12-20T13:09:21.408Z"
+generated_at: "2026-12-20T13:11:02.937Z"
 status: "active"
 ---
 

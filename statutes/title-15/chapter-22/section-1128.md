@@ -3,9 +3,9 @@ title: "Section 1128 - Repealed. Pub. L. 110–403, title III, § 305(a)(1), Oct
 usc_title: 15
 usc_section: "1128"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1128"
-generated_at: "2026-12-20T13:08:57.452Z"
+generated_at: "2026-12-20T13:10:38.829Z"
 status: "repealed"
 ---
 

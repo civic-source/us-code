@@ -3,9 +3,9 @@ title: "Section 8102 - Drug-free workplace requirements for Federal contractors"
 usc_title: 41
 usc_section: "8102"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8102"
-generated_at: "2026-12-20T13:09:27.873Z"
+generated_at: "2026-12-20T13:11:08.712Z"
 status: "active"
 ---
 

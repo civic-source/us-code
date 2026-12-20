@@ -3,9 +3,9 @@ title: "Section 50114 - Administration of commercial space centers"
 usc_title: 51
 usc_section: "50114"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50114"
-generated_at: "2026-12-20T13:09:44.909Z"
+generated_at: "2026-12-20T13:11:25.814Z"
 status: "active"
 ---
 

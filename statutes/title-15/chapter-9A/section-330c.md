@@ -3,9 +3,9 @@ title: "Section 330c - Authority of Secretary"
 usc_title: 15
 usc_section: "330c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 330c"
-generated_at: "2026-12-20T13:08:57.292Z"
+generated_at: "2026-12-20T13:10:38.668Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3507 - Definitions"
 usc_title: 33
 usc_section: "3507"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3507"
-generated_at: "2026-12-20T13:09:21.638Z"
+generated_at: "2026-12-20T13:11:03.167Z"
 status: "active"
 ---
 

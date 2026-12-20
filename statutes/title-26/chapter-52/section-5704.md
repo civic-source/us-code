@@ -3,9 +3,9 @@ title: "Section 5704 - Exemption from tax"
 usc_title: 26
 usc_section: "5704"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5704"
-generated_at: "2026-12-20T13:09:17.782Z"
+generated_at: "2026-12-20T13:10:59.150Z"
 status: "active"
 ---
 

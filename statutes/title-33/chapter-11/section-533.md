@@ -3,9 +3,9 @@ title: "Section 533 - Penalties for violations"
 usc_title: 33
 usc_section: "533"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 533"
-generated_at: "2026-12-20T13:09:21.397Z"
+generated_at: "2026-12-20T13:11:02.925Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1143 - Security background checks of covered individuals for pub
 usc_title: 6
 usc_section: "1143"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 1143"
-generated_at: "2026-12-20T13:08:45.850Z"
+generated_at: "2026-12-20T13:10:27.204Z"
 status: "active"
 ---
 

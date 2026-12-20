@@ -3,9 +3,9 @@ title: "Section 2904 - Functions of Commission"
 usc_title: 22
 usc_section: "2904"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2904"
-generated_at: "2026-12-20T13:09:09.830Z"
+generated_at: "2026-12-20T13:10:51.946Z"
 status: "active"
 ---
 

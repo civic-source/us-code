@@ -3,9 +3,9 @@ title: "Section 293p - Repealed. Pub. L. 105–392, title I, § 102(4), Nov. 13,
 usc_title: 42
 usc_section: "293p"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 293p"
-generated_at: "2026-12-20T13:09:34.169Z"
+generated_at: "2026-12-20T13:11:15.570Z"
 status: "repealed"
 ---
 

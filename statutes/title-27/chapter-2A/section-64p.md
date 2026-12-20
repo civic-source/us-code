@@ -3,9 +3,9 @@ title: "Section 64p - Omitted"
 usc_title: 27
 usc_section: "64p"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 64p"
-generated_at: "2026-12-20T13:09:13.120Z"
+generated_at: "2026-12-20T13:10:53.469Z"
 status: "omitted"
 ---
 

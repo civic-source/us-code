@@ -3,9 +3,9 @@ title: "Section 833g - Miscellaneous administrative provisions"
 usc_title: 16
 usc_section: "833g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 833g"
-generated_at: "2026-12-20T13:09:04.931Z"
+generated_at: "2026-12-20T13:10:46.222Z"
 status: "active"
 ---
 

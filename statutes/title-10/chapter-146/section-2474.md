@@ -3,9 +3,9 @@ title: "Section 2474 - Centers of Industrial and Technical Excellence: designati
 usc_title: 10
 usc_section: "2474"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2474"
-generated_at: "2026-12-20T13:08:51.520Z"
+generated_at: "2026-12-20T13:10:32.757Z"
 status: "active"
 ---
 

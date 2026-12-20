@@ -3,9 +3,9 @@ title: "Section 6592c - Emergency actions"
 usc_title: 16
 usc_section: "6592c"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6592c"
-generated_at: "2026-12-20T13:09:05.261Z"
+generated_at: "2026-12-20T13:10:46.540Z"
 status: "active"
 ---
 

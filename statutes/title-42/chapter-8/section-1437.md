@@ -3,9 +3,9 @@ title: "Section 1437 - Declaration of policy and public housing agency organizat
 usc_title: 42
 usc_section: "1437"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437"
-generated_at: "2026-12-20T13:09:35.194Z"
+generated_at: "2026-12-20T13:11:16.608Z"
 status: "active"
 ---
 

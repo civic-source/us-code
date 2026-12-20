@@ -3,9 +3,9 @@ title: "Section 8928 - Support for Russian democracy and civil society organizat
 usc_title: 22
 usc_section: "8928"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8928"
-generated_at: "2026-12-20T13:09:10.096Z"
+generated_at: "2026-12-20T13:10:52.199Z"
 status: "active"
 ---
 

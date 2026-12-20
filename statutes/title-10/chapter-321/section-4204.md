@@ -3,9 +3,9 @@ title: "Section 4204 - Milestone decision authority"
 usc_title: 10
 usc_section: "4204"
 chapter: 321
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4204"
-generated_at: "2026-12-20T13:08:51.750Z"
+generated_at: "2026-12-20T13:10:32.980Z"
 status: "active"
 ---
 

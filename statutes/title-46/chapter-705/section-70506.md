@@ -3,9 +3,9 @@ title: "Section 70506 - Penalties"
 usc_title: 46
 usc_section: "70506"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70506"
-generated_at: "2026-12-20T13:09:41.103Z"
+generated_at: "2026-12-20T13:11:22.033Z"
 status: "active"
 ---
 

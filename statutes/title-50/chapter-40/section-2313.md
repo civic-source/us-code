@@ -3,9 +3,9 @@ title: "Section 2313 - Nuclear, chemical, and biological emergency response"
 usc_title: 50
 usc_section: "2313"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2313"
-generated_at: "2026-12-20T13:09:40.166Z"
+generated_at: "2026-12-20T13:11:21.021Z"
 status: "active"
 ---
 

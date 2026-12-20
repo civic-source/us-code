@@ -3,9 +3,9 @@ title: "Section 1133 - Preliminary development and demonstration"
 usc_title: 14
 usc_section: "1133"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1133"
-generated_at: "2026-12-20T13:08:53.843Z"
+generated_at: "2026-12-20T13:10:35.359Z"
 status: "active"
 ---
 

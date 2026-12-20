@@ -3,9 +3,9 @@ title: "Section 1537 - Custody and release after removal hearing"
 usc_title: 8
 usc_section: "1537"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1537"
-generated_at: "2026-12-20T13:08:45.385Z"
+generated_at: "2026-12-20T13:10:26.705Z"
 status: "active"
 ---
 

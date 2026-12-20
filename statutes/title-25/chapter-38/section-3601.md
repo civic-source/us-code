@@ -3,9 +3,9 @@ title: "Section 3601 - Findings"
 usc_title: 25
 usc_section: "3601"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3601"
-generated_at: "2026-12-20T13:09:10.852Z"
+generated_at: "2026-12-20T13:10:48.737Z"
 status: "active"
 ---
 

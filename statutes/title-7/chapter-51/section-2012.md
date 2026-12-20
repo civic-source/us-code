@@ -3,9 +3,9 @@ title: "Section 2012 - Definitions"
 usc_title: 7
 usc_section: "2012"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2012"
-generated_at: "2026-12-20T13:08:47.468Z"
+generated_at: "2026-12-20T13:10:28.837Z"
 status: "active"
 ---
 

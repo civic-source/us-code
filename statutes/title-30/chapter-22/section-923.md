@@ -3,9 +3,9 @@ title: "Section 923 - Filing of notice of claim"
 usc_title: 30
 usc_section: "923"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 923"
-generated_at: "2026-12-20T13:09:13.046Z"
+generated_at: "2026-12-20T13:10:55.435Z"
 status: "active"
 ---
 

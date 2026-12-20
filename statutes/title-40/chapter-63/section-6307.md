@@ -3,9 +3,9 @@ title: "Section 6307 - Penalties"
 usc_title: 40
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6307"
-generated_at: "2026-12-20T13:09:23.418Z"
+generated_at: "2026-12-20T13:11:07.255Z"
 status: "active"
 ---
 

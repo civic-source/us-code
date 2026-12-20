@@ -3,9 +3,9 @@ title: "Section 437 - Allowance to cover monthly premiums for Servicemembers’ 
 usc_title: 37
 usc_section: "437"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 437"
-generated_at: "2026-12-20T13:09:23.046Z"
+generated_at: "2026-12-20T13:11:05.358Z"
 status: "active"
 ---
 

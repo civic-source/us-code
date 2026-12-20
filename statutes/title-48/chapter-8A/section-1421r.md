@@ -3,9 +3,9 @@ title: "Section 1421r - Port of Guam Improvement Enterprise Program"
 usc_title: 48
 usc_section: "1421r"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1421r"
-generated_at: "2026-12-20T13:09:38.694Z"
+generated_at: "2026-12-20T13:11:20.113Z"
 status: "active"
 ---
 

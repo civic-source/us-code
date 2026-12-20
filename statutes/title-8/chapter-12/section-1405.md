@@ -3,9 +3,9 @@ title: "Section 1405 - Persons born in Hawaii"
 usc_title: 8
 usc_section: "1405"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1405"
-generated_at: "2026-12-20T13:08:45.364Z"
+generated_at: "2026-12-20T13:10:26.686Z"
 status: "active"
 ---
 

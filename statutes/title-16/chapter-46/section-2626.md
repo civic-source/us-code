@@ -3,9 +3,9 @@ title: "Section 2626 - Reports respecting standards"
 usc_title: 16
 usc_section: "2626"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2626"
-generated_at: "2026-12-20T13:09:05.147Z"
+generated_at: "2026-12-20T13:10:46.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1736n - Repealed. Pub. L. 104–127, title II, §§ 226, 266, Ap
 usc_title: 7
 usc_section: "1736n"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1736n"
-generated_at: "2026-12-20T13:08:47.403Z"
+generated_at: "2026-12-20T13:10:28.773Z"
 status: "repealed"
 ---
 

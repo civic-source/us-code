@@ -3,9 +3,9 @@ title: "Section 7704 - Authorization of assistance"
 usc_title: 22
 usc_section: "7704"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7704"
-generated_at: "2026-12-20T13:09:10.050Z"
+generated_at: "2026-12-20T13:10:52.137Z"
 status: "active"
 ---
 

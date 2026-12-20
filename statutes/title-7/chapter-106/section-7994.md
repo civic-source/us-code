@@ -3,9 +3,9 @@ title: "Section 7994 - Study"
 usc_title: 7
 usc_section: "7994"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7994"
-generated_at: "2026-12-20T13:08:47.717Z"
+generated_at: "2026-12-20T13:10:29.084Z"
 status: "active"
 ---
 

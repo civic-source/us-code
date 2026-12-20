@@ -3,9 +3,9 @@ title: "Section 8253 - Energy and water management requirements"
 usc_title: 42
 usc_section: "8253"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8253"
-generated_at: "2026-12-20T13:09:36.044Z"
+generated_at: "2026-12-20T13:11:17.459Z"
 status: "active"
 ---
 

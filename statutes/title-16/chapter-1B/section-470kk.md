@@ -3,9 +3,9 @@ title: "Section 470kk - Savings provisions"
 usc_title: 16
 usc_section: "470kk"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 470kk"
-generated_at: "2026-12-20T13:09:04.735Z"
+generated_at: "2026-12-20T13:10:46.057Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4042 - Duties of Bureau of Prisons"
 usc_title: 18
 usc_section: "4042"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4042"
-generated_at: "2026-12-20T13:09:02.995Z"
+generated_at: "2026-12-20T13:10:41.475Z"
 status: "active"
 ---
 

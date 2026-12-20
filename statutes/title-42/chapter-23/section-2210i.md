@@ -3,9 +3,9 @@ title: "Section 2210i - Secure transfer of nuclear materials"
 usc_title: 42
 usc_section: "2210i"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2210i"
-generated_at: "2026-12-20T13:09:35.472Z"
+generated_at: "2026-12-20T13:11:16.888Z"
 status: "active"
 ---
 

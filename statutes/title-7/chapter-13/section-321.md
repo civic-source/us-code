@@ -3,9 +3,9 @@ title: "Section 321 - Secretary of Agriculture to administer annual college-aid 
 usc_title: 7
 usc_section: "321"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 321"
-generated_at: "2026-12-20T13:08:47.219Z"
+generated_at: "2026-12-20T13:10:28.586Z"
 status: "active"
 ---
 

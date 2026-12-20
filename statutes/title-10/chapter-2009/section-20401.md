@@ -3,9 +3,9 @@ title: "Section 20401 - Applicability of certain provisions of law related to se
 usc_title: 10
 usc_section: "20401"
 chapter: 2009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20401"
-generated_at: "2026-12-20T13:08:52.168Z"
+generated_at: "2026-12-20T13:10:33.399Z"
 status: "active"
 ---
 

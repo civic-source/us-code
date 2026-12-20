@@ -3,9 +3,9 @@ title: "Section 2501 - Grade on retirement"
 usc_title: 14
 usc_section: "2501"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2501"
-generated_at: "2026-12-20T13:08:53.867Z"
+generated_at: "2026-12-20T13:10:35.382Z"
 status: "active"
 ---
 

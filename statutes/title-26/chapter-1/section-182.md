@@ -3,9 +3,9 @@ title: "Section 182 - Repealed. Pub. L. 99–514, title IV, § 402(a), Oct. 22, 
 usc_title: 26
 usc_section: "182"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 182"
-generated_at: "2026-12-20T13:09:17.076Z"
+generated_at: "2026-12-20T13:10:58.422Z"
 status: "repealed"
 ---
 

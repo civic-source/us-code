@@ -3,9 +3,9 @@ title: "Section 17131 - Training Federal contracting officers to negotiate energ
 usc_title: 42
 usc_section: "17131"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17131"
-generated_at: "2026-12-20T13:09:36.424Z"
+generated_at: "2026-12-20T13:11:17.874Z"
 status: "active"
 ---
 

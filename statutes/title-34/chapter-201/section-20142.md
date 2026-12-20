@@ -3,9 +3,9 @@ title: "Section 20142 - Closed circuit televised court proceedings for victims o
 usc_title: 34
 usc_section: "20142"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20142"
-generated_at: "2026-12-20T13:09:19.896Z"
+generated_at: "2026-12-20T13:11:01.597Z"
 status: "active"
 ---
 

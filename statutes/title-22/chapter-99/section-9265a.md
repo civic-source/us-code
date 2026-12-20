@@ -3,9 +3,9 @@ title: "Section 9265a - Reports on certain licensing actions"
 usc_title: 22
 usc_section: "9265a"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9265a"
-generated_at: "2026-12-20T13:09:10.108Z"
+generated_at: "2026-12-20T13:10:52.209Z"
 status: "active"
 ---
 

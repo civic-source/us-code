@@ -3,9 +3,9 @@ title: "Section 523 - Uranium leases"
 usc_title: 30
 usc_section: "523"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 523"
-generated_at: "2026-12-20T13:09:13.029Z"
+generated_at: "2026-12-20T13:10:55.413Z"
 status: "active"
 ---
 

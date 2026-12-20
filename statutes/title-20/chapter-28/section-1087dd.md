@@ -3,9 +3,9 @@ title: "Section 1087dd - Terms of loans"
 usc_title: 20
 usc_section: "1087dd"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087dd"
-generated_at: "2026-12-20T13:09:01.758Z"
+generated_at: "2026-12-20T13:10:43.938Z"
 status: "active"
 ---
 

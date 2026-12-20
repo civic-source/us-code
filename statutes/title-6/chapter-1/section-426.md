@@ -3,9 +3,9 @@ title: "Section 426 - Use of streamlined procedures"
 usc_title: 6
 usc_section: "426"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 426"
-generated_at: "2026-12-20T13:08:45.786Z"
+generated_at: "2026-12-20T13:10:27.143Z"
 status: "active"
 ---
 

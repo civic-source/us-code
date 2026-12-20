@@ -3,9 +3,9 @@ title: "Section 1843 - Obsolete references"
 usc_title: 2
 usc_section: "1843"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1843"
-generated_at: "2026-12-20T13:08:42.247Z"
+generated_at: "2026-12-20T13:10:23.530Z"
 status: "active"
 ---
 

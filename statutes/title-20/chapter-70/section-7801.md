@@ -3,9 +3,9 @@ title: "Section 7801 - Definitions"
 usc_title: 20
 usc_section: "7801"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7801"
-generated_at: "2026-12-20T13:09:02.035Z"
+generated_at: "2026-12-20T13:10:44.273Z"
 status: "active"
 ---
 

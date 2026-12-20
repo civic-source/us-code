@@ -3,9 +3,9 @@ title: "Section 1445b - Enhancing support for national marine sanctuaries"
 usc_title: 16
 usc_section: "1445b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1445b"
-generated_at: "2026-12-20T13:09:05.047Z"
+generated_at: "2026-12-20T13:10:46.334Z"
 status: "active"
 ---
 

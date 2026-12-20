@@ -3,9 +3,9 @@ title: "Section 994 - Military working dogs: veterinary care for retired militar
 usc_title: 10
 usc_section: "994"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 994"
-generated_at: "2026-12-20T13:08:51.179Z"
+generated_at: "2026-12-20T13:10:32.419Z"
 status: "active"
 ---
 

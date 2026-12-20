@@ -3,9 +3,9 @@ title: "Section 1438 - Repealed. Pub. L. 105–276, title V, § 582(a)(15), Oct.
 usc_title: 42
 usc_section: "1438"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1438"
-generated_at: "2026-12-20T13:09:35.252Z"
+generated_at: "2026-12-20T13:11:16.665Z"
 status: "repealed"
 ---
 

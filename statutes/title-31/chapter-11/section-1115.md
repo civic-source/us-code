@@ -3,9 +3,9 @@ title: "Section 1115 - Federal Government and agency performance plans"
 usc_title: 31
 usc_section: "1115"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1115"
-generated_at: "2026-12-20T13:09:20.486Z"
+generated_at: "2026-12-20T13:11:02.135Z"
 status: "active"
 ---
 

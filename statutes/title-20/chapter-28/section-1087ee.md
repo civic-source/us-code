@@ -3,9 +3,9 @@ title: "Section 1087ee - Cancellation of loans for certain public service"
 usc_title: 20
 usc_section: "1087ee"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087ee"
-generated_at: "2026-12-20T13:09:01.760Z"
+generated_at: "2026-12-20T13:10:43.940Z"
 status: "active"
 ---
 

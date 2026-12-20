@@ -3,9 +3,9 @@ title: "Section 15m - Repealed. Pub. L. 90–576, title I, § 103, Oct. 16, 1968
 usc_title: 20
 usc_section: "15m"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 15m"
-generated_at: "2026-12-20T13:09:01.590Z"
+generated_at: "2026-12-20T13:10:43.715Z"
 status: "repealed"
 ---
 

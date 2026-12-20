@@ -3,9 +3,9 @@ title: "Section 220531 - Grant to protect young athletes from abuse"
 usc_title: 36
 usc_section: "220531"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220531"
-generated_at: "2026-12-20T13:09:25.412Z"
+generated_at: "2026-12-20T13:11:05.086Z"
 status: "active"
 ---
 

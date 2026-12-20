@@ -3,9 +3,9 @@ title: "Section 473c - Rules and regulations"
 usc_title: 7
 usc_section: "473c"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 473c"
-generated_at: "2026-12-20T13:08:47.233Z"
+generated_at: "2026-12-20T13:10:28.602Z"
 status: "active"
 ---
 

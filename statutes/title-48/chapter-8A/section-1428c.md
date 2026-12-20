@@ -3,9 +3,9 @@ title: "Section 1428c - Accounting procedures"
 usc_title: 48
 usc_section: "1428c"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1428c"
-generated_at: "2026-12-20T13:09:38.698Z"
+generated_at: "2026-12-20T13:11:20.117Z"
 status: "active"
 ---
 

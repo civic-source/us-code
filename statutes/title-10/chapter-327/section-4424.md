@@ -3,9 +3,9 @@ title: "Section 4424 - Mechanisms to speed deployment of successful weapon syste
 usc_title: 10
 usc_section: "4424"
 chapter: 327
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4424"
-generated_at: "2026-12-20T13:08:51.768Z"
+generated_at: "2026-12-20T13:10:33.000Z"
 status: "active"
 ---
 

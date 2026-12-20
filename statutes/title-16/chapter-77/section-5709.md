@@ -3,9 +3,9 @@ title: "Section 5709 - Authorization of appropriations"
 usc_title: 16
 usc_section: "5709"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5709"
-generated_at: "2026-12-20T13:09:05.242Z"
+generated_at: "2026-12-20T13:10:46.519Z"
 status: "active"
 ---
 

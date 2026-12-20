@@ -3,9 +3,9 @@ title: "Section 432c - Transferred"
 usc_title: 50
 usc_section: "432c"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 432c"
-generated_at: "2026-12-20T13:09:40.066Z"
+generated_at: "2026-12-20T13:11:20.917Z"
 status: "transferred"
 ---
 

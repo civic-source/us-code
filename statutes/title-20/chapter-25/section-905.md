@@ -3,9 +3,9 @@ title: "Section 905 - Quarters, quarters allowances, and storage"
 usc_title: 20
 usc_section: "905"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 905"
-generated_at: "2026-12-20T13:09:01.634Z"
+generated_at: "2026-12-20T13:10:43.771Z"
 status: "active"
 ---
 

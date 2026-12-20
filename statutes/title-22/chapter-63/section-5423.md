@@ -3,9 +3,9 @@ title: "Section 5423 - Technical training for private sector development in Pola
 usc_title: 22
 usc_section: "5423"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5423"
-generated_at: "2026-12-20T13:09:09.947Z"
+generated_at: "2026-12-20T13:10:52.047Z"
 status: "active"
 ---
 

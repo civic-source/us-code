@@ -3,9 +3,9 @@ title: "Section 3235a - Notice and damage assessment with respect to significant
 usc_title: 50
 usc_section: "3235a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3235a"
-generated_at: "2026-12-20T13:09:40.263Z"
+generated_at: "2026-12-20T13:11:21.119Z"
 status: "active"
 ---
 

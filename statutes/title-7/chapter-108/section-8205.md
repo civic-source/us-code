@@ -3,9 +3,9 @@ title: "Section 8205 - Authorization of appropriations"
 usc_title: 7
 usc_section: "8205"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8205"
-generated_at: "2026-12-20T13:08:47.726Z"
+generated_at: "2026-12-20T13:10:29.095Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 621 - Congressional declaration of purpose"
 usc_title: 2
 usc_section: "621"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 621"
-generated_at: "2026-12-20T13:08:42.179Z"
+generated_at: "2026-12-20T13:10:23.463Z"
 status: "active"
 ---
 

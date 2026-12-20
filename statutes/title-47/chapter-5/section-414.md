@@ -3,9 +3,9 @@ title: "Section 414 - Exclusiveness of chapter"
 usc_title: 47
 usc_section: "414"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 414"
-generated_at: "2026-12-20T13:09:39.177Z"
+generated_at: "2026-12-20T13:11:22.372Z"
 status: "active"
 ---
 

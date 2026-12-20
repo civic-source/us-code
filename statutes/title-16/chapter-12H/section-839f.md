@@ -3,9 +3,9 @@ title: "Section 839f - Administrative provisions"
 usc_title: 16
 usc_section: "839f"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 839f"
-generated_at: "2026-12-20T13:09:04.943Z"
+generated_at: "2026-12-20T13:10:46.233Z"
 status: "active"
 ---
 

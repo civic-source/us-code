@@ -3,9 +3,9 @@ title: "Section 6323 - Military leave: Reserves, National Guard members, and cer
 usc_title: 5
 usc_section: "6323"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6323"
-generated_at: "2026-12-20T13:08:43.481Z"
+generated_at: "2026-12-20T13:10:24.836Z"
 status: "active"
 ---
 

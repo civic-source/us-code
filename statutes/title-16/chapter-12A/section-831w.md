@@ -3,9 +3,9 @@ title: "Section 831w - Acquisition of real or personal property; payment by deli
 usc_title: 16
 usc_section: "831w"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 831w"
-generated_at: "2026-12-20T13:09:04.922Z"
+generated_at: "2026-12-20T13:10:46.219Z"
 status: "active"
 ---
 

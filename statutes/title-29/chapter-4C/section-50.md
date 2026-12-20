@@ -3,9 +3,9 @@ title: "Section 50 - Promotion of labor standards of apprenticeship"
 usc_title: 29
 usc_section: "50"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 50"
-generated_at: "2026-12-20T13:09:13.757Z"
+generated_at: "2026-12-20T13:10:54.780Z"
 status: "active"
 ---
 

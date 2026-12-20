@@ -3,9 +3,9 @@ title: "Section 126 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 St
 usc_title: 45
 usc_section: "126"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 126"
-generated_at: "2026-12-20T13:09:36.908Z"
+generated_at: "2026-12-20T13:11:18.276Z"
 status: "repealed"
 ---
 

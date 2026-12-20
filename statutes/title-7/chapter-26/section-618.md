@@ -3,9 +3,9 @@ title: "Section 618 - Existing contracts; imposition of tax on vendee; collectio
 usc_title: 7
 usc_section: "618"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 618"
-generated_at: "2026-12-20T13:08:47.259Z"
+generated_at: "2026-12-20T13:10:28.626Z"
 status: "active"
 ---
 

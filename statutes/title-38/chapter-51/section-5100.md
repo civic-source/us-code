@@ -3,9 +3,9 @@ title: "Section 5100 - Definitions"
 usc_title: 38
 usc_section: "5100"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5100"
-generated_at: "2026-12-20T13:09:24.756Z"
+generated_at: "2026-12-20T13:11:06.780Z"
 status: "active"
 ---
 

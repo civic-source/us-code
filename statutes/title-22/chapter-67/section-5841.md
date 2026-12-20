@@ -3,9 +3,9 @@ title: "Section 5841 - Authorization for establishment of Democracy Corps"
 usc_title: 22
 usc_section: "5841"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5841"
-generated_at: "2026-12-20T13:09:09.965Z"
+generated_at: "2026-12-20T13:10:52.062Z"
 status: "active"
 ---
 

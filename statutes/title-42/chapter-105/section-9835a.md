@@ -3,9 +3,9 @@ title: "Section 9835a - Repealed. Pub. L. 103–252, title I, § 106, May 18, 19
 usc_title: 42
 usc_section: "9835a"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9835a"
-generated_at: "2026-12-20T13:09:36.117Z"
+generated_at: "2026-12-20T13:11:17.569Z"
 status: "repealed"
 ---
 

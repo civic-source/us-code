@@ -3,9 +3,9 @@ title: "Section 4007 - Science and technology programs to be conducted so as to 
 usc_title: 10
 usc_section: "4007"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4007"
-generated_at: "2026-12-20T13:08:51.728Z"
+generated_at: "2026-12-20T13:10:32.958Z"
 status: "active"
 ---
 

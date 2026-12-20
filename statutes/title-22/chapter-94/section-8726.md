@@ -3,9 +3,9 @@ title: "Section 8726 - Reports on, and authorization of imposition of sanctions 
 usc_title: 22
 usc_section: "8726"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8726"
-generated_at: "2026-12-20T13:09:10.084Z"
+generated_at: "2026-12-20T13:10:52.185Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20202 - Original appointments: qualifications"
 usc_title: 10
 usc_section: "20202"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20202"
-generated_at: "2026-12-20T13:08:52.165Z"
+generated_at: "2026-12-20T13:10:33.395Z"
 status: "active"
 ---
 

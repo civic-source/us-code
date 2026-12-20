@@ -3,9 +3,9 @@ title: "Section 152407 - Provision and acceptance of support by Librarian of Con
 usc_title: 36
 usc_section: "152407"
 chapter: 1524
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152407"
-generated_at: "2026-12-20T13:09:25.372Z"
+generated_at: "2026-12-20T13:11:05.044Z"
 status: "active"
 ---
 

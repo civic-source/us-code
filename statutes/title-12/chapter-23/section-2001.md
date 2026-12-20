@@ -3,9 +3,9 @@ title: "Section 2001 - Congressional declaration of policy and objectives"
 usc_title: 12
 usc_section: "2001"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2001"
-generated_at: "2026-12-20T13:08:55.619Z"
+generated_at: "2026-12-20T13:10:36.849Z"
 status: "active"
 ---
 

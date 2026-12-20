@@ -3,9 +3,9 @@ title: "Section 4103 - Regular assessment of unmanned maritime systems to suppor
 usc_title: 33
 usc_section: "4103"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4103"
-generated_at: "2026-12-20T13:09:21.653Z"
+generated_at: "2026-12-20T13:11:03.182Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5112 - Indian corporations; appropriation for organizing"
 usc_title: 25
 usc_section: "5112"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5112"
-generated_at: "2026-12-20T13:09:10.879Z"
+generated_at: "2026-12-20T13:10:48.764Z"
 status: "active"
 ---
 

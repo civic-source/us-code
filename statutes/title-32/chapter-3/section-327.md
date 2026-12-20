@@ -3,9 +3,9 @@ title: "Section 327 - Courts-martial of National Guard not in Federal service: c
 usc_title: 32
 usc_section: "327"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 327"
-generated_at: "2026-12-20T13:09:20.011Z"
+generated_at: "2026-12-20T13:11:00.911Z"
 status: "active"
 ---
 

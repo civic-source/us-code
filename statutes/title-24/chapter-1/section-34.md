@@ -3,9 +3,9 @@ title: "Section 34 - Hospitalization of persons outside continental limits of Un
 usc_title: 24
 usc_section: "34"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 34"
-generated_at: "2026-12-20T13:09:08.042Z"
+generated_at: "2026-12-20T13:10:47.934Z"
 status: "active"
 ---
 

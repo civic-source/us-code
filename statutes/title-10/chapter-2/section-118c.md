@@ -3,9 +3,9 @@ title: "Section 118c - National Defense Science and Technology Strategy"
 usc_title: 10
 usc_section: "118c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 118c"
-generated_at: "2026-12-20T13:08:50.925Z"
+generated_at: "2026-12-20T13:10:32.140Z"
 status: "active"
 ---
 

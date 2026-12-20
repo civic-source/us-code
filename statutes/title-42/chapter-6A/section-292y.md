@@ -3,9 +3,9 @@ title: "Section 292y - General provisions"
 usc_title: 42
 usc_section: "292y"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292y"
-generated_at: "2026-12-20T13:09:34.162Z"
+generated_at: "2026-12-20T13:11:15.566Z"
 status: "active"
 ---
 

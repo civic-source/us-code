@@ -3,9 +3,9 @@ title: "Section 553 - Assistant Secretaries; appointment; duties"
 usc_title: 29
 usc_section: "553"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 553"
-generated_at: "2026-12-20T13:09:13.787Z"
+generated_at: "2026-12-20T13:10:54.811Z"
 status: "active"
 ---
 

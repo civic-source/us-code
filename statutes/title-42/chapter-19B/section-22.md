@@ -3,9 +3,9 @@ title: "Section 22 - Great Lakes fishery and ecosystem restoration"
 usc_title: 42
 usc_section: "22"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 22"
-generated_at: "2026-12-20T13:09:35.393Z"
+generated_at: "2026-12-20T13:11:16.811Z"
 status: "active"
 ---
 

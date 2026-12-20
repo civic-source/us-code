@@ -3,9 +3,9 @@ title: "Section 10364 - Local applications"
 usc_title: 34
 usc_section: "10364"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10364"
-generated_at: "2026-12-20T13:09:19.800Z"
+generated_at: "2026-12-20T13:11:01.499Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3748 - Type of promotion; temporary"
 usc_title: 14
 usc_section: "3748"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3748"
-generated_at: "2026-12-20T13:08:53.887Z"
+generated_at: "2026-12-20T13:10:35.402Z"
 status: "active"
 ---
 

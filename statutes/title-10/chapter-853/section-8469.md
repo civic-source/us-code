@@ -3,9 +3,9 @@ title: "Section 8469 - Band: composition"
 usc_title: 10
 usc_section: "8469"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8469"
-generated_at: "2026-12-20T13:08:51.970Z"
+generated_at: "2026-12-20T13:10:33.197Z"
 status: "active"
 ---
 

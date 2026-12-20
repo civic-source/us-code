@@ -3,9 +3,9 @@ title: "Section 3102 - Attachment"
 usc_title: 28
 usc_section: "3102"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3102"
-generated_at: "2026-12-20T13:09:12.809Z"
+generated_at: "2026-12-20T13:10:54.168Z"
 status: "active"
 ---
 

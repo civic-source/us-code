@@ -3,9 +3,9 @@ title: "Section 2252 - Compliance with international agreements"
 usc_title: 21
 usc_section: "2252"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2252"
-generated_at: "2026-12-20T13:09:08.001Z"
+generated_at: "2026-12-20T13:10:50.242Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 587 - Salaries"
 usc_title: 28
 usc_section: "587"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 587"
-generated_at: "2026-12-20T13:09:12.696Z"
+generated_at: "2026-12-20T13:10:54.050Z"
 status: "active"
 ---
 

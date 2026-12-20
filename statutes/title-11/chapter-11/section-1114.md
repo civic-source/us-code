@@ -3,9 +3,9 @@ title: "Section 1114 - Payment of insurance benefits to retired employees"
 usc_title: 11
 usc_section: "1114"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1114"
-generated_at: "2026-12-20T13:08:54.148Z"
+generated_at: "2026-12-20T13:10:35.006Z"
 status: "active"
 ---
 

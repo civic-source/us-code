@@ -3,9 +3,9 @@ title: "Section 2113 - Administration of University"
 usc_title: 10
 usc_section: "2113"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2113"
-generated_at: "2026-12-20T13:08:51.428Z"
+generated_at: "2026-12-20T13:10:32.662Z"
 status: "active"
 ---
 

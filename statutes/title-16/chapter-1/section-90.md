@@ -3,9 +3,9 @@ title: "Section 90 - Establishment; statement of purposes; description of area"
 usc_title: 16
 usc_section: "90"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 90"
-generated_at: "2026-12-20T13:09:04.495Z"
+generated_at: "2026-12-20T13:10:45.818Z"
 status: "active"
 ---
 

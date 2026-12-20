@@ -3,9 +3,9 @@ title: "Section 11146 - Repealed. Pub. L. 115–385, title II, § 206, Dec. 21, 
 usc_title: 34
 usc_section: "11146"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11146"
-generated_at: "2026-12-20T13:09:19.842Z"
+generated_at: "2026-12-20T13:11:01.541Z"
 status: "repealed"
 ---
 

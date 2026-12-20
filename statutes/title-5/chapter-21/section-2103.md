@@ -3,9 +3,9 @@ title: "Section 2103 - The excepted service"
 usc_title: 5
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2103"
-generated_at: "2026-12-20T13:08:43.294Z"
+generated_at: "2026-12-20T13:10:24.643Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1593e - Housing of persons displaced by acquisition of property 
 usc_title: 42
 usc_section: "1593e"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1593e"
-generated_at: "2026-12-20T13:09:35.295Z"
+generated_at: "2026-12-20T13:11:16.707Z"
 status: "active"
 ---
 

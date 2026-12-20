@@ -3,9 +3,9 @@ title: "Section 423b - Suspension of payment of construction charges against are
 usc_title: 43
 usc_section: "423b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 423b"
-generated_at: "2026-12-20T13:09:27.301Z"
+generated_at: "2026-12-20T13:11:09.324Z"
 status: "active"
 ---
 

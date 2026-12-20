@@ -3,9 +3,9 @@ title: "Section 2563 - Omitted"
 usc_title: 20
 usc_section: "2563"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2563"
-generated_at: "2026-12-20T13:09:01.895Z"
+generated_at: "2026-12-20T13:10:44.114Z"
 status: "omitted"
 ---
 

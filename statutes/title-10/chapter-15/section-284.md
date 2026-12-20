@@ -3,9 +3,9 @@ title: "Section 284 - Support for counterdrug activities and activities to count
 usc_title: 10
 usc_section: "284"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 284"
-generated_at: "2026-12-20T13:08:50.996Z"
+generated_at: "2026-12-20T13:10:32.214Z"
 status: "active"
 ---
 

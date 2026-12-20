@@ -3,9 +3,9 @@ title: "Section 204 - Practice in United States Court of Federal Claims or the U
 usc_title: 18
 usc_section: "204"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 204"
-generated_at: "2026-12-20T13:09:02.744Z"
+generated_at: "2026-12-20T13:10:41.227Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1265 - Environmental protection performance standards"
 usc_title: 30
 usc_section: "1265"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1265"
-generated_at: "2026-12-20T13:09:13.072Z"
+generated_at: "2026-12-20T13:10:55.463Z"
 status: "active"
 ---
 

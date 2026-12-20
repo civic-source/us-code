@@ -3,9 +3,9 @@ title: "Section 2151i - Development and use of cooperatives"
 usc_title: 22
 usc_section: "2151i"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2151i"
-generated_at: "2026-12-20T13:09:09.579Z"
+generated_at: "2026-12-20T13:10:51.737Z"
 status: "active"
 ---
 

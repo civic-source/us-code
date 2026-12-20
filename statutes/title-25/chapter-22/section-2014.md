@@ -3,9 +3,9 @@ title: "Section 2014 - Recruitment of Indian educators"
 usc_title: 25
 usc_section: "2014"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2014"
-generated_at: "2026-12-20T13:09:10.806Z"
+generated_at: "2026-12-20T13:10:48.693Z"
 status: "active"
 ---
 

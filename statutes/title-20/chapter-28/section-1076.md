@@ -3,9 +3,9 @@ title: "Section 1076 - Sources of funds"
 usc_title: 20
 usc_section: "1076"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1076"
-generated_at: "2026-12-20T13:09:01.709Z"
+generated_at: "2026-12-20T13:10:43.877Z"
 status: "active"
 ---
 

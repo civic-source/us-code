@@ -3,9 +3,9 @@ title: "Section 302 - Deputy Director of the Government Publishing Office: appoi
 usc_title: 44
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 302"
-generated_at: "2026-12-20T13:09:28.192Z"
+generated_at: "2026-12-20T13:11:09.749Z"
 status: "active"
 ---
 

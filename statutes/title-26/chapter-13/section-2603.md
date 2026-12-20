@@ -3,9 +3,9 @@ title: "Section 2603 - Liability for tax"
 usc_title: 26
 usc_section: "2603"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2603"
-generated_at: "2026-12-20T13:09:17.555Z"
+generated_at: "2026-12-20T13:10:58.954Z"
 status: "active"
 ---
 

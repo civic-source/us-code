@@ -3,9 +3,9 @@ title: "Section 60302 - General responsibilities"
 usc_title: 51
 usc_section: "60302"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60302"
-generated_at: "2026-12-20T13:09:44.927Z"
+generated_at: "2026-12-20T13:11:25.836Z"
 status: "active"
 ---
 

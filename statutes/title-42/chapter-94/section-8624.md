@@ -3,9 +3,9 @@ title: "Section 8624 - Applications and requirements"
 usc_title: 42
 usc_section: "8624"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8624"
-generated_at: "2026-12-20T13:09:36.067Z"
+generated_at: "2026-12-20T13:11:17.514Z"
 status: "active"
 ---
 

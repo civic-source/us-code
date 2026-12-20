@@ -3,9 +3,9 @@ title: "Section 1025 - Printing of monthly publication by Joint Economic Committ
 usc_title: 15
 usc_section: "1025"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1025"
-generated_at: "2026-12-20T13:08:57.434Z"
+generated_at: "2026-12-20T13:10:38.811Z"
 status: "active"
 ---
 

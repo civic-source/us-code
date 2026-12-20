@@ -3,9 +3,9 @@ title: "Section 625 - Repealed. Oct. 31, 1951, ch. 654, § 1(58), 65 Stat. 703"
 usc_title: 33
 usc_section: "625"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 625"
-generated_at: "2026-12-20T13:09:21.410Z"
+generated_at: "2026-12-20T13:11:02.939Z"
 status: "repealed"
 ---
 

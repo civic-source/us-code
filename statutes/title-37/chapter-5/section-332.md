@@ -3,9 +3,9 @@ title: "Section 332 - General bonus authority for officers"
 usc_title: 37
 usc_section: "332"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 332"
-generated_at: "2026-12-20T13:09:23.019Z"
+generated_at: "2026-12-20T13:11:05.332Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3891 - Omitted"
 usc_title: 42
 usc_section: "3891"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3891"
-generated_at: "2026-12-20T13:09:35.632Z"
+generated_at: "2026-12-20T13:11:17.039Z"
 status: "omitted"
 ---
 

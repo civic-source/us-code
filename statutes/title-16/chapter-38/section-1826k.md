@@ -3,9 +3,9 @@ title: "Section 1826k - Equivalent conservation measures"
 usc_title: 16
 usc_section: "1826k"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1826k"
-generated_at: "2026-12-20T13:09:05.093Z"
+generated_at: "2026-12-20T13:10:46.379Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3503 - Erroneous payments"
 usc_title: 26
 usc_section: "3503"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3503"
-generated_at: "2026-12-20T13:09:17.618Z"
+generated_at: "2026-12-20T13:10:59.020Z"
 status: "active"
 ---
 

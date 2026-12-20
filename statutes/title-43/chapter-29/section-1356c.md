@@ -3,9 +3,9 @@ title: "Section 1356c - Wind lease sales for areas of the outer Continental Shel
 usc_title: 43
 usc_section: "1356c"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1356c"
-generated_at: "2026-12-20T13:09:27.375Z"
+generated_at: "2026-12-20T13:11:09.389Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 42 - Low-income housing credit"
 usc_title: 26
 usc_section: "42"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 42"
-generated_at: "2026-12-20T13:09:16.865Z"
+generated_at: "2026-12-20T13:10:58.198Z"
 status: "active"
 ---
 

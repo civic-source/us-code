@@ -3,9 +3,9 @@ title: "Section 2326j - Transfer of suitable dredged material"
 usc_title: 33
 usc_section: "2326j"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2326j"
-generated_at: "2026-12-20T13:09:21.597Z"
+generated_at: "2026-12-20T13:11:03.126Z"
 status: "active"
 ---
 

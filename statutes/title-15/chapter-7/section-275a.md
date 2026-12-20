@@ -3,9 +3,9 @@ title: "Section 275a - Service charges"
 usc_title: 15
 usc_section: "275a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 275a"
-generated_at: "2026-12-20T13:08:57.265Z"
+generated_at: "2026-12-20T13:10:38.651Z"
 status: "active"
 ---
 

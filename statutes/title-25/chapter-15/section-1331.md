@@ -3,9 +3,9 @@ title: "Section 1331 - Approval"
 usc_title: 25
 usc_section: "1331"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1331"
-generated_at: "2026-12-20T13:09:10.743Z"
+generated_at: "2026-12-20T13:10:48.633Z"
 status: "active"
 ---
 

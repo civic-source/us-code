@@ -3,9 +3,9 @@ title: "Section 968 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(14), 
 usc_title: 18
 usc_section: "968"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 968"
-generated_at: "2026-12-20T13:09:02.808Z"
+generated_at: "2026-12-20T13:10:41.292Z"
 status: "repealed"
 ---
 

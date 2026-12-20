@@ -3,9 +3,9 @@ title: "Section 5690 - Definition of the term “person”"
 usc_title: 26
 usc_section: "5690"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5690"
-generated_at: "2026-12-20T13:09:17.779Z"
+generated_at: "2026-12-20T13:10:59.146Z"
 status: "active"
 ---
 

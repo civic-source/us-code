@@ -3,9 +3,9 @@ title: "Section 4651 - Uniform policy on real property acquisition practices"
 usc_title: 42
 usc_section: "4651"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4651"
-generated_at: "2026-12-20T13:09:35.688Z"
+generated_at: "2026-12-20T13:11:17.100Z"
 status: "active"
 ---
 

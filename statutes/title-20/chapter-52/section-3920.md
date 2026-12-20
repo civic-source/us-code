@@ -3,9 +3,9 @@ title: "Section 3920 - Availability of funds"
 usc_title: 20
 usc_section: "3920"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3920"
-generated_at: "2026-12-20T13:09:01.923Z"
+generated_at: "2026-12-20T13:10:44.148Z"
 status: "active"
 ---
 

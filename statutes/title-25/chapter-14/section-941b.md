@@ -3,9 +3,9 @@ title: "Section 941b - Omitted"
 usc_title: 25
 usc_section: "941b"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 941b"
-generated_at: "2026-12-20T13:09:10.728Z"
+generated_at: "2026-12-20T13:10:48.619Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40116 - State taxation"
 usc_title: 49
 usc_section: "40116"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40116"
-generated_at: "2026-12-20T13:09:42.782Z"
+generated_at: "2026-12-20T13:11:24.067Z"
 status: "active"
 ---
 

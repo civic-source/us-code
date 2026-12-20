@@ -3,9 +3,9 @@ title: "Section 2395 - Limitation for certain students"
 usc_title: 20
 usc_section: "2395"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2395"
-generated_at: "2026-12-20T13:09:01.891Z"
+generated_at: "2026-12-20T13:10:44.111Z"
 status: "active"
 ---
 

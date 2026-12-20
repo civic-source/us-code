@@ -3,9 +3,9 @@ title: "Section 1631 - Use of private collection agencies"
 usc_title: 19
 usc_section: "1631"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1631"
-generated_at: "2026-12-20T13:09:00.176Z"
+generated_at: "2026-12-20T13:10:42.265Z"
 status: "active"
 ---
 

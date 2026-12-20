@@ -3,9 +3,9 @@ title: "Section 220307 - Tax exemption"
 usc_title: 36
 usc_section: "220307"
 chapter: 2203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220307"
-generated_at: "2026-12-20T13:09:25.399Z"
+generated_at: "2026-12-20T13:11:05.073Z"
 status: "active"
 ---
 

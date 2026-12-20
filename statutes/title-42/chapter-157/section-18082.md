@@ -3,9 +3,9 @@ title: "Section 18082 - Advance determination and payment of premium tax credits
 usc_title: 42
 usc_section: "18082"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18082"
-generated_at: "2026-12-20T13:09:36.460Z"
+generated_at: "2026-12-20T13:11:17.911Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21902 - Purposes"
 usc_title: 36
 usc_section: "21902"
 chapter: 219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21902"
-generated_at: "2026-12-20T13:09:25.293Z"
+generated_at: "2026-12-20T13:11:04.962Z"
 status: "active"
 ---
 

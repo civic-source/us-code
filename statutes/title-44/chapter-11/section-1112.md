@@ -3,9 +3,9 @@ title: "Section 1112 - Annual reports: type for reports of executive officers"
 usc_title: 44
 usc_section: "1112"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1112"
-generated_at: "2026-12-20T13:09:28.203Z"
+generated_at: "2026-12-20T13:11:09.760Z"
 status: "active"
 ---
 

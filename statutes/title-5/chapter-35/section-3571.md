@@ -3,9 +3,9 @@ title: "Section 3571 - Reinstatement or restoration; individuals suspended or re
 usc_title: 5
 usc_section: "3571"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3571"
-generated_at: "2026-12-20T13:08:43.344Z"
+generated_at: "2026-12-20T13:10:24.697Z"
 status: "active"
 ---
 

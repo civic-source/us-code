@@ -3,9 +3,9 @@ title: "Section 2401 - Appropriations"
 usc_title: 39
 usc_section: "2401"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2401"
-generated_at: "2026-12-20T13:09:25.557Z"
+generated_at: "2026-12-20T13:11:04.540Z"
 status: "active"
 ---
 

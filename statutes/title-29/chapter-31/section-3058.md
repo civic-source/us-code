@@ -3,9 +3,9 @@ title: "Section 3058 - Omitted"
 usc_title: 29
 usc_section: "3058"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3058"
-generated_at: "2026-12-20T13:09:13.955Z"
+generated_at: "2026-12-20T13:10:54.984Z"
 status: "omitted"
 ---
 

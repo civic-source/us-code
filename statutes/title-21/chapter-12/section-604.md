@@ -3,9 +3,9 @@ title: "Section 604 - Post mortem examination of carcasses and marking or labeli
 usc_title: 21
 usc_section: "604"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 604"
-generated_at: "2026-12-20T13:09:07.923Z"
+generated_at: "2026-12-20T13:10:50.168Z"
 status: "active"
 ---
 

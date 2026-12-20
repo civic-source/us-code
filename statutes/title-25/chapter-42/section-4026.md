@@ -3,9 +3,9 @@ title: "Section 4026 - Return of withdrawn funds"
 usc_title: 25
 usc_section: "4026"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4026"
-generated_at: "2026-12-20T13:09:10.859Z"
+generated_at: "2026-12-20T13:10:48.744Z"
 status: "active"
 ---
 

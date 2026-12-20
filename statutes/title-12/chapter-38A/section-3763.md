@@ -3,9 +3,9 @@ title: "Section 3763 - Transfer of title and possession"
 usc_title: 12
 usc_section: "3763"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3763"
-generated_at: "2026-12-20T13:08:55.695Z"
+generated_at: "2026-12-20T13:10:36.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1016 - Pay statements: descriptions of types of pay"
 usc_title: 37
 usc_section: "1016"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 1016"
-generated_at: "2026-12-20T13:09:23.067Z"
+generated_at: "2026-12-20T13:11:05.387Z"
 status: "active"
 ---
 

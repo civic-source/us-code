@@ -3,9 +3,9 @@ title: "Section 1400 - Repealed. Pub. L. 98–454, title VII, § 709, Oct. 5, 19
 usc_title: 48
 usc_section: "1400"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1400"
-generated_at: "2026-12-20T13:09:38.688Z"
+generated_at: "2026-12-20T13:11:20.106Z"
 status: "repealed"
 ---
 

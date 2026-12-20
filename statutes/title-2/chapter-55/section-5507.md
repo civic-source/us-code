@@ -3,9 +3,9 @@ title: "Section 5507 - Transfers of amounts appropriated for House"
 usc_title: 2
 usc_section: "5507"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5507"
-generated_at: "2026-12-20T13:08:42.311Z"
+generated_at: "2026-12-20T13:10:23.598Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2564 - Provision of support for certain sporting events"
 usc_title: 10
 usc_section: "2564"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2564"
-generated_at: "2026-12-20T13:08:51.533Z"
+generated_at: "2026-12-20T13:10:32.768Z"
 status: "active"
 ---
 

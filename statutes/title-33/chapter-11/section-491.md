@@ -3,9 +3,9 @@ title: "Section 491 - Approval of and deviation from plans; exemptions"
 usc_title: 33
 usc_section: "491"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 491"
-generated_at: "2026-12-20T13:09:21.393Z"
+generated_at: "2026-12-20T13:11:02.921Z"
 status: "active"
 ---
 

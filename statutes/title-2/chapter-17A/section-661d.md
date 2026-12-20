@@ -3,9 +3,9 @@ title: "Section 661d - Authorizations"
 usc_title: 2
 usc_section: "661d"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 661d"
-generated_at: "2026-12-20T13:08:42.194Z"
+generated_at: "2026-12-20T13:10:23.478Z"
 status: "active"
 ---
 

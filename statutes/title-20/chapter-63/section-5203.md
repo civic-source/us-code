@@ -3,9 +3,9 @@ title: "Section 5203 - Expenditure and audit of trust fund"
 usc_title: 20
 usc_section: "5203"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5203"
-generated_at: "2026-12-20T13:09:01.942Z"
+generated_at: "2026-12-20T13:10:44.171Z"
 status: "active"
 ---
 

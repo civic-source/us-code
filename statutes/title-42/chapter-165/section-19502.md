@@ -3,9 +3,9 @@ title: "Section 19502 - Whole-Home Repairs Act"
 usc_title: 42
 usc_section: "19502"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19502"
-generated_at: "2026-12-20T13:09:36.509Z"
+generated_at: "2026-12-20T13:11:17.960Z"
 status: "active"
 ---
 

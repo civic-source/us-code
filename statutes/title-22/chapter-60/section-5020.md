@@ -3,9 +3,9 @@ title: "Section 5020 - Repealed. Pub. L. 103–149, § 4(a)(1), Nov. 23, 1993, 1
 usc_title: 22
 usc_section: "5020"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5020"
-generated_at: "2026-12-20T13:09:09.942Z"
+generated_at: "2026-12-20T13:10:52.040Z"
 status: "repealed"
 ---
 

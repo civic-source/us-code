@@ -3,9 +3,9 @@ title: "Section 4956 - Participation of program beneficiaries"
 usc_title: 42
 usc_section: "4956"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4956"
-generated_at: "2026-12-20T13:09:35.701Z"
+generated_at: "2026-12-20T13:11:17.113Z"
 status: "active"
 ---
 

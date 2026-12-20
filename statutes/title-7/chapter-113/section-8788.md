@@ -3,9 +3,9 @@ title: "Section 8788 - Durum wheat quality program"
 usc_title: 7
 usc_section: "8788"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8788"
-generated_at: "2026-12-20T13:08:47.748Z"
+generated_at: "2026-12-20T13:10:29.111Z"
 status: "active"
 ---
 

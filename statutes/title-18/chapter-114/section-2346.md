@@ -3,9 +3,9 @@ title: "Section 2346 - Enforcement and regulations"
 usc_title: 18
 usc_section: "2346"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2346"
-generated_at: "2026-12-20T13:09:02.909Z"
+generated_at: "2026-12-20T13:10:41.390Z"
 status: "active"
 ---
 

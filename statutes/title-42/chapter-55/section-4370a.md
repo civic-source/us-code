@@ -3,9 +3,9 @@ title: "Section 4370a - Assistant Administrators of Environmental Protection Age
 usc_title: 42
 usc_section: "4370a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4370a"
-generated_at: "2026-12-20T13:09:35.674Z"
+generated_at: "2026-12-20T13:11:17.085Z"
 status: "active"
 ---
 

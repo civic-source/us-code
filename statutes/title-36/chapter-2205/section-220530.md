@@ -3,9 +3,9 @@ title: "Section 220530 - Other amateur sports organizations"
 usc_title: 36
 usc_section: "220530"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220530"
-generated_at: "2026-12-20T13:09:25.411Z"
+generated_at: "2026-12-20T13:11:05.085Z"
 status: "active"
 ---
 

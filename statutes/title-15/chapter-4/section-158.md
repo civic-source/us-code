@@ -3,9 +3,9 @@ title: "Section 158 - False or fraudulent statements prohibited; penalties"
 usc_title: 15
 usc_section: "158"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 158"
-generated_at: "2026-12-20T13:08:57.251Z"
+generated_at: "2026-12-20T13:10:38.640Z"
 status: "active"
 ---
 

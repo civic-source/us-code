@@ -3,9 +3,9 @@ title: "Section 1907a - Authority to transfer amounts between salaries and gener
 usc_title: 2
 usc_section: "1907a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1907a"
-generated_at: "2026-12-20T13:08:42.254Z"
+generated_at: "2026-12-20T13:10:23.537Z"
 status: "active"
 ---
 

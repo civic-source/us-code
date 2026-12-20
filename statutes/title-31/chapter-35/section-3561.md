@@ -3,9 +3,9 @@ title: "Section 3561 - Repealed. Pub. L. 111–204, § 2(h)(6)(A)(i), July 22, 2
 usc_title: 31
 usc_section: "3561"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3561"
-generated_at: "2026-12-20T13:09:20.542Z"
+generated_at: "2026-12-20T13:11:02.194Z"
 status: "repealed"
 ---
 

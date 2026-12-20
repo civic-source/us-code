@@ -3,9 +3,9 @@ title: "Section 895a - Art. 95a. Disrespect toward sentinel or lookout"
 usc_title: 10
 usc_section: "895a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 895a"
-generated_at: "2026-12-20T13:08:51.146Z"
+generated_at: "2026-12-20T13:10:32.386Z"
 status: "active"
 ---
 

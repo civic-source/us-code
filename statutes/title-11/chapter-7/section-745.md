@@ -3,9 +3,9 @@ title: "Section 745 - Treatment of accounts"
 usc_title: 11
 usc_section: "745"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 745"
-generated_at: "2026-12-20T13:08:54.137Z"
+generated_at: "2026-12-20T13:10:34.996Z"
 status: "active"
 ---
 

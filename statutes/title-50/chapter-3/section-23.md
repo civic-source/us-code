@@ -3,9 +3,9 @@ title: "Section 23 - Jurisdiction of United States courts and judges"
 usc_title: 50
 usc_section: "23"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 23"
-generated_at: "2026-12-20T13:09:40.037Z"
+generated_at: "2026-12-20T13:11:20.896Z"
 status: "active"
 ---
 

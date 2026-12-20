@@ -3,9 +3,9 @@ title: "Section 17255 - Safety research"
 usc_title: 42
 usc_section: "17255"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17255"
-generated_at: "2026-12-20T13:09:36.433Z"
+generated_at: "2026-12-20T13:11:17.883Z"
 status: "active"
 ---
 

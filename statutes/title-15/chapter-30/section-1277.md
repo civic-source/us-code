@@ -3,9 +3,9 @@ title: "Section 1277 - Labeling of art materials"
 usc_title: 15
 usc_section: "1277"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1277"
-generated_at: "2026-12-20T13:08:57.464Z"
+generated_at: "2026-12-20T13:10:38.841Z"
 status: "active"
 ---
 

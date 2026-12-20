@@ -3,9 +3,9 @@ title: "Section 930 - Art. 130. Stalking"
 usc_title: 10
 usc_section: "930"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 930"
-generated_at: "2026-12-20T13:08:51.155Z"
+generated_at: "2026-12-20T13:10:32.395Z"
 status: "active"
 ---
 

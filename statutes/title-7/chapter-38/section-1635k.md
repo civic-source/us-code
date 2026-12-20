@@ -3,9 +3,9 @@ title: "Section 1635k - Mandatory reporting of wholesale pork cuts"
 usc_title: 7
 usc_section: "1635k"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1635k"
-generated_at: "2026-12-20T13:08:47.378Z"
+generated_at: "2026-12-20T13:10:28.748Z"
 status: "active"
 ---
 

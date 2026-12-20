@@ -3,9 +3,9 @@ title: "Section 7 - National Defense Stockpile Manager"
 usc_title: 50
 usc_section: "7"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 7"
-generated_at: "2026-12-20T13:09:40.048Z"
+generated_at: "2026-12-20T13:11:20.905Z"
 status: "active"
 ---
 

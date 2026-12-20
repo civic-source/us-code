@@ -3,9 +3,9 @@ title: "Section 585 - Lease agreements"
 usc_title: 40
 usc_section: "585"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 585"
-generated_at: "2026-12-20T13:09:23.377Z"
+generated_at: "2026-12-20T13:11:07.212Z"
 status: "active"
 ---
 

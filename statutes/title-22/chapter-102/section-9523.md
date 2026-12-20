@@ -3,9 +3,9 @@ title: "Section 9523 - Modification of implementation of Executive Order No. 136
 usc_title: 22
 usc_section: "9523"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9523"
-generated_at: "2026-12-20T13:09:10.118Z"
+generated_at: "2026-12-20T13:10:52.218Z"
 status: "active"
 ---
 

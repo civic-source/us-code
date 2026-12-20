@@ -3,9 +3,9 @@ title: "Section 9840 - Final settlement of officer’s accounts"
 usc_title: 10
 usc_section: "9840"
 chapter: 983
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9840"
-generated_at: "2026-12-20T13:08:52.086Z"
+generated_at: "2026-12-20T13:10:33.314Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7104e - Preventing future trafficking in the United States throu
 usc_title: 22
 usc_section: "7104e"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7104e"
-generated_at: "2026-12-20T13:09:10.023Z"
+generated_at: "2026-12-20T13:10:52.114Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3057 - Bankruptcy investigations"
 usc_title: 18
 usc_section: "3057"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3057"
-generated_at: "2026-12-20T13:09:02.934Z"
+generated_at: "2026-12-20T13:10:41.415Z"
 status: "active"
 ---
 

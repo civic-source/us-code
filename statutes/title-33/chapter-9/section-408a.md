@@ -3,9 +3,9 @@ title: "Section 408a - Expediting approval of modifications and alterations of p
 usc_title: 33
 usc_section: "408a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 408a"
-generated_at: "2026-12-20T13:09:21.374Z"
+generated_at: "2026-12-20T13:11:02.902Z"
 status: "active"
 ---
 

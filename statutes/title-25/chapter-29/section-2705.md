@@ -3,9 +3,9 @@ title: "Section 2705 - Powers of Chairman"
 usc_title: 25
 usc_section: "2705"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2705"
-generated_at: "2026-12-20T13:09:10.825Z"
+generated_at: "2026-12-20T13:10:48.711Z"
 status: "active"
 ---
 

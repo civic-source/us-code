@@ -3,9 +3,9 @@ title: "Section 3b - Contaminant standards or treatment technique guidelines"
 usc_title: 42
 usc_section: "3b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3b"
-generated_at: "2026-12-20T13:09:34.245Z"
+generated_at: "2026-12-20T13:11:15.642Z"
 status: "active"
 ---
 

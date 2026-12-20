@@ -3,9 +3,9 @@ title: "Section 11 - Transferred"
 usc_title: 42
 usc_section: "11"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11"
-generated_at: "2026-12-20T13:09:35.796Z"
+generated_at: "2026-12-20T13:11:17.209Z"
 status: "transferred"
 ---
 

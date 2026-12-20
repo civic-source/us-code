@@ -3,9 +3,9 @@ title: "Section 8729 - Re-lease of certain lands: lessee’s preferential right"
 usc_title: 10
 usc_section: "8729"
 chapter: 869
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8729"
-generated_at: "2026-12-20T13:08:52.002Z"
+generated_at: "2026-12-20T13:10:33.229Z"
 status: "active"
 ---
 

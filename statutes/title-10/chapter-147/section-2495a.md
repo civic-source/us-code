@@ -3,9 +3,9 @@ title: "Section 2495a - Overseas package stores: treatment of United States wine
 usc_title: 10
 usc_section: "2495a"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2495a"
-generated_at: "2026-12-20T13:08:51.527Z"
+generated_at: "2026-12-20T13:10:32.764Z"
 status: "active"
 ---
 

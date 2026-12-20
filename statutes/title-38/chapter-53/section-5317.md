@@ -3,9 +3,9 @@ title: "Section 5317 - Use of income information from other agencies: notice and
 usc_title: 38
 usc_section: "5317"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5317"
-generated_at: "2026-12-20T13:09:24.775Z"
+generated_at: "2026-12-20T13:11:06.799Z"
 status: "active"
 ---
 

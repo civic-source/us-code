@@ -3,9 +3,9 @@ title: "Section 9241a - Rebuttable presumption applicable to goods made with Nor
 usc_title: 22
 usc_section: "9241a"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9241a"
-generated_at: "2026-12-20T13:09:10.107Z"
+generated_at: "2026-12-20T13:10:52.208Z"
 status: "active"
 ---
 

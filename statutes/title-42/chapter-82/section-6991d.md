@@ -3,9 +3,9 @@ title: "Section 6991d - Inspections, monitoring, testing, and corrective action"
 usc_title: 42
 usc_section: "6991d"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6991d"
-generated_at: "2026-12-20T13:09:35.913Z"
+generated_at: "2026-12-20T13:11:17.327Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 756 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "756"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 756"
-generated_at: "2026-12-20T13:09:27.340Z"
+generated_at: "2026-12-20T13:11:09.360Z"
 status: "repealed"
 ---
 

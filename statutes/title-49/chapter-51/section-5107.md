@@ -3,9 +3,9 @@ title: "Section 5107 - Hazmat employee training requirements and grants"
 usc_title: 49
 usc_section: "5107"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5107"
-generated_at: "2026-12-20T13:09:42.470Z"
+generated_at: "2026-12-20T13:11:23.721Z"
 status: "active"
 ---
 

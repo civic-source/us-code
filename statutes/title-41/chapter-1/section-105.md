@@ -3,9 +3,9 @@ title: "Section 105 - Component"
 usc_title: 41
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 105"
-generated_at: "2026-12-20T13:09:27.796Z"
+generated_at: "2026-12-20T13:11:08.643Z"
 status: "active"
 ---
 

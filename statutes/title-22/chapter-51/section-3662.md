@@ -3,9 +3,9 @@ title: "Section 3662 - Appeals to Board; procedures"
 usc_title: 22
 usc_section: "3662"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3662"
-generated_at: "2026-12-20T13:09:09.856Z"
+generated_at: "2026-12-20T13:10:51.968Z"
 status: "active"
 ---
 

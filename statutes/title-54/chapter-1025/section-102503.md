@@ -3,9 +3,9 @@ title: "Section 102503 - Authority of Secretary"
 usc_title: 54
 usc_section: "102503"
 chapter: 1025
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 102503"
-generated_at: "2026-12-20T13:09:44.703Z"
+generated_at: "2026-12-20T13:11:26.078Z"
 status: "active"
 ---
 

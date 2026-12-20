@@ -3,9 +3,9 @@ title: "Section 101 - Definitions"
 usc_title: 11
 usc_section: "101"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 101"
-generated_at: "2026-12-20T13:08:54.082Z"
+generated_at: "2026-12-20T13:10:34.935Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 888 - Repealed. Pub. L. 86–707, title V, § 511(a)(1), Sept. 6
 usc_title: 22
 usc_section: "888"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 888"
-generated_at: "2026-12-20T13:09:09.472Z"
+generated_at: "2026-12-20T13:10:51.647Z"
 status: "repealed"
 ---
 

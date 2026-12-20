@@ -3,9 +3,9 @@ title: "Section 343 - Western Hemisphere Institute for Security Cooperation"
 usc_title: 10
 usc_section: "343"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 343"
-generated_at: "2026-12-20T13:08:51.007Z"
+generated_at: "2026-12-20T13:10:32.226Z"
 status: "active"
 ---
 

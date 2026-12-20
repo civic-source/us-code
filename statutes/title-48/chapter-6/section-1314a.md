@@ -3,9 +3,9 @@ title: "Section 1314a - Repealed. Pub. L. 87–845, § 26(b), Oct. 18, 1962, 76A
 usc_title: 48
 usc_section: "1314a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1314a"
-generated_at: "2026-12-20T13:09:38.685Z"
+generated_at: "2026-12-20T13:11:20.103Z"
 status: "repealed"
 ---
 

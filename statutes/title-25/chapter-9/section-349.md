@@ -3,9 +3,9 @@ title: "Section 349 - Patents in fee to allottees"
 usc_title: 25
 usc_section: "349"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 349"
-generated_at: "2026-12-20T13:09:10.693Z"
+generated_at: "2026-12-20T13:10:48.587Z"
 status: "active"
 ---
 

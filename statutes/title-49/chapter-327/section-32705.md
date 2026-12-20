@@ -3,9 +3,9 @@ title: "Section 32705 - Disclosure requirements on transfer of motor vehicles"
 usc_title: 49
 usc_section: "32705"
 chapter: 327
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32705"
-generated_at: "2026-12-20T13:09:42.730Z"
+generated_at: "2026-12-20T13:11:24.014Z"
 status: "active"
 ---
 

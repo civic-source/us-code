@@ -3,9 +3,9 @@ title: "Section 3775 - Settlement of claims"
 usc_title: 22
 usc_section: "3775"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3775"
-generated_at: "2026-12-20T13:09:09.864Z"
+generated_at: "2026-12-20T13:10:51.975Z"
 status: "active"
 ---
 

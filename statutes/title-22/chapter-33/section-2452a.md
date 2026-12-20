@@ -3,9 +3,9 @@ title: "Section 2452a - Exchange program with countries in transition from total
 usc_title: 22
 usc_section: "2452a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2452a"
-generated_at: "2026-12-20T13:09:09.705Z"
+generated_at: "2026-12-20T13:10:51.842Z"
 status: "active"
 ---
 

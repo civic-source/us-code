@@ -3,9 +3,9 @@ title: "Section 1523 - Actions to avoid acts detrimental to creditors"
 usc_title: 11
 usc_section: "1523"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1523"
-generated_at: "2026-12-20T13:08:54.173Z"
+generated_at: "2026-12-20T13:10:35.032Z"
 status: "active"
 ---
 

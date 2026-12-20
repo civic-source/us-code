@@ -3,9 +3,9 @@ title: "Section 1804 - Immigration parole fee"
 usc_title: 8
 usc_section: "1804"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1804"
-generated_at: "2026-12-20T13:08:45.399Z"
+generated_at: "2026-12-20T13:10:26.721Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8906 - Criteria for issuance of construction permit"
 usc_title: 40
 usc_section: "8906"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8906"
-generated_at: "2026-12-20T13:09:23.435Z"
+generated_at: "2026-12-20T13:11:07.274Z"
 status: "active"
 ---
 

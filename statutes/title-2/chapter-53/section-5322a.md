@@ -3,9 +3,9 @@ title: "Section 5322a - Allowance for compensation of interns in member offices"
 usc_title: 2
 usc_section: "5322a"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5322a"
-generated_at: "2026-12-20T13:08:42.308Z"
+generated_at: "2026-12-20T13:10:23.596Z"
 status: "active"
 ---
 

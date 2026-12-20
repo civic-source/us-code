@@ -3,9 +3,9 @@ title: "Section 1752 - Definitions"
 usc_title: 12
 usc_section: "1752"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1752"
-generated_at: "2026-12-20T13:08:55.515Z"
+generated_at: "2026-12-20T13:10:36.743Z"
 status: "active"
 ---
 

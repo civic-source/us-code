@@ -3,9 +3,9 @@ title: "Section 4201 - Definitions"
 usc_title: 33
 usc_section: "4201"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4201"
-generated_at: "2026-12-20T13:09:21.654Z"
+generated_at: "2026-12-20T13:11:03.182Z"
 status: "active"
 ---
 

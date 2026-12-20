@@ -3,9 +3,9 @@ title: "Section 1948 - Repealed. Pub. L. 104–127, title VI, §§ 615, 616(a), 
 usc_title: 7
 usc_section: "1948"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1948"
-generated_at: "2026-12-20T13:08:47.433Z"
+generated_at: "2026-12-20T13:10:28.801Z"
 status: "repealed"
 ---
 

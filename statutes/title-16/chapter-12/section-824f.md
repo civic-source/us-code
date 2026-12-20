@@ -3,9 +3,9 @@ title: "Section 824f - Ordering furnishing of adequate service"
 usc_title: 16
 usc_section: "824f"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824f"
-generated_at: "2026-12-20T13:09:04.907Z"
+generated_at: "2026-12-20T13:10:46.203Z"
 status: "active"
 ---
 

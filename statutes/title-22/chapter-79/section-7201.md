@@ -3,9 +3,9 @@ title: "Section 7201 - Definitions"
 usc_title: 22
 usc_section: "7201"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7201"
-generated_at: "2026-12-20T13:09:10.033Z"
+generated_at: "2026-12-20T13:10:52.122Z"
 status: "active"
 ---
 

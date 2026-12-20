@@ -3,9 +3,9 @@ title: "Section 6061 - Signing of returns and other documents"
 usc_title: 26
 usc_section: "6061"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6061"
-generated_at: "2026-12-20T13:09:17.829Z"
+generated_at: "2026-12-20T13:10:59.195Z"
 status: "active"
 ---
 

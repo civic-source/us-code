@@ -3,9 +3,9 @@ title: "Section 7263 - Capital fund"
 usc_title: 42
 usc_section: "7263"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7263"
-generated_at: "2026-12-20T13:09:35.932Z"
+generated_at: "2026-12-20T13:11:17.346Z"
 status: "active"
 ---
 

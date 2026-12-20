@@ -3,9 +3,9 @@ title: "Section 13643 - Regulations"
 usc_title: 42
 usc_section: "13643"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13643"
-generated_at: "2026-12-20T13:09:36.320Z"
+generated_at: "2026-12-20T13:11:17.771Z"
 status: "active"
 ---
 

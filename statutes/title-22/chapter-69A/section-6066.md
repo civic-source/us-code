@@ -3,9 +3,9 @@ title: "Section 6066 - Requirements for determining democratically elected gover
 usc_title: 22
 usc_section: "6066"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6066"
-generated_at: "2026-12-20T13:09:09.976Z"
+generated_at: "2026-12-20T13:10:52.072Z"
 status: "active"
 ---
 

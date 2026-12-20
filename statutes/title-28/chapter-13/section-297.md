@@ -3,9 +3,9 @@ title: "Section 297 - Assignment of judges to courts of the freely associated co
 usc_title: 28
 usc_section: "297"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 297"
-generated_at: "2026-12-20T13:09:12.649Z"
+generated_at: "2026-12-20T13:10:54.004Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1667d - Use of predoctoral psychology and psychiatry interns"
 usc_title: 25
 usc_section: "1667d"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1667d"
-generated_at: "2026-12-20T13:09:10.775Z"
+generated_at: "2026-12-20T13:10:48.665Z"
 status: "active"
 ---
 

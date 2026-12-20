@@ -3,9 +3,9 @@ title: "Section 2053 - Consumer Product Safety Commission"
 usc_title: 15
 usc_section: "2053"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2053"
-generated_at: "2026-12-20T13:08:57.547Z"
+generated_at: "2026-12-20T13:10:38.927Z"
 status: "active"
 ---
 

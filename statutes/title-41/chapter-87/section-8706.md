@@ -3,9 +3,9 @@ title: "Section 8706 - Civil actions"
 usc_title: 41
 usc_section: "8706"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 8706"
-generated_at: "2026-12-20T13:09:27.882Z"
+generated_at: "2026-12-20T13:11:08.721Z"
 status: "active"
 ---
 

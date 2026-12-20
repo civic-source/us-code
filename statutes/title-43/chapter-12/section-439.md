@@ -3,9 +3,9 @@ title: "Section 439 - Cultivation requirement as to entrymen"
 usc_title: 43
 usc_section: "439"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 439"
-generated_at: "2026-12-20T13:09:27.303Z"
+generated_at: "2026-12-20T13:11:09.326Z"
 status: "active"
 ---
 

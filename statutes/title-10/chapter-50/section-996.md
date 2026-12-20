@@ -3,9 +3,9 @@ title: "Section 996 - Individual Longitudinal Exposure Record"
 usc_title: 10
 usc_section: "996"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 996"
-generated_at: "2026-12-20T13:08:51.180Z"
+generated_at: "2026-12-20T13:10:32.419Z"
 status: "active"
 ---
 

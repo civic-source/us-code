@@ -3,9 +3,9 @@ title: "Section 60507 - Suspension of free passage through Saint Marys Falls Can
 usc_title: 46
 usc_section: "60507"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 60507"
-generated_at: "2026-12-20T13:09:41.082Z"
+generated_at: "2026-12-20T13:11:22.011Z"
 status: "active"
 ---
 

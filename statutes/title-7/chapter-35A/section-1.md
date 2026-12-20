@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 104–127, title I, § 145(e), Apr. 4, 199
 usc_title: 7
 usc_section: "1"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1"
-generated_at: "2026-12-20T13:08:47.339Z"
+generated_at: "2026-12-20T13:10:28.709Z"
 status: "repealed"
 ---
 

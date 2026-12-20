@@ -3,9 +3,9 @@ title: "Section 1400v - Omitted"
 usc_title: 42
 usc_section: "1400v"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1400v"
-generated_at: "2026-12-20T13:09:35.189Z"
+generated_at: "2026-12-20T13:11:16.604Z"
 status: "omitted"
 ---
 

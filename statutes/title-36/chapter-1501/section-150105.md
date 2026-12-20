@@ -3,9 +3,9 @@ title: "Section 150105 - Membership"
 usc_title: 36
 usc_section: "150105"
 chapter: 1501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150105"
-generated_at: "2026-12-20T13:09:25.350Z"
+generated_at: "2026-12-20T13:11:05.022Z"
 status: "active"
 ---
 

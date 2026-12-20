@@ -3,9 +3,9 @@ title: "Section 80n - Commission for the Museum of African Art"
 usc_title: 20
 usc_section: "80n"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80n"
-generated_at: "2026-12-20T13:09:01.602Z"
+generated_at: "2026-12-20T13:10:43.733Z"
 status: "active"
 ---
 

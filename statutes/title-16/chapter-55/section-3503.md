@@ -3,9 +3,9 @@ title: "Section 3503 - Establishment of John H. Chafee Coastal Barrier Resources
 usc_title: 16
 usc_section: "3503"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3503"
-generated_at: "2026-12-20T13:09:05.172Z"
+generated_at: "2026-12-20T13:10:46.448Z"
 status: "active"
 ---
 

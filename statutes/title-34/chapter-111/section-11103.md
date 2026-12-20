@@ -3,9 +3,9 @@ title: "Section 11103 - Definitions"
 usc_title: 34
 usc_section: "11103"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11103"
-generated_at: "2026-12-20T13:09:19.833Z"
+generated_at: "2026-12-20T13:11:01.532Z"
 status: "active"
 ---
 

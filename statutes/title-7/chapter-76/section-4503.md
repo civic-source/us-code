@@ -3,9 +3,9 @@ title: "Section 4503 - Issuance of orders"
 usc_title: 7
 usc_section: "4503"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 4503"
-generated_at: "2026-12-20T13:08:47.598Z"
+generated_at: "2026-12-20T13:10:28.966Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6592 - Wildfire risk reduction"
 usc_title: 16
 usc_section: "6592"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6592"
-generated_at: "2026-12-20T13:09:05.259Z"
+generated_at: "2026-12-20T13:10:46.536Z"
 status: "active"
 ---
 

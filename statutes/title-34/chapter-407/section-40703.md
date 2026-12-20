@@ -3,9 +3,9 @@ title: "Section 40703 - Collection and use of DNA identification information fro
 usc_title: 34
 usc_section: "40703"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 40703"
-generated_at: "2026-12-20T13:09:19.937Z"
+generated_at: "2026-12-20T13:11:01.639Z"
 status: "active"
 ---
 

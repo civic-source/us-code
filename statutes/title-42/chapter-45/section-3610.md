@@ -3,9 +3,9 @@ title: "Section 3610 - Administrative enforcement; preliminary matters"
 usc_title: 42
 usc_section: "3610"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3610"
-generated_at: "2026-12-20T13:09:35.617Z"
+generated_at: "2026-12-20T13:11:17.025Z"
 status: "active"
 ---
 

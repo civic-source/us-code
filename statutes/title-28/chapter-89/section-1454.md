@@ -3,9 +3,9 @@ title: "Section 1454 - Patent, plant variety protection, and copyright cases"
 usc_title: 28
 usc_section: "1454"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1454"
-generated_at: "2026-12-20T13:09:12.742Z"
+generated_at: "2026-12-20T13:10:54.100Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2533 - Covered misconduct in Coast Guard"
 usc_title: 14
 usc_section: "2533"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2533"
-generated_at: "2026-12-20T13:08:53.871Z"
+generated_at: "2026-12-20T13:10:35.386Z"
 status: "active"
 ---
 

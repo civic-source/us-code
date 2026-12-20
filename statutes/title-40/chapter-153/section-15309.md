@@ -3,9 +3,9 @@ title: "Section 15309 - Annual report"
 usc_title: 40
 usc_section: "15309"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 15309"
-generated_at: "2026-12-20T13:09:23.462Z"
+generated_at: "2026-12-20T13:11:07.301Z"
 status: "active"
 ---
 

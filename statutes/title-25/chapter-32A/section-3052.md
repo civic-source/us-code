@@ -3,9 +3,9 @@ title: "Section 3052 - Definitions"
 usc_title: 25
 usc_section: "3052"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3052"
-generated_at: "2026-12-20T13:09:10.837Z"
+generated_at: "2026-12-20T13:10:48.723Z"
 status: "active"
 ---
 

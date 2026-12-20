@@ -3,9 +3,9 @@ title: "Section 121a - Repealed. Pub. L. 105–275, title I, § 6(h)(1), Oct. 21
 usc_title: 2
 usc_section: "121a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 121a"
-generated_at: "2026-12-20T13:08:42.128Z"
+generated_at: "2026-12-20T13:10:23.419Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3303b - Reports"
 usc_title: 33
 usc_section: "3303b"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3303b"
-generated_at: "2026-12-20T13:09:21.634Z"
+generated_at: "2026-12-20T13:11:03.163Z"
 status: "active"
 ---
 

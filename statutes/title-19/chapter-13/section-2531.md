@@ -3,9 +3,9 @@ title: "Section 2531 - Certain standards-related activities"
 usc_title: 19
 usc_section: "2531"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2531"
-generated_at: "2026-12-20T13:09:00.296Z"
+generated_at: "2026-12-20T13:10:42.387Z"
 status: "active"
 ---
 

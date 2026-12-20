@@ -3,9 +3,9 @@ title: "Section 2866a - Risk-based approach to water management and water securi
 usc_title: 10
 usc_section: "2866a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2866a"
-generated_at: "2026-12-20T13:08:51.629Z"
+generated_at: "2026-12-20T13:10:32.867Z"
 status: "active"
 ---
 

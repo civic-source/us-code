@@ -3,9 +3,9 @@ title: "Section 133 - Provider requirements with respect to disclosure on patien
 usc_title: 42
 usc_section: "133"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 133"
-generated_at: "2026-12-20T13:09:34.357Z"
+generated_at: "2026-12-20T13:11:15.752Z"
 status: "active"
 ---
 

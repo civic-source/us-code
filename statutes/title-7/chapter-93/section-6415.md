@@ -3,9 +3,9 @@ title: "Section 6415 - Amendments"
 usc_title: 7
 usc_section: "6415"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6415"
-generated_at: "2026-12-20T13:08:47.643Z"
+generated_at: "2026-12-20T13:10:29.012Z"
 status: "active"
 ---
 

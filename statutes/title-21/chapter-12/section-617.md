@@ -3,9 +3,9 @@ title: "Section 617 - Clearance prohibited to vessel carrying meat for export wi
 usc_title: 21
 usc_section: "617"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 617"
-generated_at: "2026-12-20T13:09:07.926Z"
+generated_at: "2026-12-20T13:10:50.170Z"
 status: "active"
 ---
 

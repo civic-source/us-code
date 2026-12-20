@@ -3,9 +3,9 @@ title: "Section 1711 - Misappropriation of postal funds"
 usc_title: 18
 usc_section: "1711"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1711"
-generated_at: "2026-12-20T13:09:02.854Z"
+generated_at: "2026-12-20T13:10:41.336Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1448 - Assistance to certain institutions abroad founded or spon
 usc_title: 22
 usc_section: "1448"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1448"
-generated_at: "2026-12-20T13:09:09.489Z"
+generated_at: "2026-12-20T13:10:51.660Z"
 status: "active"
 ---
 

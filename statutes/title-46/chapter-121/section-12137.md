@@ -3,9 +3,9 @@ title: "Section 12137 - Recording of vessels built in the United States"
 usc_title: 46
 usc_section: "12137"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12137"
-generated_at: "2026-12-20T13:09:40.954Z"
+generated_at: "2026-12-20T13:11:21.878Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 78h - Restrictions on borrowing and lending by members, brokers,
 usc_title: 15
 usc_section: "78h"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78h"
-generated_at: "2026-12-20T13:08:57.171Z"
+generated_at: "2026-12-20T13:10:38.508Z"
 status: "active"
 ---
 

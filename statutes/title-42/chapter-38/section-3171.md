@@ -3,9 +3,9 @@ title: "Section 3171 - Designation of economic development districts"
 usc_title: 42
 usc_section: "3171"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3171"
-generated_at: "2026-12-20T13:09:35.591Z"
+generated_at: "2026-12-20T13:11:16.998Z"
 status: "active"
 ---
 

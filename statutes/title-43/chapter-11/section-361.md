@@ -3,9 +3,9 @@ title: "Section 361 - Authority to explore for, develop, and mark water holes, e
 usc_title: 43
 usc_section: "361"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 361"
-generated_at: "2026-12-20T13:09:27.278Z"
+generated_at: "2026-12-20T13:11:09.298Z"
 status: "active"
 ---
 

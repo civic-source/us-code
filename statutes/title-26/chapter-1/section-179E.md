@@ -3,9 +3,9 @@ title: "Section 179E - Election to expense advanced mine safety equipment"
 usc_title: 26
 usc_section: "179E"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 179E"
-generated_at: "2026-12-20T13:09:17.075Z"
+generated_at: "2026-12-20T13:10:58.421Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6812 - Purposes"
 usc_title: 20
 usc_section: "6812"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6812"
-generated_at: "2026-12-20T13:09:01.986Z"
+generated_at: "2026-12-20T13:10:44.222Z"
 status: "active"
 ---
 

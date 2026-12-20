@@ -3,9 +3,9 @@ title: "Section 6057 - Annual registration, etc."
 usc_title: 26
 usc_section: "6057"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6057"
-generated_at: "2026-12-20T13:09:17.828Z"
+generated_at: "2026-12-20T13:10:59.193Z"
 status: "active"
 ---
 

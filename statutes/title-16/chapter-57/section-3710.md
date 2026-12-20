@@ -3,9 +3,9 @@ title: "Section 3710 - Limitation on authority"
 usc_title: 16
 usc_section: "3710"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3710"
-generated_at: "2026-12-20T13:09:05.180Z"
+generated_at: "2026-12-20T13:10:46.456Z"
 status: "active"
 ---
 

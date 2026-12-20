@@ -3,9 +3,9 @@ title: "Section 11904 - Unlawful disclosure of information"
 usc_title: 49
 usc_section: "11904"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11904"
-generated_at: "2026-12-20T13:09:42.561Z"
+generated_at: "2026-12-20T13:11:23.814Z"
 status: "active"
 ---
 

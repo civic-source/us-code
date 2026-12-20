@@ -3,9 +3,9 @@ title: "Section 1231d - Parental involvement and dissemination"
 usc_title: 20
 usc_section: "1231d"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1231d"
-generated_at: "2026-12-20T13:09:01.840Z"
+generated_at: "2026-12-20T13:10:44.050Z"
 status: "active"
 ---
 

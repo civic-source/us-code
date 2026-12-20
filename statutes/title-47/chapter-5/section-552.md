@@ -3,9 +3,9 @@ title: "Section 552 - Consumer protection and customer service"
 usc_title: 47
 usc_section: "552"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 552"
-generated_at: "2026-12-20T13:09:39.186Z"
+generated_at: "2026-12-20T13:11:22.384Z"
 status: "active"
 ---
 

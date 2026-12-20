@@ -3,9 +3,9 @@ title: "Section 5393 - Ban on certain activities by senior executives and direct
 usc_title: 12
 usc_section: "5393"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5393"
-generated_at: "2026-12-20T13:08:55.784Z"
+generated_at: "2026-12-20T13:10:37.011Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6302 - General provisions"
 usc_title: 5
 usc_section: "6302"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6302"
-generated_at: "2026-12-20T13:08:43.477Z"
+generated_at: "2026-12-20T13:10:24.829Z"
 status: "active"
 ---
 

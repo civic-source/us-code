@@ -3,9 +3,9 @@ title: "Section 12705a - Purposes of Removal of Regulatory Barriers to Affordabl
 usc_title: 42
 usc_section: "12705a"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12705a"
-generated_at: "2026-12-20T13:09:36.272Z"
+generated_at: "2026-12-20T13:11:17.724Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103 - Traveling expenses"
 usc_title: 3
 usc_section: "103"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 103"
-generated_at: "2026-12-20T13:08:41.502Z"
+generated_at: "2026-12-20T13:10:22.901Z"
 status: "active"
 ---
 

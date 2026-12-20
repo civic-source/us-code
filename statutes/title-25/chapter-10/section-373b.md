@@ -3,9 +3,9 @@ title: "Section 373b - Restricted estate or homestead on the public domain"
 usc_title: 25
 usc_section: "373b"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 373b"
-generated_at: "2026-12-20T13:09:10.695Z"
+generated_at: "2026-12-20T13:10:48.589Z"
 status: "active"
 ---
 

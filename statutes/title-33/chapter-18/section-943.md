@@ -3,9 +3,9 @@ title: "Section 943 - Repealed. Pub. L. 89–348, § 1(15), Nov. 8, 1965, 79 Sta
 usc_title: 33
 usc_section: "943"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 943"
-generated_at: "2026-12-20T13:09:21.457Z"
+generated_at: "2026-12-20T13:11:02.985Z"
 status: "repealed"
 ---
 

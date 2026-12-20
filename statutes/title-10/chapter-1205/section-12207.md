@@ -3,9 +3,9 @@ title: "Section 12207 - Commissioned officers: service credit upon original appo
 usc_title: 10
 usc_section: "12207"
 chapter: 1205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12207"
-generated_at: "2026-12-20T13:08:52.112Z"
+generated_at: "2026-12-20T13:10:33.341Z"
 status: "active"
 ---
 

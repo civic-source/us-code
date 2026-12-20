@@ -3,9 +3,9 @@ title: "Section 1104 - Negotiation of contract"
 usc_title: 40
 usc_section: "1104"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 1104"
-generated_at: "2026-12-20T13:09:23.385Z"
+generated_at: "2026-12-20T13:11:07.221Z"
 status: "active"
 ---
 

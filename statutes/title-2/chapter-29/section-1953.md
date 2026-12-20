@@ -3,9 +3,9 @@ title: "Section 1953 - Tax treatment of Fund"
 usc_title: 2
 usc_section: "1953"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1953"
-generated_at: "2026-12-20T13:08:42.257Z"
+generated_at: "2026-12-20T13:10:23.543Z"
 status: "active"
 ---
 

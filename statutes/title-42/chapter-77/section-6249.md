@@ -3,9 +3,9 @@ title: "Section 6249 - Contracting for petroleum product and facilities"
 usc_title: 42
 usc_section: "6249"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6249"
-generated_at: "2026-12-20T13:09:35.824Z"
+generated_at: "2026-12-20T13:11:17.237Z"
 status: "active"
 ---
 

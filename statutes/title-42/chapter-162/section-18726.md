@@ -3,9 +3,9 @@ title: "Section 18726 - Savings provision"
 usc_title: 42
 usc_section: "18726"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18726"
-generated_at: "2026-12-20T13:09:36.477Z"
+generated_at: "2026-12-20T13:11:17.928Z"
 status: "active"
 ---
 

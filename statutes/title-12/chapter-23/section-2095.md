@@ -3,9 +3,9 @@ title: "Section 2095 - Repealed. Pub. L. 100–399, title IV, § 401(v), Aug. 17
 usc_title: 12
 usc_section: "2095"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2095"
-generated_at: "2026-12-20T13:08:55.627Z"
+generated_at: "2026-12-20T13:10:36.856Z"
 status: "repealed"
 ---
 

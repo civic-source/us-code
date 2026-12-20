@@ -3,9 +3,9 @@ title: "Section 361e - Payment of allotments to State agricultural experiment st
 usc_title: 7
 usc_section: "361e"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 361e"
-generated_at: "2026-12-20T13:08:47.225Z"
+generated_at: "2026-12-20T13:10:28.592Z"
 status: "active"
 ---
 

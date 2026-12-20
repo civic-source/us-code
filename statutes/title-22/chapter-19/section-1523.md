@@ -3,9 +3,9 @@ title: "Section 1523 - Repealed. Oct. 26, 1951, ch. 575, title III, § 305, 65 S
 usc_title: 22
 usc_section: "1523"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1523"
-generated_at: "2026-12-20T13:09:09.503Z"
+generated_at: "2026-12-20T13:10:51.670Z"
 status: "repealed"
 ---
 

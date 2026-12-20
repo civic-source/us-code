@@ -3,9 +3,9 @@ title: "Section 594 - Powers and duties of the Conference"
 usc_title: 5
 usc_section: "594"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 594"
-generated_at: "2026-12-20T13:08:43.253Z"
+generated_at: "2026-12-20T13:10:24.601Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 251 - Reissue of defective patents"
 usc_title: 35
 usc_section: "251"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 251"
-generated_at: "2026-12-20T13:09:20.776Z"
+generated_at: "2026-12-20T13:11:00.842Z"
 status: "active"
 ---
 

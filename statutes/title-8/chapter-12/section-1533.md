@@ -3,9 +3,9 @@ title: "Section 1533 - Removal court procedure"
 usc_title: 8
 usc_section: "1533"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1533"
-generated_at: "2026-12-20T13:08:45.384Z"
+generated_at: "2026-12-20T13:10:26.704Z"
 status: "active"
 ---
 

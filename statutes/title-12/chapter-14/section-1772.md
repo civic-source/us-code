@@ -3,9 +3,9 @@ title: "Section 1772 - Territorial application of chapter"
 usc_title: 12
 usc_section: "1772"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1772"
-generated_at: "2026-12-20T13:08:55.522Z"
+generated_at: "2026-12-20T13:10:36.751Z"
 status: "active"
 ---
 

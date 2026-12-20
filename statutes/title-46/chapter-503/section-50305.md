@@ -3,9 +3,9 @@ title: "Section 50305 - Appointment of trustee or receiver and operation of vess
 usc_title: 46
 usc_section: "50305"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50305"
-generated_at: "2026-12-20T13:09:41.002Z"
+generated_at: "2026-12-20T13:11:21.928Z"
 status: "active"
 ---
 

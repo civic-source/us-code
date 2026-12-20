@@ -3,9 +3,9 @@ title: "Section 5340 - Apportionments based on growing States and high density S
 usc_title: 49
 usc_section: "5340"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5340"
-generated_at: "2026-12-20T13:09:42.534Z"
+generated_at: "2026-12-20T13:11:23.786Z"
 status: "active"
 ---
 

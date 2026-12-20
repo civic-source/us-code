@@ -3,9 +3,9 @@ title: "Section 292t - Individuals from disadvantaged backgrounds"
 usc_title: 42
 usc_section: "292t"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292t"
-generated_at: "2026-12-20T13:09:34.161Z"
+generated_at: "2026-12-20T13:11:15.565Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2104 - Publication of list of works of art, historical objects, 
 usc_title: 2
 usc_section: "2104"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2104"
-generated_at: "2026-12-20T13:08:42.271Z"
+generated_at: "2026-12-20T13:10:23.559Z"
 status: "active"
 ---
 

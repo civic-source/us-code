@@ -3,9 +3,9 @@ title: "Section 12664 - Repealed. Pub. L. 111–13, title I, § 1831(a), Apr. 21
 usc_title: 42
 usc_section: "12664"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12664"
-generated_at: "2026-12-20T13:09:36.269Z"
+generated_at: "2026-12-20T13:11:17.721Z"
 status: "repealed"
 ---
 

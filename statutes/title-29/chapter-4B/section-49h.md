@@ -3,9 +3,9 @@ title: "Section 49h - Fiscal controls and accounting procedures"
 usc_title: 29
 usc_section: "49h"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 49h"
-generated_at: "2026-12-20T13:09:13.755Z"
+generated_at: "2026-12-20T13:10:54.778Z"
 status: "active"
 ---
 

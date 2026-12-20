@@ -3,9 +3,9 @@ title: "Section 1681b - Enforcement"
 usc_title: 19
 usc_section: "1681b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1681b"
-generated_at: "2026-12-20T13:09:00.200Z"
+generated_at: "2026-12-20T13:10:42.292Z"
 status: "active"
 ---
 

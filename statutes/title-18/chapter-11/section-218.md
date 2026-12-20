@@ -3,9 +3,9 @@ title: "Section 218 - Voiding transactions in violation of chapter; recovery by 
 usc_title: 18
 usc_section: "218"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 218"
-generated_at: "2026-12-20T13:09:02.750Z"
+generated_at: "2026-12-20T13:10:41.232Z"
 status: "active"
 ---
 

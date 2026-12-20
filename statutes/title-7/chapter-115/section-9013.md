@@ -3,9 +3,9 @@ title: "Section 9013 - Payment yields"
 usc_title: 7
 usc_section: "9013"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9013"
-generated_at: "2026-12-20T13:08:47.753Z"
+generated_at: "2026-12-20T13:10:29.116Z"
 status: "active"
 ---
 

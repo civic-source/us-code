@@ -3,9 +3,9 @@ title: "Section 31315 - Waivers, exemptions, and pilot programs"
 usc_title: 49
 usc_section: "31315"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31315"
-generated_at: "2026-12-20T13:09:42.718Z"
+generated_at: "2026-12-20T13:11:23.998Z"
 status: "active"
 ---
 

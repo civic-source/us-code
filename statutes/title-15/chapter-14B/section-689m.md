@@ -3,9 +3,9 @@ title: "Section 689m - Additional penalties for noncompliance"
 usc_title: 15
 usc_section: "689m"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 689m"
-generated_at: "2026-12-20T13:08:57.395Z"
+generated_at: "2026-12-20T13:10:38.772Z"
 status: "active"
 ---
 

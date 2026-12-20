@@ -3,9 +3,9 @@ title: "Section 3865b - Agricultural land easements"
 usc_title: 16
 usc_section: "3865b"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3865b"
-generated_at: "2026-12-20T13:09:05.208Z"
+generated_at: "2026-12-20T13:10:46.483Z"
 status: "active"
 ---
 

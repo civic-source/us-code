@@ -3,9 +3,9 @@ title: "Section 343a - Naval radio station, Seawall, Maine, as addition to park"
 usc_title: 16
 usc_section: "343a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 343a"
-generated_at: "2026-12-20T13:09:04.526Z"
+generated_at: "2026-12-20T13:10:45.848Z"
 status: "active"
 ---
 

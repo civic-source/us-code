@@ -3,9 +3,9 @@ title: "Section 1070h - Repealed. Pub. L. 117–103, div. R, § 103(c)(2), Mar. 
 usc_title: 20
 usc_section: "1070h"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1070h"
-generated_at: "2026-12-20T13:09:01.705Z"
+generated_at: "2026-12-20T13:10:43.872Z"
 status: "repealed"
 ---
 

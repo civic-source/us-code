@@ -3,9 +3,9 @@ title: "Section 1403 - Pesticide analytical methods"
 usc_title: 21
 usc_section: "1403"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1403"
-generated_at: "2026-12-20T13:09:07.978Z"
+generated_at: "2026-12-20T13:10:50.220Z"
 status: "active"
 ---
 

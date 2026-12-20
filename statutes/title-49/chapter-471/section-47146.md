@@ -3,9 +3,9 @@ title: "Section 47146 - General aviation program runway extension pilot program"
 usc_title: 49
 usc_section: "47146"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47146"
-generated_at: "2026-12-20T13:09:43.042Z"
+generated_at: "2026-12-20T13:11:24.282Z"
 status: "active"
 ---
 

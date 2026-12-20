@@ -3,9 +3,9 @@ title: "Section 620h - Saving provisions"
 usc_title: 43
 usc_section: "620h"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 620h"
-generated_at: "2026-12-20T13:09:27.333Z"
+generated_at: "2026-12-20T13:11:09.351Z"
 status: "active"
 ---
 

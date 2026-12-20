@@ -3,9 +3,9 @@ title: "Section 8622 - Naval Historical Center Fund: references to Fund"
 usc_title: 10
 usc_section: "8622"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8622"
-generated_at: "2026-12-20T13:08:51.982Z"
+generated_at: "2026-12-20T13:10:33.212Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12 - Public disclosure"
 usc_title: 7
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 12"
-generated_at: "2026-12-20T13:08:47.149Z"
+generated_at: "2026-12-20T13:10:28.516Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10504 - Chief of National Guard Bureau: annual reports"
 usc_title: 10
 usc_section: "10504"
 chapter: 1011
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10504"
-generated_at: "2026-12-20T13:08:52.098Z"
+generated_at: "2026-12-20T13:10:33.328Z"
 status: "active"
 ---
 

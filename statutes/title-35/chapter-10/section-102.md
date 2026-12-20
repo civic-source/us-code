@@ -3,9 +3,9 @@ title: "Section 102 - Conditions for patentability; novelty"
 usc_title: 35
 usc_section: "102"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 102"
-generated_at: "2026-12-20T13:09:20.760Z"
+generated_at: "2026-12-20T13:11:00.825Z"
 status: "active"
 ---
 

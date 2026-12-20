@@ -3,9 +3,9 @@ title: "Section 8442 - Rights of a widow or widower"
 usc_title: 5
 usc_section: "8442"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8442"
-generated_at: "2026-12-20T13:08:43.600Z"
+generated_at: "2026-12-20T13:10:25.009Z"
 status: "active"
 ---
 

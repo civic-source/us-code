@@ -3,9 +3,9 @@ title: "Section 18940 - Dr. David Satcher Cybersecurity Education Grant Program"
 usc_title: 42
 usc_section: "18940"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18940"
-generated_at: "2026-12-20T13:09:36.488Z"
+generated_at: "2026-12-20T13:11:17.941Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8475 - Acceptance of guarantees with gifts for major projects"
 usc_title: 10
 usc_section: "8475"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8475"
-generated_at: "2026-12-20T13:08:51.971Z"
+generated_at: "2026-12-20T13:10:33.198Z"
 status: "active"
 ---
 

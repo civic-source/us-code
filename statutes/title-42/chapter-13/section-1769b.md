@@ -3,9 +3,9 @@ title: "Section 1769b - Department of Defense overseas dependents’ schools"
 usc_title: 42
 usc_section: "1769b"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1769b"
-generated_at: "2026-12-20T13:09:35.331Z"
+generated_at: "2026-12-20T13:11:16.745Z"
 status: "active"
 ---
 

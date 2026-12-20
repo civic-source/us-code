@@ -3,9 +3,9 @@ title: "Section 1501 - Purposes"
 usc_title: 2
 usc_section: "1501"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1501"
-generated_at: "2026-12-20T13:08:42.236Z"
+generated_at: "2026-12-20T13:10:23.518Z"
 status: "active"
 ---
 

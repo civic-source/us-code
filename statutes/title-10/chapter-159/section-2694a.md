@@ -3,9 +3,9 @@ title: "Section 2694a - Conveyance of surplus real property for natural resource
 usc_title: 10
 usc_section: "2694a"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2694a"
-generated_at: "2026-12-20T13:08:51.580Z"
+generated_at: "2026-12-20T13:10:32.815Z"
 status: "active"
 ---
 

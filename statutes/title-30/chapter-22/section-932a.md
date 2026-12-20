@@ -3,9 +3,9 @@ title: "Section 932a - Appointment of qualified individuals to hear and determin
 usc_title: 30
 usc_section: "932a"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 932a"
-generated_at: "2026-12-20T13:09:13.047Z"
+generated_at: "2026-12-20T13:10:55.437Z"
 status: "active"
 ---
 

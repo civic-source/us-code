@@ -3,9 +3,9 @@ title: "Section 68b - Misbranded wool products"
 usc_title: 15
 usc_section: "68b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 68b"
-generated_at: "2026-12-20T13:08:57.131Z"
+generated_at: "2026-12-20T13:10:38.460Z"
 status: "active"
 ---
 

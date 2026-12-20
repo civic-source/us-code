@@ -3,9 +3,9 @@ title: "Section 2218 - Fee for administering or taking oaths, affirmations, and 
 usc_title: 7
 usc_section: "2218"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2218"
-generated_at: "2026-12-20T13:08:47.529Z"
+generated_at: "2026-12-20T13:10:28.898Z"
 status: "active"
 ---
 

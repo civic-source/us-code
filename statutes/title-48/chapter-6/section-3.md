@@ -3,9 +3,9 @@ title: "Section 3 - Repealed. Sept. 26, 1950, ch. 1049, § 13(2), 64 Stat. 1043"
 usc_title: 48
 usc_section: "3"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 3"
-generated_at: "2026-12-20T13:09:38.686Z"
+generated_at: "2026-12-20T13:11:20.103Z"
 status: "repealed"
 ---
 

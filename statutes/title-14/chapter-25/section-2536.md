@@ -3,9 +3,9 @@ title: "Section 2536 - Notification of changes to Uniform Code of Military Justi
 usc_title: 14
 usc_section: "2536"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2536"
-generated_at: "2026-12-20T13:08:53.872Z"
+generated_at: "2026-12-20T13:10:35.387Z"
 status: "active"
 ---
 

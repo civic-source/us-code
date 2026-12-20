@@ -3,9 +3,9 @@ title: "Section 192 - Omitted"
 usc_title: 20
 usc_section: "192"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 192"
-generated_at: "2026-12-20T13:09:01.620Z"
+generated_at: "2026-12-20T13:10:43.750Z"
 status: "omitted"
 ---
 

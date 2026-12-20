@@ -3,9 +3,9 @@ title: "Section 761 - Congressional declaration of purpose"
 usc_title: 15
 usc_section: "761"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 761"
-generated_at: "2026-12-20T13:08:57.424Z"
+generated_at: "2026-12-20T13:10:38.801Z"
 status: "active"
 ---
 

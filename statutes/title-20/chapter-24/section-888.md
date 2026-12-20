@@ -3,9 +3,9 @@ title: "Section 888 - Repealed. Pub. L. 91–230, title IV, § 401(e)(1), Apr. 1
 usc_title: 20
 usc_section: "888"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 888"
-generated_at: "2026-12-20T13:09:01.633Z"
+generated_at: "2026-12-20T13:10:43.770Z"
 status: "repealed"
 ---
 

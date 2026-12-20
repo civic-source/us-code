@@ -3,9 +3,9 @@ title: "Section 7351 - Gifts to superiors"
 usc_title: 5
 usc_section: "7351"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7351"
-generated_at: "2026-12-20T13:08:43.504Z"
+generated_at: "2026-12-20T13:10:24.859Z"
 status: "active"
 ---
 

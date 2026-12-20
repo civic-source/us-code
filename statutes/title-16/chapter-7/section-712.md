@@ -3,9 +3,9 @@ title: "Section 712 - Treaty and convention implementing regulations; seasonal t
 usc_title: 16
 usc_section: "712"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 712"
-generated_at: "2026-12-20T13:09:04.854Z"
+generated_at: "2026-12-20T13:10:46.161Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 68 - Repealed. Oct. 10, 1940, ch. 851, § 4, 54 Stat. 1111"
 usc_title: 20
 usc_section: "68"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 68"
-generated_at: "2026-12-20T13:09:01.594Z"
+generated_at: "2026-12-20T13:10:43.721Z"
 status: "repealed"
 ---
 

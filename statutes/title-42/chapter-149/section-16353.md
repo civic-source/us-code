@@ -3,9 +3,9 @@ title: "Section 16353 - Merit review of proposals"
 usc_title: 42
 usc_section: "16353"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16353"
-generated_at: "2026-12-20T13:09:36.393Z"
+generated_at: "2026-12-20T13:11:17.844Z"
 status: "active"
 ---
 

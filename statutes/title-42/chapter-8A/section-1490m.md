@@ -3,9 +3,9 @@ title: "Section 1490m - Housing preservation grants"
 usc_title: 42
 usc_section: "1490m"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490m"
-generated_at: "2026-12-20T13:09:35.277Z"
+generated_at: "2026-12-20T13:11:16.689Z"
 status: "active"
 ---
 

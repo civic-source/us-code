@@ -3,9 +3,9 @@ title: "Section 1264 - Decisions of regulatory authority and appeals"
 usc_title: 30
 usc_section: "1264"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1264"
-generated_at: "2026-12-20T13:09:13.072Z"
+generated_at: "2026-12-20T13:10:55.463Z"
 status: "active"
 ---
 

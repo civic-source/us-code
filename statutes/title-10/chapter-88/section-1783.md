@@ -3,9 +3,9 @@ title: "Section 1783 - Family members serving on advisory committees"
 usc_title: 10
 usc_section: "1783"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1783"
-generated_at: "2026-12-20T13:08:51.406Z"
+generated_at: "2026-12-20T13:10:32.640Z"
 status: "active"
 ---
 

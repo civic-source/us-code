@@ -3,9 +3,9 @@ title: "Section 8501 - Definitions"
 usc_title: 5
 usc_section: "8501"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8501"
-generated_at: "2026-12-20T13:08:43.610Z"
+generated_at: "2026-12-20T13:10:25.016Z"
 status: "active"
 ---
 

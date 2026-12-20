@@ -3,9 +3,9 @@ title: "Section 1366 - Pass-thru of items to shareholders"
 usc_title: 26
 usc_section: "1366"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1366"
-generated_at: "2026-12-20T13:09:17.497Z"
+generated_at: "2026-12-20T13:10:58.894Z"
 status: "active"
 ---
 

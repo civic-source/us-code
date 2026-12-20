@@ -3,9 +3,9 @@ title: "Section 426m - Collection and removal of drift and debris from publicly 
 usc_title: 33
 usc_section: "426m"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 426m"
-generated_at: "2026-12-20T13:09:21.381Z"
+generated_at: "2026-12-20T13:11:02.909Z"
 status: "active"
 ---
 

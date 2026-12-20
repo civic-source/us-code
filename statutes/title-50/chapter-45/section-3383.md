@@ -3,9 +3,9 @@ title: "Section 3383 - National Counterintelligence and Security Center"
 usc_title: 50
 usc_section: "3383"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3383"
-generated_at: "2026-12-20T13:09:40.292Z"
+generated_at: "2026-12-20T13:11:21.149Z"
 status: "active"
 ---
 

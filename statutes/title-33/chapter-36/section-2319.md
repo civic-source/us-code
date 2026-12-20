@@ -3,9 +3,9 @@ title: "Section 2319 - Reservoir management"
 usc_title: 33
 usc_section: "2319"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2319"
-generated_at: "2026-12-20T13:09:21.591Z"
+generated_at: "2026-12-20T13:11:03.121Z"
 status: "active"
 ---
 

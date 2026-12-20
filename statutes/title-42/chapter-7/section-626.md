@@ -3,9 +3,9 @@ title: "Section 626 - Research, training, or demonstration projects"
 usc_title: 42
 usc_section: "626"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 626"
-generated_at: "2026-12-20T13:09:34.551Z"
+generated_at: "2026-12-20T13:11:15.903Z"
 status: "active"
 ---
 

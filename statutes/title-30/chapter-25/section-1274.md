@@ -3,9 +3,9 @@ title: "Section 1274 - Public agencies, public utilities, and public corporation
 usc_title: 30
 usc_section: "1274"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1274"
-generated_at: "2026-12-20T13:09:13.075Z"
+generated_at: "2026-12-20T13:10:55.466Z"
 status: "active"
 ---
 

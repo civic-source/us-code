@@ -3,9 +3,9 @@ title: "Section 7687 - Sale of excess, obsolete, or unserviceable ammunition and
 usc_title: 10
 usc_section: "7687"
 chapter: 773
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7687"
-generated_at: "2026-12-20T13:08:51.906Z"
+generated_at: "2026-12-20T13:10:33.136Z"
 status: "active"
 ---
 

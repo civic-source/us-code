@@ -3,9 +3,9 @@ title: "Section 1337 - Commerce and antitrust regulations; amount in controversy
 usc_title: 28
 usc_section: "1337"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1337"
-generated_at: "2026-12-20T13:09:12.731Z"
+generated_at: "2026-12-20T13:10:54.086Z"
 status: "active"
 ---
 

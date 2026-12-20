@@ -3,9 +3,9 @@ title: "Section 164 - Construction of provisions"
 usc_title: 29
 usc_section: "164"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 164"
-generated_at: "2026-12-20T13:09:13.762Z"
+generated_at: "2026-12-20T13:10:54.785Z"
 status: "active"
 ---
 
