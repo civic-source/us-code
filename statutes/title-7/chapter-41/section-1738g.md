@@ -3,9 +3,9 @@ title: "Section 1738g - Enterprise for the Americas environmental funds"
 usc_title: 7
 usc_section: "1738g"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1738g"
-generated_at: "2026-12-20T13:10:28.778Z"
+generated_at: "2026-12-20T13:12:12.482Z"
 status: "active"
 ---
 

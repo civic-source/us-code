@@ -3,9 +3,9 @@ title: "Section 5104 - Decisions and notices of decisions"
 usc_title: 38
 usc_section: "5104"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5104"
-generated_at: "2026-12-20T13:11:06.788Z"
+generated_at: "2026-12-20T13:12:50.043Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1655 - Requirement for Department of Defense to adopt an acquisi
 usc_title: 42
 usc_section: "1655"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1655"
-generated_at: "2026-12-20T13:11:16.711Z"
+generated_at: "2026-12-20T13:13:00.087Z"
 status: "active"
 ---
 

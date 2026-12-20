@@ -3,9 +3,9 @@ title: "Section 744 - Investigations; fish propagation; investigations of damage
 usc_title: 16
 usc_section: "744"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 744"
-generated_at: "2026-12-20T13:10:46.175Z"
+generated_at: "2026-12-20T13:12:29.392Z"
 status: "active"
 ---
 

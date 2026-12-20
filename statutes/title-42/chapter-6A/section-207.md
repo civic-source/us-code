@@ -3,9 +3,9 @@ title: "Section 207 - Grades, ranks, and titles of commissioned corps"
 usc_title: 42
 usc_section: "207"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 207"
-generated_at: "2026-12-20T13:11:15.270Z"
+generated_at: "2026-12-20T13:12:58.740Z"
 status: "active"
 ---
 

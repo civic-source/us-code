@@ -3,9 +3,9 @@ title: "Section 2877 - Repealed. Pub. L. 103–236, title III, § 310(e), Apr. 3
 usc_title: 22
 usc_section: "2877"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2877"
-generated_at: "2026-12-20T13:10:51.945Z"
+generated_at: "2026-12-20T13:12:35.137Z"
 status: "repealed"
 ---
 

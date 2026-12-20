@@ -3,9 +3,9 @@ title: "Section 3555 - Annual independent evaluation"
 usc_title: 44
 usc_section: "3555"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3555"
-generated_at: "2026-12-20T13:11:09.820Z"
+generated_at: "2026-12-20T13:12:52.912Z"
 status: "active"
 ---
 

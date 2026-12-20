@@ -3,9 +3,9 @@ title: "Section 47136 - Zero-emission airport vehicles and infrastructure"
 usc_title: 49
 usc_section: "47136"
 chapter: 471
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47136"
-generated_at: "2026-12-20T13:11:24.279Z"
+generated_at: "2026-12-20T13:13:07.784Z"
 status: "active"
 ---
 

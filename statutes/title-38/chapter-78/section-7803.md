@@ -3,9 +3,9 @@ title: "Section 7803 - Operation of Service"
 usc_title: 38
 usc_section: "7803"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7803"
-generated_at: "2026-12-20T13:11:06.866Z"
+generated_at: "2026-12-20T13:12:50.119Z"
 status: "active"
 ---
 

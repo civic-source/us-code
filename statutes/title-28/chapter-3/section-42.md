@@ -3,9 +3,9 @@ title: "Section 42 - Allotment of Supreme Court justices to circuits"
 usc_title: 28
 usc_section: "42"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 42"
-generated_at: "2026-12-20T13:10:53.963Z"
+generated_at: "2026-12-20T13:12:37.363Z"
 status: "active"
 ---
 

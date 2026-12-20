@@ -3,9 +3,9 @@ title: "Section 2370c - Definitions"
 usc_title: 22
 usc_section: "2370c"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2370c"
-generated_at: "2026-12-20T13:10:51.811Z"
+generated_at: "2026-12-20T13:12:35.006Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1083 - Minimum funding standards for single-employer defined ben
 usc_title: 29
 usc_section: "1083"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1083"
-generated_at: "2026-12-20T13:10:54.888Z"
+generated_at: "2026-12-20T13:12:38.839Z"
 status: "active"
 ---
 

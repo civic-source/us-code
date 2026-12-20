@@ -3,9 +3,9 @@ title: "Section 1 - Effective date of certain sections"
 usc_title: 15
 usc_section: "1"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-12-20T13:10:38.603Z"
+generated_at: "2026-12-20T13:12:21.882Z"
 status: "active"
 ---
 

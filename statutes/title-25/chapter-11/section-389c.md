@@ -3,9 +3,9 @@ title: "Section 389c - Cancellation of charges in absence of lien or contract fo
 usc_title: 25
 usc_section: "389c"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 389c"
-generated_at: "2026-12-20T13:10:48.590Z"
+generated_at: "2026-12-20T13:12:33.218Z"
 status: "active"
 ---
 

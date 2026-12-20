@@ -3,9 +3,9 @@ title: "Section 12 - Repealed. Pub. L. 95–63, § 7(a), July 5, 1977, 91 Stat. 
 usc_title: 33
 usc_section: "12"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 12"
-generated_at: "2026-12-20T13:11:02.966Z"
+generated_at: "2026-12-20T13:12:46.465Z"
 status: "repealed"
 ---
 

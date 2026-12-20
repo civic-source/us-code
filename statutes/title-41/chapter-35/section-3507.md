@@ -3,9 +3,9 @@ title: "Section 3507 - Interest and penalties for certain overpayments"
 usc_title: 41
 usc_section: "3507"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3507"
-generated_at: "2026-12-20T13:11:08.684Z"
+generated_at: "2026-12-20T13:12:51.887Z"
 status: "active"
 ---
 

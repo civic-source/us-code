@@ -3,9 +3,9 @@ title: "Section 760 - Declaration of purpose"
 usc_title: 29
 usc_section: "760"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 760"
-generated_at: "2026-12-20T13:10:54.835Z"
+generated_at: "2026-12-20T13:12:38.782Z"
 status: "active"
 ---
 

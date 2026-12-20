@@ -3,9 +3,9 @@ title: "Section 2907 - Repealed. Pub. L. 93–386, § 2(b), Aug. 23, 1974, 88 St
 usc_title: 42
 usc_section: "2907"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2907"
-generated_at: "2026-12-20T13:11:16.927Z"
+generated_at: "2026-12-20T13:13:00.326Z"
 status: "repealed"
 ---
 

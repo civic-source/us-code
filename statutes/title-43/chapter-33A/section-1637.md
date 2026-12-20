@@ -3,9 +3,9 @@ title: "Section 1637 - Use of protraction diagrams"
 usc_title: 43
 usc_section: "1637"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1637"
-generated_at: "2026-12-20T13:11:09.434Z"
+generated_at: "2026-12-20T13:12:52.588Z"
 status: "active"
 ---
 

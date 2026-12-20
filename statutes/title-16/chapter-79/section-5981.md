@@ -3,9 +3,9 @@ title: "Section 5981 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "5981"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5981"
-generated_at: "2026-12-20T13:10:46.521Z"
+generated_at: "2026-12-20T13:12:29.742Z"
 status: "repealed"
 ---
 

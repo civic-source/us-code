@@ -3,9 +3,9 @@ title: "Section 5309 - Omitted"
 usc_title: 15
 usc_section: "5309"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5309"
-generated_at: "2026-12-20T13:10:39.043Z"
+generated_at: "2026-12-20T13:12:22.321Z"
 status: "omitted"
 ---
 

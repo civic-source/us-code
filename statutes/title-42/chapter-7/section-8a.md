@@ -3,9 +3,9 @@ title: "Section 8a - Administrative procedure for imposing penalties for false o
 usc_title: 42
 usc_section: "8a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8a"
-generated_at: "2026-12-20T13:11:16.028Z"
+generated_at: "2026-12-20T13:12:59.494Z"
 status: "active"
 ---
 

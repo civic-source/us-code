@@ -3,9 +3,9 @@ title: "Section 7635 - Report on treatment activities by relevant executive bran
 usc_title: 22
 usc_section: "7635"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7635"
-generated_at: "2026-12-20T13:10:52.135Z"
+generated_at: "2026-12-20T13:12:35.321Z"
 status: "active"
 ---
 

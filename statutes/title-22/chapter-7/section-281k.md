@@ -3,9 +3,9 @@ title: "Section 281k - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 22
 usc_section: "281k"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 281k"
-generated_at: "2026-12-20T13:10:51.592Z"
+generated_at: "2026-12-20T13:12:34.763Z"
 status: "repealed"
 ---
 

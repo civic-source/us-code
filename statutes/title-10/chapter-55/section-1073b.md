@@ -3,9 +3,9 @@ title: "Section 1073b - Recurring reports and publication of certain data"
 usc_title: 10
 usc_section: "1073b"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1073b"
-generated_at: "2026-12-20T13:10:32.457Z"
+generated_at: "2026-12-20T13:12:15.920Z"
 status: "active"
 ---
 

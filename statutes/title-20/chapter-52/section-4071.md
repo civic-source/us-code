@@ -3,9 +3,9 @@ title: "Section 4071 - Denial of equal access prohibited"
 usc_title: 20
 usc_section: "4071"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4071"
-generated_at: "2026-12-20T13:10:44.153Z"
+generated_at: "2026-12-20T13:12:27.427Z"
 status: "active"
 ---
 

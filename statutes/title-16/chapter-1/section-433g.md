@@ -3,9 +3,9 @@ title: "Section 433g - Fort Frederica National Monument; establishment"
 usc_title: 16
 usc_section: "433g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 433g"
-generated_at: "2026-12-20T13:10:45.948Z"
+generated_at: "2026-12-20T13:12:29.171Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 59ii - Declaration of nonnavigability of a portion of the canal 
 usc_title: 33
 usc_section: "59ii"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59ii"
-generated_at: "2026-12-20T13:11:02.895Z"
+generated_at: "2026-12-20T13:12:46.388Z"
 status: "active"
 ---
 

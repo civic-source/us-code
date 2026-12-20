@@ -3,9 +3,9 @@ title: "Section 7629 - Repealed. Pub. L. 113–79, title VII, § 7304, Feb. 7, 2
 usc_title: 7
 usc_section: "7629"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7629"
-generated_at: "2026-12-20T13:10:29.065Z"
+generated_at: "2026-12-20T13:12:12.787Z"
 status: "repealed"
 ---
 

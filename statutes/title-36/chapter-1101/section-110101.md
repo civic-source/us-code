@@ -3,9 +3,9 @@ title: "Section 110101 - Definition"
 usc_title: 36
 usc_section: "110101"
 chapter: 1101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 110101"
-generated_at: "2026-12-20T13:11:05.010Z"
+generated_at: "2026-12-20T13:12:48.766Z"
 status: "active"
 ---
 

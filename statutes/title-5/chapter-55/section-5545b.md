@@ -3,9 +3,9 @@ title: "Section 5545b - Pay for firefighters"
 usc_title: 5
 usc_section: "5545b"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5545b"
-generated_at: "2026-12-20T13:10:24.785Z"
+generated_at: "2026-12-20T13:12:08.346Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 932 - Commissioners; appointment, number, and compensation; term
 usc_title: 16
 usc_section: "932"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 932"
-generated_at: "2026-12-20T13:10:46.236Z"
+generated_at: "2026-12-20T13:12:29.454Z"
 status: "active"
 ---
 

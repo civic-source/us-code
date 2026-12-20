@@ -3,9 +3,9 @@ title: "Section 1234 - Omitted"
 usc_title: 48
 usc_section: "1234"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1234"
-generated_at: "2026-12-20T13:11:20.096Z"
+generated_at: "2026-12-20T13:13:03.821Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 539s - Frank and Jeanne Moore Wild Steelhead Special Management 
 usc_title: 16
 usc_section: "539s"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 539s"
-generated_at: "2026-12-20T13:10:46.086Z"
+generated_at: "2026-12-20T13:12:29.302Z"
 status: "active"
 ---
 

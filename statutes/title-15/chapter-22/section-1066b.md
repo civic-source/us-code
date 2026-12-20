@@ -3,9 +3,9 @@ title: "Section 1066b - Ex parte reexamination"
 usc_title: 15
 usc_section: "1066b"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1066b"
-generated_at: "2026-12-20T13:10:38.820Z"
+generated_at: "2026-12-20T13:12:22.098Z"
 status: "active"
 ---
 

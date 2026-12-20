@@ -3,9 +3,9 @@ title: "Section 15301 - Establishment, membership, and employees"
 usc_title: 40
 usc_section: "15301"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15301"
-generated_at: "2026-12-20T13:11:07.300Z"
+generated_at: "2026-12-20T13:12:50.534Z"
 status: "active"
 ---
 

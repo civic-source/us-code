@@ -3,9 +3,9 @@ title: "Section 2562 - Repealed. Pub. L. 114–328, div. A, title XII, § 1253(a
 usc_title: 10
 usc_section: "2562"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2562"
-generated_at: "2026-12-20T13:10:32.768Z"
+generated_at: "2026-12-20T13:12:16.254Z"
 status: "repealed"
 ---
 

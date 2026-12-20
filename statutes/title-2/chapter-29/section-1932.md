@@ -3,9 +3,9 @@ title: "Section 1932 - Application of premium pay limits on annualized basis"
 usc_title: 2
 usc_section: "1932"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1932"
-generated_at: "2026-12-20T13:10:23.541Z"
+generated_at: "2026-12-20T13:12:07.158Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 141 - Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21,
 usc_title: 43
 usc_section: "141"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 141"
-generated_at: "2026-12-20T13:11:09.286Z"
+generated_at: "2026-12-20T13:12:52.437Z"
 status: "repealed"
 ---
 

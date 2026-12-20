@@ -3,9 +3,9 @@ title: "Section 1856 - State jurisdiction"
 usc_title: 16
 usc_section: "1856"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1856"
-generated_at: "2026-12-20T13:10:46.392Z"
+generated_at: "2026-12-20T13:12:29.612Z"
 status: "active"
 ---
 

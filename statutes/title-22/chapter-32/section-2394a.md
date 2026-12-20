@@ -3,9 +3,9 @@ title: "Section 2394a - Extortion and illegal payments to officials of foreign c
 usc_title: 22
 usc_section: "2394a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2394a"
-generated_at: "2026-12-20T13:10:51.824Z"
+generated_at: "2026-12-20T13:12:35.021Z"
 status: "active"
 ---
 

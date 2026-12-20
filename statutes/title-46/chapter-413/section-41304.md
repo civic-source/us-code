@@ -3,9 +3,9 @@ title: "Section 41304 - Hearings and orders"
 usc_title: 46
 usc_section: "41304"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 41304"
-generated_at: "2026-12-20T13:11:21.916Z"
+generated_at: "2026-12-20T13:13:04.767Z"
 status: "active"
 ---
 

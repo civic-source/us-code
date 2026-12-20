@@ -3,9 +3,9 @@ title: "Section 12l - Hi-Desert Water District in Yucca Valley, California waste
 usc_title: 43
 usc_section: "12l"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 12l"
-generated_at: "2026-12-20T13:11:09.309Z"
+generated_at: "2026-12-20T13:12:52.467Z"
 status: "active"
 ---
 

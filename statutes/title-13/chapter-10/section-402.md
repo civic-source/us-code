@@ -3,9 +3,9 @@ title: "Section 402 - Providing business data to Designated Statistical Agencies
 usc_title: 13
 usc_section: "402"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 402"
-generated_at: "2026-12-20T13:10:35.081Z"
+generated_at: "2026-12-20T13:12:18.147Z"
 status: "active"
 ---
 

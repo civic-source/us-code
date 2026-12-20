@@ -3,9 +3,9 @@ title: "Section 3328 - Paying checks and drafts"
 usc_title: 31
 usc_section: "3328"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3328"
-generated_at: "2026-12-20T13:11:02.174Z"
+generated_at: "2026-12-20T13:12:44.984Z"
 status: "active"
 ---
 

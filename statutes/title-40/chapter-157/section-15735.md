@@ -3,9 +3,9 @@ title: "Section 15735 - Mid-Atlantic Regional Commission.1 1 So in original. The
 usc_title: 40
 usc_section: "15735"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15735"
-generated_at: "2026-12-20T13:11:07.303Z"
+generated_at: "2026-12-20T13:12:50.537Z"
 status: "active"
 ---
 

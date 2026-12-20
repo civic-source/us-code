@@ -3,9 +3,9 @@ title: "Section 30501 - Lessons learned and best practices"
 usc_title: 51
 usc_section: "30501"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30501"
-generated_at: "2026-12-20T13:11:25.802Z"
+generated_at: "2026-12-20T13:13:09.535Z"
 status: "active"
 ---
 

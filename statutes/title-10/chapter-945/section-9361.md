@@ -3,9 +3,9 @@ title: "Section 9361 - Computation of retired pay"
 usc_title: 10
 usc_section: "9361"
 chapter: 945
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9361"
-generated_at: "2026-12-20T13:10:33.284Z"
+generated_at: "2026-12-20T13:12:16.758Z"
 status: "active"
 ---
 

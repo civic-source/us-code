@@ -3,9 +3,9 @@ title: "Section 748 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV],
 usc_title: 33
 usc_section: "748"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 748"
-generated_at: "2026-12-20T13:11:02.962Z"
+generated_at: "2026-12-20T13:12:46.461Z"
 status: "repealed"
 ---
 

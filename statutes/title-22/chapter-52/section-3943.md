@@ -3,9 +3,9 @@ title: "Section 3943 - Appointments by the Secretary"
 usc_title: 22
 usc_section: "3943"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3943"
-generated_at: "2026-12-20T13:10:51.983Z"
+generated_at: "2026-12-20T13:12:35.174Z"
 status: "active"
 ---
 

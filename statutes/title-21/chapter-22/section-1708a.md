@@ -3,9 +3,9 @@ title: "Section 1708a - Repealed. Pub. L. 116–74, § 2(b)(1), Nov. 27, 2019, 1
 usc_title: 21
 usc_section: "1708a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1708a"
-generated_at: "2026-12-20T13:10:50.234Z"
+generated_at: "2026-12-20T13:12:32.673Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2241 - Inspection by the Secretary of Commerce"
 usc_title: 21
 usc_section: "2241"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2241"
-generated_at: "2026-12-20T13:10:50.242Z"
+generated_at: "2026-12-20T13:12:32.682Z"
 status: "active"
 ---
 

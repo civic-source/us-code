@@ -3,9 +3,9 @@ title: "Section 1126 - Technological innovation and cooperation for foreign info
 usc_title: 20
 usc_section: "1126"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1126"
-generated_at: "2026-12-20T13:10:44.005Z"
+generated_at: "2026-12-20T13:12:27.298Z"
 status: "active"
 ---
 

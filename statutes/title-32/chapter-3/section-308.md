@@ -3,9 +3,9 @@ title: "Section 308 - Federal recognition of officers: temporary recognition"
 usc_title: 32
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 308"
-generated_at: "2026-12-20T13:11:00.907Z"
+generated_at: "2026-12-20T13:12:44.180Z"
 status: "active"
 ---
 

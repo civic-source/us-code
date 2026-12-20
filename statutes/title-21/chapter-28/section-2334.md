@@ -3,9 +3,9 @@ title: "Section 2334 - Termination"
 usc_title: 21
 usc_section: "2334"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2334"
-generated_at: "2026-12-20T13:10:50.244Z"
+generated_at: "2026-12-20T13:12:32.685Z"
 status: "active"
 ---
 

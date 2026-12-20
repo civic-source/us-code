@@ -3,9 +3,9 @@ title: "Section 1963 - Criminal penalties"
 usc_title: 18
 usc_section: "1963"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1963"
-generated_at: "2026-12-20T13:10:41.354Z"
+generated_at: "2026-12-20T13:12:24.747Z"
 status: "active"
 ---
 

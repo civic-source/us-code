@@ -3,9 +3,9 @@ title: "Section 503 - Repealed. Pub. L. 85–767, § 2[1], Aug. 27, 1958, 72 Sta
 usc_title: 16
 usc_section: "503"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 503"
-generated_at: "2026-12-20T13:10:46.071Z"
+generated_at: "2026-12-20T13:12:29.287Z"
 status: "repealed"
 ---
 

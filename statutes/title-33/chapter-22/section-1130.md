@@ -3,9 +3,9 @@ title: "Section 1130 - Repealed. Pub. L. 102–186, § 5(a), Dec. 4, 1991, 105 S
 usc_title: 33
 usc_section: "1130"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1130"
-generated_at: "2026-12-20T13:11:02.996Z"
+generated_at: "2026-12-20T13:12:46.496Z"
 status: "repealed"
 ---
 

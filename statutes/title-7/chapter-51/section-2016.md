@@ -3,9 +3,9 @@ title: "Section 2016 - Issuance and use of program benefits"
 usc_title: 7
 usc_section: "2016"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2016"
-generated_at: "2026-12-20T13:10:28.853Z"
+generated_at: "2026-12-20T13:12:12.561Z"
 status: "active"
 ---
 

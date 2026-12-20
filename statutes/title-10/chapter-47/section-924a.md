@@ -3,9 +3,9 @@ title: "Section 924a - Art. 124a. Bribery"
 usc_title: 10
 usc_section: "924a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 924a"
-generated_at: "2026-12-20T13:10:32.393Z"
+generated_at: "2026-12-20T13:12:15.858Z"
 status: "active"
 ---
 

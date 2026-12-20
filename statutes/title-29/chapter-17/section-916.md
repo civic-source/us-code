@@ -3,9 +3,9 @@ title: "Section 916 - Repealed. Pub. L. 97–14, § 3, June 16, 1981, 95 Stat. 9
 usc_title: 29
 usc_section: "916"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 916"
-generated_at: "2026-12-20T13:10:54.862Z"
+generated_at: "2026-12-20T13:12:38.809Z"
 status: "repealed"
 ---
 

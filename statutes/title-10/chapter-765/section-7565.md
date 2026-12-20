@@ -3,9 +3,9 @@ title: "Section 7565 - Colors, standards, and guidons of demobilized organizatio
 usc_title: 10
 usc_section: "7565"
 chapter: 765
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7565"
-generated_at: "2026-12-20T13:10:33.128Z"
+generated_at: "2026-12-20T13:12:16.607Z"
 status: "active"
 ---
 

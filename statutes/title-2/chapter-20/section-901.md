@@ -3,9 +3,9 @@ title: "Section 901 - Enforcing discretionary spending limits"
 usc_title: 2
 usc_section: "901"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 901"
-generated_at: "2026-12-20T13:10:23.488Z"
+generated_at: "2026-12-20T13:12:07.105Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2601 - Congressional findings and purpose"
 usc_title: 12
 usc_section: "2601"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2601"
-generated_at: "2026-12-20T13:10:36.892Z"
+generated_at: "2026-12-20T13:12:20.319Z"
 status: "active"
 ---
 

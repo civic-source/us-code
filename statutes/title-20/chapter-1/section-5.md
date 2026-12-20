@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Oct. 31, 1951, ch. 654, § 1(36), 65 Stat. 702"
 usc_title: 20
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5"
-generated_at: "2026-12-20T13:10:43.714Z"
+generated_at: "2026-12-20T13:12:27.063Z"
 status: "repealed"
 ---
 

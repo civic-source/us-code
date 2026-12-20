@@ -3,9 +3,9 @@ title: "Section 102504 - Review and approval"
 usc_title: 54
 usc_section: "102504"
 chapter: 1025
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 102504"
-generated_at: "2026-12-20T13:11:26.078Z"
+generated_at: "2026-12-20T13:13:09.350Z"
 status: "active"
 ---
 

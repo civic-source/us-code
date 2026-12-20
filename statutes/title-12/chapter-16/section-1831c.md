@@ -3,9 +3,9 @@ title: "Section 1831c - Assuring consistent oversight of subsidiaries of holding
 usc_title: 12
 usc_section: "1831c"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1831c"
-generated_at: "2026-12-20T13:10:36.816Z"
+generated_at: "2026-12-20T13:12:20.244Z"
 status: "active"
 ---
 

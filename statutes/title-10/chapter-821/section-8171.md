@@ -3,9 +3,9 @@ title: "Section 8171 - Continuation of authority after loss of vessel or aircraf
 usc_title: 10
 usc_section: "8171"
 chapter: 821
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8171"
-generated_at: "2026-12-20T13:10:33.163Z"
+generated_at: "2026-12-20T13:12:16.641Z"
 status: "active"
 ---
 

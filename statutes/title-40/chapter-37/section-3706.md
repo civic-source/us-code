@@ -3,9 +3,9 @@ title: "Section 3706 - Limitations, variations, tolerances, and exemptions"
 usc_title: 40
 usc_section: "3706"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3706"
-generated_at: "2026-12-20T13:11:07.245Z"
+generated_at: "2026-12-20T13:12:50.484Z"
 status: "active"
 ---
 

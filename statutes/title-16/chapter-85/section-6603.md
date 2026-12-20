@@ -3,9 +3,9 @@ title: "Section 6603 - Conservation assistance"
 usc_title: 16
 usc_section: "6603"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6603"
-generated_at: "2026-12-20T13:10:46.541Z"
+generated_at: "2026-12-20T13:12:29.761Z"
 status: "active"
 ---
 

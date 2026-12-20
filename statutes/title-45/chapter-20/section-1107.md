@@ -3,9 +3,9 @@ title: "Section 1107 - Repealed. Pub. L. 99–509, title IV, § 4033(c)(1)(C)(i)
 usc_title: 45
 usc_section: "1107"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1107"
-generated_at: "2026-12-20T13:11:18.342Z"
+generated_at: "2026-12-20T13:13:01.745Z"
 status: "repealed"
 ---
 

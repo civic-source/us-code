@@ -3,9 +3,9 @@ title: "Section 759 - Survey for and by settlers in township"
 usc_title: 43
 usc_section: "759"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 759"
-generated_at: "2026-12-20T13:11:09.360Z"
+generated_at: "2026-12-20T13:12:52.514Z"
 status: "active"
 ---
 

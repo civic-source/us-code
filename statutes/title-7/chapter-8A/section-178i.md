@@ -3,9 +3,9 @@ title: "Section 178i - Coordination of activities with Federal agencies"
 usc_title: 7
 usc_section: "178i"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 178i"
-generated_at: "2026-12-20T13:10:28.575Z"
+generated_at: "2026-12-20T13:12:12.269Z"
 status: "active"
 ---
 

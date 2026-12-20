@@ -3,9 +3,9 @@ title: "Section 11321 - Authorization of appropriations"
 usc_title: 34
 usc_section: "11321"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11321"
-generated_at: "2026-12-20T13:11:01.557Z"
+generated_at: "2026-12-20T13:12:45.613Z"
 status: "active"
 ---
 

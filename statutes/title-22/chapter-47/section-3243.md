@@ -3,9 +3,9 @@ title: "Section 3243 - Negotiations"
 usc_title: 22
 usc_section: "3243"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3243"
-generated_at: "2026-12-20T13:10:51.951Z"
+generated_at: "2026-12-20T13:12:35.143Z"
 status: "active"
 ---
 

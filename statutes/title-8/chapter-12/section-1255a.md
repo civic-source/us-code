@@ -3,9 +3,9 @@ title: "Section 1255a - Adjustment of status of certain entrants before January 
 usc_title: 8
 usc_section: "1255a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1255a"
-generated_at: "2026-12-20T13:10:26.654Z"
+generated_at: "2026-12-20T13:12:10.227Z"
 status: "active"
 ---
 

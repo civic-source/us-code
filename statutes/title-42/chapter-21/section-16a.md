@@ -3,9 +3,9 @@ title: "Section 16a - Short title; purpose; definition"
 usc_title: 42
 usc_section: "16a"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16a"
-generated_at: "2026-12-20T13:11:16.833Z"
+generated_at: "2026-12-20T13:13:00.203Z"
 status: "active"
 ---
 

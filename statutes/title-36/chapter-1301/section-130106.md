@@ -3,9 +3,9 @@ title: "Section 130106 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "130106"
 chapter: 1301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 130106"
-generated_at: "2026-12-20T13:11:05.013Z"
+generated_at: "2026-12-20T13:12:48.770Z"
 status: "active"
 ---
 

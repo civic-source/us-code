@@ -3,9 +3,9 @@ title: "Section 2205 - Tribal probate codes; acquisitions of fractional interest
 usc_title: 25
 usc_section: "2205"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2205"
-generated_at: "2026-12-20T13:10:48.697Z"
+generated_at: "2026-12-20T13:12:33.318Z"
 status: "active"
 ---
 

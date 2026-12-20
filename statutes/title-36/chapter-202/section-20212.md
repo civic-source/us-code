@@ -3,9 +3,9 @@ title: "Section 20212 - Annual report"
 usc_title: 36
 usc_section: "20212"
 chapter: 202
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20212"
-generated_at: "2026-12-20T13:11:04.947Z"
+generated_at: "2026-12-20T13:12:48.708Z"
 status: "active"
 ---
 

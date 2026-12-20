@@ -3,9 +3,9 @@ title: "Section 304a - Study and investigation of Indian education in United Sta
 usc_title: 25
 usc_section: "304a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 304a"
-generated_at: "2026-12-20T13:10:48.577Z"
+generated_at: "2026-12-20T13:12:33.201Z"
 status: "active"
 ---
 

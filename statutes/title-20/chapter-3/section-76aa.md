@@ -3,9 +3,9 @@ title: "Section 76aa - Site for museum and sculpture garden"
 usc_title: 20
 usc_section: "76aa"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 76aa"
-generated_at: "2026-12-20T13:10:43.729Z"
+generated_at: "2026-12-20T13:12:27.075Z"
 status: "active"
 ---
 

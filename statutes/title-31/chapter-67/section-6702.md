@@ -3,9 +3,9 @@ title: "Section 6702 - Local Government Fiscal Assistance Fund"
 usc_title: 31
 usc_section: "6702"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6702"
-generated_at: "2026-12-20T13:11:02.272Z"
+generated_at: "2026-12-20T13:12:45.081Z"
 status: "active"
 ---
 

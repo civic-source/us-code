@@ -3,9 +3,9 @@ title: "Section 2905 - Establishment of standards for selective retention of rec
 usc_title: 44
 usc_section: "2905"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2905"
-generated_at: "2026-12-20T13:11:09.796Z"
+generated_at: "2026-12-20T13:12:52.885Z"
 status: "active"
 ---
 

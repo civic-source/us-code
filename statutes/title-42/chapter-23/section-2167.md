@@ -3,9 +3,9 @@ title: "Section 2167 - Safeguards information"
 usc_title: 42
 usc_section: "2167"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2167"
-generated_at: "2026-12-20T13:11:16.877Z"
+generated_at: "2026-12-20T13:13:00.261Z"
 status: "active"
 ---
 

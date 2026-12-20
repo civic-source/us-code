@@ -3,9 +3,9 @@ title: "Section 2104a - Pest and Disease Revolving Loan Fund"
 usc_title: 16
 usc_section: "2104a"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2104a"
-generated_at: "2026-12-20T13:10:46.410Z"
+generated_at: "2026-12-20T13:12:29.628Z"
 status: "active"
 ---
 

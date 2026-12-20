@@ -3,9 +3,9 @@ title: "Section 2110 - Claims against the Commission"
 usc_title: 36
 usc_section: "2110"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 2110"
-generated_at: "2026-12-20T13:11:04.938Z"
+generated_at: "2026-12-20T13:12:48.694Z"
 status: "active"
 ---
 

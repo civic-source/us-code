@@ -3,9 +3,9 @@ title: "Section 738 - Binding of publications for distribution to libraries"
 usc_title: 44
 usc_section: "738"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 738"
-generated_at: "2026-12-20T13:11:09.757Z"
+generated_at: "2026-12-20T13:12:52.826Z"
 status: "active"
 ---
 

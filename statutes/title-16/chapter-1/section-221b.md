@@ -3,9 +3,9 @@ title: "Section 221b - Various laws made applicable to added lands"
 usc_title: 16
 usc_section: "221b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 221b"
-generated_at: "2026-12-20T13:10:45.831Z"
+generated_at: "2026-12-20T13:12:29.052Z"
 status: "active"
 ---
 

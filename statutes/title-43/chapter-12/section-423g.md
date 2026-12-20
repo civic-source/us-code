@@ -3,9 +3,9 @@ title: "Section 423g - Adjustment of water right charges as final adjudication o
 usc_title: 43
 usc_section: "423g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 423g"
-generated_at: "2026-12-20T13:11:09.324Z"
+generated_at: "2026-12-20T13:12:52.479Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6602 - Congressional declaration of policy"
 usc_title: 42
 usc_section: "6602"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6602"
-generated_at: "2026-12-20T13:11:17.284Z"
+generated_at: "2026-12-20T13:13:00.671Z"
 status: "active"
 ---
 

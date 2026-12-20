@@ -3,9 +3,9 @@ title: "Section 1510 - Code of Federal Regulations"
 usc_title: 44
 usc_section: "1510"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1510"
-generated_at: "2026-12-20T13:11:09.766Z"
+generated_at: "2026-12-20T13:12:52.844Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4025a - Portability of professional licenses of servicemembers a
 usc_title: 50
 usc_section: "4025a"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4025a"
-generated_at: "2026-12-20T13:11:21.191Z"
+generated_at: "2026-12-20T13:13:05.871Z"
 status: "active"
 ---
 

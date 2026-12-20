@@ -3,9 +3,9 @@ title: "Section 3524 - Support for the Associate Director of the Central Intelli
 usc_title: 50
 usc_section: "3524"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3524"
-generated_at: "2026-12-20T13:11:21.163Z"
+generated_at: "2026-12-20T13:13:05.841Z"
 status: "active"
 ---
 

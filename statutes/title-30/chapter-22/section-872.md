@@ -3,9 +3,9 @@ title: "Section 872 - Maps"
 usc_title: 30
 usc_section: "872"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 872"
-generated_at: "2026-12-20T13:10:55.431Z"
+generated_at: "2026-12-20T13:12:36.899Z"
 status: "active"
 ---
 

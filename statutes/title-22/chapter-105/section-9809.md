@@ -3,9 +3,9 @@ title: "Section 9809 - Improving and leveraging assistance for the global fragil
 usc_title: 22
 usc_section: "9809"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9809"
-generated_at: "2026-12-20T13:10:52.234Z"
+generated_at: "2026-12-20T13:12:35.405Z"
 status: "active"
 ---
 

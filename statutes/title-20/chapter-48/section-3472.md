@@ -3,9 +3,9 @@ title: "Section 3472 - Delegation of functions"
 usc_title: 20
 usc_section: "3472"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3472"
-generated_at: "2026-12-20T13:10:44.141Z"
+generated_at: "2026-12-20T13:12:27.413Z"
 status: "active"
 ---
 

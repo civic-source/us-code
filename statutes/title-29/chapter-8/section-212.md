@@ -3,9 +3,9 @@ title: "Section 212 - Child labor provisions"
 usc_title: 29
 usc_section: "212"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 212"
-generated_at: "2026-12-20T13:10:54.799Z"
+generated_at: "2026-12-20T13:12:38.742Z"
 status: "active"
 ---
 

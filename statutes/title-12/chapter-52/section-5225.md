@@ -3,9 +3,9 @@ title: "Section 5225 - Graduated authorization to purchase"
 usc_title: 12
 usc_section: "5225"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5225"
-generated_at: "2026-12-20T13:10:36.989Z"
+generated_at: "2026-12-20T13:12:20.419Z"
 status: "active"
 ---
 

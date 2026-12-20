@@ -3,9 +3,9 @@ title: "Section 2737 - Silver star medal"
 usc_title: 14
 usc_section: "2737"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2737"
-generated_at: "2026-12-20T13:10:35.390Z"
+generated_at: "2026-12-20T13:12:18.534Z"
 status: "active"
 ---
 

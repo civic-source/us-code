@@ -3,9 +3,9 @@ title: "Section 758d - Pacific Ocean activities; future appropriations"
 usc_title: 16
 usc_section: "758d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 758d"
-generated_at: "2026-12-20T13:10:46.181Z"
+generated_at: "2026-12-20T13:12:29.396Z"
 status: "active"
 ---
 

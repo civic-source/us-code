@@ -3,9 +3,9 @@ title: "Section 1649 - Certain limitations on liability"
 usc_title: 15
 usc_section: "1649"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1649"
-generated_at: "2026-12-20T13:10:38.880Z"
+generated_at: "2026-12-20T13:12:22.159Z"
 status: "active"
 ---
 

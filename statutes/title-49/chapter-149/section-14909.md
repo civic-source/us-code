@@ -3,9 +3,9 @@ title: "Section 14909 - Disobedience to subpoenas"
 usc_title: 49
 usc_section: "14909"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14909"
-generated_at: "2026-12-20T13:11:23.864Z"
+generated_at: "2026-12-20T13:13:07.365Z"
 status: "active"
 ---
 

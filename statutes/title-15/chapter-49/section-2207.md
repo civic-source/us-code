@@ -3,9 +3,9 @@ title: "Section 2207 - Fire technology"
 usc_title: 15
 usc_section: "2207"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2207"
-generated_at: "2026-12-20T13:10:38.947Z"
+generated_at: "2026-12-20T13:12:22.226Z"
 status: "active"
 ---
 

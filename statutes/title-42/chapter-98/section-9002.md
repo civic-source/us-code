@@ -3,9 +3,9 @@ title: "Section 9002 - Comprehensive program management plan"
 usc_title: 42
 usc_section: "9002"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9002"
-generated_at: "2026-12-20T13:11:17.526Z"
+generated_at: "2026-12-20T13:13:00.896Z"
 status: "active"
 ---
 

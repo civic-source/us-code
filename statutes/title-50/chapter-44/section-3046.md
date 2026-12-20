@@ -3,9 +3,9 @@ title: "Section 3046 - Repealed. Pub. L. 108–458, title I, § 1075, Dec. 17, 2
 usc_title: 50
 usc_section: "3046"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3046"
-generated_at: "2026-12-20T13:11:21.080Z"
+generated_at: "2026-12-20T13:13:05.762Z"
 status: "repealed"
 ---
 

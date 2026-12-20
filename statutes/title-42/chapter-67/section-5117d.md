@@ -3,9 +3,9 @@ title: "Section 5117d - Repealed. Pub. L. 104–235, title I, § 142(a), Oct. 3,
 usc_title: 42
 usc_section: "5117d"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5117d"
-generated_at: "2026-12-20T13:11:17.138Z"
+generated_at: "2026-12-20T13:13:00.527Z"
 status: "repealed"
 ---
 

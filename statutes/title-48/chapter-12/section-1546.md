@@ -3,9 +3,9 @@ title: "Section 1546 - Authorization of appropriations"
 usc_title: 48
 usc_section: "1546"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1546"
-generated_at: "2026-12-20T13:11:20.123Z"
+generated_at: "2026-12-20T13:13:03.845Z"
 status: "active"
 ---
 

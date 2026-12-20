@@ -3,9 +3,9 @@ title: "Section 2293a - Reprogramming of funds for projects by Corps of Engineer
 usc_title: 33
 usc_section: "2293a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2293a"
-generated_at: "2026-12-20T13:11:03.116Z"
+generated_at: "2026-12-20T13:12:46.635Z"
 status: "active"
 ---
 

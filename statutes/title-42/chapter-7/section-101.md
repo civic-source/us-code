@@ -3,9 +3,9 @@ title: "Section 101 - Eligibility, enrollment, and information"
 usc_title: 42
 usc_section: "101"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 101"
-generated_at: "2026-12-20T13:11:16.244Z"
+generated_at: "2026-12-20T13:12:59.701Z"
 status: "active"
 ---
 

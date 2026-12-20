@@ -3,9 +3,9 @@ title: "Section 194 - Limitations on personnel"
 usc_title: 10
 usc_section: "194"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 194"
-generated_at: "2026-12-20T13:10:32.193Z"
+generated_at: "2026-12-20T13:12:15.671Z"
 status: "active"
 ---
 

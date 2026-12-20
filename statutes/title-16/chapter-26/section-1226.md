@@ -3,9 +3,9 @@ title: "Section 1226 - Federal agency authority to carry out Federal project wit
 usc_title: 16
 usc_section: "1226"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1226"
-generated_at: "2026-12-20T13:10:46.278Z"
+generated_at: "2026-12-20T13:12:29.501Z"
 status: "active"
 ---
 

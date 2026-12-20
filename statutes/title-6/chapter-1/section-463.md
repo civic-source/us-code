@@ -3,9 +3,9 @@ title: "Section 463 - Requirement to comply with laws protecting equal employmen
 usc_title: 6
 usc_section: "463"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 463"
-generated_at: "2026-12-20T13:10:27.146Z"
+generated_at: "2026-12-20T13:12:10.691Z"
 status: "active"
 ---
 

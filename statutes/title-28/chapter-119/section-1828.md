@@ -3,9 +3,9 @@ title: "Section 1828 - Special interpretation services"
 usc_title: 28
 usc_section: "1828"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1828"
-generated_at: "2026-12-20T13:10:54.117Z"
+generated_at: "2026-12-20T13:12:37.512Z"
 status: "active"
 ---
 

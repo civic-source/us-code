@@ -3,9 +3,9 @@ title: "Section 16902 - Transferred"
 usc_title: 42
 usc_section: "16902"
 chapter: 151
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16902"
-generated_at: "2026-12-20T13:11:17.860Z"
+generated_at: "2026-12-20T13:13:01.234Z"
 status: "transferred"
 ---
 

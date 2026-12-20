@@ -3,9 +3,9 @@ title: "Section 28 - Repealed. Pub. L. 98–620, title IV, § 402(11), Nov. 8, 1
 usc_title: 15
 usc_section: "28"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 28"
-generated_at: "2026-12-20T13:10:38.446Z"
+generated_at: "2026-12-20T13:12:21.781Z"
 status: "repealed"
 ---
 

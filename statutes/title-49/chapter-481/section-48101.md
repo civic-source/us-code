@@ -3,9 +3,9 @@ title: "Section 48101 - Air navigation facilities and equipment"
 usc_title: 49
 usc_section: "48101"
 chapter: 481
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 48101"
-generated_at: "2026-12-20T13:11:24.293Z"
+generated_at: "2026-12-20T13:13:07.801Z"
 status: "active"
 ---
 

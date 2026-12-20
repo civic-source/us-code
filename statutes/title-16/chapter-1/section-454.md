@@ -3,9 +3,9 @@ title: "Section 454 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 16
 usc_section: "454"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 454"
-generated_at: "2026-12-20T13:10:45.965Z"
+generated_at: "2026-12-20T13:12:29.185Z"
 status: "repealed"
 ---
 

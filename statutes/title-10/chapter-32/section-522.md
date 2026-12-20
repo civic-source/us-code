@@ -3,9 +3,9 @@ title: "Section 522 - Repealed. Pub. L. 108–375, div. A, title V, § 501(b)(1)
 usc_title: 10
 usc_section: "522"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 522"
-generated_at: "2026-12-20T13:10:32.273Z"
+generated_at: "2026-12-20T13:12:15.758Z"
 status: "repealed"
 ---
 

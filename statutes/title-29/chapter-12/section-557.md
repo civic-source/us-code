@@ -3,9 +3,9 @@ title: "Section 557 - Bureaus and offices in Department"
 usc_title: 29
 usc_section: "557"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 557"
-generated_at: "2026-12-20T13:10:54.811Z"
+generated_at: "2026-12-20T13:12:38.756Z"
 status: "active"
 ---
 

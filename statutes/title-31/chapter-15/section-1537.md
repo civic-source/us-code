@@ -3,9 +3,9 @@ title: "Section 1537 - Services between the United States Government and the Dis
 usc_title: 31
 usc_section: "1537"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1537"
-generated_at: "2026-12-20T13:11:02.156Z"
+generated_at: "2026-12-20T13:12:44.963Z"
 status: "active"
 ---
 

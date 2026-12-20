@@ -3,9 +3,9 @@ title: "Section 254v - Clarification regarding service in schools and other comm
 usc_title: 42
 usc_section: "254v"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 254v"
-generated_at: "2026-12-20T13:11:15.404Z"
+generated_at: "2026-12-20T13:12:58.847Z"
 status: "active"
 ---
 

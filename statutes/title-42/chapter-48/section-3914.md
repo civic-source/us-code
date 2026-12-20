@@ -3,9 +3,9 @@ title: "Section 3914 - Repealed. Pub. L. 98–181, title I [title IV, § 474(e)]
 usc_title: 42
 usc_section: "3914"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3914"
-generated_at: "2026-12-20T13:11:17.040Z"
+generated_at: "2026-12-20T13:13:00.431Z"
 status: "repealed"
 ---
 

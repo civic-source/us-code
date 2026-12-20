@@ -3,9 +3,9 @@ title: "Section 1320d - Definitions"
 usc_title: 42
 usc_section: "1320d"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1320d"
-generated_at: "2026-12-20T13:11:16.048Z"
+generated_at: "2026-12-20T13:12:59.516Z"
 status: "active"
 ---
 

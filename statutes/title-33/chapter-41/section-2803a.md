@@ -3,9 +3,9 @@ title: "Section 2803a - Ocean and coastal resiliency"
 usc_title: 33
 usc_section: "2803a"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2803a"
-generated_at: "2026-12-20T13:11:03.151Z"
+generated_at: "2026-12-20T13:12:46.671Z"
 status: "active"
 ---
 

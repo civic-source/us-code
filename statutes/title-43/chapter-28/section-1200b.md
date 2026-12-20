@@ -3,9 +3,9 @@ title: "Section 1200b - Omitted"
 usc_title: 43
 usc_section: "1200b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1200b"
-generated_at: "2026-12-20T13:11:09.377Z"
+generated_at: "2026-12-20T13:12:52.531Z"
 status: "omitted"
 ---
 

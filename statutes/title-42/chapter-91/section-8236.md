@@ -3,9 +3,9 @@ title: "Section 8236 - Voluntary rating guidelines"
 usc_title: 42
 usc_section: "8236"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8236"
-generated_at: "2026-12-20T13:11:17.458Z"
+generated_at: "2026-12-20T13:13:00.861Z"
 status: "active"
 ---
 

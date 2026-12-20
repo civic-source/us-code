@@ -3,9 +3,9 @@ title: "Section 1694e - Transferred"
 usc_title: 48
 usc_section: "1694e"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1694e"
-generated_at: "2026-12-20T13:11:20.133Z"
+generated_at: "2026-12-20T13:13:03.854Z"
 status: "transferred"
 ---
 

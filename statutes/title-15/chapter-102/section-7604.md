@@ -3,9 +3,9 @@ title: "Section 7604 - Expiration of contact lens prescriptions"
 usc_title: 15
 usc_section: "7604"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7604"
-generated_at: "2026-12-20T13:10:39.090Z"
+generated_at: "2026-12-20T13:12:22.372Z"
 status: "active"
 ---
 

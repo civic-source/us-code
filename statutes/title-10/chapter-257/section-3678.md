@@ -3,9 +3,9 @@ title: "Section 3678 - Repealed. Pub. L. 119–60, div. A, title VIII, § 811(a)
 usc_title: 10
 usc_section: "3678"
 chapter: 257
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3678"
-generated_at: "2026-12-20T13:10:32.929Z"
+generated_at: "2026-12-20T13:12:16.409Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40109 - Authority to exempt"
 usc_title: 49
 usc_section: "40109"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 40109"
-generated_at: "2026-12-20T13:11:24.062Z"
+generated_at: "2026-12-20T13:13:07.557Z"
 status: "active"
 ---
 

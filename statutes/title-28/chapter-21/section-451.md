@@ -3,9 +3,9 @@ title: "Section 451 - Definitions"
 usc_title: 28
 usc_section: "451"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 451"
-generated_at: "2026-12-20T13:10:54.014Z"
+generated_at: "2026-12-20T13:12:37.412Z"
 status: "active"
 ---
 

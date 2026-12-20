@@ -3,9 +3,9 @@ title: "Section 5381 - Definitions"
 usc_title: 5
 usc_section: "5381"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5381"
-generated_at: "2026-12-20T13:10:24.768Z"
+generated_at: "2026-12-20T13:12:08.329Z"
 status: "active"
 ---
 

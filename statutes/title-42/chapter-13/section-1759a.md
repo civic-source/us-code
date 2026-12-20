@@ -3,9 +3,9 @@ title: "Section 1759a - Special assistance funds"
 usc_title: 42
 usc_section: "1759a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1759a"
-generated_at: "2026-12-20T13:11:16.724Z"
+generated_at: "2026-12-20T13:13:00.103Z"
 status: "active"
 ---
 

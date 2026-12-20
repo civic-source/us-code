@@ -3,9 +3,9 @@ title: "Section 6602 - Definitions"
 usc_title: 15
 usc_section: "6602"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6602"
-generated_at: "2026-12-20T13:10:39.061Z"
+generated_at: "2026-12-20T13:12:22.340Z"
 status: "active"
 ---
 

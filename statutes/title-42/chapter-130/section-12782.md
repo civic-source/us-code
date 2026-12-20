@@ -3,9 +3,9 @@ title: "Section 12782 - Priorities for capacity development"
 usc_title: 42
 usc_section: "12782"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12782"
-generated_at: "2026-12-20T13:11:17.735Z"
+generated_at: "2026-12-20T13:13:01.107Z"
 status: "active"
 ---
 

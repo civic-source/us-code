@@ -3,9 +3,9 @@ title: "Section 280l - Technical assistance for employer-based wellness programs
 usc_title: 42
 usc_section: "280l"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 280l"
-generated_at: "2026-12-20T13:11:15.455Z"
+generated_at: "2026-12-20T13:12:58.901Z"
 status: "active"
 ---
 

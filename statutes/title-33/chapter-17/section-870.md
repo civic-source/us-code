@@ -3,9 +3,9 @@ title: "Section 870 - Repealed. Aug. 1, 1956, ch. 837, title V, § 502(7), 70 St
 usc_title: 33
 usc_section: "870"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 870"
-generated_at: "2026-12-20T13:11:02.969Z"
+generated_at: "2026-12-20T13:12:46.468Z"
 status: "repealed"
 ---
 

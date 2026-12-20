@@ -3,9 +3,9 @@ title: "Section 1099 - Health care enrollment system and payment options"
 usc_title: 10
 usc_section: "1099"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1099"
-generated_at: "2026-12-20T13:10:32.502Z"
+generated_at: "2026-12-20T13:12:15.964Z"
 status: "active"
 ---
 

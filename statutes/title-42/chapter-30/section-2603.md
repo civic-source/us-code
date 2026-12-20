@@ -3,9 +3,9 @@ title: "Section 2603 - Repealed. Pub. L. 93–203, title VII, § 714, formerly t
 usc_title: 42
 usc_section: "2603"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2603"
-generated_at: "2026-12-20T13:11:16.918Z"
+generated_at: "2026-12-20T13:13:00.318Z"
 status: "repealed"
 ---
 

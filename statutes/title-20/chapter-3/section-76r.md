@@ -3,9 +3,9 @@ title: "Section 76r - Authorization of appropriations"
 usc_title: 20
 usc_section: "76r"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 76r"
-generated_at: "2026-12-20T13:10:43.728Z"
+generated_at: "2026-12-20T13:12:27.074Z"
 status: "active"
 ---
 

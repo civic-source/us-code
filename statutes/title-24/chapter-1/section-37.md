@@ -3,9 +3,9 @@ title: "Section 37 - Manufacture of products by patients at naval hospitals; own
 usc_title: 24
 usc_section: "37"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 37"
-generated_at: "2026-12-20T13:10:47.935Z"
+generated_at: "2026-12-20T13:12:31.332Z"
 status: "active"
 ---
 

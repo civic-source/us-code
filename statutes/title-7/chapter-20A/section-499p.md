@@ -3,9 +3,9 @@ title: "Section 499p - Liability of licensees for acts and omissions of agents"
 usc_title: 7
 usc_section: "499p"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 499p"
-generated_at: "2026-12-20T13:10:28.607Z"
+generated_at: "2026-12-20T13:12:12.303Z"
 status: "active"
 ---
 

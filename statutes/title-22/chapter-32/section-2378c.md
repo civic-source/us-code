@@ -3,9 +3,9 @@ title: "Section 2378c - Limitation on assistance for the West Bank and Gaza"
 usc_title: 22
 usc_section: "2378c"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2378c"
-generated_at: "2026-12-20T13:10:51.816Z"
+generated_at: "2026-12-20T13:12:35.011Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2901 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2901"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2901"
-generated_at: "2026-12-20T13:10:28.925Z"
+generated_at: "2026-12-20T13:12:12.637Z"
 status: "active"
 ---
 

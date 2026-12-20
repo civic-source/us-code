@@ -3,9 +3,9 @@ title: "Section 8611 - Attendance at meetings of technical, professional, or sci
 usc_title: 10
 usc_section: "8611"
 chapter: 861
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8611"
-generated_at: "2026-12-20T13:10:33.210Z"
+generated_at: "2026-12-20T13:12:16.685Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2291k - Repealed. Pub. L. 104–66, title I, § 1112(b), Dec. 21
 usc_title: 22
 usc_section: "2291k"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2291k"
-generated_at: "2026-12-20T13:10:51.775Z"
+generated_at: "2026-12-20T13:12:34.941Z"
 status: "repealed"
 ---
 

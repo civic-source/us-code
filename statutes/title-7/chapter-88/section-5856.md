@@ -3,9 +3,9 @@ title: "Section 5856 - Improvements to United States Drought Monitor"
 usc_title: 7
 usc_section: "5856"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5856"
-generated_at: "2026-12-20T13:10:28.994Z"
+generated_at: "2026-12-20T13:12:12.711Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5965 - Repealed. Pub. L. 113–291, div. A, title XIII, § 1351(
 usc_title: 22
 usc_section: "5965"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5965"
-generated_at: "2026-12-20T13:10:52.068Z"
+generated_at: "2026-12-20T13:12:35.259Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 909 - Forfeiture of grant on failure to make deposit"
 usc_title: 43
 usc_section: "909"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 909"
-generated_at: "2026-12-20T13:11:09.367Z"
+generated_at: "2026-12-20T13:12:52.521Z"
 status: "active"
 ---
 

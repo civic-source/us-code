@@ -3,9 +3,9 @@ title: "Section 287c - Economic and communication sanctions pursuant to United N
 usc_title: 22
 usc_section: "287c"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 287c"
-generated_at: "2026-12-20T13:10:51.618Z"
+generated_at: "2026-12-20T13:12:34.788Z"
 status: "active"
 ---
 

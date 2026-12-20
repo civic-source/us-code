@@ -3,9 +3,9 @@ title: "Section 3742 - Establishment of promotion zones under running mate syste
 usc_title: 14
 usc_section: "3742"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3742"
-generated_at: "2026-12-20T13:10:35.401Z"
+generated_at: "2026-12-20T13:12:18.547Z"
 status: "active"
 ---
 

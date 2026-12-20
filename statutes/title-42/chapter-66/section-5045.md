@@ -3,9 +3,9 @@ title: "Section 5045 - Repealed. Pub. L. 98–288, § 20(a), May 21, 1984, 98 St
 usc_title: 42
 usc_section: "5045"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5045"
-generated_at: "2026-12-20T13:11:17.121Z"
+generated_at: "2026-12-20T13:13:00.507Z"
 status: "repealed"
 ---
 

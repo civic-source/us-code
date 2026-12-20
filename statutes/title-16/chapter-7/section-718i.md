@@ -3,9 +3,9 @@ title: "Section 718i - Use of contest fees"
 usc_title: 16
 usc_section: "718i"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 718i"
-generated_at: "2026-12-20T13:10:46.166Z"
+generated_at: "2026-12-20T13:12:29.384Z"
 status: "active"
 ---
 

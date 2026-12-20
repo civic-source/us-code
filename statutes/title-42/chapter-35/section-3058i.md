@@ -3,9 +3,9 @@ title: "Section 3058i - Prevention of elder abuse, neglect, and exploitation"
 usc_title: 42
 usc_section: "3058i"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3058i"
-generated_at: "2026-12-20T13:11:16.987Z"
+generated_at: "2026-12-20T13:13:00.383Z"
 status: "active"
 ---
 

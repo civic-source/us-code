@@ -3,9 +3,9 @@ title: "Section 14314 - Army and Air Force commissioned officers: generals ceasi
 usc_title: 10
 usc_section: "14314"
 chapter: 1405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14314"
-generated_at: "2026-12-20T13:10:33.372Z"
+generated_at: "2026-12-20T13:12:16.846Z"
 status: "active"
 ---
 

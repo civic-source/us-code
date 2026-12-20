@@ -3,9 +3,9 @@ title: "Section 1353 - Indian allotments"
 usc_title: 28
 usc_section: "1353"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1353"
-generated_at: "2026-12-20T13:10:54.089Z"
+generated_at: "2026-12-20T13:12:37.484Z"
 status: "active"
 ---
 

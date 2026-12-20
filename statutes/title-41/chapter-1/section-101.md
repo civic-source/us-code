@@ -3,9 +3,9 @@ title: "Section 101 - Administrator"
 usc_title: 41
 usc_section: "101"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 101"
-generated_at: "2026-12-20T13:11:08.642Z"
+generated_at: "2026-12-20T13:12:51.843Z"
 status: "active"
 ---
 
@@ -31,6 +31,7 @@ Historical and Revision Notes
 
 Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101 no source.
 Statutory Notes and Related Subsidiaries
+Short Title of 2026 Amendment Pub. L. 119–160, § 1, Dec. 9, 2026, 140 Stat. 1333, provided that: “This Act [enacting section 3313 of this title, enacting provisions set out as notes under section section 3313 of this title and section 11302 of Title 40, Public Buildings, Property, and Works, and repealing provisions set out as a note under section 11302 of Title 40] may be cited as the ‘Skills-Based Federal Contracting Act of 2025’.”
 Short Title of 2024 Amendment Pub. L. 118–74, § 1, July 30, 2024, 138 Stat. 1505, provided that: “This Act [enacting section 6310 of this title and provisions set out as a note under section 6310 of this title] may be cited as the ‘All-American Flag Act’.”
 Short Title of 2021 Amendment Pub. L. 117–28, § 1, July 26, 2021, 135 Stat. 304, provided that: “This Act [amending provisions set out as a note under section 3309 of this title] may be cited as the ‘Construction Consensus Procurement Improvement Act of 2021’.”
 Short Title of 2020 Amendment Pub. L. 116–260, div. U, title IV, § 401, Dec. 27, 2020, 134 Stat. 2292, provided that: “This title [enacting provisions set out as a note under section 3309 of this title] may be cited as the ‘Construction Consensus Procurement Improvement Act of 2020’.”

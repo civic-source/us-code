@@ -3,9 +3,9 @@ title: "Section 4010a - Reductions in force"
 usc_title: 22
 usc_section: "4010a"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4010a"
-generated_at: "2026-12-20T13:10:51.991Z"
+generated_at: "2026-12-20T13:12:35.181Z"
 status: "active"
 ---
 

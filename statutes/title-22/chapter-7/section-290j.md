@@ -3,9 +3,9 @@ title: "Section 290j - Establishment of the Fund"
 usc_title: 22
 usc_section: "290j"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 290j"
-generated_at: "2026-12-20T13:10:51.631Z"
+generated_at: "2026-12-20T13:12:34.801Z"
 status: "active"
 ---
 

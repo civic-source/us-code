@@ -3,9 +3,9 @@ title: "Section 178n - Administration and funding"
 usc_title: 7
 usc_section: "178n"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 178n"
-generated_at: "2026-12-20T13:10:28.575Z"
+generated_at: "2026-12-20T13:12:12.269Z"
 status: "active"
 ---
 

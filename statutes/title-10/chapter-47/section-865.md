@@ -3,9 +3,9 @@ title: "Section 865 - Art. 65. Transmittal and review of records"
 usc_title: 10
 usc_section: "865"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 865"
-generated_at: "2026-12-20T13:10:32.378Z"
+generated_at: "2026-12-20T13:12:15.840Z"
 status: "active"
 ---
 

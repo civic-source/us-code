@@ -3,9 +3,9 @@ title: "Section 17144 - OMB Government efficiency reports and scorecards"
 usc_title: 42
 usc_section: "17144"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17144"
-generated_at: "2026-12-20T13:11:17.875Z"
+generated_at: "2026-12-20T13:13:01.247Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 374 - Residence of retired judges; official station"
 usc_title: 28
 usc_section: "374"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 374"
-generated_at: "2026-12-20T13:10:54.009Z"
+generated_at: "2026-12-20T13:12:37.406Z"
 status: "active"
 ---
 

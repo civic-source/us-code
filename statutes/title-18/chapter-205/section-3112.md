@@ -3,9 +3,9 @@ title: "Section 3112 - Repealed. Pub. L. 97–79, § 9(b)(3), Nov. 16, 1981, 95 
 usc_title: 18
 usc_section: "3112"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3112"
-generated_at: "2026-12-20T13:10:41.417Z"
+generated_at: "2026-12-20T13:12:24.809Z"
 status: "repealed"
 ---
 

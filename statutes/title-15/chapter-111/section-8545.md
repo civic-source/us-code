@@ -3,9 +3,9 @@ title: "Section 8545 - Warning coordination meteorologists at weather forecast o
 usc_title: 15
 usc_section: "8545"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8545"
-generated_at: "2026-12-20T13:10:39.107Z"
+generated_at: "2026-12-20T13:12:22.386Z"
 status: "active"
 ---
 

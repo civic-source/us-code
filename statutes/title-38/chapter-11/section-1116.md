@@ -3,9 +3,9 @@ title: "Section 1116 - Presumptions of service connection for diseases associate
 usc_title: 38
 usc_section: "1116"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1116"
-generated_at: "2026-12-20T13:11:06.496Z"
+generated_at: "2026-12-20T13:12:49.760Z"
 status: "active"
 ---
 

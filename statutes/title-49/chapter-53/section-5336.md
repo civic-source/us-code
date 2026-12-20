@@ -3,9 +3,9 @@ title: "Section 5336 - Apportionment of appropriations for formula grants"
 usc_title: 49
 usc_section: "5336"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5336"
-generated_at: "2026-12-20T13:11:23.775Z"
+generated_at: "2026-12-20T13:13:07.305Z"
 status: "active"
 ---
 

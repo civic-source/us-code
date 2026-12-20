@@ -3,9 +3,9 @@ title: "Section 745b - Refunding bonds excluded temporarily in computing indebte
 usc_title: 48
 usc_section: "745b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 745b"
-generated_at: "2026-12-20T13:11:20.090Z"
+generated_at: "2026-12-20T13:13:03.816Z"
 status: "active"
 ---
 

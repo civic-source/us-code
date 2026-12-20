@@ -3,9 +3,9 @@ title: "Section 1574c - Priority for payment of principal and interest of revenu
 usc_title: 48
 usc_section: "1574c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1574c"
-generated_at: "2026-12-20T13:11:20.125Z"
+generated_at: "2026-12-20T13:13:03.847Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 61 - Estimates for personal services in Indian Office"
 usc_title: 25
 usc_section: "61"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 61"
-generated_at: "2026-12-20T13:10:48.565Z"
+generated_at: "2026-12-20T13:12:33.189Z"
 status: "active"
 ---
 

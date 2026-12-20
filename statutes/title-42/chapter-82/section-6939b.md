@@ -3,9 +3,9 @@ title: "Section 6939b - Interim control of hazardous waste injection"
 usc_title: 42
 usc_section: "6939b"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6939b"
-generated_at: "2026-12-20T13:11:17.314Z"
+generated_at: "2026-12-20T13:13:00.700Z"
 status: "active"
 ---
 

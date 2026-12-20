@@ -3,9 +3,9 @@ title: "Section 4414 - Assessment of progress in wetlands conservation"
 usc_title: 16
 usc_section: "4414"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4414"
-generated_at: "2026-12-20T13:10:46.499Z"
+generated_at: "2026-12-20T13:12:29.720Z"
 status: "active"
 ---
 

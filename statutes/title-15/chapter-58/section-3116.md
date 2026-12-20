@@ -3,9 +3,9 @@ title: "Section 3116 - Job training, counseling and reservoirs of employment pro
 usc_title: 15
 usc_section: "3116"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3116"
-generated_at: "2026-12-20T13:10:38.994Z"
+generated_at: "2026-12-20T13:12:22.271Z"
 status: "active"
 ---
 

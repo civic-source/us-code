@@ -3,9 +3,9 @@ title: "Section 423 - Validity of allowance payments based on purported marriage
 usc_title: 37
 usc_section: "423"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 423"
-generated_at: "2026-12-20T13:11:05.355Z"
+generated_at: "2026-12-20T13:12:48.264Z"
 status: "active"
 ---
 

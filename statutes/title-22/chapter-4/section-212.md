@@ -3,9 +3,9 @@ title: "Section 212 - Persons entitled to passport"
 usc_title: 22
 usc_section: "212"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 212"
-generated_at: "2026-12-20T13:10:51.555Z"
+generated_at: "2026-12-20T13:12:34.726Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8618 - Marine Corps Heritage Center and National Museum of the M
 usc_title: 10
 usc_section: "8618"
 chapter: 861
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8618"
-generated_at: "2026-12-20T13:10:33.211Z"
+generated_at: "2026-12-20T13:12:16.686Z"
 status: "active"
 ---
 

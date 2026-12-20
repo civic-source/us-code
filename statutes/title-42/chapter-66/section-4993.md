@@ -3,9 +3,9 @@ title: "Section 4993 - Technical and financial assistance"
 usc_title: 42
 usc_section: "4993"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4993"
-generated_at: "2026-12-20T13:11:17.114Z"
+generated_at: "2026-12-20T13:13:00.503Z"
 status: "active"
 ---
 

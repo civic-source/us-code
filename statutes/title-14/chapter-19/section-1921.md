@@ -3,9 +3,9 @@ title: "Section 1921 - Corps of Cadets authorized strength"
 usc_title: 14
 usc_section: "1921"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1921"
-generated_at: "2026-12-20T13:10:35.365Z"
+generated_at: "2026-12-20T13:12:18.512Z"
 status: "active"
 ---
 

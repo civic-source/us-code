@@ -3,9 +3,9 @@ title: "Section 2587 - Repealed. Pub. L. 93–203, title VII, § 714, formerly t
 usc_title: 42
 usc_section: "2587"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2587"
-generated_at: "2026-12-20T13:11:16.918Z"
+generated_at: "2026-12-20T13:13:00.317Z"
 status: "repealed"
 ---
 

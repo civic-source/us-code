@@ -3,9 +3,9 @@ title: "Section 8304 - Exportation"
 usc_title: 7
 usc_section: "8304"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8304"
-generated_at: "2026-12-20T13:10:29.095Z"
+generated_at: "2026-12-20T13:12:12.820Z"
 status: "active"
 ---
 

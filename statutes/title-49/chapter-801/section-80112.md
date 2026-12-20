@@ -3,9 +3,9 @@ title: "Section 80112 - Liability under negotiable bills issued in parts, sets, 
 usc_title: 49
 usc_section: "80112"
 chapter: 801
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 80112"
-generated_at: "2026-12-20T13:11:24.342Z"
+generated_at: "2026-12-20T13:13:07.845Z"
 status: "active"
 ---
 

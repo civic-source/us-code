@@ -3,9 +3,9 @@ title: "Section 114 - United States"
 usc_title: 46
 usc_section: "114"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 114"
-generated_at: "2026-12-20T13:11:21.794Z"
+generated_at: "2026-12-20T13:13:04.433Z"
 status: "active"
 ---
 

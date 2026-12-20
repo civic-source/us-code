@@ -3,9 +3,9 @@ title: "Section 7882 - Standards for by-pass"
 usc_title: 20
 usc_section: "7882"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7882"
-generated_at: "2026-12-20T13:10:44.280Z"
+generated_at: "2026-12-20T13:12:27.539Z"
 status: "active"
 ---
 

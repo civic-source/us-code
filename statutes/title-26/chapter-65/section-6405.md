@@ -3,9 +3,9 @@ title: "Section 6405 - Reports of refunds and credits"
 usc_title: 26
 usc_section: "6405"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6405"
-generated_at: "2026-12-20T13:10:59.251Z"
+generated_at: "2026-12-20T13:12:42.713Z"
 status: "active"
 ---
 

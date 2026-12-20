@@ -3,9 +3,9 @@ title: "Section 355 - Change of boundaries"
 usc_title: 16
 usc_section: "355"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 355"
-generated_at: "2026-12-20T13:10:45.850Z"
+generated_at: "2026-12-20T13:12:29.068Z"
 status: "active"
 ---
 

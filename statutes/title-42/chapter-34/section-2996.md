@@ -3,9 +3,9 @@ title: "Section 2996 - Congressional findings and declaration of purpose"
 usc_title: 42
 usc_section: "2996"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2996"
-generated_at: "2026-12-20T13:11:16.938Z"
+generated_at: "2026-12-20T13:13:00.333Z"
 status: "active"
 ---
 

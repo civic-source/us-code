@@ -3,9 +3,9 @@ title: "Section 5301 - Congressional statement of purposes"
 usc_title: 7
 usc_section: "5301"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5301"
-generated_at: "2026-12-20T13:10:28.979Z"
+generated_at: "2026-12-20T13:12:12.697Z"
 status: "active"
 ---
 

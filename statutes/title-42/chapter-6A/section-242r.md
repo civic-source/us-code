@@ -3,9 +3,9 @@ title: "Section 242r - Improvement and publication of data on food-related aller
 usc_title: 42
 usc_section: "242r"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 242r"
-generated_at: "2026-12-20T13:11:15.305Z"
+generated_at: "2026-12-20T13:12:58.772Z"
 status: "active"
 ---
 

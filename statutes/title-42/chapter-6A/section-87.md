@@ -3,9 +3,9 @@ title: "Section 87 - Severity of need index"
 usc_title: 42
 usc_section: "87"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 87"
-generated_at: "2026-12-20T13:11:15.728Z"
+generated_at: "2026-12-20T13:12:59.170Z"
 status: "active"
 ---
 

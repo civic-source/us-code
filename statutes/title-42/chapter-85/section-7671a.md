@@ -3,9 +3,9 @@ title: "Section 7671a - Listing of class I and class II substances"
 usc_title: 42
 usc_section: "7671a"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7671a"
-generated_at: "2026-12-20T13:11:17.432Z"
+generated_at: "2026-12-20T13:13:00.833Z"
 status: "active"
 ---
 

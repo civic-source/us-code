@@ -3,9 +3,9 @@ title: "Section 4351 - General authority and contents of publication"
 usc_title: 22
 usc_section: "4351"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4351"
-generated_at: "2026-12-20T13:10:52.024Z"
+generated_at: "2026-12-20T13:12:35.214Z"
 status: "active"
 ---
 

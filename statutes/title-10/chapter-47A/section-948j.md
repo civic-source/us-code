@@ -3,9 +3,9 @@ title: "Section 948j - Military judge of a military commission"
 usc_title: 10
 usc_section: "948j"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 948j"
-generated_at: "2026-12-20T13:10:32.404Z"
+generated_at: "2026-12-20T13:12:15.866Z"
 status: "active"
 ---
 

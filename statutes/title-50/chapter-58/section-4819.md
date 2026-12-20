@@ -3,9 +3,9 @@ title: "Section 4819 - Penalties"
 usc_title: 50
 usc_section: "4819"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4819"
-generated_at: "2026-12-20T13:11:21.247Z"
+generated_at: "2026-12-20T13:13:05.924Z"
 status: "active"
 ---
 

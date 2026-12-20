@@ -3,9 +3,9 @@ title: "Section 713 - Journals of Houses of Congress"
 usc_title: 44
 usc_section: "713"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 713"
-generated_at: "2026-12-20T13:11:09.755Z"
+generated_at: "2026-12-20T13:12:52.824Z"
 status: "active"
 ---
 

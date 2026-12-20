@@ -3,9 +3,9 @@ title: "Section 311 - Definitions"
 usc_title: 5
 usc_section: "311"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 311"
-generated_at: "2026-12-20T13:10:24.557Z"
+generated_at: "2026-12-20T13:12:08.124Z"
 status: "active"
 ---
 

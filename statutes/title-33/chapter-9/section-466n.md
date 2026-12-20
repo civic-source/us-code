@@ -3,9 +3,9 @@ title: "Section 466n - Repealed. Pub. L. 91–224, title I, § 102, Apr. 3, 1970
 usc_title: 33
 usc_section: "466n"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 466n"
-generated_at: "2026-12-20T13:11:02.912Z"
+generated_at: "2026-12-20T13:12:46.412Z"
 status: "repealed"
 ---
 

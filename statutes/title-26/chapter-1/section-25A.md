@@ -3,9 +3,9 @@ title: "Section 25A - American Opportunity and Lifetime Learning credits"
 usc_title: 26
 usc_section: "25A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 25A"
-generated_at: "2026-12-20T13:10:58.158Z"
+generated_at: "2026-12-20T13:12:41.674Z"
 status: "active"
 ---
 

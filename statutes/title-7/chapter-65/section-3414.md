@@ -3,9 +3,9 @@ title: "Section 3414 - Other programs relating to wheat or wheat food research o
 usc_title: 7
 usc_section: "3414"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3414"
-generated_at: "2026-12-20T13:10:28.959Z"
+generated_at: "2026-12-20T13:12:12.673Z"
 status: "active"
 ---
 

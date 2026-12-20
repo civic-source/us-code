@@ -3,9 +3,9 @@ title: "Section 941a - Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 1
 usc_title: 29
 usc_section: "941a"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 941a"
-generated_at: "2026-12-20T13:10:54.862Z"
+generated_at: "2026-12-20T13:12:38.810Z"
 status: "repealed"
 ---
 

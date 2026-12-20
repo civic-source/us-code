@@ -3,9 +3,9 @@ title: "Section 6114 - Nuclear weapons stockpile stewardship, management, and re
 usc_title: 10
 usc_section: "6114"
 chapter: 602
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6114"
-generated_at: "2026-12-20T13:10:33.056Z"
+generated_at: "2026-12-20T13:12:16.535Z"
 status: "active"
 ---
 

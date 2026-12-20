@@ -3,9 +3,9 @@ title: "Section 1032 - Transfer of rights and duties of Reconstruction Finance C
 usc_title: 7
 usc_section: "1032"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1032"
-generated_at: "2026-12-20T13:10:28.649Z"
+generated_at: "2026-12-20T13:12:12.347Z"
 status: "active"
 ---
 

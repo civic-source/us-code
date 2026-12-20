@@ -3,9 +3,9 @@ title: "Section 12p - Tooele Wastewater Treatment and Reuse Project"
 usc_title: 43
 usc_section: "12p"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 12p"
-generated_at: "2026-12-20T13:11:09.309Z"
+generated_at: "2026-12-20T13:12:52.467Z"
 status: "active"
 ---
 

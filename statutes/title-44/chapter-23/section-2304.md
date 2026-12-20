@@ -3,9 +3,9 @@ title: "Section 2304 - Compensation of members; availability of trust funds for 
 usc_title: 44
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2304"
-generated_at: "2026-12-20T13:11:09.792Z"
+generated_at: "2026-12-20T13:12:52.880Z"
 status: "active"
 ---
 

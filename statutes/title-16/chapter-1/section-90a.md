@@ -3,9 +3,9 @@ title: "Section 90a - Ross Lake National Recreation Area; establishment; stateme
 usc_title: 16
 usc_section: "90a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 90a"
-generated_at: "2026-12-20T13:10:45.818Z"
+generated_at: "2026-12-20T13:12:29.035Z"
 status: "active"
 ---
 

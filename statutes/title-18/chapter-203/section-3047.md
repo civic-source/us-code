@@ -3,9 +3,9 @@ title: "Section 3047 - Multiple warrants unnecessary"
 usc_title: 18
 usc_section: "3047"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3047"
-generated_at: "2026-12-20T13:10:41.412Z"
+generated_at: "2026-12-20T13:12:24.803Z"
 status: "active"
 ---
 

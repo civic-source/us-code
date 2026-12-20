@@ -3,9 +3,9 @@ title: "Section 5947 - Quarters, subsistence, and allowances for employees of th
 usc_title: 5
 usc_section: "5947"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5947"
-generated_at: "2026-12-20T13:10:24.822Z"
+generated_at: "2026-12-20T13:12:08.383Z"
 status: "active"
 ---
 

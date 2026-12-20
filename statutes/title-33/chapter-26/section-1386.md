@@ -3,9 +3,9 @@ title: "Section 1386 - Audits, reports, and fiscal controls; intended use plan"
 usc_title: 33
 usc_section: "1386"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1386"
-generated_at: "2026-12-20T13:11:03.059Z"
+generated_at: "2026-12-20T13:12:46.581Z"
 status: "active"
 ---
 

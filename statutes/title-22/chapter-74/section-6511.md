@@ -3,9 +3,9 @@ title: "Section 6511 - Abolition of United States Arms Control and Disarmament A
 usc_title: 22
 usc_section: "6511"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6511"
-generated_at: "2026-12-20T13:10:52.092Z"
+generated_at: "2026-12-20T13:12:35.281Z"
 status: "active"
 ---
 

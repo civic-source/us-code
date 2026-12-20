@@ -3,9 +3,9 @@ title: "Section 16302 - Education loan repayment program: health professions off
 usc_title: 10
 usc_section: "16302"
 chapter: 1609
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 16302"
-generated_at: "2026-12-20T13:10:33.384Z"
+generated_at: "2026-12-20T13:12:16.865Z"
 status: "active"
 ---
 

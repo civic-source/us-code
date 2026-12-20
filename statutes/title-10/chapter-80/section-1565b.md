@@ -3,9 +3,9 @@ title: "Section 1565b - Victims of sexual assault: access to legal assistance an
 usc_title: 10
 usc_section: "1565b"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1565b"
-generated_at: "2026-12-20T13:10:32.607Z"
+generated_at: "2026-12-20T13:12:16.069Z"
 status: "active"
 ---
 

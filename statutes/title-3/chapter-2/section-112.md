@@ -3,9 +3,9 @@ title: "Section 112 - Detail of employees of executive departments"
 usc_title: 3
 usc_section: "112"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 112"
-generated_at: "2026-12-20T13:10:22.904Z"
+generated_at: "2026-12-20T13:12:06.466Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2566 - Space and services: provision to military welfare societi
 usc_title: 10
 usc_section: "2566"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2566"
-generated_at: "2026-12-20T13:10:32.769Z"
+generated_at: "2026-12-20T13:12:16.256Z"
 status: "active"
 ---
 

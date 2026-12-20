@@ -3,9 +3,9 @@ title: "Section 2 - Interbank liabilities"
 usc_title: 12
 usc_section: "2"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2"
-generated_at: "2026-12-20T13:10:36.560Z"
+generated_at: "2026-12-20T13:12:19.987Z"
 status: "active"
 ---
 

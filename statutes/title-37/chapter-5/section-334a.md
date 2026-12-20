@@ -3,9 +3,9 @@ title: "Section 334a - Special aviation incentive pay and bonus authorities: enl
 usc_title: 37
 usc_section: "334a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 334a"
-generated_at: "2026-12-20T13:11:05.334Z"
+generated_at: "2026-12-20T13:12:48.242Z"
 status: "active"
 ---
 

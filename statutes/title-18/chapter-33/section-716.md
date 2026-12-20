@@ -3,9 +3,9 @@ title: "Section 716 - Public employee insignia and uniform"
 usc_title: 18
 usc_section: "716"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 716"
-generated_at: "2026-12-20T13:10:41.264Z"
+generated_at: "2026-12-20T13:12:24.655Z"
 status: "active"
 ---
 

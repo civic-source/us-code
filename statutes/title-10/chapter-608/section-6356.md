@@ -3,9 +3,9 @@ title: "Section 6356 - Authority to use passenger carriers for contractor commut
 usc_title: 10
 usc_section: "6356"
 chapter: 608
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6356"
-generated_at: "2026-12-20T13:10:33.076Z"
+generated_at: "2026-12-20T13:12:16.555Z"
 status: "active"
 ---
 

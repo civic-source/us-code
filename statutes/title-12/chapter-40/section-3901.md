@@ -3,9 +3,9 @@ title: "Section 3901 - Congressional declaration of policy"
 usc_title: 12
 usc_section: "3901"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3901"
-generated_at: "2026-12-20T13:10:36.927Z"
+generated_at: "2026-12-20T13:12:20.355Z"
 status: "active"
 ---
 

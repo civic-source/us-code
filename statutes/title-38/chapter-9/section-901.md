@@ -3,9 +3,9 @@ title: "Section 901 - Authority to prescribe rules for conduct and penalties for
 usc_title: 38
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 901"
-generated_at: "2026-12-20T13:11:06.482Z"
+generated_at: "2026-12-20T13:12:49.747Z"
 status: "active"
 ---
 

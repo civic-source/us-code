@@ -3,9 +3,9 @@ title: "Section 285d - Staff; Deputy Law Revision Counsel; delegation of functio
 usc_title: 2
 usc_section: "285d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 285d"
-generated_at: "2026-12-20T13:10:23.448Z"
+generated_at: "2026-12-20T13:12:07.067Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 245 - Dividends received from certain foreign corporations"
 usc_title: 26
 usc_section: "245"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 245"
-generated_at: "2026-12-20T13:10:58.445Z"
+generated_at: "2026-12-20T13:12:41.953Z"
 status: "active"
 ---
 

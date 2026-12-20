@@ -3,9 +3,9 @@ title: "Section 45T - Auto-enrollment option for retirement savings options prov
 usc_title: 26
 usc_section: "45T"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45T"
-generated_at: "2026-12-20T13:10:58.226Z"
+generated_at: "2026-12-20T13:12:41.740Z"
 status: "active"
 ---
 

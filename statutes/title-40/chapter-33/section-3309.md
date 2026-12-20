@@ -3,9 +3,9 @@ title: "Section 3309 - Buildings and sites in the District of Columbia"
 usc_title: 40
 usc_section: "3309"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3309"
-generated_at: "2026-12-20T13:11:07.236Z"
+generated_at: "2026-12-20T13:12:50.478Z"
 status: "active"
 ---
 

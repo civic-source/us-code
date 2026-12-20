@@ -3,9 +3,9 @@ title: "Section 670 - Surrender to United States of right to regulate debris of 
 usc_title: 33
 usc_section: "670"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 670"
-generated_at: "2026-12-20T13:11:02.943Z"
+generated_at: "2026-12-20T13:12:46.441Z"
 status: "active"
 ---
 

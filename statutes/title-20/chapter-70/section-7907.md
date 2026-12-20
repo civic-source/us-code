@@ -3,9 +3,9 @@ title: "Section 7907 - Prohibitions on Federal Government and use of Federal fun
 usc_title: 20
 usc_section: "7907"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7907"
-generated_at: "2026-12-20T13:10:44.282Z"
+generated_at: "2026-12-20T13:12:27.540Z"
 status: "active"
 ---
 

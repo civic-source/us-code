@@ -3,9 +3,9 @@ title: "Section 510 - Future strategic highway research program"
 usc_title: 23
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 510"
-generated_at: "2026-12-20T13:10:49.209Z"
+generated_at: "2026-12-20T13:12:31.871Z"
 status: "active"
 ---
 

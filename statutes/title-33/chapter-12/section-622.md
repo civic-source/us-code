@@ -3,9 +3,9 @@ title: "Section 622 - Contracts, etc., with private industry for implementation 
 usc_title: 33
 usc_section: "622"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 622"
-generated_at: "2026-12-20T13:11:02.938Z"
+generated_at: "2026-12-20T13:12:46.436Z"
 status: "active"
 ---
 

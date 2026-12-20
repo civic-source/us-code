@@ -3,9 +3,9 @@ title: "Section 4309 - Application to public international organizations and off
 usc_title: 22
 usc_section: "4309"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4309"
-generated_at: "2026-12-20T13:10:52.023Z"
+generated_at: "2026-12-20T13:12:35.212Z"
 status: "active"
 ---
 

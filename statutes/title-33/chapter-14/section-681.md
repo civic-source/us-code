@@ -3,9 +3,9 @@ title: "Section 681 - Repealed. Pub. L. 94–579, title VII, § 704(a), Oct. 21,
 usc_title: 33
 usc_section: "681"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 681"
-generated_at: "2026-12-20T13:11:02.944Z"
+generated_at: "2026-12-20T13:12:46.442Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14 - Process for adoption of endorsed recommendations; adoption 
 usc_title: 42
 usc_section: "14"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14"
-generated_at: "2026-12-20T13:11:15.767Z"
+generated_at: "2026-12-20T13:12:59.239Z"
 status: "active"
 ---
 

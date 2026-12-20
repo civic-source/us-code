@@ -3,9 +3,9 @@ title: "Section 5547 - Limitation on premium pay"
 usc_title: 5
 usc_section: "5547"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5547"
-generated_at: "2026-12-20T13:10:24.786Z"
+generated_at: "2026-12-20T13:12:08.347Z"
 status: "active"
 ---
 

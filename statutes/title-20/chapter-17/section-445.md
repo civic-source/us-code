@@ -3,9 +3,9 @@ title: "Section 445 - Omitted"
 usc_title: 20
 usc_section: "445"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 445"
-generated_at: "2026-12-20T13:10:43.756Z"
+generated_at: "2026-12-20T13:12:27.104Z"
 status: "omitted"
 ---
 

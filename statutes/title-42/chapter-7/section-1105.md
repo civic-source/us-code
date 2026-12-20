@@ -3,9 +3,9 @@ title: "Section 1105 - Extended unemployment compensation account"
 usc_title: 42
 usc_section: "1105"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1105"
-generated_at: "2026-12-20T13:11:15.986Z"
+generated_at: "2026-12-20T13:12:59.455Z"
 status: "active"
 ---
 

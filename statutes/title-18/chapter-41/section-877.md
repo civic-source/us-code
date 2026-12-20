@@ -3,9 +3,9 @@ title: "Section 877 - Mailing threatening communications from foreign country"
 usc_title: 18
 usc_section: "877"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 877"
-generated_at: "2026-12-20T13:10:41.272Z"
+generated_at: "2026-12-20T13:12:24.664Z"
 status: "active"
 ---
 

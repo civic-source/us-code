@@ -3,9 +3,9 @@ title: "Section 1123 - Right to wear badges of military societies"
 usc_title: 10
 usc_section: "1123"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1123"
-generated_at: "2026-12-20T13:10:32.508Z"
+generated_at: "2026-12-20T13:12:15.970Z"
 status: "active"
 ---
 

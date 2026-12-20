@@ -3,9 +3,9 @@ title: "Section 950b - Repealed. Pub. L. 115–334, title VI, § 6602(a), (b)(15
 usc_title: 7
 usc_section: "950b"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 950b"
-generated_at: "2026-12-20T13:10:28.642Z"
+generated_at: "2026-12-20T13:12:12.339Z"
 status: "repealed"
 ---
 

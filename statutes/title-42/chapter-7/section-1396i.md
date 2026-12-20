@@ -3,9 +3,9 @@ title: "Section 1396i - Certification and approval of rural health clinics and i
 usc_title: 42
 usc_section: "1396i"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1396i"
-generated_at: "2026-12-20T13:11:16.530Z"
+generated_at: "2026-12-20T13:12:59.916Z"
 status: "active"
 ---
 

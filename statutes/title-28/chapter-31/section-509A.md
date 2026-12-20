@@ -3,9 +3,9 @@ title: "Section 509A - National Security Division"
 usc_title: 28
 usc_section: "509A"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 509A"
-generated_at: "2026-12-20T13:10:54.029Z"
+generated_at: "2026-12-20T13:12:37.423Z"
 status: "active"
 ---
 

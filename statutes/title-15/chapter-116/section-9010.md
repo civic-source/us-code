@@ -3,9 +3,9 @@ title: "Section 9010 - Resources and services in languages other than English"
 usc_title: 15
 usc_section: "9010"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9010"
-generated_at: "2026-12-20T13:10:39.119Z"
+generated_at: "2026-12-20T13:12:22.401Z"
 status: "active"
 ---
 

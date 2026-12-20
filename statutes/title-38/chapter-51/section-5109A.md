@@ -3,9 +3,9 @@ title: "Section 5109A - Revision of decisions on grounds of clear and unmistakab
 usc_title: 38
 usc_section: "5109A"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5109A"
-generated_at: "2026-12-20T13:11:06.790Z"
+generated_at: "2026-12-20T13:12:50.044Z"
 status: "active"
 ---
 

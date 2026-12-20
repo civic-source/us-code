@@ -3,9 +3,9 @@ title: "Section 7105a - Increasing effectiveness of anti-trafficking programs"
 usc_title: 22
 usc_section: "7105a"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7105a"
-generated_at: "2026-12-20T13:10:52.116Z"
+generated_at: "2026-12-20T13:12:35.304Z"
 status: "active"
 ---
 

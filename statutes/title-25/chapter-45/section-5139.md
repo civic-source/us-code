@@ -3,9 +3,9 @@ title: "Section 5139 - Tribal rights and privileges in connection with loans"
 usc_title: 25
 usc_section: "5139"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5139"
-generated_at: "2026-12-20T13:10:48.767Z"
+generated_at: "2026-12-20T13:12:33.388Z"
 status: "active"
 ---
 

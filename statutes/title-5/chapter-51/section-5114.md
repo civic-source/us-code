@@ -3,9 +3,9 @@ title: "Section 5114 - Repealed. Pub. L. 99–386, title I, § 110(a), Aug. 22, 
 usc_title: 5
 usc_section: "5114"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5114"
-generated_at: "2026-12-20T13:10:24.720Z"
+generated_at: "2026-12-20T13:12:08.282Z"
 status: "repealed"
 ---
 

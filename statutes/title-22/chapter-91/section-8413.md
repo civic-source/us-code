@@ -3,9 +3,9 @@ title: "Section 8413 - Auditing"
 usc_title: 22
 usc_section: "8413"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8413"
-generated_at: "2026-12-20T13:10:52.161Z"
+generated_at: "2026-12-20T13:12:35.340Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 890 - Repealed. June 21, 1955, ch. 172, § 5(5), 69 Stat. 170"
 usc_title: 33
 usc_section: "890"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 890"
-generated_at: "2026-12-20T13:11:02.972Z"
+generated_at: "2026-12-20T13:12:46.471Z"
 status: "repealed"
 ---
 

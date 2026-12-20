@@ -3,9 +3,9 @@ title: "Section 1404 - Persons born in Alaska on or after March 30, 1867"
 usc_title: 8
 usc_section: "1404"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1404"
-generated_at: "2026-12-20T13:10:26.686Z"
+generated_at: "2026-12-20T13:12:10.258Z"
 status: "active"
 ---
 

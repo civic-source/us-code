@@ -3,9 +3,9 @@ title: "Section 6807a - Energy efficiency grants to State regulatory authorities
 usc_title: 42
 usc_section: "6807a"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6807a"
-generated_at: "2026-12-20T13:11:17.294Z"
+generated_at: "2026-12-20T13:13:00.680Z"
 status: "active"
 ---
 

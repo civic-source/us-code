@@ -3,9 +3,9 @@ title: "Section 41 - Payment of claims"
 usc_title: 42
 usc_section: "41"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 41"
-generated_at: "2026-12-20T13:11:15.775Z"
+generated_at: "2026-12-20T13:12:59.247Z"
 status: "active"
 ---
 

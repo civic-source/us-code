@@ -3,9 +3,9 @@ title: "Section 2710 - Applicability of provisions to amendments to orders"
 usc_title: 7
 usc_section: "2710"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2710"
-generated_at: "2026-12-20T13:10:28.923Z"
+generated_at: "2026-12-20T13:12:12.636Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1473 - Loans for housing and buildings on potentially adequate f
 usc_title: 42
 usc_section: "1473"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1473"
-generated_at: "2026-12-20T13:11:16.676Z"
+generated_at: "2026-12-20T13:13:00.055Z"
 status: "active"
 ---
 

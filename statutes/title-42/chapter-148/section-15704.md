@@ -3,9 +3,9 @@ title: "Section 15704 - National Advisory Committee on Windstorm Impact Reductio
 usc_title: 42
 usc_section: "15704"
 chapter: 148
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15704"
-generated_at: "2026-12-20T13:11:17.797Z"
+generated_at: "2026-12-20T13:13:01.171Z"
 status: "active"
 ---
 

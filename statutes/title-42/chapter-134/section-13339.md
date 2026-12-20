@@ -3,9 +3,9 @@ title: "Section 13339 - Underground coal gasification"
 usc_title: 42
 usc_section: "13339"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13339"
-generated_at: "2026-12-20T13:11:17.756Z"
+generated_at: "2026-12-20T13:13:01.130Z"
 status: "active"
 ---
 

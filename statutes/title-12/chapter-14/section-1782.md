@@ -3,9 +3,9 @@ title: "Section 1782 - Administration of insurance fund"
 usc_title: 12
 usc_section: "1782"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1782"
-generated_at: "2026-12-20T13:10:36.752Z"
+generated_at: "2026-12-20T13:12:20.181Z"
 status: "active"
 ---
 

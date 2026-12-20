@@ -3,9 +3,9 @@ title: "Section 18353 - Maintenance of the United States segment and assurance o
 usc_title: 42
 usc_section: "18353"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18353"
-generated_at: "2026-12-20T13:11:17.915Z"
+generated_at: "2026-12-20T13:13:01.290Z"
 status: "active"
 ---
 

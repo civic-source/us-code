@@ -3,9 +3,9 @@ title: "Section 4024 - Functions of Secretary"
 usc_title: 22
 usc_section: "4024"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4024"
-generated_at: "2026-12-20T13:10:51.993Z"
+generated_at: "2026-12-20T13:12:35.183Z"
 status: "active"
 ---
 

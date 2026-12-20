@@ -3,9 +3,9 @@ title: "Section 1788 - Transplant procedures with live donors and related servic
 usc_title: 38
 usc_section: "1788"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1788"
-generated_at: "2026-12-20T13:11:06.612Z"
+generated_at: "2026-12-20T13:12:49.870Z"
 status: "active"
 ---
 

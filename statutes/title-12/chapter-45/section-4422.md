@@ -3,9 +3,9 @@ title: "Section 4422 - Repealed. Pub. L. 111–203, title VII, § 740, July 21, 
 usc_title: 12
 usc_section: "4422"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4422"
-generated_at: "2026-12-20T13:10:36.947Z"
+generated_at: "2026-12-20T13:12:20.377Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2705 - Repealed. Pub. L. 115–282, title III, § 316, Dec. 4, 2
 usc_title: 14
 usc_section: "2705"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2705"
-generated_at: "2026-12-20T13:10:35.388Z"
+generated_at: "2026-12-20T13:12:18.532Z"
 status: "repealed"
 ---
 

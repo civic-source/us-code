@@ -3,9 +3,9 @@ title: "Section 211 - Preservation of originals of prescriptions compounded and 
 usc_title: 21
 usc_section: "211"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 211"
-generated_at: "2026-12-20T13:10:49.927Z"
+generated_at: "2026-12-20T13:12:32.426Z"
 status: "active"
 ---
 

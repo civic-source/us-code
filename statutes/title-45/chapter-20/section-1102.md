@@ -3,9 +3,9 @@ title: "Section 1102 - Statement of purpose"
 usc_title: 45
 usc_section: "1102"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1102"
-generated_at: "2026-12-20T13:11:18.341Z"
+generated_at: "2026-12-20T13:13:01.744Z"
 status: "active"
 ---
 

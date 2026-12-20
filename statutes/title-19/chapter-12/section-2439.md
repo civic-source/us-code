@@ -3,9 +3,9 @@ title: "Section 2439 - Freedom to emigrate to join a very close relative in Unit
 usc_title: 19
 usc_section: "2439"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2439"
-generated_at: "2026-12-20T13:10:42.372Z"
+generated_at: "2026-12-20T13:12:25.772Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1502 - Treaty cases"
 usc_title: 28
 usc_section: "1502"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1502"
-generated_at: "2026-12-20T13:10:54.103Z"
+generated_at: "2026-12-20T13:12:37.495Z"
 status: "active"
 ---
 

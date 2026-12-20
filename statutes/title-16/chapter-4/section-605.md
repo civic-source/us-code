@@ -3,9 +3,9 @@ title: "Section 605 - Unlawful cutting on mineral lands; notice to Secretary"
 usc_title: 16
 usc_section: "605"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 605"
-generated_at: "2026-12-20T13:10:46.121Z"
+generated_at: "2026-12-20T13:12:29.337Z"
 status: "active"
 ---
 

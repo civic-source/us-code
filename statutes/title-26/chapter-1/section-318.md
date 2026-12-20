@@ -3,9 +3,9 @@ title: "Section 318 - Constructive ownership of stock"
 usc_title: 26
 usc_section: "318"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 318"
-generated_at: "2026-12-20T13:10:58.482Z"
+generated_at: "2026-12-20T13:12:41.988Z"
 status: "active"
 ---
 

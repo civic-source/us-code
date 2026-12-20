@@ -3,9 +3,9 @@ title: "Section 9775 - Repealed. Pub. L. 92–145, title V, § 509(b), Oct. 27, 
 usc_title: 10
 usc_section: "9775"
 chapter: 979
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9775"
-generated_at: "2026-12-20T13:10:33.310Z"
+generated_at: "2026-12-20T13:12:16.787Z"
 status: "repealed"
 ---
 

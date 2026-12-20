@@ -3,9 +3,9 @@ title: "Section 150409 - Restrictions"
 usc_title: 36
 usc_section: "150409"
 chapter: 1504
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150409"
-generated_at: "2026-12-20T13:11:05.024Z"
+generated_at: "2026-12-20T13:12:48.785Z"
 status: "active"
 ---
 

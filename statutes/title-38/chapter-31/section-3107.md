@@ -3,9 +3,9 @@ title: "Section 3107 - Individualized vocational rehabilitation plan"
 usc_title: 38
 usc_section: "3107"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3107"
-generated_at: "2026-12-20T13:11:06.675Z"
+generated_at: "2026-12-20T13:12:49.933Z"
 status: "active"
 ---
 

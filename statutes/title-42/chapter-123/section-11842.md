@@ -3,9 +3,9 @@ title: "Section 11842 - Evaluation of drug abuse education and prevention effort
 usc_title: 42
 usc_section: "11842"
 chapter: 123
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11842"
-generated_at: "2026-12-20T13:11:17.667Z"
+generated_at: "2026-12-20T13:13:01.038Z"
 status: "active"
 ---
 

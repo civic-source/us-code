@@ -3,9 +3,9 @@ title: "Section 3055 - Forest products for traditional and cultural purposes"
 usc_title: 25
 usc_section: "3055"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3055"
-generated_at: "2026-12-20T13:10:48.723Z"
+generated_at: "2026-12-20T13:12:33.344Z"
 status: "active"
 ---
 

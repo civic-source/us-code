@@ -3,9 +3,9 @@ title: "Section 245 - Federally protected activities"
 usc_title: 18
 usc_section: "245"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 245"
-generated_at: "2026-12-20T13:10:41.235Z"
+generated_at: "2026-12-20T13:12:24.626Z"
 status: "active"
 ---
 

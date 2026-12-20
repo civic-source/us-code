@@ -3,9 +3,9 @@ title: "Section 1457 - Prohibited activities; penalties for violations by organi
 usc_title: 12
 usc_section: "1457"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1457"
-generated_at: "2026-12-20T13:10:36.614Z"
+generated_at: "2026-12-20T13:12:20.042Z"
 status: "active"
 ---
 

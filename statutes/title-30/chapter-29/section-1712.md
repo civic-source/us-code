@@ -3,9 +3,9 @@ title: "Section 1712 - Duties of lessees, operators, and motor vehicle transport
 usc_title: 30
 usc_section: "1712"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1712"
-generated_at: "2026-12-20T13:10:55.481Z"
+generated_at: "2026-12-20T13:12:36.951Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1421 - Accounts of court officers"
 usc_title: 18
 usc_section: "1421"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1421"
-generated_at: "2026-12-20T13:10:41.319Z"
+generated_at: "2026-12-20T13:12:24.713Z"
 status: "active"
 ---
 

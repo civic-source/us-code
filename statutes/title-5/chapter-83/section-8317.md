@@ -3,9 +3,9 @@ title: "Section 8317 - Repayment of annuity or retired pay properly paid; waiver
 usc_title: 5
 usc_section: "8317"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8317"
-generated_at: "2026-12-20T13:10:24.886Z"
+generated_at: "2026-12-20T13:12:08.446Z"
 status: "active"
 ---
 

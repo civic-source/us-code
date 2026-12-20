@@ -3,9 +3,9 @@ title: "Section 577b - Preserving water level of lakes and streams of public lan
 usc_title: 16
 usc_section: "577b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 577b"
-generated_at: "2026-12-20T13:10:46.102Z"
+generated_at: "2026-12-20T13:12:29.320Z"
 status: "active"
 ---
 

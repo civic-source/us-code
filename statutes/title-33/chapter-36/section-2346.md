@@ -3,9 +3,9 @@ title: "Section 2346 - Project administration"
 usc_title: 33
 usc_section: "2346"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2346"
-generated_at: "2026-12-20T13:11:03.132Z"
+generated_at: "2026-12-20T13:12:46.654Z"
 status: "active"
 ---
 

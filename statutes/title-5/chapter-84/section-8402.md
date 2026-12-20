@@ -3,9 +3,9 @@ title: "Section 8402 - Federal Employees’ Retirement System; exclusions"
 usc_title: 5
 usc_section: "8402"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8402"
-generated_at: "2026-12-20T13:10:24.932Z"
+generated_at: "2026-12-20T13:12:08.494Z"
 status: "active"
 ---
 

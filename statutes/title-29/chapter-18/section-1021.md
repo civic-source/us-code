@@ -3,9 +3,9 @@ title: "Section 1021 - Duty of disclosure and reporting"
 usc_title: 29
 usc_section: "1021"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1021"
-generated_at: "2026-12-20T13:10:54.870Z"
+generated_at: "2026-12-20T13:12:38.817Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 484a - Reciprocal information sharing"
 usc_title: 6
 usc_section: "484a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 484a"
-generated_at: "2026-12-20T13:10:27.151Z"
+generated_at: "2026-12-20T13:12:10.696Z"
 status: "active"
 ---
 

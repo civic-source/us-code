@@ -3,9 +3,9 @@ title: "Section 1114 - Repealed. Pub. L. 103–355, title II, § 2454(c)(2), Oct
 usc_title: 31
 usc_section: "1114"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1114"
-generated_at: "2026-12-20T13:11:02.135Z"
+generated_at: "2026-12-20T13:12:44.941Z"
 status: "repealed"
 ---
 

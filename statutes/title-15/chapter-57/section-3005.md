@@ -3,9 +3,9 @@ title: "Section 3005 - Liability and damages"
 usc_title: 15
 usc_section: "3005"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3005"
-generated_at: "2026-12-20T13:10:38.990Z"
+generated_at: "2026-12-20T13:12:22.267Z"
 status: "active"
 ---
 

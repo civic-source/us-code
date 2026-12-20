@@ -3,9 +3,9 @@ title: "Section 644 - Repealed. June 25, 1948, ch. 646, §§ 8, 39, 62 Stat. 986
 usc_title: 48
 usc_section: "644"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 644"
-generated_at: "2026-12-20T13:11:20.083Z"
+generated_at: "2026-12-20T13:13:03.812Z"
 status: "repealed"
 ---
 

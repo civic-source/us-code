@@ -3,9 +3,9 @@ title: "Section 284b - Repealed. Pub. L. 109–482, title I, § 104(b)(1)(C), Ja
 usc_title: 42
 usc_section: "284b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 284b"
-generated_at: "2026-12-20T13:11:15.471Z"
+generated_at: "2026-12-20T13:12:58.914Z"
 status: "repealed"
 ---
 

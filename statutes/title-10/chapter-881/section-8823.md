@@ -3,9 +3,9 @@ title: "Section 8823 - Admiralty claims by the United States"
 usc_title: 10
 usc_section: "8823"
 chapter: 881
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8823"
-generated_at: "2026-12-20T13:10:33.244Z"
+generated_at: "2026-12-20T13:12:16.718Z"
 status: "active"
 ---
 

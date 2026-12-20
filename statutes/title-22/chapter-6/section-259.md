@@ -3,9 +3,9 @@ title: "Section 259 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 22
 usc_section: "259"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 259"
-generated_at: "2026-12-20T13:10:51.560Z"
+generated_at: "2026-12-20T13:12:34.730Z"
 status: "repealed"
 ---
 

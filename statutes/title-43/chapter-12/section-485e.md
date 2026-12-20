@@ -3,9 +3,9 @@ title: "Section 485e - Maintenance and operation of project works; delinquency p
 usc_title: 43
 usc_section: "485e"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 485e"
-generated_at: "2026-12-20T13:11:09.329Z"
+generated_at: "2026-12-20T13:12:52.483Z"
 status: "active"
 ---
 

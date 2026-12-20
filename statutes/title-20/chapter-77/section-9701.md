@@ -3,9 +3,9 @@ title: "Section 9701 - Definitions"
 usc_title: 20
 usc_section: "9701"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9701"
-generated_at: "2026-12-20T13:10:44.312Z"
+generated_at: "2026-12-20T13:12:27.569Z"
 status: "active"
 ---
 

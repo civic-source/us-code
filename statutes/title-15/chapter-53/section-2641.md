@@ -3,9 +3,9 @@ title: "Section 2641 - Congressional findings and purpose"
 usc_title: 15
 usc_section: "2641"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2641"
-generated_at: "2026-12-20T13:10:38.975Z"
+generated_at: "2026-12-20T13:12:22.251Z"
 status: "active"
 ---
 

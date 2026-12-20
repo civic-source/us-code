@@ -3,9 +3,9 @@ title: "Section 230 - Depositions by agents touching depredations"
 usc_title: 25
 usc_section: "230"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 230"
-generated_at: "2026-12-20T13:10:48.574Z"
+generated_at: "2026-12-20T13:12:33.198Z"
 status: "active"
 ---
 

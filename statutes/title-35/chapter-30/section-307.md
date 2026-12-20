@@ -3,9 +3,9 @@ title: "Section 307 - Certificate of patentability, unpatentability, and claim c
 usc_title: 35
 usc_section: "307"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 307"
-generated_at: "2026-12-20T13:11:00.849Z"
+generated_at: "2026-12-20T13:12:44.488Z"
 status: "active"
 ---
 

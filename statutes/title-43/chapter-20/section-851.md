@@ -3,9 +3,9 @@ title: "Section 851 - Deficiencies in grants to State by reason of settlements, 
 usc_title: 43
 usc_section: "851"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 851"
-generated_at: "2026-12-20T13:11:09.362Z"
+generated_at: "2026-12-20T13:12:52.516Z"
 status: "active"
 ---
 

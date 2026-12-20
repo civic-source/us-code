@@ -3,9 +3,9 @@ title: "Section 635f - Termination date of Bank’s functions; exceptions; liqui
 usc_title: 12
 usc_section: "635f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 635f"
-generated_at: "2026-12-20T13:10:36.588Z"
+generated_at: "2026-12-20T13:12:20.016Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11 - Definitions"
 usc_title: 21
 usc_section: "11"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 11"
-generated_at: "2026-12-20T13:10:50.126Z"
+generated_at: "2026-12-20T13:12:32.564Z"
 status: "active"
 ---
 

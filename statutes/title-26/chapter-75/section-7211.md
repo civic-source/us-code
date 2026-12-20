@@ -3,9 +3,9 @@ title: "Section 7211 - False statements to purchasers or lessees relating to tax
 usc_title: 26
 usc_section: "7211"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7211"
-generated_at: "2026-12-20T13:10:59.332Z"
+generated_at: "2026-12-20T13:12:42.790Z"
 status: "active"
 ---
 

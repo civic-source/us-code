@@ -3,9 +3,9 @@ title: "Section 333 - Repealed. Pub. L. 99–514, title VI, § 631(e)(3), Oct. 2
 usc_title: 26
 usc_section: "333"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 333"
-generated_at: "2026-12-20T13:10:58.483Z"
+generated_at: "2026-12-20T13:12:41.989Z"
 status: "repealed"
 ---
 

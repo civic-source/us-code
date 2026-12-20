@@ -3,9 +3,9 @@ title: "Section 341 - Department of Defense State Partnership Program"
 usc_title: 10
 usc_section: "341"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 341"
-generated_at: "2026-12-20T13:10:32.225Z"
+generated_at: "2026-12-20T13:12:15.702Z"
 status: "active"
 ---
 

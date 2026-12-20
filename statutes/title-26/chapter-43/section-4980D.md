@@ -3,9 +3,9 @@ title: "Section 4980D - Failure to meet certain group health plan requirements"
 usc_title: 26
 usc_section: "4980D"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4980D"
-generated_at: "2026-12-20T13:10:59.098Z"
+generated_at: "2026-12-20T13:12:42.564Z"
 status: "active"
 ---
 

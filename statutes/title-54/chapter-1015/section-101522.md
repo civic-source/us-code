@@ -3,9 +3,9 @@ title: "Section 101522 - Transportation projects"
 usc_title: 54
 usc_section: "101522"
 chapter: 1015
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101522"
-generated_at: "2026-12-20T13:11:26.070Z"
+generated_at: "2026-12-20T13:13:09.342Z"
 status: "active"
 ---
 

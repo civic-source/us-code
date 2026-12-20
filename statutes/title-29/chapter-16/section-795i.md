@@ -3,9 +3,9 @@ title: "Section 795i - Availability of services"
 usc_title: 29
 usc_section: "795i"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 795i"
-generated_at: "2026-12-20T13:10:54.849Z"
+generated_at: "2026-12-20T13:12:38.799Z"
 status: "active"
 ---
 

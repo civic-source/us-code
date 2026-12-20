@@ -3,9 +3,9 @@ title: "Section 9682 - Obsolete or excess material: sale to National Council of 
 usc_title: 10
 usc_section: "9682"
 chapter: 973
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9682"
-generated_at: "2026-12-20T13:10:33.308Z"
+generated_at: "2026-12-20T13:12:16.784Z"
 status: "active"
 ---
 

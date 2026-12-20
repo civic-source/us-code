@@ -3,9 +3,9 @@ title: "Section 1454 - Documents and copies issued by Attorney General"
 usc_title: 8
 usc_section: "1454"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1454"
-generated_at: "2026-12-20T13:10:26.696Z"
+generated_at: "2026-12-20T13:12:10.270Z"
 status: "active"
 ---
 

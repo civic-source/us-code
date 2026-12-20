@@ -3,9 +3,9 @@ title: "Section 403a - Creation or continuance of obstruction of navigable water
 usc_title: 33
 usc_section: "403a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 403a"
-generated_at: "2026-12-20T13:11:02.901Z"
+generated_at: "2026-12-20T13:12:46.395Z"
 status: "active"
 ---
 

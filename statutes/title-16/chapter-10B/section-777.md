@@ -3,9 +3,9 @@ title: "Section 777 - Federal-State relationships"
 usc_title: 16
 usc_section: "777"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 777"
-generated_at: "2026-12-20T13:10:46.185Z"
+generated_at: "2026-12-20T13:12:29.400Z"
 status: "active"
 ---
 

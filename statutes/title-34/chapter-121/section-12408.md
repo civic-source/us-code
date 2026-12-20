@@ -3,9 +3,9 @@ title: "Section 12408 - Inclusion in National Incident-Based Reporting System"
 usc_title: 34
 usc_section: "12408"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12408"
-generated_at: "2026-12-20T13:11:01.572Z"
+generated_at: "2026-12-20T13:12:45.628Z"
 status: "active"
 ---
 

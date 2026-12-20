@@ -3,9 +3,9 @@ title: "Section 53307 - Basis for determining gain or loss and for depreciating 
 usc_title: 46
 usc_section: "53307"
 chapter: 533
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53307"
-generated_at: "2026-12-20T13:11:21.959Z"
+generated_at: "2026-12-20T13:13:04.814Z"
 status: "active"
 ---
 

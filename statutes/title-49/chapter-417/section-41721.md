@@ -3,9 +3,9 @@ title: "Section 41721 - Reports by carriers on incidents involving animals durin
 usc_title: 49
 usc_section: "41721"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41721"
-generated_at: "2026-12-20T13:11:24.100Z"
+generated_at: "2026-12-20T13:13:07.595Z"
 status: "active"
 ---
 

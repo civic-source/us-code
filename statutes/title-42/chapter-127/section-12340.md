@@ -3,9 +3,9 @@ title: "Section 12340 - Authorization of appropriation and allotment"
 usc_title: 42
 usc_section: "12340"
 chapter: 127
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12340"
-generated_at: "2026-12-20T13:11:17.682Z"
+generated_at: "2026-12-20T13:13:01.055Z"
 status: "active"
 ---
 

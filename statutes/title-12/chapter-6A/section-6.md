@@ -3,9 +3,9 @@ title: "Section 6 - Debt reduction; Enterprise for the Americas Initiative"
 usc_title: 12
 usc_section: "6"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 6"
-generated_at: "2026-12-20T13:10:36.591Z"
+generated_at: "2026-12-20T13:12:20.019Z"
 status: "active"
 ---
 

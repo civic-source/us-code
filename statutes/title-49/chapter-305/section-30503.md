@@ -3,9 +3,9 @@ title: "Section 30503 - State participation"
 usc_title: 49
 usc_section: "30503"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 30503"
-generated_at: "2026-12-20T13:11:23.965Z"
+generated_at: "2026-12-20T13:13:07.468Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7105 - Filing of appeal"
 usc_title: 38
 usc_section: "7105"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7105"
-generated_at: "2026-12-20T13:11:06.815Z"
+generated_at: "2026-12-20T13:12:50.069Z"
 status: "active"
 ---
 

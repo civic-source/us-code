@@ -3,9 +3,9 @@ title: "Section 2081 - United States participation in Inter-American Cultural an
 usc_title: 22
 usc_section: "2081"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2081"
-generated_at: "2026-12-20T13:10:51.705Z"
+generated_at: "2026-12-20T13:12:34.874Z"
 status: "active"
 ---
 

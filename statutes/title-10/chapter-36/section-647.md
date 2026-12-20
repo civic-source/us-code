@@ -3,9 +3,9 @@ title: "Section 647 - Force shaping authority"
 usc_title: 10
 usc_section: "647"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 647"
-generated_at: "2026-12-20T13:10:32.301Z"
+generated_at: "2026-12-20T13:12:15.789Z"
 status: "active"
 ---
 

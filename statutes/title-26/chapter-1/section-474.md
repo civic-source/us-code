@@ -3,9 +3,9 @@ title: "Section 474 - Simplified dollar-value LIFO method for certain small busi
 usc_title: 26
 usc_section: "474"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 474"
-generated_at: "2026-12-20T13:10:58.655Z"
+generated_at: "2026-12-20T13:12:42.137Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12528 - Federal, State, and local contributions"
 usc_title: 42
 usc_section: "12528"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12528"
-generated_at: "2026-12-20T13:11:17.688Z"
+generated_at: "2026-12-20T13:13:01.062Z"
 status: "active"
 ---
 

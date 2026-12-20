@@ -3,9 +3,9 @@ title: "Section 2104 - Secretary’s review of prior Minerals Agreements"
 usc_title: 25
 usc_section: "2104"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2104"
-generated_at: "2026-12-20T13:10:48.695Z"
+generated_at: "2026-12-20T13:12:33.316Z"
 status: "active"
 ---
 

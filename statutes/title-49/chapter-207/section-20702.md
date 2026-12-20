@@ -3,9 +3,9 @@ title: "Section 20702 - Inspections, repairs, and inspection and repair reports"
 usc_title: 49
 usc_section: "20702"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20702"
-generated_at: "2026-12-20T13:11:23.888Z"
+generated_at: "2026-12-20T13:13:07.392Z"
 status: "active"
 ---
 

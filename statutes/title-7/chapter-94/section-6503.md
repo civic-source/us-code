@@ -3,9 +3,9 @@ title: "Section 6503 - National organic production program"
 usc_title: 7
 usc_section: "6503"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6503"
-generated_at: "2026-12-20T13:10:29.012Z"
+generated_at: "2026-12-20T13:12:12.732Z"
 status: "active"
 ---
 

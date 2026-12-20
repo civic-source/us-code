@@ -3,9 +3,9 @@ title: "Section 1771 - Coordination of applications"
 usc_title: 43
 usc_section: "1771"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1771"
-generated_at: "2026-12-20T13:11:09.449Z"
+generated_at: "2026-12-20T13:12:52.603Z"
 status: "active"
 ---
 

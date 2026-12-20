@@ -3,9 +3,9 @@ title: "Section 1 - Protection of classified information: applicability of subch
 usc_title: 10
 usc_section: "1"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1"
-generated_at: "2026-12-20T13:10:32.407Z"
+generated_at: "2026-12-20T13:12:15.868Z"
 status: "active"
 ---
 

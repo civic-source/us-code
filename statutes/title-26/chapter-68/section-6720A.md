@@ -3,9 +3,9 @@ title: "Section 6720A - Penalty with respect to certain adulterated fuels"
 usc_title: 26
 usc_section: "6720A"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6720A"
-generated_at: "2026-12-20T13:10:59.318Z"
+generated_at: "2026-12-20T13:12:42.779Z"
 status: "active"
 ---
 

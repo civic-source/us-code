@@ -3,9 +3,9 @@ title: "Section 5612 - Emergency financial stabilization"
 usc_title: 12
 usc_section: "5612"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5612"
-generated_at: "2026-12-20T13:10:37.030Z"
+generated_at: "2026-12-20T13:12:20.460Z"
 status: "active"
 ---
 

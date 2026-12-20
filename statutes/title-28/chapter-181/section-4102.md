@@ -3,9 +3,9 @@ title: "Section 4102 - Recognition of foreign defamation judgments"
 usc_title: 28
 usc_section: "4102"
 chapter: 181
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 4102"
-generated_at: "2026-12-20T13:10:54.173Z"
+generated_at: "2026-12-20T13:12:37.564Z"
 status: "active"
 ---
 

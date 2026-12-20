@@ -3,9 +3,9 @@ title: "Section 948 - Contracts for medical care for retirees, dependents, and s
 usc_title: 14
 usc_section: "948"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 948"
-generated_at: "2026-12-20T13:10:35.356Z"
+generated_at: "2026-12-20T13:12:18.502Z"
 status: "active"
 ---
 

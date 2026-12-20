@@ -3,9 +3,9 @@ title: "Section 1153a - Transparency"
 usc_title: 8
 usc_section: "1153a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1153a"
-generated_at: "2026-12-20T13:10:26.583Z"
+generated_at: "2026-12-20T13:12:10.157Z"
 status: "active"
 ---
 

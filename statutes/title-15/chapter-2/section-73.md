@@ -3,9 +3,9 @@ title: "Section 73 - Agreements involving restrictions in favor of imported good
 usc_title: 15
 usc_section: "73"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 73"
-generated_at: "2026-12-20T13:10:38.464Z"
+generated_at: "2026-12-20T13:12:21.799Z"
 status: "active"
 ---
 

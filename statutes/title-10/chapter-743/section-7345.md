@@ -3,9 +3,9 @@ title: "Section 7345 - Restoration to former grade: retired warrant officers and
 usc_title: 10
 usc_section: "7345"
 chapter: 743
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7345"
-generated_at: "2026-12-20T13:10:33.106Z"
+generated_at: "2026-12-20T13:12:16.582Z"
 status: "active"
 ---
 

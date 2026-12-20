@@ -3,9 +3,9 @@ title: "Section 21a - Actions and proceedings pending prior to June 19, 1936; ad
 usc_title: 15
 usc_section: "21a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 21a"
-generated_at: "2026-12-20T13:10:38.445Z"
+generated_at: "2026-12-20T13:12:21.780Z"
 status: "active"
 ---
 

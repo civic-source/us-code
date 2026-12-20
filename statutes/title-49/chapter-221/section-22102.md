@@ -3,9 +3,9 @@ title: "Section 22102 - Eligibility"
 usc_title: 49
 usc_section: "22102"
 chapter: 221
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 22102"
-generated_at: "2026-12-20T13:11:23.895Z"
+generated_at: "2026-12-20T13:13:07.399Z"
 status: "active"
 ---
 

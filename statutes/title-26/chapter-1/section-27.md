@@ -3,9 +3,9 @@ title: "Section 27 - Taxes of foreign countries and possessions of the United St
 usc_title: 26
 usc_section: "27"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 27"
-generated_at: "2026-12-20T13:10:58.166Z"
+generated_at: "2026-12-20T13:12:41.685Z"
 status: "active"
 ---
 

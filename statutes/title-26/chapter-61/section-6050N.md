@@ -3,9 +3,9 @@ title: "Section 6050N - Returns regarding payments of royalties"
 usc_title: 26
 usc_section: "6050N"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050N"
-generated_at: "2026-12-20T13:10:59.187Z"
+generated_at: "2026-12-20T13:12:42.649Z"
 status: "active"
 ---
 

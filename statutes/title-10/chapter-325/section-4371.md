@@ -3,9 +3,9 @@ title: "Section 4371 - Cost growth definitions; applicability of reporting requi
 usc_title: 10
 usc_section: "4371"
 chapter: 325
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4371"
-generated_at: "2026-12-20T13:10:32.995Z"
+generated_at: "2026-12-20T13:12:16.474Z"
 status: "active"
 ---
 

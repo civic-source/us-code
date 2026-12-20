@@ -3,9 +3,9 @@ title: "Section 1906 - Disposal of surplus property"
 usc_title: 2
 usc_section: "1906"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1906"
-generated_at: "2026-12-20T13:10:23.536Z"
+generated_at: "2026-12-20T13:12:07.155Z"
 status: "active"
 ---
 

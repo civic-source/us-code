@@ -3,9 +3,9 @@ title: "Section 5201 - Regulation of operations"
 usc_title: 26
 usc_section: "5201"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5201"
-generated_at: "2026-12-20T13:10:59.124Z"
+generated_at: "2026-12-20T13:12:42.586Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1681c - Repealed. Pub. L. 97–357, title II, § 203(d), Oct. 19
 usc_title: 48
 usc_section: "1681c"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1681c"
-generated_at: "2026-12-20T13:11:20.131Z"
+generated_at: "2026-12-20T13:13:03.853Z"
 status: "repealed"
 ---
 

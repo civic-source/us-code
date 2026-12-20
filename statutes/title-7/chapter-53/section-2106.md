@@ -3,9 +3,9 @@ title: "Section 2106 - Required terms and conditions in orders"
 usc_title: 7
 usc_section: "2106"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2106"
-generated_at: "2026-12-20T13:10:28.883Z"
+generated_at: "2026-12-20T13:12:12.593Z"
 status: "active"
 ---
 

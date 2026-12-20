@@ -3,9 +3,9 @@ title: "Section 794b - Removal of architectural, transportation, or communicatio
 usc_title: 29
 usc_section: "794b"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 794b"
-generated_at: "2026-12-20T13:10:54.847Z"
+generated_at: "2026-12-20T13:12:38.794Z"
 status: "active"
 ---
 

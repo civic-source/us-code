@@ -3,9 +3,9 @@ title: "Section 18a - State regulation of investment advisers"
 usc_title: 15
 usc_section: "18a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 18a"
-generated_at: "2026-12-20T13:10:38.637Z"
+generated_at: "2026-12-20T13:12:21.917Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 952 - Repealed. Pub. L. 85–105, § 2, July 17, 1957, 71 Stat. 
 usc_title: 7
 usc_section: "952"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 952"
-generated_at: "2026-12-20T13:10:28.646Z"
+generated_at: "2026-12-20T13:12:12.343Z"
 status: "repealed"
 ---
 

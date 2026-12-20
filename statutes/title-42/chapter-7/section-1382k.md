@@ -3,9 +3,9 @@ title: "Section 1382k - Repealed. Pub. L. 97–123, § 2(h), Dec. 29, 1981, 95 S
 usc_title: 42
 usc_section: "1382k"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1382k"
-generated_at: "2026-12-20T13:11:16.079Z"
+generated_at: "2026-12-20T13:12:59.546Z"
 status: "repealed"
 ---
 

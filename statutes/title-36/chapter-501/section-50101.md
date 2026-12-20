@@ -3,9 +3,9 @@ title: "Section 50101 - Definition"
 usc_title: 36
 usc_section: "50101"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 50101"
-generated_at: "2026-12-20T13:11:04.988Z"
+generated_at: "2026-12-20T13:12:48.749Z"
 status: "active"
 ---
 

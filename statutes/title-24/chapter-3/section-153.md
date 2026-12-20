@@ -3,9 +3,9 @@ title: "Section 153 - Perfecting bona fide claims to lands; exchange of private 
 usc_title: 24
 usc_section: "153"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 153"
-generated_at: "2026-12-20T13:10:47.938Z"
+generated_at: "2026-12-20T13:12:31.335Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 48 - Tennessee Valley Authority transfer costs"
 usc_title: 16
 usc_section: "48"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 48"
-generated_at: "2026-12-20T13:10:46.037Z"
+generated_at: "2026-12-20T13:12:29.254Z"
 status: "active"
 ---
 

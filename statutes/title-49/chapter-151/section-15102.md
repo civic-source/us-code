@@ -3,9 +3,9 @@ title: "Section 15102 - Definitions"
 usc_title: 49
 usc_section: "15102"
 chapter: 151
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 15102"
-generated_at: "2026-12-20T13:11:23.865Z"
+generated_at: "2026-12-20T13:13:07.366Z"
 status: "active"
 ---
 

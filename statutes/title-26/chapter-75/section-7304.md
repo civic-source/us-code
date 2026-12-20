@@ -3,9 +3,9 @@ title: "Section 7304 - Penalty for fraudulently claiming drawback"
 usc_title: 26
 usc_section: "7304"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7304"
-generated_at: "2026-12-20T13:10:59.336Z"
+generated_at: "2026-12-20T13:12:42.794Z"
 status: "active"
 ---
 

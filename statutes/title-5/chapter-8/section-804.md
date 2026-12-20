@@ -3,9 +3,9 @@ title: "Section 804 - Definitions"
 usc_title: 5
 usc_section: "804"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 804"
-generated_at: "2026-12-20T13:10:24.621Z"
+generated_at: "2026-12-20T13:12:08.187Z"
 status: "active"
 ---
 

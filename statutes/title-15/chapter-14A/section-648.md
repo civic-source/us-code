@@ -3,9 +3,9 @@ title: "Section 648 - Small business development center program authorization"
 usc_title: 15
 usc_section: "648"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 648"
-generated_at: "2026-12-20T13:10:38.745Z"
+generated_at: "2026-12-20T13:12:22.023Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5373 - Limitation on pay fixed by administrative action"
 usc_title: 5
 usc_section: "5373"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5373"
-generated_at: "2026-12-20T13:10:24.765Z"
+generated_at: "2026-12-20T13:12:08.327Z"
 status: "active"
 ---
 

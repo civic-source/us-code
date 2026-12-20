@@ -3,9 +3,9 @@ title: "Section 193 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 50
 usc_section: "193"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 193"
-generated_at: "2026-12-20T13:11:20.910Z"
+generated_at: "2026-12-20T13:13:05.575Z"
 status: "repealed"
 ---
 

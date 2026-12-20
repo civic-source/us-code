@@ -3,9 +3,9 @@ title: "Section 49 - Construction with other laws"
 usc_title: 15
 usc_section: "49"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 49"
-generated_at: "2026-12-20T13:10:38.625Z"
+generated_at: "2026-12-20T13:12:21.905Z"
 status: "active"
 ---
 

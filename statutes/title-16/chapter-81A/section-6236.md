@@ -3,9 +3,9 @@ title: "Section 6236 - Ministerial issuance, or amendment authorization"
 usc_title: 16
 usc_section: "6236"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6236"
-generated_at: "2026-12-20T13:10:46.523Z"
+generated_at: "2026-12-20T13:12:29.745Z"
 status: "active"
 ---
 

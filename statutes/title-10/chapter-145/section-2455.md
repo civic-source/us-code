@@ -3,9 +3,9 @@ title: "Section 2455 - Repealed. Pub. L. 101–510, div. A, title XIII, § 1322(
 usc_title: 10
 usc_section: "2455"
 chapter: 145
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2455"
-generated_at: "2026-12-20T13:10:32.749Z"
+generated_at: "2026-12-20T13:12:16.233Z"
 status: "repealed"
 ---
 

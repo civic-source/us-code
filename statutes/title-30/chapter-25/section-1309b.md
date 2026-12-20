@@ -3,9 +3,9 @@ title: "Section 1309b - Research"
 usc_title: 30
 usc_section: "1309b"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1309b"
-generated_at: "2026-12-20T13:10:55.469Z"
+generated_at: "2026-12-20T13:12:36.937Z"
 status: "active"
 ---
 

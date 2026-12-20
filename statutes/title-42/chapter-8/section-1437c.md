@@ -3,9 +3,9 @@ title: "Section 1437c - Contributions for low-income housing projects"
 usc_title: 42
 usc_section: "1437c"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1437c"
-generated_at: "2026-12-20T13:11:16.615Z"
+generated_at: "2026-12-20T13:12:59.999Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 670 - Theft of medical products"
 usc_title: 18
 usc_section: "670"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 670"
-generated_at: "2026-12-20T13:10:41.261Z"
+generated_at: "2026-12-20T13:12:24.652Z"
 status: "active"
 ---
 

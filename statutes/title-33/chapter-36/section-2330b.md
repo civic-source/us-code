@@ -3,9 +3,9 @@ title: "Section 2330b - Fish hatcheries"
 usc_title: 33
 usc_section: "2330b"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2330b"
-generated_at: "2026-12-20T13:11:03.128Z"
+generated_at: "2026-12-20T13:12:46.650Z"
 status: "active"
 ---
 

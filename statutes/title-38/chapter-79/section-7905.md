@@ -3,9 +3,9 @@ title: "Section 7905 - Requirement of honorable discharge for veterans receiving
 usc_title: 38
 usc_section: "7905"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7905"
-generated_at: "2026-12-20T13:11:06.867Z"
+generated_at: "2026-12-20T13:12:50.121Z"
 status: "active"
 ---
 

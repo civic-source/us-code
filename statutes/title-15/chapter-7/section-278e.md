@@ -3,9 +3,9 @@ title: "Section 278e - Functions and activities"
 usc_title: 15
 usc_section: "278e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278e"
-generated_at: "2026-12-20T13:10:38.652Z"
+generated_at: "2026-12-20T13:12:21.931Z"
 status: "active"
 ---
 

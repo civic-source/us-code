@@ -3,9 +3,9 @@ title: "Section 8 - Transferred"
 usc_title: 42
 usc_section: "8"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8"
-generated_at: "2026-12-20T13:11:17.037Z"
+generated_at: "2026-12-20T13:13:00.429Z"
 status: "transferred"
 ---
 

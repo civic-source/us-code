@@ -3,9 +3,9 @@ title: "Section 2404 - Public interest in wide usage"
 usc_title: 7
 usc_section: "2404"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2404"
-generated_at: "2026-12-20T13:10:28.914Z"
+generated_at: "2026-12-20T13:12:12.626Z"
 status: "active"
 ---
 

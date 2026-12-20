@@ -3,9 +3,9 @@ title: "Section 755 - Salmon-cultural stations; establishment; expenditure of fu
 usc_title: 16
 usc_section: "755"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 755"
-generated_at: "2026-12-20T13:10:46.176Z"
+generated_at: "2026-12-20T13:12:29.394Z"
 status: "active"
 ---
 

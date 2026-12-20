@@ -3,9 +3,9 @@ title: "Section 130h - Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b
 usc_title: 10
 usc_section: "130h"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 130h"
-generated_at: "2026-12-20T13:10:32.152Z"
+generated_at: "2026-12-20T13:12:15.631Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7992 - Suspension of permanent price support authority"
 usc_title: 7
 usc_section: "7992"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7992"
-generated_at: "2026-12-20T13:10:29.083Z"
+generated_at: "2026-12-20T13:12:12.809Z"
 status: "active"
 ---
 

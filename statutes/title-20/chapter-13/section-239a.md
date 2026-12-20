@@ -3,9 +3,9 @@ title: "Section 239a - Repealed. Pub. L. 97–35, title V, § 542(1), Aug. 13, 1
 usc_title: 20
 usc_section: "239a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 239a"
-generated_at: "2026-12-20T13:10:43.751Z"
+generated_at: "2026-12-20T13:12:27.099Z"
 status: "repealed"
 ---
 

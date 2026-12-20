@@ -3,9 +3,9 @@ title: "Section 1531 - Apprehension and prosecution of international cyber crimi
 usc_title: 6
 usc_section: "1531"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1531"
-generated_at: "2026-12-20T13:10:27.214Z"
+generated_at: "2026-12-20T13:12:10.765Z"
 status: "active"
 ---
 

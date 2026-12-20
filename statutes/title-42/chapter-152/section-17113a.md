@@ -3,9 +3,9 @@ title: "Section 17113a - Low-emissions steel manufacturing research program"
 usc_title: 42
 usc_section: "17113a"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17113a"
-generated_at: "2026-12-20T13:11:17.872Z"
+generated_at: "2026-12-20T13:13:01.244Z"
 status: "active"
 ---
 

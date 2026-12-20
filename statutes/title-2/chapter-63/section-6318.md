@@ -3,9 +3,9 @@ title: "Section 6318 - Additional home State office space for Senators; declarat
 usc_title: 2
 usc_section: "6318"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6318"
-generated_at: "2026-12-20T13:10:23.610Z"
+generated_at: "2026-12-20T13:12:07.224Z"
 status: "active"
 ---
 

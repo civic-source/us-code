@@ -3,9 +3,9 @@ title: "Section 2809 - Limitation on use of Federal funds"
 usc_title: 43
 usc_section: "2809"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2809"
-generated_at: "2026-12-20T13:11:09.471Z"
+generated_at: "2026-12-20T13:12:52.625Z"
 status: "active"
 ---
 

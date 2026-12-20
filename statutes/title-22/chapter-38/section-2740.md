@@ -3,9 +3,9 @@ title: "Section 2740 - Career intermission program adjustment to enhance retenti
 usc_title: 22
 usc_section: "2740"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2740"
-generated_at: "2026-12-20T13:10:51.910Z"
+generated_at: "2026-12-20T13:12:35.103Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3174 - Use of funds for employment and training activities"
 usc_title: 29
 usc_section: "3174"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3174"
-generated_at: "2026-12-20T13:10:55.001Z"
+generated_at: "2026-12-20T13:12:38.957Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2809 - Compilation of aggregate data"
 usc_title: 12
 usc_section: "2809"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2809"
-generated_at: "2026-12-20T13:10:36.902Z"
+generated_at: "2026-12-20T13:12:20.329Z"
 status: "active"
 ---
 

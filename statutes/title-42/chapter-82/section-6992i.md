@@ -3,9 +3,9 @@ title: "Section 6992i - General provisions"
 usc_title: 42
 usc_section: "6992i"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6992i"
-generated_at: "2026-12-20T13:11:17.329Z"
+generated_at: "2026-12-20T13:13:00.716Z"
 status: "active"
 ---
 

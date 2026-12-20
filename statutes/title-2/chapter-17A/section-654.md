@@ -3,9 +3,9 @@ title: "Section 654 - Study by Government Accountability Office of forms of Fede
 usc_title: 2
 usc_section: "654"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 654"
-generated_at: "2026-12-20T13:10:23.472Z"
+generated_at: "2026-12-20T13:12:07.095Z"
 status: "active"
 ---
 

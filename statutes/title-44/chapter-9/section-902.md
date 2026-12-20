@@ -3,9 +3,9 @@ title: "Section 902 - Congressional Record: Indexes"
 usc_title: 44
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 902"
-generated_at: "2026-12-20T13:11:09.758Z"
+generated_at: "2026-12-20T13:12:52.826Z"
 status: "active"
 ---
 

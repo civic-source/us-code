@@ -3,9 +3,9 @@ title: "Section 12571 - Definitions"
 usc_title: 34
 usc_section: "12571"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12571"
-generated_at: "2026-12-20T13:11:01.582Z"
+generated_at: "2026-12-20T13:12:45.639Z"
 status: "active"
 ---
 

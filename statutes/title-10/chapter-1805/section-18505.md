@@ -3,9 +3,9 @@ title: "Section 18505 - Reserves traveling for inactive-duty training: space-req
 usc_title: 10
 usc_section: "18505"
 chapter: 1805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 18505"
-generated_at: "2026-12-20T13:10:33.393Z"
+generated_at: "2026-12-20T13:12:16.871Z"
 status: "active"
 ---
 

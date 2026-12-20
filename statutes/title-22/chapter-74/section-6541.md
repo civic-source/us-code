@@ -3,9 +3,9 @@ title: "Section 6541 - Congressional findings and declaration of purpose"
 usc_title: 22
 usc_section: "6541"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6541"
-generated_at: "2026-12-20T13:10:52.092Z"
+generated_at: "2026-12-20T13:12:35.281Z"
 status: "active"
 ---
 

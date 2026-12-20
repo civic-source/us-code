@@ -3,9 +3,9 @@ title: "Section 3135 - Comparable budgeting for common procurement weapon system
 usc_title: 10
 usc_section: "3135"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3135"
-generated_at: "2026-12-20T13:10:32.899Z"
+generated_at: "2026-12-20T13:12:16.380Z"
 status: "active"
 ---
 

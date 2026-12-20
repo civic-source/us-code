@@ -3,9 +3,9 @@ title: "Section 6050S - Returns relating to higher education tuition and related
 usc_title: 26
 usc_section: "6050S"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050S"
-generated_at: "2026-12-20T13:10:59.188Z"
+generated_at: "2026-12-20T13:12:42.649Z"
 status: "active"
 ---
 

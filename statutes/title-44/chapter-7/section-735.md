@@ -3,9 +3,9 @@ title: "Section 735 - Binding for Senators"
 usc_title: 44
 usc_section: "735"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 735"
-generated_at: "2026-12-20T13:11:09.757Z"
+generated_at: "2026-12-20T13:12:52.825Z"
 status: "active"
 ---
 

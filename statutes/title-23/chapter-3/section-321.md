@@ -3,9 +3,9 @@ title: "Section 321 - Signs identifying funding sources"
 usc_title: 23
 usc_section: "321"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 321"
-generated_at: "2026-12-20T13:10:49.181Z"
+generated_at: "2026-12-20T13:12:31.811Z"
 status: "active"
 ---
 

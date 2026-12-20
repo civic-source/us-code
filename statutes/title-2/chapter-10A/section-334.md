@@ -3,9 +3,9 @@ title: "Section 334 - Repealed. Pub. L. 104–186, title II, § 210(3)(A), Aug. 
 usc_title: 2
 usc_section: "334"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 334"
-generated_at: "2026-12-20T13:10:23.453Z"
+generated_at: "2026-12-20T13:12:07.072Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8084 - Office of Marine Forces Reserve: appointment of Commander
 usc_title: 10
 usc_section: "8084"
 chapter: 809
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8084"
-generated_at: "2026-12-20T13:10:33.156Z"
+generated_at: "2026-12-20T13:12:16.634Z"
 status: "active"
 ---
 

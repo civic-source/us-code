@@ -3,9 +3,9 @@ title: "Section 1451 - Deadlines for auction of certain spectrum"
 usc_title: 47
 usc_section: "1451"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1451"
-generated_at: "2026-12-20T13:11:22.422Z"
+generated_at: "2026-12-20T13:13:03.568Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1234d - Withholding"
 usc_title: 20
 usc_section: "1234d"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1234d"
-generated_at: "2026-12-20T13:10:44.058Z"
+generated_at: "2026-12-20T13:12:27.339Z"
 status: "active"
 ---
 

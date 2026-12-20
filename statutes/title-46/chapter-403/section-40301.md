@@ -3,9 +3,9 @@ title: "Section 40301 - Application"
 usc_title: 46
 usc_section: "40301"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40301"
-generated_at: "2026-12-20T13:11:21.909Z"
+generated_at: "2026-12-20T13:13:04.759Z"
 status: "active"
 ---
 

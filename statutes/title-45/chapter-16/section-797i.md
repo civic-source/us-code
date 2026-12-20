@@ -3,9 +3,9 @@ title: "Section 797i - Limitations on liability"
 usc_title: 45
 usc_section: "797i"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 797i"
-generated_at: "2026-12-20T13:11:18.334Z"
+generated_at: "2026-12-20T13:13:01.738Z"
 status: "active"
 ---
 

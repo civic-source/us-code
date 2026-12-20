@@ -3,9 +3,9 @@ title: "Section 387v - Reporting on tobacco regulation activities"
 usc_title: 21
 usc_section: "387v"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 387v"
-generated_at: "2026-12-20T13:10:50.157Z"
+generated_at: "2026-12-20T13:12:32.595Z"
 status: "active"
 ---
 

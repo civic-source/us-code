@@ -3,9 +3,9 @@ title: "Section 6113 - Appointment and compensation of employees by President pr
 usc_title: 2
 usc_section: "6113"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6113"
-generated_at: "2026-12-20T13:10:23.604Z"
+generated_at: "2026-12-20T13:12:07.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3a - Adjusted gross income limitation"
 usc_title: 7
 usc_section: "3a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3a"
-generated_at: "2026-12-20T13:10:28.657Z"
+generated_at: "2026-12-20T13:12:12.356Z"
 status: "active"
 ---
 

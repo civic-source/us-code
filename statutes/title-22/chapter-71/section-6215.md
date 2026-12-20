@@ -3,9 +3,9 @@ title: "Section 6215 - Establishment of Radio Free Afghanistan"
 usc_title: 22
 usc_section: "6215"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6215"
-generated_at: "2026-12-20T13:10:52.082Z"
+generated_at: "2026-12-20T13:12:35.271Z"
 status: "active"
 ---
 

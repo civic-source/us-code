@@ -3,9 +3,9 @@ title: "Section 8320 - Offense or violation committed in compliance with orders"
 usc_title: 5
 usc_section: "8320"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8320"
-generated_at: "2026-12-20T13:10:24.886Z"
+generated_at: "2026-12-20T13:12:08.447Z"
 status: "active"
 ---
 

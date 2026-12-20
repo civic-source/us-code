@@ -3,9 +3,9 @@ title: "Section 406d - Repealed. Sept. 14, 1950, ch. 950, § 1, 64 Stat. 849"
 usc_title: 16
 usc_section: "406d"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 406d"
-generated_at: "2026-12-20T13:10:45.861Z"
+generated_at: "2026-12-20T13:12:29.079Z"
 status: "repealed"
 ---
 

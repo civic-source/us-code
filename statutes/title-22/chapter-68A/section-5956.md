@@ -3,9 +3,9 @@ title: "Section 5956 - Repealed. Pub. L. 106–398, § 1 [[div. A], title XIII, 
 usc_title: 22
 usc_section: "5956"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5956"
-generated_at: "2026-12-20T13:10:52.067Z"
+generated_at: "2026-12-20T13:12:35.258Z"
 status: "repealed"
 ---
 

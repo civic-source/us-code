@@ -3,9 +3,9 @@ title: "Section 3374 - Acquisition of property at or near military bases which h
 usc_title: 42
 usc_section: "3374"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3374"
-generated_at: "2026-12-20T13:11:17.008Z"
+generated_at: "2026-12-20T13:13:00.400Z"
 status: "active"
 ---
 

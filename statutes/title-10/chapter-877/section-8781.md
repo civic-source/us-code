@@ -3,9 +3,9 @@ title: "Section 8781 - Marine Corps post laundries: disposition of receipts"
 usc_title: 10
 usc_section: "8781"
 chapter: 877
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8781"
-generated_at: "2026-12-20T13:10:33.239Z"
+generated_at: "2026-12-20T13:12:16.716Z"
 status: "active"
 ---
 

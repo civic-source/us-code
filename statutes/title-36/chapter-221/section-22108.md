@@ -3,9 +3,9 @@ title: "Section 22108 - Service of process"
 usc_title: 36
 usc_section: "22108"
 chapter: 221
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22108"
-generated_at: "2026-12-20T13:11:04.965Z"
+generated_at: "2026-12-20T13:12:48.720Z"
 status: "active"
 ---
 

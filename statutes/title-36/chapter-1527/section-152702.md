@@ -3,9 +3,9 @@ title: "Section 152702 - Organization"
 usc_title: 36
 usc_section: "152702"
 chapter: 1527
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 152702"
-generated_at: "2026-12-20T13:11:05.046Z"
+generated_at: "2026-12-20T13:12:48.802Z"
 status: "active"
 ---
 

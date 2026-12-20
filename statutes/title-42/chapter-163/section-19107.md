@@ -3,9 +3,9 @@ title: "Section 19107 - Challenges and focus areas"
 usc_title: 42
 usc_section: "19107"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19107"
-generated_at: "2026-12-20T13:11:17.949Z"
+generated_at: "2026-12-20T13:13:01.329Z"
 status: "active"
 ---
 

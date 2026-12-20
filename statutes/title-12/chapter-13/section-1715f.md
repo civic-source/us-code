@@ -3,9 +3,9 @@ title: "Section 1715f - Process of applications and issuance of commitments"
 usc_title: 12
 usc_section: "1715f"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1715f"
-generated_at: "2026-12-20T13:10:36.676Z"
+generated_at: "2026-12-20T13:12:20.104Z"
 status: "active"
 ---
 

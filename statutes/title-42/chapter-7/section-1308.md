@@ -3,9 +3,9 @@ title: "Section 1308 - Additional grants to Puerto Rico, Virgin Islands, Guam, a
 usc_title: 42
 usc_section: "1308"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1308"
-generated_at: "2026-12-20T13:11:15.999Z"
+generated_at: "2026-12-20T13:12:59.465Z"
 status: "active"
 ---
 

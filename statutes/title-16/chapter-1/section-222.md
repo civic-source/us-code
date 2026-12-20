@@ -3,9 +3,9 @@ title: "Section 222 - Administration, concessions, and privileges; contracts for
 usc_title: 16
 usc_section: "222"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 222"
-generated_at: "2026-12-20T13:10:45.831Z"
+generated_at: "2026-12-20T13:12:29.052Z"
 status: "active"
 ---
 

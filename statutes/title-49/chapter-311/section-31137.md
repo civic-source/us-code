@@ -3,9 +3,9 @@ title: "Section 31137 - Electronic logging devices and brake maintenance regulat
 usc_title: 49
 usc_section: "31137"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31137"
-generated_at: "2026-12-20T13:11:23.983Z"
+generated_at: "2026-12-20T13:13:07.483Z"
 status: "active"
 ---
 

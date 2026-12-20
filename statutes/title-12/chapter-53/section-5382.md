@@ -3,9 +3,9 @@ title: "Section 5382 - Judicial review"
 usc_title: 12
 usc_section: "5382"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5382"
-generated_at: "2026-12-20T13:10:37.002Z"
+generated_at: "2026-12-20T13:12:20.432Z"
 status: "active"
 ---
 

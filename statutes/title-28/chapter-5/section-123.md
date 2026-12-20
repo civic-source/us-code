@@ -3,9 +3,9 @@ title: "Section 123 - Tennessee"
 usc_title: 28
 usc_section: "123"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 123"
-generated_at: "2026-12-20T13:10:53.975Z"
+generated_at: "2026-12-20T13:12:37.374Z"
 status: "active"
 ---
 

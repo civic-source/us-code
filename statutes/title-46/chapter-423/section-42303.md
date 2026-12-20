@@ -3,9 +3,9 @@ title: "Section 42303 - Information requests"
 usc_title: 46
 usc_section: "42303"
 chapter: 423
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42303"
-generated_at: "2026-12-20T13:11:21.919Z"
+generated_at: "2026-12-20T13:13:04.770Z"
 status: "active"
 ---
 

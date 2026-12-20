@@ -3,9 +3,9 @@ title: "Section 373 - General authority of Secretary of the Interior"
 usc_title: 43
 usc_section: "373"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 373"
-generated_at: "2026-12-20T13:11:09.299Z"
+generated_at: "2026-12-20T13:12:52.453Z"
 status: "active"
 ---
 

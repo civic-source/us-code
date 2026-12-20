@@ -3,9 +3,9 @@ title: "Section 792 - Repealed. Pub. L. 117–253, § 1, Dec. 20, 2022, 136 Stat
 usc_title: 6
 usc_section: "792"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 792"
-generated_at: "2026-12-20T13:10:27.191Z"
+generated_at: "2026-12-20T13:12:10.739Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14702 - Retention on reserve active-status list of certain offic
 usc_title: 10
 usc_section: "14702"
 chapter: 1409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14702"
-generated_at: "2026-12-20T13:10:33.376Z"
+generated_at: "2026-12-20T13:12:16.850Z"
 status: "active"
 ---
 

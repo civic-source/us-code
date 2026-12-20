@@ -3,9 +3,9 @@ title: "Section 2241 - Estimates of barriers to market access"
 usc_title: 19
 usc_section: "2241"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2241"
-generated_at: "2026-12-20T13:10:42.330Z"
+generated_at: "2026-12-20T13:12:25.730Z"
 status: "active"
 ---
 

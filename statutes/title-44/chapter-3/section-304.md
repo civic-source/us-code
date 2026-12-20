@@ -3,9 +3,9 @@ title: "Section 304 - Director of the Government Publishing Office: vacancy in o
 usc_title: 44
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 304"
-generated_at: "2026-12-20T13:11:09.750Z"
+generated_at: "2026-12-20T13:12:52.818Z"
 status: "active"
 ---
 

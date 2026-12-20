@@ -3,9 +3,9 @@ title: "Section 515 - Taxes of foreign countries and possessions of the United S
 usc_title: 26
 usc_section: "515"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 515"
-generated_at: "2026-12-20T13:10:58.677Z"
+generated_at: "2026-12-20T13:12:42.157Z"
 status: "active"
 ---
 

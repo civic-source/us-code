@@ -3,9 +3,9 @@ title: "Section 20161 - Congressional declaration of purpose and policy"
 usc_title: 51
 usc_section: "20161"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20161"
-generated_at: "2026-12-20T13:11:25.785Z"
+generated_at: "2026-12-20T13:13:09.521Z"
 status: "active"
 ---
 

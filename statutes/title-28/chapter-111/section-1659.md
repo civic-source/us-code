@@ -3,9 +3,9 @@ title: "Section 1659 - Stay of certain actions pending disposition of related pr
 usc_title: 28
 usc_section: "1659"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1659"
-generated_at: "2026-12-20T13:10:54.111Z"
+generated_at: "2026-12-20T13:12:37.506Z"
 status: "active"
 ---
 

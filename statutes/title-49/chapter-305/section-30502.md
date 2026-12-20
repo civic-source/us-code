@@ -3,9 +3,9 @@ title: "Section 30502 - National Motor Vehicle Title Information System"
 usc_title: 49
 usc_section: "30502"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 30502"
-generated_at: "2026-12-20T13:11:23.964Z"
+generated_at: "2026-12-20T13:13:07.467Z"
 status: "active"
 ---
 

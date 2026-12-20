@@ -3,9 +3,9 @@ title: "Section 112 - Specification"
 usc_title: 35
 usc_section: "112"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 112"
-generated_at: "2026-12-20T13:11:00.826Z"
+generated_at: "2026-12-20T13:12:44.466Z"
 status: "active"
 ---
 

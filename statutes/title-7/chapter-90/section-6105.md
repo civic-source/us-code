@@ -3,9 +3,9 @@ title: "Section 6105 - Referenda"
 usc_title: 7
 usc_section: "6105"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6105"
-generated_at: "2026-12-20T13:10:29.005Z"
+generated_at: "2026-12-20T13:12:12.725Z"
 status: "active"
 ---
 

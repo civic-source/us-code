@@ -3,9 +3,9 @@ title: "Section 1381 - Secretary of Labor report"
 usc_title: 8
 usc_section: "1381"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1381"
-generated_at: "2026-12-20T13:10:26.684Z"
+generated_at: "2026-12-20T13:12:10.257Z"
 status: "active"
 ---
 

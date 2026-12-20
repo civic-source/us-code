@@ -3,9 +3,9 @@ title: "Section 1611 - Aliens who are not qualified aliens ineligible for Federa
 usc_title: 8
 usc_section: "1611"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1611"
-generated_at: "2026-12-20T13:10:26.708Z"
+generated_at: "2026-12-20T13:12:10.282Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6136 - Suspension of prohibitions against use of Supreme Court g
 usc_title: 40
 usc_section: "6136"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6136"
-generated_at: "2026-12-20T13:11:07.253Z"
+generated_at: "2026-12-20T13:12:50.490Z"
 status: "active"
 ---
 

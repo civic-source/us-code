@@ -3,9 +3,9 @@ title: "Section 267 - Authority of Secretary to acquire additional lands"
 usc_title: 16
 usc_section: "267"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 267"
-generated_at: "2026-12-20T13:10:45.838Z"
+generated_at: "2026-12-20T13:12:29.059Z"
 status: "active"
 ---
 

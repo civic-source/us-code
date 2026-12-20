@@ -3,9 +3,9 @@ title: "Section 517 - Quarterly reports to Congress on conferences sponsored by 
 usc_title: 38
 usc_section: "517"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 517"
-generated_at: "2026-12-20T13:11:06.469Z"
+generated_at: "2026-12-20T13:12:49.734Z"
 status: "active"
 ---
 

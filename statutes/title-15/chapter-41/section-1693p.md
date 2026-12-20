@@ -3,9 +3,9 @@ title: "Section 1693p - Reports to Congress"
 usc_title: 15
 usc_section: "1693p"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1693p"
-generated_at: "2026-12-20T13:10:38.915Z"
+generated_at: "2026-12-20T13:12:22.193Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1106 - Duties of trustee and examiner"
 usc_title: 11
 usc_section: "1106"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1106"
-generated_at: "2026-12-20T13:10:35.004Z"
+generated_at: "2026-12-20T13:12:18.820Z"
 status: "active"
 ---
 

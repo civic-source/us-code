@@ -3,9 +3,9 @@ title: "Section 5331 - Reports relating to coins and currency received in nonfin
 usc_title: 31
 usc_section: "5331"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5331"
-generated_at: "2026-12-20T13:11:02.252Z"
+generated_at: "2026-12-20T13:12:45.064Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10b - Authority to regulate golden parachute and indemnification
 usc_title: 12
 usc_section: "10b"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 10b"
-generated_at: "2026-12-20T13:10:36.879Z"
+generated_at: "2026-12-20T13:12:20.306Z"
 status: "active"
 ---
 

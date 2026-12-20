@@ -3,9 +3,9 @@ title: "Section 2602 - Amount of tax"
 usc_title: 26
 usc_section: "2602"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2602"
-generated_at: "2026-12-20T13:10:58.954Z"
+generated_at: "2026-12-20T13:12:42.427Z"
 status: "active"
 ---
 

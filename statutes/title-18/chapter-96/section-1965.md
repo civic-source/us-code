@@ -3,9 +3,9 @@ title: "Section 1965 - Venue and process"
 usc_title: 18
 usc_section: "1965"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1965"
-generated_at: "2026-12-20T13:10:41.355Z"
+generated_at: "2026-12-20T13:12:24.748Z"
 status: "active"
 ---
 

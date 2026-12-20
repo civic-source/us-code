@@ -3,9 +3,9 @@ title: "Section 582 - Notice of establishment of standards; shipments under cont
 usc_title: 7
 usc_section: "582"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 582"
-generated_at: "2026-12-20T13:10:28.611Z"
+generated_at: "2026-12-20T13:12:12.307Z"
 status: "active"
 ---
 

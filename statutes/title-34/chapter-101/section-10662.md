@@ -3,9 +3,9 @@ title: "Section 10662 - Funding"
 usc_title: 34
 usc_section: "10662"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10662"
-generated_at: "2026-12-20T13:11:01.528Z"
+generated_at: "2026-12-20T13:12:45.584Z"
 status: "active"
 ---
 

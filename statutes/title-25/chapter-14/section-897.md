@@ -3,9 +3,9 @@ title: "Section 897 - Repealed. Pub. L. 93–197, § 3(b), Dec. 22, 1973, 87 Sta
 usc_title: 25
 usc_section: "897"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 897"
-generated_at: "2026-12-20T13:10:48.618Z"
+generated_at: "2026-12-20T13:12:33.242Z"
 status: "repealed"
 ---
 

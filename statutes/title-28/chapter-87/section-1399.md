@@ -3,9 +3,9 @@ title: "Section 1399 - Partition action involving United States"
 usc_title: 28
 usc_section: "1399"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1399"
-generated_at: "2026-12-20T13:10:54.095Z"
+generated_at: "2026-12-20T13:12:37.488Z"
 status: "active"
 ---
 

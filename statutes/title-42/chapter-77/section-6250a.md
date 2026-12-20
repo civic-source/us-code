@@ -3,9 +3,9 @@ title: "Section 6250a - Authority"
 usc_title: 42
 usc_section: "6250a"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6250a"
-generated_at: "2026-12-20T13:11:17.238Z"
+generated_at: "2026-12-20T13:13:00.625Z"
 status: "active"
 ---
 

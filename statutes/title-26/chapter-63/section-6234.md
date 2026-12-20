@@ -3,9 +3,9 @@ title: "Section 6234 - Judicial review of partnership adjustment"
 usc_title: 26
 usc_section: "6234"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6234"
-generated_at: "2026-12-20T13:10:59.234Z"
+generated_at: "2026-12-20T13:12:42.693Z"
 status: "active"
 ---
 

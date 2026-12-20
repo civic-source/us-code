@@ -3,9 +3,9 @@ title: "Section 3501 - Multiyear contracts: acquisition of property"
 usc_title: 10
 usc_section: "3501"
 chapter: 249
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3501"
-generated_at: "2026-12-20T13:10:32.920Z"
+generated_at: "2026-12-20T13:12:16.402Z"
 status: "active"
 ---
 

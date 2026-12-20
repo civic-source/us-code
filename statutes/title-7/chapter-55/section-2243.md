@@ -3,9 +3,9 @@ title: "Section 2243 - Sale of photographic prints and maps"
 usc_title: 7
 usc_section: "2243"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2243"
-generated_at: "2026-12-20T13:10:28.901Z"
+generated_at: "2026-12-20T13:12:12.614Z"
 status: "active"
 ---
 

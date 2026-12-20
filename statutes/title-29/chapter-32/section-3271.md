@@ -3,9 +3,9 @@ title: "Section 3271 - Purpose"
 usc_title: 29
 usc_section: "3271"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3271"
-generated_at: "2026-12-20T13:10:55.014Z"
+generated_at: "2026-12-20T13:12:38.970Z"
 status: "active"
 ---
 

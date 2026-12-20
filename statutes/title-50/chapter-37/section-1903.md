@@ -3,9 +3,9 @@ title: "Section 1903 - National Security Education Board"
 usc_title: 50
 usc_section: "1903"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1903"
-generated_at: "2026-12-20T13:11:21.005Z"
+generated_at: "2026-12-20T13:13:05.692Z"
 status: "active"
 ---
 

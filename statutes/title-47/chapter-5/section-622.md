@@ -3,9 +3,9 @@ title: "Section 622 - Optional electronic labeling of communications equipment"
 usc_title: 47
 usc_section: "622"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 622"
-generated_at: "2026-12-20T13:11:22.394Z"
+generated_at: "2026-12-20T13:13:03.545Z"
 status: "active"
 ---
 

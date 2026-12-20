@@ -3,9 +3,9 @@ title: "Section 10008 - Multilateral assistance"
 usc_title: 22
 usc_section: "10008"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10008"
-generated_at: "2026-12-20T13:10:52.237Z"
+generated_at: "2026-12-20T13:12:35.407Z"
 status: "active"
 ---
 

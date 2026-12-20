@@ -3,9 +3,9 @@ title: "Section 9604 - Existing technical assistance providers"
 usc_title: 20
 usc_section: "9604"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9604"
-generated_at: "2026-12-20T13:10:44.309Z"
+generated_at: "2026-12-20T13:12:27.566Z"
 status: "active"
 ---
 

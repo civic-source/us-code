@@ -3,9 +3,9 @@ title: "Section 2154 - Prerequisites for offers"
 usc_title: 19
 usc_section: "2154"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2154"
-generated_at: "2026-12-20T13:10:42.322Z"
+generated_at: "2026-12-20T13:12:25.723Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1924 - In-service waiver of premiums"
 usc_title: 38
 usc_section: "1924"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1924"
-generated_at: "2026-12-20T13:11:06.620Z"
+generated_at: "2026-12-20T13:12:49.877Z"
 status: "active"
 ---
 

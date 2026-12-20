@@ -3,9 +3,9 @@ title: "Section 8136 - Recapture provisions"
 usc_title: 38
 usc_section: "8136"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8136"
-generated_at: "2026-12-20T13:11:06.887Z"
+generated_at: "2026-12-20T13:12:50.140Z"
 status: "active"
 ---
 

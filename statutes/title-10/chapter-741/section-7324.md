@@ -3,9 +3,9 @@ title: "Section 7324 - Forty years or more: Army officers"
 usc_title: 10
 usc_section: "7324"
 chapter: 741
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7324"
-generated_at: "2026-12-20T13:10:33.103Z"
+generated_at: "2026-12-20T13:12:16.579Z"
 status: "active"
 ---
 

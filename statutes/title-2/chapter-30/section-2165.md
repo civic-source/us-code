@@ -3,9 +3,9 @@ title: "Section 2165 - Repealed. Pub. L. 110–437, title I, § 101(e), Oct. 20,
 usc_title: 2
 usc_section: "2165"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2165"
-generated_at: "2026-12-20T13:10:23.562Z"
+generated_at: "2026-12-20T13:12:07.174Z"
 status: "repealed"
 ---
 

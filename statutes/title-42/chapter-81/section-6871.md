@@ -3,9 +3,9 @@ title: "Section 6871 - Annual report by Secretary and Director to President and 
 usc_title: 42
 usc_section: "6871"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6871"
-generated_at: "2026-12-20T13:11:17.302Z"
+generated_at: "2026-12-20T13:13:00.686Z"
 status: "active"
 ---
 

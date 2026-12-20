@@ -3,9 +3,9 @@ title: "Section 20145 - Elimination of barriers"
 usc_title: 34
 usc_section: "20145"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20145"
-generated_at: "2026-12-20T13:11:01.599Z"
+generated_at: "2026-12-20T13:12:45.654Z"
 status: "active"
 ---
 

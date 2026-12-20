@@ -3,9 +3,9 @@ title: "Section 1368 - Federal procurement"
 usc_title: 33
 usc_section: "1368"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1368"
-generated_at: "2026-12-20T13:11:03.055Z"
+generated_at: "2026-12-20T13:12:46.577Z"
 status: "active"
 ---
 

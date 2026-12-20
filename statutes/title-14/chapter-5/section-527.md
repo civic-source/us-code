@@ -3,9 +3,9 @@ title: "Section 527 - Safety of vessels of the Armed Forces"
 usc_title: 14
 usc_section: "527"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 527"
-generated_at: "2026-12-20T13:10:35.344Z"
+generated_at: "2026-12-20T13:12:18.487Z"
 status: "active"
 ---
 

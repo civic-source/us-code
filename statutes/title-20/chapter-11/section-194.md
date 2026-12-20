@@ -3,9 +3,9 @@ title: "Section 194 - Advisory council"
 usc_title: 20
 usc_section: "194"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 194"
-generated_at: "2026-12-20T13:10:43.750Z"
+generated_at: "2026-12-20T13:12:27.097Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 463 - Unlawful acts relating to labor organization under trustee
 usc_title: 29
 usc_section: "463"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 463"
-generated_at: "2026-12-20T13:10:54.808Z"
+generated_at: "2026-12-20T13:12:38.753Z"
 status: "active"
 ---
 

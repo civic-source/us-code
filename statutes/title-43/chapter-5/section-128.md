@@ -3,9 +3,9 @@ title: "Section 128 - Division or change of boundaries; continuance of business 
 usc_title: 43
 usc_section: "128"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 128"
-generated_at: "2026-12-20T13:11:09.285Z"
+generated_at: "2026-12-20T13:12:52.437Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 375b - Repealed. Pub. L. 96–363, § 2(a), Sept. 26, 1980, 94 S
 usc_title: 25
 usc_section: "375b"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 375b"
-generated_at: "2026-12-20T13:10:48.589Z"
+generated_at: "2026-12-20T13:12:33.217Z"
 status: "repealed"
 ---
 

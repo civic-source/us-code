@@ -3,9 +3,9 @@ title: "Section 3902 - Credit for Indian contracting in meeting certain subcontr
 usc_title: 10
 usc_section: "3902"
 chapter: 287
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3902"
-generated_at: "2026-12-20T13:10:32.945Z"
+generated_at: "2026-12-20T13:12:16.427Z"
 status: "active"
 ---
 

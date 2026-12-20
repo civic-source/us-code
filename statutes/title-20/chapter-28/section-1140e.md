@@ -3,9 +3,9 @@ title: "Section 1140e - Authorization of appropriations"
 usc_title: 20
 usc_section: "1140e"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1140e"
-generated_at: "2026-12-20T13:10:44.020Z"
+generated_at: "2026-12-20T13:12:27.312Z"
 status: "active"
 ---
 

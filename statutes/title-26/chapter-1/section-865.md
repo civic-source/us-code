@@ -3,9 +3,9 @@ title: "Section 865 - Source rules for personal property sales"
 usc_title: 26
 usc_section: "865"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 865"
-generated_at: "2026-12-20T13:10:58.772Z"
+generated_at: "2026-12-20T13:12:42.250Z"
 status: "active"
 ---
 

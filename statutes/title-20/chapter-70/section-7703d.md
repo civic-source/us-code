@@ -3,9 +3,9 @@ title: "Section 7703d - Assistance to local educational agencies that benefit de
 usc_title: 20
 usc_section: "7703d"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7703d"
-generated_at: "2026-12-20T13:10:44.268Z"
+generated_at: "2026-12-20T13:12:27.529Z"
 status: "active"
 ---
 

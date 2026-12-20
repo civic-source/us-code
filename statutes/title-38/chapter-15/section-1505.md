@@ -3,9 +3,9 @@ title: "Section 1505 - Payment of pension during confinement in penal institutio
 usc_title: 38
 usc_section: "1505"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1505"
-generated_at: "2026-12-20T13:11:06.524Z"
+generated_at: "2026-12-20T13:12:49.787Z"
 status: "active"
 ---
 

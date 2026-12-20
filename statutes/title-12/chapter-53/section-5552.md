@@ -3,9 +3,9 @@ title: "Section 5552 - Preservation of enforcement powers of States"
 usc_title: 12
 usc_section: "5552"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5552"
-generated_at: "2026-12-20T13:10:37.025Z"
+generated_at: "2026-12-20T13:12:20.455Z"
 status: "active"
 ---
 

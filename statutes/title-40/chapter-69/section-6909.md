@@ -3,9 +3,9 @@ title: "Section 6909 - Supplying steam or chilled water to Union Station complex
 usc_title: 40
 usc_section: "6909"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6909"
-generated_at: "2026-12-20T13:11:07.262Z"
+generated_at: "2026-12-20T13:12:50.497Z"
 status: "active"
 ---
 

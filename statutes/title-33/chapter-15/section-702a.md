@@ -3,9 +3,9 @@ title: "Section 702a - Adoption of 1927 project; execution; creation of board; s
 usc_title: 33
 usc_section: "702a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 702a"
-generated_at: "2026-12-20T13:11:02.953Z"
+generated_at: "2026-12-20T13:12:46.455Z"
 status: "active"
 ---
 

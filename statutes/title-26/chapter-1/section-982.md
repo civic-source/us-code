@@ -3,9 +3,9 @@ title: "Section 982 - Admissibility of documentation maintained in foreign count
 usc_title: 26
 usc_section: "982"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 982"
-generated_at: "2026-12-20T13:10:58.824Z"
+generated_at: "2026-12-20T13:12:42.298Z"
 status: "active"
 ---
 

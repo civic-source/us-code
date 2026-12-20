@@ -3,9 +3,9 @@ title: "Section 89 - Repealed. Pub. L. 103–325, title VI, § 602(e)(2)–(4), 
 usc_title: 12
 usc_section: "89"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 89"
-generated_at: "2026-12-20T13:10:36.531Z"
+generated_at: "2026-12-20T13:12:19.958Z"
 status: "repealed"
 ---
 

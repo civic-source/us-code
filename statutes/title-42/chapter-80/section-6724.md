@@ -3,9 +3,9 @@ title: "Section 6724 - Uses of payments"
 usc_title: 42
 usc_section: "6724"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6724"
-generated_at: "2026-12-20T13:11:17.292Z"
+generated_at: "2026-12-20T13:13:00.679Z"
 status: "active"
 ---
 

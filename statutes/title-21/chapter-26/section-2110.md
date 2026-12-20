@@ -3,9 +3,9 @@ title: "Section 2110 - Rule of construction"
 usc_title: 21
 usc_section: "2110"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2110"
-generated_at: "2026-12-20T13:10:50.239Z"
+generated_at: "2026-12-20T13:12:32.677Z"
 status: "active"
 ---
 

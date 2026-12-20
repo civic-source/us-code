@@ -3,9 +3,9 @@ title: "Section 1471i - Administration"
 usc_title: 7
 usc_section: "1471i"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1471i"
-generated_at: "2026-12-20T13:10:28.712Z"
+generated_at: "2026-12-20T13:12:12.411Z"
 status: "active"
 ---
 

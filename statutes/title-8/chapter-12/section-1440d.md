@@ -3,9 +3,9 @@ title: "Section 1440d - Omitted"
 usc_title: 8
 usc_section: "1440d"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1440d"
-generated_at: "2026-12-20T13:10:26.692Z"
+generated_at: "2026-12-20T13:12:10.265Z"
 status: "omitted"
 ---
 

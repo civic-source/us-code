@@ -3,9 +3,9 @@ title: "Section 603 - Importation prohibitions: Enforcement and disposition of e
 usc_title: 17
 usc_section: "603"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 603"
-generated_at: "2026-12-20T13:10:40.552Z"
+generated_at: "2026-12-20T13:12:23.944Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 693c - Administration by Secretary of Agriculture of the Robert 
 usc_title: 16
 usc_section: "693c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 693c"
-generated_at: "2026-12-20T13:10:46.151Z"
+generated_at: "2026-12-20T13:12:29.366Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2350f - Procurement of communications support and related suppli
 usc_title: 10
 usc_section: "2350f"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2350f"
-generated_at: "2026-12-20T13:10:32.736Z"
+generated_at: "2026-12-20T13:12:16.197Z"
 status: "active"
 ---
 

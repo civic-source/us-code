@@ -3,9 +3,9 @@ title: "Section 1718 - Repealed. Pub. L. 101–647, title XII, § 1210(c), Nov. 
 usc_title: 18
 usc_section: "1718"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1718"
-generated_at: "2026-12-20T13:10:41.339Z"
+generated_at: "2026-12-20T13:12:24.729Z"
 status: "repealed"
 ---
 

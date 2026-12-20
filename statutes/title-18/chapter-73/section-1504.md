@@ -3,9 +3,9 @@ title: "Section 1504 - Influencing juror by writing"
 usc_title: 18
 usc_section: "1504"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1504"
-generated_at: "2026-12-20T13:10:41.325Z"
+generated_at: "2026-12-20T13:12:24.716Z"
 status: "active"
 ---
 

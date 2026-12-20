@@ -3,9 +3,9 @@ title: "Section 110 - Repealed. Pub. L. 103–325, title VI, § 602(e)(5)–(11)
 usc_title: 12
 usc_section: "110"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 110"
-generated_at: "2026-12-20T13:10:36.533Z"
+generated_at: "2026-12-20T13:12:19.960Z"
 status: "repealed"
 ---
 

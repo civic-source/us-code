@@ -3,9 +3,9 @@ title: "Section 5026 - Repealed. Pub. L. 96–39, title VIII, § 803(a), July 26
 usc_title: 26
 usc_section: "5026"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5026"
-generated_at: "2026-12-20T13:10:59.111Z"
+generated_at: "2026-12-20T13:12:42.574Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 101304 - Personal equipment and property"
 usc_title: 54
 usc_section: "101304"
 chapter: 1013
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101304"
-generated_at: "2026-12-20T13:11:26.067Z"
+generated_at: "2026-12-20T13:13:09.339Z"
 status: "active"
 ---
 

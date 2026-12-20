@@ -3,9 +3,9 @@ title: "Section 150303 - Services to United States Government"
 usc_title: 36
 usc_section: "150303"
 chapter: 1503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150303"
-generated_at: "2026-12-20T13:11:05.023Z"
+generated_at: "2026-12-20T13:12:48.784Z"
 status: "active"
 ---
 

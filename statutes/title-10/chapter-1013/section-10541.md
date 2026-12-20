@@ -3,9 +3,9 @@ title: "Section 10541 - National Guard and reserve component equipment: annual r
 usc_title: 10
 usc_section: "10541"
 chapter: 1013
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10541"
-generated_at: "2026-12-20T13:10:33.330Z"
+generated_at: "2026-12-20T13:12:16.806Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3703 - Omitted"
 usc_title: 20
 usc_section: "3703"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3703"
-generated_at: "2026-12-20T13:10:44.145Z"
+generated_at: "2026-12-20T13:12:27.420Z"
 status: "omitted"
 ---
 

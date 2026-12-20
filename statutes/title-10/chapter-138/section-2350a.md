@@ -3,9 +3,9 @@ title: "Section 2350a - Cooperative research and development agreements: NATO or
 usc_title: 10
 usc_section: "2350a"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2350a"
-generated_at: "2026-12-20T13:10:32.733Z"
+generated_at: "2026-12-20T13:12:16.194Z"
 status: "active"
 ---
 

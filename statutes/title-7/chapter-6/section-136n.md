@@ -3,9 +3,9 @@ title: "Section 136n - Administrative procedure; judicial review"
 usc_title: 7
 usc_section: "136n"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 136n"
-generated_at: "2026-12-20T13:10:28.554Z"
+generated_at: "2026-12-20T13:12:12.247Z"
 status: "active"
 ---
 

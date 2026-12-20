@@ -3,9 +3,9 @@ title: "Section 3155 - Agricultural and food policy research centers"
 usc_title: 7
 usc_section: "3155"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3155"
-generated_at: "2026-12-20T13:10:28.936Z"
+generated_at: "2026-12-20T13:12:12.651Z"
 status: "active"
 ---
 

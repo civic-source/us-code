@@ -3,9 +3,9 @@ title: "Section 1984 - Prioritization of marine debris in existing innovation an
 usc_title: 33
 usc_section: "1984"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1984"
-generated_at: "2026-12-20T13:11:03.085Z"
+generated_at: "2026-12-20T13:12:46.605Z"
 status: "active"
 ---
 

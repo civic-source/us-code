@@ -3,9 +3,9 @@ title: "Section 13386 - Export of domestic energy resource technologies to devel
 usc_title: 42
 usc_section: "13386"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13386"
-generated_at: "2026-12-20T13:11:17.759Z"
+generated_at: "2026-12-20T13:13:01.133Z"
 status: "active"
 ---
 

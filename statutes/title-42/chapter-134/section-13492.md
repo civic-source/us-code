@@ -3,9 +3,9 @@ title: "Section 13492 - Program, goals, and plan"
 usc_title: 42
 usc_section: "13492"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13492"
-generated_at: "2026-12-20T13:11:17.766Z"
+generated_at: "2026-12-20T13:13:01.138Z"
 status: "active"
 ---
 

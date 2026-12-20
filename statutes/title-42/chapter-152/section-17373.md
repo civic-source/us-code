@@ -3,9 +3,9 @@ title: "Section 17373 - Convention on Supplementary Compensation for Nuclear Dam
 usc_title: 42
 usc_section: "17373"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17373"
-generated_at: "2026-12-20T13:11:17.888Z"
+generated_at: "2026-12-20T13:13:01.263Z"
 status: "active"
 ---
 

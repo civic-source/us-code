@@ -3,9 +3,9 @@ title: "Section 543 - Entry of goods for less than legal duty"
 usc_title: 18
 usc_section: "543"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 543"
-generated_at: "2026-12-20T13:10:41.251Z"
+generated_at: "2026-12-20T13:12:24.643Z"
 status: "active"
 ---
 

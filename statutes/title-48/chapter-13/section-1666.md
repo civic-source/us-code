@@ -3,9 +3,9 @@ title: "Section 1666 - Extension of scientific, technical, and other assistance;
 usc_title: 48
 usc_section: "1666"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1666"
-generated_at: "2026-12-20T13:11:20.130Z"
+generated_at: "2026-12-20T13:13:03.852Z"
 status: "active"
 ---
 

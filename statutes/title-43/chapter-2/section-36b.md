@@ -3,9 +3,9 @@ title: "Section 36b - Acquisition of lands or interests therein for use in gagin
 usc_title: 43
 usc_section: "36b"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 36b"
-generated_at: "2026-12-20T13:11:09.275Z"
+generated_at: "2026-12-20T13:12:52.424Z"
 status: "active"
 ---
 

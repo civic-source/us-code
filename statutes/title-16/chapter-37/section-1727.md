@@ -3,9 +3,9 @@ title: "Section 1727 - National service educational awards"
 usc_title: 16
 usc_section: "1727"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1727"
-generated_at: "2026-12-20T13:10:46.366Z"
+generated_at: "2026-12-20T13:12:29.585Z"
 status: "active"
 ---
 

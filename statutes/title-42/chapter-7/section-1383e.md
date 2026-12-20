@@ -3,9 +3,9 @@ title: "Section 1383e - Treatment referrals for individuals with alcoholism or d
 usc_title: 42
 usc_section: "1383e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1383e"
-generated_at: "2026-12-20T13:11:16.087Z"
+generated_at: "2026-12-20T13:12:59.555Z"
 status: "active"
 ---
 

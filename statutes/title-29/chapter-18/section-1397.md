@@ -3,9 +3,9 @@ title: "Section 1397 - Application of part in case of certain pre-1980 withdrawa
 usc_title: 29
 usc_section: "1397"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1397"
-generated_at: "2026-12-20T13:10:54.953Z"
+generated_at: "2026-12-20T13:12:38.910Z"
 status: "active"
 ---
 

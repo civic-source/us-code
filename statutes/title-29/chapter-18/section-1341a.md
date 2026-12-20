@@ -3,9 +3,9 @@ title: "Section 1341a - Termination of multiemployer plans"
 usc_title: 29
 usc_section: "1341a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1341a"
-generated_at: "2026-12-20T13:10:54.943Z"
+generated_at: "2026-12-20T13:12:38.893Z"
 status: "active"
 ---
 

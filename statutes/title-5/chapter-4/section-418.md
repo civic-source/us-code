@@ -3,9 +3,9 @@ title: "Section 418 - Rule of construction of special provisions"
 usc_title: 5
 usc_section: "418"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 418"
-generated_at: "2026-12-20T13:10:24.576Z"
+generated_at: "2026-12-20T13:12:08.143Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 753 - Reporters"
 usc_title: 28
 usc_section: "753"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 753"
-generated_at: "2026-12-20T13:10:54.073Z"
+generated_at: "2026-12-20T13:12:37.468Z"
 status: "active"
 ---
 

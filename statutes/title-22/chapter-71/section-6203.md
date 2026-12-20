@@ -3,9 +3,9 @@ title: "Section 6203 - Establishment of the Chief Executive Officer of the Unite
 usc_title: 22
 usc_section: "6203"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6203"
-generated_at: "2026-12-20T13:10:52.075Z"
+generated_at: "2026-12-20T13:12:35.266Z"
 status: "active"
 ---
 

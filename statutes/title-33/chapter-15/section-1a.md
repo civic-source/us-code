@@ -3,9 +3,9 @@ title: "Section 1a - Further modification of 1927 project; adoption; appropriati
 usc_title: 33
 usc_section: "1a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1a"
-generated_at: "2026-12-20T13:11:02.953Z"
+generated_at: "2026-12-20T13:12:46.455Z"
 status: "active"
 ---
 

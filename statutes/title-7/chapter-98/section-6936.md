@@ -3,9 +3,9 @@ title: "Section 6936 - Natural Resources Conservation Service"
 usc_title: 7
 usc_section: "6936"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6936"
-generated_at: "2026-12-20T13:10:29.029Z"
+generated_at: "2026-12-20T13:12:12.748Z"
 status: "active"
 ---
 

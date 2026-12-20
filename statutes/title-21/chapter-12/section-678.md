@@ -3,9 +3,9 @@ title: "Section 678 - Non-Federal jurisdiction of federally regulated matters; p
 usc_title: 21
 usc_section: "678"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 678"
-generated_at: "2026-12-20T13:10:50.173Z"
+generated_at: "2026-12-20T13:12:32.613Z"
 status: "active"
 ---
 

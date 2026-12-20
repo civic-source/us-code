@@ -3,9 +3,9 @@ title: "Section 5182 - Legal services"
 usc_title: 42
 usc_section: "5182"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5182"
-generated_at: "2026-12-20T13:11:17.158Z"
+generated_at: "2026-12-20T13:13:00.544Z"
 status: "active"
 ---
 

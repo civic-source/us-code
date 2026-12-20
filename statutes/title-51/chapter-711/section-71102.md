@@ -3,9 +3,9 @@ title: "Section 71102 - Requests for information"
 usc_title: 51
 usc_section: "71102"
 chapter: 711
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 71102"
-generated_at: "2026-12-20T13:11:25.845Z"
+generated_at: "2026-12-20T13:13:09.578Z"
 status: "active"
 ---
 

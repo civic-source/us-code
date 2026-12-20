@@ -3,9 +3,9 @@ title: "Section 1209 - Repealed. Pub. L. 108–7, div. I, title III, § 345(5), 
 usc_title: 45
 usc_section: "1209"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1209"
-generated_at: "2026-12-20T13:11:18.345Z"
+generated_at: "2026-12-20T13:13:01.748Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31706 - Enforcement"
 usc_title: 49
 usc_section: "31706"
 chapter: 317
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31706"
-generated_at: "2026-12-20T13:11:24.002Z"
+generated_at: "2026-12-20T13:13:07.505Z"
 status: "active"
 ---
 

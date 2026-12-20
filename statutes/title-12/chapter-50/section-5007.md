@@ -3,9 +3,9 @@ title: "Section 5007 - Expedited recredit procedures for banks"
 usc_title: 12
 usc_section: "5007"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5007"
-generated_at: "2026-12-20T13:10:36.981Z"
+generated_at: "2026-12-20T13:12:20.411Z"
 status: "active"
 ---
 

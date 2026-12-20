@@ -3,9 +3,9 @@ title: "Section 3 - Authority for transfers; applicability of section 869–2 to
 usc_title: 43
 usc_section: "3"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 3"
-generated_at: "2026-12-20T13:11:09.365Z"
+generated_at: "2026-12-20T13:12:52.519Z"
 status: "active"
 ---
 

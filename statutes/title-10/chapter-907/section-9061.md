@@ -3,9 +3,9 @@ title: "Section 9061 - Regulations"
 usc_title: 10
 usc_section: "9061"
 chapter: 907
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9061"
-generated_at: "2026-12-20T13:10:33.263Z"
+generated_at: "2026-12-20T13:12:16.739Z"
 status: "active"
 ---
 

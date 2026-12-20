@@ -3,9 +3,9 @@ title: "Section 3838q - Repealed. Pub. L. 113–79, title II, § 2705(a), Feb. 7
 usc_title: 16
 usc_section: "3838q"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3838q"
-generated_at: "2026-12-20T13:10:46.470Z"
+generated_at: "2026-12-20T13:12:29.689Z"
 status: "repealed"
 ---
 

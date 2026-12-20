@@ -3,9 +3,9 @@ title: "Section 3651 - Findings"
 usc_title: 25
 usc_section: "3651"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3651"
-generated_at: "2026-12-20T13:10:48.738Z"
+generated_at: "2026-12-20T13:12:33.361Z"
 status: "active"
 ---
 

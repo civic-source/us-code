@@ -3,9 +3,9 @@ title: "Section 1736 - Repealed. Pub. L. 102–367, title IV, § 403(a)(4), Sept
 usc_title: 29
 usc_section: "1736"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1736"
-generated_at: "2026-12-20T13:10:54.962Z"
+generated_at: "2026-12-20T13:12:38.919Z"
 status: "repealed"
 ---
 

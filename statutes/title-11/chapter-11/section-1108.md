@@ -3,9 +3,9 @@ title: "Section 1108 - Authorization to operate business"
 usc_title: 11
 usc_section: "1108"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1108"
-generated_at: "2026-12-20T13:10:35.005Z"
+generated_at: "2026-12-20T13:12:18.821Z"
 status: "active"
 ---
 

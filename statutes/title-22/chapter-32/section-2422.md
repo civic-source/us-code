@@ -3,9 +3,9 @@ title: "Section 2422 - Repealed. Pub. L. 102–88, title VI, § 601, Aug. 14, 19
 usc_title: 22
 usc_section: "2422"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2422"
-generated_at: "2026-12-20T13:10:51.836Z"
+generated_at: "2026-12-20T13:12:35.031Z"
 status: "repealed"
 ---
 

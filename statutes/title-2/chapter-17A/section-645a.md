@@ -3,9 +3,9 @@ title: "Section 645a - Effect of adoption of special order of business in House 
 usc_title: 2
 usc_section: "645a"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 645a"
-generated_at: "2026-12-20T13:10:23.471Z"
+generated_at: "2026-12-20T13:12:07.094Z"
 status: "active"
 ---
 

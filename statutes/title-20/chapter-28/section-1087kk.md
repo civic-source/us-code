@@ -3,9 +3,9 @@ title: "Section 1087kk - Amount of need"
 usc_title: 20
 usc_section: "1087kk"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1087kk"
-generated_at: "2026-12-20T13:10:43.942Z"
+generated_at: "2026-12-20T13:12:27.252Z"
 status: "active"
 ---
 

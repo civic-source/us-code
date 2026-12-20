@@ -3,9 +3,9 @@ title: "Section 4014 - Financial assistance"
 usc_title: 20
 usc_section: "4014"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4014"
-generated_at: "2026-12-20T13:10:44.151Z"
+generated_at: "2026-12-20T13:12:27.425Z"
 status: "active"
 ---
 

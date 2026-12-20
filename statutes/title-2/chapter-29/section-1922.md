@@ -3,9 +3,9 @@ title: "Section 1922 - Unified payroll administration"
 usc_title: 2
 usc_section: "1922"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1922"
-generated_at: "2026-12-20T13:10:23.539Z"
+generated_at: "2026-12-20T13:12:07.157Z"
 status: "active"
 ---
 

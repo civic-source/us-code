@@ -3,9 +3,9 @@ title: "Section 383 - Exemptions by Commission"
 usc_title: 47
 usc_section: "383"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 383"
-generated_at: "2026-12-20T13:11:22.364Z"
+generated_at: "2026-12-20T13:13:03.516Z"
 status: "active"
 ---
 

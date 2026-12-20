@@ -3,9 +3,9 @@ title: "Section 6651 - Failure to file tax return or to pay tax"
 usc_title: 26
 usc_section: "6651"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6651"
-generated_at: "2026-12-20T13:10:59.294Z"
+generated_at: "2026-12-20T13:12:42.752Z"
 status: "active"
 ---
 

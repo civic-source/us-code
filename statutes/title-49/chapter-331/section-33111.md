@@ -3,9 +3,9 @@ title: "Section 33111 - Verifications involving motor vehicle major parts"
 usc_title: 49
 usc_section: "33111"
 chapter: 331
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 33111"
-generated_at: "2026-12-20T13:11:24.030Z"
+generated_at: "2026-12-20T13:13:07.531Z"
 status: "active"
 ---
 

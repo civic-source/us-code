@@ -3,9 +3,9 @@ title: "Section 24 - Pilot program for automated process for borrowers without s
 usc_title: 12
 usc_section: "24"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 24"
-generated_at: "2026-12-20T13:10:36.713Z"
+generated_at: "2026-12-20T13:12:20.141Z"
 status: "active"
 ---
 

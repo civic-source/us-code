@@ -3,9 +3,9 @@ title: "Section 286kk - Discussions to enhance capacity of Fund to alleviate pot
 usc_title: 22
 usc_section: "286kk"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 286kk"
-generated_at: "2026-12-20T13:10:51.607Z"
+generated_at: "2026-12-20T13:12:34.781Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1205a - Repealed. Pub. L. 105–220, title II, § 251(a)(1), Aug
 usc_title: 20
 usc_section: "1205a"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1205a"
-generated_at: "2026-12-20T13:10:44.040Z"
+generated_at: "2026-12-20T13:12:27.327Z"
 status: "repealed"
 ---
 

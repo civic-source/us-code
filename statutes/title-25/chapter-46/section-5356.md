@@ -3,9 +3,9 @@ title: "Section 5356 - Supplemental assistance to funds provided to local educat
 usc_title: 25
 usc_section: "5356"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5356"
-generated_at: "2026-12-20T13:10:48.780Z"
+generated_at: "2026-12-20T13:12:33.403Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2279a - Power to merge"
 usc_title: 12
 usc_section: "2279a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2279a"
-generated_at: "2026-12-20T13:10:36.883Z"
+generated_at: "2026-12-20T13:12:20.310Z"
 status: "active"
 ---
 

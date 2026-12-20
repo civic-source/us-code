@@ -3,9 +3,9 @@ title: "Section 3722a - Regional Technology and Innovation Hub Program"
 usc_title: 15
 usc_section: "3722a"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3722a"
-generated_at: "2026-12-20T13:10:39.013Z"
+generated_at: "2026-12-20T13:12:22.290Z"
 status: "active"
 ---
 

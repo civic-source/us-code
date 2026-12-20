@@ -3,9 +3,9 @@ title: "Section 3402 - Establishment of part-time career employment programs"
 usc_title: 5
 usc_section: "3402"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3402"
-generated_at: "2026-12-20T13:10:24.693Z"
+generated_at: "2026-12-20T13:12:08.257Z"
 status: "active"
 ---
 

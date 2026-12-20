@@ -3,9 +3,9 @@ title: "Section 546 - Limitations on avoiding powers"
 usc_title: 11
 usc_section: "546"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 546"
-generated_at: "2026-12-20T13:10:34.982Z"
+generated_at: "2026-12-20T13:12:18.797Z"
 status: "active"
 ---
 

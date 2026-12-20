@@ -3,9 +3,9 @@ title: "Section 18f - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "18f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 18f"
-generated_at: "2026-12-20T13:10:45.807Z"
+generated_at: "2026-12-20T13:12:29.023Z"
 status: "repealed"
 ---
 

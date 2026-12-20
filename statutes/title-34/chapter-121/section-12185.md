@@ -3,9 +3,9 @@ title: "Section 12185 - Limitations on use of funds"
 usc_title: 34
 usc_section: "12185"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12185"
-generated_at: "2026-12-20T13:11:01.563Z"
+generated_at: "2026-12-20T13:12:45.618Z"
 status: "active"
 ---
 

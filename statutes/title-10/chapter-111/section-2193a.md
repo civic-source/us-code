@@ -3,9 +3,9 @@ title: "Section 2193a - Improvement of education in technical fields: general au
 usc_title: 10
 usc_section: "2193a"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2193a"
-generated_at: "2026-12-20T13:10:32.677Z"
+generated_at: "2026-12-20T13:12:16.138Z"
 status: "active"
 ---
 

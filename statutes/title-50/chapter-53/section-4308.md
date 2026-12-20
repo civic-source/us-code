@@ -3,9 +3,9 @@ title: "Section 4308 - Contracts, mortgages, or pledges against or with enemy or
 usc_title: 50
 usc_section: "4308"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4308"
-generated_at: "2026-12-20T13:11:21.206Z"
+generated_at: "2026-12-20T13:13:05.883Z"
 status: "active"
 ---
 

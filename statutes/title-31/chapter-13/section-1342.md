@@ -3,9 +3,9 @@ title: "Section 1342 - Limitation on voluntary services"
 usc_title: 31
 usc_section: "1342"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1342"
-generated_at: "2026-12-20T13:11:02.144Z"
+generated_at: "2026-12-20T13:12:44.954Z"
 status: "active"
 ---
 

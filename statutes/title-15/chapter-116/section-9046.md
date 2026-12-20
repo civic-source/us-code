@@ -3,9 +3,9 @@ title: "Section 9046 - Suspension of certain aviation excise taxes"
 usc_title: 15
 usc_section: "9046"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9046"
-generated_at: "2026-12-20T13:10:39.125Z"
+generated_at: "2026-12-20T13:12:22.408Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13551 - Repealed. Pub. L. 104–182, title III, § 301, Aug. 6, 
 usc_title: 42
 usc_section: "13551"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13551"
-generated_at: "2026-12-20T13:11:17.769Z"
+generated_at: "2026-12-20T13:13:01.140Z"
 status: "repealed"
 ---
 

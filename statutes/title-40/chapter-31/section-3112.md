@@ -3,9 +3,9 @@ title: "Section 3112 - Federal jurisdiction"
 usc_title: 40
 usc_section: "3112"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3112"
-generated_at: "2026-12-20T13:11:07.228Z"
+generated_at: "2026-12-20T13:12:50.470Z"
 status: "active"
 ---
 

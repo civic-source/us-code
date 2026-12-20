@@ -3,9 +3,9 @@ title: "Section 94a - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff
 usc_title: 12
 usc_section: "94a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 94a"
-generated_at: "2026-12-20T13:10:36.533Z"
+generated_at: "2026-12-20T13:12:19.960Z"
 status: "repealed"
 ---
 

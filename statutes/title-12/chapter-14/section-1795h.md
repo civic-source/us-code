@@ -3,9 +3,9 @@ title: "Section 1795h - Audit of financial transactions"
 usc_title: 12
 usc_section: "1795h"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1795h"
-generated_at: "2026-12-20T13:10:36.769Z"
+generated_at: "2026-12-20T13:12:20.198Z"
 status: "active"
 ---
 

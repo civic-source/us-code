@@ -3,9 +3,9 @@ title: "Section 1796 - Participation in Joint Commission on Rural Reconstruction
 usc_title: 22
 usc_section: "1796"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1796"
-generated_at: "2026-12-20T13:10:51.690Z"
+generated_at: "2026-12-20T13:12:34.859Z"
 status: "active"
 ---
 

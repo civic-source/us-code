@@ -3,9 +3,9 @@ title: "Section 1736dd - International food security technical assistance"
 usc_title: 7
 usc_section: "1736dd"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1736dd"
-generated_at: "2026-12-20T13:10:28.776Z"
+generated_at: "2026-12-20T13:12:12.480Z"
 status: "active"
 ---
 

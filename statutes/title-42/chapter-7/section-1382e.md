@@ -3,9 +3,9 @@ title: "Section 1382e - Supplementary assistance by State or sub­division to ne
 usc_title: 42
 usc_section: "1382e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1382e"
-generated_at: "2026-12-20T13:11:16.075Z"
+generated_at: "2026-12-20T13:12:59.540Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 105 - Child Health Day"
 usc_title: 36
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 105"
-generated_at: "2026-12-20T13:11:04.925Z"
+generated_at: "2026-12-20T13:12:48.680Z"
 status: "active"
 ---
 

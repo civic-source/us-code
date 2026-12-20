@@ -3,9 +3,9 @@ title: "Section 590a - Estimates of apple production"
 usc_title: 7
 usc_section: "590a"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 590a"
-generated_at: "2026-12-20T13:10:28.612Z"
+generated_at: "2026-12-20T13:12:12.308Z"
 status: "active"
 ---
 

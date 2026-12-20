@@ -3,9 +3,9 @@ title: "Section 405 - Repealed. Pub. L. 98–369, div. A, title IV, § 491(a), J
 usc_title: 26
 usc_section: "405"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 405"
-generated_at: "2026-12-20T13:10:58.561Z"
+generated_at: "2026-12-20T13:12:42.046Z"
 status: "repealed"
 ---
 

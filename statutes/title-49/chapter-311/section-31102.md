@@ -3,9 +3,9 @@ title: "Section 31102 - Motor carrier safety assistance program"
 usc_title: 49
 usc_section: "31102"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31102"
-generated_at: "2026-12-20T13:11:23.967Z"
+generated_at: "2026-12-20T13:13:07.471Z"
 status: "active"
 ---
 

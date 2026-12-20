@@ -3,9 +3,9 @@ title: "Section 3152 - Identification of eligible providers of training services
 usc_title: 29
 usc_section: "3152"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3152"
-generated_at: "2026-12-20T13:10:54.992Z"
+generated_at: "2026-12-20T13:12:38.950Z"
 status: "active"
 ---
 

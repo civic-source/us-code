@@ -3,9 +3,9 @@ title: "Section 2506 - Liaison role of Department of Labor"
 usc_title: 29
 usc_section: "2506"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2506"
-generated_at: "2026-12-20T13:10:54.973Z"
+generated_at: "2026-12-20T13:12:38.928Z"
 status: "active"
 ---
 

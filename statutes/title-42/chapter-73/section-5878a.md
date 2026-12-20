@@ -3,9 +3,9 @@ title: "Section 5878a - Funding and encouragement of small business; information
 usc_title: 42
 usc_section: "5878a"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5878a"
-generated_at: "2026-12-20T13:11:17.218Z"
+generated_at: "2026-12-20T13:13:00.605Z"
 status: "active"
 ---
 

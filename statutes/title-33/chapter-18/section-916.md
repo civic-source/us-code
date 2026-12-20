@@ -3,9 +3,9 @@ title: "Section 916 - Assignment and exemption from claims of creditors"
 usc_title: 33
 usc_section: "916"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 916"
-generated_at: "2026-12-20T13:11:02.981Z"
+generated_at: "2026-12-20T13:12:46.480Z"
 status: "active"
 ---
 

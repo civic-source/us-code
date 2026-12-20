@@ -3,9 +3,9 @@ title: "Section 1506 - Transferred"
 usc_title: 29
 usc_section: "1506"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1506"
-generated_at: "2026-12-20T13:10:54.959Z"
+generated_at: "2026-12-20T13:12:38.917Z"
 status: "transferred"
 ---
 

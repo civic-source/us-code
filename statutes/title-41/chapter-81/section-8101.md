@@ -3,9 +3,9 @@ title: "Section 8101 - Definitions and construction"
 usc_title: 41
 usc_section: "8101"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8101"
-generated_at: "2026-12-20T13:11:08.712Z"
+generated_at: "2026-12-20T13:12:51.915Z"
 status: "active"
 ---
 

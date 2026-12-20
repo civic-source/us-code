@@ -3,9 +3,9 @@ title: "Section 9918 - Limitations on use of funds"
 usc_title: 42
 usc_section: "9918"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9918"
-generated_at: "2026-12-20T13:11:17.597Z"
+generated_at: "2026-12-20T13:13:00.969Z"
 status: "active"
 ---
 

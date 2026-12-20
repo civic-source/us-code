@@ -3,9 +3,9 @@ title: "Section 1646 - Derivative eligibility for benefits"
 usc_title: 8
 usc_section: "1646"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1646"
-generated_at: "2026-12-20T13:10:26.715Z"
+generated_at: "2026-12-20T13:12:10.288Z"
 status: "active"
 ---
 

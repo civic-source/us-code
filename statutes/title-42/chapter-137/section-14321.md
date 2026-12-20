@@ -3,9 +3,9 @@ title: "Section 14321 - Purpose"
 usc_title: 42
 usc_section: "14321"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14321"
-generated_at: "2026-12-20T13:11:17.779Z"
+generated_at: "2026-12-20T13:13:01.153Z"
 status: "active"
 ---
 

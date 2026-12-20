@@ -3,9 +3,9 @@ title: "Section 320301 - National monuments"
 usc_title: 54
 usc_section: "320301"
 chapter: 3203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 320301"
-generated_at: "2026-12-20T13:11:26.098Z"
+generated_at: "2026-12-20T13:13:09.375Z"
 status: "active"
 ---
 

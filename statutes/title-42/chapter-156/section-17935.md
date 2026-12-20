@@ -3,9 +3,9 @@ title: "Section 17935 - Restrictions on certain disclosures and sales of health 
 usc_title: 42
 usc_section: "17935"
 chapter: 156
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17935"
-generated_at: "2026-12-20T13:11:17.895Z"
+generated_at: "2026-12-20T13:13:01.270Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2322 - Repealed. Pub. L. 116–283, div. A, title XVIII, § 1881
 usc_title: 10
 usc_section: "2322"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2322"
-generated_at: "2026-12-20T13:10:32.729Z"
+generated_at: "2026-12-20T13:12:16.188Z"
 status: "repealed"
 ---
 

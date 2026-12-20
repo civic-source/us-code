@@ -3,9 +3,9 @@ title: "Section 19066 - Technology and behavioral science research"
 usc_title: 42
 usc_section: "19066"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19066"
-generated_at: "2026-12-20T13:11:17.947Z"
+generated_at: "2026-12-20T13:13:01.320Z"
 status: "active"
 ---
 

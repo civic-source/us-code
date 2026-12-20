@@ -3,9 +3,9 @@ title: "Section 2909 - Investigations by Secretary; oaths and affirmations; subp
 usc_title: 7
 usc_section: "2909"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2909"
-generated_at: "2026-12-20T13:10:28.926Z"
+generated_at: "2026-12-20T13:12:12.638Z"
 status: "active"
 ---
 

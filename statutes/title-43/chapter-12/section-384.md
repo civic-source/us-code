@@ -3,9 +3,9 @@ title: "Section 384 - Extension of time for payment of charges accrued prior to 
 usc_title: 43
 usc_section: "384"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 384"
-generated_at: "2026-12-20T13:11:09.302Z"
+generated_at: "2026-12-20T13:12:52.455Z"
 status: "active"
 ---
 

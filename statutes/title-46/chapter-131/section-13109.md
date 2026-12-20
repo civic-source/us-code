@@ -3,9 +3,9 @@ title: "Section 13109 - Consultation, cooperation, and regulation"
 usc_title: 46
 usc_section: "13109"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 13109"
-generated_at: "2026-12-20T13:11:21.884Z"
+generated_at: "2026-12-20T13:13:04.728Z"
 status: "active"
 ---
 

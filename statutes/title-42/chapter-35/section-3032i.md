@@ -3,9 +3,9 @@ title: "Section 3032i - Demonstration and support projects for legal assistance 
 usc_title: 42
 usc_section: "3032i"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3032i"
-generated_at: "2026-12-20T13:11:16.975Z"
+generated_at: "2026-12-20T13:13:00.368Z"
 status: "active"
 ---
 

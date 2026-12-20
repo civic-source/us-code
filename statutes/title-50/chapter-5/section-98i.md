@@ -3,9 +3,9 @@ title: "Section 98i - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Stat
 usc_title: 50
 usc_section: "98i"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 98i"
-generated_at: "2026-12-20T13:11:20.905Z"
+generated_at: "2026-12-20T13:13:05.563Z"
 status: "repealed"
 ---
 

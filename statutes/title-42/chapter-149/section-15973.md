@@ -3,9 +3,9 @@ title: "Section 15973 - Western integrated coal gasification demonstration proje
 usc_title: 42
 usc_section: "15973"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15973"
-generated_at: "2026-12-20T13:11:17.811Z"
+generated_at: "2026-12-20T13:13:01.185Z"
 status: "active"
 ---
 

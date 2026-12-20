@@ -3,9 +3,9 @@ title: "Section 1934 - Repealed. Pub. L. 94–329, title II, § 212(b)(1), June 
 usc_title: 22
 usc_section: "1934"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1934"
-generated_at: "2026-12-20T13:10:51.698Z"
+generated_at: "2026-12-20T13:12:34.867Z"
 status: "repealed"
 ---
 

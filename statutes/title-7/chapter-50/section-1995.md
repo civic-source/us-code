@@ -3,9 +3,9 @@ title: "Section 1995 - Participation and financial and technical assistance by o
 usc_title: 7
 usc_section: "1995"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1995"
-generated_at: "2026-12-20T13:10:28.816Z"
+generated_at: "2026-12-20T13:12:12.522Z"
 status: "active"
 ---
 

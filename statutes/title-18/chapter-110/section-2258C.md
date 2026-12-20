@@ -3,9 +3,9 @@ title: "Section 2258C - Use to combat child pornography of technical elements re
 usc_title: 18
 usc_section: "2258C"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2258C"
-generated_at: "2026-12-20T13:10:41.372Z"
+generated_at: "2026-12-20T13:12:24.763Z"
 status: "active"
 ---
 

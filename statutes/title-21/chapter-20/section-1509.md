@@ -3,9 +3,9 @@ title: "Section 1509 - Repealed. Pub. L. 109–469, title XI, § 1101(b), Dec. 2
 usc_title: 21
 usc_section: "1509"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1509"
-generated_at: "2026-12-20T13:10:50.221Z"
+generated_at: "2026-12-20T13:12:32.661Z"
 status: "repealed"
 ---
 

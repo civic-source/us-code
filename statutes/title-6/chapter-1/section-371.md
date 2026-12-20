@@ -3,9 +3,9 @@ title: "Section 371 - Repealed. Pub. L. 108–7, div. L, § 104(c)(1), Feb. 20, 
 usc_title: 6
 usc_section: "371"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 371"
-generated_at: "2026-12-20T13:10:27.140Z"
+generated_at: "2026-12-20T13:12:10.684Z"
 status: "repealed"
 ---
 

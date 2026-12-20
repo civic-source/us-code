@@ -3,9 +3,9 @@ title: "Section 30309 - Use of abandoned and underutilized buildings, grounds, a
 usc_title: 51
 usc_section: "30309"
 chapter: 303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30309"
-generated_at: "2026-12-20T13:11:25.801Z"
+generated_at: "2026-12-20T13:13:09.535Z"
 status: "active"
 ---
 

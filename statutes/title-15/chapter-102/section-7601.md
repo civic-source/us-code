@@ -3,9 +3,9 @@ title: "Section 7601 - Availability of contact lens prescriptions to patients"
 usc_title: 15
 usc_section: "7601"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7601"
-generated_at: "2026-12-20T13:10:39.090Z"
+generated_at: "2026-12-20T13:12:22.371Z"
 status: "active"
 ---
 

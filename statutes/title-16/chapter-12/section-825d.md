@@ -3,9 +3,9 @@ title: "Section 825d - Officials dealing in securities"
 usc_title: 16
 usc_section: "825d"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 825d"
-generated_at: "2026-12-20T13:10:46.208Z"
+generated_at: "2026-12-20T13:12:29.425Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2347e - Prohibition on grant assistance for certain high income 
 usc_title: 22
 usc_section: "2347e"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2347e"
-generated_at: "2026-12-20T13:10:51.797Z"
+generated_at: "2026-12-20T13:12:34.963Z"
 status: "active"
 ---
 

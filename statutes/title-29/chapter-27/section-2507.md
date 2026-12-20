@@ -3,9 +3,9 @@ title: "Section 2507 - Study of barriers to participation of women in apprentice
 usc_title: 29
 usc_section: "2507"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2507"
-generated_at: "2026-12-20T13:10:54.973Z"
+generated_at: "2026-12-20T13:12:38.929Z"
 status: "active"
 ---
 

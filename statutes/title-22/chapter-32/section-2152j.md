@@ -3,9 +3,9 @@ title: "Section 2152j - Statement of policy"
 usc_title: 22
 usc_section: "2152j"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2152j"
-generated_at: "2026-12-20T13:10:51.748Z"
+generated_at: "2026-12-20T13:12:34.914Z"
 status: "active"
 ---
 

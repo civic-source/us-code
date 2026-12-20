@@ -3,9 +3,9 @@ title: "Section 441e - Effective date of sections 441 to 441d"
 usc_title: 16
 usc_section: "441e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 441e"
-generated_at: "2026-12-20T13:10:45.950Z"
+generated_at: "2026-12-20T13:12:29.173Z"
 status: "active"
 ---
 

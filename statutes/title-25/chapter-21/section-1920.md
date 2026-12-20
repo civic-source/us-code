@@ -3,9 +3,9 @@ title: "Section 1920 - Improper removal of child from custody; declination of ju
 usc_title: 25
 usc_section: "1920"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1920"
-generated_at: "2026-12-20T13:10:48.685Z"
+generated_at: "2026-12-20T13:12:33.307Z"
 status: "active"
 ---
 

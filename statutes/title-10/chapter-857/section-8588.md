@@ -3,9 +3,9 @@ title: "Section 8588 - Regulations"
 usc_title: 10
 usc_section: "8588"
 chapter: 857
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8588"
-generated_at: "2026-12-20T13:10:33.208Z"
+generated_at: "2026-12-20T13:12:16.683Z"
 status: "active"
 ---
 

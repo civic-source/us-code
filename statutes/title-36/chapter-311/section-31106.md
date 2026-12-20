@@ -3,9 +3,9 @@ title: "Section 31106 - Restrictions"
 usc_title: 36
 usc_section: "31106"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 31106"
-generated_at: "2026-12-20T13:11:04.980Z"
+generated_at: "2026-12-20T13:12:48.740Z"
 status: "active"
 ---
 

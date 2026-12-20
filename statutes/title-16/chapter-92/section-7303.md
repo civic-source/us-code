@@ -3,9 +3,9 @@ title: "Section 7303 - Collaborative Forest Landscape Restoration Program"
 usc_title: 16
 usc_section: "7303"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7303"
-generated_at: "2026-12-20T13:10:46.557Z"
+generated_at: "2026-12-20T13:12:29.784Z"
 status: "active"
 ---
 

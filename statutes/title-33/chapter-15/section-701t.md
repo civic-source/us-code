@@ -3,9 +3,9 @@ title: "Section 701t - Emergency fund for flood damage; amount; commitments to b
 usc_title: 33
 usc_section: "701t"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 701t"
-generated_at: "2026-12-20T13:11:02.952Z"
+generated_at: "2026-12-20T13:12:46.455Z"
 status: "active"
 ---
 

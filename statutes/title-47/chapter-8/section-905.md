@@ -3,9 +3,9 @@ title: "Section 905 - Omitted"
 usc_title: 47
 usc_section: "905"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 905"
-generated_at: "2026-12-20T13:11:22.404Z"
+generated_at: "2026-12-20T13:13:03.554Z"
 status: "omitted"
 ---
 

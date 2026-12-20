@@ -3,9 +3,9 @@ title: "Section 8714 - Limitation on expenditures for administrative expenses"
 usc_title: 15
 usc_section: "8714"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8714"
-generated_at: "2026-12-20T13:10:39.109Z"
+generated_at: "2026-12-20T13:12:22.389Z"
 status: "active"
 ---
 

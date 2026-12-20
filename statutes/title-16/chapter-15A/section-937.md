@@ -3,9 +3,9 @@ title: "Section 937 - United States Section as agency of United States"
 usc_title: 16
 usc_section: "937"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 937"
-generated_at: "2026-12-20T13:10:46.236Z"
+generated_at: "2026-12-20T13:12:29.454Z"
 status: "active"
 ---
 

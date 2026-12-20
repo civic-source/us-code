@@ -3,9 +3,9 @@ title: "Section 101703 - Cooperative management agreements"
 usc_title: 54
 usc_section: "101703"
 chapter: 1017
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101703"
-generated_at: "2026-12-20T13:11:26.072Z"
+generated_at: "2026-12-20T13:13:09.343Z"
 status: "active"
 ---
 

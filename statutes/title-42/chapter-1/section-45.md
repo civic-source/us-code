@@ -3,9 +3,9 @@ title: "Section 45 - Repealed. Oct. 31, 1951, ch. 654, § 1(45), 65 Stat. 703"
 usc_title: 42
 usc_section: "45"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 45"
-generated_at: "2026-12-20T13:11:15.254Z"
+generated_at: "2026-12-20T13:12:58.716Z"
 status: "repealed"
 ---
 

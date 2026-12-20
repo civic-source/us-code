@@ -3,9 +3,9 @@ title: "Section 40902 - National Aeronautics and Space Administration Endeavor T
 usc_title: 51
 usc_section: "40902"
 chapter: 409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40902"
-generated_at: "2026-12-20T13:11:25.811Z"
+generated_at: "2026-12-20T13:13:09.544Z"
 status: "active"
 ---
 

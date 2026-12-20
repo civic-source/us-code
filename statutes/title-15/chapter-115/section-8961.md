@@ -3,9 +3,9 @@ title: "Section 8961 - PFAS destruction and disposal guidance"
 usc_title: 15
 usc_section: "8961"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8961"
-generated_at: "2026-12-20T13:10:39.114Z"
+generated_at: "2026-12-20T13:12:22.394Z"
 status: "active"
 ---
 

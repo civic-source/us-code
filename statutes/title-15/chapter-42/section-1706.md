@@ -3,9 +3,9 @@ title: "Section 1706 - Effective date of statements of record and amendments the
 usc_title: 15
 usc_section: "1706"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1706"
-generated_at: "2026-12-20T13:10:38.917Z"
+generated_at: "2026-12-20T13:12:22.195Z"
 status: "active"
 ---
 

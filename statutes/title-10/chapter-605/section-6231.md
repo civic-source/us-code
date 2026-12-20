@@ -3,9 +3,9 @@ title: "Section 6231 - Review of certain documents before declassification and r
 usc_title: 10
 usc_section: "6231"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6231"
-generated_at: "2026-12-20T13:10:33.068Z"
+generated_at: "2026-12-20T13:12:16.545Z"
 status: "active"
 ---
 

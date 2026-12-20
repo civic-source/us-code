@@ -3,9 +3,9 @@ title: "Section 507 - Termination of private foundation status"
 usc_title: 26
 usc_section: "507"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 507"
-generated_at: "2026-12-20T13:10:58.666Z"
+generated_at: "2026-12-20T13:12:42.149Z"
 status: "active"
 ---
 

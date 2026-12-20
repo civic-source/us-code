@@ -3,9 +3,9 @@ title: "Section 60d - Repealed. Pub. L. 107–68, title I, § 116(b)(1), Nov. 12
 usc_title: 2
 usc_section: "60d"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 60d"
-generated_at: "2026-12-20T13:10:23.407Z"
+generated_at: "2026-12-20T13:12:07.025Z"
 status: "repealed"
 ---
 

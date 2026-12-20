@@ -3,9 +3,9 @@ title: "Section 6307 - Enforcement"
 usc_title: 7
 usc_section: "6307"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6307"
-generated_at: "2026-12-20T13:10:29.009Z"
+generated_at: "2026-12-20T13:12:12.729Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 101 - Postal policy"
 usc_title: 39
 usc_section: "101"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 101"
-generated_at: "2026-12-20T13:11:04.518Z"
+generated_at: "2026-12-20T13:12:47.903Z"
 status: "active"
 ---
 

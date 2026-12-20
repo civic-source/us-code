@@ -3,9 +3,9 @@ title: "Section 7927 - Sense of Congress on restoration of State sovereignty ove
 usc_title: 20
 usc_section: "7927"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7927"
-generated_at: "2026-12-20T13:10:44.286Z"
+generated_at: "2026-12-20T13:12:27.543Z"
 status: "active"
 ---
 

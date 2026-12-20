@@ -3,9 +3,9 @@ title: "Section 2235 - Construction permits and operating licenses"
 usc_title: 42
 usc_section: "2235"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2235"
-generated_at: "2026-12-20T13:11:16.894Z"
+generated_at: "2026-12-20T13:13:00.292Z"
 status: "active"
 ---
 

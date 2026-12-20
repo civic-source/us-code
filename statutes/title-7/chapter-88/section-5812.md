@@ -3,9 +3,9 @@ title: "Section 5812 - Program administration"
 usc_title: 7
 usc_section: "5812"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5812"
-generated_at: "2026-12-20T13:10:28.991Z"
+generated_at: "2026-12-20T13:12:12.707Z"
 status: "active"
 ---
 

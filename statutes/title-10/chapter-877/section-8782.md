@@ -3,9 +3,9 @@ title: "Section 8782 - Naval and Marine Corps Historical Centers: fee for provid
 usc_title: 10
 usc_section: "8782"
 chapter: 877
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8782"
-generated_at: "2026-12-20T13:10:33.239Z"
+generated_at: "2026-12-20T13:12:16.716Z"
 status: "active"
 ---
 

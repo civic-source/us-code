@@ -3,9 +3,9 @@ title: "Section 626 - Recordkeeping, investigation, and enforcement"
 usc_title: 29
 usc_section: "626"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 626"
-generated_at: "2026-12-20T13:10:54.816Z"
+generated_at: "2026-12-20T13:12:38.765Z"
 status: "active"
 ---
 

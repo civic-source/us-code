@@ -3,9 +3,9 @@ title: "Section 522 - Lease of water power"
 usc_title: 43
 usc_section: "522"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 522"
-generated_at: "2026-12-20T13:11:09.336Z"
+generated_at: "2026-12-20T13:12:52.491Z"
 status: "active"
 ---
 

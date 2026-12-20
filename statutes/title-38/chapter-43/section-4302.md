@@ -3,9 +3,9 @@ title: "Section 4302 - Relation to other law and plans or agreements"
 usc_title: 38
 usc_section: "4302"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 4302"
-generated_at: "2026-12-20T13:11:06.774Z"
+generated_at: "2026-12-20T13:12:50.029Z"
 status: "active"
 ---
 

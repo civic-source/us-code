@@ -3,9 +3,9 @@ title: "Section 1264 - Penalties; exceptions"
 usc_title: 15
 usc_section: "1264"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1264"
-generated_at: "2026-12-20T13:10:38.839Z"
+generated_at: "2026-12-20T13:12:22.116Z"
 status: "active"
 ---
 

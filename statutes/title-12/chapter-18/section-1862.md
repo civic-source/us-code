@@ -3,9 +3,9 @@ title: "Section 1862 - Amount of investment in bank service company"
 usc_title: 12
 usc_section: "1862"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1862"
-generated_at: "2026-12-20T13:10:36.845Z"
+generated_at: "2026-12-20T13:12:20.273Z"
 status: "active"
 ---
 

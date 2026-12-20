@@ -3,9 +3,9 @@ title: "Section 651 - Members: required service"
 usc_title: 10
 usc_section: "651"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 651"
-generated_at: "2026-12-20T13:10:32.302Z"
+generated_at: "2026-12-20T13:12:15.790Z"
 status: "active"
 ---
 

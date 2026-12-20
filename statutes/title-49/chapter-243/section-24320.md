@@ -3,9 +3,9 @@ title: "Section 24320 - Amtrak 5-year service line and asset line plans"
 usc_title: 49
 usc_section: "24320"
 chapter: 243
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24320"
-generated_at: "2026-12-20T13:11:23.922Z"
+generated_at: "2026-12-20T13:13:07.426Z"
 status: "active"
 ---
 

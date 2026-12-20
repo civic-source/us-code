@@ -3,9 +3,9 @@ title: "Section 25 - Mortgage modification data collecting and reporting"
 usc_title: 12
 usc_section: "25"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 25"
-generated_at: "2026-12-20T13:10:36.713Z"
+generated_at: "2026-12-20T13:12:20.142Z"
 status: "active"
 ---
 

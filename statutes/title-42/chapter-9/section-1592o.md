@@ -3,9 +3,9 @@ title: "Section 1592o - Powers of Surgeon General of Public Health Service"
 usc_title: 42
 usc_section: "1592o"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1592o"
-generated_at: "2026-12-20T13:11:16.705Z"
+generated_at: "2026-12-20T13:13:00.084Z"
 status: "active"
 ---
 

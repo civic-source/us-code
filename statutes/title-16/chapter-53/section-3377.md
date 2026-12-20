@@ -3,9 +3,9 @@ title: "Section 3377 - Exceptions"
 usc_title: 16
 usc_section: "3377"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3377"
-generated_at: "2026-12-20T13:10:46.445Z"
+generated_at: "2026-12-20T13:12:29.664Z"
 status: "active"
 ---
 

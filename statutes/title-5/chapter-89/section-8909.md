@@ -3,9 +3,9 @@ title: "Section 8909 - Employees Health Benefits Fund"
 usc_title: 5
 usc_section: "8909"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8909"
-generated_at: "2026-12-20T13:10:25.040Z"
+generated_at: "2026-12-20T13:12:08.608Z"
 status: "active"
 ---
 

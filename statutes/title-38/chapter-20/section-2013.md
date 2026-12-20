@@ -3,9 +3,9 @@ title: "Section 2013 - Program to improve retention of housing by formerly homel
 usc_title: 38
 usc_section: "2013"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 2013"
-generated_at: "2026-12-20T13:11:06.635Z"
+generated_at: "2026-12-20T13:12:49.893Z"
 status: "active"
 ---
 

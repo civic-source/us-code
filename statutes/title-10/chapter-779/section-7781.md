@@ -3,9 +3,9 @@ title: "Section 7781 - Cyber Center for Education and Innovation-Home of the Nat
 usc_title: 10
 usc_section: "7781"
 chapter: 779
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7781"
-generated_at: "2026-12-20T13:10:33.140Z"
+generated_at: "2026-12-20T13:12:16.616Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3408 - Formal written request"
 usc_title: 12
 usc_section: "3408"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3408"
-generated_at: "2026-12-20T13:10:36.918Z"
+generated_at: "2026-12-20T13:12:20.346Z"
 status: "active"
 ---
 

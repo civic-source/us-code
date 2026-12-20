@@ -3,9 +3,9 @@ title: "Section 296 - Standard of fineness of silver articles; deviation"
 usc_title: 15
 usc_section: "296"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 296"
-generated_at: "2026-12-20T13:10:38.663Z"
+generated_at: "2026-12-20T13:12:21.944Z"
 status: "active"
 ---
 

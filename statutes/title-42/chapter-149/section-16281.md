@@ -3,9 +3,9 @@ title: "Section 16281 - Advanced nuclear fuel availability"
 usc_title: 42
 usc_section: "16281"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16281"
-generated_at: "2026-12-20T13:11:17.831Z"
+generated_at: "2026-12-20T13:13:01.206Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 265 - Omitted"
 usc_title: 22
 usc_section: "265"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 265"
-generated_at: "2026-12-20T13:10:51.579Z"
+generated_at: "2026-12-20T13:12:34.750Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5871 - Facilitating discussions regarding acquisition of space h
 usc_title: 22
 usc_section: "5871"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5871"
-generated_at: "2026-12-20T13:10:52.064Z"
+generated_at: "2026-12-20T13:12:35.253Z"
 status: "active"
 ---
 

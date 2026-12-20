@@ -3,9 +3,9 @@ title: "Section 455 - Inspection in official establishments"
 usc_title: 21
 usc_section: "455"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 455"
-generated_at: "2026-12-20T13:10:50.163Z"
+generated_at: "2026-12-20T13:12:32.600Z"
 status: "active"
 ---
 

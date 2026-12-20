@@ -3,9 +3,9 @@ title: "Section 1858a - Transferred"
 usc_title: 42
 usc_section: "1858a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1858a"
-generated_at: "2026-12-20T13:11:16.770Z"
+generated_at: "2026-12-20T13:13:00.146Z"
 status: "transferred"
 ---
 

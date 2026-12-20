@@ -3,9 +3,9 @@ title: "Section 17124 - Advisory Committee on Energy Efficiency Finance"
 usc_title: 42
 usc_section: "17124"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17124"
-generated_at: "2026-12-20T13:11:17.874Z"
+generated_at: "2026-12-20T13:13:01.246Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5939 - Repealed. Pub. L. 103–227, title V, § 509(a), Mar. 31,
 usc_title: 20
 usc_section: "5939"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5939"
-generated_at: "2026-12-20T13:10:44.180Z"
+generated_at: "2026-12-20T13:12:27.451Z"
 status: "repealed"
 ---
 

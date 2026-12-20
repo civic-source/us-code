@@ -3,9 +3,9 @@ title: "Section 9309 - Repealed. Pub. L. 107–110, title X, § 1011(6), Jan. 8,
 usc_title: 20
 usc_section: "9309"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9309"
-generated_at: "2026-12-20T13:10:44.301Z"
+generated_at: "2026-12-20T13:12:27.558Z"
 status: "repealed"
 ---
 

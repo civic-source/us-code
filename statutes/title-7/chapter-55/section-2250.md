@@ -3,9 +3,9 @@ title: "Section 2250 - Construction and repair of buildings and public improveme
 usc_title: 7
 usc_section: "2250"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2250"
-generated_at: "2026-12-20T13:10:28.901Z"
+generated_at: "2026-12-20T13:12:12.614Z"
 status: "active"
 ---
 

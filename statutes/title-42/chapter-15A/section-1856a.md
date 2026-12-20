@@ -3,9 +3,9 @@ title: "Section 1856a - Authority to enter into reciprocal agreement; waiver of 
 usc_title: 42
 usc_section: "1856a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1856a"
-generated_at: "2026-12-20T13:11:16.768Z"
+generated_at: "2026-12-20T13:13:00.143Z"
 status: "active"
 ---
 

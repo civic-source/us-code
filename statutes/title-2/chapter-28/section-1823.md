@@ -3,9 +3,9 @@ title: "Section 1823 - Acquisition of real property for Sergeant at Arms and Doo
 usc_title: 2
 usc_section: "1823"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1823"
-generated_at: "2026-12-20T13:10:23.528Z"
+generated_at: "2026-12-20T13:12:07.145Z"
 status: "active"
 ---
 

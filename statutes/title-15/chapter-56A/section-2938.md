@@ -3,9 +3,9 @@ title: "Section 2938 - Relation to other authorities"
 usc_title: 15
 usc_section: "2938"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2938"
-generated_at: "2026-12-20T13:10:38.989Z"
+generated_at: "2026-12-20T13:12:22.266Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6397 - Repealed. Pub. L. 95–619, title VI, § 691(b)(1), Nov. 
 usc_title: 42
 usc_section: "6397"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6397"
-generated_at: "2026-12-20T13:11:17.277Z"
+generated_at: "2026-12-20T13:13:00.664Z"
 status: "repealed"
 ---
 

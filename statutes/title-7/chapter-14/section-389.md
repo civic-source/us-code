@@ -3,9 +3,9 @@ title: "Section 389 - Transfer of certain dry land and irrigation field stations
 usc_title: 7
 usc_section: "389"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 389"
-generated_at: "2026-12-20T13:10:28.596Z"
+generated_at: "2026-12-20T13:12:12.291Z"
 status: "active"
 ---
 

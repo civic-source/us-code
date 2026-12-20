@@ -3,9 +3,9 @@ title: "Section 141a - Design, installation, and maintenance of security systems
 usc_title: 2
 usc_section: "141a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 141a"
-generated_at: "2026-12-20T13:10:23.425Z"
+generated_at: "2026-12-20T13:12:07.048Z"
 status: "active"
 ---
 

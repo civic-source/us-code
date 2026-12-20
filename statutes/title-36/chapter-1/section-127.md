@@ -3,9 +3,9 @@ title: "Section 127 - National Korean War Veterans Armistice Day"
 usc_title: 36
 usc_section: "127"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 127"
-generated_at: "2026-12-20T13:11:04.929Z"
+generated_at: "2026-12-20T13:12:48.684Z"
 status: "active"
 ---
 

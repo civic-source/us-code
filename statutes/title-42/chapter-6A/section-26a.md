@@ -3,9 +3,9 @@ title: "Section 26a - Repealed. Pub. L. 116–94, div. N, title I, § 604(c), De
 usc_title: 42
 usc_section: "26a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 26a"
-generated_at: "2026-12-20T13:11:15.677Z"
+generated_at: "2026-12-20T13:12:59.122Z"
 status: "repealed"
 ---
 

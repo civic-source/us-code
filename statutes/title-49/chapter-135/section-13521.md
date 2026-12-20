@@ -3,9 +3,9 @@ title: "Section 13521 - General jurisdiction"
 usc_title: 49
 usc_section: "13521"
 chapter: 135
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13521"
-generated_at: "2026-12-20T13:11:23.817Z"
+generated_at: "2026-12-20T13:13:07.349Z"
 status: "active"
 ---
 

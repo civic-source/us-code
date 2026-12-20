@@ -3,9 +3,9 @@ title: "Section 3001 - Defense acquisition system; element of the defense acquis
 usc_title: 10
 usc_section: "3001"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3001"
-generated_at: "2026-12-20T13:10:32.890Z"
+generated_at: "2026-12-20T13:12:16.373Z"
 status: "active"
 ---
 

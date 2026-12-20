@@ -3,9 +3,9 @@ title: "Section 2249 - Administrative expenses"
 usc_title: 12
 usc_section: "2249"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2249"
-generated_at: "2026-12-20T13:10:36.871Z"
+generated_at: "2026-12-20T13:12:20.298Z"
 status: "active"
 ---
 

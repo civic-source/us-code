@@ -3,9 +3,9 @@ title: "Section 9801 - Defined term"
 usc_title: 15
 usc_section: "9801"
 chapter: 122
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9801"
-generated_at: "2026-12-20T13:10:39.147Z"
+generated_at: "2026-12-20T13:12:22.428Z"
 status: "active"
 ---
 

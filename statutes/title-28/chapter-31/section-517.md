@@ -3,9 +3,9 @@ title: "Section 517 - Interests of United States in pending suits"
 usc_title: 28
 usc_section: "517"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 517"
-generated_at: "2026-12-20T13:10:54.030Z"
+generated_at: "2026-12-20T13:12:37.424Z"
 status: "active"
 ---
 

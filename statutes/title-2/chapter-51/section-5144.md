@@ -3,9 +3,9 @@ title: "Section 5144 - Lump-sum allowances for House Minority Leader and Majorit
 usc_title: 2
 usc_section: "5144"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5144"
-generated_at: "2026-12-20T13:10:23.594Z"
+generated_at: "2026-12-20T13:12:07.206Z"
 status: "active"
 ---
 

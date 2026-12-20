@@ -3,9 +3,9 @@ title: "Section 1161p - Grants to create bridges from jobs to careers"
 usc_title: 20
 usc_section: "1161p"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1161p"
-generated_at: "2026-12-20T13:10:44.035Z"
+generated_at: "2026-12-20T13:12:27.323Z"
 status: "active"
 ---
 

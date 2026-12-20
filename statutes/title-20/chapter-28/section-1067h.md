@@ -3,9 +3,9 @@ title: "Section 1067h - Grant application"
 usc_title: 20
 usc_section: "1067h"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1067h"
-generated_at: "2026-12-20T13:10:43.845Z"
+generated_at: "2026-12-20T13:12:27.165Z"
 status: "active"
 ---
 

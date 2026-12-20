@@ -3,9 +3,9 @@ title: "Section 2686 - Review of world-wide supply, demand, and price of basic r
 usc_title: 22
 usc_section: "2686"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2686"
-generated_at: "2026-12-20T13:10:51.893Z"
+generated_at: "2026-12-20T13:12:35.088Z"
 status: "active"
 ---
 

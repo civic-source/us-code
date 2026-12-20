@@ -3,9 +3,9 @@ title: "Section 226 - Repealed. May 21, 1934, ch. 321, 48 Stat. 787"
 usc_title: 25
 usc_section: "226"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 226"
-generated_at: "2026-12-20T13:10:48.573Z"
+generated_at: "2026-12-20T13:12:33.198Z"
 status: "repealed"
 ---
 

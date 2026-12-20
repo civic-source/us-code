@@ -3,9 +3,9 @@ title: "Section 7451 - Nurses and other health-care personnel: competitive pay"
 usc_title: 38
 usc_section: "7451"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7451"
-generated_at: "2026-12-20T13:11:06.850Z"
+generated_at: "2026-12-20T13:12:50.104Z"
 status: "active"
 ---
 

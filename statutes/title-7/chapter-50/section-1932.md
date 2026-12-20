@@ -3,9 +3,9 @@ title: "Section 1932 - Assistance for rural entities"
 usc_title: 7
 usc_section: "1932"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1932"
-generated_at: "2026-12-20T13:10:28.795Z"
+generated_at: "2026-12-20T13:12:12.502Z"
 status: "active"
 ---
 

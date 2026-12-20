@@ -3,9 +3,9 @@ title: "Section 1921 - Establishment of medals for bravery; rules and regulation
 usc_title: 42
 usc_section: "1921"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1921"
-generated_at: "2026-12-20T13:11:16.800Z"
+generated_at: "2026-12-20T13:13:00.174Z"
 status: "active"
 ---
 

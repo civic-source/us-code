@@ -3,9 +3,9 @@ title: "Section 20507 - Requirements with respect to administration of voter reg
 usc_title: 52
 usc_section: "20507"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20507"
-generated_at: "2026-12-20T13:11:25.605Z"
+generated_at: "2026-12-20T13:13:09.133Z"
 status: "active"
 ---
 

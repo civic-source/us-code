@@ -3,9 +3,9 @@ title: "Section 5549 - Effect on other statutes"
 usc_title: 5
 usc_section: "5549"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5549"
-generated_at: "2026-12-20T13:10:24.788Z"
+generated_at: "2026-12-20T13:12:08.349Z"
 status: "active"
 ---
 

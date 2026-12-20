@@ -3,9 +3,9 @@ title: "Section 3164 - Use of funds for youth workforce investment activities"
 usc_title: 29
 usc_section: "3164"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3164"
-generated_at: "2026-12-20T13:10:54.993Z"
+generated_at: "2026-12-20T13:12:38.952Z"
 status: "active"
 ---
 

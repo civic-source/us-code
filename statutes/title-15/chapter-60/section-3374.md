@@ -3,9 +3,9 @@ title: "Section 3374 - Clauses prohibiting certain sales, transportation, and co
 usc_title: 15
 usc_section: "3374"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3374"
-generated_at: "2026-12-20T13:10:38.999Z"
+generated_at: "2026-12-20T13:12:22.275Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5118 - Gold clauses and consent to sue"
 usc_title: 31
 usc_section: "5118"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5118"
-generated_at: "2026-12-20T13:11:02.229Z"
+generated_at: "2026-12-20T13:12:45.037Z"
 status: "active"
 ---
 

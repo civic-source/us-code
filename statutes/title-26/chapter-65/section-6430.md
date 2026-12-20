@@ -3,9 +3,9 @@ title: "Section 6430 - Treatment of tax imposed at Leaking Underground Storage T
 usc_title: 26
 usc_section: "6430"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6430"
-generated_at: "2026-12-20T13:10:59.275Z"
+generated_at: "2026-12-20T13:12:42.736Z"
 status: "active"
 ---
 

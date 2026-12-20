@@ -3,9 +3,9 @@ title: "Section 709 - Administration of Federal and State programs"
 usc_title: 42
 usc_section: "709"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 709"
-generated_at: "2026-12-20T13:11:15.965Z"
+generated_at: "2026-12-20T13:12:59.432Z"
 status: "active"
 ---
 

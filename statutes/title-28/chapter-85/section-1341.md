@@ -3,9 +3,9 @@ title: "Section 1341 - Taxes by States"
 usc_title: 28
 usc_section: "1341"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1341"
-generated_at: "2026-12-20T13:10:54.087Z"
+generated_at: "2026-12-20T13:12:37.482Z"
 status: "active"
 ---
 

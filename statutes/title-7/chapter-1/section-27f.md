@@ -3,9 +3,9 @@ title: "Section 27f - Contract enforcement"
 usc_title: 7
 usc_section: "27f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 27f"
-generated_at: "2026-12-20T13:10:28.531Z"
+generated_at: "2026-12-20T13:12:12.218Z"
 status: "active"
 ---
 

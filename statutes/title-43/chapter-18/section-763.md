@@ -3,9 +3,9 @@ title: "Section 763 - Deposits in Louisiana applicable to resurveys"
 usc_title: 43
 usc_section: "763"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 763"
-generated_at: "2026-12-20T13:11:09.360Z"
+generated_at: "2026-12-20T13:12:52.514Z"
 status: "active"
 ---
 

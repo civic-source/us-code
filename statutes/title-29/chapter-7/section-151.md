@@ -3,9 +3,9 @@ title: "Section 151 - Findings and declaration of policy"
 usc_title: 29
 usc_section: "151"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 151"
-generated_at: "2026-12-20T13:10:54.782Z"
+generated_at: "2026-12-20T13:12:38.725Z"
 status: "active"
 ---
 

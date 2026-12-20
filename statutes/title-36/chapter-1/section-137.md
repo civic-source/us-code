@@ -3,9 +3,9 @@ title: "Section 137 - Police Week"
 usc_title: 36
 usc_section: "137"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 137"
-generated_at: "2026-12-20T13:11:04.931Z"
+generated_at: "2026-12-20T13:12:48.686Z"
 status: "active"
 ---
 

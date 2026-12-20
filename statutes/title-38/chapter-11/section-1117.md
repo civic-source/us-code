@@ -3,9 +3,9 @@ title: "Section 1117 - Compensation for disabilities occurring in Persian Gulf W
 usc_title: 38
 usc_section: "1117"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1117"
-generated_at: "2026-12-20T13:11:06.500Z"
+generated_at: "2026-12-20T13:12:49.764Z"
 status: "active"
 ---
 

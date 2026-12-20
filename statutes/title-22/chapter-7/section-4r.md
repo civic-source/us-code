@@ -3,9 +3,9 @@ title: "Section 4r - Use of authority of United States Executive Directors"
 usc_title: 22
 usc_section: "4r"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4r"
-generated_at: "2026-12-20T13:10:51.570Z"
+generated_at: "2026-12-20T13:12:34.745Z"
 status: "active"
 ---
 

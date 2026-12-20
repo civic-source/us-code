@@ -3,9 +3,9 @@ title: "Section 18 - Repealed. Pub. L. 108–203, title II, § 210(b)(3), Mar. 2
 usc_title: 42
 usc_section: "18"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18"
-generated_at: "2026-12-20T13:11:16.038Z"
+generated_at: "2026-12-20T13:12:59.504Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8262 - Higher retired grade and pay for members who serve satisf
 usc_title: 10
 usc_section: "8262"
 chapter: 831
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8262"
-generated_at: "2026-12-20T13:10:33.172Z"
+generated_at: "2026-12-20T13:12:16.647Z"
 status: "active"
 ---
 

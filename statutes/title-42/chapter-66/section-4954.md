@@ -3,9 +3,9 @@ title: "Section 4954 - Terms and periods of service"
 usc_title: 42
 usc_section: "4954"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4954"
-generated_at: "2026-12-20T13:11:17.112Z"
+generated_at: "2026-12-20T13:13:00.501Z"
 status: "active"
 ---
 

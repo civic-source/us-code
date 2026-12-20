@@ -3,9 +3,9 @@ title: "Section 3049a - Special pay authority for science, technology, engineeri
 usc_title: 50
 usc_section: "3049a"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3049a"
-generated_at: "2026-12-20T13:11:21.081Z"
+generated_at: "2026-12-20T13:13:05.763Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2733 - Bligh Reef light"
 usc_title: 33
 usc_section: "2733"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2733"
-generated_at: "2026-12-20T13:11:03.148Z"
+generated_at: "2026-12-20T13:12:46.668Z"
 status: "active"
 ---
 

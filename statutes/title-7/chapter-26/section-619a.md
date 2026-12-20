@@ -3,9 +3,9 @@ title: "Section 619a - Cotton tax, time for payment"
 usc_title: 7
 usc_section: "619a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 619a"
-generated_at: "2026-12-20T13:10:28.627Z"
+generated_at: "2026-12-20T13:12:12.325Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1139 - Consideration of life-cycle cost estimates for acquisitio
 usc_title: 14
 usc_section: "1139"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1139"
-generated_at: "2026-12-20T13:10:35.360Z"
+generated_at: "2026-12-20T13:12:18.506Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2152e - Program to improve building construction and practices i
 usc_title: 22
 usc_section: "2152e"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2152e"
-generated_at: "2026-12-20T13:10:51.745Z"
+generated_at: "2026-12-20T13:12:34.911Z"
 status: "active"
 ---
 

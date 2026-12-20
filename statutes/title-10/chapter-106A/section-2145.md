@@ -3,9 +3,9 @@ title: "Section 2145 - Adjustments of amount of educational assistance and of su
 usc_title: 10
 usc_section: "2145"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2145"
-generated_at: "2026-12-20T13:10:32.668Z"
+generated_at: "2026-12-20T13:12:16.129Z"
 status: "active"
 ---
 

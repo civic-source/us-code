@@ -3,9 +3,9 @@ title: "Section 214c - Conversions in contravention of State law"
 usc_title: 12
 usc_section: "214c"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 214c"
-generated_at: "2026-12-20T13:10:36.539Z"
+generated_at: "2026-12-20T13:12:19.965Z"
 status: "active"
 ---
 

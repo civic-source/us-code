@@ -3,9 +3,9 @@ title: "Section 56 - Establishment of cotton standards; furnishing copies of est
 usc_title: 7
 usc_section: "56"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 56"
-generated_at: "2026-12-20T13:10:28.531Z"
+generated_at: "2026-12-20T13:12:12.218Z"
 status: "active"
 ---
 

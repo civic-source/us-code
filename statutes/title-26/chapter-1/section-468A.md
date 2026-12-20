@@ -3,9 +3,9 @@ title: "Section 468A - Special rules for nuclear decommissioning costs"
 usc_title: 26
 usc_section: "468A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 468A"
-generated_at: "2026-12-20T13:10:58.650Z"
+generated_at: "2026-12-20T13:12:42.132Z"
 status: "active"
 ---
 

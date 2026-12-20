@@ -3,9 +3,9 @@ title: "Section 30303 - Membership"
 usc_title: 36
 usc_section: "30303"
 chapter: 303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 30303"
-generated_at: "2026-12-20T13:11:04.974Z"
+generated_at: "2026-12-20T13:12:48.730Z"
 status: "active"
 ---
 

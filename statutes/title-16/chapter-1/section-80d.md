@@ -3,9 +3,9 @@ title: "Section 80d - Administration, protection, and development"
 usc_title: 16
 usc_section: "80d"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 80d"
-generated_at: "2026-12-20T13:10:45.816Z"
+generated_at: "2026-12-20T13:12:29.033Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 115 - Limitation on State authority to tax compensation paid to 
 usc_title: 4
 usc_section: "115"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 115"
-generated_at: "2026-12-20T13:10:22.736Z"
+generated_at: "2026-12-20T13:12:06.308Z"
 status: "active"
 ---
 

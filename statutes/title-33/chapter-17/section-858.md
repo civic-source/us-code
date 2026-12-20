@@ -3,9 +3,9 @@ title: "Section 858 - Repealed. Pub. L. 107–372, title II, § 271(2), (4), Dec
 usc_title: 33
 usc_section: "858"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 858"
-generated_at: "2026-12-20T13:11:02.968Z"
+generated_at: "2026-12-20T13:12:46.467Z"
 status: "repealed"
 ---
 

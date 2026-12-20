@@ -3,9 +3,9 @@ title: "Section 5608 - Penalty and forfeiture for fraudulent claims for export d
 usc_title: 26
 usc_section: "5608"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5608"
-generated_at: "2026-12-20T13:10:59.140Z"
+generated_at: "2026-12-20T13:12:42.604Z"
 status: "active"
 ---
 

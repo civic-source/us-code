@@ -3,9 +3,9 @@ title: "Section 50113 - Acquisition of space science data"
 usc_title: 51
 usc_section: "50113"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50113"
-generated_at: "2026-12-20T13:11:25.814Z"
+generated_at: "2026-12-20T13:13:09.547Z"
 status: "active"
 ---
 

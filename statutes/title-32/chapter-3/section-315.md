@@ -3,9 +3,9 @@ title: "Section 315 - Detail of regular members of Army and Air Force to duty wi
 usc_title: 32
 usc_section: "315"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 315"
-generated_at: "2026-12-20T13:11:00.908Z"
+generated_at: "2026-12-20T13:12:44.183Z"
 status: "active"
 ---
 

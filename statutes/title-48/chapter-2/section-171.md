@@ -3,9 +3,9 @@ title: "Section 171 - Repealed. Pub. L. 87–304, § 9(a)(1), Sept. 26, 1961, 75
 usc_title: 48
 usc_section: "171"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 171"
-generated_at: "2026-12-20T13:11:20.072Z"
+generated_at: "2026-12-20T13:13:03.805Z"
 status: "repealed"
 ---
 

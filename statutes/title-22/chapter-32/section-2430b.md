@@ -3,9 +3,9 @@ title: "Section 2430b - Eligibility for benefits"
 usc_title: 22
 usc_section: "2430b"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2430b"
-generated_at: "2026-12-20T13:10:51.838Z"
+generated_at: "2026-12-20T13:12:35.033Z"
 status: "active"
 ---
 

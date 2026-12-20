@@ -3,9 +3,9 @@ title: "Section 41701 - Classification of air carriers"
 usc_title: 49
 usc_section: "41701"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41701"
-generated_at: "2026-12-20T13:11:24.093Z"
+generated_at: "2026-12-20T13:13:07.588Z"
 status: "active"
 ---
 

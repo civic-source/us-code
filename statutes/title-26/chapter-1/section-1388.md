@@ -3,9 +3,9 @@ title: "Section 1388 - Definitions; special rules"
 usc_title: 26
 usc_section: "1388"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1388"
-generated_at: "2026-12-20T13:10:58.900Z"
+generated_at: "2026-12-20T13:12:42.372Z"
 status: "active"
 ---
 

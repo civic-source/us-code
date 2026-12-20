@@ -3,9 +3,9 @@ title: "Section 115b - Repealed. Pub. L. 114–328, div. A, title XI, § 1102(a)
 usc_title: 10
 usc_section: "115b"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 115b"
-generated_at: "2026-12-20T13:10:32.138Z"
+generated_at: "2026-12-20T13:12:15.615Z"
 status: "repealed"
 ---
 

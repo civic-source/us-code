@@ -3,9 +3,9 @@ title: "Section 2350q - Execution of projects under the North Atlantic Treaty Or
 usc_title: 10
 usc_section: "2350q"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2350q"
-generated_at: "2026-12-20T13:10:32.738Z"
+generated_at: "2026-12-20T13:12:16.200Z"
 status: "active"
 ---
 

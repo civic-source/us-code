@@ -3,9 +3,9 @@ title: "Section 9511 - Patient-Centered Outcomes Research Trust Fund"
 usc_title: 26
 usc_section: "9511"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9511"
-generated_at: "2026-12-20T13:10:59.423Z"
+generated_at: "2026-12-20T13:12:42.881Z"
 status: "active"
 ---
 

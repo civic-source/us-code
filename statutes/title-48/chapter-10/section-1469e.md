@@ -3,9 +3,9 @@ title: "Section 1469e - Insular government purchases"
 usc_title: 48
 usc_section: "1469e"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1469e"
-generated_at: "2026-12-20T13:11:20.119Z"
+generated_at: "2026-12-20T13:13:03.841Z"
 status: "active"
 ---
 

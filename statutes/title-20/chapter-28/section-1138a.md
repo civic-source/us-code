@@ -3,9 +3,9 @@ title: "Section 1138a - National Board of the Fund for the Improvement of Postse
 usc_title: 20
 usc_section: "1138a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1138a"
-generated_at: "2026-12-20T13:10:44.018Z"
+generated_at: "2026-12-20T13:12:27.311Z"
 status: "active"
 ---
 

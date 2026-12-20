@@ -3,9 +3,9 @@ title: "Section 20605 - Applicability of other provisions of law relating to ret
 usc_title: 10
 usc_section: "20605"
 chapter: 2013
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20605"
-generated_at: "2026-12-20T13:10:33.401Z"
+generated_at: "2026-12-20T13:12:16.881Z"
 status: "active"
 ---
 

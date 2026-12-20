@@ -3,9 +3,9 @@ title: "Section 3173 - Repealed. Pub. L. 108–373, title IV, § 401(a), Oct. 27
 usc_title: 42
 usc_section: "3173"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3173"
-generated_at: "2026-12-20T13:11:16.998Z"
+generated_at: "2026-12-20T13:13:00.394Z"
 status: "repealed"
 ---
 

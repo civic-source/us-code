@@ -3,9 +3,9 @@ title: "Section 887 - Imposition of tax on gross transportation income of nonres
 usc_title: 26
 usc_section: "887"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 887"
-generated_at: "2026-12-20T13:10:58.786Z"
+generated_at: "2026-12-20T13:12:42.261Z"
 status: "active"
 ---
 

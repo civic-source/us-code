@@ -3,9 +3,9 @@ title: "Section 125a - Reform: improvement of efficacy and efficiency"
 usc_title: 10
 usc_section: "125a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 125a"
-generated_at: "2026-12-20T13:10:32.144Z"
+generated_at: "2026-12-20T13:12:15.621Z"
 status: "active"
 ---
 

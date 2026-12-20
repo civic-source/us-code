@@ -3,9 +3,9 @@ title: "Section 5104 - Basis for grading positions"
 usc_title: 5
 usc_section: "5104"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5104"
-generated_at: "2026-12-20T13:10:24.716Z"
+generated_at: "2026-12-20T13:12:08.278Z"
 status: "active"
 ---
 

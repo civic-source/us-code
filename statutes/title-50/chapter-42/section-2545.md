@@ -3,9 +3,9 @@ title: "Section 2545 - Repealed. Pub. L. 117–263, div. C, title XXXI, § 3132(
 usc_title: 50
 usc_section: "2545"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2545"
-generated_at: "2026-12-20T13:11:21.042Z"
+generated_at: "2026-12-20T13:13:05.724Z"
 status: "repealed"
 ---
 

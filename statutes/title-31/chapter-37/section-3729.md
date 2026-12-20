@@ -3,9 +3,9 @@ title: "Section 3729 - False claims"
 usc_title: 31
 usc_section: "3729"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3729"
-generated_at: "2026-12-20T13:11:02.206Z"
+generated_at: "2026-12-20T13:12:45.014Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1337 - Joint advisory board; appointment; membership; functions;
 usc_title: 16
 usc_section: "1337"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1337"
-generated_at: "2026-12-20T13:10:46.306Z"
+generated_at: "2026-12-20T13:12:29.525Z"
 status: "active"
 ---
 

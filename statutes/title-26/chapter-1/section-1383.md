@@ -3,9 +3,9 @@ title: "Section 1383 - Computation of tax where cooperative redeems nonqualified
 usc_title: 26
 usc_section: "1383"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1383"
-generated_at: "2026-12-20T13:10:58.899Z"
+generated_at: "2026-12-20T13:12:42.372Z"
 status: "active"
 ---
 

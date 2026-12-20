@@ -3,9 +3,9 @@ title: "Section 9021a - Air Force Reserve Forces Policy Committee"
 usc_title: 10
 usc_section: "9021a"
 chapter: 903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9021a"
-generated_at: "2026-12-20T13:10:33.258Z"
+generated_at: "2026-12-20T13:12:16.735Z"
 status: "active"
 ---
 

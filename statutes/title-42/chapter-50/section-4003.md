@@ -3,9 +3,9 @@ title: "Section 4003 - Definitions applicable to Flood Disaster Protection Act o
 usc_title: 42
 usc_section: "4003"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4003"
-generated_at: "2026-12-20T13:11:17.045Z"
+generated_at: "2026-12-20T13:13:00.433Z"
 status: "active"
 ---
 

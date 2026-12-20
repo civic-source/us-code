@@ -3,9 +3,9 @@ title: "Section 4451 - Report on certain U.S. Customs and Border Protection agre
 usc_title: 19
 usc_section: "4451"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4451"
-generated_at: "2026-12-20T13:10:42.502Z"
+generated_at: "2026-12-20T13:12:25.901Z"
 status: "active"
 ---
 

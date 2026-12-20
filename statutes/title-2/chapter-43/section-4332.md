@@ -3,9 +3,9 @@ title: "Section 4332 - Assistance to Senators with committee memberships by empl
 usc_title: 2
 usc_section: "4332"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4332"
-generated_at: "2026-12-20T13:10:23.570Z"
+generated_at: "2026-12-20T13:12:07.183Z"
 status: "active"
 ---
 

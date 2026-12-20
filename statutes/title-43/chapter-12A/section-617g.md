@@ -3,9 +3,9 @@ title: "Section 617g - Colorado River compact as controlling authority in constr
 usc_title: 43
 usc_section: "617g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 617g"
-generated_at: "2026-12-20T13:11:09.344Z"
+generated_at: "2026-12-20T13:12:52.498Z"
 status: "active"
 ---
 

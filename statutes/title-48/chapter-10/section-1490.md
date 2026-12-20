@@ -3,9 +3,9 @@ title: "Section 1490 - Repealed. Mar. 3, 1933, ch. 202, § 1, 47 Stat. 1428"
 usc_title: 48
 usc_section: "1490"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1490"
-generated_at: "2026-12-20T13:11:20.120Z"
+generated_at: "2026-12-20T13:13:03.842Z"
 status: "repealed"
 ---
 

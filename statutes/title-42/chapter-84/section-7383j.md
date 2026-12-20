@@ -3,9 +3,9 @@ title: "Section 7383j - Definition of Restricted Data"
 usc_title: 42
 usc_section: "7383j"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7383j"
-generated_at: "2026-12-20T13:11:17.356Z"
+generated_at: "2026-12-20T13:13:00.742Z"
 status: "active"
 ---
 

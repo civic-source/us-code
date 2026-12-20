@@ -3,9 +3,9 @@ title: "Section 14101 - Definitions"
 usc_title: 46
 usc_section: "14101"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 14101"
-generated_at: "2026-12-20T13:11:21.884Z"
+generated_at: "2026-12-20T13:13:04.728Z"
 status: "active"
 ---
 

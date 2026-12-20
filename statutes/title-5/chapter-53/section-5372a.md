@@ -3,9 +3,9 @@ title: "Section 5372a - Contract appeals board members"
 usc_title: 5
 usc_section: "5372a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5372a"
-generated_at: "2026-12-20T13:10:24.765Z"
+generated_at: "2026-12-20T13:12:08.327Z"
 status: "active"
 ---
 

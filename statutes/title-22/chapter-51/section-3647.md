@@ -3,9 +3,9 @@ title: "Section 3647 - Repealed. Pub. L. 105–261, div. C, title XXXV, § 3507(
 usc_title: 22
 usc_section: "3647"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3647"
-generated_at: "2026-12-20T13:10:51.966Z"
+generated_at: "2026-12-20T13:12:35.159Z"
 status: "repealed"
 ---
 

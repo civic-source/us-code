@@ -3,9 +3,9 @@ title: "Section 1107 - Deficiency and supplemental appropriations"
 usc_title: 31
 usc_section: "1107"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1107"
-generated_at: "2026-12-20T13:11:02.131Z"
+generated_at: "2026-12-20T13:12:44.937Z"
 status: "active"
 ---
 

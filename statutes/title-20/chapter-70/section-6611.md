@@ -3,9 +3,9 @@ title: "Section 6611 - Formula grants to States"
 usc_title: 20
 usc_section: "6611"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6611"
-generated_at: "2026-12-20T13:10:44.214Z"
+generated_at: "2026-12-20T13:12:27.480Z"
 status: "active"
 ---
 

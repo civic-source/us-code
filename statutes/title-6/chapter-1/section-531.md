@@ -3,9 +3,9 @@ title: "Section 531 - Bureau of Alcohol, Tobacco, Firearms, and Explosives"
 usc_title: 6
 usc_section: "531"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 531"
-generated_at: "2026-12-20T13:10:27.154Z"
+generated_at: "2026-12-20T13:12:10.699Z"
 status: "active"
 ---
 

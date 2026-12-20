@@ -3,9 +3,9 @@ title: "Section 448 - Return of permit; penalty for failure to return"
 usc_title: 33
 usc_section: "448"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 448"
-generated_at: "2026-12-20T13:11:02.911Z"
+generated_at: "2026-12-20T13:12:46.411Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3350a - Promoting efficient declassification review"
 usc_title: 50
 usc_section: "3350a"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3350a"
-generated_at: "2026-12-20T13:11:21.137Z"
+generated_at: "2026-12-20T13:13:05.815Z"
 status: "active"
 ---
 

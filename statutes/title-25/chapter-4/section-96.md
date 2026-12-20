@@ -3,9 +3,9 @@ title: "Section 96 - Repealed. Pub. L. 104–316, title I, § 112(a), Oct. 19, 1
 usc_title: 25
 usc_section: "96"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 96"
-generated_at: "2026-12-20T13:10:48.567Z"
+generated_at: "2026-12-20T13:12:33.191Z"
 status: "repealed"
 ---
 

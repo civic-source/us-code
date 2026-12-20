@@ -3,9 +3,9 @@ title: "Section 8143 - Job Corps enrollees; volunteers in service to America"
 usc_title: 5
 usc_section: "8143"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8143"
-generated_at: "2026-12-20T13:10:24.880Z"
+generated_at: "2026-12-20T13:12:08.440Z"
 status: "active"
 ---
 

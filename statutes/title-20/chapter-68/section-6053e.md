@@ -3,9 +3,9 @@ title: "Section 6053e - Repealed. Pub. L. 107–279, title IV, § 403(2), Nov. 5
 usc_title: 20
 usc_section: "6053e"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6053e"
-generated_at: "2026-12-20T13:10:44.182Z"
+generated_at: "2026-12-20T13:12:27.455Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6050T - Returns relating to credit for health insurance costs of
 usc_title: 26
 usc_section: "6050T"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050T"
-generated_at: "2026-12-20T13:10:59.189Z"
+generated_at: "2026-12-20T13:12:42.650Z"
 status: "active"
 ---
 

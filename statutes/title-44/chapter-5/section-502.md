@@ -3,9 +3,9 @@ title: "Section 502 - Procurement of printing, binding, and blank-book work by D
 usc_title: 44
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 502"
-generated_at: "2026-12-20T13:11:09.753Z"
+generated_at: "2026-12-20T13:12:52.821Z"
 status: "active"
 ---
 

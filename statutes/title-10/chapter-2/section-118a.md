@@ -3,9 +3,9 @@ title: "Section 118a - Quadrennial quality of life review"
 usc_title: 10
 usc_section: "118a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 118a"
-generated_at: "2026-12-20T13:10:32.139Z"
+generated_at: "2026-12-20T13:12:15.617Z"
 status: "active"
 ---
 

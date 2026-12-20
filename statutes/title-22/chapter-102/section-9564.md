@@ -3,9 +3,9 @@ title: "Section 9564 - Progress reports"
 usc_title: 22
 usc_section: "9564"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9564"
-generated_at: "2026-12-20T13:10:52.223Z"
+generated_at: "2026-12-20T13:12:35.394Z"
 status: "active"
 ---
 

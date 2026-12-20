@@ -3,9 +3,9 @@ title: "Section 216 - Repealed. Pub. L. 112–141, div. A, title I, § 1519(b)(1
 usc_title: 23
 usc_section: "216"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 216"
-generated_at: "2026-12-20T13:10:49.175Z"
+generated_at: "2026-12-20T13:12:31.806Z"
 status: "repealed"
 ---
 

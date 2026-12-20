@@ -3,9 +3,9 @@ title: "Section 1 - Grants to upgrade agriculture and food sciences facilities a
 usc_title: 7
 usc_section: "1"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1"
-generated_at: "2026-12-20T13:10:28.945Z"
+generated_at: "2026-12-20T13:12:12.661Z"
 status: "active"
 ---
 

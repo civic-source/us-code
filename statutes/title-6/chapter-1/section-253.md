@@ -3,9 +3,9 @@ title: "Section 253 - Professional responsibility and quality review"
 usc_title: 6
 usc_section: "253"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 253"
-generated_at: "2026-12-20T13:10:27.120Z"
+generated_at: "2026-12-20T13:12:10.663Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 279d - Limitation on power of Conference to impose new obligatio
 usc_title: 22
 usc_section: "279d"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 279d"
-generated_at: "2026-12-20T13:10:51.590Z"
+generated_at: "2026-12-20T13:12:34.761Z"
 status: "active"
 ---
 

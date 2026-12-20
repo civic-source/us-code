@@ -3,9 +3,9 @@ title: "Section 4816 - Compliance assistance"
 usc_title: 50
 usc_section: "4816"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4816"
-generated_at: "2026-12-20T13:11:21.246Z"
+generated_at: "2026-12-20T13:13:05.924Z"
 status: "active"
 ---
 

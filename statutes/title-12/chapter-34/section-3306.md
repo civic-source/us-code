@@ -3,9 +3,9 @@ title: "Section 3306 - State liaison"
 usc_title: 12
 usc_section: "3306"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3306"
-generated_at: "2026-12-20T13:10:36.913Z"
+generated_at: "2026-12-20T13:12:20.341Z"
 status: "active"
 ---
 

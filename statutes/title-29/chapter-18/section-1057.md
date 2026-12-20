@@ -3,9 +3,9 @@ title: "Section 1057 - Repealed. Pub. L. 109–280, title I, § 108(d), formerly
 usc_title: 29
 usc_section: "1057"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1057"
-generated_at: "2026-12-20T13:10:54.886Z"
+generated_at: "2026-12-20T13:12:38.836Z"
 status: "repealed"
 ---
 

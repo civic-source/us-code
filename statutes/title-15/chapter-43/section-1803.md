@@ -3,9 +3,9 @@ title: "Section 1803 - Antitrust exemptions"
 usc_title: 15
 usc_section: "1803"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1803"
-generated_at: "2026-12-20T13:10:38.921Z"
+generated_at: "2026-12-20T13:12:22.197Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 909 - Repealed. Pub. L. 101–508, title XIII, § 13212, Nov. 5,
 usc_title: 2
 usc_section: "909"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 909"
-generated_at: "2026-12-20T13:10:23.499Z"
+generated_at: "2026-12-20T13:12:07.117Z"
 status: "repealed"
 ---
 

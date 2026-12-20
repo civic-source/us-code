@@ -3,9 +3,9 @@ title: "Section 1526 - Receipts for work or services; deposit in special account
 usc_title: 15
 usc_section: "1526"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1526"
-generated_at: "2026-12-20T13:10:38.860Z"
+generated_at: "2026-12-20T13:12:22.137Z"
 status: "active"
 ---
 

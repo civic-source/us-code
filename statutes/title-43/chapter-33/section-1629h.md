@@ -3,9 +3,9 @@ title: "Section 1629h - Kake Tribal Corporation land transfer"
 usc_title: 43
 usc_section: "1629h"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1629h"
-generated_at: "2026-12-20T13:11:09.428Z"
+generated_at: "2026-12-20T13:12:52.585Z"
 status: "active"
 ---
 

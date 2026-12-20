@@ -3,9 +3,9 @@ title: "Section 3326 - Waiver of requirements for warrants and advances"
 usc_title: 31
 usc_section: "3326"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3326"
-generated_at: "2026-12-20T13:11:02.173Z"
+generated_at: "2026-12-20T13:12:44.980Z"
 status: "active"
 ---
 

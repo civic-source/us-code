@@ -3,9 +3,9 @@ title: "Section 1331 - Rights and protections under Americans with Disabilities 
 usc_title: 2
 usc_section: "1331"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1331"
-generated_at: "2026-12-20T13:10:23.507Z"
+generated_at: "2026-12-20T13:12:07.126Z"
 status: "active"
 ---
 

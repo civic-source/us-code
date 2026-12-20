@@ -3,9 +3,9 @@ title: "Section 1231g - Applications"
 usc_title: 20
 usc_section: "1231g"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1231g"
-generated_at: "2026-12-20T13:10:44.051Z"
+generated_at: "2026-12-20T13:12:27.334Z"
 status: "active"
 ---
 

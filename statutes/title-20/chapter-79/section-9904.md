@@ -3,9 +3,9 @@ title: "Section 9904 - Grant oversight and administration"
 usc_title: 20
 usc_section: "9904"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9904"
-generated_at: "2026-12-20T13:10:44.317Z"
+generated_at: "2026-12-20T13:12:27.573Z"
 status: "active"
 ---
 

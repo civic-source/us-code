@@ -3,9 +3,9 @@ title: "Section 1903 - Amount of insurance"
 usc_title: 38
 usc_section: "1903"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1903"
-generated_at: "2026-12-20T13:11:06.615Z"
+generated_at: "2026-12-20T13:12:49.873Z"
 status: "active"
 ---
 

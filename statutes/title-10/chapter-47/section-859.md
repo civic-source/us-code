@@ -3,9 +3,9 @@ title: "Section 859 - Art. 59. Error of law; lesser included offense"
 usc_title: 10
 usc_section: "859"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 859"
-generated_at: "2026-12-20T13:10:32.375Z"
+generated_at: "2026-12-20T13:12:15.838Z"
 status: "active"
 ---
 

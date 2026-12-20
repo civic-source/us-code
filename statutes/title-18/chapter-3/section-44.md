@@ -3,9 +3,9 @@ title: "Section 44 - Repealed. Pub. L. 97–79, § 9(b)(2), Nov. 16, 1981, 95 St
 usc_title: 18
 usc_section: "44"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 44"
-generated_at: "2026-12-20T13:10:41.218Z"
+generated_at: "2026-12-20T13:12:24.609Z"
 status: "repealed"
 ---
 

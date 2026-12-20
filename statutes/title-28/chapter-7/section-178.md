@@ -3,9 +3,9 @@ title: "Section 178 - Retirement of judges of the Court of Federal Claims"
 usc_title: 28
 usc_section: "178"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 178"
-generated_at: "2026-12-20T13:10:54.000Z"
+generated_at: "2026-12-20T13:12:37.397Z"
 status: "active"
 ---
 

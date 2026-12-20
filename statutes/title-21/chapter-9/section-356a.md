@@ -3,9 +3,9 @@ title: "Section 356a - Manufacturing changes"
 usc_title: 21
 usc_section: "356a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 356a"
-generated_at: "2026-12-20T13:10:50.009Z"
+generated_at: "2026-12-20T13:12:32.496Z"
 status: "active"
 ---
 

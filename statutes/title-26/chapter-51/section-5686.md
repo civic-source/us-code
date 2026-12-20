@@ -3,9 +3,9 @@ title: "Section 5686 - Penalty for having, possessing, or using liquor or proper
 usc_title: 26
 usc_section: "5686"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5686"
-generated_at: "2026-12-20T13:10:59.146Z"
+generated_at: "2026-12-20T13:12:42.607Z"
 status: "active"
 ---
 

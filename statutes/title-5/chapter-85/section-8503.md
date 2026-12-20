@@ -3,9 +3,9 @@ title: "Section 8503 - Compensation absent State agreement"
 usc_title: 5
 usc_section: "8503"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8503"
-generated_at: "2026-12-20T13:10:25.016Z"
+generated_at: "2026-12-20T13:12:08.521Z"
 status: "active"
 ---
 

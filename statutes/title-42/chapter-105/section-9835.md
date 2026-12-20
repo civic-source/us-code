@@ -3,9 +3,9 @@ title: "Section 9835 - Allotment of funds"
 usc_title: 42
 usc_section: "9835"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9835"
-generated_at: "2026-12-20T13:11:17.566Z"
+generated_at: "2026-12-20T13:13:00.938Z"
 status: "active"
 ---
 

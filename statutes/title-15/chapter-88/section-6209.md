@@ -3,9 +3,9 @@ title: "Section 6209 - Preservation of existing authority"
 usc_title: 15
 usc_section: "6209"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6209"
-generated_at: "2026-12-20T13:10:39.054Z"
+generated_at: "2026-12-20T13:12:22.333Z"
 status: "active"
 ---
 

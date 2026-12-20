@@ -3,9 +3,9 @@ title: "Section 4104 - Annual authorized return and preservation rents"
 usc_title: 12
 usc_section: "4104"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4104"
-generated_at: "2026-12-20T13:10:36.935Z"
+generated_at: "2026-12-20T13:12:20.366Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 59n - Hudson River, Hudson County, New Jersey"
 usc_title: 33
 usc_section: "59n"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59n"
-generated_at: "2026-12-20T13:11:02.893Z"
+generated_at: "2026-12-20T13:12:46.385Z"
 status: "active"
 ---
 

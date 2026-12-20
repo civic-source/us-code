@@ -3,9 +3,9 @@ title: "Section 12 - Interference with liens of United States"
 usc_title: 47
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 12"
-generated_at: "2026-12-20T13:11:22.297Z"
+generated_at: "2026-12-20T13:13:03.415Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9381 - Fatality reviews"
 usc_title: 10
 usc_section: "9381"
 chapter: 949
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9381"
-generated_at: "2026-12-20T13:10:33.286Z"
+generated_at: "2026-12-20T13:12:16.760Z"
 status: "active"
 ---
 

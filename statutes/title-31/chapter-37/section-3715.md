@@ -3,9 +3,9 @@ title: "Section 3715 - Buying real property of a debtor"
 usc_title: 31
 usc_section: "3715"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3715"
-generated_at: "2026-12-20T13:11:02.198Z"
+generated_at: "2026-12-20T13:12:45.006Z"
 status: "active"
 ---
 

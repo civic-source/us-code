@@ -3,9 +3,9 @@ title: "Section 3387 - Funding"
 usc_title: 22
 usc_section: "3387"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3387"
-generated_at: "2026-12-20T13:10:51.961Z"
+generated_at: "2026-12-20T13:12:35.154Z"
 status: "active"
 ---
 

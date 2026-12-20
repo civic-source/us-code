@@ -3,9 +3,9 @@ title: "Section 8303 - Restriction on importation or entry"
 usc_title: 7
 usc_section: "8303"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8303"
-generated_at: "2026-12-20T13:10:29.095Z"
+generated_at: "2026-12-20T13:12:12.820Z"
 status: "active"
 ---
 

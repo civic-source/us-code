@@ -3,9 +3,9 @@ title: "Section 2682 - Liquidation and disposal of broadcasting facilities"
 usc_title: 22
 usc_section: "2682"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2682"
-generated_at: "2026-12-20T13:10:51.892Z"
+generated_at: "2026-12-20T13:12:35.087Z"
 status: "active"
 ---
 

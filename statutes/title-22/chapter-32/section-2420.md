@@ -3,9 +3,9 @@ title: "Section 2420 - Police training prohibition"
 usc_title: 22
 usc_section: "2420"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2420"
-generated_at: "2026-12-20T13:10:51.834Z"
+generated_at: "2026-12-20T13:12:35.029Z"
 status: "active"
 ---
 

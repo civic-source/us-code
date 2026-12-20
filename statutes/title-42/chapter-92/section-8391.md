@@ -3,9 +3,9 @@ title: "Section 8391 - Repealed. Pub. L. 100–42, § 1(a)(6), May 21, 1987, 101
 usc_title: 42
 usc_section: "8391"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8391"
-generated_at: "2026-12-20T13:11:17.475Z"
+generated_at: "2026-12-20T13:13:00.876Z"
 status: "repealed"
 ---
 

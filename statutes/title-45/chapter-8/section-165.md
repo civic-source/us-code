@@ -3,9 +3,9 @@ title: "Section 165 - Evaluation and audit of Mediation Board"
 usc_title: 45
 usc_section: "165"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 165"
-generated_at: "2026-12-20T13:11:18.285Z"
+generated_at: "2026-12-20T13:13:01.681Z"
 status: "active"
 ---
 

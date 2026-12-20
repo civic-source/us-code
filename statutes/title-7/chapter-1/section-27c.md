@@ -3,9 +3,9 @@ title: "Section 27c - Exclusion of certain other identified banking products"
 usc_title: 7
 usc_section: "27c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 27c"
-generated_at: "2026-12-20T13:10:28.530Z"
+generated_at: "2026-12-20T13:12:12.217Z"
 status: "active"
 ---
 

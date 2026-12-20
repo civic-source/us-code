@@ -3,9 +3,9 @@ title: "Section 426 - Repealed. Pub. L. 92–318, title I, § 137(d)(2), June 23
 usc_title: 20
 usc_section: "426"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 426"
-generated_at: "2026-12-20T13:10:43.756Z"
+generated_at: "2026-12-20T13:12:27.103Z"
 status: "repealed"
 ---
 

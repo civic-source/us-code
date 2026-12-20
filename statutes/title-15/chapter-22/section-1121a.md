@@ -3,9 +3,9 @@ title: "Section 1121a - Transferred"
 usc_title: 15
 usc_section: "1121a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1121a"
-generated_at: "2026-12-20T13:10:38.827Z"
+generated_at: "2026-12-20T13:12:22.104Z"
 status: "transferred"
 ---
 

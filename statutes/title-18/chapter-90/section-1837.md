@@ -3,9 +3,9 @@ title: "Section 1837 - Applicability to conduct outside the United States"
 usc_title: 18
 usc_section: "1837"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1837"
-generated_at: "2026-12-20T13:10:41.344Z"
+generated_at: "2026-12-20T13:12:24.734Z"
 status: "active"
 ---
 

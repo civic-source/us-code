@@ -3,9 +3,9 @@ title: "Section 19231 - Requirements for foreign talent recruitment programs"
 usc_title: 42
 usc_section: "19231"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19231"
-generated_at: "2026-12-20T13:11:17.955Z"
+generated_at: "2026-12-20T13:13:01.336Z"
 status: "active"
 ---
 

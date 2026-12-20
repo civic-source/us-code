@@ -3,9 +3,9 @@ title: "Section 8712 - Annual accounting; special contingency reserve"
 usc_title: 5
 usc_section: "8712"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8712"
-generated_at: "2026-12-20T13:10:25.025Z"
+generated_at: "2026-12-20T13:12:08.530Z"
 status: "active"
 ---
 

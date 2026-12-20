@@ -3,9 +3,9 @@ title: "Section 9501 - Definitions"
 usc_title: 15
 usc_section: "9501"
 chapter: 120
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9501"
-generated_at: "2026-12-20T13:10:39.142Z"
+generated_at: "2026-12-20T13:12:22.422Z"
 status: "active"
 ---
 

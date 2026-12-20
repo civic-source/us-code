@@ -3,9 +3,9 @@ title: "Section 2411 - Limitation upon exercise of special authorities"
 usc_title: 22
 usc_section: "2411"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2411"
-generated_at: "2026-12-20T13:10:51.832Z"
+generated_at: "2026-12-20T13:12:35.028Z"
 status: "active"
 ---
 

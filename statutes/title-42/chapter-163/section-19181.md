@@ -3,9 +3,9 @@ title: "Section 19181 - Agency responsibilities"
 usc_title: 42
 usc_section: "19181"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19181"
-generated_at: "2026-12-20T13:11:17.953Z"
+generated_at: "2026-12-20T13:13:01.334Z"
 status: "active"
 ---
 

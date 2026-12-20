@@ -3,9 +3,9 @@ title: "Section 902 - Enforcing pay-as-you-go"
 usc_title: 2
 usc_section: "902"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 902"
-generated_at: "2026-12-20T13:10:23.491Z"
+generated_at: "2026-12-20T13:12:07.108Z"
 status: "active"
 ---
 

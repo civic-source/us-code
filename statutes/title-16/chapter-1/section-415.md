@@ -3,9 +3,9 @@ title: "Section 415 - Repealed. Pub. L. 91–383, § 10(a)(1), as added Pub. L. 
 usc_title: 16
 usc_section: "415"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 415"
-generated_at: "2026-12-20T13:10:45.929Z"
+generated_at: "2026-12-20T13:12:29.150Z"
 status: "repealed"
 ---
 

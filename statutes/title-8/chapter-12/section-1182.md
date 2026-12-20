@@ -3,9 +3,9 @@ title: "Section 1182 - Inadmissible aliens"
 usc_title: 8
 usc_section: "1182"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1182"
-generated_at: "2026-12-20T13:10:26.593Z"
+generated_at: "2026-12-20T13:12:10.170Z"
 status: "active"
 ---
 

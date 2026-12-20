@@ -3,9 +3,9 @@ title: "Section 20321 - Findings"
 usc_title: 34
 usc_section: "20321"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20321"
-generated_at: "2026-12-20T13:11:01.602Z"
+generated_at: "2026-12-20T13:12:45.657Z"
 status: "active"
 ---
 

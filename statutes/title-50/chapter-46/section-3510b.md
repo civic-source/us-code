@@ -3,9 +3,9 @@ title: "Section 3510b - Acquisition of critical skills"
 usc_title: 50
 usc_section: "3510b"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3510b"
-generated_at: "2026-12-20T13:11:21.153Z"
+generated_at: "2026-12-20T13:13:05.834Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2951 - Reports to the Office of Personnel Management"
 usc_title: 5
 usc_section: "2951"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2951"
-generated_at: "2026-12-20T13:10:24.655Z"
+generated_at: "2026-12-20T13:12:08.219Z"
 status: "active"
 ---
 

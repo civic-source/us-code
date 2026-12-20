@@ -3,9 +3,9 @@ title: "Section 1032 - Notice and disclosure requirements with respect to lump s
 usc_title: 29
 usc_section: "1032"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1032"
-generated_at: "2026-12-20T13:10:54.876Z"
+generated_at: "2026-12-20T13:12:38.824Z"
 status: "active"
 ---
 

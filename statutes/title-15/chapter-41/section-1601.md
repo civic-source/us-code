@@ -3,9 +3,9 @@ title: "Section 1601 - Congressional findings and declaration of purpose"
 usc_title: 15
 usc_section: "1601"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1601"
-generated_at: "2026-12-20T13:10:38.862Z"
+generated_at: "2026-12-20T13:12:22.139Z"
 status: "active"
 ---
 

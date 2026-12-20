@@ -3,9 +3,9 @@ title: "Section 1255 - Adjustment of status of nonimmigrant to that of person ad
 usc_title: 8
 usc_section: "1255"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1255"
-generated_at: "2026-12-20T13:10:26.649Z"
+generated_at: "2026-12-20T13:12:10.222Z"
 status: "active"
 ---
 

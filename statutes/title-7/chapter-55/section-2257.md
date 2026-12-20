@@ -3,9 +3,9 @@ title: "Section 2257 - Interchangeability of funds for miscellaneous expenses an
 usc_title: 7
 usc_section: "2257"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2257"
-generated_at: "2026-12-20T13:10:28.903Z"
+generated_at: "2026-12-20T13:12:12.616Z"
 status: "active"
 ---
 

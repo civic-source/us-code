@@ -3,9 +3,9 @@ title: "Section 1723h - Repealed. Pub. L. 102–550, title IX, § 912(i)(2), Oct
 usc_title: 12
 usc_section: "1723h"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1723h"
-generated_at: "2026-12-20T13:10:36.724Z"
+generated_at: "2026-12-20T13:12:20.152Z"
 status: "repealed"
 ---
 

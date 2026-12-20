@@ -3,9 +3,9 @@ title: "Section 283e - Plan for use of animals in research"
 usc_title: 42
 usc_section: "283e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 283e"
-generated_at: "2026-12-20T13:11:15.464Z"
+generated_at: "2026-12-20T13:12:58.909Z"
 status: "active"
 ---
 

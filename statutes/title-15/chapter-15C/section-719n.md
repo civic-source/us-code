@@ -3,9 +3,9 @@ title: "Section 719n - Separability"
 usc_title: 15
 usc_section: "719n"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 719n"
-generated_at: "2026-12-20T13:10:38.798Z"
+generated_at: "2026-12-20T13:12:22.076Z"
 status: "active"
 ---
 

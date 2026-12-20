@@ -3,9 +3,9 @@ title: "Section 1134 - Security assessments and plans"
 usc_title: 6
 usc_section: "1134"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1134"
-generated_at: "2026-12-20T13:10:27.200Z"
+generated_at: "2026-12-20T13:12:10.751Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9656 - Aircraft and equipment: civilian aviation schools"
 usc_title: 10
 usc_section: "9656"
 chapter: 971
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9656"
-generated_at: "2026-12-20T13:10:33.308Z"
+generated_at: "2026-12-20T13:12:16.784Z"
 status: "active"
 ---
 

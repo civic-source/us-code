@@ -3,9 +3,9 @@ title: "Section 3134 - Limitations on noncareer and limited appointments"
 usc_title: 5
 usc_section: "3134"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3134"
-generated_at: "2026-12-20T13:10:24.664Z"
+generated_at: "2026-12-20T13:12:08.228Z"
 status: "active"
 ---
 

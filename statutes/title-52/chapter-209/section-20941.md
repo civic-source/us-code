@@ -3,9 +3,9 @@ title: "Section 20941 - Establishment"
 usc_title: 52
 usc_section: "20941"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20941"
-generated_at: "2026-12-20T13:11:25.608Z"
+generated_at: "2026-12-20T13:13:09.136Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2321k - Designation of major non-NATO allies"
 usc_title: 22
 usc_section: "2321k"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2321k"
-generated_at: "2026-12-20T13:10:51.790Z"
+generated_at: "2026-12-20T13:12:34.958Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9807 - Pay authority for critical positions"
 usc_title: 5
 usc_section: "9807"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9807"
-generated_at: "2026-12-20T13:10:25.050Z"
+generated_at: "2026-12-20T13:12:08.618Z"
 status: "active"
 ---
 

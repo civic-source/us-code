@@ -3,9 +3,9 @@ title: "Section 2324 - National activities"
 usc_title: 20
 usc_section: "2324"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2324"
-generated_at: "2026-12-20T13:10:44.103Z"
+generated_at: "2026-12-20T13:12:27.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10503 - Minimum standards for the elimination of corruption and 
 usc_title: 22
 usc_section: "10503"
 chapter: 112
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10503"
-generated_at: "2026-12-20T13:10:52.244Z"
+generated_at: "2026-12-20T13:12:35.414Z"
 status: "active"
 ---
 

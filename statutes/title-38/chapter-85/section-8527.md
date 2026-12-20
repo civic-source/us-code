@@ -3,9 +3,9 @@ title: "Section 8527 - Notice of provisions of subchapter"
 usc_title: 38
 usc_section: "8527"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8527"
-generated_at: "2026-12-20T13:11:06.900Z"
+generated_at: "2026-12-20T13:12:50.152Z"
 status: "active"
 ---
 

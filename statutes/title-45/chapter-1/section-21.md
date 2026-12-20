@@ -3,9 +3,9 @@ title: "Section 21 - Repealed. Pub. L. 97–468, title VII, § 705, Jan. 14, 198
 usc_title: 45
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 21"
-generated_at: "2026-12-20T13:11:18.274Z"
+generated_at: "2026-12-20T13:13:01.676Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5712 - Participation in multilateral organizations, rights under
 usc_title: 22
 usc_section: "5712"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5712"
-generated_at: "2026-12-20T13:10:52.055Z"
+generated_at: "2026-12-20T13:12:35.244Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70108 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "70108"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70108"
-generated_at: "2026-12-20T13:11:04.993Z"
+generated_at: "2026-12-20T13:12:48.753Z"
 status: "active"
 ---
 

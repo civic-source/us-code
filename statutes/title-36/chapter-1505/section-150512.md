@@ -3,9 +3,9 @@ title: "Section 150512 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "150512"
 chapter: 1505
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150512"
-generated_at: "2026-12-20T13:11:05.026Z"
+generated_at: "2026-12-20T13:12:48.787Z"
 status: "active"
 ---
 

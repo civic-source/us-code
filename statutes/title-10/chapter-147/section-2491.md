@@ -3,9 +3,9 @@ title: "Section 2491 - Uniform funding and management of morale, welfare, and re
 usc_title: 10
 usc_section: "2491"
 chapter: 147
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2491"
-generated_at: "2026-12-20T13:10:32.762Z"
+generated_at: "2026-12-20T13:12:16.245Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 460zzz - Definitions"
 usc_title: 16
 usc_section: "460zzz"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460zzz"
-generated_at: "2026-12-20T13:10:46.047Z"
+generated_at: "2026-12-20T13:12:29.264Z"
 status: "active"
 ---
 

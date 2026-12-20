@@ -3,9 +3,9 @@ title: "Section 218 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 25
 usc_section: "218"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 218"
-generated_at: "2026-12-20T13:10:48.573Z"
+generated_at: "2026-12-20T13:12:33.198Z"
 status: "repealed"
 ---
 

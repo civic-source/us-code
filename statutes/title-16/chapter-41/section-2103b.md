@@ -3,9 +3,9 @@ title: "Section 2103b - Repealed. Pub. L. 113–79, title VIII, § 8002, Feb. 7,
 usc_title: 16
 usc_section: "2103b"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2103b"
-generated_at: "2026-12-20T13:10:46.408Z"
+generated_at: "2026-12-20T13:12:29.626Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1302 - Regulations"
 usc_title: 5
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1302"
-generated_at: "2026-12-20T13:10:24.639Z"
+generated_at: "2026-12-20T13:12:08.204Z"
 status: "active"
 ---
 

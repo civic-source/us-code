@@ -3,9 +3,9 @@ title: "Section 7509a - International border areas"
 usc_title: 42
 usc_section: "7509a"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7509a"
-generated_at: "2026-12-20T13:11:17.392Z"
+generated_at: "2026-12-20T13:13:00.784Z"
 status: "active"
 ---
 

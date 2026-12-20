@@ -3,9 +3,9 @@ title: "Section 924 - Art. 124. Frauds against the United States"
 usc_title: 10
 usc_section: "924"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 924"
-generated_at: "2026-12-20T13:10:32.393Z"
+generated_at: "2026-12-20T13:12:15.857Z"
 status: "active"
 ---
 

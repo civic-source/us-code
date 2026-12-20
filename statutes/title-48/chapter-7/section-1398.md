@@ -3,9 +3,9 @@ title: "Section 1398 - Omitted"
 usc_title: 48
 usc_section: "1398"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1398"
-generated_at: "2026-12-20T13:11:20.106Z"
+generated_at: "2026-12-20T13:13:03.825Z"
 status: "omitted"
 ---
 

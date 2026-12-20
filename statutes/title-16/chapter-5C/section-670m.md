@@ -3,9 +3,9 @@ title: "Section 670m - Indian rights; State or Federal jurisdiction regulating I
 usc_title: 16
 usc_section: "670m"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 670m"
-generated_at: "2026-12-20T13:10:46.147Z"
+generated_at: "2026-12-20T13:12:29.362Z"
 status: "active"
 ---
 

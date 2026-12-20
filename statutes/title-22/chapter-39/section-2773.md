@@ -3,9 +3,9 @@ title: "Section 2773 - Restraint in arms sales to Sub-Saharan Africa"
 usc_title: 22
 usc_section: "2773"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2773"
-generated_at: "2026-12-20T13:10:51.924Z"
+generated_at: "2026-12-20T13:12:35.119Z"
 status: "active"
 ---
 

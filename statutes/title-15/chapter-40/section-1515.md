@@ -3,9 +3,9 @@ title: "Section 1515 - Records, etc., of bureaus transferred to Department of Co
 usc_title: 15
 usc_section: "1515"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1515"
-generated_at: "2026-12-20T13:10:38.859Z"
+generated_at: "2026-12-20T13:12:22.135Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8609 - Repealed. Pub. L. 110–234, title IX, § 9001(b), May 22
 usc_title: 7
 usc_section: "8609"
 chapter: 112
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8609"
-generated_at: "2026-12-20T13:10:29.103Z"
+generated_at: "2026-12-20T13:12:12.828Z"
 status: "repealed"
 ---
 

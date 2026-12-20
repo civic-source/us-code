@@ -3,9 +3,9 @@ title: "Section 32906 - Maximum fuel economy increase for alternative fuel autom
 usc_title: 49
 usc_section: "32906"
 chapter: 329
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 32906"
-generated_at: "2026-12-20T13:11:24.022Z"
+generated_at: "2026-12-20T13:13:07.520Z"
 status: "active"
 ---
 

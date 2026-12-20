@@ -3,9 +3,9 @@ title: "Section 12891 - Program authority"
 usc_title: 42
 usc_section: "12891"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12891"
-generated_at: "2026-12-20T13:11:17.741Z"
+generated_at: "2026-12-20T13:13:01.115Z"
 status: "active"
 ---
 

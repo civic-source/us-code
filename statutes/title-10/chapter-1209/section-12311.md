@@ -3,9 +3,9 @@ title: "Section 12311 - Active duty agreements"
 usc_title: 10
 usc_section: "12311"
 chapter: 1209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12311"
-generated_at: "2026-12-20T13:10:33.349Z"
+generated_at: "2026-12-20T13:12:16.824Z"
 status: "active"
 ---
 

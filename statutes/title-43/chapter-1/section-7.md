@@ -3,9 +3,9 @@ title: "Section 7 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat.
 usc_title: 43
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 7"
-generated_at: "2026-12-20T13:11:09.267Z"
+generated_at: "2026-12-20T13:12:52.417Z"
 status: "repealed"
 ---
 

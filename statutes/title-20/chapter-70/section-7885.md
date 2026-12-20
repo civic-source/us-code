@@ -3,9 +3,9 @@ title: "Section 7885 - Prohibition against funds for religious worship or instru
 usc_title: 20
 usc_section: "7885"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7885"
-generated_at: "2026-12-20T13:10:44.280Z"
+generated_at: "2026-12-20T13:12:27.539Z"
 status: "active"
 ---
 

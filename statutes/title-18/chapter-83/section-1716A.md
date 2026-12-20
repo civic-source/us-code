@@ -3,9 +3,9 @@ title: "Section 1716A - Nonmailable locksmithing devices and motor vehicle maste
 usc_title: 18
 usc_section: "1716A"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1716A"
-generated_at: "2026-12-20T13:10:41.338Z"
+generated_at: "2026-12-20T13:12:24.728Z"
 status: "active"
 ---
 

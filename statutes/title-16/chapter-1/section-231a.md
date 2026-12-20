@@ -3,9 +3,9 @@ title: "Section 231a - Additional lands"
 usc_title: 16
 usc_section: "231a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 231a"
-generated_at: "2026-12-20T13:10:45.834Z"
+generated_at: "2026-12-20T13:12:29.055Z"
 status: "active"
 ---
 

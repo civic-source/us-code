@@ -3,9 +3,9 @@ title: "Section 418 - Repealed. Feb. 20, 1931, ch. 235, 46 Stat. 1191"
 usc_title: 16
 usc_section: "418"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 418"
-generated_at: "2026-12-20T13:10:45.929Z"
+generated_at: "2026-12-20T13:12:29.150Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1717 - Reopening proceedings"
 usc_title: 20
 usc_section: "1717"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1717"
-generated_at: "2026-12-20T13:10:44.094Z"
+generated_at: "2026-12-20T13:12:27.367Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6298 - Rules"
 usc_title: 42
 usc_section: "6298"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6298"
-generated_at: "2026-12-20T13:11:17.254Z"
+generated_at: "2026-12-20T13:13:00.641Z"
 status: "active"
 ---
 

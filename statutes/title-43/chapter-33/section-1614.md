@@ -3,9 +3,9 @@ title: "Section 1614 - Timber sale contracts; modification; timber from continge
 usc_title: 43
 usc_section: "1614"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1614"
-generated_at: "2026-12-20T13:11:09.420Z"
+generated_at: "2026-12-20T13:12:52.574Z"
 status: "active"
 ---
 

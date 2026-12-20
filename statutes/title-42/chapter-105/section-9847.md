@@ -3,9 +3,9 @@ title: "Section 9847 - Repealed. Pub. L. 103–252, title I, § 119, May 18, 199
 usc_title: 42
 usc_section: "9847"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9847"
-generated_at: "2026-12-20T13:11:17.580Z"
+generated_at: "2026-12-20T13:13:00.951Z"
 status: "repealed"
 ---
 

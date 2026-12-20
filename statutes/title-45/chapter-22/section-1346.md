@@ -3,9 +3,9 @@ title: "Section 1346 - Resolution of certain issues"
 usc_title: 45
 usc_section: "1346"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1346"
-generated_at: "2026-12-20T13:11:18.347Z"
+generated_at: "2026-12-20T13:13:01.751Z"
 status: "active"
 ---
 

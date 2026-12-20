@@ -3,9 +3,9 @@ title: "Section 1212 - Disability severance pay"
 usc_title: 10
 usc_section: "1212"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1212"
-generated_at: "2026-12-20T13:10:32.534Z"
+generated_at: "2026-12-20T13:12:15.997Z"
 status: "active"
 ---
 

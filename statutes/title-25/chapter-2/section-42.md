@@ -3,9 +3,9 @@ title: "Section 42 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat
 usc_title: 25
 usc_section: "42"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 42"
-generated_at: "2026-12-20T13:10:48.563Z"
+generated_at: "2026-12-20T13:12:33.188Z"
 status: "repealed"
 ---
 

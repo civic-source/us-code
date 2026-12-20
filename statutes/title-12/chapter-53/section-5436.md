@@ -3,9 +3,9 @@ title: "Section 5436 - Continuation of services"
 usc_title: 12
 usc_section: "5436"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5436"
-generated_at: "2026-12-20T13:10:37.013Z"
+generated_at: "2026-12-20T13:12:20.444Z"
 status: "active"
 ---
 

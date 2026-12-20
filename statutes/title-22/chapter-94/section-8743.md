@@ -3,9 +3,9 @@ title: "Section 8743 - Identification of, and imposition of measures with respec
 usc_title: 22
 usc_section: "8743"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8743"
-generated_at: "2026-12-20T13:10:52.186Z"
+generated_at: "2026-12-20T13:12:35.356Z"
 status: "active"
 ---
 

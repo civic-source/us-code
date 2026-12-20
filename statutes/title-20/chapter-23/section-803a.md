@@ -3,9 +3,9 @@ title: "Section 803a - Project grants and contracts"
 usc_title: 20
 usc_section: "803a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 803a"
-generated_at: "2026-12-20T13:10:43.766Z"
+generated_at: "2026-12-20T13:12:27.108Z"
 status: "active"
 ---
 

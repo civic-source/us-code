@@ -3,9 +3,9 @@ title: "Section 21305 - Principal office"
 usc_title: 36
 usc_section: "21305"
 chapter: 213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21305"
-generated_at: "2026-12-20T13:11:04.954Z"
+generated_at: "2026-12-20T13:12:48.716Z"
 status: "active"
 ---
 

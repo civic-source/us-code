@@ -3,9 +3,9 @@ title: "Section 278b - Repealed. Pub. L. 95–426, title VII, § 701(b), Oct. 7,
 usc_title: 22
 usc_section: "278b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 278b"
-generated_at: "2026-12-20T13:10:51.590Z"
+generated_at: "2026-12-20T13:12:34.761Z"
 status: "repealed"
 ---
 

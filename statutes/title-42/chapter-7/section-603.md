@@ -3,9 +3,9 @@ title: "Section 603 - Grants to States"
 usc_title: 42
 usc_section: "603"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 603"
-generated_at: "2026-12-20T13:11:15.882Z"
+generated_at: "2026-12-20T13:12:59.352Z"
 status: "active"
 ---
 

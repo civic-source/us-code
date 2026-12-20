@@ -3,9 +3,9 @@ title: "Section 5002 - Transportation of mail of adjoining countries through the
 usc_title: 39
 usc_section: "5002"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 5002"
-generated_at: "2026-12-20T13:11:04.558Z"
+generated_at: "2026-12-20T13:12:47.940Z"
 status: "active"
 ---
 

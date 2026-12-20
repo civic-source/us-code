@@ -3,9 +3,9 @@ title: "Section 53109 - Repealed. Pub. L. 112–239, div. C, title XXXV, § 3508
 usc_title: 46
 usc_section: "53109"
 chapter: 531
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53109"
-generated_at: "2026-12-20T13:11:21.956Z"
+generated_at: "2026-12-20T13:13:04.811Z"
 status: "repealed"
 ---
 

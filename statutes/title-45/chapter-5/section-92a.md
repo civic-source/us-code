@@ -3,9 +3,9 @@ title: "Section 92a - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 45
 usc_section: "92a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 92a"
-generated_at: "2026-12-20T13:11:18.276Z"
+generated_at: "2026-12-20T13:13:01.678Z"
 status: "repealed"
 ---
 

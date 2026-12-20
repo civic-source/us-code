@@ -3,9 +3,9 @@ title: "Section 5601 - Findings"
 usc_title: 20
 usc_section: "5601"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5601"
-generated_at: "2026-12-20T13:10:44.174Z"
+generated_at: "2026-12-20T13:12:27.445Z"
 status: "active"
 ---
 

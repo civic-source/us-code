@@ -3,9 +3,9 @@ title: "Section 3030c - Audit; request for information"
 usc_title: 42
 usc_section: "3030c"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3030c"
-generated_at: "2026-12-20T13:11:16.965Z"
+generated_at: "2026-12-20T13:13:00.361Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 315 - Grazing districts; establishment; restrictions; prior righ
 usc_title: 43
 usc_section: "315"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 315"
-generated_at: "2026-12-20T13:11:09.292Z"
+generated_at: "2026-12-20T13:12:52.445Z"
 status: "active"
 ---
 

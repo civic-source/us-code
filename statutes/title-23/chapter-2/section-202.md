@@ -3,9 +3,9 @@ title: "Section 202 - Tribal transportation program"
 usc_title: 23
 usc_section: "202"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 202"
-generated_at: "2026-12-20T13:10:49.168Z"
+generated_at: "2026-12-20T13:12:31.798Z"
 status: "active"
 ---
 

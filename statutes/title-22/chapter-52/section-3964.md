@@ -3,9 +3,9 @@ title: "Section 3964 - Assignments to salary class"
 usc_title: 22
 usc_section: "3964"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3964"
-generated_at: "2026-12-20T13:10:51.986Z"
+generated_at: "2026-12-20T13:12:35.176Z"
 status: "active"
 ---
 

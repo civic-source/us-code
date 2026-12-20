@@ -3,9 +3,9 @@ title: "Section 8518 - Reports on investments in the energy sector of Iran"
 usc_title: 22
 usc_section: "8518"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8518"
-generated_at: "2026-12-20T13:10:52.170Z"
+generated_at: "2026-12-20T13:12:35.346Z"
 status: "active"
 ---
 

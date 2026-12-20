@@ -3,9 +3,9 @@ title: "Section 1309 - Portability assistance"
 usc_title: 29
 usc_section: "1309"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1309"
-generated_at: "2026-12-20T13:10:54.939Z"
+generated_at: "2026-12-20T13:12:38.888Z"
 status: "active"
 ---
 

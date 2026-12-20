@@ -3,9 +3,9 @@ title: "Section 3609 - Education and conciliation; conferences and consultations
 usc_title: 42
 usc_section: "3609"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3609"
-generated_at: "2026-12-20T13:11:17.025Z"
+generated_at: "2026-12-20T13:13:00.419Z"
 status: "active"
 ---
 

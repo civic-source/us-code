@@ -3,9 +3,9 @@ title: "Section 120 - Benefit of earlier filing date in the United States"
 usc_title: 35
 usc_section: "120"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 120"
-generated_at: "2026-12-20T13:11:00.829Z"
+generated_at: "2026-12-20T13:12:44.468Z"
 status: "active"
 ---
 

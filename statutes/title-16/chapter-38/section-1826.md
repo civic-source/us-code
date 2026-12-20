@@ -3,9 +3,9 @@ title: "Section 1826 - Large-scale driftnet fishing"
 usc_title: 16
 usc_section: "1826"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1826"
-generated_at: "2026-12-20T13:10:46.376Z"
+generated_at: "2026-12-20T13:12:29.595Z"
 status: "active"
 ---
 

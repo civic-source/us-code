@@ -3,9 +3,9 @@ title: "Section 320303 - Regulations"
 usc_title: 54
 usc_section: "320303"
 chapter: 3203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 320303"
-generated_at: "2026-12-20T13:11:26.109Z"
+generated_at: "2026-12-20T13:13:09.381Z"
 status: "active"
 ---
 

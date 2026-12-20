@@ -3,9 +3,9 @@ title: "Section 7925 - Active operations; liability for remedial action"
 usc_title: 42
 usc_section: "7925"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7925"
-generated_at: "2026-12-20T13:11:17.448Z"
+generated_at: "2026-12-20T13:13:00.848Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 79b - Park area"
 usc_title: 16
 usc_section: "79b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 79b"
-generated_at: "2026-12-20T13:10:45.813Z"
+generated_at: "2026-12-20T13:12:29.030Z"
 status: "active"
 ---
 

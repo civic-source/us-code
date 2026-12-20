@@ -3,9 +3,9 @@ title: "Section 226 - Repealed. Pub. L. 91–138, § 18, Dec. 5, 1969, 83 Stat. 
 usc_title: 2
 usc_section: "226"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 226"
-generated_at: "2026-12-20T13:10:23.444Z"
+generated_at: "2026-12-20T13:12:07.064Z"
 status: "repealed"
 ---
 

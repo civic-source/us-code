@@ -3,9 +3,9 @@ title: "Section 3735 - Authorized number of officers"
 usc_title: 14
 usc_section: "3735"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3735"
-generated_at: "2026-12-20T13:10:35.400Z"
+generated_at: "2026-12-20T13:12:18.546Z"
 status: "active"
 ---
 

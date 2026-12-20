@@ -3,9 +3,9 @@ title: "Section 556 - Appropriations for Forest Service; use for transportation 
 usc_title: 16
 usc_section: "556"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 556"
-generated_at: "2026-12-20T13:10:46.097Z"
+generated_at: "2026-12-20T13:12:29.315Z"
 status: "active"
 ---
 

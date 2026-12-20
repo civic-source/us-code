@@ -3,9 +3,9 @@ title: "Section 13f - Tribal priority allocations in Alaska"
 usc_title: 25
 usc_section: "13f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 13f"
-generated_at: "2026-12-20T13:10:48.557Z"
+generated_at: "2026-12-20T13:12:33.187Z"
 status: "active"
 ---
 

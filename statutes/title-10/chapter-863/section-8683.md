@@ -3,9 +3,9 @@ title: "Section 8683 - Ship overhaul work: availability of appropriations for un
 usc_title: 10
 usc_section: "8683"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8683"
-generated_at: "2026-12-20T13:10:33.221Z"
+generated_at: "2026-12-20T13:12:16.698Z"
 status: "active"
 ---
 

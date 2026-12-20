@@ -3,9 +3,9 @@ title: "Section 3865c - Wetland reserve easements"
 usc_title: 16
 usc_section: "3865c"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3865c"
-generated_at: "2026-12-20T13:10:46.484Z"
+generated_at: "2026-12-20T13:12:29.705Z"
 status: "active"
 ---
 

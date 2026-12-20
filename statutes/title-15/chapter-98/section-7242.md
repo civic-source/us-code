@@ -3,9 +3,9 @@ title: "Section 7242 - Improper influence on conduct of audits"
 usc_title: 15
 usc_section: "7242"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7242"
-generated_at: "2026-12-20T13:10:39.081Z"
+generated_at: "2026-12-20T13:12:22.360Z"
 status: "active"
 ---
 

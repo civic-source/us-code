@@ -3,9 +3,9 @@ title: "Section 116 - Indians 18 years of age to have right to receipt for annui
 usc_title: 25
 usc_section: "116"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 116"
-generated_at: "2026-12-20T13:10:48.568Z"
+generated_at: "2026-12-20T13:12:33.192Z"
 status: "active"
 ---
 

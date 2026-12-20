@@ -3,9 +3,9 @@ title: "Section 2034 - Coordination with other agencies and organizations"
 usc_title: 38
 usc_section: "2034"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 2034"
-generated_at: "2026-12-20T13:11:06.638Z"
+generated_at: "2026-12-20T13:12:49.896Z"
 status: "active"
 ---
 

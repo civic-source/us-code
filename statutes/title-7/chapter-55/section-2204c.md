@@ -3,9 +3,9 @@ title: "Section 2204c - Water management for rural areas"
 usc_title: 7
 usc_section: "2204c"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2204c"
-generated_at: "2026-12-20T13:10:28.894Z"
+generated_at: "2026-12-20T13:12:12.604Z"
 status: "active"
 ---
 

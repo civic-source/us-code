@@ -3,9 +3,9 @@ title: "Section 1395p - Enrollment periods"
 usc_title: 42
 usc_section: "1395p"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395p"
-generated_at: "2026-12-20T13:11:16.172Z"
+generated_at: "2026-12-20T13:12:59.633Z"
 status: "active"
 ---
 

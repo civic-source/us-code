@@ -3,9 +3,9 @@ title: "Section 1324b - Unfair immigration-related employment practices"
 usc_title: 8
 usc_section: "1324b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1324b"
-generated_at: "2026-12-20T13:10:26.666Z"
+generated_at: "2026-12-20T13:12:10.240Z"
 status: "active"
 ---
 

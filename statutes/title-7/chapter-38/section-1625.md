@@ -3,9 +3,9 @@ title: "Section 1625 - Transfer and consolidation of functions, powers, bureaus,
 usc_title: 7
 usc_section: "1625"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1625"
-generated_at: "2026-12-20T13:10:28.741Z"
+generated_at: "2026-12-20T13:12:12.443Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1135 - Public transportation security assistance"
 usc_title: 6
 usc_section: "1135"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1135"
-generated_at: "2026-12-20T13:10:27.201Z"
+generated_at: "2026-12-20T13:12:10.752Z"
 status: "active"
 ---
 

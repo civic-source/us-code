@@ -3,9 +3,9 @@ title: "Section 3149 - Surrender of an offender by a surety"
 usc_title: 18
 usc_section: "3149"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3149"
-generated_at: "2026-12-20T13:10:41.422Z"
+generated_at: "2026-12-20T13:12:24.816Z"
 status: "active"
 ---
 

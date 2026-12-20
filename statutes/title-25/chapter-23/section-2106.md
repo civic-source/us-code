@@ -3,9 +3,9 @@ title: "Section 2106 - Assistance to tribes or individuals during Minerals Agree
 usc_title: 25
 usc_section: "2106"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2106"
-generated_at: "2026-12-20T13:10:48.695Z"
+generated_at: "2026-12-20T13:12:33.316Z"
 status: "active"
 ---
 

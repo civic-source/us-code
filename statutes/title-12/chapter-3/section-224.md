@@ -3,9 +3,9 @@ title: "Section 224 - Status of reserve cities under former statutes"
 usc_title: 12
 usc_section: "224"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 224"
-generated_at: "2026-12-20T13:10:36.541Z"
+generated_at: "2026-12-20T13:12:19.967Z"
 status: "active"
 ---
 

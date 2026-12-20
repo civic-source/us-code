@@ -3,9 +3,9 @@ title: "Section 415 - Prohibition on restriction or elimination of services"
 usc_title: 39
 usc_section: "415"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 415"
-generated_at: "2026-12-20T13:11:04.532Z"
+generated_at: "2026-12-20T13:12:47.909Z"
 status: "active"
 ---
 

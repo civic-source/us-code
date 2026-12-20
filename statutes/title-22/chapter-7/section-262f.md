@@ -3,9 +3,9 @@ title: "Section 262f - Promotion of development and utilization of light capital
 usc_title: 22
 usc_section: "262f"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 262f"
-generated_at: "2026-12-20T13:10:51.562Z"
+generated_at: "2026-12-20T13:12:34.732Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2076 - Repealed. Pub. L. 100–702, title IV, § 401(c), Nov. 19
 usc_title: 28
 usc_section: "2076"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2076"
-generated_at: "2026-12-20T13:10:54.132Z"
+generated_at: "2026-12-20T13:12:37.524Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12103 - General eligibility requirements"
 usc_title: 46
 usc_section: "12103"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12103"
-generated_at: "2026-12-20T13:11:21.872Z"
+generated_at: "2026-12-20T13:13:04.715Z"
 status: "active"
 ---
 

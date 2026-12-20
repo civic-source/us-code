@@ -3,9 +3,9 @@ title: "Section 7003 - Specific exceptions"
 usc_title: 15
 usc_section: "7003"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7003"
-generated_at: "2026-12-20T13:10:39.074Z"
+generated_at: "2026-12-20T13:12:22.353Z"
 status: "active"
 ---
 

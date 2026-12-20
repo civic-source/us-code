@@ -3,9 +3,9 @@ title: "Section 5197f - Relation to Atomic Energy Act of 1954"
 usc_title: 42
 usc_section: "5197f"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5197f"
-generated_at: "2026-12-20T13:11:17.172Z"
+generated_at: "2026-12-20T13:13:00.561Z"
 status: "active"
 ---
 

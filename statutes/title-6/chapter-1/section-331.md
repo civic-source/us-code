@@ -3,9 +3,9 @@ title: "Section 331 - Treatment of charitable trusts for members of the Armed Fo
 usc_title: 6
 usc_section: "331"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 331"
-generated_at: "2026-12-20T13:10:27.132Z"
+generated_at: "2026-12-20T13:12:10.679Z"
 status: "active"
 ---
 

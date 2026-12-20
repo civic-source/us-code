@@ -3,9 +3,9 @@ title: "Section 590m - Execution of powers of Secretary by Production and Market
 usc_title: 16
 usc_section: "590m"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 590m"
-generated_at: "2026-12-20T13:10:46.118Z"
+generated_at: "2026-12-20T13:12:29.333Z"
 status: "active"
 ---
 

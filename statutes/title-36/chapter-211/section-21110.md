@@ -3,9 +3,9 @@ title: "Section 21110 - Service of process"
 usc_title: 36
 usc_section: "21110"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21110"
-generated_at: "2026-12-20T13:11:04.953Z"
+generated_at: "2026-12-20T13:12:48.715Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 877A - Tax responsibilities of expatriation"
 usc_title: 26
 usc_section: "877A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 877A"
-generated_at: "2026-12-20T13:10:58.779Z"
+generated_at: "2026-12-20T13:12:42.257Z"
 status: "active"
 ---
 

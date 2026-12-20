@@ -3,9 +3,9 @@ title: "Section 303 - Director of the Government Publishing Office and Deputy Di
 usc_title: 44
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 303"
-generated_at: "2026-12-20T13:11:09.749Z"
+generated_at: "2026-12-20T13:12:52.818Z"
 status: "active"
 ---
 

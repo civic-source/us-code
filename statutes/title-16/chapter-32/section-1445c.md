@@ -3,9 +3,9 @@ title: "Section 1445c - Dr. Nancy Foster Scholarship Program"
 usc_title: 16
 usc_section: "1445c"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1445c"
-generated_at: "2026-12-20T13:10:46.334Z"
+generated_at: "2026-12-20T13:12:29.553Z"
 status: "active"
 ---
 

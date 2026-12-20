@@ -3,9 +3,9 @@ title: "Section 1490d - Loans to nonprofit organizations to provide building sit
 usc_title: 42
 usc_section: "1490d"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1490d"
-generated_at: "2026-12-20T13:11:16.688Z"
+generated_at: "2026-12-20T13:13:00.069Z"
 status: "active"
 ---
 

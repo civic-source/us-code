@@ -3,9 +3,9 @@ title: "Section 3594 - Guaranteed placement in other personnel systems"
 usc_title: 5
 usc_section: "3594"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3594"
-generated_at: "2026-12-20T13:10:24.699Z"
+generated_at: "2026-12-20T13:12:08.262Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1395q - Coverage period"
 usc_title: 42
 usc_section: "1395q"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395q"
-generated_at: "2026-12-20T13:11:16.173Z"
+generated_at: "2026-12-20T13:12:59.635Z"
 status: "active"
 ---
 

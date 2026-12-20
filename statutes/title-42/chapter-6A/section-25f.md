@@ -3,9 +3,9 @@ title: "Section 25f - Prevention and education programs"
 usc_title: 42
 usc_section: "25f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 25f"
-generated_at: "2026-12-20T13:11:15.529Z"
+generated_at: "2026-12-20T13:12:58.976Z"
 status: "active"
 ---
 

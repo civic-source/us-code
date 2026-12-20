@@ -3,9 +3,9 @@ title: "Section 121A - Limitations on exclusive rights: reproduction for blind o
 usc_title: 17
 usc_section: "121A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 121A"
-generated_at: "2026-12-20T13:10:40.540Z"
+generated_at: "2026-12-20T13:12:23.928Z"
 status: "active"
 ---
 

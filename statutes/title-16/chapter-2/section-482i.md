@@ -3,9 +3,9 @@ title: "Section 482i - Plumas National Forest; offer of lands; additions; mining
 usc_title: 16
 usc_section: "482i"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 482i"
-generated_at: "2026-12-20T13:10:46.064Z"
+generated_at: "2026-12-20T13:12:29.282Z"
 status: "active"
 ---
 

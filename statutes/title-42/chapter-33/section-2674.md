@@ -3,9 +3,9 @@ title: "Section 2674 - Transferred"
 usc_title: 42
 usc_section: "2674"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2674"
-generated_at: "2026-12-20T13:11:16.920Z"
+generated_at: "2026-12-20T13:13:00.319Z"
 status: "transferred"
 ---
 

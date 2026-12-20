@@ -3,9 +3,9 @@ title: "Section 9564 - Navy and Marine Corps: camp equipment and transportation;
 usc_title: 10
 usc_section: "9564"
 chapter: 965
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9564"
-generated_at: "2026-12-20T13:10:33.305Z"
+generated_at: "2026-12-20T13:12:16.781Z"
 status: "active"
 ---
 

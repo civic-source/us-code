@@ -3,9 +3,9 @@ title: "Section 1187a - Provision of assistance to non-program countries"
 usc_title: 8
 usc_section: "1187a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1187a"
-generated_at: "2026-12-20T13:10:26.626Z"
+generated_at: "2026-12-20T13:12:10.201Z"
 status: "active"
 ---
 

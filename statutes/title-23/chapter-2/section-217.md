@@ -3,9 +3,9 @@ title: "Section 217 - Bicycle transportation and pedestrian walkways"
 usc_title: 23
 usc_section: "217"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 217"
-generated_at: "2026-12-20T13:10:49.175Z"
+generated_at: "2026-12-20T13:12:31.807Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 908 - Limitations on use of assistance"
 usc_title: 7
 usc_section: "908"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 908"
-generated_at: "2026-12-20T13:10:28.633Z"
+generated_at: "2026-12-20T13:12:12.330Z"
 status: "active"
 ---
 

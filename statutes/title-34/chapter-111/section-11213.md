@@ -3,9 +3,9 @@ title: "Section 11213 - Approval of applications"
 usc_title: 34
 usc_section: "11213"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11213"
-generated_at: "2026-12-20T13:11:01.545Z"
+generated_at: "2026-12-20T13:12:45.603Z"
 status: "active"
 ---
 

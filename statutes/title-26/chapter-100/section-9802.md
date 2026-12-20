@@ -3,9 +3,9 @@ title: "Section 9802 - Prohibiting discrimination against individual participant
 usc_title: 26
 usc_section: "9802"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9802"
-generated_at: "2026-12-20T13:10:59.428Z"
+generated_at: "2026-12-20T13:12:42.885Z"
 status: "active"
 ---
 

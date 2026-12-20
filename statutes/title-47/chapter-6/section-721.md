@@ -3,9 +3,9 @@ title: "Section 721 - Implementation of policy"
 usc_title: 47
 usc_section: "721"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 721"
-generated_at: "2026-12-20T13:11:22.397Z"
+generated_at: "2026-12-20T13:13:03.547Z"
 status: "active"
 ---
 

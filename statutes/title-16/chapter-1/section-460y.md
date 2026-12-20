@@ -3,9 +3,9 @@ title: "Section 460y - Establishment; boundaries"
 usc_title: 16
 usc_section: "460y"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460y"
-generated_at: "2026-12-20T13:10:45.998Z"
+generated_at: "2026-12-20T13:12:29.217Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 396a - Leases of unallotted lands for mining purposes; duration 
 usc_title: 25
 usc_section: "396a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 396a"
-generated_at: "2026-12-20T13:10:48.591Z"
+generated_at: "2026-12-20T13:12:33.219Z"
 status: "active"
 ---
 

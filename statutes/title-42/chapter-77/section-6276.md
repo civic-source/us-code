@@ -3,9 +3,9 @@ title: "Section 6276 - Domestic renewable energy industry and related service in
 usc_title: 42
 usc_section: "6276"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6276"
-generated_at: "2026-12-20T13:11:17.240Z"
+generated_at: "2026-12-20T13:13:00.628Z"
 status: "active"
 ---
 

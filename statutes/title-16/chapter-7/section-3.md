@@ -3,9 +3,9 @@ title: "Section 3 - Authorization of appropriations for the preservation of wetl
 usc_title: 16
 usc_section: "3"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3"
-generated_at: "2026-12-20T13:10:46.162Z"
+generated_at: "2026-12-20T13:12:29.380Z"
 status: "active"
 ---
 

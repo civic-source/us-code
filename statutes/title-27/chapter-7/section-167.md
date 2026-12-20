@@ -3,9 +3,9 @@ title: "Section 167 - Omitted"
 usc_title: 27
 usc_section: "167"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 167"
-generated_at: "2026-12-20T13:10:53.470Z"
+generated_at: "2026-12-20T13:12:36.645Z"
 status: "omitted"
 ---
 

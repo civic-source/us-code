@@ -3,9 +3,9 @@ title: "Section 3209 - Executive departments to supply information"
 usc_title: 39
 usc_section: "3209"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3209"
-generated_at: "2026-12-20T13:11:04.548Z"
+generated_at: "2026-12-20T13:12:47.925Z"
 status: "active"
 ---
 

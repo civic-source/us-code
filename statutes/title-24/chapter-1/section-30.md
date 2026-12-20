@@ -3,9 +3,9 @@ title: "Section 30 - Payments to donors of blood for persons undergoing treatmen
 usc_title: 24
 usc_section: "30"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 30"
-generated_at: "2026-12-20T13:10:47.934Z"
+generated_at: "2026-12-20T13:12:31.332Z"
 status: "active"
 ---
 

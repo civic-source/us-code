@@ -3,9 +3,9 @@ title: "Section 3206 - Planning and solicitation requirements"
 usc_title: 10
 usc_section: "3206"
 chapter: 221
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3206"
-generated_at: "2026-12-20T13:10:32.904Z"
+generated_at: "2026-12-20T13:12:16.385Z"
 status: "active"
 ---
 

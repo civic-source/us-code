@@ -3,9 +3,9 @@ title: "Section 1126 - Program Management Improvement Officers and Program Manag
 usc_title: 31
 usc_section: "1126"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1126"
-generated_at: "2026-12-20T13:11:02.139Z"
+generated_at: "2026-12-20T13:12:44.948Z"
 status: "active"
 ---
 

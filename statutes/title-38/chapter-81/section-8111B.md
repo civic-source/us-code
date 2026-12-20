@@ -3,9 +3,9 @@ title: "Section 8111B - Shared medical facilities with Department of Defense"
 usc_title: 38
 usc_section: "8111B"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8111B"
-generated_at: "2026-12-20T13:11:06.876Z"
+generated_at: "2026-12-20T13:12:50.130Z"
 status: "active"
 ---
 

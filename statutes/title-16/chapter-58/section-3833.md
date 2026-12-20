@@ -3,9 +3,9 @@ title: "Section 3833 - Duties of the Secretary"
 usc_title: 16
 usc_section: "3833"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3833"
-generated_at: "2026-12-20T13:10:46.465Z"
+generated_at: "2026-12-20T13:12:29.686Z"
 status: "active"
 ---
 

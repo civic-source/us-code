@@ -3,9 +3,9 @@ title: "Section 1206 - Use of transportation security card in hazmat licensing"
 usc_title: 6
 usc_section: "1206"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1206"
-generated_at: "2026-12-20T13:10:27.210Z"
+generated_at: "2026-12-20T13:12:10.760Z"
 status: "active"
 ---
 

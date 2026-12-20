@@ -3,9 +3,9 @@ title: "Section 6483 - Sense of Congress regarding national security strategy to
 usc_title: 22
 usc_section: "6483"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6483"
-generated_at: "2026-12-20T13:10:52.092Z"
+generated_at: "2026-12-20T13:12:35.280Z"
 status: "active"
 ---
 

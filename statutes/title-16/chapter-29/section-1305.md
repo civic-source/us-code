@@ -3,9 +3,9 @@ title: "Section 1305 - Renewal or extension of agreement; participation of subse
 usc_title: 16
 usc_section: "1305"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1305"
-generated_at: "2026-12-20T13:10:46.305Z"
+generated_at: "2026-12-20T13:12:29.524Z"
 status: "active"
 ---
 

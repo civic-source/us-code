@@ -3,9 +3,9 @@ title: "Section 2000d - Prohibition against exclusion from participation in, den
 usc_title: 42
 usc_section: "2000d"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2000d"
-generated_at: "2026-12-20T13:11:16.823Z"
+generated_at: "2026-12-20T13:13:00.193Z"
 status: "active"
 ---
 

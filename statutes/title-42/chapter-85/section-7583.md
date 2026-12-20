@@ -3,9 +3,9 @@ title: "Section 7583 - Standards for light-duty clean-fuel vehicles"
 usc_title: 42
 usc_section: "7583"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7583"
-generated_at: "2026-12-20T13:11:17.414Z"
+generated_at: "2026-12-20T13:13:00.807Z"
 status: "active"
 ---
 

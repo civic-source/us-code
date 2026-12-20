@@ -3,9 +3,9 @@ title: "Section 1104 - Recognition of Coast Guard personnel for excellence in ac
 usc_title: 14
 usc_section: "1104"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1104"
-generated_at: "2026-12-20T13:10:35.357Z"
+generated_at: "2026-12-20T13:12:18.503Z"
 status: "active"
 ---
 

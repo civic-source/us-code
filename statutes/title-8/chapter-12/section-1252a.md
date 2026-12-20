@@ -3,9 +3,9 @@ title: "Section 1252a - Transferred"
 usc_title: 8
 usc_section: "1252a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1252a"
-generated_at: "2026-12-20T13:10:26.646Z"
+generated_at: "2026-12-20T13:12:10.220Z"
 status: "transferred"
 ---
 

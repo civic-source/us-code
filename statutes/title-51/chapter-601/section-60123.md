@@ -3,9 +3,9 @@ title: "Section 60123 - Administrative authority of Secretary"
 usc_title: 51
 usc_section: "60123"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60123"
-generated_at: "2026-12-20T13:11:25.830Z"
+generated_at: "2026-12-20T13:13:09.563Z"
 status: "active"
 ---
 

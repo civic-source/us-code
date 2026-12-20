@@ -3,9 +3,9 @@ title: "Section 833k - Separability"
 usc_title: 16
 usc_section: "833k"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 833k"
-generated_at: "2026-12-20T13:10:46.223Z"
+generated_at: "2026-12-20T13:12:29.438Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 604 - Disposal of sand, peat moss, etc., in Alaska; contracts"
 usc_title: 30
 usc_section: "604"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 604"
-generated_at: "2026-12-20T13:10:55.416Z"
+generated_at: "2026-12-20T13:12:36.889Z"
 status: "active"
 ---
 

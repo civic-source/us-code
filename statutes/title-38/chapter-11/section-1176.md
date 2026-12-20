@@ -3,9 +3,9 @@ title: "Section 1176 - Agreement with National Academies of Sciences, Engineerin
 usc_title: 38
 usc_section: "1176"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1176"
-generated_at: "2026-12-20T13:11:06.513Z"
+generated_at: "2026-12-20T13:12:49.776Z"
 status: "active"
 ---
 

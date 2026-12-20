@@ -3,9 +3,9 @@ title: "Section 606 - Duties of Deputy Director"
 usc_title: 28
 usc_section: "606"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 606"
-generated_at: "2026-12-20T13:10:54.062Z"
+generated_at: "2026-12-20T13:12:37.455Z"
 status: "active"
 ---
 

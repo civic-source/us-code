@@ -3,9 +3,9 @@ title: "Section 4304 - Laurent Clerc National Deaf Education Center"
 usc_title: 20
 usc_section: "4304"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4304"
-generated_at: "2026-12-20T13:10:44.154Z"
+generated_at: "2026-12-20T13:12:27.429Z"
 status: "active"
 ---
 

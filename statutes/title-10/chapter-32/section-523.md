@@ -3,9 +3,9 @@ title: "Section 523 - Authorized strengths: commissioned officers on active duty
 usc_title: 10
 usc_section: "523"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 523"
-generated_at: "2026-12-20T13:10:32.273Z"
+generated_at: "2026-12-20T13:12:15.758Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 287h - Limitation on loan"
 usc_title: 22
 usc_section: "287h"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 287h"
-generated_at: "2026-12-20T13:10:51.621Z"
+generated_at: "2026-12-20T13:12:34.791Z"
 status: "active"
 ---
 

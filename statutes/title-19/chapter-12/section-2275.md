@@ -3,9 +3,9 @@ title: "Section 2275 - Benefit information to workers"
 usc_title: 19
 usc_section: "2275"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2275"
-generated_at: "2026-12-20T13:10:42.338Z"
+generated_at: "2026-12-20T13:12:25.739Z"
 status: "active"
 ---
 

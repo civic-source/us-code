@@ -3,9 +3,9 @@ title: "Section 4a - Commission Office of Municipal Securities"
 usc_title: 15
 usc_section: "4a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4a"
-generated_at: "2026-12-20T13:10:38.574Z"
+generated_at: "2026-12-20T13:12:21.857Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5594 - Repealed. Pub. L. 116–260, div. Z, title III, § 3006(f
 usc_title: 42
 usc_section: "5594"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5594"
-generated_at: "2026-12-20T13:11:17.206Z"
+generated_at: "2026-12-20T13:13:00.594Z"
 status: "repealed"
 ---
 

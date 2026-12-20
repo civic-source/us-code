@@ -3,9 +3,9 @@ title: "Section 390g - Groundwater recharge of aquifers; demonstration program"
 usc_title: 43
 usc_section: "390g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 390g"
-generated_at: "2026-12-20T13:11:09.305Z"
+generated_at: "2026-12-20T13:12:52.463Z"
 status: "active"
 ---
 

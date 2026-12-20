@@ -3,9 +3,9 @@ title: "Section 70507 - Technology development"
 usc_title: 51
 usc_section: "70507"
 chapter: 705
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 70507"
-generated_at: "2026-12-20T13:11:25.842Z"
+generated_at: "2026-12-20T13:13:09.574Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1312 - Circumstances of adjustment"
 usc_title: 26
 usc_section: "1312"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1312"
-generated_at: "2026-12-20T13:10:58.884Z"
+generated_at: "2026-12-20T13:12:42.359Z"
 status: "active"
 ---
 

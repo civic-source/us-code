@@ -3,9 +3,9 @@ title: "Section 9498 - Regulations"
 usc_title: 10
 usc_section: "9498"
 chapter: 959
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9498"
-generated_at: "2026-12-20T13:10:33.301Z"
+generated_at: "2026-12-20T13:12:16.778Z"
 status: "active"
 ---
 

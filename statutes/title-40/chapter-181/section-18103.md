@@ -3,9 +3,9 @@ title: "Section 18103 - Research and development"
 usc_title: 40
 usc_section: "18103"
 chapter: 181
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 18103"
-generated_at: "2026-12-20T13:11:07.309Z"
+generated_at: "2026-12-20T13:12:50.546Z"
 status: "active"
 ---
 

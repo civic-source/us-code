@@ -3,9 +3,9 @@ title: "Section 245 - Repealed. Pub. L. 85–620, title II, § 206, Aug. 12, 195
 usc_title: 20
 usc_section: "245"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 245"
-generated_at: "2026-12-20T13:10:43.753Z"
+generated_at: "2026-12-20T13:12:27.101Z"
 status: "repealed"
 ---
 

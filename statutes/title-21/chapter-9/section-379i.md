@@ -3,9 +3,9 @@ title: "Section 379i - Definitions"
 usc_title: 21
 usc_section: "379i"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 379i"
-generated_at: "2026-12-20T13:10:50.119Z"
+generated_at: "2026-12-20T13:12:32.559Z"
 status: "active"
 ---
 

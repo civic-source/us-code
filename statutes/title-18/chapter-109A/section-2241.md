@@ -3,9 +3,9 @@ title: "Section 2241 - Aggravated sexual abuse"
 usc_title: 18
 usc_section: "2241"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2241"
-generated_at: "2026-12-20T13:10:41.363Z"
+generated_at: "2026-12-20T13:12:24.754Z"
 status: "active"
 ---
 

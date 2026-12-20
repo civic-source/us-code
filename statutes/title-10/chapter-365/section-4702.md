@@ -3,9 +3,9 @@ title: "Section 4702 - Incentives and consideration for qualified training progr
 usc_title: 10
 usc_section: "4702"
 chapter: 365
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4702"
-generated_at: "2026-12-20T13:10:33.009Z"
+generated_at: "2026-12-20T13:12:16.489Z"
 status: "active"
 ---
 

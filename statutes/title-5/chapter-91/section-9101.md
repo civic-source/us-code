@@ -3,9 +3,9 @@ title: "Section 9101 - Access to criminal history records for national security 
 usc_title: 5
 usc_section: "9101"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9101"
-generated_at: "2026-12-20T13:10:25.046Z"
+generated_at: "2026-12-20T13:12:08.614Z"
 status: "active"
 ---
 

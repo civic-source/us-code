@@ -3,9 +3,9 @@ title: "Section 787 - Repealed. Pub. L. 90–237, § 5, Jan. 2, 1968, 81 Stat. 7
 usc_title: 50
 usc_section: "787"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 787"
-generated_at: "2026-12-20T13:11:20.922Z"
+generated_at: "2026-12-20T13:13:05.586Z"
 status: "repealed"
 ---
 

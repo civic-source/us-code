@@ -3,9 +3,9 @@ title: "Section 7257d - Expanded research by Secretary of Energy"
 usc_title: 42
 usc_section: "7257d"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7257d"
-generated_at: "2026-12-20T13:11:17.345Z"
+generated_at: "2026-12-20T13:13:00.731Z"
 status: "active"
 ---
 

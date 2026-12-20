@@ -3,9 +3,9 @@ title: "Section 10507 - Survey to compile registration and voting statistics"
 usc_title: 52
 usc_section: "10507"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 10507"
-generated_at: "2026-12-20T13:11:25.600Z"
+generated_at: "2026-12-20T13:13:09.128Z"
 status: "active"
 ---
 

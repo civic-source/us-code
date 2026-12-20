@@ -3,9 +3,9 @@ title: "Section 705a - Rest and recuperation absence: certain members undergoing
 usc_title: 10
 usc_section: "705a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 705a"
-generated_at: "2026-12-20T13:10:32.315Z"
+generated_at: "2026-12-20T13:12:15.800Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410ll - Establishment"
 usc_title: 16
 usc_section: "410ll"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410ll"
-generated_at: "2026-12-20T13:10:45.885Z"
+generated_at: "2026-12-20T13:12:29.103Z"
 status: "active"
 ---
 

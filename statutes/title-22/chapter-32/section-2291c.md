@@ -3,9 +3,9 @@ title: "Section 2291c - Requirements relating to aircraft and other equipment"
 usc_title: 22
 usc_section: "2291c"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2291c"
-generated_at: "2026-12-20T13:10:51.772Z"
+generated_at: "2026-12-20T13:12:34.937Z"
 status: "active"
 ---
 

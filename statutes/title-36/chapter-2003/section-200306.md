@@ -3,9 +3,9 @@ title: "Section 200306 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "200306"
 chapter: 2003
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 200306"
-generated_at: "2026-12-20T13:11:05.067Z"
+generated_at: "2026-12-20T13:12:48.827Z"
 status: "active"
 ---
 

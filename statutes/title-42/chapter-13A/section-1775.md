@@ -3,9 +3,9 @@ title: "Section 1775 - Certification to Secretary of the Treasury of amounts to 
 usc_title: 42
 usc_section: "1775"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1775"
-generated_at: "2026-12-20T13:11:16.752Z"
+generated_at: "2026-12-20T13:13:00.126Z"
 status: "active"
 ---
 

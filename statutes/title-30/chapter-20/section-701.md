@@ -3,9 +3,9 @@ title: "Section 701 - Authorization to convey; acreage limitations; qualified ap
 usc_title: 30
 usc_section: "701"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 701"
-generated_at: "2026-12-20T13:10:55.418Z"
+generated_at: "2026-12-20T13:12:36.890Z"
 status: "active"
 ---
 

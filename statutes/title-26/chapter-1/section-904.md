@@ -3,9 +3,9 @@ title: "Section 904 - Limitation on credit"
 usc_title: 26
 usc_section: "904"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 904"
-generated_at: "2026-12-20T13:10:58.793Z"
+generated_at: "2026-12-20T13:12:42.268Z"
 status: "active"
 ---
 

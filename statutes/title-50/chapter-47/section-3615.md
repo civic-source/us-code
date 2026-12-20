@@ -3,9 +3,9 @@ title: "Section 3615 - Repealed. Pub. L. 103–359, title VIII, § 806(b)(2), Oc
 usc_title: 50
 usc_section: "3615"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3615"
-generated_at: "2026-12-20T13:11:21.169Z"
+generated_at: "2026-12-20T13:13:05.847Z"
 status: "repealed"
 ---
 

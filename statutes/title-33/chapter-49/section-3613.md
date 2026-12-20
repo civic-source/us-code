@@ -3,9 +3,9 @@ title: "Section 3613 - Blue Economy valuation"
 usc_title: 33
 usc_section: "3613"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3613"
-generated_at: "2026-12-20T13:11:03.170Z"
+generated_at: "2026-12-20T13:12:46.692Z"
 status: "active"
 ---
 

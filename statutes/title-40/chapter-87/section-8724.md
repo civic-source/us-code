@@ -3,9 +3,9 @@ title: "Section 8724 - Zoning regulations and maps"
 usc_title: 40
 usc_section: "8724"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8724"
-generated_at: "2026-12-20T13:11:07.270Z"
+generated_at: "2026-12-20T13:12:50.504Z"
 status: "active"
 ---
 

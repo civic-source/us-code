@@ -3,9 +3,9 @@ title: "Section 485j - Effect on existing laws"
 usc_title: 43
 usc_section: "485j"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 485j"
-generated_at: "2026-12-20T13:11:09.330Z"
+generated_at: "2026-12-20T13:12:52.485Z"
 status: "active"
 ---
 

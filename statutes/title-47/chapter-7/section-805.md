@@ -3,9 +3,9 @@ title: "Section 805 - Repealed. Pub. L. 93–443, title II, § 205(b), Oct. 15, 
 usc_title: 47
 usc_section: "805"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 805"
-generated_at: "2026-12-20T13:11:22.400Z"
+generated_at: "2026-12-20T13:13:03.550Z"
 status: "repealed"
 ---
 

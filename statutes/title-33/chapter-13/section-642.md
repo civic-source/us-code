@@ -3,9 +3,9 @@ title: "Section 642 - Appointment of commissioners; vacancies; chairman; tenure 
 usc_title: 33
 usc_section: "642"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 642"
-generated_at: "2026-12-20T13:11:02.940Z"
+generated_at: "2026-12-20T13:12:46.437Z"
 status: "active"
 ---
 

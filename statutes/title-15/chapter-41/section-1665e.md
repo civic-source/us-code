@@ -3,9 +3,9 @@ title: "Section 1665e - Consideration of ability to repay"
 usc_title: 15
 usc_section: "1665e"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1665e"
-generated_at: "2026-12-20T13:10:38.882Z"
+generated_at: "2026-12-20T13:12:22.161Z"
 status: "active"
 ---
 

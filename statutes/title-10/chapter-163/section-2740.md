@@ -3,9 +3,9 @@ title: "Section 2740 - Property loss: reimbursement of members and civilian empl
 usc_title: 10
 usc_section: "2740"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2740"
-generated_at: "2026-12-20T13:10:32.834Z"
+generated_at: "2026-12-20T13:12:16.319Z"
 status: "active"
 ---
 

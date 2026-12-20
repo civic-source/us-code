@@ -3,9 +3,9 @@ title: "Section 77f - Registration of securities"
 usc_title: 15
 usc_section: "77f"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 77f"
-generated_at: "2026-12-20T13:10:38.469Z"
+generated_at: "2026-12-20T13:12:21.808Z"
 status: "active"
 ---
 

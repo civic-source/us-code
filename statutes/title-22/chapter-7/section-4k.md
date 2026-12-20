@@ -3,9 +3,9 @@ title: "Section 4k - Promotion of institution-building for nongovernmental organ
 usc_title: 22
 usc_section: "4k"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4k"
-generated_at: "2026-12-20T13:10:51.569Z"
+generated_at: "2026-12-20T13:12:34.744Z"
 status: "active"
 ---
 

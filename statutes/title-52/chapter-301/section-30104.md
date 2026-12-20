@@ -3,9 +3,9 @@ title: "Section 30104 - Reporting requirements"
 usc_title: 52
 usc_section: "30104"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 30104"
-generated_at: "2026-12-20T13:11:25.624Z"
+generated_at: "2026-12-20T13:13:09.152Z"
 status: "active"
 ---
 

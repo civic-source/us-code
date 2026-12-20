@@ -3,9 +3,9 @@ title: "Section 1175 - Repealed. Pub. L. 91–230, title IV, § 401(f)(7), Apr. 
 usc_title: 20
 usc_section: "1175"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1175"
-generated_at: "2026-12-20T13:10:44.039Z"
+generated_at: "2026-12-20T13:12:27.326Z"
 status: "repealed"
 ---
 

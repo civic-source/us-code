@@ -3,9 +3,9 @@ title: "Section 70905 - National laboratory designation"
 usc_title: 51
 usc_section: "70905"
 chapter: 709
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 70905"
-generated_at: "2026-12-20T13:11:25.844Z"
+generated_at: "2026-12-20T13:13:09.577Z"
 status: "active"
 ---
 

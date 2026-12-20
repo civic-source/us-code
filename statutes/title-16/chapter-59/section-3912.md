@@ -3,9 +3,9 @@ title: "Section 3912 - Transfers to Migratory Bird Conservation Fund"
 usc_title: 16
 usc_section: "3912"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3912"
-generated_at: "2026-12-20T13:10:46.487Z"
+generated_at: "2026-12-20T13:12:29.708Z"
 status: "active"
 ---
 

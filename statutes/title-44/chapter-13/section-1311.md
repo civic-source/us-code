@@ -3,9 +3,9 @@ title: "Section 1311 - Repealed. Pub. L. 104–316, title I, § 123(b)(1), Oct. 
 usc_title: 44
 usc_section: "1311"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1311"
-generated_at: "2026-12-20T13:11:09.762Z"
+generated_at: "2026-12-20T13:12:52.840Z"
 status: "repealed"
 ---
 

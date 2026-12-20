@@ -3,9 +3,9 @@ title: "Section 1722 - Benefits and burdens incident to administration of functi
 usc_title: 12
 usc_section: "1722"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1722"
-generated_at: "2026-12-20T13:10:36.720Z"
+generated_at: "2026-12-20T13:12:20.148Z"
 status: "active"
 ---
 

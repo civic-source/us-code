@@ -3,9 +3,9 @@ title: "Section 3733 - Suspension of this subchapter in time of war or national 
 usc_title: 14
 usc_section: "3733"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3733"
-generated_at: "2026-12-20T13:10:35.400Z"
+generated_at: "2026-12-20T13:12:18.546Z"
 status: "active"
 ---
 

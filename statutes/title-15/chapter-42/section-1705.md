@@ -3,9 +3,9 @@ title: "Section 1705 - Information required in statement of record"
 usc_title: 15
 usc_section: "1705"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1705"
-generated_at: "2026-12-20T13:10:38.916Z"
+generated_at: "2026-12-20T13:12:22.195Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1536 - Prohibition against fraudulent use of “Made in America�
 usc_title: 15
 usc_section: "1536"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1536"
-generated_at: "2026-12-20T13:10:38.861Z"
+generated_at: "2026-12-20T13:12:22.138Z"
 status: "active"
 ---
 

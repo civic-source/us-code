@@ -3,9 +3,9 @@ title: "Section 1486 - Repealed. Pub. L. 87–826, § 3, Oct. 15, 1962, 76 Stat.
 usc_title: 48
 usc_section: "1486"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1486"
-generated_at: "2026-12-20T13:11:20.119Z"
+generated_at: "2026-12-20T13:13:03.842Z"
 status: "repealed"
 ---
 

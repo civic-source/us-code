@@ -3,9 +3,9 @@ title: "Section 49n - Omitted"
 usc_title: 29
 usc_section: "49n"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 49n"
-generated_at: "2026-12-20T13:10:54.779Z"
+generated_at: "2026-12-20T13:12:38.722Z"
 status: "omitted"
 ---
 

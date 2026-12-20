@@ -3,9 +3,9 @@ title: "Section 5501 - International negotiations concerning aviation security"
 usc_title: 22
 usc_section: "5501"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5501"
-generated_at: "2026-12-20T13:10:52.049Z"
+generated_at: "2026-12-20T13:12:35.238Z"
 status: "active"
 ---
 

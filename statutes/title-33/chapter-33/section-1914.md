@@ -3,9 +3,9 @@ title: "Section 1914 - Transferred"
 usc_title: 33
 usc_section: "1914"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1914"
-generated_at: "2026-12-20T13:11:03.081Z"
+generated_at: "2026-12-20T13:12:46.601Z"
 status: "transferred"
 ---
 

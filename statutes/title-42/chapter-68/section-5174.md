@@ -3,9 +3,9 @@ title: "Section 5174 - Federal assistance to individuals and households"
 usc_title: 42
 usc_section: "5174"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5174"
-generated_at: "2026-12-20T13:11:17.155Z"
+generated_at: "2026-12-20T13:13:00.541Z"
 status: "active"
 ---
 

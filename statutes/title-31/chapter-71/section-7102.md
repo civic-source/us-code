@@ -3,9 +3,9 @@ title: "Section 7102 - Definitions"
 usc_title: 31
 usc_section: "7102"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7102"
-generated_at: "2026-12-20T13:11:02.279Z"
+generated_at: "2026-12-20T13:12:45.088Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47109 - United States Government’s share of project costs"
 usc_title: 49
 usc_section: "47109"
 chapter: 471
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47109"
-generated_at: "2026-12-20T13:11:24.258Z"
+generated_at: "2026-12-20T13:13:07.766Z"
 status: "active"
 ---
 

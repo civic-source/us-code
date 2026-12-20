@@ -3,9 +3,9 @@ title: "Section 3604 - E-Government Fund"
 usc_title: 44
 usc_section: "3604"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3604"
-generated_at: "2026-12-20T13:11:09.824Z"
+generated_at: "2026-12-20T13:12:52.916Z"
 status: "active"
 ---
 

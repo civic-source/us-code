@@ -3,9 +3,9 @@ title: "Section 0a - Investigational drugs for use by eligible patients"
 usc_title: 21
 usc_section: "0a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 0a"
-generated_at: "2026-12-20T13:10:50.091Z"
+generated_at: "2026-12-20T13:12:32.529Z"
 status: "active"
 ---
 

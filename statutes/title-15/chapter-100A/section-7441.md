@@ -3,9 +3,9 @@ title: "Section 7441 - Cybersecurity competitions and challenges"
 usc_title: 15
 usc_section: "7441"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7441"
-generated_at: "2026-12-20T13:10:39.087Z"
+generated_at: "2026-12-20T13:12:22.368Z"
 status: "active"
 ---
 

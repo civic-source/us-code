@@ -3,9 +3,9 @@ title: "Section 30529 - Action by owner for limitation"
 usc_title: 46
 usc_section: "30529"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30529"
-generated_at: "2026-12-20T13:11:21.893Z"
+generated_at: "2026-12-20T13:13:04.737Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3122 - Repealed. Pub. L. 104–127, title VIII, § 852(a), Apr. 
 usc_title: 7
 usc_section: "3122"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3122"
-generated_at: "2026-12-20T13:10:28.930Z"
+generated_at: "2026-12-20T13:12:12.643Z"
 status: "repealed"
 ---
 

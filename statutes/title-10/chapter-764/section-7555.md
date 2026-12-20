@@ -3,9 +3,9 @@ title: "Section 7555 - ARMS Initiative loan guarantee program"
 usc_title: 10
 usc_section: "7555"
 chapter: 764
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7555"
-generated_at: "2026-12-20T13:10:33.127Z"
+generated_at: "2026-12-20T13:12:16.606Z"
 status: "active"
 ---
 

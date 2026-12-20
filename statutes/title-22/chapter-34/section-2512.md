@@ -3,9 +3,9 @@ title: "Section 2512 - Experts and consultants"
 usc_title: 22
 usc_section: "2512"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2512"
-generated_at: "2026-12-20T13:10:51.855Z"
+generated_at: "2026-12-20T13:12:35.052Z"
 status: "active"
 ---
 

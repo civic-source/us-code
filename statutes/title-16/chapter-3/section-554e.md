@@ -3,9 +3,9 @@ title: "Section 554e - Employment of workers for emergencies"
 usc_title: 16
 usc_section: "554e"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 554e"
-generated_at: "2026-12-20T13:10:46.097Z"
+generated_at: "2026-12-20T13:12:29.315Z"
 status: "active"
 ---
 

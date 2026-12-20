@@ -3,9 +3,9 @@ title: "Section 5178 - Repealed. Pub. L. 106–390, title II, § 206(c), Oct. 30
 usc_title: 42
 usc_section: "5178"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5178"
-generated_at: "2026-12-20T13:11:17.158Z"
+generated_at: "2026-12-20T13:13:00.543Z"
 status: "repealed"
 ---
 

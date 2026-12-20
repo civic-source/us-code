@@ -3,9 +3,9 @@ title: "Section 167b - Storage, transportation, and withdrawal of crude helium"
 usc_title: 50
 usc_section: "167b"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 167b"
-generated_at: "2026-12-20T13:11:20.907Z"
+generated_at: "2026-12-20T13:13:05.572Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 190d - Legislative review by standing committees of the Senate a
 usc_title: 2
 usc_section: "190d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 190d"
-generated_at: "2026-12-20T13:10:23.442Z"
+generated_at: "2026-12-20T13:12:07.062Z"
 status: "active"
 ---
 

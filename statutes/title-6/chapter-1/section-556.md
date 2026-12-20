@@ -3,9 +3,9 @@ title: "Section 556 - Incidental transfers"
 usc_title: 6
 usc_section: "556"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 556"
-generated_at: "2026-12-20T13:10:27.156Z"
+generated_at: "2026-12-20T13:12:10.702Z"
 status: "active"
 ---
 

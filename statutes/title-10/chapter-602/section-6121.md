@@ -3,9 +3,9 @@ title: "Section 6121 - Testing of nuclear weapons"
 usc_title: 10
 usc_section: "6121"
 chapter: 602
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6121"
-generated_at: "2026-12-20T13:10:33.057Z"
+generated_at: "2026-12-20T13:12:16.537Z"
 status: "active"
 ---
 

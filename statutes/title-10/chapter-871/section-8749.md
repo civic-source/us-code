@@ -3,9 +3,9 @@ title: "Section 8749 - Civil service mariners of Military Sealift Command: relea
 usc_title: 10
 usc_section: "8749"
 chapter: 871
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8749"
-generated_at: "2026-12-20T13:10:33.233Z"
+generated_at: "2026-12-20T13:12:16.711Z"
 status: "active"
 ---
 

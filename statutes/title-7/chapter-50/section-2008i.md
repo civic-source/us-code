@@ -3,9 +3,9 @@ title: "Section 2008i - Short form certification of farm program borrower compli
 usc_title: 7
 usc_section: "2008i"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2008i"
-generated_at: "2026-12-20T13:10:28.822Z"
+generated_at: "2026-12-20T13:12:12.528Z"
 status: "active"
 ---
 

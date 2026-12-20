@@ -3,9 +3,9 @@ title: "Section 7971 - Storage facility loans"
 usc_title: 7
 usc_section: "7971"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7971"
-generated_at: "2026-12-20T13:10:29.082Z"
+generated_at: "2026-12-20T13:12:12.808Z"
 status: "active"
 ---
 

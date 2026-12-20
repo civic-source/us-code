@@ -3,9 +3,9 @@ title: "Section 31 - Repealed. Pub. L. 107–273, div. C, title IV, § 14102(a),
 usc_title: 15
 usc_section: "31"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 31"
-generated_at: "2026-12-20T13:10:38.446Z"
+generated_at: "2026-12-20T13:12:21.782Z"
 status: "repealed"
 ---
 

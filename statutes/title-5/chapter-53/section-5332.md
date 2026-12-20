@@ -3,9 +3,9 @@ title: "Section 5332 - The General Schedule"
 usc_title: 5
 usc_section: "5332"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5332"
-generated_at: "2026-12-20T13:10:24.747Z"
+generated_at: "2026-12-20T13:12:08.309Z"
 status: "active"
 ---
 

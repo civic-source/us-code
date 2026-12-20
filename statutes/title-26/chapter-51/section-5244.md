@@ -3,9 +3,9 @@ title: "Section 5244 - Cross references"
 usc_title: 26
 usc_section: "5244"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5244"
-generated_at: "2026-12-20T13:10:59.129Z"
+generated_at: "2026-12-20T13:12:42.593Z"
 status: "active"
 ---
 

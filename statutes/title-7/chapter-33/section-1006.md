@@ -3,9 +3,9 @@ title: "Section 1006 - Repealed. Pub. L. 87–128, title III, § 341(a), Aug. 8,
 usc_title: 7
 usc_section: "1006"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1006"
-generated_at: "2026-12-20T13:10:28.647Z"
+generated_at: "2026-12-20T13:12:12.344Z"
 status: "repealed"
 ---
 

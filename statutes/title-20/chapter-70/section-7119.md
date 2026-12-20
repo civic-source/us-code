@@ -3,9 +3,9 @@ title: "Section 7119 - Activities to support the effective use of technology"
 usc_title: 20
 usc_section: "7119"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7119"
-generated_at: "2026-12-20T13:10:44.233Z"
+generated_at: "2026-12-20T13:12:27.496Z"
 status: "active"
 ---
 

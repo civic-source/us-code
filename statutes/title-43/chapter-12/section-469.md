@@ -3,9 +3,9 @@ title: "Section 469 - Increase in construction charges"
 usc_title: 43
 usc_section: "469"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 469"
-generated_at: "2026-12-20T13:11:09.327Z"
+generated_at: "2026-12-20T13:12:52.482Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 206 - Reserves; members of National Guard; members of the Space 
 usc_title: 37
 usc_section: "206"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 206"
-generated_at: "2026-12-20T13:11:05.289Z"
+generated_at: "2026-12-20T13:12:48.196Z"
 status: "active"
 ---
 

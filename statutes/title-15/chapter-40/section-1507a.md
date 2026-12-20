@@ -3,9 +3,9 @@ title: "Section 1507a - Repealed. Pub. L. 97–31, § 12(5), Aug. 6, 1981, 95 St
 usc_title: 15
 usc_section: "1507a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1507a"
-generated_at: "2026-12-20T13:10:38.855Z"
+generated_at: "2026-12-20T13:12:22.132Z"
 status: "repealed"
 ---
 

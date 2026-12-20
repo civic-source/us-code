@@ -3,9 +3,9 @@ title: "Section 4943 - Taxes on excess business holdings"
 usc_title: 26
 usc_section: "4943"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4943"
-generated_at: "2026-12-20T13:10:59.077Z"
+generated_at: "2026-12-20T13:12:42.541Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46 - Tchula Lake, Mississippi"
 usc_title: 33
 usc_section: "46"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 46"
-generated_at: "2026-12-20T13:11:02.891Z"
+generated_at: "2026-12-20T13:12:46.383Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 395 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(55), Oct
 usc_title: 26
 usc_section: "395"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 395"
-generated_at: "2026-12-20T13:10:58.525Z"
+generated_at: "2026-12-20T13:12:42.010Z"
 status: "repealed"
 ---
 

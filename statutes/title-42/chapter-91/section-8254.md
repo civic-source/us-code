@@ -3,9 +3,9 @@ title: "Section 8254 - Establishment and use of life cycle cost methods and proc
 usc_title: 42
 usc_section: "8254"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8254"
-generated_at: "2026-12-20T13:11:17.462Z"
+generated_at: "2026-12-20T13:13:00.865Z"
 status: "active"
 ---
 

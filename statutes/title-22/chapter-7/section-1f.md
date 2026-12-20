@@ -3,9 +3,9 @@ title: "Section 1f - Additional increase in capital stock of Bank; subscription 
 usc_title: 22
 usc_section: "1f"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1f"
-generated_at: "2026-12-20T13:10:51.602Z"
+generated_at: "2026-12-20T13:12:34.773Z"
 status: "active"
 ---
 

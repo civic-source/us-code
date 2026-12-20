@@ -3,9 +3,9 @@ title: "Section 3204 - Exceptions"
 usc_title: 12
 usc_section: "3204"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3204"
-generated_at: "2026-12-20T13:10:36.911Z"
+generated_at: "2026-12-20T13:12:20.339Z"
 status: "active"
 ---
 

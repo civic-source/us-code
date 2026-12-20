@@ -3,9 +3,9 @@ title: "Section 1403 - Disability retired pay: treatment under Internal Revenue 
 usc_title: 10
 usc_section: "1403"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1403"
-generated_at: "2026-12-20T13:10:32.550Z"
+generated_at: "2026-12-20T13:12:16.011Z"
 status: "active"
 ---
 

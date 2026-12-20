@@ -3,9 +3,9 @@ title: "Section 3691A - Withdrawal or leave of absence from certain education"
 usc_title: 38
 usc_section: "3691A"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3691A"
-generated_at: "2026-12-20T13:11:06.729Z"
+generated_at: "2026-12-20T13:12:49.985Z"
 status: "active"
 ---
 

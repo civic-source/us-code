@@ -3,9 +3,9 @@ title: "Section 672 - Foster care maintenance payments program"
 usc_title: 42
 usc_section: "672"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 672"
-generated_at: "2026-12-20T13:11:15.945Z"
+generated_at: "2026-12-20T13:12:59.415Z"
 status: "active"
 ---
 

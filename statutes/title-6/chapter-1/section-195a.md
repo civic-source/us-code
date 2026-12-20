@@ -3,9 +3,9 @@ title: "Section 195a - Emergency communications interoperability research and de
 usc_title: 6
 usc_section: "195a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 195a"
-generated_at: "2026-12-20T13:10:27.107Z"
+generated_at: "2026-12-20T13:12:10.649Z"
 status: "active"
 ---
 

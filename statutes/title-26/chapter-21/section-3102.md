@@ -3,9 +3,9 @@ title: "Section 3102 - Deduction of tax from wages"
 usc_title: 26
 usc_section: "3102"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3102"
-generated_at: "2026-12-20T13:10:58.961Z"
+generated_at: "2026-12-20T13:12:42.434Z"
 status: "active"
 ---
 

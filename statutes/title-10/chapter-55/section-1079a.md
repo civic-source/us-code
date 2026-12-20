@@ -3,9 +3,9 @@ title: "Section 1079a - TRICARE program: treatment of refunds and other amounts 
 usc_title: 10
 usc_section: "1079a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1079a"
-generated_at: "2026-12-20T13:10:32.487Z"
+generated_at: "2026-12-20T13:12:15.948Z"
 status: "active"
 ---
 

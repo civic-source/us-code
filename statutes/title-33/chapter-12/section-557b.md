@@ -3,9 +3,9 @@ title: "Section 557b - Sale of publications, charts, or other material; deposit 
 usc_title: 33
 usc_section: "557b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 557b"
-generated_at: "2026-12-20T13:11:02.928Z"
+generated_at: "2026-12-20T13:12:46.426Z"
 status: "active"
 ---
 

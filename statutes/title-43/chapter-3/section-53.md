@@ -3,9 +3,9 @@ title: "Section 53 - Powers devolved on Secretary of the Interior on turning ove
 usc_title: 43
 usc_section: "53"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 53"
-generated_at: "2026-12-20T13:11:09.279Z"
+generated_at: "2026-12-20T13:12:52.429Z"
 status: "active"
 ---
 

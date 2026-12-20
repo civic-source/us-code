@@ -3,9 +3,9 @@ title: "Section 8372 - Regular Navy and Regular Marine Corps; officers designate
 usc_title: 10
 usc_section: "8372"
 chapter: 843
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8372"
-generated_at: "2026-12-20T13:10:33.185Z"
+generated_at: "2026-12-20T13:12:16.663Z"
 status: "active"
 ---
 

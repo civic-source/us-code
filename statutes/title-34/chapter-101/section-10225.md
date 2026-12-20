@@ -3,9 +3,9 @@ title: "Section 10225 - Subpoena power; employment of hearing officers; authorit
 usc_title: 34
 usc_section: "10225"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10225"
-generated_at: "2026-12-20T13:11:01.486Z"
+generated_at: "2026-12-20T13:12:45.542Z"
 status: "active"
 ---
 

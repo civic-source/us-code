@@ -3,9 +3,9 @@ title: "Section 8623 - Acquisition of land for radio stations and for other purp
 usc_title: 10
 usc_section: "8623"
 chapter: 861
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8623"
-generated_at: "2026-12-20T13:10:33.212Z"
+generated_at: "2026-12-20T13:12:16.687Z"
 status: "active"
 ---
 

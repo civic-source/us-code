@@ -3,9 +3,9 @@ title: "Section 3706 - Reporting requirement"
 usc_title: 5
 usc_section: "3706"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3706"
-generated_at: "2026-12-20T13:10:24.701Z"
+generated_at: "2026-12-20T13:12:08.264Z"
 status: "active"
 ---
 

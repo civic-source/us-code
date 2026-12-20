@@ -3,9 +3,9 @@ title: "Section 1748b - Insurance of mortgages"
 usc_title: 12
 usc_section: "1748b"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1748b"
-generated_at: "2026-12-20T13:10:36.735Z"
+generated_at: "2026-12-20T13:12:20.164Z"
 status: "active"
 ---
 

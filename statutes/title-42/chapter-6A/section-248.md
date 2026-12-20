@@ -3,9 +3,9 @@ title: "Section 248 - Control and management of hospitals; furnishing prosthetic
 usc_title: 42
 usc_section: "248"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 248"
-generated_at: "2026-12-20T13:11:15.374Z"
+generated_at: "2026-12-20T13:12:58.820Z"
 status: "active"
 ---
 

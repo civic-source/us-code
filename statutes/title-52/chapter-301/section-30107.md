@@ -3,9 +3,9 @@ title: "Section 30107 - Powers of Commission"
 usc_title: 52
 usc_section: "30107"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 30107"
-generated_at: "2026-12-20T13:11:25.626Z"
+generated_at: "2026-12-20T13:13:09.155Z"
 status: "active"
 ---
 

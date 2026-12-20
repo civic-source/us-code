@@ -3,9 +3,9 @@ title: "Section 1511d - Chesapeake Bay Office"
 usc_title: 15
 usc_section: "1511d"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1511d"
-generated_at: "2026-12-20T13:10:38.857Z"
+generated_at: "2026-12-20T13:12:22.134Z"
 status: "active"
 ---
 

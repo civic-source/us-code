@@ -3,9 +3,9 @@ title: "Section 910 - Repealed. Pub. L. 104–127, title VII, § 777, Apr. 4, 19
 usc_title: 7
 usc_section: "910"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 910"
-generated_at: "2026-12-20T13:10:28.633Z"
+generated_at: "2026-12-20T13:12:12.330Z"
 status: "repealed"
 ---
 

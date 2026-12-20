@@ -3,9 +3,9 @@ title: "Section 14302 - Definitions"
 usc_title: 42
 usc_section: "14302"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14302"
-generated_at: "2026-12-20T13:11:17.779Z"
+generated_at: "2026-12-20T13:13:01.153Z"
 status: "active"
 ---
 

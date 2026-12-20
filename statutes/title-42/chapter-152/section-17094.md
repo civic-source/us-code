@@ -3,9 +3,9 @@ title: "Section 17094 - Storm water runoff requirements for Federal development 
 usc_title: 42
 usc_section: "17094"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17094"
-generated_at: "2026-12-20T13:11:17.867Z"
+generated_at: "2026-12-20T13:13:01.242Z"
 status: "active"
 ---
 

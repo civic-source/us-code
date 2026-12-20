@@ -3,9 +3,9 @@ title: "Section 2413 - Changes in allocation of foreign assistance"
 usc_title: 22
 usc_section: "2413"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2413"
-generated_at: "2026-12-20T13:10:51.833Z"
+generated_at: "2026-12-20T13:12:35.028Z"
 status: "active"
 ---
 

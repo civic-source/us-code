@@ -3,9 +3,9 @@ title: "Section 3007 - Motions—(Rule)"
 usc_title: 18
 usc_section: "3007"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3007"
-generated_at: "2026-12-20T13:10:41.410Z"
+generated_at: "2026-12-20T13:12:24.801Z"
 status: "active"
 ---
 

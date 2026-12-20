@@ -3,9 +3,9 @@ title: "Section 5911 - Acquisition of essential materials"
 usc_title: 42
 usc_section: "5911"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5911"
-generated_at: "2026-12-20T13:11:17.221Z"
+generated_at: "2026-12-20T13:13:00.608Z"
 status: "active"
 ---
 

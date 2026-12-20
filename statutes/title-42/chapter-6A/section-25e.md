@@ -3,9 +3,9 @@ title: "Section 25e - Repealed. Pub. L. 114–255, div. B, title IX, § 9017, De
 usc_title: 42
 usc_section: "25e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 25e"
-generated_at: "2026-12-20T13:11:15.529Z"
+generated_at: "2026-12-20T13:12:58.976Z"
 status: "repealed"
 ---
 

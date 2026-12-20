@@ -3,9 +3,9 @@ title: "Section 511 - Enhanced penalties for pirate radio broadcasting; enforcem
 usc_title: 47
 usc_section: "511"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 511"
-generated_at: "2026-12-20T13:11:22.374Z"
+generated_at: "2026-12-20T13:13:03.526Z"
 status: "active"
 ---
 

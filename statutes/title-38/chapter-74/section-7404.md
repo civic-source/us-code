@@ -3,9 +3,9 @@ title: "Section 7404 - Grades and pay scales"
 usc_title: 38
 usc_section: "7404"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7404"
-generated_at: "2026-12-20T13:11:06.843Z"
+generated_at: "2026-12-20T13:12:50.097Z"
 status: "active"
 ---
 

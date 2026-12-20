@@ -3,9 +3,9 @@ title: "Section 1016 - Repealed. Pub. L. 96–478, § 12, Oct. 21, 1980, 94 Stat
 usc_title: 33
 usc_section: "1016"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1016"
-generated_at: "2026-12-20T13:11:02.988Z"
+generated_at: "2026-12-20T13:12:46.491Z"
 status: "repealed"
 ---
 

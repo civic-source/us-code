@@ -3,9 +3,9 @@ title: "Section 3504a - Ocean and coastal mapping Federal funding opportunity"
 usc_title: 33
 usc_section: "3504a"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3504a"
-generated_at: "2026-12-20T13:11:03.167Z"
+generated_at: "2026-12-20T13:12:46.689Z"
 status: "active"
 ---
 

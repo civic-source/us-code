@@ -3,9 +3,9 @@ title: "Section 9838 - Settlement of accounts: affidavit of squadron commander"
 usc_title: 10
 usc_section: "9838"
 chapter: 983
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9838"
-generated_at: "2026-12-20T13:10:33.313Z"
+generated_at: "2026-12-20T13:12:16.790Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 931a - Art. 131a. Subornation of perjury"
 usc_title: 10
 usc_section: "931a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 931a"
-generated_at: "2026-12-20T13:10:32.395Z"
+generated_at: "2026-12-20T13:12:15.859Z"
 status: "active"
 ---
 

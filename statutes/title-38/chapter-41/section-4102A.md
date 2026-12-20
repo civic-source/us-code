@@ -3,9 +3,9 @@ title: "Section 4102A - Assistant Secretary of Labor for Veterans’ Employment 
 usc_title: 38
 usc_section: "4102A"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 4102A"
-generated_at: "2026-12-20T13:11:06.762Z"
+generated_at: "2026-12-20T13:12:50.017Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5552 - Biannual briefing on missile defense and related activiti
 usc_title: 10
 usc_section: "5552"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 5552"
-generated_at: "2026-12-20T13:10:33.051Z"
+generated_at: "2026-12-20T13:12:16.531Z"
 status: "active"
 ---
 

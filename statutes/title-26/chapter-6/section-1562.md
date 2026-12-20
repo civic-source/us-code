@@ -3,9 +3,9 @@ title: "Section 1562 - Repealed. Pub. L. 91–172, title IV, § 401(a)(2), Dec. 
 usc_title: 26
 usc_section: "1562"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1562"
-generated_at: "2026-12-20T13:10:58.925Z"
+generated_at: "2026-12-20T13:12:42.399Z"
 status: "repealed"
 ---
 

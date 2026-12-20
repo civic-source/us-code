@@ -3,9 +3,9 @@ title: "Section 4842 - Consultation by Secretary with other departments and agen
 usc_title: 42
 usc_section: "4842"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4842"
-generated_at: "2026-12-20T13:11:17.105Z"
+generated_at: "2026-12-20T13:13:00.495Z"
 status: "active"
 ---
 

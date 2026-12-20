@@ -3,9 +3,9 @@ title: "Section 200104 - Restrictions"
 usc_title: 36
 usc_section: "200104"
 chapter: 2001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 200104"
-generated_at: "2026-12-20T13:11:05.066Z"
+generated_at: "2026-12-20T13:12:48.826Z"
 status: "active"
 ---
 

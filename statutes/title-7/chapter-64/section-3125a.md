@@ -3,9 +3,9 @@ title: "Section 3125a - National Agricultural Library"
 usc_title: 7
 usc_section: "3125a"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3125a"
-generated_at: "2026-12-20T13:10:28.932Z"
+generated_at: "2026-12-20T13:12:12.647Z"
 status: "active"
 ---
 

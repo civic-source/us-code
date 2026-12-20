@@ -3,9 +3,9 @@ title: "Section 7595 - Army Military History Institute: fee for providing histor
 usc_title: 10
 usc_section: "7595"
 chapter: 767
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7595"
-generated_at: "2026-12-20T13:10:33.129Z"
+generated_at: "2026-12-20T13:12:16.608Z"
 status: "active"
 ---
 

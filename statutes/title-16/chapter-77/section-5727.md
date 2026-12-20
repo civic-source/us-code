@@ -3,9 +3,9 @@ title: "Section 5727 - Authorization of appropriations"
 usc_title: 16
 usc_section: "5727"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5727"
-generated_at: "2026-12-20T13:10:46.519Z"
+generated_at: "2026-12-20T13:12:29.739Z"
 status: "active"
 ---
 

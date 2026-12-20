@@ -3,9 +3,9 @@ title: "Section 2777 - Clothing for destitute shipwrecked individuals"
 usc_title: 14
 usc_section: "2777"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2777"
-generated_at: "2026-12-20T13:10:35.393Z"
+generated_at: "2026-12-20T13:12:18.539Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15907 - Orphaned well site plugging, remediation, and restoratio
 usc_title: 42
 usc_section: "15907"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15907"
-generated_at: "2026-12-20T13:11:17.805Z"
+generated_at: "2026-12-20T13:13:01.176Z"
 status: "active"
 ---
 

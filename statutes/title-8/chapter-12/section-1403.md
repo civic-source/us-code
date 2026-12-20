@@ -3,9 +3,9 @@ title: "Section 1403 - Persons born in the Canal Zone or Republic of Panama on o
 usc_title: 8
 usc_section: "1403"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1403"
-generated_at: "2026-12-20T13:10:26.685Z"
+generated_at: "2026-12-20T13:12:10.258Z"
 status: "active"
 ---
 

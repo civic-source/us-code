@@ -3,9 +3,9 @@ title: "Section 8479 - Midshipmen: charges and fees for attendance; limitation"
 usc_title: 10
 usc_section: "8479"
 chapter: 853
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8479"
-generated_at: "2026-12-20T13:10:33.199Z"
+generated_at: "2026-12-20T13:12:16.677Z"
 status: "active"
 ---
 

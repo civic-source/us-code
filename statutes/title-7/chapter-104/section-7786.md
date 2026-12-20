@@ -3,9 +3,9 @@ title: "Section 7786 - Authorization of appropriations"
 usc_title: 7
 usc_section: "7786"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7786"
-generated_at: "2026-12-20T13:10:29.074Z"
+generated_at: "2026-12-20T13:12:12.800Z"
 status: "active"
 ---
 

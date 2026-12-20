@@ -3,9 +3,9 @@ title: "Section 3005 - Application of chapter to judgments"
 usc_title: 28
 usc_section: "3005"
 chapter: 176
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 3005"
-generated_at: "2026-12-20T13:10:54.165Z"
+generated_at: "2026-12-20T13:12:37.559Z"
 status: "active"
 ---
 

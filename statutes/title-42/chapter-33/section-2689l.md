@@ -3,9 +3,9 @@ title: "Section 2689l - Repealed. Pub. L. 97–35, title IX, § 902(e)(2)(B), Au
 usc_title: 42
 usc_section: "2689l"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2689l"
-generated_at: "2026-12-20T13:11:16.922Z"
+generated_at: "2026-12-20T13:13:00.321Z"
 status: "repealed"
 ---
 

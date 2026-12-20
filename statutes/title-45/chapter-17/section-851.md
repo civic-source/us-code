@@ -3,9 +3,9 @@ title: "Section 851 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 St
 usc_title: 45
 usc_section: "851"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 851"
-generated_at: "2026-12-20T13:11:18.336Z"
+generated_at: "2026-12-20T13:13:01.739Z"
 status: "repealed"
 ---
 

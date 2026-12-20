@@ -3,9 +3,9 @@ title: "Section 7138 - Regular Army: reenlistment after service as an officer"
 usc_title: 10
 usc_section: "7138"
 chapter: 713
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7138"
-generated_at: "2026-12-20T13:10:33.091Z"
+generated_at: "2026-12-20T13:12:16.569Z"
 status: "active"
 ---
 

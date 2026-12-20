@@ -3,9 +3,9 @@ title: "Section 7385 - Offset for certain payments"
 usc_title: 42
 usc_section: "7385"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7385"
-generated_at: "2026-12-20T13:11:17.359Z"
+generated_at: "2026-12-20T13:13:00.746Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 859 - Fee simple to pass in all grants"
 usc_title: 43
 usc_section: "859"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 859"
-generated_at: "2026-12-20T13:11:09.363Z"
+generated_at: "2026-12-20T13:12:52.518Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 916a - United States Commissioner"
 usc_title: 16
 usc_section: "916a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 916a"
-generated_at: "2026-12-20T13:10:46.234Z"
+generated_at: "2026-12-20T13:12:29.452Z"
 status: "active"
 ---
 

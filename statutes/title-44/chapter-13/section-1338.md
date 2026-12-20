@@ -3,9 +3,9 @@ title: "Section 1338 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(9) [title
 usc_title: 44
 usc_section: "1338"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1338"
-generated_at: "2026-12-20T13:11:09.764Z"
+generated_at: "2026-12-20T13:12:52.842Z"
 status: "repealed"
 ---
 

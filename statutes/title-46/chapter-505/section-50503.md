@@ -3,9 +3,9 @@ title: "Section 50503 - Oceanographic research vessels"
 usc_title: 46
 usc_section: "50503"
 chapter: 505
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50503"
-generated_at: "2026-12-20T13:11:21.931Z"
+generated_at: "2026-12-20T13:13:04.783Z"
 status: "active"
 ---
 

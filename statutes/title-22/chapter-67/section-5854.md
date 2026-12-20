@@ -3,9 +3,9 @@ title: "Section 5854 - Nonproliferation and disarmament fund"
 usc_title: 22
 usc_section: "5854"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5854"
-generated_at: "2026-12-20T13:10:52.063Z"
+generated_at: "2026-12-20T13:12:35.252Z"
 status: "active"
 ---
 

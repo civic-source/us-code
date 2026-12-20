@@ -3,9 +3,9 @@ title: "Section 2605 - Acceptance of gifts for defense dependents’ schools"
 usc_title: 10
 usc_section: "2605"
 chapter: 155
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2605"
-generated_at: "2026-12-20T13:10:32.776Z"
+generated_at: "2026-12-20T13:12:16.262Z"
 status: "active"
 ---
 

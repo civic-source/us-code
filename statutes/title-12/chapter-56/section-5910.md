@@ -3,9 +3,9 @@ title: "Section 5910 - Treatment of payment stablecoin issuers in insolvency pro
 usc_title: 12
 usc_section: "5910"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5910"
-generated_at: "2026-12-20T13:10:37.041Z"
+generated_at: "2026-12-20T13:12:20.471Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 916 - Art. 116. Riot or breach of peace"
 usc_title: 10
 usc_section: "916"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 916"
-generated_at: "2026-12-20T13:10:32.390Z"
+generated_at: "2026-12-20T13:12:15.854Z"
 status: "active"
 ---
 

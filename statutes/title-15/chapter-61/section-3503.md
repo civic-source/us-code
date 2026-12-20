@@ -3,9 +3,9 @@ title: "Section 3503 - “Antitrust law” defined"
 usc_title: 15
 usc_section: "3503"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3503"
-generated_at: "2026-12-20T13:10:39.001Z"
+generated_at: "2026-12-20T13:12:22.278Z"
 status: "active"
 ---
 

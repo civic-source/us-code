@@ -3,9 +3,9 @@ title: "Section 21113 - Purpose of ICAC task forces"
 usc_title: 34
 usc_section: "21113"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 21113"
-generated_at: "2026-12-20T13:11:01.616Z"
+generated_at: "2026-12-20T13:12:45.673Z"
 status: "active"
 ---
 

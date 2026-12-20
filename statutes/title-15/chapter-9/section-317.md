@@ -3,9 +3,9 @@ title: "Section 317 - Appropriations and estimates"
 usc_title: 15
 usc_section: "317"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 317"
-generated_at: "2026-12-20T13:10:38.666Z"
+generated_at: "2026-12-20T13:12:21.948Z"
 status: "active"
 ---
 

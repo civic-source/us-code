@@ -3,9 +3,9 @@ title: "Section 2719c - Facilitation and encouragement of training and professio
 usc_title: 22
 usc_section: "2719c"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2719c"
-generated_at: "2026-12-20T13:10:51.904Z"
+generated_at: "2026-12-20T13:12:35.097Z"
 status: "active"
 ---
 

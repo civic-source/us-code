@@ -3,9 +3,9 @@ title: "Section 299 - Repealed. Pub. L. 106–554, § 1(a)(2) [title I, § 102(a
 usc_title: 2
 usc_section: "299"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 299"
-generated_at: "2026-12-20T13:10:23.452Z"
+generated_at: "2026-12-20T13:12:07.072Z"
 status: "repealed"
 ---
 

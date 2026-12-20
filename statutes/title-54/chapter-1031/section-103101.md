@@ -3,9 +3,9 @@ title: "Section 103101 - Availability and use of appropriations"
 usc_title: 54
 usc_section: "103101"
 chapter: 1031
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 103101"
-generated_at: "2026-12-20T13:11:26.079Z"
+generated_at: "2026-12-20T13:13:09.351Z"
 status: "active"
 ---
 

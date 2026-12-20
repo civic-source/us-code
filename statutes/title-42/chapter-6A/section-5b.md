@@ -3,9 +3,9 @@ title: "Section 5b - Repealed. Pub. L. 114–255, div. B, title IX, § 9017, Dec
 usc_title: 42
 usc_section: "5b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5b"
-generated_at: "2026-12-20T13:11:15.521Z"
+generated_at: "2026-12-20T13:12:58.965Z"
 status: "repealed"
 ---
 

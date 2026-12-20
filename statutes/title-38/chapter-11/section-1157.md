@@ -3,9 +3,9 @@ title: "Section 1157 - Combination of certain ratings"
 usc_title: 38
 usc_section: "1157"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1157"
-generated_at: "2026-12-20T13:11:06.508Z"
+generated_at: "2026-12-20T13:12:49.772Z"
 status: "active"
 ---
 

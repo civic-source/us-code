@@ -3,9 +3,9 @@ title: "Section 41504 - Project Safe Neighborhoods"
 usc_title: 34
 usc_section: "41504"
 chapter: 415
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41504"
-generated_at: "2026-12-20T13:11:01.648Z"
+generated_at: "2026-12-20T13:12:45.702Z"
 status: "active"
 ---
 

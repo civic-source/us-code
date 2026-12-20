@@ -3,9 +3,9 @@ title: "Section 2349aa - General authority"
 usc_title: 22
 usc_section: "2349aa"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2349aa"
-generated_at: "2026-12-20T13:10:51.799Z"
+generated_at: "2026-12-20T13:12:34.964Z"
 status: "active"
 ---
 

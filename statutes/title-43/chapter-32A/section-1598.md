@@ -3,9 +3,9 @@ title: "Section 1598 - Achieving project objectives"
 usc_title: 43
 usc_section: "1598"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1598"
-generated_at: "2026-12-20T13:11:09.409Z"
+generated_at: "2026-12-20T13:12:52.564Z"
 status: "active"
 ---
 

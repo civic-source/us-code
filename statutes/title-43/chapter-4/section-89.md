@@ -3,9 +3,9 @@ title: "Section 89 - Monthly returns of district land offices"
 usc_title: 43
 usc_section: "89"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 89"
-generated_at: "2026-12-20T13:11:09.283Z"
+generated_at: "2026-12-20T13:12:52.433Z"
 status: "active"
 ---
 

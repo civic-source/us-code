@@ -3,9 +3,9 @@ title: "Section 19271 - Establishment of blockchain and cryptocurrency specialis
 usc_title: 42
 usc_section: "19271"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19271"
-generated_at: "2026-12-20T13:11:17.957Z"
+generated_at: "2026-12-20T13:13:01.337Z"
 status: "active"
 ---
 

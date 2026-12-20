@@ -3,9 +3,9 @@ title: "Section 12 - Port Arthur Ship Canal"
 usc_title: 33
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 12"
-generated_at: "2026-12-20T13:11:02.889Z"
+generated_at: "2026-12-20T13:12:46.381Z"
 status: "active"
 ---
 

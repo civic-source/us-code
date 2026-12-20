@@ -3,9 +3,9 @@ title: "Section 10b - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "10b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 10b"
-generated_at: "2026-12-20T13:10:45.981Z"
+generated_at: "2026-12-20T13:12:29.204Z"
 status: "repealed"
 ---
 

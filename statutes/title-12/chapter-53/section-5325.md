@@ -3,9 +3,9 @@ title: "Section 5325 - Enhanced supervision and prudential standards for nonbank
 usc_title: 12
 usc_section: "5325"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5325"
-generated_at: "2026-12-20T13:10:36.995Z"
+generated_at: "2026-12-20T13:12:20.425Z"
 status: "active"
 ---
 

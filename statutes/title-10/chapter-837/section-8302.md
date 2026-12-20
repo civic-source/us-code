@@ -3,9 +3,9 @@ title: "Section 8302 - Regulations"
 usc_title: 10
 usc_section: "8302"
 chapter: 837
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8302"
-generated_at: "2026-12-20T13:10:33.177Z"
+generated_at: "2026-12-20T13:12:16.653Z"
 status: "active"
 ---
 

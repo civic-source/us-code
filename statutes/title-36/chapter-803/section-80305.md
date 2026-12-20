@@ -3,9 +3,9 @@ title: "Section 80305 - Exclusive right to emblems, badges, marks, and words"
 usc_title: 36
 usc_section: "80305"
 chapter: 803
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 80305"
-generated_at: "2026-12-20T13:11:05.006Z"
+generated_at: "2026-12-20T13:12:48.762Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3363 - Resident instruction grants for insular areas"
 usc_title: 7
 usc_section: "3363"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3363"
-generated_at: "2026-12-20T13:10:28.957Z"
+generated_at: "2026-12-20T13:12:12.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47528 - Prohibition on operating certain aircraft not complying 
 usc_title: 49
 usc_section: "47528"
 chapter: 475
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47528"
-generated_at: "2026-12-20T13:11:24.291Z"
+generated_at: "2026-12-20T13:13:07.799Z"
 status: "active"
 ---
 

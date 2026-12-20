@@ -3,9 +3,9 @@ title: "Section 4325 - Enforcement of rights with respect to certain Federal age
 usc_title: 38
 usc_section: "4325"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 4325"
-generated_at: "2026-12-20T13:11:06.779Z"
+generated_at: "2026-12-20T13:12:50.034Z"
 status: "active"
 ---
 

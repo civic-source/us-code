@@ -3,9 +3,9 @@ title: "Section 2534 - Renumbered § 4864]"
 usc_title: 10
 usc_section: "2534"
 chapter: 148
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2534"
-generated_at: "2026-12-20T13:10:32.765Z"
+generated_at: "2026-12-20T13:12:16.248Z"
 status: "renumbered"
 ---
 

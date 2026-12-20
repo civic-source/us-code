@@ -3,9 +3,9 @@ title: "Section 2685 - Reimbursement for detailed State Department personnel"
 usc_title: 22
 usc_section: "2685"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2685"
-generated_at: "2026-12-20T13:10:51.893Z"
+generated_at: "2026-12-20T13:12:35.088Z"
 status: "active"
 ---
 

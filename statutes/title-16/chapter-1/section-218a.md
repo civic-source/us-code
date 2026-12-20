@@ -3,9 +3,9 @@ title: "Section 218a - Abraham Lincoln Birthplace National Historical Park, Kent
 usc_title: 16
 usc_section: "218a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 218a"
-generated_at: "2026-12-20T13:10:45.830Z"
+generated_at: "2026-12-20T13:12:29.052Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 90e - Pasayten Wilderness, Okanogan and Mount Baker National For
 usc_title: 16
 usc_section: "90e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 90e"
-generated_at: "2026-12-20T13:10:45.819Z"
+generated_at: "2026-12-20T13:12:29.036Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7401 - Commodity promotion and evaluation"
 usc_title: 7
 usc_section: "7401"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7401"
-generated_at: "2026-12-20T13:10:29.047Z"
+generated_at: "2026-12-20T13:12:12.770Z"
 status: "active"
 ---
 

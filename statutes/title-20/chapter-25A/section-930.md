@@ -3,9 +3,9 @@ title: "Section 930 - Study of defense dependents’ education system"
 usc_title: 20
 usc_section: "930"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 930"
-generated_at: "2026-12-20T13:10:43.775Z"
+generated_at: "2026-12-20T13:12:27.116Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 318 - Special pay: special warfare officers extending period of 
 usc_title: 37
 usc_section: "318"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 318"
-generated_at: "2026-12-20T13:11:05.329Z"
+generated_at: "2026-12-20T13:12:48.237Z"
 status: "active"
 ---
 

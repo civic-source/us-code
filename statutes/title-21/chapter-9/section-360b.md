@@ -3,9 +3,9 @@ title: "Section 360b - New animal drugs"
 usc_title: 21
 usc_section: "360b"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 360b"
-generated_at: "2026-12-20T13:10:50.019Z"
+generated_at: "2026-12-20T13:12:32.506Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4204 - Repealed. Pub. L. 102–555, § 4, Oct. 28, 1992, 106 Sta
 usc_title: 15
 usc_section: "4204"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4204"
-generated_at: "2026-12-20T13:10:39.025Z"
+generated_at: "2026-12-20T13:12:22.302Z"
 status: "repealed"
 ---
 

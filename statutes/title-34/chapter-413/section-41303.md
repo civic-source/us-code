@@ -3,9 +3,9 @@ title: "Section 41303 - Uniform Federal Crime Reporting Act of 1988"
 usc_title: 34
 usc_section: "41303"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41303"
-generated_at: "2026-12-20T13:11:01.646Z"
+generated_at: "2026-12-20T13:12:45.699Z"
 status: "active"
 ---
 

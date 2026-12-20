@@ -3,9 +3,9 @@ title: "Section 277 - Repealed. Pub. L. 93–191, § 13, Dec. 18, 1973, 87 Stat.
 usc_title: 2
 usc_section: "277"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 277"
-generated_at: "2026-12-20T13:10:23.446Z"
+generated_at: "2026-12-20T13:12:07.066Z"
 status: "repealed"
 ---
 

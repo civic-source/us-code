@@ -3,9 +3,9 @@ title: "Section 5624 - Low-cost alternatives to small dollar loans"
 usc_title: 12
 usc_section: "5624"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5624"
-generated_at: "2026-12-20T13:10:37.031Z"
+generated_at: "2026-12-20T13:12:20.461Z"
 status: "active"
 ---
 

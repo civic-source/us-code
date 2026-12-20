@@ -3,9 +3,9 @@ title: "Section 5763 - Forfeitures"
 usc_title: 26
 usc_section: "5763"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5763"
-generated_at: "2026-12-20T13:10:59.154Z"
+generated_at: "2026-12-20T13:12:42.616Z"
 status: "active"
 ---
 

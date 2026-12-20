@@ -3,9 +3,9 @@ title: "Section 2000bb - Congressional findings and declaration of purposes"
 usc_title: 42
 usc_section: "2000bb"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2000bb"
-generated_at: "2026-12-20T13:11:16.835Z"
+generated_at: "2026-12-20T13:13:00.208Z"
 status: "active"
 ---
 

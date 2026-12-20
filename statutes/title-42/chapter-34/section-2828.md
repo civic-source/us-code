@@ -3,9 +3,9 @@ title: "Section 2828 - Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13, 
 usc_title: 42
 usc_section: "2828"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2828"
-generated_at: "2026-12-20T13:11:16.926Z"
+generated_at: "2026-12-20T13:13:00.325Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14122 - Records: form; inspection; preservation"
 usc_title: 49
 usc_section: "14122"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14122"
-generated_at: "2026-12-20T13:11:23.850Z"
+generated_at: "2026-12-20T13:13:07.359Z"
 status: "active"
 ---
 

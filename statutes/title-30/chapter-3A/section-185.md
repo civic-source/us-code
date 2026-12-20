@@ -3,9 +3,9 @@ title: "Section 185 - Rights-of-way for pipelines through Federal lands"
 usc_title: 30
 usc_section: "185"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 185"
-generated_at: "2026-12-20T13:10:55.396Z"
+generated_at: "2026-12-20T13:12:36.864Z"
 status: "active"
 ---
 

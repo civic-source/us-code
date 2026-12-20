@@ -3,9 +3,9 @@ title: "Section 300101 - Organization"
 usc_title: 36
 usc_section: "300101"
 chapter: 3001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 300101"
-generated_at: "2026-12-20T13:11:05.094Z"
+generated_at: "2026-12-20T13:12:48.849Z"
 status: "active"
 ---
 

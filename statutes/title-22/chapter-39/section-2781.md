@@ -3,9 +3,9 @@ title: "Section 2781 - Transactions with countries not fully cooperating with Un
 usc_title: 22
 usc_section: "2781"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2781"
-generated_at: "2026-12-20T13:10:51.937Z"
+generated_at: "2026-12-20T13:12:35.129Z"
 status: "active"
 ---
 

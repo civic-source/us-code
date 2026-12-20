@@ -3,9 +3,9 @@ title: "Section 57b - Civil actions for violations of rules and cease and desist
 usc_title: 15
 usc_section: "57b"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 57b"
-generated_at: "2026-12-20T13:10:38.456Z"
+generated_at: "2026-12-20T13:12:21.792Z"
 status: "active"
 ---
 

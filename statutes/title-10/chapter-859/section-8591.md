@@ -3,9 +3,9 @@ title: "Section 8591 - Degree granting authority for Naval War College"
 usc_title: 10
 usc_section: "8591"
 chapter: 859
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8591"
-generated_at: "2026-12-20T13:10:33.208Z"
+generated_at: "2026-12-20T13:12:16.683Z"
 status: "active"
 ---
 

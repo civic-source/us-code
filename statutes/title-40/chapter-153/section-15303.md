@@ -3,9 +3,9 @@ title: "Section 15303 - Functions"
 usc_title: 40
 usc_section: "15303"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15303"
-generated_at: "2026-12-20T13:11:07.300Z"
+generated_at: "2026-12-20T13:12:50.534Z"
 status: "active"
 ---
 

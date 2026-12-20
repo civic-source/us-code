@@ -3,9 +3,9 @@ title: "Section 22910 - Interstate Rail Compacts Grant Program"
 usc_title: 49
 usc_section: "22910"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 22910"
-generated_at: "2026-12-20T13:11:23.908Z"
+generated_at: "2026-12-20T13:13:07.409Z"
 status: "active"
 ---
 

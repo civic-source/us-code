@@ -3,9 +3,9 @@ title: "Section 7605 - Time and place of examination"
 usc_title: 26
 usc_section: "7605"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7605"
-generated_at: "2026-12-20T13:10:59.370Z"
+generated_at: "2026-12-20T13:12:42.826Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8674 - Examination of vessels; striking of vessels from Naval Ve
 usc_title: 10
 usc_section: "8674"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8674"
-generated_at: "2026-12-20T13:10:33.218Z"
+generated_at: "2026-12-20T13:12:16.693Z"
 status: "active"
 ---
 

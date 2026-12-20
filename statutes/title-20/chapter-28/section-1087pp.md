@@ -3,9 +3,9 @@ title: "Section 1087pp - Student aid index for independent students without depe
 usc_title: 20
 usc_section: "1087pp"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1087pp"
-generated_at: "2026-12-20T13:10:43.947Z"
+generated_at: "2026-12-20T13:12:27.256Z"
 status: "active"
 ---
 

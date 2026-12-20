@@ -3,9 +3,9 @@ title: "Section 303 - Bureau of Engraving and Printing"
 usc_title: 31
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 303"
-generated_at: "2026-12-20T13:11:02.084Z"
+generated_at: "2026-12-20T13:12:44.888Z"
 status: "active"
 ---
 

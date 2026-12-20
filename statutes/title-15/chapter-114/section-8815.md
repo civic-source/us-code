@@ -3,9 +3,9 @@ title: "Section 8815 - Sunset"
 usc_title: 15
 usc_section: "8815"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8815"
-generated_at: "2026-12-20T13:10:39.111Z"
+generated_at: "2026-12-20T13:12:22.391Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 127 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 12
 usc_section: "127"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 127"
-generated_at: "2026-12-20T13:10:36.534Z"
+generated_at: "2026-12-20T13:12:19.960Z"
 status: "repealed"
 ---
 

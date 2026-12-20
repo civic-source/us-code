@@ -3,9 +3,9 @@ title: "Section 669i - Rules and regulations"
 usc_title: 16
 usc_section: "669i"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 669i"
-generated_at: "2026-12-20T13:10:46.141Z"
+generated_at: "2026-12-20T13:12:29.358Z"
 status: "active"
 ---
 

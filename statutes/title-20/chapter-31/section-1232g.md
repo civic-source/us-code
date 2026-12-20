@@ -3,9 +3,9 @@ title: "Section 1232g - Family educational and privacy rights"
 usc_title: 20
 usc_section: "1232g"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1232g"
-generated_at: "2026-12-20T13:10:44.054Z"
+generated_at: "2026-12-20T13:12:27.336Z"
 status: "active"
 ---
 

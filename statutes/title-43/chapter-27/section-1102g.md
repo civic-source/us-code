@@ -3,9 +3,9 @@ title: "Section 1102g - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 2
 usc_title: 43
 usc_section: "1102g"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1102g"
-generated_at: "2026-12-20T13:11:09.375Z"
+generated_at: "2026-12-20T13:12:52.530Z"
 status: "repealed"
 ---
 

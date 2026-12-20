@@ -3,9 +3,9 @@ title: "Section 707 - Benefits for employees at overseas offices who are United 
 usc_title: 38
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 707"
-generated_at: "2026-12-20T13:11:06.479Z"
+generated_at: "2026-12-20T13:12:49.743Z"
 status: "active"
 ---
 

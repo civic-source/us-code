@@ -3,9 +3,9 @@ title: "Section 316a - Special pay: incentive pay for members of precommissionin
 usc_title: 37
 usc_section: "316a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 316a"
-generated_at: "2026-12-20T13:11:05.328Z"
+generated_at: "2026-12-20T13:12:48.236Z"
 status: "active"
 ---
 

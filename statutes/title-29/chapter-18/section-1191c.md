@@ -3,9 +3,9 @@ title: "Section 1191c - Regulations"
 usc_title: 29
 usc_section: "1191c"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1191c"
-generated_at: "2026-12-20T13:10:54.927Z"
+generated_at: "2026-12-20T13:12:38.878Z"
 status: "active"
 ---
 

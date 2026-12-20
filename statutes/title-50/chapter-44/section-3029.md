@@ -3,9 +3,9 @@ title: "Section 3029 - Civil Liberties Protection Officer"
 usc_title: 50
 usc_section: "3029"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3029"
-generated_at: "2026-12-20T13:11:21.073Z"
+generated_at: "2026-12-20T13:13:05.754Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6312 - Professional boxing matches conducted on Indian reservati
 usc_title: 15
 usc_section: "6312"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6312"
-generated_at: "2026-12-20T13:10:39.056Z"
+generated_at: "2026-12-20T13:12:22.336Z"
 status: "active"
 ---
 
@@ -25,9 +25,12 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 104–272, § 21](https://www.govinfo.gov/link/plaw/104/public/272), formerly § 13, Oct. 9, 1996, [110 Stat. 3313](https://www.govinfo.gov/link/statute/110/3313); renumbered § 21, [Pub. L. 106–210, § 4(1)](https://www.govinfo.gov/link/plaw/106/public/210), May 26, 2000, [114 Stat. 322](https://www.govinfo.gov/link/statute/114/322).)*
+*([Pub. L. 104–272, § 21](https://www.govinfo.gov/link/plaw/104/public/272), formerly § 13, Oct. 9, 1996, [110 Stat. 3313](https://www.govinfo.gov/link/statute/110/3313); renumbered § 21, [Pub. L. 106–210, § 4(1)](https://www.govinfo.gov/link/plaw/106/public/210), May 26, 2000, [114 Stat. 322](https://www.govinfo.gov/link/statute/114/322); [Pub. L. 119–162, § 4(e)](https://www.govinfo.gov/link/plaw/119/public/162), Dec. 10, 2026, [140 Stat. 1351](https://www.govinfo.gov/link/statute/140/1351).)*
 
 ## Notes
 
+Editorial Notes
+Amendments 2026—Subsec. (a)(1), (3). Pub. L. 119–162 made technical amendment to reference in original act which appears in text as reference to section 5304 of title 25.
 Statutory Notes and Related Subsidiaries
+Effective Date of 2026 Amendment Amendment by Pub. L. 119–162 effective Dec. 10, 2026, and applicable with respect to professional boxing matches that take place on or after the date that is 240 days after such date, with allowance for additional period to achieve full compliance, see section 5 of Pub. L. 119–162, set out as a note under section 6301 of this title.
 Effective Date Section effective Jan. 1, 1997, see section 23 of Pub. L. 104–272, set out as a note under section 6301 of this title.

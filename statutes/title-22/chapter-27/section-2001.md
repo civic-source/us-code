@@ -3,9 +3,9 @@ title: "Section 2001 - Repealed. Pub. L. 87–256, § 111(a)(3), Sept. 21, 1961,
 usc_title: 22
 usc_section: "2001"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2001"
-generated_at: "2026-12-20T13:10:51.703Z"
+generated_at: "2026-12-20T13:12:34.871Z"
 status: "repealed"
 ---
 

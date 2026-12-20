@@ -3,9 +3,9 @@ title: "Section 10193 - Identification of sites"
 usc_title: 42
 usc_section: "10193"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10193"
-generated_at: "2026-12-20T13:11:17.607Z"
+generated_at: "2026-12-20T13:13:00.980Z"
 status: "active"
 ---
 

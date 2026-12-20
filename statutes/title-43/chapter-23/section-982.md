@@ -3,9 +3,9 @@ title: "Section 982 - Grant to States to aid in construction of levees and drain
 usc_title: 43
 usc_section: "982"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 982"
-generated_at: "2026-12-20T13:11:09.373Z"
+generated_at: "2026-12-20T13:12:52.527Z"
 status: "active"
 ---
 

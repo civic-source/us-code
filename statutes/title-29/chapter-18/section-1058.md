@@ -3,9 +3,9 @@ title: "Section 1058 - Mergers and consolidations of plans or transfers of plan 
 usc_title: 29
 usc_section: "1058"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1058"
-generated_at: "2026-12-20T13:10:54.886Z"
+generated_at: "2026-12-20T13:12:38.836Z"
 status: "active"
 ---
 

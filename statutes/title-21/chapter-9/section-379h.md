@@ -3,9 +3,9 @@ title: "Section 379h - Authority to assess and use drug fees"
 usc_title: 21
 usc_section: "379h"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 379h"
-generated_at: "2026-12-20T13:10:50.115Z"
+generated_at: "2026-12-20T13:12:32.555Z"
 status: "active"
 ---
 

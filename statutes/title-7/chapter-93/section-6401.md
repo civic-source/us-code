@@ -3,9 +3,9 @@ title: "Section 6401 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "6401"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6401"
-generated_at: "2026-12-20T13:10:29.010Z"
+generated_at: "2026-12-20T13:12:12.730Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 601 - Applicability"
 usc_title: 37
 usc_section: "601"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 601"
-generated_at: "2026-12-20T13:11:05.372Z"
+generated_at: "2026-12-20T13:12:48.277Z"
 status: "active"
 ---
 

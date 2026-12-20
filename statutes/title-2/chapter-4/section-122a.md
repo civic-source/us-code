@@ -3,9 +3,9 @@ title: "Section 122a - Repealed. Pub. L. 104–186, title II, § 204(66), Aug. 2
 usc_title: 2
 usc_section: "122a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 122a"
-generated_at: "2026-12-20T13:10:23.419Z"
+generated_at: "2026-12-20T13:12:07.043Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 51311 - Midshipman status in the Navy Reserve"
 usc_title: 46
 usc_section: "51311"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51311"
-generated_at: "2026-12-20T13:11:21.940Z"
+generated_at: "2026-12-20T13:13:04.788Z"
 status: "active"
 ---
 

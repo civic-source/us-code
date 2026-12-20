@@ -3,9 +3,9 @@ title: "Section 1803 - Applicability of chapter"
 usc_title: 29
 usc_section: "1803"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1803"
-generated_at: "2026-12-20T13:10:54.963Z"
+generated_at: "2026-12-20T13:12:38.921Z"
 status: "active"
 ---
 

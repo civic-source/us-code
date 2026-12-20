@@ -3,9 +3,9 @@ title: "Section 6991c - Approval of State programs"
 usc_title: 42
 usc_section: "6991c"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6991c"
-generated_at: "2026-12-20T13:11:17.327Z"
+generated_at: "2026-12-20T13:13:00.713Z"
 status: "active"
 ---
 

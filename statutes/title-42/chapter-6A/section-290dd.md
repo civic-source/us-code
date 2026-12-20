@@ -3,9 +3,9 @@ title: "Section 290dd - Substance abuse among government and other employees"
 usc_title: 42
 usc_section: "290dd"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 290dd"
-generated_at: "2026-12-20T13:11:15.543Z"
+generated_at: "2026-12-20T13:12:58.987Z"
 status: "active"
 ---
 

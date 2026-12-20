@@ -3,9 +3,9 @@ title: "Section 20503 - Powers"
 usc_title: 36
 usc_section: "20503"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20503"
-generated_at: "2026-12-20T13:11:04.948Z"
+generated_at: "2026-12-20T13:12:48.709Z"
 status: "active"
 ---
 

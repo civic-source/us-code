@@ -3,9 +3,9 @@ title: "Section 565 - Repealed. Pub. L. 102–190, div. A, title XI, § 1112(a),
 usc_title: 10
 usc_section: "565"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 565"
-generated_at: "2026-12-20T13:10:32.280Z"
+generated_at: "2026-12-20T13:12:15.766Z"
 status: "repealed"
 ---
 

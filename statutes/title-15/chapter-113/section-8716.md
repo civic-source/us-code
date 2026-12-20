@@ -3,9 +3,9 @@ title: "Section 8716 - Study and report by the Government Accountability Office"
 usc_title: 15
 usc_section: "8716"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8716"
-generated_at: "2026-12-20T13:10:39.110Z"
+generated_at: "2026-12-20T13:12:22.389Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1918 - Assignments"
 usc_title: 38
 usc_section: "1918"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1918"
-generated_at: "2026-12-20T13:11:06.618Z"
+generated_at: "2026-12-20T13:12:49.876Z"
 status: "active"
 ---
 

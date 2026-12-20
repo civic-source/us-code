@@ -3,9 +3,9 @@ title: "Section 6012 - Persons required to make returns of income"
 usc_title: 26
 usc_section: "6012"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6012"
-generated_at: "2026-12-20T13:10:59.159Z"
+generated_at: "2026-12-20T13:12:42.621Z"
 status: "active"
 ---
 

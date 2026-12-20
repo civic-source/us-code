@@ -3,9 +3,9 @@ title: "Section 8009 - Miscellaneous provisions"
 usc_title: 42
 usc_section: "8009"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8009"
-generated_at: "2026-12-20T13:11:17.449Z"
+generated_at: "2026-12-20T13:13:00.849Z"
 status: "active"
 ---
 

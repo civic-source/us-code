@@ -3,9 +3,9 @@ title: "Section 59hh - Declaration of nonnavigability for portion of Pelican Isl
 usc_title: 33
 usc_section: "59hh"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59hh"
-generated_at: "2026-12-20T13:11:02.895Z"
+generated_at: "2026-12-20T13:12:46.388Z"
 status: "active"
 ---
 

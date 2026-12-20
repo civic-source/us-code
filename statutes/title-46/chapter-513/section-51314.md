@@ -3,9 +3,9 @@ title: "Section 51314 - Limitation on charges and fees for attendance"
 usc_title: 46
 usc_section: "51314"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51314"
-generated_at: "2026-12-20T13:11:21.941Z"
+generated_at: "2026-12-20T13:13:04.796Z"
 status: "active"
 ---
 

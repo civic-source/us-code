@@ -3,9 +3,9 @@ title: "Section 883 - Collection of costs of surveying, etc.; reimbursement of p
 usc_title: 43
 usc_section: "883"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 883"
-generated_at: "2026-12-20T13:11:09.366Z"
+generated_at: "2026-12-20T13:12:52.520Z"
 status: "active"
 ---
 

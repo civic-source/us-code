@@ -3,9 +3,9 @@ title: "Section 1094 - Repealed. Pub. L. 94–265, title IV, § 402(a), Apr. 13,
 usc_title: 16
 usc_section: "1094"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1094"
-generated_at: "2026-12-20T13:10:46.254Z"
+generated_at: "2026-12-20T13:12:29.472Z"
 status: "repealed"
 ---
 

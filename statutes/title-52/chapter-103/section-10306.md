@@ -3,9 +3,9 @@ title: "Section 10306 - Poll taxes"
 usc_title: 52
 usc_section: "10306"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 10306"
-generated_at: "2026-12-20T13:11:25.598Z"
+generated_at: "2026-12-20T13:13:09.126Z"
 status: "active"
 ---
 

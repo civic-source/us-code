@@ -3,9 +3,9 @@ title: "Section 3331 - Congressional statement of purpose"
 usc_title: 7
 usc_section: "3331"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3331"
-generated_at: "2026-12-20T13:10:28.956Z"
+generated_at: "2026-12-20T13:12:12.670Z"
 status: "active"
 ---
 

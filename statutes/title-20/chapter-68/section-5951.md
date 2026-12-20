@@ -3,9 +3,9 @@ title: "Section 5951 - Repealed. Pub. L. 107–110, title X, § 1011(4)(B), Jan.
 usc_title: 20
 usc_section: "5951"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5951"
-generated_at: "2026-12-20T13:10:44.181Z"
+generated_at: "2026-12-20T13:12:27.453Z"
 status: "repealed"
 ---
 

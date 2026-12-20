@@ -3,9 +3,9 @@ title: "Section 24708 - Repealed. Pub. L. 105–134, title I, § 101(d), (e), De
 usc_title: 49
 usc_section: "24708"
 chapter: 247
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24708"
-generated_at: "2026-12-20T13:11:23.924Z"
+generated_at: "2026-12-20T13:13:07.429Z"
 status: "repealed"
 ---
 

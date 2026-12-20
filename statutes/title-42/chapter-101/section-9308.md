@@ -3,9 +3,9 @@ title: "Section 9308 - International cooperation; examination of impact on natio
 usc_title: 42
 usc_section: "9308"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9308"
-generated_at: "2026-12-20T13:11:17.533Z"
+generated_at: "2026-12-20T13:13:00.903Z"
 status: "active"
 ---
 

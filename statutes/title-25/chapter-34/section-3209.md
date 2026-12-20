@@ -3,9 +3,9 @@ title: "Section 3209 - National Indian Child Resource and Family Services Center
 usc_title: 25
 usc_section: "3209"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3209"
-generated_at: "2026-12-20T13:10:48.730Z"
+generated_at: "2026-12-20T13:12:33.351Z"
 status: "active"
 ---
 

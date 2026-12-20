@@ -3,9 +3,9 @@ title: "Section 7386k - Transferred"
 usc_title: 42
 usc_section: "7386k"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7386k"
-generated_at: "2026-12-20T13:11:17.362Z"
+generated_at: "2026-12-20T13:13:00.749Z"
 status: "transferred"
 ---
 

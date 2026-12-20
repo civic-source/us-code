@@ -3,9 +3,9 @@ title: "Section 1140r - Authorization of appropriations"
 usc_title: 20
 usc_section: "1140r"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1140r"
-generated_at: "2026-12-20T13:10:44.022Z"
+generated_at: "2026-12-20T13:12:27.314Z"
 status: "active"
 ---
 

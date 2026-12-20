@@ -3,9 +3,9 @@ title: "Section 890 - Review of Federal sales of chemicals usable to manufacture
 usc_title: 21
 usc_section: "890"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 890"
-generated_at: "2026-12-20T13:10:50.208Z"
+generated_at: "2026-12-20T13:12:32.648Z"
 status: "active"
 ---
 

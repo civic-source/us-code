@@ -3,9 +3,9 @@ title: "Section 835b - Repealed. Pub. L. 87–728, § 3, Oct. 1, 1962, 76 Stat. 
 usc_title: 16
 usc_section: "835b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 835b"
-generated_at: "2026-12-20T13:10:46.223Z"
+generated_at: "2026-12-20T13:12:29.439Z"
 status: "repealed"
 ---
 

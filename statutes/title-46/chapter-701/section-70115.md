@@ -3,9 +3,9 @@ title: "Section 70115 - Long-range vessel tracking system"
 usc_title: 46
 usc_section: "70115"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70115"
-generated_at: "2026-12-20T13:11:22.028Z"
+generated_at: "2026-12-20T13:13:04.891Z"
 status: "active"
 ---
 

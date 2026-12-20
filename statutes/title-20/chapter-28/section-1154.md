@@ -3,9 +3,9 @@ title: "Section 1154 - Contract authority"
 usc_title: 20
 usc_section: "1154"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1154"
-generated_at: "2026-12-20T13:10:44.025Z"
+generated_at: "2026-12-20T13:12:27.316Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8 - Unemployment data relating to Americans of Spanish origin or
 usc_title: 29
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 8"
-generated_at: "2026-12-20T13:10:54.772Z"
+generated_at: "2026-12-20T13:12:38.703Z"
 status: "active"
 ---
 

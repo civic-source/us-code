@@ -3,9 +3,9 @@ title: "Section 2466 - Repealed. Pub. L. 104–227, title II, § 202(b), Oct. 2,
 usc_title: 16
 usc_section: "2466"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2466"
-generated_at: "2026-12-20T13:10:46.419Z"
+generated_at: "2026-12-20T13:12:29.640Z"
 status: "repealed"
 ---
 

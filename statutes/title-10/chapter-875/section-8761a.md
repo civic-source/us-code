@@ -3,9 +3,9 @@ title: "Section 8761a - Uniform clothing: sale to Naval Sea Cadet Corps"
 usc_title: 10
 usc_section: "8761a"
 chapter: 875
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8761a"
-generated_at: "2026-12-20T13:10:33.235Z"
+generated_at: "2026-12-20T13:12:16.712Z"
 status: "active"
 ---
 

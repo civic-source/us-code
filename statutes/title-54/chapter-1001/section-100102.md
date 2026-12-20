@@ -3,9 +3,9 @@ title: "Section 100102 - Definitions"
 usc_title: 54
 usc_section: "100102"
 chapter: 1001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100102"
-generated_at: "2026-12-20T13:11:26.050Z"
+generated_at: "2026-12-20T13:13:09.321Z"
 status: "active"
 ---
 

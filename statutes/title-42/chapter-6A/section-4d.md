@@ -3,9 +3,9 @@ title: "Section 4d - Repealed. Pub. L. 109–416, § 3(b)(1)–(3), Dec. 19, 200
 usc_title: 42
 usc_section: "4d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4d"
-generated_at: "2026-12-20T13:11:15.315Z"
+generated_at: "2026-12-20T13:12:58.785Z"
 status: "repealed"
 ---
 

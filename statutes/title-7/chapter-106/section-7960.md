@@ -3,9 +3,9 @@ title: "Section 7960 - Repeal of superseded price support authority and effect o
 usc_title: 7
 usc_section: "7960"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7960"
-generated_at: "2026-12-20T13:10:29.082Z"
+generated_at: "2026-12-20T13:12:12.808Z"
 status: "active"
 ---
 

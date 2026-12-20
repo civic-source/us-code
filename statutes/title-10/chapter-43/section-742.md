@@ -3,9 +3,9 @@ title: "Section 742 - Rank: warrant officers"
 usc_title: 10
 usc_section: "742"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 742"
-generated_at: "2026-12-20T13:10:32.321Z"
+generated_at: "2026-12-20T13:12:15.805Z"
 status: "active"
 ---
 

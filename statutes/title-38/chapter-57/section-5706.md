@@ -3,9 +3,9 @@ title: "Section 5706 - Veterans identification card"
 usc_title: 38
 usc_section: "5706"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5706"
-generated_at: "2026-12-20T13:11:06.804Z"
+generated_at: "2026-12-20T13:12:50.059Z"
 status: "active"
 ---
 

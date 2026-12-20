@@ -3,9 +3,9 @@ title: "Section 5123 - Preservation and inspection of records, and entry of prem
 usc_title: 26
 usc_section: "5123"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5123"
-generated_at: "2026-12-20T13:10:59.120Z"
+generated_at: "2026-12-20T13:12:42.582Z"
 status: "active"
 ---
 

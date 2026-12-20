@@ -3,9 +3,9 @@ title: "Section 45302 - Fees involving aircraft not providing air transportation
 usc_title: 49
 usc_section: "45302"
 chapter: 453
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 45302"
-generated_at: "2026-12-20T13:11:24.227Z"
+generated_at: "2026-12-20T13:13:07.722Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 460c - Repealed. Pub. L. 85–767, § 2 [19, 21, 23, 33], Aug. 2
 usc_title: 16
 usc_section: "460c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460c"
-generated_at: "2026-12-20T13:10:45.978Z"
+generated_at: "2026-12-20T13:12:29.201Z"
 status: "repealed"
 ---
 

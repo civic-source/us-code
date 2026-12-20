@@ -3,9 +3,9 @@ title: "Section 6143 - Modernization and consolidation of tritium recycling faci
 usc_title: 10
 usc_section: "6143"
 chapter: 602
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6143"
-generated_at: "2026-12-20T13:10:33.062Z"
+generated_at: "2026-12-20T13:12:16.539Z"
 status: "active"
 ---
 

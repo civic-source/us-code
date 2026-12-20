@@ -3,9 +3,9 @@ title: "Section 505 - Functions and powers vested in the Commandant"
 usc_title: 14
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 505"
-generated_at: "2026-12-20T13:10:35.341Z"
+generated_at: "2026-12-20T13:12:18.484Z"
 status: "active"
 ---
 

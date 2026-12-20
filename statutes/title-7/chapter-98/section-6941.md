@@ -3,9 +3,9 @@ title: "Section 6941 - Under Secretary of Agriculture for Rural Development"
 usc_title: 7
 usc_section: "6941"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6941"
-generated_at: "2026-12-20T13:10:29.029Z"
+generated_at: "2026-12-20T13:12:12.749Z"
 status: "active"
 ---
 

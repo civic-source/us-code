@@ -3,9 +3,9 @@ title: "Section 777 - Repealed. Pub. L. 114–74, title XI, § 1101(b)(1), Nov. 
 usc_title: 26
 usc_section: "777"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 777"
-generated_at: "2026-12-20T13:10:58.726Z"
+generated_at: "2026-12-20T13:12:42.205Z"
 status: "repealed"
 ---
 

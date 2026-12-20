@@ -3,9 +3,9 @@ title: "Section 10306 - Vulnerability disclosure policy and bug bounty program r
 usc_title: 22
 usc_section: "10306"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10306"
-generated_at: "2026-12-20T13:10:52.241Z"
+generated_at: "2026-12-20T13:12:35.411Z"
 status: "active"
 ---
 

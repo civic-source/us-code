@@ -3,9 +3,9 @@ title: "Section 1076f - TRICARE program: extension of coverage for certain membe
 usc_title: 10
 usc_section: "1076f"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1076f"
-generated_at: "2026-12-20T13:10:32.481Z"
+generated_at: "2026-12-20T13:12:15.942Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7212 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304
 usc_title: 42
 usc_section: "7212"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7212"
-generated_at: "2026-12-20T13:11:17.341Z"
+generated_at: "2026-12-20T13:13:00.725Z"
 status: "repealed"
 ---
 

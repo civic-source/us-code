@@ -3,9 +3,9 @@ title: "Section 7407 - Administrative provisions for section 7405 and 7406 appoi
 usc_title: 38
 usc_section: "7407"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7407"
-generated_at: "2026-12-20T13:11:06.845Z"
+generated_at: "2026-12-20T13:12:50.099Z"
 status: "active"
 ---
 

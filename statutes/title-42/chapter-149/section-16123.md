@@ -3,9 +3,9 @@ title: "Section 16123 - Federal procurement of stationary, portable, and micro f
 usc_title: 42
 usc_section: "16123"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16123"
-generated_at: "2026-12-20T13:11:17.816Z"
+generated_at: "2026-12-20T13:13:01.190Z"
 status: "active"
 ---
 

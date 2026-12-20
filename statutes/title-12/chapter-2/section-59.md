@@ -3,9 +3,9 @@ title: "Section 59 - Reduction of capital"
 usc_title: 12
 usc_section: "59"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 59"
-generated_at: "2026-12-20T13:10:36.528Z"
+generated_at: "2026-12-20T13:12:19.954Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 142f - Office of Technology Assessment; disbursement of funds, c
 usc_title: 2
 usc_section: "142f"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 142f"
-generated_at: "2026-12-20T13:10:23.426Z"
+generated_at: "2026-12-20T13:12:07.049Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10744 - Continuous carriage of freight"
 usc_title: 49
 usc_section: "10744"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 10744"
-generated_at: "2026-12-20T13:11:23.805Z"
+generated_at: "2026-12-20T13:13:07.335Z"
 status: "active"
 ---
 

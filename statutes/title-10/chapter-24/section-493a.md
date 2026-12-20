@@ -3,9 +3,9 @@ title: "Section 493a - Industrial base monitoring for B–21 and Sentinel progra
 usc_title: 10
 usc_section: "493a"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 493a"
-generated_at: "2026-12-20T13:10:32.258Z"
+generated_at: "2026-12-20T13:12:15.738Z"
 status: "active"
 ---
 

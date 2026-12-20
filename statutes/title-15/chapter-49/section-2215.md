@@ -3,9 +3,9 @@ title: "Section 2215 - Reports to Congress and President"
 usc_title: 15
 usc_section: "2215"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2215"
-generated_at: "2026-12-20T13:10:38.949Z"
+generated_at: "2026-12-20T13:12:22.227Z"
 status: "active"
 ---
 

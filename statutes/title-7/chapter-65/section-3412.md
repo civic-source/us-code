@@ -3,9 +3,9 @@ title: "Section 3412 - Investigations; power to subpena and take oaths and affir
 usc_title: 7
 usc_section: "3412"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3412"
-generated_at: "2026-12-20T13:10:28.959Z"
+generated_at: "2026-12-20T13:12:12.673Z"
 status: "active"
 ---
 

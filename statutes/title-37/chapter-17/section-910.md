@@ -3,9 +3,9 @@ title: "Section 910 - Replacement of lost income: involuntarily mobilized reserv
 usc_title: 37
 usc_section: "910"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 910"
-generated_at: "2026-12-20T13:11:05.379Z"
+generated_at: "2026-12-20T13:12:48.281Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 24710 - Long-distance routes"
 usc_title: 49
 usc_section: "24710"
 chapter: 247
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24710"
-generated_at: "2026-12-20T13:11:23.925Z"
+generated_at: "2026-12-20T13:13:07.429Z"
 status: "active"
 ---
 

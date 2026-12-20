@@ -3,9 +3,9 @@ title: "Section 9901 - Prohibition on transfer of personally identifiable sensit
 usc_title: 15
 usc_section: "9901"
 chapter: 123
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9901"
-generated_at: "2026-12-20T13:10:39.148Z"
+generated_at: "2026-12-20T13:12:22.428Z"
 status: "active"
 ---
 

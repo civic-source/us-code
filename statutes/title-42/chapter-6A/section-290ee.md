@@ -3,9 +3,9 @@ title: "Section 290ee - Opioid overdose reversal medication access, education, a
 usc_title: 42
 usc_section: "290ee"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 290ee"
-generated_at: "2026-12-20T13:11:15.546Z"
+generated_at: "2026-12-20T13:12:58.990Z"
 status: "active"
 ---
 

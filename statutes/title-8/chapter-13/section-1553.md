@@ -3,9 +3,9 @@ title: "Section 1553 - Assistant Commissioners and one District Director; compen
 usc_title: 8
 usc_section: "1553"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1553"
-generated_at: "2026-12-20T13:10:26.706Z"
+generated_at: "2026-12-20T13:12:10.280Z"
 status: "active"
 ---
 

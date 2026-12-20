@@ -3,9 +3,9 @@ title: "Section 3490 - Potential financial interests or impaired objectivity of 
 usc_title: 20
 usc_section: "3490"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3490"
-generated_at: "2026-12-20T13:10:44.142Z"
+generated_at: "2026-12-20T13:12:27.417Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 961 - Adjustments to basis of stock in controlled foreign corpor
 usc_title: 26
 usc_section: "961"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 961"
-generated_at: "2026-12-20T13:10:58.821Z"
+generated_at: "2026-12-20T13:12:42.295Z"
 status: "active"
 ---
 

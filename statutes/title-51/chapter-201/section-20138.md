@@ -3,9 +3,9 @@ title: "Section 20138 - Insurance and indemnification"
 usc_title: 51
 usc_section: "20138"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20138"
-generated_at: "2026-12-20T13:11:25.782Z"
+generated_at: "2026-12-20T13:13:09.518Z"
 status: "active"
 ---
 

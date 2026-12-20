@@ -3,9 +3,9 @@ title: "Section 1088 - Definitions"
 usc_title: 20
 usc_section: "1088"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1088"
-generated_at: "2026-12-20T13:10:43.959Z"
+generated_at: "2026-12-20T13:12:27.263Z"
 status: "active"
 ---
 

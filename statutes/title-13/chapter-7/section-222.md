@@ -3,9 +3,9 @@ title: "Section 222 - Giving suggestions or information with intent to cause ina
 usc_title: 13
 usc_section: "222"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 222"
-generated_at: "2026-12-20T13:10:35.079Z"
+generated_at: "2026-12-20T13:12:18.144Z"
 status: "active"
 ---
 

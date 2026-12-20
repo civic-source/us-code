@@ -3,9 +3,9 @@ title: "Section 634c - Additional duties of Office of Advocacy"
 usc_title: 15
 usc_section: "634c"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 634c"
-generated_at: "2026-12-20T13:10:38.690Z"
+generated_at: "2026-12-20T13:12:21.969Z"
 status: "active"
 ---
 

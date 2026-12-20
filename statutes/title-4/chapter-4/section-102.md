@@ -3,9 +3,9 @@ title: "Section 102 - Same; by whom administered"
 usc_title: 4
 usc_section: "102"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 102"
-generated_at: "2026-12-20T13:10:22.733Z"
+generated_at: "2026-12-20T13:12:06.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1174 - Separation pay upon involuntary discharge or release from
 usc_title: 10
 usc_section: "1174"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1174"
-generated_at: "2026-12-20T13:10:32.525Z"
+generated_at: "2026-12-20T13:12:15.987Z"
 status: "active"
 ---
 

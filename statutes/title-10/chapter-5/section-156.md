@@ -3,9 +3,9 @@ title: "Section 156 - Legal Counsel to the Chairman of the Joint Chiefs of Staff
 usc_title: 10
 usc_section: "156"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 156"
-generated_at: "2026-12-20T13:10:32.174Z"
+generated_at: "2026-12-20T13:12:15.652Z"
 status: "active"
 ---
 

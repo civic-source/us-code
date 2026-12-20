@@ -3,9 +3,9 @@ title: "Section 10 - Repealed. Pub. L. 95–95, title I, § 112(b)(1), Aug. 7, 1
 usc_title: 42
 usc_section: "10"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10"
-generated_at: "2026-12-20T13:11:16.770Z"
+generated_at: "2026-12-20T13:13:00.145Z"
 status: "repealed"
 ---
 

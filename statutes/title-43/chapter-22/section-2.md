@@ -3,9 +3,9 @@ title: "Section 2 - Rights of several roads through canyons"
 usc_title: 43
 usc_section: "2"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2"
-generated_at: "2026-12-20T13:11:09.368Z"
+generated_at: "2026-12-20T13:12:52.523Z"
 status: "active"
 ---
 

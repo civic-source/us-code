@@ -3,9 +3,9 @@ title: "Section 6303 - Unlawful activities"
 usc_title: 40
 usc_section: "6303"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6303"
-generated_at: "2026-12-20T13:11:07.254Z"
+generated_at: "2026-12-20T13:12:50.491Z"
 status: "active"
 ---
 

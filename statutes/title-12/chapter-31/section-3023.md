@@ -3,9 +3,9 @@ title: "Section 3023 - Appeal procedures applicable upon denial or restriction o
 usc_title: 12
 usc_section: "3023"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3023"
-generated_at: "2026-12-20T13:10:36.906Z"
+generated_at: "2026-12-20T13:12:20.333Z"
 status: "active"
 ---
 

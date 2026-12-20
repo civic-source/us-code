@@ -3,9 +3,9 @@ title: "Section 2239 - Repealed. Pub. L. 101–640, title IV, § 412(f), Nov. 28
 usc_title: 33
 usc_section: "2239"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2239"
-generated_at: "2026-12-20T13:11:03.101Z"
+generated_at: "2026-12-20T13:12:46.622Z"
 status: "repealed"
 ---
 

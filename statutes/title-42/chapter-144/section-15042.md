@@ -3,9 +3,9 @@ title: "Section 15042 - Allotments and payments"
 usc_title: 42
 usc_section: "15042"
 chapter: 144
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15042"
-generated_at: "2026-12-20T13:11:17.790Z"
+generated_at: "2026-12-20T13:13:01.164Z"
 status: "active"
 ---
 

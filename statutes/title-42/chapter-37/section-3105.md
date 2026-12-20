@@ -3,9 +3,9 @@ title: "Section 3105 - Powers and duties of Secretary"
 usc_title: 42
 usc_section: "3105"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3105"
-generated_at: "2026-12-20T13:11:16.989Z"
+generated_at: "2026-12-20T13:13:00.385Z"
 status: "active"
 ---
 

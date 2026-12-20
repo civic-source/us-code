@@ -3,9 +3,9 @@ title: "Section 1964 - Security systems for Capitol buildings and grounds"
 usc_title: 2
 usc_section: "1964"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1964"
-generated_at: "2026-12-20T13:10:23.545Z"
+generated_at: "2026-12-20T13:12:07.160Z"
 status: "active"
 ---
 

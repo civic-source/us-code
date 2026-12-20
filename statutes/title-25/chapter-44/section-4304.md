@@ -3,9 +3,9 @@ title: "Section 4304 - Native American trade and export promotion"
 usc_title: 25
 usc_section: "4304"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4304"
-generated_at: "2026-12-20T13:10:48.762Z"
+generated_at: "2026-12-20T13:12:33.383Z"
 status: "active"
 ---
 

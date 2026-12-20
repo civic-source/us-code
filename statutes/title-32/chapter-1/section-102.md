@@ -3,9 +3,9 @@ title: "Section 102 - General policy"
 usc_title: 32
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 102"
-generated_at: "2026-12-20T13:11:00.900Z"
+generated_at: "2026-12-20T13:12:44.168Z"
 status: "active"
 ---
 

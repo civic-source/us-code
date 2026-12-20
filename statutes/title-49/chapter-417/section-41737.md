@@ -3,9 +3,9 @@ title: "Section 41737 - Compensation guidelines, limitations, and claims"
 usc_title: 49
 usc_section: "41737"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41737"
-generated_at: "2026-12-20T13:11:24.106Z"
+generated_at: "2026-12-20T13:13:07.604Z"
 status: "active"
 ---
 

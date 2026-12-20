@@ -3,9 +3,9 @@ title: "Section 658c - Duties of Director; statements on bills and joint resolut
 usc_title: 2
 usc_section: "658c"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 658c"
-generated_at: "2026-12-20T13:10:23.475Z"
+generated_at: "2026-12-20T13:12:07.096Z"
 status: "active"
 ---
 

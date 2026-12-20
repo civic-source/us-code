@@ -3,9 +3,9 @@ title: "Section 8793 - Implementation"
 usc_title: 7
 usc_section: "8793"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8793"
-generated_at: "2026-12-20T13:10:29.112Z"
+generated_at: "2026-12-20T13:12:12.840Z"
 status: "active"
 ---
 

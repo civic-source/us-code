@@ -3,9 +3,9 @@ title: "Section 10287 - Funds available for appeals and expenses of representati
 usc_title: 34
 usc_section: "10287"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10287"
-generated_at: "2026-12-20T13:11:01.496Z"
+generated_at: "2026-12-20T13:12:45.551Z"
 status: "active"
 ---
 

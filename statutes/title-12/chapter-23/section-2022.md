@@ -3,9 +3,9 @@ title: "Section 2022 - Liens on stock"
 usc_title: 12
 usc_section: "2022"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2022"
-generated_at: "2026-12-20T13:10:36.854Z"
+generated_at: "2026-12-20T13:12:20.281Z"
 status: "active"
 ---
 

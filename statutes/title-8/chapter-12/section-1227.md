@@ -3,9 +3,9 @@ title: "Section 1227 - Deportable aliens"
 usc_title: 8
 usc_section: "1227"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1227"
-generated_at: "2026-12-20T13:10:26.634Z"
+generated_at: "2026-12-20T13:12:10.209Z"
 status: "active"
 ---
 

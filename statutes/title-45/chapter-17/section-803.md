@@ -3,9 +3,9 @@ title: "Section 803 - Repealed. Pub. L. 97–449, § 7(b), Jan. 12, 1983, 96 Sta
 usc_title: 45
 usc_section: "803"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 803"
-generated_at: "2026-12-20T13:11:18.335Z"
+generated_at: "2026-12-20T13:13:01.738Z"
 status: "repealed"
 ---
 

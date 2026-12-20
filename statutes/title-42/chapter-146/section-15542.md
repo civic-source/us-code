@@ -3,9 +3,9 @@ title: "Section 15542 - Transferred"
 usc_title: 42
 usc_section: "15542"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15542"
-generated_at: "2026-12-20T13:11:17.796Z"
+generated_at: "2026-12-20T13:13:01.170Z"
 status: "transferred"
 ---
 

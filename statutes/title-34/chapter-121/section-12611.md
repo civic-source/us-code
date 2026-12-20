@@ -3,9 +3,9 @@ title: "Section 12611 - Motor vehicle theft prevention program"
 usc_title: 34
 usc_section: "12611"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12611"
-generated_at: "2026-12-20T13:11:01.583Z"
+generated_at: "2026-12-20T13:12:45.641Z"
 status: "active"
 ---
 

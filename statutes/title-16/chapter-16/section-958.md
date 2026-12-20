@@ -3,9 +3,9 @@ title: "Section 958 - Cooperation with other agencies"
 usc_title: 16
 usc_section: "958"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 958"
-generated_at: "2026-12-20T13:10:46.240Z"
+generated_at: "2026-12-20T13:12:29.460Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 628 - Patents to entered but unpatented land"
 usc_title: 43
 usc_section: "628"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 628"
-generated_at: "2026-12-20T13:11:09.355Z"
+generated_at: "2026-12-20T13:12:52.510Z"
 status: "active"
 ---
 

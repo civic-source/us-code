@@ -3,9 +3,9 @@ title: "Section 230501 - Definition"
 usc_title: 36
 usc_section: "230501"
 chapter: 2305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 230501"
-generated_at: "2026-12-20T13:11:05.091Z"
+generated_at: "2026-12-20T13:12:48.846Z"
 status: "active"
 ---
 

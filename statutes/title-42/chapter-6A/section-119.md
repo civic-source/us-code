@@ -3,9 +3,9 @@ title: "Section 119 - Increasing transparency by removing gag clauses on price a
 usc_title: 42
 usc_section: "119"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 119"
-generated_at: "2026-12-20T13:11:15.751Z"
+generated_at: "2026-12-20T13:12:59.225Z"
 status: "active"
 ---
 

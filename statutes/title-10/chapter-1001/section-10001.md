@@ -3,9 +3,9 @@ title: "Section 10001 - Definition of State"
 usc_title: 10
 usc_section: "10001"
 chapter: 1001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10001"
-generated_at: "2026-12-20T13:10:33.314Z"
+generated_at: "2026-12-20T13:12:16.790Z"
 status: "active"
 ---
 

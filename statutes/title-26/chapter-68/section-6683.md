@@ -3,9 +3,9 @@ title: "Section 6683 - Repealed. Pub. L. 109–135, title IV, § 403(n)(3)(A), D
 usc_title: 26
 usc_section: "6683"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6683"
-generated_at: "2026-12-20T13:10:59.310Z"
+generated_at: "2026-12-20T13:12:42.771Z"
 status: "repealed"
 ---
 

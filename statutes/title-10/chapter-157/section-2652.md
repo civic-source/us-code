@@ -3,9 +3,9 @@ title: "Section 2652 - Prohibition on charge of certain tariffs on aircraft trav
 usc_title: 10
 usc_section: "2652"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2652"
-generated_at: "2026-12-20T13:10:32.784Z"
+generated_at: "2026-12-20T13:12:16.270Z"
 status: "active"
 ---
 

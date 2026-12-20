@@ -3,9 +3,9 @@ title: "Section 32707 - Administrative warrants"
 usc_title: 49
 usc_section: "32707"
 chapter: 327
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 32707"
-generated_at: "2026-12-20T13:11:24.015Z"
+generated_at: "2026-12-20T13:13:07.514Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1201 - Appointment of members of the Merit Systems Protection Bo
 usc_title: 5
 usc_section: "1201"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1201"
-generated_at: "2026-12-20T13:10:24.634Z"
+generated_at: "2026-12-20T13:12:08.199Z"
 status: "active"
 ---
 

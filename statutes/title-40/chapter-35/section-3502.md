@@ -3,9 +3,9 @@ title: "Section 3502 - Planned public works"
 usc_title: 40
 usc_section: "3502"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3502"
-generated_at: "2026-12-20T13:11:07.243Z"
+generated_at: "2026-12-20T13:12:50.481Z"
 status: "active"
 ---
 

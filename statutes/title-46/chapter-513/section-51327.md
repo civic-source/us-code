@@ -3,9 +3,9 @@ title: "Section 51327 - Sexual Assault Advisory Council"
 usc_title: 46
 usc_section: "51327"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51327"
-generated_at: "2026-12-20T13:11:21.944Z"
+generated_at: "2026-12-20T13:13:04.800Z"
 status: "active"
 ---
 

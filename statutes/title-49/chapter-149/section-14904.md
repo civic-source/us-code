@@ -3,9 +3,9 @@ title: "Section 14904 - Additional rate violations"
 usc_title: 49
 usc_section: "14904"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14904"
-generated_at: "2026-12-20T13:11:23.863Z"
+generated_at: "2026-12-20T13:13:07.365Z"
 status: "active"
 ---
 

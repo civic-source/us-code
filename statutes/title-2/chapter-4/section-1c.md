@@ -3,9 +3,9 @@ title: "Section 1c - Repealed. Pub. L. 95–26, title I, § 106(f), May 4, 1977,
 usc_title: 2
 usc_section: "1c"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1c"
-generated_at: "2026-12-20T13:10:23.413Z"
+generated_at: "2026-12-20T13:12:07.037Z"
 status: "repealed"
 ---
 

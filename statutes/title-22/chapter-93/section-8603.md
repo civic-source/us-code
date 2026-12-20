@@ -3,9 +3,9 @@ title: "Section 8603 - United States actions to assist in the defense of Israel 
 usc_title: 22
 usc_section: "8603"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8603"
-generated_at: "2026-12-20T13:10:52.177Z"
+generated_at: "2026-12-20T13:12:35.350Z"
 status: "active"
 ---
 

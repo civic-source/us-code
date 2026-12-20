@@ -3,9 +3,9 @@ title: "Section 531 - Requirements relating to naming of Department property"
 usc_title: 38
 usc_section: "531"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 531"
-generated_at: "2026-12-20T13:11:06.473Z"
+generated_at: "2026-12-20T13:12:49.738Z"
 status: "active"
 ---
 

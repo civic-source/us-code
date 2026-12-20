@@ -3,9 +3,9 @@ title: "Section 44 - Sale of transfers or copies of data"
 usc_title: 43
 usc_section: "44"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 44"
-generated_at: "2026-12-20T13:11:09.276Z"
+generated_at: "2026-12-20T13:12:52.426Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4502 - Tropical deforestation assessment and assistance"
 usc_title: 16
 usc_section: "4502"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4502"
-generated_at: "2026-12-20T13:10:46.499Z"
+generated_at: "2026-12-20T13:12:29.720Z"
 status: "active"
 ---
 

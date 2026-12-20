@@ -3,9 +3,9 @@ title: "Section 5032 - Repealed. Pub. L. 95–510, § 102(a), Oct. 24, 1978, 92 
 usc_title: 42
 usc_section: "5032"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5032"
-generated_at: "2026-12-20T13:11:17.120Z"
+generated_at: "2026-12-20T13:13:00.507Z"
 status: "repealed"
 ---
 

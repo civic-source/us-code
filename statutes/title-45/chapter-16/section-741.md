@@ -3,9 +3,9 @@ title: "Section 741 - Formation and structure"
 usc_title: 45
 usc_section: "741"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 741"
-generated_at: "2026-12-20T13:11:18.327Z"
+generated_at: "2026-12-20T13:13:01.731Z"
 status: "active"
 ---
 

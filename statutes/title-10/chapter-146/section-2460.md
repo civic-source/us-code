@@ -3,9 +3,9 @@ title: "Section 2460 - Definition of depot-level maintenance and repair"
 usc_title: 10
 usc_section: "2460"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2460"
-generated_at: "2026-12-20T13:10:32.750Z"
+generated_at: "2026-12-20T13:12:16.234Z"
 status: "active"
 ---
 

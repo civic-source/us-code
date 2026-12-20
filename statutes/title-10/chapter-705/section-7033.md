@@ -3,9 +3,9 @@ title: "Section 7033 - Chief of Staff"
 usc_title: 10
 usc_section: "7033"
 chapter: 705
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7033"
-generated_at: "2026-12-20T13:10:33.082Z"
+generated_at: "2026-12-20T13:12:16.561Z"
 status: "active"
 ---
 

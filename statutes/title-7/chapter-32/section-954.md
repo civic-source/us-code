@@ -3,9 +3,9 @@ title: "Section 954 - Grades and standards for classification"
 usc_title: 7
 usc_section: "954"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 954"
-generated_at: "2026-12-20T13:10:28.646Z"
+generated_at: "2026-12-20T13:12:12.344Z"
 status: "active"
 ---
 

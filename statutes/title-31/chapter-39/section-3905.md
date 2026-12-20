@@ -3,9 +3,9 @@ title: "Section 3905 - Payment provisions relating to construction contracts"
 usc_title: 31
 usc_section: "3905"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3905"
-generated_at: "2026-12-20T13:11:02.213Z"
+generated_at: "2026-12-20T13:12:45.024Z"
 status: "active"
 ---
 

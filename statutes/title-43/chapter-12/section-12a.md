@@ -3,9 +3,9 @@ title: "Section 12a - North San Diego County Area Water Recycling Project"
 usc_title: 43
 usc_section: "12a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 12a"
-generated_at: "2026-12-20T13:11:09.308Z"
+generated_at: "2026-12-20T13:12:52.466Z"
 status: "active"
 ---
 

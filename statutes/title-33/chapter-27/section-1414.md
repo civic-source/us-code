@@ -3,9 +3,9 @@ title: "Section 1414 - Permit conditions"
 usc_title: 33
 usc_section: "1414"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1414"
-generated_at: "2026-12-20T13:11:03.061Z"
+generated_at: "2026-12-20T13:12:46.583Z"
 status: "active"
 ---
 

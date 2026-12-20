@@ -3,9 +3,9 @@ title: "Section 1154 - Procurement of buoy chain"
 usc_title: 14
 usc_section: "1154"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1154"
-generated_at: "2026-12-20T13:10:35.360Z"
+generated_at: "2026-12-20T13:12:18.507Z"
 status: "active"
 ---
 

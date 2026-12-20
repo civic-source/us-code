@@ -3,9 +3,9 @@ title: "Section 50105 - Confidentiality of information"
 usc_title: 34
 usc_section: "50105"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50105"
-generated_at: "2026-12-20T13:11:01.649Z"
+generated_at: "2026-12-20T13:12:45.703Z"
 status: "active"
 ---
 

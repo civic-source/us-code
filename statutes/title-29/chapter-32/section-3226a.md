@@ -3,9 +3,9 @@ title: "Section 3226a - Re-enrollment in alternative school by high-school dropo
 usc_title: 29
 usc_section: "3226a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3226a"
-generated_at: "2026-12-20T13:10:55.010Z"
+generated_at: "2026-12-20T13:12:38.967Z"
 status: "active"
 ---
 

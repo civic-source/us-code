@@ -3,9 +3,9 @@ title: "Section 1035 - Sanitary operating practices in official plants"
 usc_title: 21
 usc_section: "1035"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1035"
-generated_at: "2026-12-20T13:10:50.214Z"
+generated_at: "2026-12-20T13:12:32.654Z"
 status: "active"
 ---
 

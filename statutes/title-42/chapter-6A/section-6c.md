@@ -3,9 +3,9 @@ title: "Section 6c - Repealed. Pub. L. 113–5, title II, § 205, Mar. 13, 2013,
 usc_title: 42
 usc_section: "6c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6c"
-generated_at: "2026-12-20T13:11:15.367Z"
+generated_at: "2026-12-20T13:12:58.810Z"
 status: "repealed"
 ---
 

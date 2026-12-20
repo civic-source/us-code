@@ -3,9 +3,9 @@ title: "Section 846 - Repealed. Pub. L. 95–281, § 1(b)(3), May 15, 1978, 92 S
 usc_title: 25
 usc_section: "846"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 846"
-generated_at: "2026-12-20T13:10:48.617Z"
+generated_at: "2026-12-20T13:12:33.241Z"
 status: "repealed"
 ---
 

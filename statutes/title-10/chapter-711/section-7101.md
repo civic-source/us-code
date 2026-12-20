@@ -3,9 +3,9 @@ title: "Section 7101 - Officers on active duty: minimum strength based on requir
 usc_title: 10
 usc_section: "7101"
 chapter: 711
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7101"
-generated_at: "2026-12-20T13:10:33.090Z"
+generated_at: "2026-12-20T13:12:16.568Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1400C - Repealed. Pub. L. 115–141, div. U, title IV, § 401(d)
 usc_title: 26
 usc_section: "1400C"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1400C"
-generated_at: "2026-12-20T13:10:58.905Z"
+generated_at: "2026-12-20T13:12:42.378Z"
 status: "repealed"
 ---
 

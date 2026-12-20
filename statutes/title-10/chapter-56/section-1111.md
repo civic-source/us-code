@@ -3,9 +3,9 @@ title: "Section 1111 - Establishment and purpose of Fund; definitions; authority
 usc_title: 10
 usc_section: "1111"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1111"
-generated_at: "2026-12-20T13:10:32.506Z"
+generated_at: "2026-12-20T13:12:15.969Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2601 - Findings"
 usc_title: 16
 usc_section: "2601"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2601"
-generated_at: "2026-12-20T13:10:46.420Z"
+generated_at: "2026-12-20T13:12:29.641Z"
 status: "active"
 ---
 

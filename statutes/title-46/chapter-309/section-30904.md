@@ -3,9 +3,9 @@ title: "Section 30904 - Exclusive remedy"
 usc_title: 46
 usc_section: "30904"
 chapter: 309
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30904"
-generated_at: "2026-12-20T13:11:21.898Z"
+generated_at: "2026-12-20T13:13:04.739Z"
 status: "active"
 ---
 

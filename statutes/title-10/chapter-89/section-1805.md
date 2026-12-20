@@ -3,9 +3,9 @@ title: "Section 1805 - Repealed. Pub. L. 104–106, div. A, title X, § 1061(a)(
 usc_title: 10
 usc_section: "1805"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1805"
-generated_at: "2026-12-20T13:10:32.647Z"
+generated_at: "2026-12-20T13:12:16.108Z"
 status: "repealed"
 ---
 

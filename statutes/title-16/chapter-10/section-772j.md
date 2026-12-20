@@ -3,9 +3,9 @@ title: "Section 772j - Repealed. Pub. L. 97–176, § 14, May 17, 1982, 96 Stat.
 usc_title: 16
 usc_section: "772j"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 772j"
-generated_at: "2026-12-20T13:10:46.183Z"
+generated_at: "2026-12-20T13:12:29.398Z"
 status: "repealed"
 ---
 

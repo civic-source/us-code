@@ -3,9 +3,9 @@ title: "Section 17116 - Industrial research and assessment centers"
 usc_title: 42
 usc_section: "17116"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17116"
-generated_at: "2026-12-20T13:11:17.873Z"
+generated_at: "2026-12-20T13:13:01.245Z"
 status: "active"
 ---
 

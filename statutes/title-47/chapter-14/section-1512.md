@@ -3,9 +3,9 @@ title: "Section 1512 - Relationship to Middle Class Tax Relief and Job Creation 
 usc_title: 47
 usc_section: "1512"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1512"
-generated_at: "2026-12-20T13:11:22.425Z"
+generated_at: "2026-12-20T13:13:03.574Z"
 status: "active"
 ---
 

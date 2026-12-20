@@ -3,9 +3,9 @@ title: "Section 1701y - National Homeownership Foundation"
 usc_title: 12
 usc_section: "1701y"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1701y"
-generated_at: "2026-12-20T13:10:36.649Z"
+generated_at: "2026-12-20T13:12:20.076Z"
 status: "active"
 ---
 

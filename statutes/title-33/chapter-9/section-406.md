@@ -3,9 +3,9 @@ title: "Section 406 - Penalty for wrongful construction of bridges, piers, etc.;
 usc_title: 33
 usc_section: "406"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 406"
-generated_at: "2026-12-20T13:11:02.902Z"
+generated_at: "2026-12-20T13:12:46.396Z"
 status: "active"
 ---
 

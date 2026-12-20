@@ -3,9 +3,9 @@ title: "Section 154 - National Mediation Board"
 usc_title: 45
 usc_section: "154"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 154"
-generated_at: "2026-12-20T13:11:18.283Z"
+generated_at: "2026-12-20T13:13:01.680Z"
 status: "active"
 ---
 

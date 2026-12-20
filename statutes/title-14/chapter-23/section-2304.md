@@ -3,9 +3,9 @@ title: "Section 2304 - Compulsory retirement at age of sixty-two"
 usc_title: 14
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2304"
-generated_at: "2026-12-20T13:10:35.380Z"
+generated_at: "2026-12-20T13:12:18.524Z"
 status: "active"
 ---
 

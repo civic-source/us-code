@@ -3,9 +3,9 @@ title: "Section 1411a - Omitted"
 usc_title: 42
 usc_section: "1411a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1411a"
-generated_at: "2026-12-20T13:11:16.605Z"
+generated_at: "2026-12-20T13:12:59.987Z"
 status: "omitted"
 ---
 

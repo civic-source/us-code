@@ -3,9 +3,9 @@ title: "Section 1706e - Repealed. Pub. L. 101–625, title II, § 289(b), Nov. 2
 usc_title: 12
 usc_section: "1706e"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1706e"
-generated_at: "2026-12-20T13:10:36.661Z"
+generated_at: "2026-12-20T13:12:20.089Z"
 status: "repealed"
 ---
 

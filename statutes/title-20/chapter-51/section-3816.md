@@ -3,9 +3,9 @@ title: "Section 3816 - Repealed. Pub. L. 100–297, title I, § 1003(a), Apr. 28
 usc_title: 20
 usc_section: "3816"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3816"
-generated_at: "2026-12-20T13:10:44.145Z"
+generated_at: "2026-12-20T13:12:27.420Z"
 status: "repealed"
 ---
 

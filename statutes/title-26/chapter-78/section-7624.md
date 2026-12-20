@@ -3,9 +3,9 @@ title: "Section 7624 - Reimbursement to State and local law enforcement agencies
 usc_title: 26
 usc_section: "7624"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7624"
-generated_at: "2026-12-20T13:10:59.375Z"
+generated_at: "2026-12-20T13:12:42.831Z"
 status: "active"
 ---
 

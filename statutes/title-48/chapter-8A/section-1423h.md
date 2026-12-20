@@ -3,9 +3,9 @@ title: "Section 1423h - Regular and special sessions"
 usc_title: 48
 usc_section: "1423h"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1423h"
-generated_at: "2026-12-20T13:11:20.115Z"
+generated_at: "2026-12-20T13:13:03.833Z"
 status: "active"
 ---
 

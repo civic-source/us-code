@@ -3,9 +3,9 @@ title: "Section 4956 - Distribution"
 usc_title: 10
 usc_section: "4956"
 chapter: 388
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4956"
-generated_at: "2026-12-20T13:10:33.044Z"
+generated_at: "2026-12-20T13:12:16.524Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47533 - Relationship to other laws"
 usc_title: 49
 usc_section: "47533"
 chapter: 475
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47533"
-generated_at: "2026-12-20T13:11:24.293Z"
+generated_at: "2026-12-20T13:13:07.800Z"
 status: "active"
 ---
 

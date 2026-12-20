@@ -3,9 +3,9 @@ title: "Section 1455 - Procedure for removal of criminal prosecutions"
 usc_title: 28
 usc_section: "1455"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1455"
-generated_at: "2026-12-20T13:10:54.100Z"
+generated_at: "2026-12-20T13:12:37.492Z"
 status: "active"
 ---
 

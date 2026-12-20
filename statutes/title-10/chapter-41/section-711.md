@@ -3,9 +3,9 @@ title: "Section 711 - Senior members of Military Staff Committee of United Natio
 usc_title: 10
 usc_section: "711"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 711"
-generated_at: "2026-12-20T13:10:32.317Z"
+generated_at: "2026-12-20T13:12:15.802Z"
 status: "active"
 ---
 

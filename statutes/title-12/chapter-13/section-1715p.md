@@ -3,9 +3,9 @@ title: "Section 1715p - Insurance of advances under open-end mortgages; payment 
 usc_title: 12
 usc_section: "1715p"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1715p"
-generated_at: "2026-12-20T13:10:36.686Z"
+generated_at: "2026-12-20T13:12:20.114Z"
 status: "active"
 ---
 

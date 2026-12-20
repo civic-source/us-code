@@ -3,9 +3,9 @@ title: "Section 9507 - Control of expenditures"
 usc_title: 40
 usc_section: "9507"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 9507"
-generated_at: "2026-12-20T13:11:07.277Z"
+generated_at: "2026-12-20T13:12:50.515Z"
 status: "active"
 ---
 

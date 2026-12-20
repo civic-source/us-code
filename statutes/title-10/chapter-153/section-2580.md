@@ -3,9 +3,9 @@ title: "Section 2580 - Donation of excess chapel property"
 usc_title: 10
 usc_section: "2580"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2580"
-generated_at: "2026-12-20T13:10:32.773Z"
+generated_at: "2026-12-20T13:12:16.260Z"
 status: "active"
 ---
 

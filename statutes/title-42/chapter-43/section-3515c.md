@@ -3,9 +3,9 @@ title: "Section 3515c - Offset against Federal payments to States for provision 
 usc_title: 42
 usc_section: "3515c"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3515c"
-generated_at: "2026-12-20T13:11:17.014Z"
+generated_at: "2026-12-20T13:13:00.406Z"
 status: "active"
 ---
 

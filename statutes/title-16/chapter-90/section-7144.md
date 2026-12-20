@@ -3,9 +3,9 @@ title: "Section 7144 - Termination of authority"
 usc_title: 16
 usc_section: "7144"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7144"
-generated_at: "2026-12-20T13:10:46.556Z"
+generated_at: "2026-12-20T13:12:29.783Z"
 status: "active"
 ---
 

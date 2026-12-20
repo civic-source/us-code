@@ -3,9 +3,9 @@ title: "Section 2641b - Space-available travel on Department of Defense aircraft
 usc_title: 10
 usc_section: "2641b"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2641b"
-generated_at: "2026-12-20T13:10:32.781Z"
+generated_at: "2026-12-20T13:12:16.267Z"
 status: "active"
 ---
 

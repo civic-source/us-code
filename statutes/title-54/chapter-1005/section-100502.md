@@ -3,9 +3,9 @@ title: "Section 100502 - General management plans"
 usc_title: 54
 usc_section: "100502"
 chapter: 1005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100502"
-generated_at: "2026-12-20T13:11:26.051Z"
+generated_at: "2026-12-20T13:13:09.322Z"
 status: "active"
 ---
 

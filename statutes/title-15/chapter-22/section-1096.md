@@ -3,9 +3,9 @@ title: "Section 1096 - Registration on supplemental register not used to stop im
 usc_title: 15
 usc_section: "1096"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1096"
-generated_at: "2026-12-20T13:10:38.823Z"
+generated_at: "2026-12-20T13:12:22.100Z"
 status: "active"
 ---
 

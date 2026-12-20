@@ -3,9 +3,9 @@ title: "Section 2261 - Authorization of appropriations"
 usc_title: 22
 usc_section: "2261"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2261"
-generated_at: "2026-12-20T13:10:51.764Z"
+generated_at: "2026-12-20T13:12:34.930Z"
 status: "active"
 ---
 

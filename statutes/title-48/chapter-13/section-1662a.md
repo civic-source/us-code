@@ -3,9 +3,9 @@ title: "Section 1662a - Repealed. Pub. L. 118–232, § 1, Jan. 4, 2025, 138 Sta
 usc_title: 48
 usc_section: "1662a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1662a"
-generated_at: "2026-12-20T13:11:20.130Z"
+generated_at: "2026-12-20T13:13:03.851Z"
 status: "repealed"
 ---
 

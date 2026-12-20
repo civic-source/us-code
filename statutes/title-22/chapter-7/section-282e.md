@@ -3,9 +3,9 @@ title: "Section 282e - Payment of subscriptions to Corporation by United States;
 usc_title: 22
 usc_section: "282e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 282e"
-generated_at: "2026-12-20T13:10:51.592Z"
+generated_at: "2026-12-20T13:12:34.763Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 55103 - Transportation of passengers"
 usc_title: 46
 usc_section: "55103"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 55103"
-generated_at: "2026-12-20T13:11:21.986Z"
+generated_at: "2026-12-20T13:13:04.845Z"
 status: "active"
 ---
 

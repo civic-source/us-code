@@ -3,9 +3,9 @@ title: "Section 2778a - Exportation of uranium depleted in the isotope 235"
 usc_title: 22
 usc_section: "2778a"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2778a"
-generated_at: "2026-12-20T13:10:51.935Z"
+generated_at: "2026-12-20T13:12:35.127Z"
 status: "active"
 ---
 

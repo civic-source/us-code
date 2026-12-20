@@ -3,9 +3,9 @@ title: "Section 1604 - Disclosure guidelines"
 usc_title: 15
 usc_section: "1604"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1604"
-generated_at: "2026-12-20T13:10:38.865Z"
+generated_at: "2026-12-20T13:12:22.142Z"
 status: "active"
 ---
 

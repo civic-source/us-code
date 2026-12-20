@@ -3,9 +3,9 @@ title: "Section 3057k - “Native Hawaiian” defined"
 usc_title: 42
 usc_section: "3057k"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3057k"
-generated_at: "2026-12-20T13:11:16.984Z"
+generated_at: "2026-12-20T13:13:00.380Z"
 status: "active"
 ---
 

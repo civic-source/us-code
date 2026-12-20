@@ -3,9 +3,9 @@ title: "Section 47303 - Training foreign citizens"
 usc_title: 49
 usc_section: "47303"
 chapter: 473
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47303"
-generated_at: "2026-12-20T13:11:24.286Z"
+generated_at: "2026-12-20T13:13:07.794Z"
 status: "active"
 ---
 

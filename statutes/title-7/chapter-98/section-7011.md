@@ -3,9 +3,9 @@ title: "Section 7011 - Successorship provisions relating to bargaining units and
 usc_title: 7
 usc_section: "7011"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7011"
-generated_at: "2026-12-20T13:10:29.034Z"
+generated_at: "2026-12-20T13:12:12.755Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2719d - Language incentive pay for civil service employees"
 usc_title: 22
 usc_section: "2719d"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2719d"
-generated_at: "2026-12-20T13:10:51.904Z"
+generated_at: "2026-12-20T13:12:35.098Z"
 status: "active"
 ---
 

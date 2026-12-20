@@ -3,9 +3,9 @@ title: "Section 2911 - Disclosure requirement for official business conducted us
 usc_title: 44
 usc_section: "2911"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2911"
-generated_at: "2026-12-20T13:11:09.796Z"
+generated_at: "2026-12-20T13:12:52.887Z"
 status: "active"
 ---
 

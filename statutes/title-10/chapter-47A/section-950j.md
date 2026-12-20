@@ -3,9 +3,9 @@ title: "Section 950j - Finality of proceedings, findings, and sentences"
 usc_title: 10
 usc_section: "950j"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 950j"
-generated_at: "2026-12-20T13:10:32.409Z"
+generated_at: "2026-12-20T13:12:15.871Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2032 - Automated data processing and information retrieval syste
 usc_title: 7
 usc_section: "2032"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2032"
-generated_at: "2026-12-20T13:10:28.879Z"
+generated_at: "2026-12-20T13:12:12.589Z"
 status: "active"
 ---
 

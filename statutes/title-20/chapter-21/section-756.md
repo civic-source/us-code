@@ -3,9 +3,9 @@ title: "Section 756 - Omitted"
 usc_title: 20
 usc_section: "756"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 756"
-generated_at: "2026-12-20T13:10:43.765Z"
+generated_at: "2026-12-20T13:12:27.107Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14502 - Special selection boards: correction of errors"
 usc_title: 10
 usc_section: "14502"
 chapter: 1407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14502"
-generated_at: "2026-12-20T13:10:33.373Z"
+generated_at: "2026-12-20T13:12:16.847Z"
 status: "active"
 ---
 

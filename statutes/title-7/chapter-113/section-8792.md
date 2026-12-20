@@ -3,9 +3,9 @@ title: "Section 8792 - Geographically disadvantaged farmers and ranchers"
 usc_title: 7
 usc_section: "8792"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8792"
-generated_at: "2026-12-20T13:10:29.112Z"
+generated_at: "2026-12-20T13:12:12.840Z"
 status: "active"
 ---
 

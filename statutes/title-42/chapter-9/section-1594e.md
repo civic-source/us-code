@@ -3,9 +3,9 @@ title: "Section 1594e - Definitions"
 usc_title: 42
 usc_section: "1594e"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1594e"
-generated_at: "2026-12-20T13:11:16.709Z"
+generated_at: "2026-12-20T13:13:00.085Z"
 status: "active"
 ---
 

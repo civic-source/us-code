@@ -3,9 +3,9 @@ title: "Section 1301 - Importing or transporting lottery tickets"
 usc_title: 18
 usc_section: "1301"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1301"
-generated_at: "2026-12-20T13:10:41.314Z"
+generated_at: "2026-12-20T13:12:24.708Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1063 - Opposition to registration"
 usc_title: 15
 usc_section: "1063"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1063"
-generated_at: "2026-12-20T13:10:38.818Z"
+generated_at: "2026-12-20T13:12:22.096Z"
 status: "active"
 ---
 

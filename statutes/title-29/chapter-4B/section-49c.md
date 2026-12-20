@@ -3,9 +3,9 @@ title: "Section 49c - Acceptance by States; creation of State agencies"
 usc_title: 29
 usc_section: "49c"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 49c"
-generated_at: "2026-12-20T13:10:54.776Z"
+generated_at: "2026-12-20T13:12:38.716Z"
 status: "active"
 ---
 

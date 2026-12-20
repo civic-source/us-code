@@ -3,9 +3,9 @@ title: "Section 2811 - Repealed. Pub. L. 100–242, title V, § 565(b), Feb. 5, 
 usc_title: 12
 usc_section: "2811"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2811"
-generated_at: "2026-12-20T13:10:36.902Z"
+generated_at: "2026-12-20T13:12:20.329Z"
 status: "repealed"
 ---
 

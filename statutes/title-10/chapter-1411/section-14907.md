@@ -3,9 +3,9 @@ title: "Section 14907 - Army National Guard of the United States and Air Nationa
 usc_title: 10
 usc_section: "14907"
 chapter: 1411
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14907"
-generated_at: "2026-12-20T13:10:33.377Z"
+generated_at: "2026-12-20T13:12:16.852Z"
 status: "active"
 ---
 

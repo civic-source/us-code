@@ -3,9 +3,9 @@ title: "Section 670g - Wildlife, fish, and game conservation and rehabilitation 
 usc_title: 16
 usc_section: "670g"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 670g"
-generated_at: "2026-12-20T13:10:46.146Z"
+generated_at: "2026-12-20T13:12:29.361Z"
 status: "active"
 ---
 

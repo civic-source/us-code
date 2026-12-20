@@ -3,9 +3,9 @@ title: "Section 282c - Public access to funded investigators’ final manuscript
 usc_title: 42
 usc_section: "282c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 282c"
-generated_at: "2026-12-20T13:11:15.462Z"
+generated_at: "2026-12-20T13:12:58.908Z"
 status: "active"
 ---
 

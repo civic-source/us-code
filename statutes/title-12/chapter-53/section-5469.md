@@ -3,9 +3,9 @@ title: "Section 5469 - Rulemaking"
 usc_title: 12
 usc_section: "5469"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5469"
-generated_at: "2026-12-20T13:10:37.016Z"
+generated_at: "2026-12-20T13:12:20.447Z"
 status: "active"
 ---
 

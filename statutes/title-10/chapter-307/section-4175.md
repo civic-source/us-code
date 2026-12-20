@@ -3,9 +3,9 @@ title: "Section 4175 - Use of test and evaluation installations by commercial en
 usc_title: 10
 usc_section: "4175"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4175"
-generated_at: "2026-12-20T13:10:32.979Z"
+generated_at: "2026-12-20T13:12:16.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1379b - Wheat marketing allocation; amount; national allocation 
 usc_title: 7
 usc_section: "1379b"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1379b"
-generated_at: "2026-12-20T13:10:28.678Z"
+generated_at: "2026-12-20T13:12:12.377Z"
 status: "active"
 ---
 

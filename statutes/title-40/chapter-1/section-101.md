@@ -3,9 +3,9 @@ title: "Section 101 - Purpose"
 usc_title: 40
 usc_section: "101"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 101"
-generated_at: "2026-12-20T13:11:07.185Z"
+generated_at: "2026-12-20T13:12:50.420Z"
 status: "active"
 ---
 

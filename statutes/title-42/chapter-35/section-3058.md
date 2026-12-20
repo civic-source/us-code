@@ -3,9 +3,9 @@ title: "Section 3058 - Establishment"
 usc_title: 42
 usc_section: "3058"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3058"
-generated_at: "2026-12-20T13:11:16.985Z"
+generated_at: "2026-12-20T13:13:00.380Z"
 status: "active"
 ---
 

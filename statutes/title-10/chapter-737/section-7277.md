@@ -3,9 +3,9 @@ title: "Section 7277 - Medal of honor; distinguished-service cross; distinguishe
 usc_title: 10
 usc_section: "7277"
 chapter: 737
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7277"
-generated_at: "2026-12-20T13:10:33.100Z"
+generated_at: "2026-12-20T13:12:16.576Z"
 status: "active"
 ---
 

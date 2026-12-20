@@ -3,9 +3,9 @@ title: "Section 115 - Scope of exclusive rights in nondramatic musical works: Co
 usc_title: 17
 usc_section: "115"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 115"
-generated_at: "2026-12-20T13:10:40.530Z"
+generated_at: "2026-12-20T13:12:23.918Z"
 status: "active"
 ---
 

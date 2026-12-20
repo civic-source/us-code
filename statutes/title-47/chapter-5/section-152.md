@@ -3,9 +3,9 @@ title: "Section 152 - Application of chapter"
 usc_title: 47
 usc_section: "152"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 152"
-generated_at: "2026-12-20T13:11:22.307Z"
+generated_at: "2026-12-20T13:13:03.419Z"
 status: "active"
 ---
 

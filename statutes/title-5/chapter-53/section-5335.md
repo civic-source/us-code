@@ -3,9 +3,9 @@ title: "Section 5335 - Periodic step-increases"
 usc_title: 5
 usc_section: "5335"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5335"
-generated_at: "2026-12-20T13:10:24.755Z"
+generated_at: "2026-12-20T13:12:08.319Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2838 - Leasing of military family housing to Secretary of Defens
 usc_title: 10
 usc_section: "2838"
 chapter: 169
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2838"
-generated_at: "2026-12-20T13:10:32.860Z"
+generated_at: "2026-12-20T13:12:16.343Z"
 status: "active"
 ---
 

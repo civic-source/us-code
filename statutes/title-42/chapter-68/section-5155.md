@@ -3,9 +3,9 @@ title: "Section 5155 - Duplication of benefits"
 usc_title: 42
 usc_section: "5155"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5155"
-generated_at: "2026-12-20T13:11:17.146Z"
+generated_at: "2026-12-20T13:13:00.534Z"
 status: "active"
 ---
 

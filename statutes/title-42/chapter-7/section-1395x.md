@@ -3,9 +3,9 @@ title: "Section 1395x - Definitions"
 usc_title: 42
 usc_section: "1395x"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395x"
-generated_at: "2026-12-20T13:11:16.267Z"
+generated_at: "2026-12-20T13:12:59.721Z"
 status: "active"
 ---
 

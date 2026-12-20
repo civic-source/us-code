@@ -3,9 +3,9 @@ title: "Section 671 - Establishment; Associate Administrator; appointment and co
 usc_title: 15
 usc_section: "671"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 671"
-generated_at: "2026-12-20T13:10:38.764Z"
+generated_at: "2026-12-20T13:12:22.042Z"
 status: "active"
 ---
 

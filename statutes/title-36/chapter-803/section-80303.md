@@ -3,9 +3,9 @@ title: "Section 80303 - Governing body"
 usc_title: 36
 usc_section: "80303"
 chapter: 803
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 80303"
-generated_at: "2026-12-20T13:11:05.005Z"
+generated_at: "2026-12-20T13:12:48.761Z"
 status: "active"
 ---
 

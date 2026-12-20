@@ -3,9 +3,9 @@ title: "Section 10102 - Interference with freedom of elections"
 usc_title: 52
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 10102"
-generated_at: "2026-12-20T13:11:25.596Z"
+generated_at: "2026-12-20T13:13:09.124Z"
 status: "active"
 ---
 

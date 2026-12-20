@@ -3,9 +3,9 @@ title: "Section 283r - National Science Advisory Board for Biosecurity"
 usc_title: 42
 usc_section: "283r"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 283r"
-generated_at: "2026-12-20T13:11:15.469Z"
+generated_at: "2026-12-20T13:12:58.913Z"
 status: "active"
 ---
 

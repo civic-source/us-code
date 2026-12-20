@@ -3,9 +3,9 @@ title: "Section 19404 - Applicability"
 usc_title: 42
 usc_section: "19404"
 chapter: 164
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19404"
-generated_at: "2026-12-20T13:11:17.960Z"
+generated_at: "2026-12-20T13:13:01.341Z"
 status: "active"
 ---
 

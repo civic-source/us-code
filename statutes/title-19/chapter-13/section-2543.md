@@ -3,9 +3,9 @@ title: "Section 2543 - Representation of United States interests before internat
 usc_title: 19
 usc_section: "2543"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2543"
-generated_at: "2026-12-20T13:10:42.387Z"
+generated_at: "2026-12-20T13:12:25.788Z"
 status: "active"
 ---
 

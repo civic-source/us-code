@@ -3,9 +3,9 @@ title: "Section 3 - Vacancy in office of Chief Justice; disability"
 usc_title: 28
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 3"
-generated_at: "2026-12-20T13:10:53.962Z"
+generated_at: "2026-12-20T13:12:37.361Z"
 status: "active"
 ---
 

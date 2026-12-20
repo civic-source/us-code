@@ -3,9 +3,9 @@ title: "Section 1444 - Regulations; determinations"
 usc_title: 10
 usc_section: "1444"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1444"
-generated_at: "2026-12-20T13:10:32.561Z"
+generated_at: "2026-12-20T13:12:16.025Z"
 status: "active"
 ---
 

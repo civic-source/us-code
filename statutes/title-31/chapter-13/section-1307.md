@@ -3,9 +3,9 @@ title: "Section 1307 - Public building construction"
 usc_title: 31
 usc_section: "1307"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1307"
-generated_at: "2026-12-20T13:11:02.141Z"
+generated_at: "2026-12-20T13:12:44.950Z"
 status: "active"
 ---
 

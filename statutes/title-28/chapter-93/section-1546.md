@@ -3,9 +3,9 @@ title: "Section 1546 - Repealed. Pub. L. 97–164, title I, § 134, Apr. 2, 1982
 usc_title: 28
 usc_section: "1546"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1546"
-generated_at: "2026-12-20T13:10:54.104Z"
+generated_at: "2026-12-20T13:12:37.496Z"
 status: "repealed"
 ---
 

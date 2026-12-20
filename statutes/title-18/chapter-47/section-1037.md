@@ -3,9 +3,9 @@ title: "Section 1037 - Fraud and related activity in connection with electronic 
 usc_title: 18
 usc_section: "1037"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1037"
-generated_at: "2026-12-20T13:10:41.305Z"
+generated_at: "2026-12-20T13:12:24.696Z"
 status: "active"
 ---
 

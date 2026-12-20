@@ -3,9 +3,9 @@ title: "Section 7612 - HIV/AIDS response Coordinator"
 usc_title: 22
 usc_section: "7612"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7612"
-generated_at: "2026-12-20T13:10:52.132Z"
+generated_at: "2026-12-20T13:12:35.318Z"
 status: "active"
 ---
 

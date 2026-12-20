@@ -3,9 +3,9 @@ title: "Section 1026 - Repealed. Pub. L. 94–136, title VI, § 601, Nov. 28, 19
 usc_title: 15
 usc_section: "1026"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1026"
-generated_at: "2026-12-20T13:10:38.811Z"
+generated_at: "2026-12-20T13:12:22.091Z"
 status: "repealed"
 ---
 

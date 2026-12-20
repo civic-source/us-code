@@ -3,9 +3,9 @@ title: "Section 1481 - Violations; penalties"
 usc_title: 33
 usc_section: "1481"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1481"
-generated_at: "2026-12-20T13:11:03.069Z"
+generated_at: "2026-12-20T13:12:46.588Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3238 - Annual reports on influence operations and campaigns in t
 usc_title: 50
 usc_section: "3238"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3238"
-generated_at: "2026-12-20T13:11:21.120Z"
+generated_at: "2026-12-20T13:13:05.801Z"
 status: "active"
 ---
 

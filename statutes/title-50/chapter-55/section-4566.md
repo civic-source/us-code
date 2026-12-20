@@ -3,9 +3,9 @@ title: "Section 4566 - Prohibition on purchase of United States defense contract
 usc_title: 50
 usc_section: "4566"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4566"
-generated_at: "2026-12-20T13:11:21.231Z"
+generated_at: "2026-12-20T13:13:05.911Z"
 status: "active"
 ---
 

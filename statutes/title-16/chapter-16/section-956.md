@@ -3,9 +3,9 @@ title: "Section 956 - Inspection of returns, records, or other reports"
 usc_title: 16
 usc_section: "956"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 956"
-generated_at: "2026-12-20T13:10:46.240Z"
+generated_at: "2026-12-20T13:12:29.459Z"
 status: "active"
 ---
 

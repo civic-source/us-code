@@ -3,9 +3,9 @@ title: "Section 12242 - Warrant officers: promotion"
 usc_title: 10
 usc_section: "12242"
 chapter: 1207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12242"
-generated_at: "2026-12-20T13:10:33.343Z"
+generated_at: "2026-12-20T13:12:16.818Z"
 status: "active"
 ---
 

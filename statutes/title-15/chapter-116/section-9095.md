@@ -3,9 +3,9 @@ title: "Section 9095 - Protection of collective bargaining agreements"
 usc_title: 15
 usc_section: "9095"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9095"
-generated_at: "2026-12-20T13:10:39.134Z"
+generated_at: "2026-12-20T13:12:22.414Z"
 status: "active"
 ---
 

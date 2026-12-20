@@ -3,9 +3,9 @@ title: "Section 666e - Administration of acquired lands"
 usc_title: 16
 usc_section: "666e"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 666e"
-generated_at: "2026-12-20T13:10:46.129Z"
+generated_at: "2026-12-20T13:12:29.346Z"
 status: "active"
 ---
 

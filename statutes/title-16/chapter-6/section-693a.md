@@ -3,9 +3,9 @@ title: "Section 693a - Rules and regulations for administration of Ouachita Nati
 usc_title: 16
 usc_section: "693a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 693a"
-generated_at: "2026-12-20T13:10:46.151Z"
+generated_at: "2026-12-20T13:12:29.366Z"
 status: "active"
 ---
 

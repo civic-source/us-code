@@ -3,9 +3,9 @@ title: "Section 8595 - United States Naval Community College: establishment and 
 usc_title: 10
 usc_section: "8595"
 chapter: 859
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8595"
-generated_at: "2026-12-20T13:10:33.209Z"
+generated_at: "2026-12-20T13:12:16.684Z"
 status: "active"
 ---
 

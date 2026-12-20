@@ -3,9 +3,9 @@ title: "Section 3657a - Quarters allowances"
 usc_title: 22
 usc_section: "3657a"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3657a"
-generated_at: "2026-12-20T13:10:51.967Z"
+generated_at: "2026-12-20T13:12:35.161Z"
 status: "active"
 ---
 

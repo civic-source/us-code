@@ -3,9 +3,9 @@ title: "Section 54a - Certain Federal and State regulations deemed statutory aut
 usc_title: 45
 usc_section: "54a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 54a"
-generated_at: "2026-12-20T13:11:18.275Z"
+generated_at: "2026-12-20T13:13:01.677Z"
 status: "active"
 ---
 

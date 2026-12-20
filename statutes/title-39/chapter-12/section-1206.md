@@ -3,9 +3,9 @@ title: "Section 1206 - Collective-bargaining agreements"
 usc_title: 39
 usc_section: "1206"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 1206"
-generated_at: "2026-12-20T13:11:04.537Z"
+generated_at: "2026-12-20T13:12:47.915Z"
 status: "active"
 ---
 

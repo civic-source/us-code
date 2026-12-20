@@ -3,9 +3,9 @@ title: "Section 20234 - Opportunities for consideration for promotion"
 usc_title: 10
 usc_section: "20234"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20234"
-generated_at: "2026-12-20T13:10:33.396Z"
+generated_at: "2026-12-20T13:12:16.876Z"
 status: "active"
 ---
 

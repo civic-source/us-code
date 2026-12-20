@@ -3,9 +3,9 @@ title: "Section 139J - Certain contributions to Trump accounts"
 usc_title: 26
 usc_section: "139J"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 139J"
-generated_at: "2026-12-20T13:10:58.328Z"
+generated_at: "2026-12-20T13:12:41.840Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80501 - Damage to transported property"
 usc_title: 49
 usc_section: "80501"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 80501"
-generated_at: "2026-12-20T13:11:24.345Z"
+generated_at: "2026-12-20T13:13:07.848Z"
 status: "active"
 ---
 

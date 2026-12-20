@@ -3,9 +3,9 @@ title: "Section 4714 - Ballast water management demonstration program"
 usc_title: 16
 usc_section: "4714"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4714"
-generated_at: "2026-12-20T13:10:46.504Z"
+generated_at: "2026-12-20T13:12:29.723Z"
 status: "active"
 ---
 

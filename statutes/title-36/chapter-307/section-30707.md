@@ -3,9 +3,9 @@ title: "Section 30707 - Restrictions"
 usc_title: 36
 usc_section: "30707"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 30707"
-generated_at: "2026-12-20T13:11:04.978Z"
+generated_at: "2026-12-20T13:12:48.733Z"
 status: "active"
 ---
 

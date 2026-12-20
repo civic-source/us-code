@@ -3,9 +3,9 @@ title: "Section 213 - Repealed. Pub. L. 114–94, div. A, title I, § 1109(c)(2)
 usc_title: 23
 usc_section: "213"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 213"
-generated_at: "2026-12-20T13:10:49.175Z"
+generated_at: "2026-12-20T13:12:31.806Z"
 status: "repealed"
 ---
 

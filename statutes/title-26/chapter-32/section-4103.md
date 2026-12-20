@@ -3,9 +3,9 @@ title: "Section 4103 - Certain additional persons liable for tax where willful f
 usc_title: 26
 usc_section: "4103"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4103"
-generated_at: "2026-12-20T13:10:59.041Z"
+generated_at: "2026-12-20T13:12:42.506Z"
 status: "active"
 ---
 

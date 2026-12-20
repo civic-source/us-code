@@ -3,9 +3,9 @@ title: "Section 2263 - United States contributions to the North Atlantic Treaty 
 usc_title: 10
 usc_section: "2263"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2263"
-generated_at: "2026-12-20T13:10:32.715Z"
+generated_at: "2026-12-20T13:12:16.175Z"
 status: "active"
 ---
 

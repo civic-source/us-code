@@ -3,9 +3,9 @@ title: "Section 10d - Omitted"
 usc_title: 12
 usc_section: "10d"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 10d"
-generated_at: "2026-12-20T13:10:36.741Z"
+generated_at: "2026-12-20T13:12:20.170Z"
 status: "omitted"
 ---
 

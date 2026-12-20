@@ -3,9 +3,9 @@ title: "Section 4807 - Time limit on agency consideration of completed applicati
 usc_title: 12
 usc_section: "4807"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4807"
-generated_at: "2026-12-20T13:10:36.978Z"
+generated_at: "2026-12-20T13:12:20.408Z"
 status: "active"
 ---
 

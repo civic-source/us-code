@@ -3,9 +3,9 @@ title: "Section 70109 - Notifying foreign authorities"
 usc_title: 46
 usc_section: "70109"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70109"
-generated_at: "2026-12-20T13:11:22.027Z"
+generated_at: "2026-12-20T13:13:04.888Z"
 status: "active"
 ---
 

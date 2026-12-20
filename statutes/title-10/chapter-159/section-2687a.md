@@ -3,9 +3,9 @@ title: "Section 2687a - Overseas base closures and realignments and status of Un
 usc_title: 10
 usc_section: "2687a"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2687a"
-generated_at: "2026-12-20T13:10:32.812Z"
+generated_at: "2026-12-20T13:12:16.298Z"
 status: "active"
 ---
 

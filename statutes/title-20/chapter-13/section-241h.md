@@ -3,9 +3,9 @@ title: "Section 241h - Repealed. Pub. L. 95–561, title I, § 101(c), Nov. 1, 1
 usc_title: 20
 usc_section: "241h"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 241h"
-generated_at: "2026-12-20T13:10:43.752Z"
+generated_at: "2026-12-20T13:12:27.100Z"
 status: "repealed"
 ---
 

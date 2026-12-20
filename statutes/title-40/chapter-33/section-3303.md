@@ -3,9 +3,9 @@ title: "Section 3303 - Continuing investigation and survey of public buildings"
 usc_title: 40
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3303"
-generated_at: "2026-12-20T13:11:07.234Z"
+generated_at: "2026-12-20T13:12:50.476Z"
 status: "active"
 ---
 

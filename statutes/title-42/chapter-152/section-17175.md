@@ -3,9 +3,9 @@ title: "Section 17175 - Repealed. Pub. L. 116–260, div. Z, title III, § 3006(
 usc_title: 42
 usc_section: "17175"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17175"
-generated_at: "2026-12-20T13:11:17.876Z"
+generated_at: "2026-12-20T13:13:01.249Z"
 status: "repealed"
 ---
 

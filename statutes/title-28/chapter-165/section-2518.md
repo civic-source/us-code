@@ -3,9 +3,9 @@ title: "Section 2518 - Repealed. Pub. L. 97–164, title I, § 139(l), Apr. 2, 1
 usc_title: 28
 usc_section: "2518"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2518"
-generated_at: "2026-12-20T13:10:54.158Z"
+generated_at: "2026-12-20T13:12:37.552Z"
 status: "repealed"
 ---
 

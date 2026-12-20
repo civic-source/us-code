@@ -3,9 +3,9 @@ title: "Section 301 - Federal recognition of enlisted members"
 usc_title: 32
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 301"
-generated_at: "2026-12-20T13:11:00.905Z"
+generated_at: "2026-12-20T13:12:44.177Z"
 status: "active"
 ---
 

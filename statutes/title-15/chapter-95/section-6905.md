@@ -3,9 +3,9 @@ title: "Section 6905 - Allocation of assistance; subgrants"
 usc_title: 15
 usc_section: "6905"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6905"
-generated_at: "2026-12-20T13:10:39.073Z"
+generated_at: "2026-12-20T13:12:22.352Z"
 status: "active"
 ---
 

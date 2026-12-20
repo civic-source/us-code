@@ -3,9 +3,9 @@ title: "Section 6721 - Definitions"
 usc_title: 22
 usc_section: "6721"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6721"
-generated_at: "2026-12-20T13:10:52.097Z"
+generated_at: "2026-12-20T13:12:35.286Z"
 status: "active"
 ---
 

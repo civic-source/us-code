@@ -3,9 +3,9 @@ title: "Section 12203 - Prohibition against retaliation and coercion"
 usc_title: 42
 usc_section: "12203"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12203"
-generated_at: "2026-12-20T13:11:17.677Z"
+generated_at: "2026-12-20T13:13:01.051Z"
 status: "active"
 ---
 

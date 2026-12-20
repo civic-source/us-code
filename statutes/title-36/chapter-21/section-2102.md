@@ -3,9 +3,9 @@ title: "Section 2102 - Employment of personnel"
 usc_title: 36
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 2102"
-generated_at: "2026-12-20T13:11:04.936Z"
+generated_at: "2026-12-20T13:12:48.691Z"
 status: "active"
 ---
 

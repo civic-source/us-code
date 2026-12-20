@@ -3,9 +3,9 @@ title: "Section 6804 - Attachment and cancellation"
 usc_title: 26
 usc_section: "6804"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6804"
-generated_at: "2026-12-20T13:10:59.326Z"
+generated_at: "2026-12-20T13:12:42.783Z"
 status: "active"
 ---
 

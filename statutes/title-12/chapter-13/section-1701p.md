@@ -3,9 +3,9 @@ title: "Section 1701p - Contents of report to President and Congress"
 usc_title: 12
 usc_section: "1701p"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1701p"
-generated_at: "2026-12-20T13:10:36.638Z"
+generated_at: "2026-12-20T13:12:20.066Z"
 status: "active"
 ---
 

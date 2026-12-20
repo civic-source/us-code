@@ -3,9 +3,9 @@ title: "Section 715 - Attending Physician to the Congress: grade"
 usc_title: 10
 usc_section: "715"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 715"
-generated_at: "2026-12-20T13:10:32.318Z"
+generated_at: "2026-12-20T13:12:15.803Z"
 status: "active"
 ---
 

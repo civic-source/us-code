@@ -3,9 +3,9 @@ title: "Section 11 - Acceptance and development of fish hatchery in South Caroli
 usc_title: 16
 usc_section: "11"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 11"
-generated_at: "2026-12-20T13:10:46.182Z"
+generated_at: "2026-12-20T13:12:29.397Z"
 status: "active"
 ---
 

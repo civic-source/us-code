@@ -3,9 +3,9 @@ title: "Section 5344 - Payments and reimbursements for certain House staff expen
 usc_title: 2
 usc_section: "5344"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5344"
-generated_at: "2026-12-20T13:10:23.597Z"
+generated_at: "2026-12-20T13:12:07.209Z"
 status: "active"
 ---
 

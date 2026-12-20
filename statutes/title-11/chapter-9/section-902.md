@@ -3,9 +3,9 @@ title: "Section 902 - Definitions for this chapter"
 usc_title: 11
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 902"
-generated_at: "2026-12-20T13:10:35.000Z"
+generated_at: "2026-12-20T13:12:18.816Z"
 status: "active"
 ---
 

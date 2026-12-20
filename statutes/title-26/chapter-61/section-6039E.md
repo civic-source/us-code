@@ -3,9 +3,9 @@ title: "Section 6039E - Information concerning resident status"
 usc_title: 26
 usc_section: "6039E"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6039E"
-generated_at: "2026-12-20T13:10:59.172Z"
+generated_at: "2026-12-20T13:12:42.636Z"
 status: "active"
 ---
 

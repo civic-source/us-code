@@ -3,9 +3,9 @@ title: "Section 8752 - Clarification of sensitive technologies for purposes of p
 usc_title: 22
 usc_section: "8752"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8752"
-generated_at: "2026-12-20T13:10:52.187Z"
+generated_at: "2026-12-20T13:12:35.359Z"
 status: "active"
 ---
 

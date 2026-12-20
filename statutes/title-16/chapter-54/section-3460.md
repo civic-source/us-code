@@ -3,9 +3,9 @@ title: "Section 3460 - Authorization of appropriations"
 usc_title: 16
 usc_section: "3460"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3460"
-generated_at: "2026-12-20T13:10:46.446Z"
+generated_at: "2026-12-20T13:12:29.665Z"
 status: "active"
 ---
 

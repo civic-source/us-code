@@ -3,9 +3,9 @@ title: "Section 3221 - Eligibility"
 usc_title: 38
 usc_section: "3221"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3221"
-generated_at: "2026-12-20T13:11:06.682Z"
+generated_at: "2026-12-20T13:12:49.939Z"
 status: "active"
 ---
 

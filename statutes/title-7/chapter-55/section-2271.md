@@ -3,9 +3,9 @@ title: "Section 2271 - Marketing education programs for small and medium size fa
 usc_title: 7
 usc_section: "2271"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2271"
-generated_at: "2026-12-20T13:10:28.904Z"
+generated_at: "2026-12-20T13:12:12.617Z"
 status: "active"
 ---
 

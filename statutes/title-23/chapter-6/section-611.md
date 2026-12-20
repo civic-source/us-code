@@ -3,9 +3,9 @@ title: "Section 611 - Asset concessions and innovative finance assistance"
 usc_title: 23
 usc_section: "611"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 611"
-generated_at: "2026-12-20T13:10:49.222Z"
+generated_at: "2026-12-20T13:12:31.881Z"
 status: "active"
 ---
 

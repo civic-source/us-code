@@ -3,9 +3,9 @@ title: "Section 502 - Cargo exempt from forfeiture"
 usc_title: 46
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 502"
-generated_at: "2026-12-20T13:11:21.795Z"
+generated_at: "2026-12-20T13:13:04.434Z"
 status: "active"
 ---
 

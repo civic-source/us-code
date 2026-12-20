@@ -3,9 +3,9 @@ title: "Section 318 - Decision of the Board"
 usc_title: 35
 usc_section: "318"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 318"
-generated_at: "2026-12-20T13:11:00.850Z"
+generated_at: "2026-12-20T13:12:44.490Z"
 status: "active"
 ---
 

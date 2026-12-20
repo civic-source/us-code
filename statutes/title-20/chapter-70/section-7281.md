@@ -3,9 +3,9 @@ title: "Section 7281 - National activities for school safety"
 usc_title: 20
 usc_section: "7281"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7281"
-generated_at: "2026-12-20T13:10:44.244Z"
+generated_at: "2026-12-20T13:12:27.507Z"
 status: "active"
 ---
 

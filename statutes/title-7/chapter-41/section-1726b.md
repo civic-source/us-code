@@ -3,9 +3,9 @@ title: "Section 1726b - International food relief partnership"
 usc_title: 7
 usc_section: "1726b"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1726b"
-generated_at: "2026-12-20T13:10:28.762Z"
+generated_at: "2026-12-20T13:12:12.468Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 551 - Marking anchorage grounds by Commandant of the Coast Guard
 usc_title: 14
 usc_section: "551"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 551"
-generated_at: "2026-12-20T13:10:35.346Z"
+generated_at: "2026-12-20T13:12:18.488Z"
 status: "active"
 ---
 

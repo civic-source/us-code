@@ -3,9 +3,9 @@ title: "Section 40 - Omitted"
 usc_title: 43
 usc_section: "40"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 40"
-generated_at: "2026-12-20T13:11:09.275Z"
+generated_at: "2026-12-20T13:12:52.425Z"
 status: "omitted"
 ---
 

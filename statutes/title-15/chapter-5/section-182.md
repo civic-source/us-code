@@ -3,9 +3,9 @@ title: "Section 182 - Statistics of manufactures"
 usc_title: 15
 usc_section: "182"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 182"
-generated_at: "2026-12-20T13:10:38.641Z"
+generated_at: "2026-12-20T13:12:21.920Z"
 status: "active"
 ---
 

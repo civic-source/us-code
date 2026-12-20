@@ -3,9 +3,9 @@ title: "Section 20242 - Authority to vacate promotions to grade of brigadier gen
 usc_title: 10
 usc_section: "20242"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20242"
-generated_at: "2026-12-20T13:10:33.398Z"
+generated_at: "2026-12-20T13:12:16.877Z"
 status: "active"
 ---
 

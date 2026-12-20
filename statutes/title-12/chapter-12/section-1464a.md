@@ -3,9 +3,9 @@ title: "Section 1464a - Election to operate as a covered savings association"
 usc_title: 12
 usc_section: "1464a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1464a"
-generated_at: "2026-12-20T13:10:36.625Z"
+generated_at: "2026-12-20T13:12:20.053Z"
 status: "active"
 ---
 

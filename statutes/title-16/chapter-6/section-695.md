@@ -3,9 +3,9 @@ title: "Section 695 - Migratory waterfowl and other wildlife refuge in Californi
 usc_title: 16
 usc_section: "695"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 695"
-generated_at: "2026-12-20T13:10:46.151Z"
+generated_at: "2026-12-20T13:12:29.367Z"
 status: "active"
 ---
 

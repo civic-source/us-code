@@ -3,9 +3,9 @@ title: "Section 544 - Oath of office"
 usc_title: 28
 usc_section: "544"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 544"
-generated_at: "2026-12-20T13:10:54.043Z"
+generated_at: "2026-12-20T13:12:37.440Z"
 status: "active"
 ---
 

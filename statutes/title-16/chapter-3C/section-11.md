@@ -3,9 +3,9 @@ title: "Section 11 - Delegation of powers and duties by Secretary of the Interio
 usc_title: 16
 usc_section: "11"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 11"
-generated_at: "2026-12-20T13:10:46.121Z"
+generated_at: "2026-12-20T13:12:29.336Z"
 status: "active"
 ---
 

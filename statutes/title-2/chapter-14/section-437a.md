@@ -3,9 +3,9 @@ title: "Section 437a - Repealed. Pub. L. 94–283, title I, § 105, May 11, 1976
 usc_title: 2
 usc_section: "437a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 437a"
-generated_at: "2026-12-20T13:10:23.457Z"
+generated_at: "2026-12-20T13:12:07.080Z"
 status: "repealed"
 ---
 

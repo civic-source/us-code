@@ -3,9 +3,9 @@ title: "Section 2716 - Investigative powers"
 usc_title: 25
 usc_section: "2716"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2716"
-generated_at: "2026-12-20T13:10:48.715Z"
+generated_at: "2026-12-20T13:12:33.337Z"
 status: "active"
 ---
 

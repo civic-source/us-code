@@ -3,9 +3,9 @@ title: "Section 1163 - Responsibility of Alaska to meet educational needs of Pri
 usc_title: 16
 usc_section: "1163"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1163"
-generated_at: "2026-12-20T13:10:46.275Z"
+generated_at: "2026-12-20T13:12:29.498Z"
 status: "active"
 ---
 

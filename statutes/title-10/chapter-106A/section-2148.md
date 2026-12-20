@@ -3,9 +3,9 @@ title: "Section 2148 - Duration of entitlement"
 usc_title: 10
 usc_section: "2148"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2148"
-generated_at: "2026-12-20T13:10:32.669Z"
+generated_at: "2026-12-20T13:12:16.130Z"
 status: "active"
 ---
 

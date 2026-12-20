@@ -3,9 +3,9 @@ title: "Section 441j - Repealed. Pub. L. 96–187, title I, § 105(1), Jan. 8, 1
 usc_title: 2
 usc_section: "441j"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 441j"
-generated_at: "2026-12-20T13:10:23.458Z"
+generated_at: "2026-12-20T13:12:07.081Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5333 - Minimum rate for new appointments"
 usc_title: 5
 usc_section: "5333"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5333"
-generated_at: "2026-12-20T13:10:24.754Z"
+generated_at: "2026-12-20T13:12:08.316Z"
 status: "active"
 ---
 

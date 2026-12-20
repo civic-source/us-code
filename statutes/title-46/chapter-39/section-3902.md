@@ -3,9 +3,9 @@ title: "Section 3902 - Repealed. Pub. L. 107–171, title X, § 10418(a)(20), Ma
 usc_title: 46
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3902"
-generated_at: "2026-12-20T13:11:21.827Z"
+generated_at: "2026-12-20T13:13:04.486Z"
 status: "repealed"
 ---
 

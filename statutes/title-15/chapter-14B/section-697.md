@@ -3,9 +3,9 @@ title: "Section 697 - Development company debentures"
 usc_title: 15
 usc_section: "697"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 697"
-generated_at: "2026-12-20T13:10:38.779Z"
+generated_at: "2026-12-20T13:12:22.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2004 - Repealed. Pub. L. 105–33, title VII, § 7003(a)(1), Aug
 usc_title: 39
 usc_section: "2004"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 2004"
-generated_at: "2026-12-20T13:11:04.539Z"
+generated_at: "2026-12-20T13:12:47.916Z"
 status: "repealed"
 ---
 

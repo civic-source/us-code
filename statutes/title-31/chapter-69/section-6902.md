@@ -3,9 +3,9 @@ title: "Section 6902 - Authority and Eligibility 1 1 So in original. Probably sh
 usc_title: 31
 usc_section: "6902"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6902"
-generated_at: "2026-12-20T13:11:02.276Z"
+generated_at: "2026-12-20T13:12:45.085Z"
 status: "active"
 ---
 

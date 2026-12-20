@@ -3,9 +3,9 @@ title: "Section 477 - Model civil justice expense and delay reduction plan"
 usc_title: 28
 usc_section: "477"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 477"
-generated_at: "2026-12-20T13:10:54.022Z"
+generated_at: "2026-12-20T13:12:37.416Z"
 status: "active"
 ---
 

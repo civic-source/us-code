@@ -3,9 +3,9 @@ title: "Section 6711 - Designation of United States National Authority"
 usc_title: 22
 usc_section: "6711"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6711"
-generated_at: "2026-12-20T13:10:52.096Z"
+generated_at: "2026-12-20T13:12:35.285Z"
 status: "active"
 ---
 

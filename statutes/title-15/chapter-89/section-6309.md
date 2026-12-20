@@ -3,9 +3,9 @@ title: "Section 6309 - Enforcement"
 usc_title: 15
 usc_section: "6309"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6309"
-generated_at: "2026-12-20T13:10:39.056Z"
+generated_at: "2026-12-20T13:12:22.336Z"
 status: "active"
 ---
 
@@ -19,6 +19,9 @@ status: "active"
     - **(B)** if a violation occurs in connection with a professional boxing match the gross revenues for which exceed $2,000,000, an additional amount which bears the same ratio to $100,000 as the amount of such revenues compared to $2,000,000, or both.
   - **(3)** Conflict of interest Any member or employee of a boxing commission, any person who administers or enforces State boxing laws, and any member of the Association of Boxing Commissions who knowingly violates section 6308(a) of this title shall, upon conviction, be imprisoned for not more than 1 year or fined not more than $20,000, or both.
   - **(4)** Boxers Any boxer who knowingly violates any provision of this chapter shall, upon conviction, be fined not more than $1,000.
+  - **(5)** Unified boxing organizations
+    - **(A)** Any officer or employee of a unified boxing organization who knowingly violates, or coerces or causes any other person to violate, section 6312a of this title shall, upon conviction, be imprisoned for not more than 1 year or fined not more than $100,000, or both.
+    - **(B)** If a violation described in subparagraph (A) occurs in connection with a professional boxing match the gross revenues for which exceed $2,000,000, the fine imposed under such subparagraph for that violation shall be increased by an additional amount which bears the same ratio to $100,000 as the amount of such revenues compared to $2,000,000.
 - **(c)** Actions by States Whenever the chief law enforcement officer of any State has reason to believe that a person or organization is engaging in practices which violate any requirement of this chapter, the State, as parens patriae, may bring a civil action on behalf of its residents in an appropriate district court of the United States—
   - **(1)** to enjoin the holding of any professional boxing match which the practice involves;
   - **(2)** to enforce compliance with this chapter;
@@ -32,12 +35,13 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 104–272, § 18](https://www.govinfo.gov/link/plaw/104/public/272), formerly § 10, Oct. 9, 1996, [110 Stat. 3312](https://www.govinfo.gov/link/statute/110/3312); renumbered § 18 and amended [Pub. L. 106–210](https://www.govinfo.gov/link/plaw/106/public/210), §§ 4(1), 6, May 26, 2000, [114 Stat. 322](https://www.govinfo.gov/link/statute/114/322), 326.)*
+*([Pub. L. 104–272, § 18](https://www.govinfo.gov/link/plaw/104/public/272), formerly § 10, Oct. 9, 1996, [110 Stat. 3312](https://www.govinfo.gov/link/statute/110/3312); renumbered § 18 and amended [Pub. L. 106–210](https://www.govinfo.gov/link/plaw/106/public/210), §§ 4(1), 6, May 26, 2000, [114 Stat. 322](https://www.govinfo.gov/link/statute/114/322), 326; [Pub. L. 119–162, § 3(2)](https://www.govinfo.gov/link/plaw/119/public/162), Dec. 10, 2026, [140 Stat. 1340](https://www.govinfo.gov/link/statute/140/1340).)*
 
 ## Notes
 
 1 So in original. Section 6307a does not contain a subsec. (b).
 Editorial Notes
-Amendments 2000—Subsec. (b)(1). Pub. L. 106–210, § 6(1), inserted “, other than section 6307a(b), 6307b, 6307c, 6307d, 6307e, 6307f, or 6307h of this title,” after “this chapter”. Subsec. (b)(2). Pub. L. 106–210, § 6(3), added par. (2). Former par. (2) redesignated (3). Subsec. (b)(3), (4). Pub. L. 106–210, § 6(2), (4), redesignated pars. (2) and (3) as (3) and (4), respectively, and in par. (3) substituted “section 6308(a)” for “section 6308”. Subsecs. (c) to (e). Pub. L. 106–210, § 6(5), added subsecs. (c) to (e).
+Amendments 2026—Subsec. (b)(5). Pub. L. 119–162 added par. (5). 2000—Subsec. (b)(1). Pub. L. 106–210, § 6(1), inserted “, other than section 6307a(b), 6307b, 6307c, 6307d, 6307e, 6307f, or 6307h of this title,” after “this chapter”. Subsec. (b)(2). Pub. L. 106–210, § 6(3), added par. (2). Former par. (2) redesignated (3). Subsec. (b)(3), (4). Pub. L. 106–210, § 6(2), (4), redesignated pars. (2) and (3) as (3) and (4), respectively, and in par. (3) substituted “section 6308(a)” for “section 6308”. Subsecs. (c) to (e). Pub. L. 106–210, § 6(5), added subsecs. (c) to (e).
 Statutory Notes and Related Subsidiaries
+Effective Date of 2026 Amendment Amendment by Pub. L. 119–162 effective Dec. 10, 2026, and applicable with respect to professional boxing matches that take place on or after the date that is 240 days after such date, with allowance for additional period to achieve full compliance, see section 5 of Pub. L. 119–162, set out as a note under section 6301 of this title.
 Effective Date Section effective Jan. 1, 1997, see section 23 of Pub. L. 104–272, set out as a note under section 6301 of this title.

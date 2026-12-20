@@ -3,9 +3,9 @@ title: "Section 404d - Acceptance of title to lands; reservations; leases; right
 usc_title: 16
 usc_section: "404d"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 404d"
-generated_at: "2026-12-20T13:10:45.861Z"
+generated_at: "2026-12-20T13:12:29.078Z"
 status: "active"
 ---
 

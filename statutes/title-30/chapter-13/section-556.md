@@ -3,9 +3,9 @@ title: "Section 556 - Administration"
 usc_title: 30
 usc_section: "556"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 556"
-generated_at: "2026-12-20T13:10:55.415Z"
+generated_at: "2026-12-20T13:12:36.888Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2151h - Cost-sharing"
 usc_title: 22
 usc_section: "2151h"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2151h"
-generated_at: "2026-12-20T13:10:51.737Z"
+generated_at: "2026-12-20T13:12:34.903Z"
 status: "active"
 ---
 

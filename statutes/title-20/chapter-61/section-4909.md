@@ -3,9 +3,9 @@ title: "Section 4909 - Repealed. Pub. L. 103–382, title III, § 363, Oct. 20, 
 usc_title: 20
 usc_section: "4909"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4909"
-generated_at: "2026-12-20T13:10:44.170Z"
+generated_at: "2026-12-20T13:12:27.441Z"
 status: "repealed"
 ---
 

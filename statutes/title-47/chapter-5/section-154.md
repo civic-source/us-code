@@ -3,9 +3,9 @@ title: "Section 154 - Federal Communications Commission"
 usc_title: 47
 usc_section: "154"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 154"
-generated_at: "2026-12-20T13:11:22.310Z"
+generated_at: "2026-12-20T13:13:03.421Z"
 status: "active"
 ---
 

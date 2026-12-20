@@ -3,9 +3,9 @@ title: "Section 333 - Training courses on workings of Congress"
 usc_title: 14
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 333"
-generated_at: "2026-12-20T13:10:35.328Z"
+generated_at: "2026-12-20T13:12:18.476Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5505 - Monthly pay periods; computation of pay"
 usc_title: 5
 usc_section: "5505"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5505"
-generated_at: "2026-12-20T13:10:24.771Z"
+generated_at: "2026-12-20T13:12:08.332Z"
 status: "active"
 ---
 

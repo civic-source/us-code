@@ -3,9 +3,9 @@ title: "Section 1044b - Military powers of attorney: requirement for recognition
 usc_title: 10
 usc_section: "1044b"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1044b"
-generated_at: "2026-12-20T13:10:32.425Z"
+generated_at: "2026-12-20T13:12:15.888Z"
 status: "active"
 ---
 

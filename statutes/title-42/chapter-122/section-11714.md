@@ -3,9 +3,9 @@ title: "Section 11714 - Severability"
 usc_title: 42
 usc_section: "11714"
 chapter: 122
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11714"
-generated_at: "2026-12-20T13:11:17.665Z"
+generated_at: "2026-12-20T13:13:01.036Z"
 status: "active"
 ---
 

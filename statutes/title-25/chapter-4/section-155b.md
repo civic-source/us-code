@@ -3,9 +3,9 @@ title: "Section 155b - Proceeds of labor accounts; deposits limited to funds hel
 usc_title: 25
 usc_section: "155b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 155b"
-generated_at: "2026-12-20T13:10:48.570Z"
+generated_at: "2026-12-20T13:12:33.194Z"
 status: "active"
 ---
 

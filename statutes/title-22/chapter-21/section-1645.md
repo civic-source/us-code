@@ -3,9 +3,9 @@ title: "Section 1645 - Congressional declaration of purpose"
 usc_title: 22
 usc_section: "1645"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1645"
-generated_at: "2026-12-20T13:10:51.681Z"
+generated_at: "2026-12-20T13:12:34.853Z"
 status: "active"
 ---
 

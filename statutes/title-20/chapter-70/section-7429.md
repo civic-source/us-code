@@ -3,9 +3,9 @@ title: "Section 7429 - State educational agency review"
 usc_title: 20
 usc_section: "7429"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7429"
-generated_at: "2026-12-20T13:10:44.255Z"
+generated_at: "2026-12-20T13:12:27.514Z"
 status: "active"
 ---
 

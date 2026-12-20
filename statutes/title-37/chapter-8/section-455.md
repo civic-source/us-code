@@ -3,9 +3,9 @@ title: "Section 455 - Appropriations for travel: may not be used for attendance 
 usc_title: 37
 usc_section: "455"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 455"
-generated_at: "2026-12-20T13:11:05.361Z"
+generated_at: "2026-12-20T13:12:48.269Z"
 status: "active"
 ---
 

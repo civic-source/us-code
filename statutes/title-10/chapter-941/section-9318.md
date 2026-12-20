@@ -3,9 +3,9 @@ title: "Section 9318 - Thirty years or more: regular commissioned officers"
 usc_title: 10
 usc_section: "9318"
 chapter: 941
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9318"
-generated_at: "2026-12-20T13:10:33.280Z"
+generated_at: "2026-12-20T13:12:16.754Z"
 status: "active"
 ---
 

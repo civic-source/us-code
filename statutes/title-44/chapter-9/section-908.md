@@ -3,9 +3,9 @@ title: "Section 908 - Congressional Record: payment for printing extracts or oth
 usc_title: 44
 usc_section: "908"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 908"
-generated_at: "2026-12-20T13:11:09.759Z"
+generated_at: "2026-12-20T13:12:52.827Z"
 status: "active"
 ---
 

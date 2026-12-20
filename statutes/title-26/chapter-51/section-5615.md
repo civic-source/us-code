@@ -3,9 +3,9 @@ title: "Section 5615 - Property subject to forfeiture"
 usc_title: 26
 usc_section: "5615"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5615"
-generated_at: "2026-12-20T13:10:59.141Z"
+generated_at: "2026-12-20T13:12:42.605Z"
 status: "active"
 ---
 

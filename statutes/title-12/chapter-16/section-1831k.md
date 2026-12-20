@@ -3,9 +3,9 @@ title: "Section 1831k - Reward for information leading to recoveries or civil pe
 usc_title: 12
 usc_section: "1831k"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1831k"
-generated_at: "2026-12-20T13:10:36.819Z"
+generated_at: "2026-12-20T13:12:20.246Z"
 status: "active"
 ---
 

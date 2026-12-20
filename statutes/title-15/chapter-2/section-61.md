@@ -3,9 +3,9 @@ title: "Section 61 - Export trade; definitions"
 usc_title: 15
 usc_section: "61"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 61"
-generated_at: "2026-12-20T13:10:38.459Z"
+generated_at: "2026-12-20T13:12:21.795Z"
 status: "active"
 ---
 

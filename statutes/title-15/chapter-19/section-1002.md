@@ -3,9 +3,9 @@ title: "Section 1002 - Golden Gate Bridge tolls; Government traffic and personne
 usc_title: 15
 usc_section: "1002"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1002"
-generated_at: "2026-12-20T13:10:38.808Z"
+generated_at: "2026-12-20T13:12:22.088Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3077 - Education loan repayment program"
 usc_title: 33
 usc_section: "3077"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3077"
-generated_at: "2026-12-20T13:11:03.158Z"
+generated_at: "2026-12-20T13:12:46.678Z"
 status: "active"
 ---
 

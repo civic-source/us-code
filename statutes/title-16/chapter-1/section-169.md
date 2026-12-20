@@ -3,9 +3,9 @@ title: "Section 169 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff
 usc_title: 16
 usc_section: "169"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 169"
-generated_at: "2026-12-20T13:10:45.826Z"
+generated_at: "2026-12-20T13:12:29.043Z"
 status: "repealed"
 ---
 

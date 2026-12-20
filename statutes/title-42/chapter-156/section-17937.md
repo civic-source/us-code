@@ -3,9 +3,9 @@ title: "Section 17937 - Temporary breach notification requirement for vendors of
 usc_title: 42
 usc_section: "17937"
 chapter: 156
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17937"
-generated_at: "2026-12-20T13:11:17.895Z"
+generated_at: "2026-12-20T13:13:01.270Z"
 status: "active"
 ---
 

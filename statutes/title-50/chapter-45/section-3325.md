@@ -3,9 +3,9 @@ title: "Section 3325 - Reaffirmation of longstanding prohibition against drug tr
 usc_title: 50
 usc_section: "3325"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3325"
-generated_at: "2026-12-20T13:11:21.127Z"
+generated_at: "2026-12-20T13:13:05.806Z"
 status: "active"
 ---
 

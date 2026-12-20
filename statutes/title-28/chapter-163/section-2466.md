@@ -3,9 +3,9 @@ title: "Section 2466 - Fugitive disentitlement"
 usc_title: 28
 usc_section: "2466"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2466"
-generated_at: "2026-12-20T13:10:54.154Z"
+generated_at: "2026-12-20T13:12:37.548Z"
 status: "active"
 ---
 

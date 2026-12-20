@@ -3,9 +3,9 @@ title: "Section 137 - Under Secretary of Defense for Intelligence and Security"
 usc_title: 10
 usc_section: "137"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 137"
-generated_at: "2026-12-20T13:10:32.160Z"
+generated_at: "2026-12-20T13:12:15.639Z"
 status: "active"
 ---
 

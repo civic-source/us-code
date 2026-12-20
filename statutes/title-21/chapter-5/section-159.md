@@ -3,9 +3,9 @@ title: "Section 159 - Enforcement; penalties applicable; Congressional findings"
 usc_title: 21
 usc_section: "159"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 159"
-generated_at: "2026-12-20T13:10:49.926Z"
+generated_at: "2026-12-20T13:12:32.426Z"
 status: "active"
 ---
 

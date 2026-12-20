@@ -3,9 +3,9 @@ title: "Section 4021 - Research projects: transactions other than contracts and 
 usc_title: 10
 usc_section: "4021"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4021"
-generated_at: "2026-12-20T13:10:32.961Z"
+generated_at: "2026-12-20T13:12:16.441Z"
 status: "active"
 ---
 

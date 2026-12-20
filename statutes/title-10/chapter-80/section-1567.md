@@ -3,9 +3,9 @@ title: "Section 1567 - Duration of military protective orders"
 usc_title: 10
 usc_section: "1567"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1567"
-generated_at: "2026-12-20T13:10:32.608Z"
+generated_at: "2026-12-20T13:12:16.071Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2304 - Definitions"
 usc_title: 42
 usc_section: "2304"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2304"
-generated_at: "2026-12-20T13:11:16.909Z"
+generated_at: "2026-12-20T13:13:00.309Z"
 status: "active"
 ---
 

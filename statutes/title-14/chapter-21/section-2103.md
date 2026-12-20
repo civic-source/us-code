@@ -3,9 +3,9 @@ title: "Section 2103 - Number and distribution of commissioned officers on activ
 usc_title: 14
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2103"
-generated_at: "2026-12-20T13:10:35.368Z"
+generated_at: "2026-12-20T13:12:18.514Z"
 status: "active"
 ---
 

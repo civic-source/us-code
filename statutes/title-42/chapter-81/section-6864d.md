@@ -3,9 +3,9 @@ title: "Section 6864d - Financial assistance for WAP enhancement and innovation"
 usc_title: 42
 usc_section: "6864d"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6864d"
-generated_at: "2026-12-20T13:11:17.301Z"
+generated_at: "2026-12-20T13:13:00.685Z"
 status: "active"
 ---
 

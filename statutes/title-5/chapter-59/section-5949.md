@@ -3,9 +3,9 @@ title: "Section 5949 - Hostile fire pay"
 usc_title: 5
 usc_section: "5949"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5949"
-generated_at: "2026-12-20T13:10:24.823Z"
+generated_at: "2026-12-20T13:12:08.384Z"
 status: "active"
 ---
 

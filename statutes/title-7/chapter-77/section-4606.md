@@ -3,9 +3,9 @@ title: "Section 4606 - Required terms of order"
 usc_title: 7
 usc_section: "4606"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4606"
-generated_at: "2026-12-20T13:10:28.970Z"
+generated_at: "2026-12-20T13:12:12.688Z"
 status: "active"
 ---
 

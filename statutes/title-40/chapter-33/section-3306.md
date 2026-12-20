@@ -3,9 +3,9 @@ title: "Section 3306 - Accommodating federal agencies"
 usc_title: 40
 usc_section: "3306"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3306"
-generated_at: "2026-12-20T13:11:07.235Z"
+generated_at: "2026-12-20T13:12:50.477Z"
 status: "active"
 ---
 

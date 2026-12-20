@@ -3,9 +3,9 @@ title: "Section 1516 - Authorization of appropriations"
 usc_title: 2
 usc_section: "1516"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1516"
-generated_at: "2026-12-20T13:10:23.519Z"
+generated_at: "2026-12-20T13:12:07.136Z"
 status: "active"
 ---
 

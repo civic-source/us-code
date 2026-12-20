@@ -3,9 +3,9 @@ title: "Section 17901 - Definitions"
 usc_title: 40
 usc_section: "17901"
 chapter: 179
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17901"
-generated_at: "2026-12-20T13:11:07.308Z"
+generated_at: "2026-12-20T13:12:50.542Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4660 - Prohibition on collection of political information"
 usc_title: 10
 usc_section: "4660"
 chapter: 363
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4660"
-generated_at: "2026-12-20T13:10:33.007Z"
+generated_at: "2026-12-20T13:12:16.486Z"
 status: "active"
 ---
 

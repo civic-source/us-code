@@ -3,9 +3,9 @@ title: "Section 583g - Rules and regulations; delegation of powers and duties"
 usc_title: 16
 usc_section: "583g"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 583g"
-generated_at: "2026-12-20T13:10:46.111Z"
+generated_at: "2026-12-20T13:12:29.326Z"
 status: "active"
 ---
 

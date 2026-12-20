@@ -3,9 +3,9 @@ title: "Section 3303 - Exclusion of particular source or restriction of solicita
 usc_title: 41
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3303"
-generated_at: "2026-12-20T13:11:08.679Z"
+generated_at: "2026-12-20T13:12:51.881Z"
 status: "active"
 ---
 

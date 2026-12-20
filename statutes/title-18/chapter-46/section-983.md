@@ -3,9 +3,9 @@ title: "Section 983 - General rules for civil forfeiture proceedings"
 usc_title: 18
 usc_section: "983"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 983"
-generated_at: "2026-12-20T13:10:41.294Z"
+generated_at: "2026-12-20T13:12:24.686Z"
 status: "active"
 ---
 

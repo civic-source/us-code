@@ -3,9 +3,9 @@ title: "Section 1716 - Exchanges of public lands or interests therein within the
 usc_title: 43
 usc_section: "1716"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1716"
-generated_at: "2026-12-20T13:11:09.438Z"
+generated_at: "2026-12-20T13:12:52.593Z"
 status: "active"
 ---
 

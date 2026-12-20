@@ -3,9 +3,9 @@ title: "Section 7933 - State authority for fish and wildlife"
 usc_title: 16
 usc_section: "7933"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7933"
-generated_at: "2026-12-20T13:10:46.564Z"
+generated_at: "2026-12-20T13:12:29.793Z"
 status: "active"
 ---
 

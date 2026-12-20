@@ -3,9 +3,9 @@ title: "Section 31314 - Withholding amounts for State noncompliance"
 usc_title: 49
 usc_section: "31314"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31314"
-generated_at: "2026-12-20T13:11:23.998Z"
+generated_at: "2026-12-20T13:13:07.500Z"
 status: "active"
 ---
 

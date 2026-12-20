@@ -3,9 +3,9 @@ title: "Section 245 - Vacancies during recess of Senate"
 usc_title: 12
 usc_section: "245"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 245"
-generated_at: "2026-12-20T13:10:36.543Z"
+generated_at: "2026-12-20T13:12:19.969Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 707 - Dismissal of a case or conversion to a case under chapter 
 usc_title: 11
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 707"
-generated_at: "2026-12-20T13:10:34.989Z"
+generated_at: "2026-12-20T13:12:18.807Z"
 status: "active"
 ---
 

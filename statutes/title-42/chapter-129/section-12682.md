@@ -3,9 +3,9 @@ title: "Section 12682 - Actions under national service laws to be subject to ava
 usc_title: 42
 usc_section: "12682"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12682"
-generated_at: "2026-12-20T13:11:17.722Z"
+generated_at: "2026-12-20T13:13:01.095Z"
 status: "active"
 ---
 

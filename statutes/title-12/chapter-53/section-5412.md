@@ -3,9 +3,9 @@ title: "Section 5412 - Powers and duties transferred"
 usc_title: 12
 usc_section: "5412"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5412"
-generated_at: "2026-12-20T13:10:37.012Z"
+generated_at: "2026-12-20T13:12:20.442Z"
 status: "active"
 ---
 

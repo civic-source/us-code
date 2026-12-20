@@ -3,9 +3,9 @@ title: "Section 6211 - Repealed. Pub. L. 116–283, div. A, title XII, § 1299Q(
 usc_title: 22
 usc_section: "6211"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6211"
-generated_at: "2026-12-20T13:10:52.081Z"
+generated_at: "2026-12-20T13:12:35.270Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4706 - Examination of facilities and records of contractor"
 usc_title: 41
 usc_section: "4706"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 4706"
-generated_at: "2026-12-20T13:11:08.694Z"
+generated_at: "2026-12-20T13:12:51.902Z"
 status: "active"
 ---
 

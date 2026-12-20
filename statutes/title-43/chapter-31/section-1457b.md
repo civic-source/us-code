@@ -3,9 +3,9 @@ title: "Section 1457b - Use of cooperative agreements"
 usc_title: 43
 usc_section: "1457b"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1457b"
-generated_at: "2026-12-20T13:11:09.397Z"
+generated_at: "2026-12-20T13:12:52.551Z"
 status: "active"
 ---
 

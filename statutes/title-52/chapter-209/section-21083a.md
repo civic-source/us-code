@@ -3,9 +3,9 @@ title: "Section 21083a - Access for congressional election observers"
 usc_title: 52
 usc_section: "21083a"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 21083a"
-generated_at: "2026-12-20T13:11:25.620Z"
+generated_at: "2026-12-20T13:13:09.142Z"
 status: "active"
 ---
 

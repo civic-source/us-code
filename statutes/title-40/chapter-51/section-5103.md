@@ -3,9 +3,9 @@ title: "Section 5103 - Restrictions on public use of United States Capitol Groun
 usc_title: 40
 usc_section: "5103"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 5103"
-generated_at: "2026-12-20T13:11:07.249Z"
+generated_at: "2026-12-20T13:12:50.487Z"
 status: "active"
 ---
 

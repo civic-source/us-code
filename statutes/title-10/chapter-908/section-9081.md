@@ -3,9 +3,9 @@ title: "Section 9081 - The United States Space Force"
 usc_title: 10
 usc_section: "9081"
 chapter: 908
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9081"
-generated_at: "2026-12-20T13:10:33.266Z"
+generated_at: "2026-12-20T13:12:16.743Z"
 status: "active"
 ---
 

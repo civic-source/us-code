@@ -3,9 +3,9 @@ title: "Section 5251 - Information for congressional support agencies"
 usc_title: 12
 usc_section: "5251"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5251"
-generated_at: "2026-12-20T13:10:36.992Z"
+generated_at: "2026-12-20T13:12:20.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 618g - Regulations; contracts; modification of allotments of ene
 usc_title: 43
 usc_section: "618g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 618g"
-generated_at: "2026-12-20T13:11:09.346Z"
+generated_at: "2026-12-20T13:12:52.503Z"
 status: "active"
 ---
 

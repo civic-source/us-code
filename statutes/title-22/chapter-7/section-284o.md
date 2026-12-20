@@ -3,9 +3,9 @@ title: "Section 284o - Sixth replenishment; authorization of appropriations"
 usc_title: 22
 usc_section: "284o"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 284o"
-generated_at: "2026-12-20T13:10:51.597Z"
+generated_at: "2026-12-20T13:12:34.768Z"
 status: "active"
 ---
 

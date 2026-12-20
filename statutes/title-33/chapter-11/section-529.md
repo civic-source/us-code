@@ -3,9 +3,9 @@ title: "Section 529 - Repealed. Pub. L. 100–17, title I, § 135(e), Apr. 2, 19
 usc_title: 33
 usc_section: "529"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 529"
-generated_at: "2026-12-20T13:11:02.925Z"
+generated_at: "2026-12-20T13:12:46.422Z"
 status: "repealed"
 ---
 

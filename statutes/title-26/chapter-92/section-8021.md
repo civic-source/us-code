@@ -3,9 +3,9 @@ title: "Section 8021 - Powers"
 usc_title: 26
 usc_section: "8021"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 8021"
-generated_at: "2026-12-20T13:10:59.404Z"
+generated_at: "2026-12-20T13:12:42.859Z"
 status: "active"
 ---
 

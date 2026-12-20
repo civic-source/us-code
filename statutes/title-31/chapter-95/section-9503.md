@@ -3,9 +3,9 @@ title: "Section 9503 - Reports about Government pension plans"
 usc_title: 31
 usc_section: "9503"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9503"
-generated_at: "2026-12-20T13:11:02.289Z"
+generated_at: "2026-12-20T13:12:45.100Z"
 status: "active"
 ---
 

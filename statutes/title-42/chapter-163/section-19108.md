@@ -3,9 +3,9 @@ title: "Section 19108 - Regional Innovation Engines"
 usc_title: 42
 usc_section: "19108"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19108"
-generated_at: "2026-12-20T13:11:17.949Z"
+generated_at: "2026-12-20T13:13:01.330Z"
 status: "active"
 ---
 

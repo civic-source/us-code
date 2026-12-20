@@ -3,9 +3,9 @@ title: "Section 515k - Repealed. Pub. L. 108–357, title VI, § 611(c), Oct. 22
 usc_title: 7
 usc_section: "515k"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 515k"
-generated_at: "2026-12-20T13:10:28.609Z"
+generated_at: "2026-12-20T13:12:12.304Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 583h - Prior acts as affecting or affected by subchapter"
 usc_title: 16
 usc_section: "583h"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 583h"
-generated_at: "2026-12-20T13:10:46.111Z"
+generated_at: "2026-12-20T13:12:29.326Z"
 status: "active"
 ---
 

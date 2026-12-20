@@ -3,9 +3,9 @@ title: "Section 3603 - Software acquisition pathways"
 usc_title: 10
 usc_section: "3603"
 chapter: 253
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3603"
-generated_at: "2026-12-20T13:10:32.924Z"
+generated_at: "2026-12-20T13:12:16.407Z"
 status: "active"
 ---
 

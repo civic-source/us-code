@@ -3,9 +3,9 @@ title: "Section 4057 - Alternative loss allocation system for indeterminate clai
 usc_title: 42
 usc_section: "4057"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4057"
-generated_at: "2026-12-20T13:11:17.059Z"
+generated_at: "2026-12-20T13:13:00.449Z"
 status: "active"
 ---
 

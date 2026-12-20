@@ -3,9 +3,9 @@ title: "Section 5007 - Cooperation with other agencies"
 usc_title: 16
 usc_section: "5007"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5007"
-generated_at: "2026-12-20T13:10:46.509Z"
+generated_at: "2026-12-20T13:12:29.729Z"
 status: "active"
 ---
 

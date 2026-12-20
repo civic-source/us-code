@@ -3,9 +3,9 @@ title: "Section 203 - Jurisdiction; amount in controversy"
 usc_title: 9
 usc_section: "203"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "9 U.S.C. § 203"
-generated_at: "2026-12-20T13:10:29.172Z"
+generated_at: "2026-12-20T13:12:09.758Z"
 status: "active"
 ---
 

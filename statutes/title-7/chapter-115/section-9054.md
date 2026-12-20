@@ -3,9 +3,9 @@ title: "Section 9054 - Participation of dairy operations in dairy margin coverag
 usc_title: 7
 usc_section: "9054"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 9054"
-generated_at: "2026-12-20T13:10:29.123Z"
+generated_at: "2026-12-20T13:12:12.850Z"
 status: "active"
 ---
 

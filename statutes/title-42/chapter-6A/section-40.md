@@ -3,9 +3,9 @@ title: "Section 40 - Establishment of Office"
 usc_title: 42
 usc_section: "40"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 40"
-generated_at: "2026-12-20T13:11:15.702Z"
+generated_at: "2026-12-20T13:12:59.144Z"
 status: "active"
 ---
 

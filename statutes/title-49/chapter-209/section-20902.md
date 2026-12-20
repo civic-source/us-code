@@ -3,9 +3,9 @@ title: "Section 20902 - Investigations"
 usc_title: 49
 usc_section: "20902"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20902"
-generated_at: "2026-12-20T13:11:23.889Z"
+generated_at: "2026-12-20T13:13:07.393Z"
 status: "active"
 ---
 

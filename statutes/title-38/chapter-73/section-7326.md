@@ -3,9 +3,9 @@ title: "Section 7326 - Education and training programs on medical response to co
 usc_title: 38
 usc_section: "7326"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7326"
-generated_at: "2026-12-20T13:11:06.835Z"
+generated_at: "2026-12-20T13:12:50.089Z"
 status: "active"
 ---
 

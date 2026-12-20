@@ -3,9 +3,9 @@ title: "Section 8574 - Strategy to counter role of the People’s Republic of Ch
 usc_title: 22
 usc_section: "8574"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8574"
-generated_at: "2026-12-20T13:10:52.175Z"
+generated_at: "2026-12-20T13:12:35.349Z"
 status: "active"
 ---
 

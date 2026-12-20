@@ -3,9 +3,9 @@ title: "Section 4656 - Prohibition on persons convicted of defense-contract rela
 usc_title: 10
 usc_section: "4656"
 chapter: 363
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4656"
-generated_at: "2026-12-20T13:10:33.005Z"
+generated_at: "2026-12-20T13:12:16.484Z"
 status: "active"
 ---
 

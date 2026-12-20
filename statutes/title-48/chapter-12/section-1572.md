@@ -3,9 +3,9 @@ title: "Section 1572 - Legislators"
 usc_title: 48
 usc_section: "1572"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1572"
-generated_at: "2026-12-20T13:11:20.124Z"
+generated_at: "2026-12-20T13:13:03.846Z"
 status: "active"
 ---
 

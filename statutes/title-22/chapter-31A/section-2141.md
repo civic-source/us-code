@@ -3,9 +3,9 @@ title: "Section 2141 - Omitted"
 usc_title: 22
 usc_section: "2141"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2141"
-generated_at: "2026-12-20T13:10:51.710Z"
+generated_at: "2026-12-20T13:12:34.878Z"
 status: "omitted"
 ---
 

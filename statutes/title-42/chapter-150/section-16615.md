@@ -3,9 +3,9 @@ title: "Section 16615 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "16615"
 chapter: 150
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16615"
-generated_at: "2026-12-20T13:11:17.858Z"
+generated_at: "2026-12-20T13:13:01.232Z"
 status: "repealed"
 ---
 

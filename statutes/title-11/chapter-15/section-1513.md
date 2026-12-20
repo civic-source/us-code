@@ -3,9 +3,9 @@ title: "Section 1513 - Access of foreign creditors to a case under this title"
 usc_title: 11
 usc_section: "1513"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1513"
-generated_at: "2026-12-20T13:10:35.031Z"
+generated_at: "2026-12-20T13:12:18.847Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6305 - Home leave; leave for Chiefs of Missions; leave for crews
 usc_title: 5
 usc_section: "6305"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6305"
-generated_at: "2026-12-20T13:10:24.833Z"
+generated_at: "2026-12-20T13:12:08.394Z"
 status: "active"
 ---
 

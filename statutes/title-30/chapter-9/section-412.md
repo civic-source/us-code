@@ -3,9 +3,9 @@ title: "Section 412 - Acquisition of lands and interests; acceptance of money an
 usc_title: 30
 usc_section: "412"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 412"
-generated_at: "2026-12-20T13:10:55.412Z"
+generated_at: "2026-12-20T13:12:36.885Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 161 - Establishment; boundaries; trespassers; claims and rights 
 usc_title: 16
 usc_section: "161"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 161"
-generated_at: "2026-12-20T13:10:45.825Z"
+generated_at: "2026-12-20T13:12:29.042Z"
 status: "active"
 ---
 

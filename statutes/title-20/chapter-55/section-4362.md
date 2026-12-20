@@ -3,9 +3,9 @@ title: "Section 4362 - Purchases through General Services Administration"
 usc_title: 20
 usc_section: "4362"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4362"
-generated_at: "2026-12-20T13:10:44.159Z"
+generated_at: "2026-12-20T13:12:27.433Z"
 status: "active"
 ---
 

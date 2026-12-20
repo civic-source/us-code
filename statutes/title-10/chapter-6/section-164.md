@@ -3,9 +3,9 @@ title: "Section 164 - Commanders of combatant commands: assignment; powers and d
 usc_title: 10
 usc_section: "164"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 164"
-generated_at: "2026-12-20T13:10:32.175Z"
+generated_at: "2026-12-20T13:12:15.653Z"
 status: "active"
 ---
 

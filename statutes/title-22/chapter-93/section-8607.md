@@ -3,9 +3,9 @@ title: "Section 8607 - Other matters of cooperation"
 usc_title: 22
 usc_section: "8607"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8607"
-generated_at: "2026-12-20T13:10:52.180Z"
+generated_at: "2026-12-20T13:12:35.352Z"
 status: "active"
 ---
 

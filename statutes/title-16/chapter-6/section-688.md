@@ -3,9 +3,9 @@ title: "Section 688 - Repealed. Pub. L. 95–625, title III, § 314(g), Nov. 10,
 usc_title: 16
 usc_section: "688"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 688"
-generated_at: "2026-12-20T13:10:46.150Z"
+generated_at: "2026-12-20T13:12:29.365Z"
 status: "repealed"
 ---
 

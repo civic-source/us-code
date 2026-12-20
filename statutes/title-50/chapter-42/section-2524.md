@@ -3,9 +3,9 @@ title: "Section 2524 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b
 usc_title: 50
 usc_section: "2524"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2524"
-generated_at: "2026-12-20T13:11:21.040Z"
+generated_at: "2026-12-20T13:13:05.723Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60551 - Offender reentry research"
 usc_title: 34
 usc_section: "60551"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60551"
-generated_at: "2026-12-20T13:11:01.657Z"
+generated_at: "2026-12-20T13:12:45.713Z"
 status: "active"
 ---
 

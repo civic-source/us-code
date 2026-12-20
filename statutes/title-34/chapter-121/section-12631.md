@@ -3,9 +3,9 @@ title: "Section 12631 - Creation of Violent Crime Reduction Trust Fund"
 usc_title: 34
 usc_section: "12631"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12631"
-generated_at: "2026-12-20T13:11:01.585Z"
+generated_at: "2026-12-20T13:12:45.642Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 744a - End of Conrail commuter service obligation"
 usc_title: 45
 usc_section: "744a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 744a"
-generated_at: "2026-12-20T13:11:18.330Z"
+generated_at: "2026-12-20T13:13:01.734Z"
 status: "active"
 ---
 

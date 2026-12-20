@@ -3,9 +3,9 @@ title: "Section 1744 - Hiring and retention of nurses: payments to assist States
 usc_title: 38
 usc_section: "1744"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1744"
-generated_at: "2026-12-20T13:11:06.609Z"
+generated_at: "2026-12-20T13:12:49.867Z"
 status: "active"
 ---
 

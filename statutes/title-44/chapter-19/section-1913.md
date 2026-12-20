@@ -3,9 +3,9 @@ title: "Section 1913 - Appropriations for supplying depository libraries; restri
 usc_title: 44
 usc_section: "1913"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1913"
-generated_at: "2026-12-20T13:11:09.769Z"
+generated_at: "2026-12-20T13:12:52.847Z"
 status: "active"
 ---
 

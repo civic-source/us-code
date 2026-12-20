@@ -3,9 +3,9 @@ title: "Section 4801 - Definitions"
 usc_title: 10
 usc_section: "4801"
 chapter: 381
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4801"
-generated_at: "2026-12-20T13:10:33.011Z"
+generated_at: "2026-12-20T13:12:16.492Z"
 status: "active"
 ---
 

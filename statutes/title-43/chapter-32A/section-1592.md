@@ -3,9 +3,9 @@ title: "Section 1592 - Authorization to construct, operate, and maintain salinit
 usc_title: 43
 usc_section: "1592"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1592"
-generated_at: "2026-12-20T13:11:09.407Z"
+generated_at: "2026-12-20T13:12:52.562Z"
 status: "active"
 ---
 

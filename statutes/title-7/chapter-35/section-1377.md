@@ -3,9 +3,9 @@ title: "Section 1377 - Preservation of unused acreage allotments"
 usc_title: 7
 usc_section: "1377"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1377"
-generated_at: "2026-12-20T13:10:28.677Z"
+generated_at: "2026-12-20T13:12:12.375Z"
 status: "active"
 ---
 

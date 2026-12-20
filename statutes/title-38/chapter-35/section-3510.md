@@ -3,9 +3,9 @@ title: "Section 3510 - Eligibility and entitlement generally"
 usc_title: 38
 usc_section: "3510"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3510"
-generated_at: "2026-12-20T13:11:06.703Z"
+generated_at: "2026-12-20T13:12:49.959Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10692 - Juvenile sex offender treatment grants"
 usc_title: 34
 usc_section: "10692"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10692"
-generated_at: "2026-12-20T13:11:01.529Z"
+generated_at: "2026-12-20T13:12:45.585Z"
 status: "active"
 ---
 

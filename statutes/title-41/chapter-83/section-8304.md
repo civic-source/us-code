@@ -3,9 +3,9 @@ title: "Section 8304 - Waiver rescission"
 usc_title: 41
 usc_section: "8304"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8304"
-generated_at: "2026-12-20T13:11:08.718Z"
+generated_at: "2026-12-20T13:12:51.921Z"
 status: "active"
 ---
 

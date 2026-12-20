@@ -3,9 +3,9 @@ title: "Section 2265a - Removal and prohibition authority; industry-wide prohibi
 usc_title: 12
 usc_section: "2265a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2265a"
-generated_at: "2026-12-20T13:10:36.874Z"
+generated_at: "2026-12-20T13:12:20.302Z"
 status: "active"
 ---
 

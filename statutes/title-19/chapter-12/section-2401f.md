@@ -3,9 +3,9 @@ title: "Section 2401f - Fraud and recovery of overpayments"
 usc_title: 19
 usc_section: "2401f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2401f"
-generated_at: "2026-12-20T13:10:42.362Z"
+generated_at: "2026-12-20T13:12:25.762Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1052 - Basis established by the Revenue Act of 1932 or 1934 or b
 usc_title: 26
 usc_section: "1052"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1052"
-generated_at: "2026-12-20T13:10:58.844Z"
+generated_at: "2026-12-20T13:12:42.320Z"
 status: "active"
 ---
 

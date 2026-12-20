@@ -3,9 +3,9 @@ title: "Section 1433f - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(I), A
 usc_title: 7
 usc_section: "1433f"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1433f"
-generated_at: "2026-12-20T13:10:28.692Z"
+generated_at: "2026-12-20T13:12:12.394Z"
 status: "repealed"
 ---
 

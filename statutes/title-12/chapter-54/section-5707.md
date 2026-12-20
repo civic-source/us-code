@@ -3,9 +3,9 @@ title: "Section 5707 - Remedies for State program termination or failures"
 usc_title: 12
 usc_section: "5707"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5707"
-generated_at: "2026-12-20T13:10:37.033Z"
+generated_at: "2026-12-20T13:12:20.464Z"
 status: "active"
 ---
 

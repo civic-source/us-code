@@ -3,9 +3,9 @@ title: "Section 2824 - Relationship of statutory provisions to State and local l
 usc_title: 15
 usc_section: "2824"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2824"
-generated_at: "2026-12-20T13:10:38.985Z"
+generated_at: "2026-12-20T13:12:22.264Z"
 status: "active"
 ---
 

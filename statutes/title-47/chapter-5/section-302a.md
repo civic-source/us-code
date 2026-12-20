@@ -3,9 +3,9 @@ title: "Section 302a - Devices which interfere with radio reception"
 usc_title: 47
 usc_section: "302a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 302a"
-generated_at: "2026-12-20T13:11:22.333Z"
+generated_at: "2026-12-20T13:13:03.487Z"
 status: "active"
 ---
 

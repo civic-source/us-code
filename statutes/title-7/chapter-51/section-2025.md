@@ -3,9 +3,9 @@ title: "Section 2025 - Administrative cost-sharing and quality control"
 usc_title: 7
 usc_section: "2025"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2025"
-generated_at: "2026-12-20T13:10:28.866Z"
+generated_at: "2026-12-20T13:12:12.576Z"
 status: "active"
 ---
 

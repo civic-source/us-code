@@ -3,9 +3,9 @@ title: "Section 595 - Repealed. Pub. L. 115–387, § 2(a)(4), Dec. 21, 2018, 13
 usc_title: 6
 usc_section: "595"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 595"
-generated_at: "2026-12-20T13:10:27.161Z"
+generated_at: "2026-12-20T13:12:10.707Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7062 - Policy; composition; organized peace establishment"
 usc_title: 10
 usc_section: "7062"
 chapter: 707
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7062"
-generated_at: "2026-12-20T13:10:33.086Z"
+generated_at: "2026-12-20T13:12:16.565Z"
 status: "active"
 ---
 

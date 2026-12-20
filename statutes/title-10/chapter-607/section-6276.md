@@ -3,9 +3,9 @@ title: "Section 6276 - Fund transfer authority"
 usc_title: 10
 usc_section: "6276"
 chapter: 607
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6276"
-generated_at: "2026-12-20T13:10:33.071Z"
+generated_at: "2026-12-20T13:12:16.548Z"
 status: "active"
 ---
 

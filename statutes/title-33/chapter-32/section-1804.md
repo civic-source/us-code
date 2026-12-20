@@ -3,9 +3,9 @@ title: "Section 1804 - Inland and intracoastal waterways of the United States"
 usc_title: 33
 usc_section: "1804"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1804"
-generated_at: "2026-12-20T13:11:03.076Z"
+generated_at: "2026-12-20T13:12:46.595Z"
 status: "active"
 ---
 

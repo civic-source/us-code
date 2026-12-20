@@ -3,9 +3,9 @@ title: "Section 410v - Appointment and composition of advisory commission"
 usc_title: 16
 usc_section: "410v"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410v"
-generated_at: "2026-12-20T13:10:45.871Z"
+generated_at: "2026-12-20T13:12:29.091Z"
 status: "active"
 ---
 

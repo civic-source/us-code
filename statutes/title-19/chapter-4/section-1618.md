@@ -3,9 +3,9 @@ title: "Section 1618 - Remission or mitigation of penalties"
 usc_title: 19
 usc_section: "1618"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1618"
-generated_at: "2026-12-20T13:10:42.262Z"
+generated_at: "2026-12-20T13:12:25.662Z"
 status: "active"
 ---
 

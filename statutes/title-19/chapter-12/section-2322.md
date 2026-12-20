@@ -3,9 +3,9 @@ title: "Section 2322 - Repealed. Pub. L. 107–210, div. A, title I, §123(b)(2)
 usc_title: 19
 usc_section: "2322"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2322"
-generated_at: "2026-12-20T13:10:42.352Z"
+generated_at: "2026-12-20T13:12:25.752Z"
 status: "repealed"
 ---
 

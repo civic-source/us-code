@@ -3,9 +3,9 @@ title: "Section 51308 - Uniforms, textbooks, and transportation allowances"
 usc_title: 46
 usc_section: "51308"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51308"
-generated_at: "2026-12-20T13:11:21.939Z"
+generated_at: "2026-12-20T13:13:04.787Z"
 status: "active"
 ---
 

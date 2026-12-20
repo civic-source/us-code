@@ -3,9 +3,9 @@ title: "Section 7973 - Nonsmoking policy for children’s services"
 usc_title: 20
 usc_section: "7973"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7973"
-generated_at: "2026-12-20T13:10:44.288Z"
+generated_at: "2026-12-20T13:12:27.545Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1104 - Restrictions on use of illustrations"
 usc_title: 44
 usc_section: "1104"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1104"
-generated_at: "2026-12-20T13:11:09.760Z"
+generated_at: "2026-12-20T13:12:52.828Z"
 status: "active"
 ---
 

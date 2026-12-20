@@ -3,9 +3,9 @@ title: "Section 1786 - Special supplemental nutrition program for women, infants
 usc_title: 42
 usc_section: "1786"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1786"
-generated_at: "2026-12-20T13:11:16.755Z"
+generated_at: "2026-12-20T13:13:00.129Z"
 status: "active"
 ---
 

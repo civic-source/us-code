@@ -3,9 +3,9 @@ title: "Section 1336 - Repealed. Pub. L. 98–369, div. B, title VI, § 2663(f),
 usc_title: 42
 usc_section: "1336"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1336"
-generated_at: "2026-12-20T13:11:16.059Z"
+generated_at: "2026-12-20T13:12:59.527Z"
 status: "repealed"
 ---
 

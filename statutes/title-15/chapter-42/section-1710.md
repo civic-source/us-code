@@ -3,9 +3,9 @@ title: "Section 1710 - Court review of orders"
 usc_title: 15
 usc_section: "1710"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1710"
-generated_at: "2026-12-20T13:10:38.917Z"
+generated_at: "2026-12-20T13:12:22.196Z"
 status: "active"
 ---
 

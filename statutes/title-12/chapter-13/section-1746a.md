@@ -3,9 +3,9 @@ title: "Section 1746a - Termination of commitment authority under this subchapte
 usc_title: 12
 usc_section: "1746a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1746a"
-generated_at: "2026-12-20T13:10:36.734Z"
+generated_at: "2026-12-20T13:12:20.162Z"
 status: "active"
 ---
 

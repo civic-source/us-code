@@ -3,9 +3,9 @@ title: "Section 53704 - Funding limits"
 usc_title: 46
 usc_section: "53704"
 chapter: 537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53704"
-generated_at: "2026-12-20T13:11:21.968Z"
+generated_at: "2026-12-20T13:13:04.822Z"
 status: "active"
 ---
 

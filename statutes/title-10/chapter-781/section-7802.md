@@ -3,9 +3,9 @@ title: "Section 7802 - Admiralty claims against the United States"
 usc_title: 10
 usc_section: "7802"
 chapter: 781
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7802"
-generated_at: "2026-12-20T13:10:33.141Z"
+generated_at: "2026-12-20T13:12:16.616Z"
 status: "active"
 ---
 

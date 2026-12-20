@@ -3,9 +3,9 @@ title: "Section 390 - Penalty for failure to appear, testify, or produce documen
 usc_title: 2
 usc_section: "390"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 390"
-generated_at: "2026-12-20T13:10:23.456Z"
+generated_at: "2026-12-20T13:12:07.080Z"
 status: "active"
 ---
 

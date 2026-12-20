@@ -3,9 +3,9 @@ title: "Section 239 - Repealed. Pub. L. 103–382, title III, § 331(b), Oct. 20
 usc_title: 20
 usc_section: "239"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 239"
-generated_at: "2026-12-20T13:10:43.751Z"
+generated_at: "2026-12-20T13:12:27.098Z"
 status: "repealed"
 ---
 

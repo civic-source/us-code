@@ -3,9 +3,9 @@ title: "Section 5724 - Travel and transportation expenses of employees transferr
 usc_title: 5
 usc_section: "5724"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5724"
-generated_at: "2026-12-20T13:10:24.807Z"
+generated_at: "2026-12-20T13:12:08.368Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 419 - Armed Forces Retirement Home Trust Fund"
 usc_title: 24
 usc_section: "419"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 419"
-generated_at: "2026-12-20T13:10:47.974Z"
+generated_at: "2026-12-20T13:12:31.348Z"
 status: "active"
 ---
 

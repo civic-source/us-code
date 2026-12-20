@@ -3,9 +3,9 @@ title: "Section 8867 - Transfer of prize property to another district for sale"
 usc_title: 10
 usc_section: "8867"
 chapter: 883
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8867"
-generated_at: "2026-12-20T13:10:33.248Z"
+generated_at: "2026-12-20T13:12:16.722Z"
 status: "active"
 ---
 

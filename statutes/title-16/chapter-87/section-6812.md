@@ -3,9 +3,9 @@ title: "Section 6812 - Repeal of superseded admission and use fee authorities"
 usc_title: 16
 usc_section: "6812"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6812"
-generated_at: "2026-12-20T13:10:46.547Z"
+generated_at: "2026-12-20T13:12:29.768Z"
 status: "active"
 ---
 

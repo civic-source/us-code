@@ -3,9 +3,9 @@ title: "Section 105 - Subject matter of copyright: United States Government work
 usc_title: 17
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 105"
-generated_at: "2026-12-20T13:10:40.513Z"
+generated_at: "2026-12-20T13:12:23.905Z"
 status: "active"
 ---
 

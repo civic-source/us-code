@@ -3,9 +3,9 @@ title: "Section 6321 - Lien for taxes"
 usc_title: 26
 usc_section: "6321"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6321"
-generated_at: "2026-12-20T13:10:59.238Z"
+generated_at: "2026-12-20T13:12:42.700Z"
 status: "active"
 ---
 

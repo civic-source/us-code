@@ -3,9 +3,9 @@ title: "Section 1720K - Grants or contracts to provide mental health support to 
 usc_title: 38
 usc_section: "1720K"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1720K"
-generated_at: "2026-12-20T13:11:06.592Z"
+generated_at: "2026-12-20T13:12:49.855Z"
 status: "active"
 ---
 

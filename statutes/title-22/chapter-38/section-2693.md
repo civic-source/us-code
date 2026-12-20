@@ -3,9 +3,9 @@ title: "Section 2693 - Repealed. Pub. L. 96–465, title II, § 2205(3), Oct. 17
 usc_title: 22
 usc_section: "2693"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2693"
-generated_at: "2026-12-20T13:10:51.894Z"
+generated_at: "2026-12-20T13:12:35.089Z"
 status: "repealed"
 ---
 

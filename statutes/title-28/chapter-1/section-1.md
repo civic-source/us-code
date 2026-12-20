@@ -3,9 +3,9 @@ title: "Section 1 - Number of justices; quorum"
 usc_title: 28
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1"
-generated_at: "2026-12-20T13:10:53.961Z"
+generated_at: "2026-12-20T13:12:37.353Z"
 status: "active"
 ---
 

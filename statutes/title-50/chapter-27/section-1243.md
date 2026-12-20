@@ -3,9 +3,9 @@ title: "Section 1243 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Sta
 usc_title: 50
 usc_section: "1243"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1243"
-generated_at: "2026-12-20T13:11:20.931Z"
+generated_at: "2026-12-20T13:13:05.590Z"
 status: "repealed"
 ---
 

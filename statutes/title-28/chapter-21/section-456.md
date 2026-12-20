@@ -3,9 +3,9 @@ title: "Section 456 - Traveling expenses of justices and judges; official duty s
 usc_title: 28
 usc_section: "456"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 456"
-generated_at: "2026-12-20T13:10:54.015Z"
+generated_at: "2026-12-20T13:12:37.413Z"
 status: "active"
 ---
 

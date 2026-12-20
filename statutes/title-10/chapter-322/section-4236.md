@@ -3,9 +3,9 @@ title: "Section 4236 - Negotiation of price for technical data before developmen
 usc_title: 10
 usc_section: "4236"
 chapter: 322
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4236"
-generated_at: "2026-12-20T13:10:32.985Z"
+generated_at: "2026-12-20T13:12:16.467Z"
 status: "active"
 ---
 

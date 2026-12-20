@@ -3,9 +3,9 @@ title: "Section 453 - Allowable travel and transportation: specific authorities"
 usc_title: 37
 usc_section: "453"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 453"
-generated_at: "2026-12-20T13:11:05.360Z"
+generated_at: "2026-12-20T13:12:48.268Z"
 status: "active"
 ---
 

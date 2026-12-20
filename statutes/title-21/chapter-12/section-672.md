@@ -3,9 +3,9 @@ title: "Section 672 - Administrative detention; duration; pending judicial proce
 usc_title: 21
 usc_section: "672"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 672"
-generated_at: "2026-12-20T13:10:50.172Z"
+generated_at: "2026-12-20T13:12:32.612Z"
 status: "active"
 ---
 

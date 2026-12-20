@@ -3,9 +3,9 @@ title: "Section 690e - Enforcement of laws and regulations; warrants and process
 usc_title: 16
 usc_section: "690e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 690e"
-generated_at: "2026-12-20T13:10:46.150Z"
+generated_at: "2026-12-20T13:12:29.365Z"
 status: "active"
 ---
 

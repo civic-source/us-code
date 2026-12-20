@@ -3,9 +3,9 @@ title: "Section 1314 - Rights and protections under Employee Polygraph Protectio
 usc_title: 2
 usc_section: "1314"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1314"
-generated_at: "2026-12-20T13:10:23.506Z"
+generated_at: "2026-12-20T13:12:07.125Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40108 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "40108"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40108"
-generated_at: "2026-12-20T13:11:04.981Z"
+generated_at: "2026-12-20T13:12:48.742Z"
 status: "active"
 ---
 

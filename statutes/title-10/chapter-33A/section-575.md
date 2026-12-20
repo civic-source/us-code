@@ -3,9 +3,9 @@ title: "Section 575 - Recommendations for promotion by selection boards"
 usc_title: 10
 usc_section: "575"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 575"
-generated_at: "2026-12-20T13:10:32.281Z"
+generated_at: "2026-12-20T13:12:15.767Z"
 status: "active"
 ---
 

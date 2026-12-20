@@ -3,9 +3,9 @@ title: "Section 7718 - Authorization of appropriations"
 usc_title: 22
 usc_section: "7718"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7718"
-generated_at: "2026-12-20T13:10:52.140Z"
+generated_at: "2026-12-20T13:12:35.328Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1121 - Who may file a plan"
 usc_title: 11
 usc_section: "1121"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1121"
-generated_at: "2026-12-20T13:10:35.007Z"
+generated_at: "2026-12-20T13:12:18.823Z"
 status: "active"
 ---
 

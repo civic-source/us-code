@@ -3,9 +3,9 @@ title: "Section 181 - Program for exchange of information among legislative bran
 usc_title: 2
 usc_section: "181"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 181"
-generated_at: "2026-12-20T13:10:23.439Z"
+generated_at: "2026-12-20T13:12:07.058Z"
 status: "active"
 ---
 

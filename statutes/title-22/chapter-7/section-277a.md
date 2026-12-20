@@ -3,9 +3,9 @@ title: "Section 277a - Investigations of commission; construction of works or pr
 usc_title: 22
 usc_section: "277a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 277a"
-generated_at: "2026-12-20T13:10:51.585Z"
+generated_at: "2026-12-20T13:12:34.756Z"
 status: "active"
 ---
 

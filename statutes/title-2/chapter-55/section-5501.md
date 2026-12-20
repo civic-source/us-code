@@ -3,9 +3,9 @@ title: "Section 5501 - Temporary appointments in case of vacancies or incapacity
 usc_title: 2
 usc_section: "5501"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5501"
-generated_at: "2026-12-20T13:10:23.598Z"
+generated_at: "2026-12-20T13:12:07.210Z"
 status: "active"
 ---
 

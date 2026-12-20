@@ -3,9 +3,9 @@ title: "Section 3513a - Working capital fund; availability for centralized perso
 usc_title: 42
 usc_section: "3513a"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3513a"
-generated_at: "2026-12-20T13:11:17.013Z"
+generated_at: "2026-12-20T13:13:00.405Z"
 status: "active"
 ---
 

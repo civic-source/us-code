@@ -3,9 +3,9 @@ title: "Section 781 - Duties of National Council"
 usc_title: 29
 usc_section: "781"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 781"
-generated_at: "2026-12-20T13:10:54.842Z"
+generated_at: "2026-12-20T13:12:38.789Z"
 status: "active"
 ---
 

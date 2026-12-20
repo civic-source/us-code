@@ -3,9 +3,9 @@ title: "Section 5503 - Construction and equipment"
 usc_title: 26
 usc_section: "5503"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5503"
-generated_at: "2026-12-20T13:10:59.137Z"
+generated_at: "2026-12-20T13:12:42.601Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2226 - Employment of persons for forest fire fighting, pest cont
 usc_title: 7
 usc_section: "2226"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2226"
-generated_at: "2026-12-20T13:10:28.899Z"
+generated_at: "2026-12-20T13:12:12.612Z"
 status: "active"
 ---
 

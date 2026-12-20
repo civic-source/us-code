@@ -3,9 +3,9 @@ title: "Section 469l - Omitted or Transferred"
 usc_title: 16
 usc_section: "469l"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 469l"
-generated_at: "2026-12-20T13:10:46.054Z"
+generated_at: "2026-12-20T13:12:29.273Z"
 status: "omitted"
 ---
 

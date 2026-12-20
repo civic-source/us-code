@@ -3,9 +3,9 @@ title: "Section 20126 - Consultation"
 usc_title: 34
 usc_section: "20126"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20126"
-generated_at: "2026-12-20T13:11:01.595Z"
+generated_at: "2026-12-20T13:12:45.650Z"
 status: "active"
 ---
 

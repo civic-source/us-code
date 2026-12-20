@@ -3,9 +3,9 @@ title: "Section 2745 - Replacement of medals"
 usc_title: 14
 usc_section: "2745"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2745"
-generated_at: "2026-12-20T13:10:35.391Z"
+generated_at: "2026-12-20T13:12:18.535Z"
 status: "active"
 ---
 

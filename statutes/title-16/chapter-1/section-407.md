@@ -3,9 +3,9 @@ title: "Section 407 - Establishment; description of area"
 usc_title: 16
 usc_section: "407"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 407"
-generated_at: "2026-12-20T13:10:45.863Z"
+generated_at: "2026-12-20T13:12:29.080Z"
 status: "active"
 ---
 

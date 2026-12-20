@@ -3,9 +3,9 @@ title: "Section 6306 - Prohibition on Members of Congress making contracts with 
 usc_title: 41
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6306"
-generated_at: "2026-12-20T13:11:08.700Z"
+generated_at: "2026-12-20T13:12:51.907Z"
 status: "active"
 ---
 

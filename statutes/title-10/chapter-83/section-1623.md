@@ -3,9 +3,9 @@ title: "Section 1623 - Financial assistance to certain employees in acquisition 
 usc_title: 10
 usc_section: "1623"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1623"
-generated_at: "2026-12-20T13:10:32.622Z"
+generated_at: "2026-12-20T13:12:16.082Z"
 status: "active"
 ---
 

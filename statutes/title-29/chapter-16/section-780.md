@@ -3,9 +3,9 @@ title: "Section 780 - Establishment of National Council on Disability"
 usc_title: 29
 usc_section: "780"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 780"
-generated_at: "2026-12-20T13:10:54.841Z"
+generated_at: "2026-12-20T13:12:38.789Z"
 status: "active"
 ---
 

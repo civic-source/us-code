@@ -3,9 +3,9 @@ title: "Section 2668a - Easements: granting restrictive easements in connection 
 usc_title: 10
 usc_section: "2668a"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2668a"
-generated_at: "2026-12-20T13:10:32.793Z"
+generated_at: "2026-12-20T13:12:16.278Z"
 status: "active"
 ---
 

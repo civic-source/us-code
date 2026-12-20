@@ -3,9 +3,9 @@ title: "Section 2905 - Estuary habitat restoration strategy"
 usc_title: 33
 usc_section: "2905"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2905"
-generated_at: "2026-12-20T13:11:03.153Z"
+generated_at: "2026-12-20T13:12:46.672Z"
 status: "active"
 ---
 

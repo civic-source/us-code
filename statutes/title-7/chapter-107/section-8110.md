@@ -3,9 +3,9 @@ title: "Section 8110 - Feedstock flexibility program for bioenergy producers"
 usc_title: 7
 usc_section: "8110"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8110"
-generated_at: "2026-12-20T13:10:29.092Z"
+generated_at: "2026-12-20T13:12:12.816Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2153c - Renegotiation of agreements for cooperation"
 usc_title: 42
 usc_section: "2153c"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2153c"
-generated_at: "2026-12-20T13:11:16.869Z"
+generated_at: "2026-12-20T13:13:00.244Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5b - Acceptance of amendments to Articles of Agreement of the Fu
 usc_title: 22
 usc_section: "5b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5b"
-generated_at: "2026-12-20T13:10:51.603Z"
+generated_at: "2026-12-20T13:12:34.774Z"
 status: "active"
 ---
 

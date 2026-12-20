@@ -3,9 +3,9 @@ title: "Section 8112 - Marine Corps: grades above chief warrant officer, W–5"
 usc_title: 10
 usc_section: "8112"
 chapter: 812
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8112"
-generated_at: "2026-12-20T13:10:33.159Z"
+generated_at: "2026-12-20T13:12:16.637Z"
 status: "active"
 ---
 

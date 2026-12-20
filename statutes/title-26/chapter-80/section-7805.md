@@ -3,9 +3,9 @@ title: "Section 7805 - Rules and regulations"
 usc_title: 26
 usc_section: "7805"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7805"
-generated_at: "2026-12-20T13:10:59.395Z"
+generated_at: "2026-12-20T13:12:42.853Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10701 - Standards for rates, classifications, through routes, ru
 usc_title: 49
 usc_section: "10701"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 10701"
-generated_at: "2026-12-20T13:11:23.803Z"
+generated_at: "2026-12-20T13:13:07.332Z"
 status: "active"
 ---
 

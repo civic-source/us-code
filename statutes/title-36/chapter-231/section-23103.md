@@ -3,9 +3,9 @@ title: "Section 23103 - Membership"
 usc_title: 36
 usc_section: "23103"
 chapter: 231
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 23103"
-generated_at: "2026-12-20T13:11:04.971Z"
+generated_at: "2026-12-20T13:12:48.727Z"
 status: "active"
 ---
 

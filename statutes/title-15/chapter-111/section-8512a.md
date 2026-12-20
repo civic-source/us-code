@@ -3,9 +3,9 @@ title: "Section 8512a - Learning excellence and good examples from new developer
 usc_title: 15
 usc_section: "8512a"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8512a"
-generated_at: "2026-12-20T13:10:39.104Z"
+generated_at: "2026-12-20T13:12:22.383Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103 - Minnesota"
 usc_title: 28
 usc_section: "103"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 103"
-generated_at: "2026-12-20T13:10:53.972Z"
+generated_at: "2026-12-20T13:12:37.370Z"
 status: "active"
 ---
 

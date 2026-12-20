@@ -3,9 +3,9 @@ title: "Section 8703 - Contractor responsibilities"
 usc_title: 41
 usc_section: "8703"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8703"
-generated_at: "2026-12-20T13:11:08.721Z"
+generated_at: "2026-12-20T13:12:51.923Z"
 status: "active"
 ---
 

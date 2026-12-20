@@ -3,9 +3,9 @@ title: "Section 605 - Promotion to certain grades for officers with critical ski
 usc_title: 10
 usc_section: "605"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 605"
-generated_at: "2026-12-20T13:10:32.285Z"
+generated_at: "2026-12-20T13:12:15.770Z"
 status: "active"
 ---
 

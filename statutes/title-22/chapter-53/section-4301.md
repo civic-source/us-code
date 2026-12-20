@@ -3,9 +3,9 @@ title: "Section 4301 - Congressional declaration of findings and policy"
 usc_title: 22
 usc_section: "4301"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4301"
-generated_at: "2026-12-20T13:10:52.020Z"
+generated_at: "2026-12-20T13:12:35.210Z"
 status: "active"
 ---
 

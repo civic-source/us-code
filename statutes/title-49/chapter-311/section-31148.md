@@ -3,9 +3,9 @@ title: "Section 31148 - Certified motor carrier safety auditors"
 usc_title: 49
 usc_section: "31148"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31148"
-generated_at: "2026-12-20T13:11:23.988Z"
+generated_at: "2026-12-20T13:13:07.491Z"
 status: "active"
 ---
 

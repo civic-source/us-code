@@ -3,9 +3,9 @@ title: "Section 146 - Renumbered § 198]"
 usc_title: 10
 usc_section: "146"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 146"
-generated_at: "2026-12-20T13:10:32.170Z"
+generated_at: "2026-12-20T13:12:15.648Z"
 status: "renumbered"
 ---
 

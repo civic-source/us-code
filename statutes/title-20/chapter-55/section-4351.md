@@ -3,9 +3,9 @@ title: "Section 4351 - Definitions"
 usc_title: 20
 usc_section: "4351"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4351"
-generated_at: "2026-12-20T13:10:44.156Z"
+generated_at: "2026-12-20T13:12:27.430Z"
 status: "active"
 ---
 

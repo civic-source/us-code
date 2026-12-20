@@ -3,9 +3,9 @@ title: "Section 2142 - Establishment of program at American Folklife Center to c
 usc_title: 20
 usc_section: "2142"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2142"
-generated_at: "2026-12-20T13:10:44.098Z"
+generated_at: "2026-12-20T13:12:27.372Z"
 status: "active"
 ---
 

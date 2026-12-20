@@ -3,9 +3,9 @@ title: "Section 11903a - Repealed. Pub. L. 105–276, title V, § 582(a)(13), Oc
 usc_title: 42
 usc_section: "11903a"
 chapter: 124
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11903a"
-generated_at: "2026-12-20T13:11:17.668Z"
+generated_at: "2026-12-20T13:13:01.042Z"
 status: "repealed"
 ---
 

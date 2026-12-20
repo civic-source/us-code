@@ -3,9 +3,9 @@ title: "Section 181 - Voluntary dissolution; appointment and removal of liquidat
 usc_title: 12
 usc_section: "181"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 181"
-generated_at: "2026-12-20T13:10:36.535Z"
+generated_at: "2026-12-20T13:12:19.962Z"
 status: "active"
 ---
 

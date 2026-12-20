@@ -3,9 +3,9 @@ title: "Section 499g - Reparation order"
 usc_title: 7
 usc_section: "499g"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 499g"
-generated_at: "2026-12-20T13:10:28.606Z"
+generated_at: "2026-12-20T13:12:12.301Z"
 status: "active"
 ---
 

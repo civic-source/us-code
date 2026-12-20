@@ -3,9 +3,9 @@ title: "Section 90a - Omitted"
 usc_title: 27
 usc_section: "90a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 90a"
-generated_at: "2026-12-20T13:10:53.469Z"
+generated_at: "2026-12-20T13:12:36.644Z"
 status: "omitted"
 ---
 

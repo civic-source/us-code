@@ -3,9 +3,9 @@ title: "Section 6046A - Returns as to interests in foreign partnerships"
 usc_title: 26
 usc_section: "6046A"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6046A"
-generated_at: "2026-12-20T13:10:59.181Z"
+generated_at: "2026-12-20T13:12:42.642Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8544 - Visiting fellows at National Weather Service"
 usc_title: 15
 usc_section: "8544"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8544"
-generated_at: "2026-12-20T13:10:39.107Z"
+generated_at: "2026-12-20T13:12:22.386Z"
 status: "active"
 ---
 

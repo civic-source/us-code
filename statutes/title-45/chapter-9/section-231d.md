@@ -3,9 +3,9 @@ title: "Section 231d - Annuity beginning and ending dates"
 usc_title: 45
 usc_section: "231d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 231d"
-generated_at: "2026-12-20T13:11:18.295Z"
+generated_at: "2026-12-20T13:13:01.698Z"
 status: "active"
 ---
 

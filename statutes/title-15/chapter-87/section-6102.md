@@ -3,9 +3,9 @@ title: "Section 6102 - Telemarketing rules"
 usc_title: 15
 usc_section: "6102"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6102"
-generated_at: "2026-12-20T13:10:39.051Z"
+generated_at: "2026-12-20T13:12:22.331Z"
 status: "active"
 ---
 

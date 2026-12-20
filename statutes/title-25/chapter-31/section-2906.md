@@ -3,9 +3,9 @@ title: "Section 2906 - Use of English"
 usc_title: 25
 usc_section: "2906"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2906"
-generated_at: "2026-12-20T13:10:48.721Z"
+generated_at: "2026-12-20T13:12:33.342Z"
 status: "active"
 ---
 

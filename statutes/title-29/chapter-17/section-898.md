@@ -3,9 +3,9 @@ title: "Section 898 - Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 13
 usc_title: 29
 usc_section: "898"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 898"
-generated_at: "2026-12-20T13:10:54.861Z"
+generated_at: "2026-12-20T13:12:38.808Z"
 status: "repealed"
 ---
 

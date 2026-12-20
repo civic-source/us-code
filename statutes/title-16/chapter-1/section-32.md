@@ -3,9 +3,9 @@ title: "Section 32 - Management; provisions applicable"
 usc_title: 16
 usc_section: "32"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 32"
-generated_at: "2026-12-20T13:10:46.015Z"
+generated_at: "2026-12-20T13:12:29.235Z"
 status: "active"
 ---
 

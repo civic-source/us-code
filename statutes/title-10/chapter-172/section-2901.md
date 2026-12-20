@@ -3,9 +3,9 @@ title: "Section 2901 - Strategic Environmental Research and Development Program"
 usc_title: 10
 usc_section: "2901"
 chapter: 172
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2901"
-generated_at: "2026-12-20T13:10:32.876Z"
+generated_at: "2026-12-20T13:12:16.360Z"
 status: "active"
 ---
 

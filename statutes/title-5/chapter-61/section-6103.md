@@ -3,9 +3,9 @@ title: "Section 6103 - Holidays"
 usc_title: 5
 usc_section: "6103"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6103"
-generated_at: "2026-12-20T13:10:24.825Z"
+generated_at: "2026-12-20T13:12:08.386Z"
 status: "active"
 ---
 

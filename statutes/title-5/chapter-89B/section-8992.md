@@ -3,9 +3,9 @@ title: "Section 8992 - Administrative functions"
 usc_title: 5
 usc_section: "8992"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8992"
-generated_at: "2026-12-20T13:10:25.045Z"
+generated_at: "2026-12-20T13:12:08.613Z"
 status: "active"
 ---
 

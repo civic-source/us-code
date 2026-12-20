@@ -3,9 +3,9 @@ title: "Section 222 - Advanced Training Center Revolving Fund"
 usc_title: 6
 usc_section: "222"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 222"
-generated_at: "2026-12-20T13:10:27.115Z"
+generated_at: "2026-12-20T13:12:10.658Z"
 status: "active"
 ---
 

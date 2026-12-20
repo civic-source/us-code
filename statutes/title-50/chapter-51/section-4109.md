@@ -3,9 +3,9 @@ title: "Section 4109 - Hearings on claims; finality of decision"
 usc_title: 50
 usc_section: "4109"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4109"
-generated_at: "2026-12-20T13:11:21.194Z"
+generated_at: "2026-12-20T13:13:05.875Z"
 status: "active"
 ---
 

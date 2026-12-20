@@ -3,9 +3,9 @@ title: "Section 9307 - Civil actions and judgments against surety corporations"
 usc_title: 31
 usc_section: "9307"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9307"
-generated_at: "2026-12-20T13:11:02.288Z"
+generated_at: "2026-12-20T13:12:45.099Z"
 status: "active"
 ---
 

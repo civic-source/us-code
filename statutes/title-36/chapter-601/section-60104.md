@@ -3,9 +3,9 @@ title: "Section 60104 - Membership"
 usc_title: 36
 usc_section: "60104"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 60104"
-generated_at: "2026-12-20T13:11:04.991Z"
+generated_at: "2026-12-20T13:12:48.751Z"
 status: "active"
 ---
 

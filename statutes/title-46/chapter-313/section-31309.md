@@ -3,9 +3,9 @@ title: "Section 31309 - General civil penalty"
 usc_title: 46
 usc_section: "31309"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31309"
-generated_at: "2026-12-20T13:11:21.903Z"
+generated_at: "2026-12-20T13:13:04.753Z"
 status: "active"
 ---
 

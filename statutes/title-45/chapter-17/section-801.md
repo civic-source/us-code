@@ -3,9 +3,9 @@ title: "Section 801 - Declaration of policy"
 usc_title: 45
 usc_section: "801"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 801"
-generated_at: "2026-12-20T13:11:18.334Z"
+generated_at: "2026-12-20T13:13:01.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6319 - Repealed. Pub. L. 114–95, title I, § 1000(1), Dec. 10,
 usc_title: 20
 usc_section: "6319"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6319"
-generated_at: "2026-12-20T13:10:44.195Z"
+generated_at: "2026-12-20T13:12:27.466Z"
 status: "repealed"
 ---
 

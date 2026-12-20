@@ -3,9 +3,9 @@ title: "Section 1360 - Establishment of central file; information from other dep
 usc_title: 8
 usc_section: "1360"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1360"
-generated_at: "2026-12-20T13:10:26.676Z"
+generated_at: "2026-12-20T13:12:10.249Z"
 status: "active"
 ---
 

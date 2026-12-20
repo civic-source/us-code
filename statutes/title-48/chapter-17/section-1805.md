@@ -3,9 +3,9 @@ title: "Section 1805 - Failure to meet performance standards; resolution of issu
 usc_title: 48
 usc_section: "1805"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1805"
-generated_at: "2026-12-20T13:11:20.138Z"
+generated_at: "2026-12-20T13:13:03.859Z"
 status: "active"
 ---
 

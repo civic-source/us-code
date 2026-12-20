@@ -3,9 +3,9 @@ title: "Section 26 - Repealed. Pub. L. 99–410, title II, § 203, Aug. 28, 1986
 usc_title: 42
 usc_section: "26"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 26"
-generated_at: "2026-12-20T13:11:16.812Z"
+generated_at: "2026-12-20T13:13:00.185Z"
 status: "repealed"
 ---
 

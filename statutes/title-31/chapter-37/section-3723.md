@@ -3,9 +3,9 @@ title: "Section 3723 - Small claims for privately owned property damage or loss"
 usc_title: 31
 usc_section: "3723"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3723"
-generated_at: "2026-12-20T13:11:02.204Z"
+generated_at: "2026-12-20T13:12:45.011Z"
 status: "active"
 ---
 

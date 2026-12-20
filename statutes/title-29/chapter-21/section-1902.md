@@ -3,9 +3,9 @@ title: "Section 1902 - Continued operation of Center"
 usc_title: 29
 usc_section: "1902"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1902"
-generated_at: "2026-12-20T13:10:54.969Z"
+generated_at: "2026-12-20T13:12:38.924Z"
 status: "active"
 ---
 

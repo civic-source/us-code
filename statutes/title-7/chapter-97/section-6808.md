@@ -3,9 +3,9 @@ title: "Section 6808 - Enforcement"
 usc_title: 7
 usc_section: "6808"
 chapter: 97
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6808"
-generated_at: "2026-12-20T13:10:29.024Z"
+generated_at: "2026-12-20T13:12:12.743Z"
 status: "active"
 ---
 

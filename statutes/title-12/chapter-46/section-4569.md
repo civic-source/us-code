@@ -3,9 +3,9 @@ title: "Section 4569 - Capital Magnet Fund"
 usc_title: 12
 usc_section: "4569"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4569"
-generated_at: "2026-12-20T13:10:36.957Z"
+generated_at: "2026-12-20T13:12:20.387Z"
 status: "active"
 ---
 

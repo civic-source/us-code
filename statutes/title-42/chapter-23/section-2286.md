@@ -3,9 +3,9 @@ title: "Section 2286 - Establishment"
 usc_title: 42
 usc_section: "2286"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2286"
-generated_at: "2026-12-20T13:11:16.899Z"
+generated_at: "2026-12-20T13:13:00.296Z"
 status: "active"
 ---
 

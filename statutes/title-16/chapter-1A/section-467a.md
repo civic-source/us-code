@@ -3,9 +3,9 @@ title: "Section 467a - Repealed. Pub. L. 96–586, § 4(a)(1), (b), Dec. 23, 198
 usc_title: 16
 usc_section: "467a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 467a"
-generated_at: "2026-12-20T13:10:46.053Z"
+generated_at: "2026-12-20T13:12:29.269Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3020g - National Technical Assistance Center on Grandfamilies an
 usc_title: 42
 usc_section: "3020g"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3020g"
-generated_at: "2026-12-20T13:11:16.953Z"
+generated_at: "2026-12-20T13:13:00.351Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1085 - Medical and dental care from another executive department
 usc_title: 10
 usc_section: "1085"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1085"
-generated_at: "2026-12-20T13:10:32.489Z"
+generated_at: "2026-12-20T13:12:15.950Z"
 status: "active"
 ---
 

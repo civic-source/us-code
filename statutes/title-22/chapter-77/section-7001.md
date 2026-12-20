@@ -3,9 +3,9 @@ title: "Section 7001 - Authorizations of appropriations for broadcasting capital
 usc_title: 22
 usc_section: "7001"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7001"
-generated_at: "2026-12-20T13:10:52.106Z"
+generated_at: "2026-12-20T13:12:35.296Z"
 status: "active"
 ---
 

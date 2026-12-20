@@ -3,9 +3,9 @@ title: "Section 8606 - United States-Israel cooperation on energy, water, homela
 usc_title: 22
 usc_section: "8606"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8606"
-generated_at: "2026-12-20T13:10:52.177Z"
+generated_at: "2026-12-20T13:12:35.351Z"
 status: "active"
 ---
 

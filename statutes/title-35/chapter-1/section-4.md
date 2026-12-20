@@ -3,9 +3,9 @@ title: "Section 4 - Restrictions on officers and employees as to interest in pat
 usc_title: 35
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 4"
-generated_at: "2026-12-20T13:11:00.810Z"
+generated_at: "2026-12-20T13:12:44.437Z"
 status: "active"
 ---
 

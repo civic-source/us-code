@@ -3,9 +3,9 @@ title: "Section 907c - Flexibility among defense programs, projects, and activit
 usc_title: 2
 usc_section: "907c"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 907c"
-generated_at: "2026-12-20T13:10:23.498Z"
+generated_at: "2026-12-20T13:12:07.117Z"
 status: "active"
 ---
 

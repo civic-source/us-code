@@ -3,9 +3,9 @@ title: "Section 60602 - Integrated strategy"
 usc_title: 51
 usc_section: "60602"
 chapter: 606
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60602"
-generated_at: "2026-12-20T13:11:25.839Z"
+generated_at: "2026-12-20T13:13:09.571Z"
 status: "active"
 ---
 

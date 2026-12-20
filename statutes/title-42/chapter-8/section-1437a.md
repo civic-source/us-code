@@ -3,9 +3,9 @@ title: "Section 1437a - Rental payments"
 usc_title: 42
 usc_section: "1437a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1437a"
-generated_at: "2026-12-20T13:11:16.610Z"
+generated_at: "2026-12-20T13:12:59.995Z"
 status: "active"
 ---
 

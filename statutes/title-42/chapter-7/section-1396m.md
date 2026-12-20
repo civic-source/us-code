@@ -3,9 +3,9 @@ title: "Section 1396m - Withholding of Federal share of payments for certain med
 usc_title: 42
 usc_section: "1396m"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1396m"
-generated_at: "2026-12-20T13:11:16.531Z"
+generated_at: "2026-12-20T13:12:59.917Z"
 status: "active"
 ---
 

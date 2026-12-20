@@ -3,9 +3,9 @@ title: "Section 12205a - Rule of construction regarding regulatory authority"
 usc_title: 42
 usc_section: "12205a"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12205a"
-generated_at: "2026-12-20T13:11:17.678Z"
+generated_at: "2026-12-20T13:13:01.051Z"
 status: "active"
 ---
 

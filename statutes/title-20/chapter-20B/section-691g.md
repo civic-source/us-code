@@ -3,9 +3,9 @@ title: "Section 691g - Repealed. Pub. L. 99–371, title II, § 210(d), formerly
 usc_title: 20
 usc_section: "691g"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 691g"
-generated_at: "2026-12-20T13:10:43.764Z"
+generated_at: "2026-12-20T13:12:27.106Z"
 status: "repealed"
 ---
 

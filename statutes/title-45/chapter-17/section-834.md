@@ -3,9 +3,9 @@ title: "Section 834 - Repealed. Pub. L. 105–178, title VII, § 7203(a)(2), Jun
 usc_title: 45
 usc_section: "834"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 834"
-generated_at: "2026-12-20T13:11:18.335Z"
+generated_at: "2026-12-20T13:13:01.739Z"
 status: "repealed"
 ---
 

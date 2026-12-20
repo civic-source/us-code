@@ -3,9 +3,9 @@ title: "Section 6939a - Exposure information and health assessments"
 usc_title: 42
 usc_section: "6939a"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6939a"
-generated_at: "2026-12-20T13:11:17.313Z"
+generated_at: "2026-12-20T13:13:00.700Z"
 status: "active"
 ---
 

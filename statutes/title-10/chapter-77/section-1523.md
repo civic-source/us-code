@@ -3,9 +3,9 @@ title: "Section 1523 - Posthumous commissions and warrants: effect on pay and al
 usc_title: 10
 usc_section: "1523"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1523"
-generated_at: "2026-12-20T13:10:32.590Z"
+generated_at: "2026-12-20T13:12:16.051Z"
 status: "active"
 ---
 

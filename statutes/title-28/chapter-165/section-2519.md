@@ -3,9 +3,9 @@ title: "Section 2519 - Conclusiveness of judgment"
 usc_title: 28
 usc_section: "2519"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2519"
-generated_at: "2026-12-20T13:10:54.158Z"
+generated_at: "2026-12-20T13:12:37.552Z"
 status: "active"
 ---
 

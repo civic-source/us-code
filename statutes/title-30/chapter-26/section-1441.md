@@ -3,9 +3,9 @@ title: "Section 1441 - Declaration of Congressional intent"
 usc_title: 30
 usc_section: "1441"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1441"
-generated_at: "2026-12-20T13:10:55.474Z"
+generated_at: "2026-12-20T13:12:36.944Z"
 status: "active"
 ---
 

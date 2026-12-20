@@ -3,9 +3,9 @@ title: "Section 2475 - Consolidation, restructuring, or reengineering of organiz
 usc_title: 10
 usc_section: "2475"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2475"
-generated_at: "2026-12-20T13:10:32.757Z"
+generated_at: "2026-12-20T13:12:16.240Z"
 status: "active"
 ---
 

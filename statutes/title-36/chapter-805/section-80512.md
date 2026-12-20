@@ -3,9 +3,9 @@ title: "Section 80512 - Annual report"
 usc_title: 36
 usc_section: "80512"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 80512"
-generated_at: "2026-12-20T13:11:05.007Z"
+generated_at: "2026-12-20T13:12:48.763Z"
 status: "active"
 ---
 

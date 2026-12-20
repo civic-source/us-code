@@ -3,9 +3,9 @@ title: "Section 287k - Congressional expression of satisfaction that expenditure
 usc_title: 22
 usc_section: "287k"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 287k"
-generated_at: "2026-12-20T13:10:51.621Z"
+generated_at: "2026-12-20T13:12:34.791Z"
 status: "active"
 ---
 

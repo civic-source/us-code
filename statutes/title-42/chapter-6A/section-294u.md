@@ -3,9 +3,9 @@ title: "Section 294u - Education and awareness initiative encouraging use of men
 usc_title: 42
 usc_section: "294u"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 294u"
-generated_at: "2026-12-20T13:11:15.581Z"
+generated_at: "2026-12-20T13:12:59.025Z"
 status: "active"
 ---
 

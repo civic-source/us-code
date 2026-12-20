@@ -3,9 +3,9 @@ title: "Section 2351 - Encouragement of free enterprise and private participatio
 usc_title: 22
 usc_section: "2351"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2351"
-generated_at: "2026-12-20T13:10:51.802Z"
+generated_at: "2026-12-20T13:12:34.967Z"
 status: "active"
 ---
 

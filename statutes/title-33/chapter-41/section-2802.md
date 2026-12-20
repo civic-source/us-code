@@ -3,9 +3,9 @@ title: "Section 2802 - Definitions"
 usc_title: 33
 usc_section: "2802"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2802"
-generated_at: "2026-12-20T13:11:03.151Z"
+generated_at: "2026-12-20T13:12:46.670Z"
 status: "active"
 ---
 

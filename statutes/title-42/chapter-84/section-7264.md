@@ -3,9 +3,9 @@ title: "Section 7264 - Seal of Department"
 usc_title: 42
 usc_section: "7264"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7264"
-generated_at: "2026-12-20T13:11:17.346Z"
+generated_at: "2026-12-20T13:13:00.732Z"
 status: "active"
 ---
 

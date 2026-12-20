@@ -3,9 +3,9 @@ title: "Section 6720 - Fraudulent acknowledgments with respect to donations of m
 usc_title: 26
 usc_section: "6720"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6720"
-generated_at: "2026-12-20T13:10:59.318Z"
+generated_at: "2026-12-20T13:12:42.778Z"
 status: "active"
 ---
 

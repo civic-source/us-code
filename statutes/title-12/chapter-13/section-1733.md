@@ -3,9 +3,9 @@ title: "Section 1733 - Application of other laws"
 usc_title: 12
 usc_section: "1733"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1733"
-generated_at: "2026-12-20T13:10:36.725Z"
+generated_at: "2026-12-20T13:12:20.154Z"
 status: "active"
 ---
 

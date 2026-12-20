@@ -3,9 +3,9 @@ title: "Section 7432 - Civil damages for failure to release lien"
 usc_title: 26
 usc_section: "7432"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7432"
-generated_at: "2026-12-20T13:10:59.344Z"
+generated_at: "2026-12-20T13:12:42.803Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1013 - Termination of advisory committees"
 usc_title: 5
 usc_section: "1013"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1013"
-generated_at: "2026-12-20T13:10:24.628Z"
+generated_at: "2026-12-20T13:12:08.193Z"
 status: "active"
 ---
 

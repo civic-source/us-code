@@ -3,9 +3,9 @@ title: "Section 152 - Hazard elimination program"
 usc_title: 23
 usc_section: "152"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 152"
-generated_at: "2026-12-20T13:10:49.155Z"
+generated_at: "2026-12-20T13:12:31.785Z"
 status: "active"
 ---
 

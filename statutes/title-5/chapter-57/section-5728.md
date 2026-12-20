@@ -3,9 +3,9 @@ title: "Section 5728 - Travel and transportation expenses; vacation leave"
 usc_title: 5
 usc_section: "5728"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5728"
-generated_at: "2026-12-20T13:10:24.811Z"
+generated_at: "2026-12-20T13:12:08.372Z"
 status: "active"
 ---
 

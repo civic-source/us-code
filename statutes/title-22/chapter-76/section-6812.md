@@ -3,9 +3,9 @@ title: "Section 6812 - African crisis response initiative and HIV/AIDS training"
 usc_title: 22
 usc_section: "6812"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6812"
-generated_at: "2026-12-20T13:10:52.099Z"
+generated_at: "2026-12-20T13:12:35.288Z"
 status: "active"
 ---
 

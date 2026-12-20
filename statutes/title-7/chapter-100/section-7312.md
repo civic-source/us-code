@@ -3,9 +3,9 @@ title: "Section 7312 - Composition"
 usc_title: 7
 usc_section: "7312"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7312"
-generated_at: "2026-12-20T13:10:29.044Z"
+generated_at: "2026-12-20T13:12:12.768Z"
 status: "active"
 ---
 

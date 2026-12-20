@@ -3,9 +3,9 @@ title: "Section 42106 - Repealed. Pub. L. 105–220, title I, § 199(a)(6), Aug.
 usc_title: 49
 usc_section: "42106"
 chapter: 421
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 42106"
-generated_at: "2026-12-20T13:11:24.113Z"
+generated_at: "2026-12-20T13:13:07.611Z"
 status: "repealed"
 ---
 

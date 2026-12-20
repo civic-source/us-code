@@ -3,9 +3,9 @@ title: "Section 1909 - Management of purchase cards"
 usc_title: 41
 usc_section: "1909"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1909"
-generated_at: "2026-12-20T13:11:08.670Z"
+generated_at: "2026-12-20T13:12:51.873Z"
 status: "active"
 ---
 

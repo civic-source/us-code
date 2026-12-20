@@ -3,9 +3,9 @@ title: "Section 10506 - Other senior National Guard Bureau officers"
 usc_title: 10
 usc_section: "10506"
 chapter: 1011
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10506"
-generated_at: "2026-12-20T13:10:33.329Z"
+generated_at: "2026-12-20T13:12:16.802Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 132 - Repealed. Pub. L. 85–56, title XXII, § 2202(100), June 
 usc_title: 24
 usc_section: "132"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 132"
-generated_at: "2026-12-20T13:10:47.937Z"
+generated_at: "2026-12-20T13:12:31.334Z"
 status: "repealed"
 ---
 

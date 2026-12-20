@@ -3,9 +3,9 @@ title: "Section 8439 - Accounting and information"
 usc_title: 5
 usc_section: "8439"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8439"
-generated_at: "2026-12-20T13:10:25.005Z"
+generated_at: "2026-12-20T13:12:08.511Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2115 - Graduates: limitation on number permitted to perform civi
 usc_title: 10
 usc_section: "2115"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2115"
-generated_at: "2026-12-20T13:10:32.664Z"
+generated_at: "2026-12-20T13:12:16.125Z"
 status: "active"
 ---
 

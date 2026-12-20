@@ -3,9 +3,9 @@ title: "Section 12309 - Penalties"
 usc_title: 46
 usc_section: "12309"
 chapter: 123
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12309"
-generated_at: "2026-12-20T13:11:21.880Z"
+generated_at: "2026-12-20T13:13:04.724Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 161 - Reports to Comptroller of the Currency"
 usc_title: 12
 usc_section: "161"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 161"
-generated_at: "2026-12-20T13:10:36.535Z"
+generated_at: "2026-12-20T13:12:19.961Z"
 status: "active"
 ---
 

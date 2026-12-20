@@ -3,9 +3,9 @@ title: "Section 1601 - Civilian intelligence personnel: general authority to est
 usc_title: 10
 usc_section: "1601"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1601"
-generated_at: "2026-12-20T13:10:32.619Z"
+generated_at: "2026-12-20T13:12:16.079Z"
 status: "active"
 ---
 

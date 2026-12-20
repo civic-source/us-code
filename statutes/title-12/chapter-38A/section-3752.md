@@ -3,9 +3,9 @@ title: "Section 3752 - Definitions"
 usc_title: 12
 usc_section: "3752"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3752"
-generated_at: "2026-12-20T13:10:36.924Z"
+generated_at: "2026-12-20T13:12:20.352Z"
 status: "active"
 ---
 

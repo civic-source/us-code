@@ -3,9 +3,9 @@ title: "Section 7418 - Petition and review of orders"
 usc_title: 7
 usc_section: "7418"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7418"
-generated_at: "2026-12-20T13:10:29.049Z"
+generated_at: "2026-12-20T13:12:12.773Z"
 status: "active"
 ---
 

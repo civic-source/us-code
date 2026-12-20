@@ -3,9 +3,9 @@ title: "Section 667 - Audit by Comptroller General; report to Congress"
 usc_title: 45
 usc_section: "667"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 667"
-generated_at: "2026-12-20T13:11:18.320Z"
+generated_at: "2026-12-20T13:13:01.720Z"
 status: "active"
 ---
 

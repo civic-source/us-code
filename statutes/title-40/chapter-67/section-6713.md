@@ -3,9 +3,9 @@ title: "Section 6713 - Certification of new construction"
 usc_title: 40
 usc_section: "6713"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6713"
-generated_at: "2026-12-20T13:11:07.258Z"
+generated_at: "2026-12-20T13:12:50.494Z"
 status: "active"
 ---
 

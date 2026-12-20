@@ -3,9 +3,9 @@ title: "Section 482 - Mineral lands; restoration to public domain; location and 
 usc_title: 16
 usc_section: "482"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 482"
-generated_at: "2026-12-20T13:10:46.062Z"
+generated_at: "2026-12-20T13:12:29.281Z"
 status: "active"
 ---
 

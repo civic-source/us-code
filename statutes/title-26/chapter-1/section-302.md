@@ -3,9 +3,9 @@ title: "Section 302 - Distributions in redemption of stock"
 usc_title: 26
 usc_section: "302"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 302"
-generated_at: "2026-12-20T13:10:58.474Z"
+generated_at: "2026-12-20T13:12:41.981Z"
 status: "active"
 ---
 

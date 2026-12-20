@@ -3,9 +3,9 @@ title: "Section 16422 - Advanced transmission technologies"
 usc_title: 42
 usc_section: "16422"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16422"
-generated_at: "2026-12-20T13:11:17.850Z"
+generated_at: "2026-12-20T13:13:01.224Z"
 status: "active"
 ---
 

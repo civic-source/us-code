@@ -3,9 +3,9 @@ title: "Section 248d - Repealed. Pub. L. 104–201, div. A, title VII, § 727(a)
 usc_title: 42
 usc_section: "248d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 248d"
-generated_at: "2026-12-20T13:11:15.375Z"
+generated_at: "2026-12-20T13:12:58.821Z"
 status: "repealed"
 ---
 

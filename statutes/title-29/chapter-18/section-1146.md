@@ -3,9 +3,9 @@ title: "Section 1146 - Outreach to promote retirement income savings"
 usc_title: 29
 usc_section: "1146"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1146"
-generated_at: "2026-12-20T13:10:54.913Z"
+generated_at: "2026-12-20T13:12:38.862Z"
 status: "active"
 ---
 

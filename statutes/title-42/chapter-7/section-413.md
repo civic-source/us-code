@@ -3,9 +3,9 @@ title: "Section 413 - Quarter and quarter of coverage"
 usc_title: 42
 usc_section: "413"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 413"
-generated_at: "2026-12-20T13:11:15.833Z"
+generated_at: "2026-12-20T13:12:59.309Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 742f - Powers of Secretaries of the Interior and Commerce"
 usc_title: 16
 usc_section: "742f"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 742f"
-generated_at: "2026-12-20T13:10:46.173Z"
+generated_at: "2026-12-20T13:12:29.390Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80i - Authorization of appropriations; limitations"
 usc_title: 20
 usc_section: "80i"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 80i"
-generated_at: "2026-12-20T13:10:43.733Z"
+generated_at: "2026-12-20T13:12:27.077Z"
 status: "active"
 ---
 

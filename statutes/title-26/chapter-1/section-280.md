@@ -3,9 +3,9 @@ title: "Section 280 - Repealed. Pub. L. 99–514, title VIII, § 803(b)(2)(A), O
 usc_title: 26
 usc_section: "280"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 280"
-generated_at: "2026-12-20T13:10:58.464Z"
+generated_at: "2026-12-20T13:12:41.973Z"
 status: "repealed"
 ---
 

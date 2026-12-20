@@ -3,9 +3,9 @@ title: "Section 1788 - Team nutrition network"
 usc_title: 42
 usc_section: "1788"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1788"
-generated_at: "2026-12-20T13:11:16.765Z"
+generated_at: "2026-12-20T13:13:00.140Z"
 status: "active"
 ---
 

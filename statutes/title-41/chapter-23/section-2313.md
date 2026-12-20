@@ -3,9 +3,9 @@ title: "Section 2313 - Database for Federal agency contract and grant officers a
 usc_title: 41
 usc_section: "2313"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2313"
-generated_at: "2026-12-20T13:11:08.675Z"
+generated_at: "2026-12-20T13:12:51.878Z"
 status: "active"
 ---
 

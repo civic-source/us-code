@@ -3,9 +3,9 @@ title: "Section 289e - Use of appropriations"
 usc_title: 42
 usc_section: "289e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 289e"
-generated_at: "2026-12-20T13:11:15.509Z"
+generated_at: "2026-12-20T13:12:58.953Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8471 - Definitions"
 usc_title: 5
 usc_section: "8471"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8471"
-generated_at: "2026-12-20T13:10:25.013Z"
+generated_at: "2026-12-20T13:12:08.518Z"
 status: "active"
 ---
 

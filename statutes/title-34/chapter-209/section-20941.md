@@ -3,9 +3,9 @@ title: "Section 20941 - Federal assistance with respect to violations of registr
 usc_title: 34
 usc_section: "20941"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20941"
-generated_at: "2026-12-20T13:11:01.613Z"
+generated_at: "2026-12-20T13:12:45.668Z"
 status: "active"
 ---
 

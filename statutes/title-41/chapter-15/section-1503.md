@@ -3,9 +3,9 @@ title: "Section 1503 - Contract price adjustment"
 usc_title: 41
 usc_section: "1503"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1503"
-generated_at: "2026-12-20T13:11:08.656Z"
+generated_at: "2026-12-20T13:12:51.863Z"
 status: "active"
 ---
 

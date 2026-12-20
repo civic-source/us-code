@@ -3,9 +3,9 @@ title: "Section 949i - Pleas of the accused"
 usc_title: 10
 usc_section: "949i"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 949i"
-generated_at: "2026-12-20T13:10:32.406Z"
+generated_at: "2026-12-20T13:12:15.868Z"
 status: "active"
 ---
 

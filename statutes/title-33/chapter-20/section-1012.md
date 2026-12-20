@@ -3,9 +3,9 @@ title: "Section 1012 - Repealed. Pub. L. 89–551, § 1(9), Sept. 1, 1966, 80 St
 usc_title: 33
 usc_section: "1012"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1012"
-generated_at: "2026-12-20T13:11:02.988Z"
+generated_at: "2026-12-20T13:12:46.491Z"
 status: "repealed"
 ---
 

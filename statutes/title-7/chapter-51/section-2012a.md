@@ -3,9 +3,9 @@ title: "Section 2012a - Publicly operated community health centers"
 usc_title: 7
 usc_section: "2012a"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2012a"
-generated_at: "2026-12-20T13:10:28.841Z"
+generated_at: "2026-12-20T13:12:12.549Z"
 status: "active"
 ---
 

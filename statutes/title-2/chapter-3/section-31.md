@@ -3,9 +3,9 @@ title: "Section 31 - Transferred"
 usc_title: 2
 usc_section: "31"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 31"
-generated_at: "2026-12-20T13:10:23.400Z"
+generated_at: "2026-12-20T13:12:07.018Z"
 status: "transferred"
 ---
 

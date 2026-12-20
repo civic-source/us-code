@@ -3,9 +3,9 @@ title: "Section 1102 - Congressional declaration of national policy"
 usc_title: 21
 usc_section: "1102"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1102"
-generated_at: "2026-12-20T13:10:50.217Z"
+generated_at: "2026-12-20T13:12:32.657Z"
 status: "active"
 ---
 

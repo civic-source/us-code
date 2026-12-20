@@ -3,9 +3,9 @@ title: "Section 1307 - Disposition of securities"
 usc_title: 40
 usc_section: "1307"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 1307"
-generated_at: "2026-12-20T13:11:07.225Z"
+generated_at: "2026-12-20T13:12:50.462Z"
 status: "active"
 ---
 

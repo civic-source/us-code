@@ -3,9 +3,9 @@ title: "Section 4023 - Professional liability protection"
 usc_title: 50
 usc_section: "4023"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4023"
-generated_at: "2026-12-20T13:11:21.190Z"
+generated_at: "2026-12-20T13:13:05.871Z"
 status: "active"
 ---
 

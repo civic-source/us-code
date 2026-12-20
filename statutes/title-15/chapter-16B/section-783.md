@@ -3,9 +3,9 @@ title: "Section 783 - Hydroelectric generating facilities; lists, transmittal to
 usc_title: 15
 usc_section: "783"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 783"
-generated_at: "2026-12-20T13:10:38.804Z"
+generated_at: "2026-12-20T13:12:22.082Z"
 status: "active"
 ---
 

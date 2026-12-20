@@ -3,9 +3,9 @@ title: "Section 5313 - Repealed. Pub. L. 114–94, div. A, title III, § 3030(b)
 usc_title: 49
 usc_section: "5313"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5313"
-generated_at: "2026-12-20T13:11:23.762Z"
+generated_at: "2026-12-20T13:13:07.292Z"
 status: "repealed"
 ---
 

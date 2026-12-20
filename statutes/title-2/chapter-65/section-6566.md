@@ -3,9 +3,9 @@ title: "Section 6566 - Authority to procure technical support and other services
 usc_title: 2
 usc_section: "6566"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6566"
-generated_at: "2026-12-20T13:10:23.615Z"
+generated_at: "2026-12-20T13:12:07.229Z"
 status: "active"
 ---
 

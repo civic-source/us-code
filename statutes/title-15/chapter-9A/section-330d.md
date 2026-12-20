@@ -3,9 +3,9 @@ title: "Section 330d - Violation; penalty"
 usc_title: 15
 usc_section: "330d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 330d"
-generated_at: "2026-12-20T13:10:38.668Z"
+generated_at: "2026-12-20T13:12:21.949Z"
 status: "active"
 ---
 

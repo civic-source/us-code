@@ -3,9 +3,9 @@ title: "Section 1749aaa - Insurance of mortgages"
 usc_title: 12
 usc_section: "1749aaa"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1749aaa"
-generated_at: "2026-12-20T13:10:36.740Z"
+generated_at: "2026-12-20T13:12:20.168Z"
 status: "active"
 ---
 

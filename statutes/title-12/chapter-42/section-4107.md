@@ -3,9 +3,9 @@ title: "Section 4107 - Plan of action"
 usc_title: 12
 usc_section: "4107"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4107"
-generated_at: "2026-12-20T13:10:36.935Z"
+generated_at: "2026-12-20T13:12:20.367Z"
 status: "active"
 ---
 

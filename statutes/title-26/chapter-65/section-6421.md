@@ -3,9 +3,9 @@ title: "Section 6421 - Gasoline used for certain nonhighway purposes, used by lo
 usc_title: 26
 usc_section: "6421"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6421"
-generated_at: "2026-12-20T13:10:59.262Z"
+generated_at: "2026-12-20T13:12:42.722Z"
 status: "active"
 ---
 

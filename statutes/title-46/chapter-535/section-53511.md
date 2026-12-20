@@ -3,9 +3,9 @@ title: "Section 53511 - Tax treatment of nonqualified withdrawals"
 usc_title: 46
 usc_section: "53511"
 chapter: 535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53511"
-generated_at: "2026-12-20T13:11:21.964Z"
+generated_at: "2026-12-20T13:13:04.819Z"
 status: "active"
 ---
 

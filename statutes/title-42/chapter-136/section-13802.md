@@ -3,9 +3,9 @@ title: "Section 13802 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(2), Ja
 usc_title: 42
 usc_section: "13802"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13802"
-generated_at: "2026-12-20T13:11:17.773Z"
+generated_at: "2026-12-20T13:13:01.148Z"
 status: "repealed"
 ---
 

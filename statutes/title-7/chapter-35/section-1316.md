@@ -3,9 +3,9 @@ title: "Section 1316 - Repealed. Pub. L. 108–357, title VI, § 611(p), Oct. 22
 usc_title: 7
 usc_section: "1316"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1316"
-generated_at: "2026-12-20T13:10:28.659Z"
+generated_at: "2026-12-20T13:12:12.359Z"
 status: "repealed"
 ---
 

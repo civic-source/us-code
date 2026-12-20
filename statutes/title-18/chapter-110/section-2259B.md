@@ -3,9 +3,9 @@ title: "Section 2259B - Child pornography victims reserve"
 usc_title: 18
 usc_section: "2259B"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2259B"
-generated_at: "2026-12-20T13:10:41.373Z"
+generated_at: "2026-12-20T13:12:24.764Z"
 status: "active"
 ---
 

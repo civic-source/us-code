@@ -3,9 +3,9 @@ title: "Section 1428 - Permanent self-funding; duty to assess and collect fees f
 usc_title: 47
 usc_section: "1428"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1428"
-generated_at: "2026-12-20T13:11:22.421Z"
+generated_at: "2026-12-20T13:13:03.567Z"
 status: "active"
 ---
 

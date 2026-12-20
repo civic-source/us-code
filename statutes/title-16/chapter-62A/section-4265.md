@@ -3,9 +3,9 @@ title: "Section 4265 - Acceptance and use of donations"
 usc_title: 16
 usc_section: "4265"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4265"
-generated_at: "2026-12-20T13:10:46.495Z"
+generated_at: "2026-12-20T13:12:29.716Z"
 status: "active"
 ---
 

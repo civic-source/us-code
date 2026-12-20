@@ -3,9 +3,9 @@ title: "Section 1c - Repealed. Pub. L. 103–382, title II, § 212(a)(1), Oct. 2
 usc_title: 20
 usc_section: "1c"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1c"
-generated_at: "2026-12-20T13:10:44.045Z"
+generated_at: "2026-12-20T13:12:27.329Z"
 status: "repealed"
 ---
 

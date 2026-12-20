@@ -3,9 +3,9 @@ title: "Section 18995 - Cyber workforce development research and development"
 usc_title: 42
 usc_section: "18995"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18995"
-generated_at: "2026-12-20T13:11:17.944Z"
+generated_at: "2026-12-20T13:13:01.317Z"
 status: "active"
 ---
 

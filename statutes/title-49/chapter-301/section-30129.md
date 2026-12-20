@@ -3,9 +3,9 @@ title: "Section 30129 - Crash avoidance technology"
 usc_title: 49
 usc_section: "30129"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 30129"
-generated_at: "2026-12-20T13:11:23.954Z"
+generated_at: "2026-12-20T13:13:07.457Z"
 status: "active"
 ---
 

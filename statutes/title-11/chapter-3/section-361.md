@@ -3,9 +3,9 @@ title: "Section 361 - Adequate protection"
 usc_title: 11
 usc_section: "361"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 361"
-generated_at: "2026-12-20T13:10:34.959Z"
+generated_at: "2026-12-20T13:12:18.775Z"
 status: "active"
 ---
 

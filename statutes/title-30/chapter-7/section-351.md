@@ -3,9 +3,9 @@ title: "Section 351 - Definitions"
 usc_title: 30
 usc_section: "351"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 351"
-generated_at: "2026-12-20T13:10:55.410Z"
+generated_at: "2026-12-20T13:12:36.884Z"
 status: "active"
 ---
 

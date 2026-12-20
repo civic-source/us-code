@@ -3,9 +3,9 @@ title: "Section 6510 - Manufacturers and regular dealers"
 usc_title: 41
 usc_section: "6510"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6510"
-generated_at: "2026-12-20T13:11:08.707Z"
+generated_at: "2026-12-20T13:12:51.910Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1922 - Persons eligible for real estate loans"
 usc_title: 7
 usc_section: "1922"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1922"
-generated_at: "2026-12-20T13:10:28.786Z"
+generated_at: "2026-12-20T13:12:12.490Z"
 status: "active"
 ---
 

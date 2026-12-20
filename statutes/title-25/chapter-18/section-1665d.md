@@ -3,9 +3,9 @@ title: "Section 1665d - Mental health technician program"
 usc_title: 25
 usc_section: "1665d"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1665d"
-generated_at: "2026-12-20T13:10:48.662Z"
+generated_at: "2026-12-20T13:12:33.285Z"
 status: "active"
 ---
 

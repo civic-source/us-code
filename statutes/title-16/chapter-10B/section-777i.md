@@ -3,9 +3,9 @@ title: "Section 777i - Rules and regulations"
 usc_title: 16
 usc_section: "777i"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 777i"
-generated_at: "2026-12-20T13:10:46.190Z"
+generated_at: "2026-12-20T13:12:29.405Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 127 - Repealed. Pub. L. 92–51, July 9, 1971, 85 Stat. 129"
 usc_title: 2
 usc_section: "127"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 127"
-generated_at: "2026-12-20T13:10:23.420Z"
+generated_at: "2026-12-20T13:12:07.044Z"
 status: "repealed"
 ---
 

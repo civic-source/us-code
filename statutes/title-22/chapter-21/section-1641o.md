@@ -3,9 +3,9 @@ title: "Section 1641o - Time limitation on completion of affairs of Commission"
 usc_title: 22
 usc_section: "1641o"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1641o"
-generated_at: "2026-12-20T13:10:51.679Z"
+generated_at: "2026-12-20T13:12:34.850Z"
 status: "active"
 ---
 

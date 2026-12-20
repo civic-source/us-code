@@ -3,9 +3,9 @@ title: "Section 9626 - Aircraft supplies and services: foreign military or other
 usc_title: 10
 usc_section: "9626"
 chapter: 969
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9626"
-generated_at: "2026-12-20T13:10:33.307Z"
+generated_at: "2026-12-20T13:12:16.783Z"
 status: "active"
 ---
 

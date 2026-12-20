@@ -3,9 +3,9 @@ title: "Section 45 - Repealed. Pub. L. 101–647, title XII, § 1206(a), Nov. 29
 usc_title: 18
 usc_section: "45"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 45"
-generated_at: "2026-12-20T13:10:41.218Z"
+generated_at: "2026-12-20T13:12:24.609Z"
 status: "repealed"
 ---
 

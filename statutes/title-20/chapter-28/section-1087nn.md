@@ -3,9 +3,9 @@ title: "Section 1087nn - Determination of student aid index"
 usc_title: 20
 usc_section: "1087nn"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1087nn"
-generated_at: "2026-12-20T13:10:43.944Z"
+generated_at: "2026-12-20T13:12:27.254Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9904 - Special pay and benefits for certain employees outside th
 usc_title: 5
 usc_section: "9904"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9904"
-generated_at: "2026-12-20T13:10:25.054Z"
+generated_at: "2026-12-20T13:12:08.621Z"
 status: "active"
 ---
 

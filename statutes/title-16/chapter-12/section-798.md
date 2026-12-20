@@ -3,9 +3,9 @@ title: "Section 798 - Purpose and scope of preliminary permits; transfer and can
 usc_title: 16
 usc_section: "798"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 798"
-generated_at: "2026-12-20T13:10:46.194Z"
+generated_at: "2026-12-20T13:12:29.409Z"
 status: "active"
 ---
 

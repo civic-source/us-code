@@ -3,9 +3,9 @@ title: "Section 714 - Creation and purpose of Corporation"
 usc_title: 15
 usc_section: "714"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 714"
-generated_at: "2026-12-20T13:10:38.787Z"
+generated_at: "2026-12-20T13:12:22.065Z"
 status: "active"
 ---
 

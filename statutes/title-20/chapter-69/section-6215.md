@@ -3,9 +3,9 @@ title: "Section 6215 - Omitted"
 usc_title: 20
 usc_section: "6215"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6215"
-generated_at: "2026-12-20T13:10:44.185Z"
+generated_at: "2026-12-20T13:12:27.457Z"
 status: "omitted"
 ---
 

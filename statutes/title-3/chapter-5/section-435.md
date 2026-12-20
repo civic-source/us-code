@@ -3,9 +3,9 @@ title: "Section 435 - Generally applicable remedies and limitations"
 usc_title: 3
 usc_section: "435"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 435"
-generated_at: "2026-12-20T13:10:22.914Z"
+generated_at: "2026-12-20T13:12:06.476Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50909 - Prohibition, suspension, and end of launches, operation 
 usc_title: 51
 usc_section: "50909"
 chapter: 509
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50909"
-generated_at: "2026-12-20T13:11:25.821Z"
+generated_at: "2026-12-20T13:13:09.554Z"
 status: "active"
 ---
 

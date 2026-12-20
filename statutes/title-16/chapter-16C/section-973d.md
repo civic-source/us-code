@@ -3,9 +3,9 @@ title: "Section 973d - Repealed. Pub. L. 119–60, div. H, title LXXXIV, § 8414
 usc_title: 16
 usc_section: "973d"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 973d"
-generated_at: "2026-12-20T13:10:46.244Z"
+generated_at: "2026-12-20T13:12:29.465Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2205a - Repealed. Pub. L. 97–375, title I, § 115, Dec. 21, 19
 usc_title: 42
 usc_section: "2205a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2205a"
-generated_at: "2026-12-20T13:11:16.882Z"
+generated_at: "2026-12-20T13:13:00.266Z"
 status: "repealed"
 ---
 

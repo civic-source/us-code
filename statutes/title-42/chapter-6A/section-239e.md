@@ -3,9 +3,9 @@ title: "Section 239e - Payment for death"
 usc_title: 42
 usc_section: "239e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 239e"
-generated_at: "2026-12-20T13:11:15.296Z"
+generated_at: "2026-12-20T13:12:58.763Z"
 status: "active"
 ---
 

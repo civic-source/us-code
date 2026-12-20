@@ -3,9 +3,9 @@ title: "Section 8703 - Tankermen on tank vessels"
 usc_title: 46
 usc_section: "8703"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 8703"
-generated_at: "2026-12-20T13:11:21.857Z"
+generated_at: "2026-12-20T13:13:04.619Z"
 status: "active"
 ---
 

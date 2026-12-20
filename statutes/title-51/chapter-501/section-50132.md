@@ -3,9 +3,9 @@ title: "Section 50132 - Acquisition of commercial space transportation services"
 usc_title: 51
 usc_section: "50132"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50132"
-generated_at: "2026-12-20T13:11:25.815Z"
+generated_at: "2026-12-20T13:13:09.548Z"
 status: "active"
 ---
 

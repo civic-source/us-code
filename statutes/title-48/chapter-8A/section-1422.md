@@ -3,9 +3,9 @@ title: "Section 1422 - Governor and Lieutenant Governor; term of office; qualifi
 usc_title: 48
 usc_section: "1422"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1422"
-generated_at: "2026-12-20T13:11:20.113Z"
+generated_at: "2026-12-20T13:13:03.832Z"
 status: "active"
 ---
 

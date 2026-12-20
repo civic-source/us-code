@@ -3,9 +3,9 @@ title: "Section 396 - Notification requirements for cyber weapons"
 usc_title: 10
 usc_section: "396"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 396"
-generated_at: "2026-12-20T13:10:32.241Z"
+generated_at: "2026-12-20T13:12:15.715Z"
 status: "active"
 ---
 

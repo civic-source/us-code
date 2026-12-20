@@ -3,9 +3,9 @@ title: "Section 266 - Applicability of administrative procedure provisions"
 usc_title: 15
 usc_section: "266"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 266"
-generated_at: "2026-12-20T13:10:38.648Z"
+generated_at: "2026-12-20T13:12:21.927Z"
 status: "active"
 ---
 

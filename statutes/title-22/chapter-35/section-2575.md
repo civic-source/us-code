@@ -3,9 +3,9 @@ title: "Section 2575 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII
 usc_title: 22
 usc_section: "2575"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2575"
-generated_at: "2026-12-20T13:10:51.860Z"
+generated_at: "2026-12-20T13:12:35.056Z"
 status: "repealed"
 ---
 

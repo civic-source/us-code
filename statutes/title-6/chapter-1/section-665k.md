@@ -3,9 +3,9 @@ title: "Section 665k - Federal Clearinghouse on School Safety Evidence-based Pra
 usc_title: 6
 usc_section: "665k"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 665k"
-generated_at: "2026-12-20T13:10:27.181Z"
+generated_at: "2026-12-20T13:12:10.729Z"
 status: "active"
 ---
 

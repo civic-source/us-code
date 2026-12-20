@@ -3,9 +3,9 @@ title: "Section 10004 - Uses of funds by institutions of higher education"
 usc_title: 20
 usc_section: "10004"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 10004"
-generated_at: "2026-12-20T13:10:44.317Z"
+generated_at: "2026-12-20T13:12:27.574Z"
 status: "active"
 ---
 

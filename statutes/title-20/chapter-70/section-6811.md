@@ -3,9 +3,9 @@ title: "Section 6811 - Short title"
 usc_title: 20
 usc_section: "6811"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6811"
-generated_at: "2026-12-20T13:10:44.222Z"
+generated_at: "2026-12-20T13:12:27.489Z"
 status: "active"
 ---
 

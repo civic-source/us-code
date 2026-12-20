@@ -3,9 +3,9 @@ title: "Section 1081 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21
 usc_title: 43
 usc_section: "1081"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1081"
-generated_at: "2026-12-20T13:11:09.375Z"
+generated_at: "2026-12-20T13:12:52.529Z"
 status: "repealed"
 ---
 

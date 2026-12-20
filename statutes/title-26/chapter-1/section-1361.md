@@ -3,9 +3,9 @@ title: "Section 1361 - S corporation defined"
 usc_title: 26
 usc_section: "1361"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1361"
-generated_at: "2026-12-20T13:10:58.888Z"
+generated_at: "2026-12-20T13:12:42.363Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7330A - Epilepsy centers of excellence"
 usc_title: 38
 usc_section: "7330A"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7330A"
-generated_at: "2026-12-20T13:11:06.836Z"
+generated_at: "2026-12-20T13:12:50.091Z"
 status: "active"
 ---
 

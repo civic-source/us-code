@@ -3,9 +3,9 @@ title: "Section 42502 - National Shipper Advisory Committee"
 usc_title: 46
 usc_section: "42502"
 chapter: 425
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42502"
-generated_at: "2026-12-20T13:11:21.919Z"
+generated_at: "2026-12-20T13:13:04.771Z"
 status: "active"
 ---
 

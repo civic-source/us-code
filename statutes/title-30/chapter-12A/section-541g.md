@@ -3,9 +3,9 @@ title: "Section 541g - Rules and regulations"
 usc_title: 30
 usc_section: "541g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 541g"
-generated_at: "2026-12-20T13:10:55.414Z"
+generated_at: "2026-12-20T13:12:36.887Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3111 - New issue used to buy, redeem, or refund outstanding obli
 usc_title: 31
 usc_section: "3111"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3111"
-generated_at: "2026-12-20T13:11:02.165Z"
+generated_at: "2026-12-20T13:12:44.972Z"
 status: "active"
 ---
 

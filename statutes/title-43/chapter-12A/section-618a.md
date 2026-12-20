@@ -3,9 +3,9 @@ title: "Section 618a - Receipts from project; disposition"
 usc_title: 43
 usc_section: "618a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 618a"
-generated_at: "2026-12-20T13:11:09.345Z"
+generated_at: "2026-12-20T13:12:52.502Z"
 status: "active"
 ---
 

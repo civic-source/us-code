@@ -3,9 +3,9 @@ title: "Section 1116 - Omitted"
 usc_title: 25
 usc_section: "1116"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1116"
-generated_at: "2026-12-20T13:10:48.622Z"
+generated_at: "2026-12-20T13:12:33.247Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1642 - Investigations, experiments, tests, and other activities"
 usc_title: 16
 usc_section: "1642"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1642"
-generated_at: "2026-12-20T13:10:46.358Z"
+generated_at: "2026-12-20T13:12:29.579Z"
 status: "active"
 ---
 

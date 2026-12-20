@@ -3,9 +3,9 @@ title: "Section 5814 - Repealed. Pub. L. 112–74, div. I, title VII, § 7034(n)
 usc_title: 22
 usc_section: "5814"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5814"
-generated_at: "2026-12-20T13:10:52.061Z"
+generated_at: "2026-12-20T13:12:35.250Z"
 status: "repealed"
 ---
 

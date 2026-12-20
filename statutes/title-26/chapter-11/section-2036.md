@@ -3,9 +3,9 @@ title: "Section 2036 - Transfers with retained life estate"
 usc_title: 26
 usc_section: "2036"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2036"
-generated_at: "2026-12-20T13:10:58.935Z"
+generated_at: "2026-12-20T13:12:42.407Z"
 status: "active"
 ---
 

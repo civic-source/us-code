@@ -3,9 +3,9 @@ title: "Section 8412 - Aviation cadets: benefits"
 usc_title: 10
 usc_section: "8412"
 chapter: 851
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8412"
-generated_at: "2026-12-20T13:10:33.189Z"
+generated_at: "2026-12-20T13:12:16.667Z"
 status: "active"
 ---
 

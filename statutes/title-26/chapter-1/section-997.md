@@ -3,9 +3,9 @@ title: "Section 997 - Special subchapter C rules"
 usc_title: 26
 usc_section: "997"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 997"
-generated_at: "2026-12-20T13:10:58.830Z"
+generated_at: "2026-12-20T13:12:42.304Z"
 status: "active"
 ---
 

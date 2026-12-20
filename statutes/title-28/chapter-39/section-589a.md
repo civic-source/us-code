@@ -3,9 +3,9 @@ title: "Section 589a - United States Trustee System Fund"
 usc_title: 28
 usc_section: "589a"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 589a"
-generated_at: "2026-12-20T13:10:54.050Z"
+generated_at: "2026-12-20T13:12:37.446Z"
 status: "active"
 ---
 

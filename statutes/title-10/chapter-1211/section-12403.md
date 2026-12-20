@@ -3,9 +3,9 @@ title: "Section 12403 - Army and Air National Guard of the United States: member
 usc_title: 10
 usc_section: "12403"
 chapter: 1211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12403"
-generated_at: "2026-12-20T13:10:33.351Z"
+generated_at: "2026-12-20T13:12:16.826Z"
 status: "active"
 ---
 

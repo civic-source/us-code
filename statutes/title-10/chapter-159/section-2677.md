@@ -3,9 +3,9 @@ title: "Section 2677 - Repealed. Pub. L. 110–181, div. B, title XXVIII, § 282
 usc_title: 10
 usc_section: "2677"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2677"
-generated_at: "2026-12-20T13:10:32.796Z"
+generated_at: "2026-12-20T13:12:16.281Z"
 status: "repealed"
 ---
 

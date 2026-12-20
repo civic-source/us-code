@@ -3,9 +3,9 @@ title: "Section 1751 - Presidential and Presidential staff assassination, kidnap
 usc_title: 18
 usc_section: "1751"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1751"
-generated_at: "2026-12-20T13:10:41.341Z"
+generated_at: "2026-12-20T13:12:24.731Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 540B - Investigation of serial killings"
 usc_title: 28
 usc_section: "540B"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 540B"
-generated_at: "2026-12-20T13:10:54.042Z"
+generated_at: "2026-12-20T13:12:37.438Z"
 status: "active"
 ---
 

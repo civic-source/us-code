@@ -3,9 +3,9 @@ title: "Section 80 - Transferred"
 usc_title: 2
 usc_section: "80"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 80"
-generated_at: "2026-12-20T13:10:23.415Z"
+generated_at: "2026-12-20T13:12:07.039Z"
 status: "transferred"
 ---
 

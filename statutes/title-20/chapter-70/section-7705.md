@@ -3,9 +3,9 @@ title: "Section 7705 - Application for payments under sections 7702 and 7703 of 
 usc_title: 20
 usc_section: "7705"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7705"
-generated_at: "2026-12-20T13:10:44.269Z"
+generated_at: "2026-12-20T13:12:27.530Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 198 - Office of Local Defense Community Cooperation"
 usc_title: 10
 usc_section: "198"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 198"
-generated_at: "2026-12-20T13:10:32.194Z"
+generated_at: "2026-12-20T13:12:15.672Z"
 status: "active"
 ---
 

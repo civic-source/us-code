@@ -3,9 +3,9 @@ title: "Section 2864 - Repealed. Pub. L. 113–128, title V, § 511(a), July 22,
 usc_title: 29
 usc_section: "2864"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2864"
-generated_at: "2026-12-20T13:10:54.979Z"
+generated_at: "2026-12-20T13:12:38.935Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1761a - Officers of the board"
 usc_title: 12
 usc_section: "1761a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1761a"
-generated_at: "2026-12-20T13:10:36.748Z"
+generated_at: "2026-12-20T13:12:20.176Z"
 status: "active"
 ---
 

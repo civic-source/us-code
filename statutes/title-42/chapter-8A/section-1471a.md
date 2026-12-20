@@ -3,9 +3,9 @@ title: "Section 1471a - Exemption on construction or modification of residential
 usc_title: 42
 usc_section: "1471a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1471a"
-generated_at: "2026-12-20T13:11:16.673Z"
+generated_at: "2026-12-20T13:13:00.052Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1863 - Agreements with Federal and State agencies"
 usc_title: 29
 usc_section: "1863"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1863"
-generated_at: "2026-12-20T13:10:54.968Z"
+generated_at: "2026-12-20T13:12:38.924Z"
 status: "active"
 ---
 

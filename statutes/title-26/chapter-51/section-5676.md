@@ -3,9 +3,9 @@ title: "Section 5676 - Repealed. Pub. L. 94–455, title XIX, § 1905(b)(1)(A), 
 usc_title: 26
 usc_section: "5676"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5676"
-generated_at: "2026-12-20T13:10:59.142Z"
+generated_at: "2026-12-20T13:12:42.606Z"
 status: "repealed"
 ---
 

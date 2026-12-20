@@ -3,9 +3,9 @@ title: "Section 441 - Repealed. Pub. L. 85–36, title I, § 111, May 23, 1957, 
 usc_title: 7
 usc_section: "441"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 441"
-generated_at: "2026-12-20T13:10:28.600Z"
+generated_at: "2026-12-20T13:12:12.295Z"
 status: "repealed"
 ---
 

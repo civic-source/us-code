@@ -3,9 +3,9 @@ title: "Section 3032j - Repealed. Pub. L. 114–144, § 5(d), Apr. 19, 2016, 130
 usc_title: 42
 usc_section: "3032j"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3032j"
-generated_at: "2026-12-20T13:11:16.975Z"
+generated_at: "2026-12-20T13:13:00.368Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5319 - Limitations on access to financial records"
 usc_title: 38
 usc_section: "5319"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5319"
-generated_at: "2026-12-20T13:11:06.799Z"
+generated_at: "2026-12-20T13:12:50.054Z"
 status: "active"
 ---
 

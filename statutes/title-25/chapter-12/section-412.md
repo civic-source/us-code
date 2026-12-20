@@ -3,9 +3,9 @@ title: "Section 412 - Payment of taxes from share of allottee in tribal funds"
 usc_title: 25
 usc_section: "412"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 412"
-generated_at: "2026-12-20T13:10:48.594Z"
+generated_at: "2026-12-20T13:12:33.221Z"
 status: "active"
 ---
 

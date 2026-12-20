@@ -3,9 +3,9 @@ title: "Section 124 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(9), Nov
 usc_title: 26
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 124"
-generated_at: "2026-12-20T13:10:58.313Z"
+generated_at: "2026-12-20T13:12:41.827Z"
 status: "repealed"
 ---
 

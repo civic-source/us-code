@@ -3,9 +3,9 @@ title: "Section 3126 - Losses and relief from liability related to redeeming sav
 usc_title: 31
 usc_section: "3126"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3126"
-generated_at: "2026-12-20T13:11:02.168Z"
+generated_at: "2026-12-20T13:12:44.975Z"
 status: "active"
 ---
 

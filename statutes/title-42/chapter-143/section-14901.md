@@ -3,9 +3,9 @@ title: "Section 14901 - Findings and purposes"
 usc_title: 42
 usc_section: "14901"
 chapter: 143
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14901"
-generated_at: "2026-12-20T13:11:17.782Z"
+generated_at: "2026-12-20T13:13:01.157Z"
 status: "active"
 ---
 

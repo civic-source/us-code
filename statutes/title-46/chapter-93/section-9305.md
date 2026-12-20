@@ -3,9 +3,9 @@ title: "Section 9305 - Agreements with Canada"
 usc_title: 46
 usc_section: "9305"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 9305"
-generated_at: "2026-12-20T13:11:21.859Z"
+generated_at: "2026-12-20T13:13:04.626Z"
 status: "active"
 ---
 

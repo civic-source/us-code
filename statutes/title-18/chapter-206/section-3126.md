@@ -3,9 +3,9 @@ title: "Section 3126 - Reports concerning pen registers and trap and trace devic
 usc_title: 18
 usc_section: "3126"
 chapter: 206
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3126"
-generated_at: "2026-12-20T13:10:41.419Z"
+generated_at: "2026-12-20T13:12:24.810Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5504 - Development and demonstration of combined solar heating a
 usc_title: 42
 usc_section: "5504"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5504"
-generated_at: "2026-12-20T13:11:17.204Z"
+generated_at: "2026-12-20T13:13:00.592Z"
 status: "active"
 ---
 

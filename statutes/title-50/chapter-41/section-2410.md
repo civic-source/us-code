@@ -3,9 +3,9 @@ title: "Section 2410 - Status of Administration and contractor personnel within 
 usc_title: 50
 usc_section: "2410"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2410"
-generated_at: "2026-12-20T13:11:21.033Z"
+generated_at: "2026-12-20T13:13:05.717Z"
 status: "active"
 ---
 

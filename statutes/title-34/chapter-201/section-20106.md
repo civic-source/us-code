@@ -3,9 +3,9 @@ title: "Section 20106 - Compensation to victims of international terrorism"
 usc_title: 34
 usc_section: "20106"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20106"
-generated_at: "2026-12-20T13:11:01.589Z"
+generated_at: "2026-12-20T13:12:45.647Z"
 status: "active"
 ---
 

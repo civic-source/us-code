@@ -3,9 +3,9 @@ title: "Section 2563 - Repealed. Pub. L. 115–91, div. C, title XXXI, § 3133(a
 usc_title: 50
 usc_section: "2563"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2563"
-generated_at: "2026-12-20T13:11:21.042Z"
+generated_at: "2026-12-20T13:13:05.724Z"
 status: "repealed"
 ---
 

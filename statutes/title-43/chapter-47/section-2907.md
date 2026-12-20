@@ -3,9 +3,9 @@ title: "Section 2907 - Compliance with other laws"
 usc_title: 43
 usc_section: "2907"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2907"
-generated_at: "2026-12-20T13:11:09.472Z"
+generated_at: "2026-12-20T13:12:52.626Z"
 status: "active"
 ---
 

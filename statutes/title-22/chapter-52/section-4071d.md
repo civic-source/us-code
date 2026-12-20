@@ -3,9 +3,9 @@ title: "Section 4071d - Entitlement to annuity"
 usc_title: 22
 usc_section: "4071d"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4071d"
-generated_at: "2026-12-20T13:10:52.008Z"
+generated_at: "2026-12-20T13:12:35.198Z"
 status: "active"
 ---
 

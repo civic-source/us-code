@@ -3,9 +3,9 @@ title: "Section 3564 - Annual adjustment of amounts of educational assistance"
 usc_title: 38
 usc_section: "3564"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3564"
-generated_at: "2026-12-20T13:11:06.711Z"
+generated_at: "2026-12-20T13:12:49.967Z"
 status: "active"
 ---
 

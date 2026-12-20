@@ -3,9 +3,9 @@ title: "Section 208 - Safe routes to school"
 usc_title: 23
 usc_section: "208"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 208"
-generated_at: "2026-12-20T13:10:49.174Z"
+generated_at: "2026-12-20T13:12:31.803Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1947 - Assignment of personnel as instructors"
 usc_title: 14
 usc_section: "1947"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1947"
-generated_at: "2026-12-20T13:10:35.367Z"
+generated_at: "2026-12-20T13:12:18.513Z"
 status: "active"
 ---
 

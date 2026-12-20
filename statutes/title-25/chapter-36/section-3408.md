@@ -3,9 +3,9 @@ title: "Section 3408 - Job creation activities authorized"
 usc_title: 25
 usc_section: "3408"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3408"
-generated_at: "2026-12-20T13:10:48.733Z"
+generated_at: "2026-12-20T13:12:33.354Z"
 status: "active"
 ---
 

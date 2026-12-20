@@ -3,9 +3,9 @@ title: "Section 828 - Art. 28. Detail or employment of reporters and interpreter
 usc_title: 10
 usc_section: "828"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 828"
-generated_at: "2026-12-20T13:10:32.362Z"
+generated_at: "2026-12-20T13:12:15.826Z"
 status: "active"
 ---
 

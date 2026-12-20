@@ -3,9 +3,9 @@ title: "Section 105 - Line of duty and misconduct"
 usc_title: 38
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 105"
-generated_at: "2026-12-20T13:11:06.446Z"
+generated_at: "2026-12-20T13:12:49.712Z"
 status: "active"
 ---
 

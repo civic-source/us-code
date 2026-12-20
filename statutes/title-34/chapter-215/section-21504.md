@@ -3,9 +3,9 @@ title: "Section 21504 - Notification by the United States Marshals Service"
 usc_title: 34
 usc_section: "21504"
 chapter: 215
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 21504"
-generated_at: "2026-12-20T13:11:01.619Z"
+generated_at: "2026-12-20T13:12:45.676Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17938 - Business associate contracts required for certain entiti
 usc_title: 42
 usc_section: "17938"
 chapter: 156
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17938"
-generated_at: "2026-12-20T13:11:17.896Z"
+generated_at: "2026-12-20T13:13:01.271Z"
 status: "active"
 ---
 

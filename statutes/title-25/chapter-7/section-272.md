@@ -3,9 +3,9 @@ title: "Section 272 - Superintendent of Indian schools"
 usc_title: 25
 usc_section: "272"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 272"
-generated_at: "2026-12-20T13:10:48.575Z"
+generated_at: "2026-12-20T13:12:33.199Z"
 status: "active"
 ---
 

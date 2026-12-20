@@ -3,9 +3,9 @@ title: "Section 24 - Duties of marshals"
 usc_title: 50
 usc_section: "24"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 24"
-generated_at: "2026-12-20T13:11:20.896Z"
+generated_at: "2026-12-20T13:13:05.554Z"
 status: "active"
 ---
 

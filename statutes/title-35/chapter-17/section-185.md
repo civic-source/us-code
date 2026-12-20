@@ -3,9 +3,9 @@ title: "Section 185 - Patent barred for filing without license"
 usc_title: 35
 usc_section: "185"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 185"
-generated_at: "2026-12-20T13:11:00.838Z"
+generated_at: "2026-12-20T13:12:44.477Z"
 status: "active"
 ---
 

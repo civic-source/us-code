@@ -3,9 +3,9 @@ title: "Section 913 - Conveyance by land grant railroads of portions of rights o
 usc_title: 43
 usc_section: "913"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 913"
-generated_at: "2026-12-20T13:11:09.367Z"
+generated_at: "2026-12-20T13:12:52.522Z"
 status: "active"
 ---
 

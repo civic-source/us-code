@@ -3,9 +3,9 @@ title: "Section 581 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff
 usc_title: 12
 usc_section: "581"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 581"
-generated_at: "2026-12-20T13:10:36.572Z"
+generated_at: "2026-12-20T13:12:19.999Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1141h - Examination of and opposition to request for extension o
 usc_title: 15
 usc_section: "1141h"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1141h"
-generated_at: "2026-12-20T13:10:38.830Z"
+generated_at: "2026-12-20T13:12:22.107Z"
 status: "active"
 ---
 

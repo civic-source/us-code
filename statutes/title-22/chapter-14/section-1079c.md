@@ -3,9 +3,9 @@ title: "Section 1079c - Repealed. Pub. L. 96–465, title II, § 2205(13), Oct. 
 usc_title: 22
 usc_section: "1079c"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1079c"
-generated_at: "2026-12-20T13:10:51.650Z"
+generated_at: "2026-12-20T13:12:34.822Z"
 status: "repealed"
 ---
 

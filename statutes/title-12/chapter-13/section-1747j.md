@@ -3,9 +3,9 @@ title: "Section 1747j - Taxation of real property"
 usc_title: 12
 usc_section: "1747j"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1747j"
-generated_at: "2026-12-20T13:10:36.735Z"
+generated_at: "2026-12-20T13:12:20.163Z"
 status: "active"
 ---
 

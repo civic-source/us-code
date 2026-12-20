@@ -3,9 +3,9 @@ title: "Section 4238 - Monitoring of compliance"
 usc_title: 25
 usc_section: "4238"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4238"
-generated_at: "2026-12-20T13:10:48.760Z"
+generated_at: "2026-12-20T13:12:33.381Z"
 status: "active"
 ---
 

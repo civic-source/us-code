@@ -3,9 +3,9 @@ title: "Section 598 - Resettlement of displaced families, individuals, and busin
 usc_title: 33
 usc_section: "598"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 598"
-generated_at: "2026-12-20T13:11:02.935Z"
+generated_at: "2026-12-20T13:12:46.432Z"
 status: "active"
 ---
 

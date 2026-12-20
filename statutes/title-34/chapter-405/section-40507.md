@@ -3,9 +3,9 @@ title: "Section 40507 - Information sharing"
 usc_title: 34
 usc_section: "40507"
 chapter: 405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40507"
-generated_at: "2026-12-20T13:11:01.637Z"
+generated_at: "2026-12-20T13:12:45.691Z"
 status: "active"
 ---
 

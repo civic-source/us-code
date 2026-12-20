@@ -3,9 +3,9 @@ title: "Section 76 - Transferred"
 usc_title: 45
 usc_section: "76"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 76"
-generated_at: "2026-12-20T13:11:18.276Z"
+generated_at: "2026-12-20T13:13:01.678Z"
 status: "transferred"
 ---
 

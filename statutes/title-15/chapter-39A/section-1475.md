@@ -3,9 +3,9 @@ title: "Section 1475 - Repealed. Pub. L. 97–35, title XII, § 1205(c), Aug. 13
 usc_title: 15
 usc_section: "1475"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1475"
-generated_at: "2026-12-20T13:10:38.853Z"
+generated_at: "2026-12-20T13:12:22.130Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7406 - Disposition of judgments and moneys recovered"
 usc_title: 26
 usc_section: "7406"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7406"
-generated_at: "2026-12-20T13:10:59.338Z"
+generated_at: "2026-12-20T13:12:42.795Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6a - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat.
 usc_title: 16
 usc_section: "6a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6a"
-generated_at: "2026-12-20T13:10:45.980Z"
+generated_at: "2026-12-20T13:12:29.202Z"
 status: "repealed"
 ---
 

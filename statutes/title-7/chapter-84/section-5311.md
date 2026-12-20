@@ -3,9 +3,9 @@ title: "Section 5311 - Establishment of coordinated program"
 usc_title: 7
 usc_section: "5311"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5311"
-generated_at: "2026-12-20T13:10:28.979Z"
+generated_at: "2026-12-20T13:12:12.698Z"
 status: "active"
 ---
 

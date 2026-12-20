@@ -3,9 +3,9 @@ title: "Section 7711 - Regulation of movement of plant pests"
 usc_title: 7
 usc_section: "7711"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7711"
-generated_at: "2026-12-20T13:10:29.069Z"
+generated_at: "2026-12-20T13:12:12.792Z"
 status: "active"
 ---
 

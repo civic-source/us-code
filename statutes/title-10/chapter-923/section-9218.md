@@ -3,9 +3,9 @@ title: "Section 9218 - Duties: warrant officers; limitations"
 usc_title: 10
 usc_section: "9218"
 chapter: 923
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9218"
-generated_at: "2026-12-20T13:10:33.272Z"
+generated_at: "2026-12-20T13:12:16.748Z"
 status: "active"
 ---
 

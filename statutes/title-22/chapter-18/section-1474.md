@@ -3,9 +3,9 @@ title: "Section 1474 - Additional authority of Secretary of State or other Gover
 usc_title: 22
 usc_section: "1474"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1474"
-generated_at: "2026-12-20T13:10:51.667Z"
+generated_at: "2026-12-20T13:12:34.837Z"
 status: "active"
 ---
 

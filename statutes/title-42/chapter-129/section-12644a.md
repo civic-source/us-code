@@ -3,9 +3,9 @@ title: "Section 12644a - Availability of assistance"
 usc_title: 42
 usc_section: "12644a"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12644a"
-generated_at: "2026-12-20T13:11:17.709Z"
+generated_at: "2026-12-20T13:13:01.083Z"
 status: "active"
 ---
 

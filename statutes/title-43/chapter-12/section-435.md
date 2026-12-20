@@ -3,9 +3,9 @@ title: "Section 435 - Entries in excess of farm unit"
 usc_title: 43
 usc_section: "435"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 435"
-generated_at: "2026-12-20T13:11:09.325Z"
+generated_at: "2026-12-20T13:12:52.480Z"
 status: "active"
 ---
 

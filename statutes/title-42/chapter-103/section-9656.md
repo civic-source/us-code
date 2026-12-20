@@ -3,9 +3,9 @@ title: "Section 9656 - Transportation of hazardous substances; listing as hazard
 usc_title: 42
 usc_section: "9656"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9656"
-generated_at: "2026-12-20T13:11:17.558Z"
+generated_at: "2026-12-20T13:13:00.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 22401 - Definitions"
 usc_title: 49
 usc_section: "22401"
 chapter: 224
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 22401"
-generated_at: "2026-12-20T13:11:23.897Z"
+generated_at: "2026-12-20T13:13:07.401Z"
 status: "active"
 ---
 

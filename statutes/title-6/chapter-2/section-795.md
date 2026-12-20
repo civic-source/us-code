@@ -3,9 +3,9 @@ title: "Section 795 - Fraud, waste, and abuse controls"
 usc_title: 6
 usc_section: "795"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 795"
-generated_at: "2026-12-20T13:10:27.191Z"
+generated_at: "2026-12-20T13:12:10.739Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5232 - Imported distilled spirits"
 usc_title: 26
 usc_section: "5232"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5232"
-generated_at: "2026-12-20T13:10:59.128Z"
+generated_at: "2026-12-20T13:12:42.592Z"
 status: "active"
 ---
 

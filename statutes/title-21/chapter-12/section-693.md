@@ -3,9 +3,9 @@ title: "Section 693 - Inspection of dairy products for export"
 usc_title: 21
 usc_section: "693"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 693"
-generated_at: "2026-12-20T13:10:50.174Z"
+generated_at: "2026-12-20T13:12:32.614Z"
 status: "active"
 ---
 

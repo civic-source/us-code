@@ -3,9 +3,9 @@ title: "Section 7811 - Taxpayer Assistance Orders"
 usc_title: 26
 usc_section: "7811"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7811"
-generated_at: "2026-12-20T13:10:59.399Z"
+generated_at: "2026-12-20T13:12:42.855Z"
 status: "active"
 ---
 

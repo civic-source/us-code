@@ -3,9 +3,9 @@ title: "Section 11502 - Evaluation and reporting requirements"
 usc_title: 42
 usc_section: "11502"
 chapter: 120
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11502"
-generated_at: "2026-12-20T13:11:17.661Z"
+generated_at: "2026-12-20T13:13:01.033Z"
 status: "active"
 ---
 

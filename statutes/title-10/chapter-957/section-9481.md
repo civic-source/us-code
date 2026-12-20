@@ -3,9 +3,9 @@ title: "Section 9481 - Establishment: purpose"
 usc_title: 10
 usc_section: "9481"
 chapter: 957
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9481"
-generated_at: "2026-12-20T13:10:33.299Z"
+generated_at: "2026-12-20T13:12:16.776Z"
 status: "active"
 ---
 

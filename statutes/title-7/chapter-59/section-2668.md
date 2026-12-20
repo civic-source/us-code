@@ -3,9 +3,9 @@ title: "Section 2668 - Omitted"
 usc_title: 7
 usc_section: "2668"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2668"
-generated_at: "2026-12-20T13:10:28.922Z"
+generated_at: "2026-12-20T13:12:12.634Z"
 status: "omitted"
 ---
 

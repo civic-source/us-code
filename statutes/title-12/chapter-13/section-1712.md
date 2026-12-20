@@ -3,9 +3,9 @@ title: "Section 1712 - Investment of funds"
 usc_title: 12
 usc_section: "1712"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1712"
-generated_at: "2026-12-20T13:10:36.671Z"
+generated_at: "2026-12-20T13:12:20.099Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4027 - Guarantee of residency for spouses of servicemembers"
 usc_title: 50
 usc_section: "4027"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4027"
-generated_at: "2026-12-20T13:11:21.191Z"
+generated_at: "2026-12-20T13:13:05.872Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50501 - Entities deemed citizens of the United States"
 usc_title: 46
 usc_section: "50501"
 chapter: 505
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50501"
-generated_at: "2026-12-20T13:11:21.930Z"
+generated_at: "2026-12-20T13:13:04.782Z"
 status: "active"
 ---
 

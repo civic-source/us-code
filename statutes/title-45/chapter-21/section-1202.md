@@ -3,9 +3,9 @@ title: "Section 1202 - Definitions"
 usc_title: 45
 usc_section: "1202"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1202"
-generated_at: "2026-12-20T13:11:18.343Z"
+generated_at: "2026-12-20T13:13:01.746Z"
 status: "active"
 ---
 

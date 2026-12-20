@@ -3,9 +3,9 @@ title: "Section 6152 - Repealed. Pub. L. 99–514, title XIV, § 1404(c)(1), Oct
 usc_title: 26
 usc_section: "6152"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6152"
-generated_at: "2026-12-20T13:10:59.220Z"
+generated_at: "2026-12-20T13:12:42.680Z"
 status: "repealed"
 ---
 

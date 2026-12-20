@@ -3,9 +3,9 @@ title: "Section 28e - Distribution of Precedents by Joint Committee on Printing 
 usc_title: 2
 usc_section: "28e"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 28e"
-generated_at: "2026-12-20T13:10:23.398Z"
+generated_at: "2026-12-20T13:12:07.017Z"
 status: "active"
 ---
 

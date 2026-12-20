@@ -3,9 +3,9 @@ title: "Section 17086 - Advanced integration of buildings onto the electric grid
 usc_title: 42
 usc_section: "17086"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17086"
-generated_at: "2026-12-20T13:11:17.866Z"
+generated_at: "2026-12-20T13:13:01.241Z"
 status: "active"
 ---
 

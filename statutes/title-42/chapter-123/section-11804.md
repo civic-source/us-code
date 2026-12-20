@@ -3,9 +3,9 @@ title: "Section 11804 - Coordination with juvenile justice programs"
 usc_title: 42
 usc_section: "11804"
 chapter: 123
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11804"
-generated_at: "2026-12-20T13:11:17.666Z"
+generated_at: "2026-12-20T13:13:01.037Z"
 status: "active"
 ---
 

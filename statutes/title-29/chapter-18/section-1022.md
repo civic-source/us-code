@@ -3,9 +3,9 @@ title: "Section 1022 - Summary plan description"
 usc_title: 29
 usc_section: "1022"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1022"
-generated_at: "2026-12-20T13:10:54.873Z"
+generated_at: "2026-12-20T13:12:38.820Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3145 - Supplementary grants"
 usc_title: 42
 usc_section: "3145"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3145"
-generated_at: "2026-12-20T13:11:16.995Z"
+generated_at: "2026-12-20T13:13:00.390Z"
 status: "active"
 ---
 

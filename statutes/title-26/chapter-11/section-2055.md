@@ -3,9 +3,9 @@ title: "Section 2055 - Transfers for public, charitable, and religious uses"
 usc_title: 26
 usc_section: "2055"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2055"
-generated_at: "2026-12-20T13:10:58.939Z"
+generated_at: "2026-12-20T13:12:42.410Z"
 status: "active"
 ---
 

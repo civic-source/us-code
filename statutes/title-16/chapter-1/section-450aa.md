@@ -3,9 +3,9 @@ title: "Section 450aa - George Washington Carver National Monument; acquisition 
 usc_title: 16
 usc_section: "450aa"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 450aa"
-generated_at: "2026-12-20T13:10:45.957Z"
+generated_at: "2026-12-20T13:12:29.178Z"
 status: "active"
 ---
 

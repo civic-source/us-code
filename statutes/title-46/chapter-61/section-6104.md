@@ -3,9 +3,9 @@ title: "Section 6104 - Commercial fishing industry vessel casualty statistics"
 usc_title: 46
 usc_section: "6104"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 6104"
-generated_at: "2026-12-20T13:11:21.837Z"
+generated_at: "2026-12-20T13:13:04.504Z"
 status: "active"
 ---
 

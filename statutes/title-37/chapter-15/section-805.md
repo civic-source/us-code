@@ -3,9 +3,9 @@ title: "Section 805 - Repealed. Pub. L. 99–145, title VI, § 683(b)(1), Nov. 8
 usc_title: 37
 usc_section: "805"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 805"
-generated_at: "2026-12-20T13:11:05.376Z"
+generated_at: "2026-12-20T13:12:48.279Z"
 status: "repealed"
 ---
 

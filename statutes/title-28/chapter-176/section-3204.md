@@ -3,9 +3,9 @@ title: "Section 3204 - Installment payment order"
 usc_title: 28
 usc_section: "3204"
 chapter: 176
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 3204"
-generated_at: "2026-12-20T13:10:54.170Z"
+generated_at: "2026-12-20T13:12:37.561Z"
 status: "active"
 ---
 

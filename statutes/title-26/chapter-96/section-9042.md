@@ -3,9 +3,9 @@ title: "Section 9042 - Criminal penalties"
 usc_title: 26
 usc_section: "9042"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9042"
-generated_at: "2026-12-20T13:10:59.409Z"
+generated_at: "2026-12-20T13:12:42.864Z"
 status: "active"
 ---
 

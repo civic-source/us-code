@@ -3,9 +3,9 @@ title: "Section 12651h - Corporation State offices"
 usc_title: 42
 usc_section: "12651h"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12651h"
-generated_at: "2026-12-20T13:11:17.714Z"
+generated_at: "2026-12-20T13:13:01.088Z"
 status: "active"
 ---
 

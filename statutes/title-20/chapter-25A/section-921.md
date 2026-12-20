@@ -3,9 +3,9 @@ title: "Section 921 - Defense dependents’ education system"
 usc_title: 20
 usc_section: "921"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 921"
-generated_at: "2026-12-20T13:10:43.772Z"
+generated_at: "2026-12-20T13:12:27.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2622 - Relation to other laws"
 usc_title: 33
 usc_section: "2622"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2622"
-generated_at: "2026-12-20T13:11:03.141Z"
+generated_at: "2026-12-20T13:12:46.660Z"
 status: "active"
 ---
 

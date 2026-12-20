@@ -3,9 +3,9 @@ title: "Section 2199 - Definitions"
 usc_title: 10
 usc_section: "2199"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2199"
-generated_at: "2026-12-20T13:10:32.678Z"
+generated_at: "2026-12-20T13:12:16.139Z"
 status: "active"
 ---
 

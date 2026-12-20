@@ -3,9 +3,9 @@ title: "Section 495 - Leases of lands for sanitariums or hotels"
 usc_title: 16
 usc_section: "495"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 495"
-generated_at: "2026-12-20T13:10:46.066Z"
+generated_at: "2026-12-20T13:12:29.285Z"
 status: "active"
 ---
 

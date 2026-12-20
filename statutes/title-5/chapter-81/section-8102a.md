@@ -3,9 +3,9 @@ title: "Section 8102a - Death gratuity for injuries incurred in connection with 
 usc_title: 5
 usc_section: "8102a"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8102a"
-generated_at: "2026-12-20T13:10:24.870Z"
+generated_at: "2026-12-20T13:12:08.430Z"
 status: "active"
 ---
 

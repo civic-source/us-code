@@ -3,9 +3,9 @@ title: "Section 2219b - Application of uninsured accounts"
 usc_title: 12
 usc_section: "2219b"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2219b"
-generated_at: "2026-12-20T13:10:36.869Z"
+generated_at: "2026-12-20T13:12:20.296Z"
 status: "active"
 ---
 

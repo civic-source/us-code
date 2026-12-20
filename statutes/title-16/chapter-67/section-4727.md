@@ -3,9 +3,9 @@ title: "Section 4727 - Intentional introductions policy review"
 usc_title: 16
 usc_section: "4727"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4727"
-generated_at: "2026-12-20T13:10:46.506Z"
+generated_at: "2026-12-20T13:12:29.725Z"
 status: "active"
 ---
 

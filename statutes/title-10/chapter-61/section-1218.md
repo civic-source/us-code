@@ -3,9 +3,9 @@ title: "Section 1218 - Discharge or release from active duty: claims for compens
 usc_title: 10
 usc_section: "1218"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1218"
-generated_at: "2026-12-20T13:10:32.536Z"
+generated_at: "2026-12-20T13:12:15.999Z"
 status: "active"
 ---
 

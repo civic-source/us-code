@@ -3,9 +3,9 @@ title: "Section 11466 - Repealed. Pub. L. 105–220, title I, § 199(b)(1), Aug.
 usc_title: 42
 usc_section: "11466"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11466"
-generated_at: "2026-12-20T13:11:17.661Z"
+generated_at: "2026-12-20T13:13:01.032Z"
 status: "repealed"
 ---
 

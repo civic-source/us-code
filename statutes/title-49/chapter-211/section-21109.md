@@ -3,9 +3,9 @@ title: "Section 21109 - Regulatory authority"
 usc_title: 49
 usc_section: "21109"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 21109"
-generated_at: "2026-12-20T13:11:23.892Z"
+generated_at: "2026-12-20T13:13:07.396Z"
 status: "active"
 ---
 

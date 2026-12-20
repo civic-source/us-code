@@ -3,9 +3,9 @@ title: "Section 31h - Authorization of appropriations"
 usc_title: 43
 usc_section: "31h"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 31h"
-generated_at: "2026-12-20T13:11:09.273Z"
+generated_at: "2026-12-20T13:12:52.423Z"
 status: "active"
 ---
 

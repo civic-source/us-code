@@ -3,9 +3,9 @@ title: "Section 15 - Counting electoral votes in Congress"
 usc_title: 3
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 15"
-generated_at: "2026-12-20T13:10:22.892Z"
+generated_at: "2026-12-20T13:12:06.453Z"
 status: "active"
 ---
 

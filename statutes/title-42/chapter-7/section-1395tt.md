@@ -3,9 +3,9 @@ title: "Section 1395tt - Hospital providers of extended care services"
 usc_title: 42
 usc_section: "1395tt"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395tt"
-generated_at: "2026-12-20T13:11:16.343Z"
+generated_at: "2026-12-20T13:12:59.793Z"
 status: "active"
 ---
 

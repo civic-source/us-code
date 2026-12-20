@@ -3,9 +3,9 @@ title: "Section 2661 - Statement of purposes and goals"
 usc_title: 7
 usc_section: "2661"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2661"
-generated_at: "2026-12-20T13:10:28.920Z"
+generated_at: "2026-12-20T13:12:12.632Z"
 status: "active"
 ---
 

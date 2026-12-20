@@ -3,9 +3,9 @@ title: "Section 40733 - Applicability of other law"
 usc_title: 36
 usc_section: "40733"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40733"
-generated_at: "2026-12-20T13:11:04.988Z"
+generated_at: "2026-12-20T13:12:48.749Z"
 status: "active"
 ---
 

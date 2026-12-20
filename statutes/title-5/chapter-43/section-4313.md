@@ -3,9 +3,9 @@ title: "Section 4313 - Criteria for performance appraisals"
 usc_title: 5
 usc_section: "4313"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4313"
-generated_at: "2026-12-20T13:10:24.709Z"
+generated_at: "2026-12-20T13:12:08.271Z"
 status: "active"
 ---
 

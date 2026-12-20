@@ -3,9 +3,9 @@ title: "Section 1441 - Congressional declaration of national housing policy"
 usc_title: 42
 usc_section: "1441"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1441"
-generated_at: "2026-12-20T13:11:16.666Z"
+generated_at: "2026-12-20T13:13:00.048Z"
 status: "active"
 ---
 

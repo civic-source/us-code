@@ -3,9 +3,9 @@ title: "Section 411 - Repealed. Pub. L. 112–141, div. C, title I, § 31109(e),
 usc_title: 23
 usc_section: "411"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 411"
-generated_at: "2026-12-20T13:10:49.199Z"
+generated_at: "2026-12-20T13:12:31.858Z"
 status: "repealed"
 ---
 

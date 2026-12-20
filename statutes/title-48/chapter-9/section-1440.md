@@ -3,9 +3,9 @@ title: "Section 1440 - Transferred"
 usc_title: 48
 usc_section: "1440"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1440"
-generated_at: "2026-12-20T13:11:20.117Z"
+generated_at: "2026-12-20T13:13:03.835Z"
 status: "transferred"
 ---
 

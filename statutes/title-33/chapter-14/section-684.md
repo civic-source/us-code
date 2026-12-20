@@ -3,9 +3,9 @@ title: "Section 684 - Cooperation by commission with State authorities"
 usc_title: 33
 usc_section: "684"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 684"
-generated_at: "2026-12-20T13:11:02.944Z"
+generated_at: "2026-12-20T13:12:46.443Z"
 status: "active"
 ---
 

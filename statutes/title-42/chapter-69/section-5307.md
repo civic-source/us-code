@@ -3,9 +3,9 @@ title: "Section 5307 - Special purpose grants"
 usc_title: 42
 usc_section: "5307"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5307"
-generated_at: "2026-12-20T13:11:17.185Z"
+generated_at: "2026-12-20T13:13:00.573Z"
 status: "active"
 ---
 

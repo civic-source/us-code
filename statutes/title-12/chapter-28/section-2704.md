@@ -3,9 +3,9 @@ title: "Section 2704 - Insurance for emergency mortgage loans and advances"
 usc_title: 12
 usc_section: "2704"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2704"
-generated_at: "2026-12-20T13:10:36.898Z"
+generated_at: "2026-12-20T13:12:20.326Z"
 status: "active"
 ---
 

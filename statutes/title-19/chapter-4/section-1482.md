@@ -3,9 +3,9 @@ title: "Section 1482 - Repealed. Pub. L. 103–182, title VI, § 690(b)(8), Dec.
 usc_title: 19
 usc_section: "1482"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1482"
-generated_at: "2026-12-20T13:10:42.226Z"
+generated_at: "2026-12-20T13:12:25.623Z"
 status: "repealed"
 ---
 

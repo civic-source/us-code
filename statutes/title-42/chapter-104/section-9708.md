@@ -3,9 +3,9 @@ title: "Section 9708 - Authorization of appropriations"
 usc_title: 42
 usc_section: "9708"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9708"
-generated_at: "2026-12-20T13:11:17.561Z"
+generated_at: "2026-12-20T13:13:00.932Z"
 status: "active"
 ---
 

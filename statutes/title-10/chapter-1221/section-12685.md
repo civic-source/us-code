@@ -3,9 +3,9 @@ title: "Section 12685 - Reserves separated for cause: character of discharge"
 usc_title: 10
 usc_section: "12685"
 chapter: 1221
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12685"
-generated_at: "2026-12-20T13:10:33.360Z"
+generated_at: "2026-12-20T13:12:16.832Z"
 status: "active"
 ---
 

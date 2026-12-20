@@ -3,9 +3,9 @@ title: "Section 5317 - Presidential authority to place positions at levels IV an
 usc_title: 5
 usc_section: "5317"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5317"
-generated_at: "2026-12-20T13:10:24.746Z"
+generated_at: "2026-12-20T13:12:08.308Z"
 status: "active"
 ---
 

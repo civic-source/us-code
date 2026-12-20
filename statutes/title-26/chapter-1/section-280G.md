@@ -3,9 +3,9 @@ title: "Section 280G - Golden parachute payments"
 usc_title: 26
 usc_section: "280G"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 280G"
-generated_at: "2026-12-20T13:10:58.468Z"
+generated_at: "2026-12-20T13:12:41.977Z"
 status: "active"
 ---
 

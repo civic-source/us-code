@@ -3,9 +3,9 @@ title: "Section 1392 - Eligibility criteria"
 usc_title: 26
 usc_section: "1392"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1392"
-generated_at: "2026-12-20T13:10:58.901Z"
+generated_at: "2026-12-20T13:12:42.374Z"
 status: "active"
 ---
 

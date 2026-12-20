@@ -3,9 +3,9 @@ title: "Section 838k - Bonneville Power Administration bonds"
 usc_title: 16
 usc_section: "838k"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 838k"
-generated_at: "2026-12-20T13:10:46.228Z"
+generated_at: "2026-12-20T13:12:29.444Z"
 status: "active"
 ---
 

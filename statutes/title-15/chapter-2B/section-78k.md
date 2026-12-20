@@ -3,9 +3,9 @@ title: "Section 78k - Trading by members of exchanges, brokers, and dealers"
 usc_title: 15
 usc_section: "78k"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78k"
-generated_at: "2026-12-20T13:10:38.511Z"
+generated_at: "2026-12-20T13:12:21.841Z"
 status: "active"
 ---
 

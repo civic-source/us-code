@@ -3,9 +3,9 @@ title: "Section 6538 - Employment of additional administrative assistants"
 usc_title: 2
 usc_section: "6538"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6538"
-generated_at: "2026-12-20T13:10:23.614Z"
+generated_at: "2026-12-20T13:12:07.228Z"
 status: "active"
 ---
 

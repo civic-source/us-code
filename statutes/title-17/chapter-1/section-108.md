@@ -3,9 +3,9 @@ title: "Section 108 - Limitations on exclusive rights: Reproduction by libraries
 usc_title: 17
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 108"
-generated_at: "2026-12-20T13:10:40.516Z"
+generated_at: "2026-12-20T13:12:23.908Z"
 status: "active"
 ---
 

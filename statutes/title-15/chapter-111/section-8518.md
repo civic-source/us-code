@@ -3,9 +3,9 @@ title: "Section 8518 - Computing resource efficiency improvement and annual repo
 usc_title: 15
 usc_section: "8518"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8518"
-generated_at: "2026-12-20T13:10:39.105Z"
+generated_at: "2026-12-20T13:12:22.384Z"
 status: "active"
 ---
 

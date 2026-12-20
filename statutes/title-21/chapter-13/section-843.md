@@ -3,9 +3,9 @@ title: "Section 843 - Prohibited acts C"
 usc_title: 21
 usc_section: "843"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 843"
-generated_at: "2026-12-20T13:10:50.197Z"
+generated_at: "2026-12-20T13:12:32.635Z"
 status: "active"
 ---
 

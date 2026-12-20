@@ -3,9 +3,9 @@ title: "Section 1474b - Natural Resource Damage Assessment and Restoration Fund;
 usc_title: 43
 usc_section: "1474b"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1474b"
-generated_at: "2026-12-20T13:11:09.400Z"
+generated_at: "2026-12-20T13:12:52.555Z"
 status: "active"
 ---
 

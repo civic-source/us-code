@@ -3,9 +3,9 @@ title: "Section 3299 - Child abduction and sex offenses"
 usc_title: 18
 usc_section: "3299"
 chapter: 213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3299"
-generated_at: "2026-12-20T13:10:41.438Z"
+generated_at: "2026-12-20T13:12:24.830Z"
 status: "active"
 ---
 

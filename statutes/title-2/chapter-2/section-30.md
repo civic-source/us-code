@@ -3,9 +3,9 @@ title: "Section 30 - Term of service of Members of Congress as trustees or direc
 usc_title: 2
 usc_section: "30"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 30"
-generated_at: "2026-12-20T13:10:23.399Z"
+generated_at: "2026-12-20T13:12:07.018Z"
 status: "active"
 ---
 

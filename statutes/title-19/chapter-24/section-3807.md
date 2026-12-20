@@ -3,9 +3,9 @@ title: "Section 3807 - Congressional Oversight Group"
 usc_title: 19
 usc_section: "3807"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3807"
-generated_at: "2026-12-20T13:10:42.477Z"
+generated_at: "2026-12-20T13:12:25.876Z"
 status: "active"
 ---
 

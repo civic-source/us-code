@@ -3,9 +3,9 @@ title: "Section 3273 - Home schools"
 usc_title: 29
 usc_section: "3273"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3273"
-generated_at: "2026-12-20T13:10:55.015Z"
+generated_at: "2026-12-20T13:12:38.971Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153702 - Purposes"
 usc_title: 36
 usc_section: "153702"
 chapter: 1537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 153702"
-generated_at: "2026-12-20T13:11:05.051Z"
+generated_at: "2026-12-20T13:12:48.808Z"
 status: "active"
 ---
 

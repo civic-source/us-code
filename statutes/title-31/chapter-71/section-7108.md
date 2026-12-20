@@ -3,9 +3,9 @@ title: "Section 7108 - Limitation on authority under sections 7105–7107"
 usc_title: 31
 usc_section: "7108"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7108"
-generated_at: "2026-12-20T13:11:02.280Z"
+generated_at: "2026-12-20T13:12:45.089Z"
 status: "active"
 ---
 

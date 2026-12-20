@@ -3,9 +3,9 @@ title: "Section 45a - Labels on products"
 usc_title: 15
 usc_section: "45a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 45a"
-generated_at: "2026-12-20T13:10:38.450Z"
+generated_at: "2026-12-20T13:12:21.785Z"
 status: "active"
 ---
 

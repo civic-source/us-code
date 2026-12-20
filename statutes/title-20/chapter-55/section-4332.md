@@ -3,9 +3,9 @@ title: "Section 4332 - Agreement for National Technical Institute for the Deaf"
 usc_title: 20
 usc_section: "4332"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4332"
-generated_at: "2026-12-20T13:10:44.155Z"
+generated_at: "2026-12-20T13:12:27.429Z"
 status: "active"
 ---
 

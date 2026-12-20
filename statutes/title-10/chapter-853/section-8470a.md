@@ -3,9 +3,9 @@ title: "Section 8470a - Permanent professors: retirement for years of service; a
 usc_title: 10
 usc_section: "8470a"
 chapter: 853
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8470a"
-generated_at: "2026-12-20T13:10:33.197Z"
+generated_at: "2026-12-20T13:12:16.675Z"
 status: "active"
 ---
 

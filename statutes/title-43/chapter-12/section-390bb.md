@@ -3,9 +3,9 @@ title: "Section 390bb - Definitions"
 usc_title: 43
 usc_section: "390bb"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 390bb"
-generated_at: "2026-12-20T13:11:09.316Z"
+generated_at: "2026-12-20T13:12:52.470Z"
 status: "active"
 ---
 

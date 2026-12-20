@@ -3,9 +3,9 @@ title: "Section 4023 - Procurement for experimental purposes"
 usc_title: 10
 usc_section: "4023"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4023"
-generated_at: "2026-12-20T13:10:32.963Z"
+generated_at: "2026-12-20T13:12:16.443Z"
 status: "active"
 ---
 

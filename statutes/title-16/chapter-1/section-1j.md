@@ -3,9 +3,9 @@ title: "Section 1j - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat.
 usc_title: 16
 usc_section: "1j"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1j"
-generated_at: "2026-12-20T13:10:45.805Z"
+generated_at: "2026-12-20T13:12:29.021Z"
 status: "repealed"
 ---
 

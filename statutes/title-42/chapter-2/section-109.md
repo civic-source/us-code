@@ -3,9 +3,9 @@ title: "Section 109 - Repealed. May 29, 1928, ch. 901, § 1(24), 45 Stat. 986, 9
 usc_title: 42
 usc_section: "109"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 109"
-generated_at: "2026-12-20T13:11:15.257Z"
+generated_at: "2026-12-20T13:12:58.719Z"
 status: "repealed"
 ---
 

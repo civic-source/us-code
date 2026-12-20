@@ -3,9 +3,9 @@ title: "Section 13 - General callable capital increase"
 usc_title: 22
 usc_section: "13"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 13"
-generated_at: "2026-12-20T13:10:51.631Z"
+generated_at: "2026-12-20T13:12:34.801Z"
 status: "active"
 ---
 

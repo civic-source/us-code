@@ -3,9 +3,9 @@ title: "Section 231a - Annuity eligibility requirements"
 usc_title: 45
 usc_section: "231a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 231a"
-generated_at: "2026-12-20T13:11:18.290Z"
+generated_at: "2026-12-20T13:13:01.693Z"
 status: "active"
 ---
 

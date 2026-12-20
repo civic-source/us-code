@@ -3,9 +3,9 @@ title: "Section 1314 - Information and guidelines"
 usc_title: 33
 usc_section: "1314"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1314"
-generated_at: "2026-12-20T13:11:03.027Z"
+generated_at: "2026-12-20T13:12:46.533Z"
 status: "active"
 ---
 

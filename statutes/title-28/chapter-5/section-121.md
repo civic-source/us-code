@@ -3,9 +3,9 @@ title: "Section 121 - South Carolina"
 usc_title: 28
 usc_section: "121"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 121"
-generated_at: "2026-12-20T13:10:53.974Z"
+generated_at: "2026-12-20T13:12:37.373Z"
 status: "active"
 ---
 

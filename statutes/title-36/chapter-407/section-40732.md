@@ -3,9 +3,9 @@ title: "Section 40732 - Sale of firearms and supplies"
 usc_title: 36
 usc_section: "40732"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40732"
-generated_at: "2026-12-20T13:11:04.988Z"
+generated_at: "2026-12-20T13:12:48.748Z"
 status: "active"
 ---
 

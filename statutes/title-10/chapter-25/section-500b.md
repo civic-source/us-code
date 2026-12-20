@@ -3,9 +3,9 @@ title: "Section 500b - Annual report on electromagnetic spectrum operations stra
 usc_title: 10
 usc_section: "500b"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 500b"
-generated_at: "2026-12-20T13:10:32.262Z"
+generated_at: "2026-12-20T13:12:15.744Z"
 status: "active"
 ---
 

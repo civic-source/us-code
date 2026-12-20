@@ -3,9 +3,9 @@ title: "Section 141 - Private activity bond; qualified bond"
 usc_title: 26
 usc_section: "141"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 141"
-generated_at: "2026-12-20T13:10:58.330Z"
+generated_at: "2026-12-20T13:12:41.841Z"
 status: "active"
 ---
 

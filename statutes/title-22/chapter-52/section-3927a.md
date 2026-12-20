@@ -3,9 +3,9 @@ title: "Section 3927a - Review by chief of mission"
 usc_title: 22
 usc_section: "3927a"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3927a"
-generated_at: "2026-12-20T13:10:51.981Z"
+generated_at: "2026-12-20T13:12:35.172Z"
 status: "active"
 ---
 

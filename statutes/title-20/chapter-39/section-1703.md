@@ -3,9 +3,9 @@ title: "Section 1703 - Denial of equal educational opportunity prohibited"
 usc_title: 20
 usc_section: "1703"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1703"
-generated_at: "2026-12-20T13:10:44.093Z"
+generated_at: "2026-12-20T13:12:27.367Z"
 status: "active"
 ---
 

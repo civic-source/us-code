@@ -3,9 +3,9 @@ title: "Section 1323 - Plan fiduciaries"
 usc_title: 29
 usc_section: "1323"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1323"
-generated_at: "2026-12-20T13:10:54.941Z"
+generated_at: "2026-12-20T13:12:38.891Z"
 status: "active"
 ---
 

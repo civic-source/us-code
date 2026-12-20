@@ -3,9 +3,9 @@ title: "Section 864c - Repealed. June 3, 1948, ch. 390, § 22(a), formerly § 21
 usc_title: 33
 usc_section: "864c"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 864c"
-generated_at: "2026-12-20T13:11:02.968Z"
+generated_at: "2026-12-20T13:12:46.468Z"
 status: "repealed"
 ---
 

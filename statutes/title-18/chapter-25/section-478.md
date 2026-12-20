@@ -3,9 +3,9 @@ title: "Section 478 - Foreign obligations or securities"
 usc_title: 18
 usc_section: "478"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 478"
-generated_at: "2026-12-20T13:10:41.242Z"
+generated_at: "2026-12-20T13:12:24.638Z"
 status: "active"
 ---
 

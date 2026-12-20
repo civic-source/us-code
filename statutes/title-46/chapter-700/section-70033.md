@@ -3,9 +3,9 @@ title: "Section 70033 - Limitation on application to foreign vessels"
 usc_title: 46
 usc_section: "70033"
 chapter: 700
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70033"
-generated_at: "2026-12-20T13:11:22.018Z"
+generated_at: "2026-12-20T13:13:04.873Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16105 - General criminal penalty when specific penalty not provi
 usc_title: 49
 usc_section: "16105"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 16105"
-generated_at: "2026-12-20T13:11:23.867Z"
+generated_at: "2026-12-20T13:13:07.369Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3697B - On-campus educational and vocational counseling"
 usc_title: 38
 usc_section: "3697B"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3697B"
-generated_at: "2026-12-20T13:11:06.732Z"
+generated_at: "2026-12-20T13:12:49.988Z"
 status: "active"
 ---
 

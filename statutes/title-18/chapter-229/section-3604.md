@@ -3,9 +3,9 @@ title: "Section 3604 - Transportation of a probationer"
 usc_title: 18
 usc_section: "3604"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3604"
-generated_at: "2026-12-20T13:10:41.456Z"
+generated_at: "2026-12-20T13:12:24.851Z"
 status: "active"
 ---
 

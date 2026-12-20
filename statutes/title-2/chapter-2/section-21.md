@@ -3,9 +3,9 @@ title: "Section 21 - Oath of Senators"
 usc_title: 2
 usc_section: "21"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 21"
-generated_at: "2026-12-20T13:10:23.396Z"
+generated_at: "2026-12-20T13:12:07.015Z"
 status: "active"
 ---
 

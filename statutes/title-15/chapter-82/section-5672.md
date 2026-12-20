@@ -3,9 +3,9 @@ title: "Section 5672 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Sta
 usc_title: 15
 usc_section: "5672"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5672"
-generated_at: "2026-12-20T13:10:39.049Z"
+generated_at: "2026-12-20T13:12:22.328Z"
 status: "repealed"
 ---
 

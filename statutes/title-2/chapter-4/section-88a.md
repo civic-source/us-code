@@ -3,9 +3,9 @@ title: "Section 88a - Repealed. Pub. L. 104–186, title II, § 204(33), (34)(A)
 usc_title: 2
 usc_section: "88a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 88a"
-generated_at: "2026-12-20T13:10:23.416Z"
+generated_at: "2026-12-20T13:12:07.040Z"
 status: "repealed"
 ---
 

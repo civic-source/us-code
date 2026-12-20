@@ -3,9 +3,9 @@ title: "Section 3311 - Submittal to Congress by heads of elements of intelligenc
 usc_title: 50
 usc_section: "3311"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3311"
-generated_at: "2026-12-20T13:11:21.125Z"
+generated_at: "2026-12-20T13:13:05.804Z"
 status: "active"
 ---
 

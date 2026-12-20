@@ -3,9 +3,9 @@ title: "Section 307a - Special pay: assignment incentive pay"
 usc_title: 37
 usc_section: "307a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 307a"
-generated_at: "2026-12-20T13:11:05.315Z"
+generated_at: "2026-12-20T13:12:48.223Z"
 status: "active"
 ---
 

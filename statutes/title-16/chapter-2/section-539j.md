@@ -3,9 +3,9 @@ title: "Section 539j - Bowen Gulch Protection Area"
 usc_title: 16
 usc_section: "539j"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 539j"
-generated_at: "2026-12-20T13:10:46.077Z"
+generated_at: "2026-12-20T13:12:29.294Z"
 status: "active"
 ---
 

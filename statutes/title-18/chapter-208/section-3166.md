@@ -3,9 +3,9 @@ title: "Section 3166 - District plans—contents"
 usc_title: 18
 usc_section: "3166"
 chapter: 208
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3166"
-generated_at: "2026-12-20T13:10:41.424Z"
+generated_at: "2026-12-20T13:12:24.819Z"
 status: "active"
 ---
 

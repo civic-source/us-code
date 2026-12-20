@@ -3,9 +3,9 @@ title: "Section 8235h - Revoking approval of plans and terminating financial ass
 usc_title: 42
 usc_section: "8235h"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8235h"
-generated_at: "2026-12-20T13:11:17.457Z"
+generated_at: "2026-12-20T13:13:00.861Z"
 status: "active"
 ---
 

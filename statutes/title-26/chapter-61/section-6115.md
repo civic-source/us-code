@@ -3,9 +3,9 @@ title: "Section 6115 - Disclosure related to quid pro quo contributions"
 usc_title: 26
 usc_section: "6115"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6115"
-generated_at: "2026-12-20T13:10:59.219Z"
+generated_at: "2026-12-20T13:12:42.679Z"
 status: "active"
 ---
 

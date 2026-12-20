@@ -3,9 +3,9 @@ title: "Section 2108a - Treatment of certain individuals as veterans, disabled v
 usc_title: 5
 usc_section: "2108a"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2108a"
-generated_at: "2026-12-20T13:10:24.646Z"
+generated_at: "2026-12-20T13:12:08.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 760a - Atlantic Coast fish study for development and protection 
 usc_title: 16
 usc_section: "760a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 760a"
-generated_at: "2026-12-20T13:10:46.182Z"
+generated_at: "2026-12-20T13:12:29.397Z"
 status: "active"
 ---
 

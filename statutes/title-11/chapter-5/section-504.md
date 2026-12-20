@@ -3,9 +3,9 @@ title: "Section 504 - Sharing of compensation"
 usc_title: 11
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 504"
-generated_at: "2026-12-20T13:10:34.968Z"
+generated_at: "2026-12-20T13:12:18.784Z"
 status: "active"
 ---
 

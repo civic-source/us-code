@@ -3,9 +3,9 @@ title: "Section 3333 - Relief for payments made without negligence"
 usc_title: 31
 usc_section: "3333"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3333"
-generated_at: "2026-12-20T13:11:02.176Z"
+generated_at: "2026-12-20T13:12:44.986Z"
 status: "active"
 ---
 

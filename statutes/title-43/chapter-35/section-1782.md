@@ -3,9 +3,9 @@ title: "Section 1782 - Bureau of Land Management Wilderness Study"
 usc_title: 43
 usc_section: "1782"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1782"
-generated_at: "2026-12-20T13:11:09.451Z"
+generated_at: "2026-12-20T13:12:52.605Z"
 status: "active"
 ---
 

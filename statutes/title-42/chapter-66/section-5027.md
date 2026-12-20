@@ -3,9 +3,9 @@ title: "Section 5027 - Multiyear grants or contracts"
 usc_title: 42
 usc_section: "5027"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5027"
-generated_at: "2026-12-20T13:11:17.120Z"
+generated_at: "2026-12-20T13:13:00.506Z"
 status: "active"
 ---
 

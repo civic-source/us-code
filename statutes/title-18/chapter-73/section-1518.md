@@ -3,9 +3,9 @@ title: "Section 1518 - Obstruction of criminal investigations of health care off
 usc_title: 18
 usc_section: "1518"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1518"
-generated_at: "2026-12-20T13:10:41.329Z"
+generated_at: "2026-12-20T13:12:24.720Z"
 status: "active"
 ---
 

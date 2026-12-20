@@ -3,9 +3,9 @@ title: "Section 423a - Construction charges on permanently unproductive lands al
 usc_title: 43
 usc_section: "423a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 423a"
-generated_at: "2026-12-20T13:11:09.324Z"
+generated_at: "2026-12-20T13:12:52.478Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10273 - Conspiracy to commit offense against United States"
 usc_title: 34
 usc_section: "10273"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10273"
-generated_at: "2026-12-20T13:11:01.492Z"
+generated_at: "2026-12-20T13:12:45.547Z"
 status: "active"
 ---
 

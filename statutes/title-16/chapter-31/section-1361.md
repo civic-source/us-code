@@ -3,9 +3,9 @@ title: "Section 1361 - Congressional findings and declaration of policy"
 usc_title: 16
 usc_section: "1361"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1361"
-generated_at: "2026-12-20T13:10:46.307Z"
+generated_at: "2026-12-20T13:12:29.526Z"
 status: "active"
 ---
 

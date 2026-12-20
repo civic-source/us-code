@@ -3,9 +3,9 @@ title: "Section 4715 - Special provisions with respect to institutions that are 
 usc_title: 12
 usc_section: "4715"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4715"
-generated_at: "2026-12-20T13:10:36.973Z"
+generated_at: "2026-12-20T13:12:20.403Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 570 - Omitted"
 usc_title: 12
 usc_section: "570"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 570"
-generated_at: "2026-12-20T13:10:36.572Z"
+generated_at: "2026-12-20T13:12:19.999Z"
 status: "omitted"
 ---
 

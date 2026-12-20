@@ -3,9 +3,9 @@ title: "Section 5106 - Annual performance report"
 usc_title: 14
 usc_section: "5106"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 5106"
-generated_at: "2026-12-20T13:10:35.422Z"
+generated_at: "2026-12-20T13:12:18.554Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5355 - Eligibility for funds of tribe or tribal organization con
 usc_title: 25
 usc_section: "5355"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5355"
-generated_at: "2026-12-20T13:10:48.779Z"
+generated_at: "2026-12-20T13:12:33.402Z"
 status: "active"
 ---
 

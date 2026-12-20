@@ -3,9 +3,9 @@ title: "Section 20990 - National registry of substantiated cases of child abuse"
 usc_title: 34
 usc_section: "20990"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20990"
-generated_at: "2026-12-20T13:11:01.615Z"
+generated_at: "2026-12-20T13:12:45.672Z"
 status: "active"
 ---
 

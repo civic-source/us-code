@@ -3,9 +3,9 @@ title: "Section 1326 - Librarian of Congress: reports"
 usc_title: 44
 usc_section: "1326"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1326"
-generated_at: "2026-12-20T13:11:09.763Z"
+generated_at: "2026-12-20T13:12:52.841Z"
 status: "active"
 ---
 

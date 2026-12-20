@@ -3,9 +3,9 @@ title: "Section 1536 - Assistance to Congressional Budget Office"
 usc_title: 2
 usc_section: "1536"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1536"
-generated_at: "2026-12-20T13:10:23.520Z"
+generated_at: "2026-12-20T13:12:07.137Z"
 status: "active"
 ---
 

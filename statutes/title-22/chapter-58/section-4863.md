@@ -3,9 +3,9 @@ title: "Section 4863 - Use of cleared personnel to ensure secure maintenance and
 usc_title: 22
 usc_section: "4863"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4863"
-generated_at: "2026-12-20T13:10:52.035Z"
+generated_at: "2026-12-20T13:12:35.227Z"
 status: "active"
 ---
 

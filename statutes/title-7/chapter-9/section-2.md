@@ -3,9 +3,9 @@ title: "Section 2 - Violations by live poultry dealers"
 usc_title: 7
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-12-20T13:10:28.581Z"
+generated_at: "2026-12-20T13:12:12.278Z"
 status: "active"
 ---
 

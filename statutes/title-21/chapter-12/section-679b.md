@@ -3,9 +3,9 @@ title: "Section 679b - Pasteurization of meat and poultry"
 usc_title: 21
 usc_section: "679b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 679b"
-generated_at: "2026-12-20T13:10:50.173Z"
+generated_at: "2026-12-20T13:12:32.613Z"
 status: "active"
 ---
 

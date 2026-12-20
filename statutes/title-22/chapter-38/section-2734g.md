@@ -3,9 +3,9 @@ title: "Section 2734g - Promoting transparency and accountability in the Departm
 usc_title: 22
 usc_section: "2734g"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2734g"
-generated_at: "2026-12-20T13:10:51.908Z"
+generated_at: "2026-12-20T13:12:35.101Z"
 status: "active"
 ---
 

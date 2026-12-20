@@ -3,9 +3,9 @@ title: "Section 4291 - Cases where persons receiving payment must collect tax"
 usc_title: 26
 usc_section: "4291"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4291"
-generated_at: "2026-12-20T13:10:59.057Z"
+generated_at: "2026-12-20T13:12:42.524Z"
 status: "active"
 ---
 

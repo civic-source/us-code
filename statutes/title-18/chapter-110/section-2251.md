@@ -3,9 +3,9 @@ title: "Section 2251 - Sexual exploitation of children"
 usc_title: 18
 usc_section: "2251"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2251"
-generated_at: "2026-12-20T13:10:41.365Z"
+generated_at: "2026-12-20T13:12:24.756Z"
 status: "active"
 ---
 

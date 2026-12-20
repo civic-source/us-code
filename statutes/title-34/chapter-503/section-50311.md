@@ -3,9 +3,9 @@ title: "Section 50311 - Authorization of a Badge"
 usc_title: 34
 usc_section: "50311"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50311"
-generated_at: "2026-12-20T13:11:01.650Z"
+generated_at: "2026-12-20T13:12:45.703Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1438 - Former citizens losing citizenship by entering armed forc
 usc_title: 8
 usc_section: "1438"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1438"
-generated_at: "2026-12-20T13:10:26.691Z"
+generated_at: "2026-12-20T13:12:10.263Z"
 status: "active"
 ---
 

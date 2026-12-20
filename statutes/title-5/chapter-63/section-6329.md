@@ -3,9 +3,9 @@ title: "Section 6329 - Disabled veteran leave"
 usc_title: 5
 usc_section: "6329"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6329"
-generated_at: "2026-12-20T13:10:24.837Z"
+generated_at: "2026-12-20T13:12:08.398Z"
 status: "active"
 ---
 

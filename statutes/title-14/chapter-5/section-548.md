@@ -3,9 +3,9 @@ title: "Section 548 - Prohibition against officers and employees being intereste
 usc_title: 14
 usc_section: "548"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 548"
-generated_at: "2026-12-20T13:10:35.346Z"
+generated_at: "2026-12-20T13:12:18.488Z"
 status: "active"
 ---
 

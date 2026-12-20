@@ -3,9 +3,9 @@ title: "Section 39 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 50
 usc_section: "39"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 39"
-generated_at: "2026-12-20T13:11:20.896Z"
+generated_at: "2026-12-20T13:13:05.554Z"
 status: "repealed"
 ---
 

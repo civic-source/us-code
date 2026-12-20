@@ -3,9 +3,9 @@ title: "Section 1221 - Definitions"
 usc_title: 15
 usc_section: "1221"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1221"
-generated_at: "2026-12-20T13:10:38.835Z"
+generated_at: "2026-12-20T13:12:22.113Z"
 status: "active"
 ---
 

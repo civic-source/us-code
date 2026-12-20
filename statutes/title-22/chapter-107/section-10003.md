@@ -3,9 +3,9 @@ title: "Section 10003 - Support for democratic governance, rule of law, human ri
 usc_title: 22
 usc_section: "10003"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10003"
-generated_at: "2026-12-20T13:10:52.236Z"
+generated_at: "2026-12-20T13:12:35.406Z"
 status: "active"
 ---
 

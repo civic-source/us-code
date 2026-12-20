@@ -3,9 +3,9 @@ title: "Section 103 - Conditions for patentability; non-obvious subject matter"
 usc_title: 35
 usc_section: "103"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 103"
-generated_at: "2026-12-20T13:11:00.825Z"
+generated_at: "2026-12-20T13:12:44.464Z"
 status: "active"
 ---
 

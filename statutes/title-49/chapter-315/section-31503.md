@@ -3,9 +3,9 @@ title: "Section 31503 - Research, investigation, and testing"
 usc_title: 49
 usc_section: "31503"
 chapter: 315
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31503"
-generated_at: "2026-12-20T13:11:24.001Z"
+generated_at: "2026-12-20T13:13:07.504Z"
 status: "active"
 ---
 

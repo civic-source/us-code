@@ -3,9 +3,9 @@ title: "Section 120 - Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(1
 usc_title: 26
 usc_section: "120"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 120"
-generated_at: "2026-12-20T13:10:58.311Z"
+generated_at: "2026-12-20T13:12:41.825Z"
 status: "repealed"
 ---
 

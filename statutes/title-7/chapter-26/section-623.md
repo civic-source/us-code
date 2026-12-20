@@ -3,9 +3,9 @@ title: "Section 623 - Actions relating to tax; legalization of prior taxes"
 usc_title: 7
 usc_section: "623"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 623"
-generated_at: "2026-12-20T13:10:28.627Z"
+generated_at: "2026-12-20T13:12:12.325Z"
 status: "active"
 ---
 

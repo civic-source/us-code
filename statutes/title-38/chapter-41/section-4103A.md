@@ -3,9 +3,9 @@ title: "Section 4103A - Disabled veterans’ outreach program"
 usc_title: 38
 usc_section: "4103A"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 4103A"
-generated_at: "2026-12-20T13:11:06.764Z"
+generated_at: "2026-12-20T13:12:50.019Z"
 status: "active"
 ---
 

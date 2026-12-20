@@ -3,9 +3,9 @@ title: "Section 1522 - Posthumous warrants"
 usc_title: 10
 usc_section: "1522"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1522"
-generated_at: "2026-12-20T13:10:32.590Z"
+generated_at: "2026-12-20T13:12:16.050Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1370a - Officers entitled to retired pay for non-regular service
 usc_title: 10
 usc_section: "1370a"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1370a"
-generated_at: "2026-12-20T13:10:32.540Z"
+generated_at: "2026-12-20T13:12:16.004Z"
 status: "active"
 ---
 

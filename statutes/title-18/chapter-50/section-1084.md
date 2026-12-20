@@ -3,9 +3,9 @@ title: "Section 1084 - Transmission of wagering information; penalties"
 usc_title: 18
 usc_section: "1084"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1084"
-generated_at: "2026-12-20T13:10:41.306Z"
+generated_at: "2026-12-20T13:12:24.698Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3018 - Opportunity for certain active-duty personnel to withdraw
 usc_title: 38
 usc_section: "3018"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3018"
-generated_at: "2026-12-20T13:11:06.667Z"
+generated_at: "2026-12-20T13:12:49.924Z"
 status: "active"
 ---
 

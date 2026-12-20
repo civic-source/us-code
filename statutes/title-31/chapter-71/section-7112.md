@@ -3,9 +3,9 @@ title: "Section 7112 - Expiration date"
 usc_title: 31
 usc_section: "7112"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7112"
-generated_at: "2026-12-20T13:11:02.281Z"
+generated_at: "2026-12-20T13:12:45.090Z"
 status: "active"
 ---
 

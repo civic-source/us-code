@@ -3,9 +3,9 @@ title: "Section 5371 - Leverage and risk-based capital requirements"
 usc_title: 12
 usc_section: "5371"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5371"
-generated_at: "2026-12-20T13:10:37.000Z"
+generated_at: "2026-12-20T13:12:20.430Z"
 status: "active"
 ---
 

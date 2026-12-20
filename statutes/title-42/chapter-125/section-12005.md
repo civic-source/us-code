@@ -3,9 +3,9 @@ title: "Section 12005 - Demonstration and commercial application projects"
 usc_title: 42
 usc_section: "12005"
 chapter: 125
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12005"
-generated_at: "2026-12-20T13:11:17.670Z"
+generated_at: "2026-12-20T13:13:01.044Z"
 status: "active"
 ---
 

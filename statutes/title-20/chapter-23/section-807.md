@@ -3,9 +3,9 @@ title: "Section 807 - Definitions; authorization of appropriations for administr
 usc_title: 20
 usc_section: "807"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 807"
-generated_at: "2026-12-20T13:10:43.767Z"
+generated_at: "2026-12-20T13:12:27.108Z"
 status: "active"
 ---
 

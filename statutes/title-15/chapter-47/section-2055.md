@@ -3,9 +3,9 @@ title: "Section 2055 - Public disclosure of information"
 usc_title: 15
 usc_section: "2055"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2055"
-generated_at: "2026-12-20T13:10:38.928Z"
+generated_at: "2026-12-20T13:12:22.205Z"
 status: "active"
 ---
 

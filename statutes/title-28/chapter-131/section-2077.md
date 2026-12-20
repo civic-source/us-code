@@ -3,9 +3,9 @@ title: "Section 2077 - Publication of rules; advisory committees"
 usc_title: 28
 usc_section: "2077"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2077"
-generated_at: "2026-12-20T13:10:54.132Z"
+generated_at: "2026-12-20T13:12:37.524Z"
 status: "active"
 ---
 

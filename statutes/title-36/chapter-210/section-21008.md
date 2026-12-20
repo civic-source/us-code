@@ -3,9 +3,9 @@ title: "Section 21008 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "21008"
 chapter: 210
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21008"
-generated_at: "2026-12-20T13:11:04.951Z"
+generated_at: "2026-12-20T13:12:48.713Z"
 status: "active"
 ---
 

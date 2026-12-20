@@ -3,9 +3,9 @@ title: "Section 315 - Time for completion of road; forfeiture"
 usc_title: 25
 usc_section: "315"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 315"
-generated_at: "2026-12-20T13:10:48.579Z"
+generated_at: "2026-12-20T13:12:33.203Z"
 status: "active"
 ---
 

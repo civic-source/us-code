@@ -3,9 +3,9 @@ title: "Section 7153 - Commissioned officers: appointment without specification 
 usc_title: 10
 usc_section: "7153"
 chapter: 715
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7153"
-generated_at: "2026-12-20T13:10:33.091Z"
+generated_at: "2026-12-20T13:12:16.570Z"
 status: "active"
 ---
 

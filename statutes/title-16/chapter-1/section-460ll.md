@@ -3,9 +3,9 @@ title: "Section 460ll - Findings and declaration of policy"
 usc_title: 16
 usc_section: "460ll"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460ll"
-generated_at: "2026-12-20T13:10:46.011Z"
+generated_at: "2026-12-20T13:12:29.230Z"
 status: "active"
 ---
 

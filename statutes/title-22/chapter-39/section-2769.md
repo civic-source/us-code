@@ -3,9 +3,9 @@ title: "Section 2769 - Foreign military construction sales"
 usc_title: 22
 usc_section: "2769"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2769"
-generated_at: "2026-12-20T13:10:51.923Z"
+generated_at: "2026-12-20T13:12:35.116Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 832h - Miscellaneous administrative provisions"
 usc_title: 16
 usc_section: "832h"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 832h"
-generated_at: "2026-12-20T13:10:46.220Z"
+generated_at: "2026-12-20T13:12:29.436Z"
 status: "active"
 ---
 

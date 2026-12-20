@@ -3,9 +3,9 @@ title: "Section 44722 - Aircraft operations in winter conditions"
 usc_title: 49
 usc_section: "44722"
 chapter: 447
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44722"
-generated_at: "2026-12-20T13:11:24.174Z"
+generated_at: "2026-12-20T13:13:07.670Z"
 status: "active"
 ---
 

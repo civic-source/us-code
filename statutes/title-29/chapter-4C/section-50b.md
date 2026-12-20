@@ -3,9 +3,9 @@ title: "Section 50b - Appointment of employees"
 usc_title: 29
 usc_section: "50b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 50b"
-generated_at: "2026-12-20T13:10:54.780Z"
+generated_at: "2026-12-20T13:12:38.722Z"
 status: "active"
 ---
 

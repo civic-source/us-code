@@ -3,9 +3,9 @@ title: "Section 2735 - Equipment and personnel requirements under tank vessel an
 usc_title: 33
 usc_section: "2735"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2735"
-generated_at: "2026-12-20T13:11:03.148Z"
+generated_at: "2026-12-20T13:12:46.668Z"
 status: "active"
 ---
 

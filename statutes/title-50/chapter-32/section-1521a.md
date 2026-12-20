@@ -3,9 +3,9 @@ title: "Section 1521a - Destruction of existing stockpile of lethal chemical age
 usc_title: 50
 usc_section: "1521a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1521a"
-generated_at: "2026-12-20T13:11:20.938Z"
+generated_at: "2026-12-20T13:13:05.597Z"
 status: "active"
 ---
 

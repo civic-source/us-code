@@ -3,9 +3,9 @@ title: "Section 1116 - National explosives detection canine team training progra
 usc_title: 6
 usc_section: "1116"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1116"
-generated_at: "2026-12-20T13:10:27.198Z"
+generated_at: "2026-12-20T13:12:10.749Z"
 status: "active"
 ---
 

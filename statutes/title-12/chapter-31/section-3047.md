@@ -3,9 +3,9 @@ title: "Section 3047 - Programs for training directors and staff of eligible coo
 usc_title: 12
 usc_section: "3047"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3047"
-generated_at: "2026-12-20T13:10:36.906Z"
+generated_at: "2026-12-20T13:12:20.334Z"
 status: "active"
 ---
 

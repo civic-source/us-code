@@ -3,9 +3,9 @@ title: "Section 48201 - Advance appropriations"
 usc_title: 49
 usc_section: "48201"
 chapter: 482
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 48201"
-generated_at: "2026-12-20T13:11:24.299Z"
+generated_at: "2026-12-20T13:13:07.806Z"
 status: "active"
 ---
 

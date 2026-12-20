@@ -3,9 +3,9 @@ title: "Section 301 - Automatic execution of conforming changes"
 usc_title: 46
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 301"
-generated_at: "2026-12-20T13:11:21.794Z"
+generated_at: "2026-12-20T13:13:04.433Z"
 status: "active"
 ---
 

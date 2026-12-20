@@ -3,9 +3,9 @@ title: "Section 7a - Youth prevention and recovery"
 usc_title: 42
 usc_section: "7a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7a"
-generated_at: "2026-12-20T13:11:15.525Z"
+generated_at: "2026-12-20T13:12:58.972Z"
 status: "active"
 ---
 

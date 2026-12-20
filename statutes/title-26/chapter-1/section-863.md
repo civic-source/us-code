@@ -3,9 +3,9 @@ title: "Section 863 - Special rules for determining source"
 usc_title: 26
 usc_section: "863"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 863"
-generated_at: "2026-12-20T13:10:58.767Z"
+generated_at: "2026-12-20T13:12:42.246Z"
 status: "active"
 ---
 

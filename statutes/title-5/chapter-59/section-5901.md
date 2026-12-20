@@ -3,9 +3,9 @@ title: "Section 5901 - Uniform allowances"
 usc_title: 5
 usc_section: "5901"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5901"
-generated_at: "2026-12-20T13:10:24.815Z"
+generated_at: "2026-12-20T13:12:08.376Z"
 status: "active"
 ---
 

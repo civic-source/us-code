@@ -3,9 +3,9 @@ title: "Section 18937 - Artificial intelligence"
 usc_title: 42
 usc_section: "18937"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18937"
-generated_at: "2026-12-20T13:11:17.941Z"
+generated_at: "2026-12-20T13:13:01.314Z"
 status: "active"
 ---
 

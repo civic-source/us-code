@@ -3,9 +3,9 @@ title: "Section 1723 - Management"
 usc_title: 12
 usc_section: "1723"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1723"
-generated_at: "2026-12-20T13:10:36.720Z"
+generated_at: "2026-12-20T13:12:20.148Z"
 status: "active"
 ---
 

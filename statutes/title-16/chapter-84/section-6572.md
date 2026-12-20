@@ -3,9 +3,9 @@ title: "Section 6572 - Eligibility and enrollment of lands in program"
 usc_title: 16
 usc_section: "6572"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6572"
-generated_at: "2026-12-20T13:10:46.533Z"
+generated_at: "2026-12-20T13:12:29.755Z"
 status: "active"
 ---
 

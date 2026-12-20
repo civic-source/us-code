@@ -3,9 +3,9 @@ title: "Section 123 - Continuance of land offices when required by public conven
 usc_title: 43
 usc_section: "123"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 123"
-generated_at: "2026-12-20T13:11:09.285Z"
+generated_at: "2026-12-20T13:12:52.436Z"
 status: "active"
 ---
 

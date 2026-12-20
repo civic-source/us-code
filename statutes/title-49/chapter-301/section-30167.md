@@ -3,9 +3,9 @@ title: "Section 30167 - Disclosure of information by the Secretary of Transporta
 usc_title: 49
 usc_section: "30167"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 30167"
-generated_at: "2026-12-20T13:11:23.959Z"
+generated_at: "2026-12-20T13:13:07.462Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1471c - Availability of appropriations for operation of warehous
 usc_title: 43
 usc_section: "1471c"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1471c"
-generated_at: "2026-12-20T13:11:09.398Z"
+generated_at: "2026-12-20T13:12:52.553Z"
 status: "active"
 ---
 

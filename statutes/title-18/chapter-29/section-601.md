@@ -3,9 +3,9 @@ title: "Section 601 - Deprivation of employment or other benefit for political c
 usc_title: 18
 usc_section: "601"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 601"
-generated_at: "2026-12-20T13:10:41.254Z"
+generated_at: "2026-12-20T13:12:24.646Z"
 status: "active"
 ---
 

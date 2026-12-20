@@ -3,9 +3,9 @@ title: "Section 1903 - Distribution of publications to depositories; notice to G
 usc_title: 44
 usc_section: "1903"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1903"
-generated_at: "2026-12-20T13:11:09.768Z"
+generated_at: "2026-12-20T13:12:52.846Z"
 status: "active"
 ---
 

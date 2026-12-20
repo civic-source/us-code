@@ -3,9 +3,9 @@ title: "Section 3423c - Office of Indian Education"
 usc_title: 20
 usc_section: "3423c"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3423c"
-generated_at: "2026-12-20T13:10:44.138Z"
+generated_at: "2026-12-20T13:12:27.410Z"
 status: "active"
 ---
 

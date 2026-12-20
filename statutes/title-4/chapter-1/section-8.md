@@ -3,9 +3,9 @@ title: "Section 8 - Respect for flag"
 usc_title: 4
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 8"
-generated_at: "2026-12-20T13:10:22.730Z"
+generated_at: "2026-12-20T13:12:06.303Z"
 status: "active"
 ---
 

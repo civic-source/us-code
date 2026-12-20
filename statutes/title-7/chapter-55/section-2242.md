@@ -3,9 +3,9 @@ title: "Section 2242 - Repealed. Pub. L. 101–624, title XVI, § 1606(b)(1), (2
 usc_title: 7
 usc_section: "2242"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2242"
-generated_at: "2026-12-20T13:10:28.901Z"
+generated_at: "2026-12-20T13:12:12.613Z"
 status: "repealed"
 ---
 

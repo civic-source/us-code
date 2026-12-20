@@ -3,9 +3,9 @@ title: "Section 2612 - Entry into customs territory of the United States"
 usc_title: 15
 usc_section: "2612"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2612"
-generated_at: "2026-12-20T13:10:38.970Z"
+generated_at: "2026-12-20T13:12:22.246Z"
 status: "active"
 ---
 

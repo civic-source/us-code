@@ -3,9 +3,9 @@ title: "Section 8511 - National and State emergency conservation targets"
 usc_title: 42
 usc_section: "8511"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8511"
-generated_at: "2026-12-20T13:11:17.479Z"
+generated_at: "2026-12-20T13:13:00.880Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2804 - Notification of termination or nonrenewal of franchise re
 usc_title: 15
 usc_section: "2804"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2804"
-generated_at: "2026-12-20T13:10:38.984Z"
+generated_at: "2026-12-20T13:12:22.263Z"
 status: "active"
 ---
 

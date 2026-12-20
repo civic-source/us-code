@@ -3,9 +3,9 @@ title: "Section 171a - Council on Oversight of the National Leadership Command, 
 usc_title: 10
 usc_section: "171a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 171a"
-generated_at: "2026-12-20T13:10:32.181Z"
+generated_at: "2026-12-20T13:12:15.660Z"
 status: "active"
 ---
 

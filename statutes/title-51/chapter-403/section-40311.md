@@ -3,9 +3,9 @@ title: "Section 40311 - Continuing emphasis"
 usc_title: 51
 usc_section: "40311"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40311"
-generated_at: "2026-12-20T13:11:25.810Z"
+generated_at: "2026-12-20T13:13:09.543Z"
 status: "active"
 ---
 

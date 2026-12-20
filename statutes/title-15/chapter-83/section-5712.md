@@ -3,9 +3,9 @@ title: "Section 5712 - Actions by States"
 usc_title: 15
 usc_section: "5712"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5712"
-generated_at: "2026-12-20T13:10:39.049Z"
+generated_at: "2026-12-20T13:12:22.329Z"
 status: "active"
 ---
 

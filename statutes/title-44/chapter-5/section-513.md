@@ -3,9 +3,9 @@ title: "Section 513 - Comparison of paper and envelopes with standard quality"
 usc_title: 44
 usc_section: "513"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 513"
-generated_at: "2026-12-20T13:11:09.754Z"
+generated_at: "2026-12-20T13:12:52.822Z"
 status: "active"
 ---
 

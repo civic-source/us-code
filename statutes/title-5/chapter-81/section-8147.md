@@ -3,9 +3,9 @@ title: "Section 8147 - Employees’ Compensation Fund"
 usc_title: 5
 usc_section: "8147"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8147"
-generated_at: "2026-12-20T13:10:24.882Z"
+generated_at: "2026-12-20T13:12:08.442Z"
 status: "active"
 ---
 

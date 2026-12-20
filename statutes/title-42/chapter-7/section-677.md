@@ -3,9 +3,9 @@ title: "Section 677 - John H. Chafee Foster Care Program for Successful Transiti
 usc_title: 42
 usc_section: "677"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 677"
-generated_at: "2026-12-20T13:11:15.956Z"
+generated_at: "2026-12-20T13:12:59.423Z"
 status: "active"
 ---
 

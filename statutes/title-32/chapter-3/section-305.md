@@ -3,9 +3,9 @@ title: "Section 305 - Federal recognition of commissioned officers: persons elig
 usc_title: 32
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 305"
-generated_at: "2026-12-20T13:11:00.906Z"
+generated_at: "2026-12-20T13:12:44.178Z"
 status: "active"
 ---
 

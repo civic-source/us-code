@@ -3,9 +3,9 @@ title: "Section 8862 - Duties of marshal"
 usc_title: 10
 usc_section: "8862"
 chapter: 883
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8862"
-generated_at: "2026-12-20T13:10:33.247Z"
+generated_at: "2026-12-20T13:12:16.721Z"
 status: "active"
 ---
 

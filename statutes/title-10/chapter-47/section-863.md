@@ -3,9 +3,9 @@ title: "Section 863 - Art. 63. Rehearings"
 usc_title: 10
 usc_section: "863"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 863"
-generated_at: "2026-12-20T13:10:32.377Z"
+generated_at: "2026-12-20T13:12:15.839Z"
 status: "active"
 ---
 

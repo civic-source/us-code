@@ -3,9 +3,9 @@ title: "Section 363 - Rules and regulations by Secretary"
 usc_title: 43
 usc_section: "363"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 363"
-generated_at: "2026-12-20T13:11:09.298Z"
+generated_at: "2026-12-20T13:12:52.451Z"
 status: "active"
 ---
 

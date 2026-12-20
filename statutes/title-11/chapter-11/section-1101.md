@@ -3,9 +3,9 @@ title: "Section 1101 - Definitions for this chapter"
 usc_title: 11
 usc_section: "1101"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1101"
-generated_at: "2026-12-20T13:10:35.002Z"
+generated_at: "2026-12-20T13:12:18.818Z"
 status: "active"
 ---
 

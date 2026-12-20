@@ -3,9 +3,9 @@ title: "Section 6553 - Annual reports"
 usc_title: 15
 usc_section: "6553"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6553"
-generated_at: "2026-12-20T13:10:39.060Z"
+generated_at: "2026-12-20T13:12:22.339Z"
 status: "active"
 ---
 

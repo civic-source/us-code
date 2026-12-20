@@ -3,9 +3,9 @@ title: "Section 955 - National Council on the Arts"
 usc_title: 20
 usc_section: "955"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 955"
-generated_at: "2026-12-20T13:10:43.779Z"
+generated_at: "2026-12-20T13:12:27.119Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3307 - Administrative provisions"
 usc_title: 25
 usc_section: "3307"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3307"
-generated_at: "2026-12-20T13:10:48.731Z"
+generated_at: "2026-12-20T13:12:33.352Z"
 status: "active"
 ---
 

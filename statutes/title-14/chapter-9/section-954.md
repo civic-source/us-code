@@ -3,9 +3,9 @@ title: "Section 954 - Mixed-funded athletic and recreational extracurricular pro
 usc_title: 14
 usc_section: "954"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 954"
-generated_at: "2026-12-20T13:10:35.356Z"
+generated_at: "2026-12-20T13:12:18.503Z"
 status: "active"
 ---
 

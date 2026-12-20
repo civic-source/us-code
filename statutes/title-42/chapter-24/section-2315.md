@@ -3,9 +3,9 @@ title: "Section 2315 - Repealed. Aug. 1, 1946, ch. 724, title I, § 302(b), as a
 usc_title: 42
 usc_section: "2315"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2315"
-generated_at: "2026-12-20T13:11:16.910Z"
+generated_at: "2026-12-20T13:13:00.310Z"
 status: "repealed"
 ---
 

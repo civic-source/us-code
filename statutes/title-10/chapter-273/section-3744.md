@@ -3,9 +3,9 @@ title: "Section 3744 - Specific costs not allowable"
 usc_title: 10
 usc_section: "3744"
 chapter: 273
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3744"
-generated_at: "2026-12-20T13:10:32.933Z"
+generated_at: "2026-12-20T13:12:16.413Z"
 status: "active"
 ---
 

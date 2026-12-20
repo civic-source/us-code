@@ -3,9 +3,9 @@ title: "Section 1533 - Improving cybersecurity in the health care industry"
 usc_title: 6
 usc_section: "1533"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1533"
-generated_at: "2026-12-20T13:10:27.215Z"
+generated_at: "2026-12-20T13:12:10.765Z"
 status: "active"
 ---
 

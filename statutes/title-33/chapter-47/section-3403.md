@@ -3,9 +3,9 @@ title: "Section 3403 - Powers and duties of the Administrator"
 usc_title: 33
 usc_section: "3403"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3403"
-generated_at: "2026-12-20T13:11:03.164Z"
+generated_at: "2026-12-20T13:12:46.687Z"
 status: "active"
 ---
 

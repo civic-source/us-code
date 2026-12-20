@@ -3,9 +3,9 @@ title: "Section 3728 - Exemption from State anti-usury provisions"
 usc_title: 38
 usc_section: "3728"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3728"
-generated_at: "2026-12-20T13:11:06.747Z"
+generated_at: "2026-12-20T13:12:50.002Z"
 status: "active"
 ---
 

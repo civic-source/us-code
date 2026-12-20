@@ -3,9 +3,9 @@ title: "Section 822 - Reservation of right to alter or repeal chapter"
 usc_title: 16
 usc_section: "822"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 822"
-generated_at: "2026-12-20T13:10:46.198Z"
+generated_at: "2026-12-20T13:12:29.413Z"
 status: "active"
 ---
 

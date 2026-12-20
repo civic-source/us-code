@@ -3,9 +3,9 @@ title: "Section 318 - Highway relocation due to airport"
 usc_title: 23
 usc_section: "318"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 318"
-generated_at: "2026-12-20T13:10:49.181Z"
+generated_at: "2026-12-20T13:12:31.810Z"
 status: "active"
 ---
 

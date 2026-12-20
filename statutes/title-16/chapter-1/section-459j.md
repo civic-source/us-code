@@ -3,9 +3,9 @@ title: "Section 459j - Canaveral National Seashore; establishment; boundary; bou
 usc_title: 16
 usc_section: "459j"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 459j"
-generated_at: "2026-12-20T13:10:45.974Z"
+generated_at: "2026-12-20T13:12:29.194Z"
 status: "active"
 ---
 

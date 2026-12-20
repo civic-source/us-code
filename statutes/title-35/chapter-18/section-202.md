@@ -3,9 +3,9 @@ title: "Section 202 - Disposition of rights"
 usc_title: 35
 usc_section: "202"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 202"
-generated_at: "2026-12-20T13:11:00.839Z"
+generated_at: "2026-12-20T13:12:44.478Z"
 status: "active"
 ---
 

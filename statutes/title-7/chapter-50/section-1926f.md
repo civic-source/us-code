@@ -3,9 +3,9 @@ title: "Section 1926f - Contracts with not-for-profit third parties"
 usc_title: 7
 usc_section: "1926f"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1926f"
-generated_at: "2026-12-20T13:10:28.792Z"
+generated_at: "2026-12-20T13:12:12.498Z"
 status: "active"
 ---
 

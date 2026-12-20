@@ -3,9 +3,9 @@ title: "Section 5 - Programs to expand STEM opportunities"
 usc_title: 42
 usc_section: "5"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5"
-generated_at: "2026-12-20T13:11:16.790Z"
+generated_at: "2026-12-20T13:13:00.161Z"
 status: "active"
 ---
 

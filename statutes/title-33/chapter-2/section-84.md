@@ -3,9 +3,9 @@ title: "Section 84 - Repealed. Oct. 11, 1951, ch. 495, § 5, 65 Stat. 407"
 usc_title: 33
 usc_section: "84"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 84"
-generated_at: "2026-12-20T13:11:02.896Z"
+generated_at: "2026-12-20T13:12:46.389Z"
 status: "repealed"
 ---
 

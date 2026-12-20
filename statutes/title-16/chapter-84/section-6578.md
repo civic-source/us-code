@@ -3,9 +3,9 @@ title: "Section 6578 - Funding"
 usc_title: 16
 usc_section: "6578"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6578"
-generated_at: "2026-12-20T13:10:46.534Z"
+generated_at: "2026-12-20T13:12:29.756Z"
 status: "active"
 ---
 

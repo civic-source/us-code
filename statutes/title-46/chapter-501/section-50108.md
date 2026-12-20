@@ -3,9 +3,9 @@ title: "Section 50108 - Studies on cargo carriage and cargo containers"
 usc_title: 46
 usc_section: "50108"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50108"
-generated_at: "2026-12-20T13:11:21.924Z"
+generated_at: "2026-12-20T13:13:04.776Z"
 status: "active"
 ---
 

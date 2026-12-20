@@ -3,9 +3,9 @@ title: "Section 403 - Obstruction of navigable waters generally; wharves; piers,
 usc_title: 33
 usc_section: "403"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 403"
-generated_at: "2026-12-20T13:11:02.901Z"
+generated_at: "2026-12-20T13:12:46.395Z"
 status: "active"
 ---
 

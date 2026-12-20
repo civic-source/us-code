@@ -3,9 +3,9 @@ title: "Section 197e - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 15
 usc_section: "197e"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 197e"
-generated_at: "2026-12-20T13:10:38.642Z"
+generated_at: "2026-12-20T13:12:21.921Z"
 status: "repealed"
 ---
 

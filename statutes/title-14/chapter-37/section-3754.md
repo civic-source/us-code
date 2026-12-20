@@ -3,9 +3,9 @@ title: "Section 3754 - Rear admiral and rear admiral (lower half); maximum servi
 usc_title: 14
 usc_section: "3754"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3754"
-generated_at: "2026-12-20T13:10:35.403Z"
+generated_at: "2026-12-20T13:12:18.549Z"
 status: "active"
 ---
 

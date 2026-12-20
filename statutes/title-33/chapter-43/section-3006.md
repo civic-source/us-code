@@ -3,9 +3,9 @@ title: "Section 3006 - Obligated service requirement"
 usc_title: 33
 usc_section: "3006"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3006"
-generated_at: "2026-12-20T13:11:03.154Z"
+generated_at: "2026-12-20T13:12:46.674Z"
 status: "active"
 ---
 

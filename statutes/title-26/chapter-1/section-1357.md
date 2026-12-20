@@ -3,9 +3,9 @@ title: "Section 1357 - Items not subject to regular tax; depreciation; interest"
 usc_title: 26
 usc_section: "1357"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1357"
-generated_at: "2026-12-20T13:10:58.887Z"
+generated_at: "2026-12-20T13:12:42.363Z"
 status: "active"
 ---
 

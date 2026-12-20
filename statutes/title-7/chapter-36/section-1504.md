@@ -3,9 +3,9 @@ title: "Section 1504 - Capital stock of Corporation"
 usc_title: 7
 usc_section: "1504"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1504"
-generated_at: "2026-12-20T13:10:28.713Z"
+generated_at: "2026-12-20T13:12:12.413Z"
 status: "active"
 ---
 

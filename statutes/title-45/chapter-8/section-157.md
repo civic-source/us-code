@@ -3,9 +3,9 @@ title: "Section 157 - Arbitration"
 usc_title: 45
 usc_section: "157"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 157"
-generated_at: "2026-12-20T13:11:18.284Z"
+generated_at: "2026-12-20T13:13:01.680Z"
 status: "active"
 ---
 

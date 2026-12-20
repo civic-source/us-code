@@ -3,9 +3,9 @@ title: "Section 2349 - Categorical exclusions in emergencies"
 usc_title: 33
 usc_section: "2349"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2349"
-generated_at: "2026-12-20T13:11:03.135Z"
+generated_at: "2026-12-20T13:12:46.656Z"
 status: "active"
 ---
 

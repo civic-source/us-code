@@ -3,9 +3,9 @@ title: "Section 40303 - National space grant college and fellowship program"
 usc_title: 51
 usc_section: "40303"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40303"
-generated_at: "2026-12-20T13:11:25.808Z"
+generated_at: "2026-12-20T13:13:09.541Z"
 status: "active"
 ---
 

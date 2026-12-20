@@ -3,9 +3,9 @@ title: "Section 1864 - Permissible bank service company activities for other per
 usc_title: 12
 usc_section: "1864"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1864"
-generated_at: "2026-12-20T13:10:36.845Z"
+generated_at: "2026-12-20T13:12:20.273Z"
 status: "active"
 ---
 

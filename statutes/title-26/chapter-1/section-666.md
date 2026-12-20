@@ -3,9 +3,9 @@ title: "Section 666 - Accumulation distribution allocated to preceding years"
 usc_title: 26
 usc_section: "666"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 666"
-generated_at: "2026-12-20T13:10:58.712Z"
+generated_at: "2026-12-20T13:12:42.190Z"
 status: "active"
 ---
 

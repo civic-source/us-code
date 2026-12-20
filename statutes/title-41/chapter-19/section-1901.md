@@ -3,9 +3,9 @@ title: "Section 1901 - Simplified acquisition procedures"
 usc_title: 41
 usc_section: "1901"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1901"
-generated_at: "2026-12-20T13:11:08.662Z"
+generated_at: "2026-12-20T13:12:51.869Z"
 status: "active"
 ---
 

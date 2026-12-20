@@ -3,9 +3,9 @@ title: "Section 1907 - Practices involving nonambulatory livestock"
 usc_title: 7
 usc_section: "1907"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1907"
-generated_at: "2026-12-20T13:10:28.785Z"
+generated_at: "2026-12-20T13:12:12.489Z"
 status: "active"
 ---
 

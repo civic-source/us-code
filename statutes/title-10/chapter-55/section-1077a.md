@@ -3,9 +3,9 @@ title: "Section 1077a - Access to military medical treatment facilities and othe
 usc_title: 10
 usc_section: "1077a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1077a"
-generated_at: "2026-12-20T13:10:32.482Z"
+generated_at: "2026-12-20T13:12:15.944Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2313 - Retention beyond term of enlistment in case of disability
 usc_title: 14
 usc_section: "2313"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2313"
-generated_at: "2026-12-20T13:10:35.381Z"
+generated_at: "2026-12-20T13:12:18.525Z"
 status: "active"
 ---
 

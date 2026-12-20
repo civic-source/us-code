@@ -3,9 +3,9 @@ title: "Section 283m - Additional increases in resources of the Fund for Special
 usc_title: 22
 usc_section: "283m"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 283m"
-generated_at: "2026-12-20T13:10:51.594Z"
+generated_at: "2026-12-20T13:12:34.764Z"
 status: "active"
 ---
 

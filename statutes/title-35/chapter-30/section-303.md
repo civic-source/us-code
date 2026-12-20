@@ -3,9 +3,9 @@ title: "Section 303 - Determination of issue by Director"
 usc_title: 35
 usc_section: "303"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 303"
-generated_at: "2026-12-20T13:11:00.848Z"
+generated_at: "2026-12-20T13:12:44.487Z"
 status: "active"
 ---
 

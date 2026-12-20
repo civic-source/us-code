@@ -3,9 +3,9 @@ title: "Section 315n - State police power not abridged"
 usc_title: 43
 usc_section: "315n"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 315n"
-generated_at: "2026-12-20T13:11:09.293Z"
+generated_at: "2026-12-20T13:12:52.447Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5508 - Periodic onsite reviews of institutional fiduciaries"
 usc_title: 38
 usc_section: "5508"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5508"
-generated_at: "2026-12-20T13:11:06.802Z"
+generated_at: "2026-12-20T13:12:50.057Z"
 status: "active"
 ---
 

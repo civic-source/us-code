@@ -3,9 +3,9 @@ title: "Section 28g - Location fee"
 usc_title: 30
 usc_section: "28g"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 28g"
-generated_at: "2026-12-20T13:10:55.387Z"
+generated_at: "2026-12-20T13:12:36.857Z"
 status: "active"
 ---
 

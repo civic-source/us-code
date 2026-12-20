@@ -3,9 +3,9 @@ title: "Section 2 - Repealed. Pub. L. 92–318, title III, § 301(b)(2)(A), June
 usc_title: 20
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2"
-generated_at: "2026-12-20T13:10:43.714Z"
+generated_at: "2026-12-20T13:12:27.062Z"
 status: "repealed"
 ---
 

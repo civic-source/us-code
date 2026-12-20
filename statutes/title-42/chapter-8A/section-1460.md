@@ -3,9 +3,9 @@ title: "Section 1460 - Omitted"
 usc_title: 42
 usc_section: "1460"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1460"
-generated_at: "2026-12-20T13:11:16.671Z"
+generated_at: "2026-12-20T13:13:00.050Z"
 status: "omitted"
 ---
 

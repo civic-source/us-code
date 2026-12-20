@@ -3,9 +3,9 @@ title: "Section 4202 - Exaction of excessive fees for verification of invoices; 
 usc_title: 22
 usc_section: "4202"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4202"
-generated_at: "2026-12-20T13:10:52.018Z"
+generated_at: "2026-12-20T13:12:35.208Z"
 status: "active"
 ---
 

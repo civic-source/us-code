@@ -3,9 +3,9 @@ title: "Section 12132 - Ounce of prevention grant program"
 usc_title: 34
 usc_section: "12132"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12132"
-generated_at: "2026-12-20T13:11:01.561Z"
+generated_at: "2026-12-20T13:12:45.617Z"
 status: "active"
 ---
 

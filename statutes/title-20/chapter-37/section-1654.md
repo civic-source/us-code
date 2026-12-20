@@ -3,9 +3,9 @@ title: "Section 1654 - Intervention authorization in implementation of court ord
 usc_title: 20
 usc_section: "1654"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1654"
-generated_at: "2026-12-20T13:10:44.090Z"
+generated_at: "2026-12-20T13:12:27.365Z"
 status: "active"
 ---
 

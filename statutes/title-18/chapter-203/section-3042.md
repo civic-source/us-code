@@ -3,9 +3,9 @@ title: "Section 3042 - Extraterritorial jurisdiction"
 usc_title: 18
 usc_section: "3042"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3042"
-generated_at: "2026-12-20T13:10:41.411Z"
+generated_at: "2026-12-20T13:12:24.803Z"
 status: "active"
 ---
 

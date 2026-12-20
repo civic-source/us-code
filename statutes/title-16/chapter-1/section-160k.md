@@ -3,9 +3,9 @@ title: "Section 160k - Funding and other requirements"
 usc_title: 16
 usc_section: "160k"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 160k"
-generated_at: "2026-12-20T13:10:45.825Z"
+generated_at: "2026-12-20T13:12:29.042Z"
 status: "active"
 ---
 

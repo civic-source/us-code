@@ -3,9 +3,9 @@ title: "Section 2103 - Repealed. Pub. L. 100–352, § 5(c), June 27, 1988, 102 
 usc_title: 28
 usc_section: "2103"
 chapter: 133
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2103"
-generated_at: "2026-12-20T13:10:54.133Z"
+generated_at: "2026-12-20T13:12:37.525Z"
 status: "repealed"
 ---
 

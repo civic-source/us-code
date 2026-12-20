@@ -3,9 +3,9 @@ title: "Section 90 - Depositaries of public moneys and financial agents of Gover
 usc_title: 12
 usc_section: "90"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 90"
-generated_at: "2026-12-20T13:10:36.532Z"
+generated_at: "2026-12-20T13:12:19.958Z"
 status: "active"
 ---
 

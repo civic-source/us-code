@@ -3,9 +3,9 @@ title: "Section 2168 - Selection of presiding judge"
 usc_title: 48
 usc_section: "2168"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2168"
-generated_at: "2026-12-20T13:11:20.205Z"
+generated_at: "2026-12-20T13:13:03.922Z"
 status: "active"
 ---
 

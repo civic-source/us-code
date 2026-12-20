@@ -3,9 +3,9 @@ title: "Section 8458 - Midshipmen: qualifications for admission"
 usc_title: 10
 usc_section: "8458"
 chapter: 853
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8458"
-generated_at: "2026-12-20T13:10:33.194Z"
+generated_at: "2026-12-20T13:12:16.672Z"
 status: "active"
 ---
 

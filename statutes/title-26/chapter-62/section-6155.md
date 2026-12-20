@@ -3,9 +3,9 @@ title: "Section 6155 - Payment on notice and demand"
 usc_title: 26
 usc_section: "6155"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6155"
-generated_at: "2026-12-20T13:10:59.220Z"
+generated_at: "2026-12-20T13:12:42.680Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 905 - Reserve officers of the Navy or Marine Corps not on the ac
 usc_title: 37
 usc_section: "905"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 905"
-generated_at: "2026-12-20T13:11:05.377Z"
+generated_at: "2026-12-20T13:12:48.280Z"
 status: "active"
 ---
 

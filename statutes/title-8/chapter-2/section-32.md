@@ -3,9 +3,9 @@ title: "Section 32 - Transferred"
 usc_title: 8
 usc_section: "32"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 32"
-generated_at: "2026-12-20T13:10:26.541Z"
+generated_at: "2026-12-20T13:12:10.115Z"
 status: "transferred"
 ---
 

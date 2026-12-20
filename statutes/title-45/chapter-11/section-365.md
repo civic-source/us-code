@@ -3,9 +3,9 @@ title: "Section 365 - Omitted"
 usc_title: 45
 usc_section: "365"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 365"
-generated_at: "2026-12-20T13:11:18.313Z"
+generated_at: "2026-12-20T13:13:01.716Z"
 status: "omitted"
 ---
 

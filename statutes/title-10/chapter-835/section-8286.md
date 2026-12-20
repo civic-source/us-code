@@ -3,9 +3,9 @@ title: "Section 8286 - United States Navy Band; officer in charge"
 usc_title: 10
 usc_section: "8286"
 chapter: 835
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8286"
-generated_at: "2026-12-20T13:10:33.174Z"
+generated_at: "2026-12-20T13:12:16.650Z"
 status: "active"
 ---
 

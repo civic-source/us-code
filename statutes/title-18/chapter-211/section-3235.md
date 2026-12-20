@@ -3,9 +3,9 @@ title: "Section 3235 - Venue in capital cases"
 usc_title: 18
 usc_section: "3235"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3235"
-generated_at: "2026-12-20T13:10:41.434Z"
+generated_at: "2026-12-20T13:12:24.826Z"
 status: "active"
 ---
 

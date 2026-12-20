@@ -3,9 +3,9 @@ title: "Section 287o - National Commission on Educational, Scientific, and Cultu
 usc_title: 22
 usc_section: "287o"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 287o"
-generated_at: "2026-12-20T13:10:51.622Z"
+generated_at: "2026-12-20T13:12:34.792Z"
 status: "active"
 ---
 

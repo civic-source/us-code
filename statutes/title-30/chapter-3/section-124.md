@@ -3,9 +3,9 @@ title: "Section 124 - Agricultural entry or purchase of lands withdrawn or class
 usc_title: 30
 usc_section: "124"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 124"
-generated_at: "2026-12-20T13:10:55.393Z"
+generated_at: "2026-12-20T13:12:36.862Z"
 status: "active"
 ---
 

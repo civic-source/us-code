@@ -3,9 +3,9 @@ title: "Section 561 - Definitions"
 usc_title: 6
 usc_section: "561"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 561"
-generated_at: "2026-12-20T13:10:27.157Z"
+generated_at: "2026-12-20T13:12:10.702Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3889 - Repealed. Pub. L. 93–415, title IV, § 402(b), Sept. 7,
 usc_title: 42
 usc_section: "3889"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3889"
-generated_at: "2026-12-20T13:11:17.039Z"
+generated_at: "2026-12-20T13:13:00.431Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1204 - Transition period"
 usc_title: 45
 usc_section: "1204"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1204"
-generated_at: "2026-12-20T13:11:18.343Z"
+generated_at: "2026-12-20T13:13:01.747Z"
 status: "active"
 ---
 

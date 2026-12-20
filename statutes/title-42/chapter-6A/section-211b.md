@@ -3,9 +3,9 @@ title: "Section 211b - Repealed. Pub. L. 94–412, title V, § 501(f), Sept. 14,
 usc_title: 42
 usc_section: "211b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 211b"
-generated_at: "2026-12-20T13:11:15.275Z"
+generated_at: "2026-12-20T13:12:58.745Z"
 status: "repealed"
 ---
 

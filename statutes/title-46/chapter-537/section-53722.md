@@ -3,9 +3,9 @@ title: "Section 53722 - Actions by Secretary or Administrator"
 usc_title: 46
 usc_section: "53722"
 chapter: 537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53722"
-generated_at: "2026-12-20T13:11:21.978Z"
+generated_at: "2026-12-20T13:13:04.829Z"
 status: "active"
 ---
 

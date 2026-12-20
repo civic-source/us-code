@@ -3,9 +3,9 @@ title: "Section 40903 - Definitions"
 usc_title: 34
 usc_section: "40903"
 chapter: 409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40903"
-generated_at: "2026-12-20T13:11:01.643Z"
+generated_at: "2026-12-20T13:12:45.697Z"
 status: "active"
 ---
 

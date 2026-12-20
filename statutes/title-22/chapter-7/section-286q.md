@@ -3,9 +3,9 @@ title: "Section 286q - Limitation on allocations to the United States"
 usc_title: 22
 usc_section: "286q"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 286q"
-generated_at: "2026-12-20T13:10:51.605Z"
+generated_at: "2026-12-20T13:12:34.779Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 618 - Delivery of inspectors’ certificates, and of copies"
 usc_title: 21
 usc_section: "618"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 618"
-generated_at: "2026-12-20T13:10:50.170Z"
+generated_at: "2026-12-20T13:12:32.608Z"
 status: "active"
 ---
 

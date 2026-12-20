@@ -3,9 +3,9 @@ title: "Section 1371 - Moratorium on taking and importing marine mammals and mar
 usc_title: 16
 usc_section: "1371"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1371"
-generated_at: "2026-12-20T13:10:46.308Z"
+generated_at: "2026-12-20T13:12:29.527Z"
 status: "active"
 ---
 

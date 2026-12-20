@@ -3,9 +3,9 @@ title: "Section 7274d - Transferred"
 usc_title: 42
 usc_section: "7274d"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7274d"
-generated_at: "2026-12-20T13:11:17.347Z"
+generated_at: "2026-12-20T13:13:00.734Z"
 status: "transferred"
 ---
 

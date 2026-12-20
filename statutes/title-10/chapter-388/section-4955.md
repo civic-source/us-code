@@ -3,9 +3,9 @@ title: "Section 4955 - Funding"
 usc_title: 10
 usc_section: "4955"
 chapter: 388
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4955"
-generated_at: "2026-12-20T13:10:33.043Z"
+generated_at: "2026-12-20T13:12:16.523Z"
 status: "active"
 ---
 

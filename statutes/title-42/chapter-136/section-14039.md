@@ -3,9 +3,9 @@ title: "Section 14039 - Transferred"
 usc_title: 42
 usc_section: "14039"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14039"
-generated_at: "2026-12-20T13:11:17.775Z"
+generated_at: "2026-12-20T13:13:01.149Z"
 status: "transferred"
 ---
 

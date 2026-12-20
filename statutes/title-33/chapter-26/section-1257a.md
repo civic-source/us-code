@@ -3,9 +3,9 @@ title: "Section 1257a - State demonstration programs for cleanup of abandoned mi
 usc_title: 33
 usc_section: "1257a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1257a"
-generated_at: "2026-12-20T13:11:03.003Z"
+generated_at: "2026-12-20T13:12:46.503Z"
 status: "active"
 ---
 

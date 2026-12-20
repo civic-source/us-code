@@ -3,9 +3,9 @@ title: "Section 152109 - Records and inspection"
 usc_title: 36
 usc_section: "152109"
 chapter: 1521
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 152109"
-generated_at: "2026-12-20T13:11:05.037Z"
+generated_at: "2026-12-20T13:12:48.798Z"
 status: "active"
 ---
 

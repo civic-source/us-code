@@ -3,9 +3,9 @@ title: "Section 972 - Members: effect of time lost"
 usc_title: 10
 usc_section: "972"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 972"
-generated_at: "2026-12-20T13:10:32.411Z"
+generated_at: "2026-12-20T13:12:15.873Z"
 status: "active"
 ---
 

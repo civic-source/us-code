@@ -3,9 +3,9 @@ title: "Section 460uuu - Mount Hood National Recreation Area"
 usc_title: 16
 usc_section: "460uuu"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460uuu"
-generated_at: "2026-12-20T13:10:46.045Z"
+generated_at: "2026-12-20T13:12:29.262Z"
 status: "active"
 ---
 

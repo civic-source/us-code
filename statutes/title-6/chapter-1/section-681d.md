@@ -3,9 +3,9 @@ title: "Section 681d - Noncompliance with required reporting"
 usc_title: 6
 usc_section: "681d"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 681d"
-generated_at: "2026-12-20T13:10:27.185Z"
+generated_at: "2026-12-20T13:12:10.733Z"
 status: "active"
 ---
 

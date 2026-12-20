@@ -3,9 +3,9 @@ title: "Section 37a - Recommendations for reducing incidence of perinatal transm
 usc_title: 42
 usc_section: "37a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 37a"
-generated_at: "2026-12-20T13:11:15.720Z"
+generated_at: "2026-12-20T13:12:59.165Z"
 status: "active"
 ---
 

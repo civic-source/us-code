@@ -3,9 +3,9 @@ title: "Section 586 - Repealed. Pub. L. 99–514, title IX, § 901(c), Oct. 22, 
 usc_title: 26
 usc_section: "586"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 586"
-generated_at: "2026-12-20T13:10:58.694Z"
+generated_at: "2026-12-20T13:12:42.176Z"
 status: "repealed"
 ---
 

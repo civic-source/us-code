@@ -3,9 +3,9 @@ title: "Section 9269a - Authority to consolidate reports"
 usc_title: 22
 usc_section: "9269a"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9269a"
-generated_at: "2026-12-20T13:10:52.209Z"
+generated_at: "2026-12-20T13:12:35.379Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9a - Transferred"
 usc_title: 2
 usc_section: "9a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 9a"
-generated_at: "2026-12-20T13:10:23.409Z"
+generated_at: "2026-12-20T13:12:07.027Z"
 status: "transferred"
 ---
 

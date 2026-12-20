@@ -3,9 +3,9 @@ title: "Section 20506 - Annual report"
 usc_title: 36
 usc_section: "20506"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20506"
-generated_at: "2026-12-20T13:11:04.948Z"
+generated_at: "2026-12-20T13:12:48.710Z"
 status: "active"
 ---
 

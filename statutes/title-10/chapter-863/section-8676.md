@@ -3,9 +3,9 @@ title: "Section 8676 - Vessels stricken from Naval Vessel Register; captured ves
 usc_title: 10
 usc_section: "8676"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8676"
-generated_at: "2026-12-20T13:10:33.218Z"
+generated_at: "2026-12-20T13:12:16.693Z"
 status: "active"
 ---
 

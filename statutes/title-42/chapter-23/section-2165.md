@@ -3,9 +3,9 @@ title: "Section 2165 - Security restrictions"
 usc_title: 42
 usc_section: "2165"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2165"
-generated_at: "2026-12-20T13:11:16.876Z"
+generated_at: "2026-12-20T13:13:00.261Z"
 status: "active"
 ---
 

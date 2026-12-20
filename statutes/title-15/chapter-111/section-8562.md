@@ -3,9 +3,9 @@ title: "Section 8562 - Improving probable maximum precipitation estimates"
 usc_title: 15
 usc_section: "8562"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8562"
-generated_at: "2026-12-20T13:10:39.107Z"
+generated_at: "2026-12-20T13:12:22.387Z"
 status: "active"
 ---
 

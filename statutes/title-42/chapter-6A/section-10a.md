@@ -3,9 +3,9 @@ title: "Section 10a - Public Health Emergency Medical Countermeasures Enterprise
 usc_title: 42
 usc_section: "10a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10a"
-generated_at: "2026-12-20T13:11:15.756Z"
+generated_at: "2026-12-20T13:12:59.231Z"
 status: "active"
 ---
 

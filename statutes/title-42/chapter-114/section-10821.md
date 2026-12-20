@@ -3,9 +3,9 @@ title: "Section 10821 - Applications"
 usc_title: 42
 usc_section: "10821"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10821"
-generated_at: "2026-12-20T13:11:17.630Z"
+generated_at: "2026-12-20T13:13:01.001Z"
 status: "active"
 ---
 

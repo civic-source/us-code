@@ -3,9 +3,9 @@ title: "Section 893 - Salary of Commissioner; allowances; franking privilege"
 usc_title: 48
 usc_section: "893"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 893"
-generated_at: "2026-12-20T13:11:20.095Z"
+generated_at: "2026-12-20T13:13:03.819Z"
 status: "active"
 ---
 

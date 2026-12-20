@@ -3,9 +3,9 @@ title: "Section 1324 - Stipends and allowances"
 usc_title: 30
 usc_section: "1324"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1324"
-generated_at: "2026-12-20T13:10:55.470Z"
+generated_at: "2026-12-20T13:12:36.938Z"
 status: "active"
 ---
 

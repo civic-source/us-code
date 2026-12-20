@@ -3,9 +3,9 @@ title: "Section 1011 - Adjusted basis for determining gain or loss"
 usc_title: 26
 usc_section: "1011"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1011"
-generated_at: "2026-12-20T13:10:58.831Z"
+generated_at: "2026-12-20T13:12:42.305Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7282 - Adjustments of loans"
 usc_title: 7
 usc_section: "7282"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7282"
-generated_at: "2026-12-20T13:10:29.043Z"
+generated_at: "2026-12-20T13:12:12.766Z"
 status: "active"
 ---
 

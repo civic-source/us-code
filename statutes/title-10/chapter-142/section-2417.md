@@ -3,9 +3,9 @@ title: "Section 2417 - Renumbered § 4961]"
 usc_title: 10
 usc_section: "2417"
 chapter: 142
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2417"
-generated_at: "2026-12-20T13:10:32.746Z"
+generated_at: "2026-12-20T13:12:16.230Z"
 status: "renumbered"
 ---
 

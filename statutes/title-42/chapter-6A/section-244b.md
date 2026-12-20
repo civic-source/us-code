@@ -3,9 +3,9 @@ title: "Section 244b - Activities relating to cardiomyopathy"
 usc_title: 42
 usc_section: "244b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 244b"
-generated_at: "2026-12-20T13:11:15.308Z"
+generated_at: "2026-12-20T13:12:58.775Z"
 status: "active"
 ---
 

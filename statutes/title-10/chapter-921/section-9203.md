@@ -3,9 +3,9 @@ title: "Section 9203 - Retired commissioned officers: status"
 usc_title: 10
 usc_section: "9203"
 chapter: 921
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9203"
-generated_at: "2026-12-20T13:10:33.271Z"
+generated_at: "2026-12-20T13:12:16.748Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 661 - Short title; authorization"
 usc_title: 16
 usc_section: "661"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 661"
-generated_at: "2026-12-20T13:10:46.127Z"
+generated_at: "2026-12-20T13:12:29.344Z"
 status: "active"
 ---
 

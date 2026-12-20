@@ -3,9 +3,9 @@ title: "Section 10151 - Findings and purposes"
 usc_title: 42
 usc_section: "10151"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10151"
-generated_at: "2026-12-20T13:11:17.604Z"
+generated_at: "2026-12-20T13:13:00.976Z"
 status: "active"
 ---
 

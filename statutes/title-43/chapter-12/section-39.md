@@ -3,9 +3,9 @@ title: "Section 39 - City of Corona Water Utility, California, water recycling a
 usc_title: 43
 usc_section: "39"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 39"
-generated_at: "2026-12-20T13:11:09.315Z"
+generated_at: "2026-12-20T13:12:52.469Z"
 status: "active"
 ---
 

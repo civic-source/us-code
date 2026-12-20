@@ -3,9 +3,9 @@ title: "Section 2006 - Relationship between the Treasury and the Postal Service"
 usc_title: 39
 usc_section: "2006"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 2006"
-generated_at: "2026-12-20T13:11:04.539Z"
+generated_at: "2026-12-20T13:12:47.916Z"
 status: "active"
 ---
 

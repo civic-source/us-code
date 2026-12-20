@@ -3,9 +3,9 @@ title: "Section 3527 - General authority to relieve accountable officials and ag
 usc_title: 31
 usc_section: "3527"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3527"
-generated_at: "2026-12-20T13:11:02.187Z"
+generated_at: "2026-12-20T13:12:44.997Z"
 status: "active"
 ---
 

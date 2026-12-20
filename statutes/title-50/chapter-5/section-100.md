@@ -3,9 +3,9 @@ title: "Section 100 - Nitrate plants"
 usc_title: 50
 usc_section: "100"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 100"
-generated_at: "2026-12-20T13:11:20.905Z"
+generated_at: "2026-12-20T13:13:05.563Z"
 status: "active"
 ---
 

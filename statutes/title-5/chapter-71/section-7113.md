@@ -3,9 +3,9 @@ title: "Section 7113 - National consultation rights"
 usc_title: 5
 usc_section: "7113"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 7113"
-generated_at: "2026-12-20T13:10:24.849Z"
+generated_at: "2026-12-20T13:12:08.409Z"
 status: "active"
 ---
 

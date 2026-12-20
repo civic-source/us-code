@@ -3,9 +3,9 @@ title: "Section 6157 - Services of consultants to Majority and Minority Conferen
 usc_title: 2
 usc_section: "6157"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6157"
-generated_at: "2026-12-20T13:10:23.606Z"
+generated_at: "2026-12-20T13:12:07.218Z"
 status: "active"
 ---
 

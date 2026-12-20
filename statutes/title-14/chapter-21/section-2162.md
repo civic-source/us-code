@@ -3,9 +3,9 @@ title: "Section 2162 - Rights and procedures"
 usc_title: 14
 usc_section: "2162"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2162"
-generated_at: "2026-12-20T13:10:35.379Z"
+generated_at: "2026-12-20T13:12:18.522Z"
 status: "active"
 ---
 

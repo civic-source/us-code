@@ -3,9 +3,9 @@ title: "Section 816 - Life insurance company defined"
 usc_title: 26
 usc_section: "816"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 816"
-generated_at: "2026-12-20T13:10:58.733Z"
+generated_at: "2026-12-20T13:12:42.213Z"
 status: "active"
 ---
 

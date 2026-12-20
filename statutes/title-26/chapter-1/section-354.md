@@ -3,9 +3,9 @@ title: "Section 354 - Exchanges of stock and securities in certain reorganizatio
 usc_title: 26
 usc_section: "354"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 354"
-generated_at: "2026-12-20T13:10:58.488Z"
+generated_at: "2026-12-20T13:12:41.994Z"
 status: "active"
 ---
 

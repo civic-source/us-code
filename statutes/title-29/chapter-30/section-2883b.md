@@ -3,9 +3,9 @@ title: "Section 2883b - Transferred"
 usc_title: 29
 usc_section: "2883b"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2883b"
-generated_at: "2026-12-20T13:10:54.980Z"
+generated_at: "2026-12-20T13:12:38.935Z"
 status: "transferred"
 ---
 

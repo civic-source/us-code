@@ -3,9 +3,9 @@ title: "Section 420 - Disposition of effects of deceased persons; unclaimed prop
 usc_title: 24
 usc_section: "420"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 420"
-generated_at: "2026-12-20T13:10:47.974Z"
+generated_at: "2026-12-20T13:12:31.348Z"
 status: "active"
 ---
 

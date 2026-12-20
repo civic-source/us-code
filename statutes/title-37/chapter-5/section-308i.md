@@ -3,9 +3,9 @@ title: "Section 308i - Special pay: prior service enlistment bonus"
 usc_title: 37
 usc_section: "308i"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 308i"
-generated_at: "2026-12-20T13:11:05.321Z"
+generated_at: "2026-12-20T13:12:48.230Z"
 status: "active"
 ---
 

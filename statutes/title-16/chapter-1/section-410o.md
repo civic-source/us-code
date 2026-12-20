@@ -3,9 +3,9 @@ title: "Section 410o - Exchange of land, water, and interests therein"
 usc_title: 16
 usc_section: "410o"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410o"
-generated_at: "2026-12-20T13:10:45.869Z"
+generated_at: "2026-12-20T13:12:29.089Z"
 status: "active"
 ---
 

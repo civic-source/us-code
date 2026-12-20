@@ -3,9 +3,9 @@ title: "Section 1915 - Proceedings in forma pauperis"
 usc_title: 28
 usc_section: "1915"
 chapter: 123
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1915"
-generated_at: "2026-12-20T13:10:54.121Z"
+generated_at: "2026-12-20T13:12:37.516Z"
 status: "active"
 ---
 

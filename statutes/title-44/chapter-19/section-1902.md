@@ -3,9 +3,9 @@ title: "Section 1902 - Availability of Government publications through Superinte
 usc_title: 44
 usc_section: "1902"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1902"
-generated_at: "2026-12-20T13:11:09.768Z"
+generated_at: "2026-12-20T13:12:52.846Z"
 status: "active"
 ---
 

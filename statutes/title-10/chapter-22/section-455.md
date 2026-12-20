@@ -3,9 +3,9 @@ title: "Section 455 - Maps, charts, and geomatics data: public availability; exc
 usc_title: 10
 usc_section: "455"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 455"
-generated_at: "2026-12-20T13:10:32.252Z"
+generated_at: "2026-12-20T13:12:15.728Z"
 status: "active"
 ---
 

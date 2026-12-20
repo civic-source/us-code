@@ -3,9 +3,9 @@ title: "Section 13055 - Repealed. Pub. L. 102–586, § 2(i)(2), Nov. 4, 1992, 1
 usc_title: 42
 usc_section: "13055"
 chapter: 132
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13055"
-generated_at: "2026-12-20T13:11:17.746Z"
+generated_at: "2026-12-20T13:13:01.120Z"
 status: "repealed"
 ---
 

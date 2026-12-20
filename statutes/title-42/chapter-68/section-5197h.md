@@ -3,9 +3,9 @@ title: "Section 5197h - Minority emergency preparedness demonstration program"
 usc_title: 42
 usc_section: "5197h"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5197h"
-generated_at: "2026-12-20T13:11:17.172Z"
+generated_at: "2026-12-20T13:13:00.561Z"
 status: "active"
 ---
 

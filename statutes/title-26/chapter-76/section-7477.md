@@ -3,9 +3,9 @@ title: "Section 7477 - Declaratory judgments relating to value of certain gifts"
 usc_title: 26
 usc_section: "7477"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7477"
-generated_at: "2026-12-20T13:10:59.354Z"
+generated_at: "2026-12-20T13:12:42.813Z"
 status: "active"
 ---
 

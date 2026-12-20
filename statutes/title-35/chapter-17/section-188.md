@@ -3,9 +3,9 @@ title: "Section 188 - Rules and regulations, delegation of power"
 usc_title: 35
 usc_section: "188"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 188"
-generated_at: "2026-12-20T13:11:00.838Z"
+generated_at: "2026-12-20T13:12:44.478Z"
 status: "active"
 ---
 

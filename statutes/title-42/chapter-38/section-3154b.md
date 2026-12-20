@@ -3,9 +3,9 @@ title: "Section 3154b - Planning performance awards"
 usc_title: 42
 usc_section: "3154b"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3154b"
-generated_at: "2026-12-20T13:11:16.997Z"
+generated_at: "2026-12-20T13:13:00.392Z"
 status: "active"
 ---
 

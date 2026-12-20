@@ -3,9 +3,9 @@ title: "Section 295l - Repealed. Pub. L. 105–392, title I, § 106(a)(2)(C), No
 usc_title: 42
 usc_section: "295l"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 295l"
-generated_at: "2026-12-20T13:11:15.586Z"
+generated_at: "2026-12-20T13:12:59.030Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16166 - Clean hydrogen production qualifications"
 usc_title: 42
 usc_section: "16166"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16166"
-generated_at: "2026-12-20T13:11:17.820Z"
+generated_at: "2026-12-20T13:13:01.195Z"
 status: "active"
 ---
 

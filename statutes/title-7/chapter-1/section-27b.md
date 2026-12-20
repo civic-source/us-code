@@ -3,9 +3,9 @@ title: "Section 27b - Repealed. Pub. L. 111–203, title VII, § 725(g)(1)(A), J
 usc_title: 7
 usc_section: "27b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 27b"
-generated_at: "2026-12-20T13:10:28.530Z"
+generated_at: "2026-12-20T13:12:12.217Z"
 status: "repealed"
 ---
 

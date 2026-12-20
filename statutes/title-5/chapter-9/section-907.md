@@ -3,9 +3,9 @@ title: "Section 907 - Effect on other laws, pending legal proceedings, and unexp
 usc_title: 5
 usc_section: "907"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 907"
-generated_at: "2026-12-20T13:10:24.625Z"
+generated_at: "2026-12-20T13:12:08.190Z"
 status: "active"
 ---
 

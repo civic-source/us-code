@@ -3,9 +3,9 @@ title: "Section 13706 - Transferred"
 usc_title: 42
 usc_section: "13706"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13706"
-generated_at: "2026-12-20T13:11:17.772Z"
+generated_at: "2026-12-20T13:13:01.144Z"
 status: "transferred"
 ---
 

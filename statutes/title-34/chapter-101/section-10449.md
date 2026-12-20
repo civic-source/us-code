@@ -3,9 +3,9 @@ title: "Section 10449 - Rape exam payments"
 usc_title: 34
 usc_section: "10449"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10449"
-generated_at: "2026-12-20T13:11:01.508Z"
+generated_at: "2026-12-20T13:12:45.567Z"
 status: "active"
 ---
 

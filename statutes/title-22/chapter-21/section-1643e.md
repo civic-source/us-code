@@ -3,9 +3,9 @@ title: "Section 1643e - Offsets"
 usc_title: 22
 usc_section: "1643e"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1643e"
-generated_at: "2026-12-20T13:10:51.680Z"
+generated_at: "2026-12-20T13:12:34.852Z"
 status: "active"
 ---
 

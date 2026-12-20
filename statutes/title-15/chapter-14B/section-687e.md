@@ -3,9 +3,9 @@ title: "Section 687e - Removal or suspension of management officials"
 usc_title: 15
 usc_section: "687e"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 687e"
-generated_at: "2026-12-20T13:10:38.770Z"
+generated_at: "2026-12-20T13:12:22.048Z"
 status: "active"
 ---
 

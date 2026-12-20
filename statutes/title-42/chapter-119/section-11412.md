@@ -3,9 +3,9 @@ title: "Section 11412 - Making surplus personal property available to nonprofit 
 usc_title: 42
 usc_section: "11412"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11412"
-generated_at: "2026-12-20T13:11:17.654Z"
+generated_at: "2026-12-20T13:13:01.028Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4531 - Presidential authorization for the national defense"
 usc_title: 50
 usc_section: "4531"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4531"
-generated_at: "2026-12-20T13:11:21.216Z"
+generated_at: "2026-12-20T13:13:05.896Z"
 status: "active"
 ---
 

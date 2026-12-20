@@ -3,9 +3,9 @@ title: "Section 2224 - Repealed. Pub. L. 95–424, title VI, § 604, Oct. 6, 197
 usc_title: 22
 usc_section: "2224"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2224"
-generated_at: "2026-12-20T13:10:51.763Z"
+generated_at: "2026-12-20T13:12:34.929Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1438a - Nonadministrative expenses; expenses of studies and inve
 usc_title: 12
 usc_section: "1438a"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1438a"
-generated_at: "2026-12-20T13:10:36.605Z"
+generated_at: "2026-12-20T13:12:20.033Z"
 status: "active"
 ---
 

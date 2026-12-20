@@ -3,9 +3,9 @@ title: "Section 6212 - Requirement for authorization of appropriations"
 usc_title: 22
 usc_section: "6212"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6212"
-generated_at: "2026-12-20T13:10:52.081Z"
+generated_at: "2026-12-20T13:12:35.270Z"
 status: "active"
 ---
 

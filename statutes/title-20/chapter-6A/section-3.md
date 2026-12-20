@@ -3,9 +3,9 @@ title: "Section 3 - Vending machine income"
 usc_title: 20
 usc_section: "3"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3"
-generated_at: "2026-12-20T13:10:43.747Z"
+generated_at: "2026-12-20T13:12:27.094Z"
 status: "active"
 ---
 

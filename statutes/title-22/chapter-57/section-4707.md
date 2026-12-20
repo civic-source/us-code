@@ -3,9 +3,9 @@ title: "Section 4707 - Establishment and maintenance of counseling services"
 usc_title: 22
 usc_section: "4707"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4707"
-generated_at: "2026-12-20T13:10:52.029Z"
+generated_at: "2026-12-20T13:12:35.219Z"
 status: "active"
 ---
 

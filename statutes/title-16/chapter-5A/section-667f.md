@@ -3,9 +3,9 @@ title: "Section 667f - Availability of grain to prevent waterfowl depredations; 
 usc_title: 16
 usc_section: "667f"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 667f"
-generated_at: "2026-12-20T13:10:46.129Z"
+generated_at: "2026-12-20T13:12:29.347Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2501 - Time for filing suit"
 usc_title: 28
 usc_section: "2501"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2501"
-generated_at: "2026-12-20T13:10:54.154Z"
+generated_at: "2026-12-20T13:12:37.549Z"
 status: "active"
 ---
 

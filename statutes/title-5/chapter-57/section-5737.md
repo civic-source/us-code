@@ -3,9 +3,9 @@ title: "Section 5737 - Relocation expenses of an employee who is performing an e
 usc_title: 5
 usc_section: "5737"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5737"
-generated_at: "2026-12-20T13:10:24.812Z"
+generated_at: "2026-12-20T13:12:08.373Z"
 status: "active"
 ---
 

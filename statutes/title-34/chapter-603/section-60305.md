@@ -3,9 +3,9 @@ title: "Section 60305 - Evaluations by Inspector General and administrative reme
 usc_title: 34
 usc_section: "60305"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60305"
-generated_at: "2026-12-20T13:11:01.654Z"
+generated_at: "2026-12-20T13:12:45.710Z"
 status: "active"
 ---
 

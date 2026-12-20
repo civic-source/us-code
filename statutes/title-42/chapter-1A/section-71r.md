@@ -3,9 +3,9 @@ title: "Section 71r - Omitted"
 usc_title: 42
 usc_section: "71r"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 71r"
-generated_at: "2026-12-20T13:11:15.255Z"
+generated_at: "2026-12-20T13:12:58.717Z"
 status: "omitted"
 ---
 

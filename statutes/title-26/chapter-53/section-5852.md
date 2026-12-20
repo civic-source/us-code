@@ -3,9 +3,9 @@ title: "Section 5852 - General transfer and making tax exemption"
 usc_title: 26
 usc_section: "5852"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5852"
-generated_at: "2026-12-20T13:10:59.156Z"
+generated_at: "2026-12-20T13:12:42.618Z"
 status: "active"
 ---
 

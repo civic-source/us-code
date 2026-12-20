@@ -3,9 +3,9 @@ title: "Section 728 - Repealed. Pub. L. 109–8, title VII, § 719(b)(1), Apr. 2
 usc_title: 11
 usc_section: "728"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 728"
-generated_at: "2026-12-20T13:10:34.995Z"
+generated_at: "2026-12-20T13:12:18.811Z"
 status: "repealed"
 ---
 

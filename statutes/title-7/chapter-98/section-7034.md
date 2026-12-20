@@ -3,9 +3,9 @@ title: "Section 7034 - Federal Crop Insurance Corporation and Risk Management Ag
 usc_title: 7
 usc_section: "7034"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7034"
-generated_at: "2026-12-20T13:10:29.035Z"
+generated_at: "2026-12-20T13:12:12.756Z"
 status: "active"
 ---
 

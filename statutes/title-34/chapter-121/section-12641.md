@@ -3,9 +3,9 @@ title: "Section 12641 - Task force relating to introduction of nonindigenous spe
 usc_title: 34
 usc_section: "12641"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12641"
-generated_at: "2026-12-20T13:11:01.586Z"
+generated_at: "2026-12-20T13:12:45.643Z"
 status: "active"
 ---
 

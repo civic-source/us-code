@@ -3,9 +3,9 @@ title: "Section 53 - Possessory actions for recovery of mining titles or for dam
 usc_title: 30
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 53"
-generated_at: "2026-12-20T13:10:55.391Z"
+generated_at: "2026-12-20T13:12:36.860Z"
 status: "active"
 ---
 

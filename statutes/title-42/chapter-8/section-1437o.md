@@ -3,9 +3,9 @@ title: "Section 1437o - Repealed. Pub. L. 101–625, title II, § 289(b), Nov. 2
 usc_title: 42
 usc_section: "1437o"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1437o"
-generated_at: "2026-12-20T13:11:16.652Z"
+generated_at: "2026-12-20T13:13:00.035Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 212 - Additional distribution at each new Congress"
 usc_title: 1
 usc_section: "212"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "1 U.S.C. § 212"
-generated_at: "2026-12-20T13:10:23.657Z"
+generated_at: "2026-12-20T13:12:06.366Z"
 status: "active"
 ---
 

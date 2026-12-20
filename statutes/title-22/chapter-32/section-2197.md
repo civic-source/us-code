@@ -3,9 +3,9 @@ title: "Section 2197 - General provisions relating to insurance, guaranty, finan
 usc_title: 22
 usc_section: "2197"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2197"
-generated_at: "2026-12-20T13:10:51.754Z"
+generated_at: "2026-12-20T13:12:34.922Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3706 - Encouragement of alternative dispute resolution"
 usc_title: 41
 usc_section: "3706"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3706"
-generated_at: "2026-12-20T13:11:08.686Z"
+generated_at: "2026-12-20T13:12:51.889Z"
 status: "active"
 ---
 

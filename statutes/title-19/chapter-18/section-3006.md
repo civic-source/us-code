@@ -3,9 +3,9 @@ title: "Section 3006 - Presidential action on Commission recommendations"
 usc_title: 19
 usc_section: "3006"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3006"
-generated_at: "2026-12-20T13:10:42.408Z"
+generated_at: "2026-12-20T13:12:25.808Z"
 status: "active"
 ---
 

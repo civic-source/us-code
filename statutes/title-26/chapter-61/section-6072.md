@@ -3,9 +3,9 @@ title: "Section 6072 - Time for filing income tax returns"
 usc_title: 26
 usc_section: "6072"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6072"
-generated_at: "2026-12-20T13:10:59.195Z"
+generated_at: "2026-12-20T13:12:42.656Z"
 status: "active"
 ---
 

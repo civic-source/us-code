@@ -3,9 +3,9 @@ title: "Section 629 - Contract for hire of dredging plant"
 usc_title: 33
 usc_section: "629"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 629"
-generated_at: "2026-12-20T13:11:02.939Z"
+generated_at: "2026-12-20T13:12:46.437Z"
 status: "active"
 ---
 

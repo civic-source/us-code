@@ -3,9 +3,9 @@ title: "Section 7116 - Examinations for merchant mariner credentials"
 usc_title: 46
 usc_section: "7116"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7116"
-generated_at: "2026-12-20T13:11:21.840Z"
+generated_at: "2026-12-20T13:13:04.509Z"
 status: "active"
 ---
 

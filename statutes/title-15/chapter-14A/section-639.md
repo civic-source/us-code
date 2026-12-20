@@ -3,9 +3,9 @@ title: "Section 639 - Reporting requirements and agency cooperation"
 usc_title: 15
 usc_section: "639"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 639"
-generated_at: "2026-12-20T13:10:38.733Z"
+generated_at: "2026-12-20T13:12:22.012Z"
 status: "active"
 ---
 

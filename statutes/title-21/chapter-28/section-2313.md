@@ -3,9 +3,9 @@ title: "Section 2313 - Description of sanctions"
 usc_title: 21
 usc_section: "2313"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2313"
-generated_at: "2026-12-20T13:10:50.243Z"
+generated_at: "2026-12-20T13:12:32.684Z"
 status: "active"
 ---
 

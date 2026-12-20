@@ -3,9 +3,9 @@ title: "Section 78u - Investigations and actions"
 usc_title: 15
 usc_section: "78u"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78u"
-generated_at: "2026-12-20T13:10:38.588Z"
+generated_at: "2026-12-20T13:12:21.868Z"
 status: "active"
 ---
 

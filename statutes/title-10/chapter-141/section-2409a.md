@@ -3,9 +3,9 @@ title: "Section 2409a - Renumbered § 4702]"
 usc_title: 10
 usc_section: "2409a"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2409a"
-generated_at: "2026-12-20T13:10:32.745Z"
+generated_at: "2026-12-20T13:12:16.229Z"
 status: "renumbered"
 ---
 

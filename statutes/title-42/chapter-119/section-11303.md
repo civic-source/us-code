@@ -3,9 +3,9 @@ title: "Section 11303 - Funding availability and limitations"
 usc_title: 42
 usc_section: "11303"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11303"
-generated_at: "2026-12-20T13:11:17.641Z"
+generated_at: "2026-12-20T13:13:01.015Z"
 status: "active"
 ---
 

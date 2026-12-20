@@ -3,9 +3,9 @@ title: "Section 3067 - Approval required for military department termination or 
 usc_title: 10
 usc_section: "3067"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3067"
-generated_at: "2026-12-20T13:10:32.895Z"
+generated_at: "2026-12-20T13:12:16.377Z"
 status: "active"
 ---
 

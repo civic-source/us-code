@@ -3,9 +3,9 @@ title: "Section 5113 - Revolving fund; appropriation for loans"
 usc_title: 25
 usc_section: "5113"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5113"
-generated_at: "2026-12-20T13:10:48.764Z"
+generated_at: "2026-12-20T13:12:33.386Z"
 status: "active"
 ---
 

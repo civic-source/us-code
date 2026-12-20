@@ -3,9 +3,9 @@ title: "Section 2009 - Annual budget"
 usc_title: 39
 usc_section: "2009"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 2009"
-generated_at: "2026-12-20T13:11:04.539Z"
+generated_at: "2026-12-20T13:12:47.917Z"
 status: "active"
 ---
 

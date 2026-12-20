@@ -3,9 +3,9 @@ title: "Section 7712 - Regulation of movement of plants, plant products, biologi
 usc_title: 7
 usc_section: "7712"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7712"
-generated_at: "2026-12-20T13:10:29.069Z"
+generated_at: "2026-12-20T13:12:12.792Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 854 - Art. 54. Record of trial"
 usc_title: 10
 usc_section: "854"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 854"
-generated_at: "2026-12-20T13:10:32.373Z"
+generated_at: "2026-12-20T13:12:15.835Z"
 status: "active"
 ---
 

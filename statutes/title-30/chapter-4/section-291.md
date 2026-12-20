@@ -3,9 +3,9 @@ title: "Section 291 - Lease of gold, silver, or quicksilver deposits on lands ti
 usc_title: 30
 usc_section: "291"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 291"
-generated_at: "2026-12-20T13:10:55.410Z"
+generated_at: "2026-12-20T13:12:36.883Z"
 status: "active"
 ---
 

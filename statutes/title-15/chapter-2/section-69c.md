@@ -3,9 +3,9 @@ title: "Section 69c - False advertising and invoicing"
 usc_title: 15
 usc_section: "69c"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 69c"
-generated_at: "2026-12-20T13:10:38.462Z"
+generated_at: "2026-12-20T13:12:21.797Z"
 status: "active"
 ---
 

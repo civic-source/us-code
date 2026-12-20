@@ -3,9 +3,9 @@ title: "Section 10194 - Siting research and related activities"
 usc_title: 42
 usc_section: "10194"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10194"
-generated_at: "2026-12-20T13:11:17.608Z"
+generated_at: "2026-12-20T13:13:00.980Z"
 status: "active"
 ---
 

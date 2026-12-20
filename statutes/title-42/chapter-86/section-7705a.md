@@ -3,9 +3,9 @@ title: "Section 7705a - Repealed. Pub. L. 105–47, § 4, Oct. 1, 1997, 111 Stat
 usc_title: 42
 usc_section: "7705a"
 chapter: 86
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7705a"
-generated_at: "2026-12-20T13:11:17.443Z"
+generated_at: "2026-12-20T13:13:00.842Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3501 - Purposes"
 usc_title: 44
 usc_section: "3501"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3501"
-generated_at: "2026-12-20T13:11:09.799Z"
+generated_at: "2026-12-20T13:12:52.889Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1902 - Research program"
 usc_title: 30
 usc_section: "1902"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1902"
-generated_at: "2026-12-20T13:10:55.485Z"
+generated_at: "2026-12-20T13:12:36.955Z"
 status: "active"
 ---
 

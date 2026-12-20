@@ -3,9 +3,9 @@ title: "Section 2250 - Indigent petitioner entitled to documents without cost"
 usc_title: 28
 usc_section: "2250"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2250"
-generated_at: "2026-12-20T13:10:54.136Z"
+generated_at: "2026-12-20T13:12:37.528Z"
 status: "active"
 ---
 

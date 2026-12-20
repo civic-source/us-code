@@ -3,9 +3,9 @@ title: "Section 5502 - Repealed. Pub. L. 117–58, div. B, title V, § 25021(a),
 usc_title: 49
 usc_section: "5502"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5502"
-generated_at: "2026-12-20T13:11:23.786Z"
+generated_at: "2026-12-20T13:13:07.319Z"
 status: "repealed"
 ---
 

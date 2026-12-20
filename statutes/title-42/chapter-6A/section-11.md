@@ -3,9 +3,9 @@ title: "Section 11 - Office of the National Coordinator for Health Information T
 usc_title: 42
 usc_section: "11"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11"
-generated_at: "2026-12-20T13:11:15.765Z"
+generated_at: "2026-12-20T13:12:59.237Z"
 status: "active"
 ---
 

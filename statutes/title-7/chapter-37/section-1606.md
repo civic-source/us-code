@@ -3,9 +3,9 @@ title: "Section 1606 - Authorization of expenditures"
 usc_title: 7
 usc_section: "1606"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1606"
-generated_at: "2026-12-20T13:10:28.738Z"
+generated_at: "2026-12-20T13:12:12.440Z"
 status: "active"
 ---
 

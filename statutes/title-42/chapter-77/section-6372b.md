@@ -3,9 +3,9 @@ title: "Section 6372b - Preliminary energy audits and energy audits"
 usc_title: 42
 usc_section: "6372b"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6372b"
-generated_at: "2026-12-20T13:11:17.274Z"
+generated_at: "2026-12-20T13:13:00.661Z"
 status: "active"
 ---
 

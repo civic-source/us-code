@@ -3,9 +3,9 @@ title: "Section 133 - Appointment and number of district judges"
 usc_title: 28
 usc_section: "133"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 133"
-generated_at: "2026-12-20T13:10:53.977Z"
+generated_at: "2026-12-20T13:12:37.375Z"
 status: "active"
 ---
 

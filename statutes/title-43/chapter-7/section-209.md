@@ -3,9 +3,9 @@ title: "Section 209 - Extension of public-land laws to certain lands in Oklahoma
 usc_title: 43
 usc_section: "209"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 209"
-generated_at: "2026-12-20T13:11:09.288Z"
+generated_at: "2026-12-20T13:12:52.441Z"
 status: "active"
 ---
 

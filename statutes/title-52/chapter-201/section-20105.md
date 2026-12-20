@@ -3,9 +3,9 @@ title: "Section 20105 - Enforcement"
 usc_title: 52
 usc_section: "20105"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20105"
-generated_at: "2026-12-20T13:11:25.601Z"
+generated_at: "2026-12-20T13:13:09.129Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 652 - Cybersecurity and Infrastructure Security Agency"
 usc_title: 6
 usc_section: "652"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 652"
-generated_at: "2026-12-20T13:10:27.168Z"
+generated_at: "2026-12-20T13:12:10.716Z"
 status: "active"
 ---
 

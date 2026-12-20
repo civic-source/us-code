@@ -3,9 +3,9 @@ title: "Section 9026 - Temporary financing of short-time compensation payments i
 usc_title: 15
 usc_section: "9026"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9026"
-generated_at: "2026-12-20T13:10:39.123Z"
+generated_at: "2026-12-20T13:12:22.405Z"
 status: "active"
 ---
 

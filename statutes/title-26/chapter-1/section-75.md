@@ -3,9 +3,9 @@ title: "Section 75 - Dealers in tax-exempt securities"
 usc_title: 26
 usc_section: "75"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 75"
-generated_at: "2026-12-20T13:10:58.287Z"
+generated_at: "2026-12-20T13:12:41.799Z"
 status: "active"
 ---
 

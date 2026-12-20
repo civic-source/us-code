@@ -3,9 +3,9 @@ title: "Section 1885c - Reporting"
 usc_title: 50
 usc_section: "1885c"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1885c"
-generated_at: "2026-12-20T13:11:21.001Z"
+generated_at: "2026-12-20T13:13:05.690Z"
 status: "active"
 ---
 

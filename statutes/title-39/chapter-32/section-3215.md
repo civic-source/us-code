@@ -3,9 +3,9 @@ title: "Section 3215 - Lending or permitting use of frank unlawful"
 usc_title: 39
 usc_section: "3215"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3215"
-generated_at: "2026-12-20T13:11:04.549Z"
+generated_at: "2026-12-20T13:12:47.927Z"
 status: "active"
 ---
 

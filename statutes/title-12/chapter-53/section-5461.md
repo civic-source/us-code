@@ -3,9 +3,9 @@ title: "Section 5461 - Findings and purposes"
 usc_title: 12
 usc_section: "5461"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5461"
-generated_at: "2026-12-20T13:10:37.014Z"
+generated_at: "2026-12-20T13:12:20.444Z"
 status: "active"
 ---
 

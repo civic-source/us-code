@@ -3,9 +3,9 @@ title: "Section 2110 - Servicing records"
 usc_title: 44
 usc_section: "2110"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2110"
-generated_at: "2026-12-20T13:11:09.785Z"
+generated_at: "2026-12-20T13:12:52.872Z"
 status: "active"
 ---
 

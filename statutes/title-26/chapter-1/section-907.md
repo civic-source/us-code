@@ -3,9 +3,9 @@ title: "Section 907 - Special rules in case of foreign oil and gas income"
 usc_title: 26
 usc_section: "907"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 907"
-generated_at: "2026-12-20T13:10:58.801Z"
+generated_at: "2026-12-20T13:12:42.275Z"
 status: "active"
 ---
 

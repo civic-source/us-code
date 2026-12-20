@@ -3,9 +3,9 @@ title: "Section 302g - Special pay: Selected Reserve health care professionals i
 usc_title: 37
 usc_section: "302g"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 302g"
-generated_at: "2026-12-20T13:11:05.308Z"
+generated_at: "2026-12-20T13:12:48.217Z"
 status: "active"
 ---
 

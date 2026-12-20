@@ -3,9 +3,9 @@ title: "Section 6435a - Standards of conduct and disclosure"
 usc_title: 22
 usc_section: "6435a"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6435a"
-generated_at: "2026-12-20T13:10:52.088Z"
+generated_at: "2026-12-20T13:12:35.277Z"
 status: "active"
 ---
 

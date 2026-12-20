@@ -3,9 +3,9 @@ title: "Section 2520 - Repealed. Pub. L. 104–106, div. A, title X, § 1081(f),
 usc_title: 10
 usc_section: "2520"
 chapter: 148
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2520"
-generated_at: "2026-12-20T13:10:32.765Z"
+generated_at: "2026-12-20T13:12:16.248Z"
 status: "repealed"
 ---
 

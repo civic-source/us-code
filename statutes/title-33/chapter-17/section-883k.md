@@ -3,9 +3,9 @@ title: "Section 883k - Acquisition of land for facilities"
 usc_title: 33
 usc_section: "883k"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 883k"
-generated_at: "2026-12-20T13:11:02.972Z"
+generated_at: "2026-12-20T13:12:46.471Z"
 status: "active"
 ---
 

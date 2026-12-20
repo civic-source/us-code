@@ -3,9 +3,9 @@ title: "Section 123 - Civil remedies for fraud"
 usc_title: 40
 usc_section: "123"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 123"
-generated_at: "2026-12-20T13:11:07.189Z"
+generated_at: "2026-12-20T13:12:50.425Z"
 status: "active"
 ---
 

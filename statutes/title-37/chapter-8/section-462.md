@@ -3,9 +3,9 @@ title: "Section 462 - Travel and transportation allowances paid to members that 
 usc_title: 37
 usc_section: "462"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 462"
-generated_at: "2026-12-20T13:11:05.362Z"
+generated_at: "2026-12-20T13:12:48.269Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8293 - Distinguished-service medal"
 usc_title: 10
 usc_section: "8293"
 chapter: 837
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8293"
-generated_at: "2026-12-20T13:10:33.176Z"
+generated_at: "2026-12-20T13:12:16.651Z"
 status: "active"
 ---
 

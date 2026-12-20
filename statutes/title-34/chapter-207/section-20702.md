@@ -3,9 +3,9 @@ title: "Section 20702 - Establishment of a grant program to develop, expand, and
 usc_title: 34
 usc_section: "20702"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20702"
-generated_at: "2026-12-20T13:11:01.605Z"
+generated_at: "2026-12-20T13:12:45.660Z"
 status: "active"
 ---
 

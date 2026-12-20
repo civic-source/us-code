@@ -3,9 +3,9 @@ title: "Section 3692 - Jury trial for contempt in labor dispute cases"
 usc_title: 18
 usc_section: "3692"
 chapter: 233
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3692"
-generated_at: "2026-12-20T13:10:41.470Z"
+generated_at: "2026-12-20T13:12:24.862Z"
 status: "active"
 ---
 

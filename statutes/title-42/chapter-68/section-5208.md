@@ -3,9 +3,9 @@ title: "Section 5208 - Repealed. Pub. L. 112–74, div. D, title III, Dec. 23, 2
 usc_title: 42
 usc_section: "5208"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5208"
-generated_at: "2026-12-20T13:11:17.174Z"
+generated_at: "2026-12-20T13:13:00.562Z"
 status: "repealed"
 ---
 

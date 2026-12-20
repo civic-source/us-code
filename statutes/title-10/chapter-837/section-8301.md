@@ -3,9 +3,9 @@ title: "Section 8301 - Delegation of power to award"
 usc_title: 10
 usc_section: "8301"
 chapter: 837
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8301"
-generated_at: "2026-12-20T13:10:33.177Z"
+generated_at: "2026-12-20T13:12:16.653Z"
 status: "active"
 ---
 

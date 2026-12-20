@@ -3,9 +3,9 @@ title: "Section 17096 - Authorization of appropriations"
 usc_title: 42
 usc_section: "17096"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17096"
-generated_at: "2026-12-20T13:11:17.868Z"
+generated_at: "2026-12-20T13:13:01.242Z"
 status: "active"
 ---
 

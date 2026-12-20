@@ -3,9 +3,9 @@ title: "Section 376a - Delivery sales"
 usc_title: 15
 usc_section: "376a"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 376a"
-generated_at: "2026-12-20T13:10:38.672Z"
+generated_at: "2026-12-20T13:12:21.951Z"
 status: "active"
 ---
 

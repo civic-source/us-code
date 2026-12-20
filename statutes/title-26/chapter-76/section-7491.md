@@ -3,9 +3,9 @@ title: "Section 7491 - Burden of proof"
 usc_title: 26
 usc_section: "7491"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7491"
-generated_at: "2026-12-20T13:10:59.356Z"
+generated_at: "2026-12-20T13:12:42.816Z"
 status: "active"
 ---
 

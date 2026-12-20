@@ -3,9 +3,9 @@ title: "Section 2263a - Aquatic invasive species research"
 usc_title: 33
 usc_section: "2263a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2263a"
-generated_at: "2026-12-20T13:11:03.106Z"
+generated_at: "2026-12-20T13:12:46.625Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4811 - Repealed. Pub. L. 95–626, title II, § 208(b), Nov. 10,
 usc_title: 42
 usc_section: "4811"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4811"
-generated_at: "2026-12-20T13:11:17.104Z"
+generated_at: "2026-12-20T13:13:00.493Z"
 status: "repealed"
 ---
 

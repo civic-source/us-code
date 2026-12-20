@@ -3,9 +3,9 @@ title: "Section 1614 - Repealed. Pub. L. 96–221, title VI, § 616(b), Mar. 31,
 usc_title: 15
 usc_section: "1614"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1614"
-generated_at: "2026-12-20T13:10:38.868Z"
+generated_at: "2026-12-20T13:12:22.144Z"
 status: "repealed"
 ---
 

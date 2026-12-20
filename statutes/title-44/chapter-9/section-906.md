@@ -3,9 +3,9 @@ title: "Section 906 - Congressional Record: gratuitous copies; delivery"
 usc_title: 44
 usc_section: "906"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 906"
-generated_at: "2026-12-20T13:11:09.758Z"
+generated_at: "2026-12-20T13:12:52.826Z"
 status: "active"
 ---
 

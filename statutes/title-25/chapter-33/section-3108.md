@@ -3,9 +3,9 @@ title: "Section 3108 - Secretarial recognition of tribal laws"
 usc_title: 25
 usc_section: "3108"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3108"
-generated_at: "2026-12-20T13:10:48.726Z"
+generated_at: "2026-12-20T13:12:33.347Z"
 status: "active"
 ---
 

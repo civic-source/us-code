@@ -3,9 +3,9 @@ title: "Section 295 - Authorization of appropriations; Foreign Service Building 
 usc_title: 22
 usc_section: "295"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 295"
-generated_at: "2026-12-20T13:10:51.637Z"
+generated_at: "2026-12-20T13:12:34.807Z"
 status: "active"
 ---
 

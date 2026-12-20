@@ -3,9 +3,9 @@ title: "Section 312 - Repealed. Pub. L. 111–8, div. D, title V, § 518(c)(1), 
 usc_title: 40
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 312"
-generated_at: "2026-12-20T13:11:07.192Z"
+generated_at: "2026-12-20T13:12:50.434Z"
 status: "repealed"
 ---
 

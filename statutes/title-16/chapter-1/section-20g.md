@@ -3,9 +3,9 @@ title: "Section 20g - Repealed. Pub. L. 105–391, title IV, § 415(a), Nov. 13,
 usc_title: 16
 usc_section: "20g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 20g"
-generated_at: "2026-12-20T13:10:45.808Z"
+generated_at: "2026-12-20T13:12:29.024Z"
 status: "repealed"
 ---
 

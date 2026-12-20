@@ -3,9 +3,9 @@ title: "Section 7911 - Definitions"
 usc_title: 16
 usc_section: "7911"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7911"
-generated_at: "2026-12-20T13:10:46.563Z"
+generated_at: "2026-12-20T13:12:29.792Z"
 status: "active"
 ---
 

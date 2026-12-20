@@ -3,9 +3,9 @@ title: "Section 2a - Confidentiality and delayed notice of compulsory process fo
 usc_title: 15
 usc_section: "2a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2a"
-generated_at: "2026-12-20T13:10:38.458Z"
+generated_at: "2026-12-20T13:12:21.793Z"
 status: "active"
 ---
 

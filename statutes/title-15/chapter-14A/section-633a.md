@@ -3,9 +3,9 @@ title: "Section 633a - Detailed justification for proposed changes in budget req
 usc_title: 15
 usc_section: "633a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 633a"
-generated_at: "2026-12-20T13:10:38.688Z"
+generated_at: "2026-12-20T13:12:21.967Z"
 status: "active"
 ---
 

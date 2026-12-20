@@ -3,9 +3,9 @@ title: "Section 1003 - Assistance to local organizations"
 usc_title: 16
 usc_section: "1003"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1003"
-generated_at: "2026-12-20T13:10:46.246Z"
+generated_at: "2026-12-20T13:12:29.467Z"
 status: "active"
 ---
 

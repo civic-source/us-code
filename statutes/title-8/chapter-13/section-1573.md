@@ -3,9 +3,9 @@ title: "Section 1573 - Immigration Services and Infrastructure Improvements Acco
 usc_title: 8
 usc_section: "1573"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1573"
-generated_at: "2026-12-20T13:10:26.707Z"
+generated_at: "2026-12-20T13:12:10.281Z"
 status: "active"
 ---
 

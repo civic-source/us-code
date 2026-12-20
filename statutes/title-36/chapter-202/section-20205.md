@@ -3,9 +3,9 @@ title: "Section 20205 - Governing body"
 usc_title: 36
 usc_section: "20205"
 chapter: 202
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20205"
-generated_at: "2026-12-20T13:11:04.946Z"
+generated_at: "2026-12-20T13:12:48.708Z"
 status: "active"
 ---
 

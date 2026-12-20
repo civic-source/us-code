@@ -3,9 +3,9 @@ title: "Section 10809 - Prohibition on purchase of sovereign debt of the Russian
 usc_title: 22
 usc_section: "10809"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10809"
-generated_at: "2026-12-20T13:10:52.249Z"
+generated_at: "2026-12-20T13:12:35.419Z"
 status: "active"
 ---
 

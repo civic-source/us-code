@@ -3,9 +3,9 @@ title: "Section 449 - Repealed. Aug. 5, 1954, ch. 658, § 5, 68 Stat. 675"
 usc_title: 25
 usc_section: "449"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 449"
-generated_at: "2026-12-20T13:10:48.597Z"
+generated_at: "2026-12-20T13:12:33.224Z"
 status: "repealed"
 ---
 

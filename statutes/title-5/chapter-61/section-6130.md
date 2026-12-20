@@ -3,9 +3,9 @@ title: "Section 6130 - Application of programs in the case of collective bargain
 usc_title: 5
 usc_section: "6130"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6130"
-generated_at: "2026-12-20T13:10:24.828Z"
+generated_at: "2026-12-20T13:12:08.388Z"
 status: "active"
 ---
 

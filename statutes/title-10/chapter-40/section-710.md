@@ -3,9 +3,9 @@ title: "Section 710 - Career flexibility to enhance retention of members"
 usc_title: 10
 usc_section: "710"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 710"
-generated_at: "2026-12-20T13:10:32.316Z"
+generated_at: "2026-12-20T13:12:15.801Z"
 status: "active"
 ---
 

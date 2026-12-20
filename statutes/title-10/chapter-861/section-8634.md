@@ -3,9 +3,9 @@ title: "Section 8634 - Submarine safety programs: participation of NATO naval pe
 usc_title: 10
 usc_section: "8634"
 chapter: 861
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8634"
-generated_at: "2026-12-20T13:10:33.214Z"
+generated_at: "2026-12-20T13:12:16.689Z"
 status: "active"
 ---
 

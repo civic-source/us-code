@@ -3,9 +3,9 @@ title: "Section 117 - Repealed. Pub. L. 98–64, § 4(a), Aug. 2, 1983, 97 Stat.
 usc_title: 25
 usc_section: "117"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 117"
-generated_at: "2026-12-20T13:10:48.568Z"
+generated_at: "2026-12-20T13:12:33.192Z"
 status: "repealed"
 ---
 

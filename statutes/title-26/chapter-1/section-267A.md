@@ -3,9 +3,9 @@ title: "Section 267A - Certain related party amounts paid or accrued in hybrid t
 usc_title: 26
 usc_section: "267A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 267A"
-generated_at: "2026-12-20T13:10:58.457Z"
+generated_at: "2026-12-20T13:12:41.967Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3112 - Instrumentalities of the United States"
 usc_title: 26
 usc_section: "3112"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3112"
-generated_at: "2026-12-20T13:10:58.968Z"
+generated_at: "2026-12-20T13:12:42.438Z"
 status: "active"
 ---
 

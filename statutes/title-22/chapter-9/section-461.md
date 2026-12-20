@@ -3,9 +3,9 @@ title: "Section 461 - Enforcement by courts; employment of land or naval forces"
 usc_title: 22
 usc_section: "461"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 461"
-generated_at: "2026-12-20T13:10:51.641Z"
+generated_at: "2026-12-20T13:12:34.811Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 844 - Penalties"
 usc_title: 18
 usc_section: "844"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 844"
-generated_at: "2026-12-20T13:10:41.270Z"
+generated_at: "2026-12-20T13:12:24.661Z"
 status: "active"
 ---
 

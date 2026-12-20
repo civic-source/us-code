@@ -3,9 +3,9 @@ title: "Section 1301 - Alien seeking entry; contents"
 usc_title: 8
 usc_section: "1301"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1301"
-generated_at: "2026-12-20T13:10:26.659Z"
+generated_at: "2026-12-20T13:12:10.232Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9 - Jurisdiction of courts; duty of United States attorneys; pro
 usc_title: 15
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9"
-generated_at: "2026-12-20T13:10:38.440Z"
+generated_at: "2026-12-20T13:12:21.776Z"
 status: "active"
 ---
 

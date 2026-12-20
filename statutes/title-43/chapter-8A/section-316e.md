@@ -3,9 +3,9 @@ title: "Section 316e - Preferences"
 usc_title: 43
 usc_section: "316e"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 316e"
-generated_at: "2026-12-20T13:11:09.294Z"
+generated_at: "2026-12-20T13:12:52.448Z"
 status: "active"
 ---
 

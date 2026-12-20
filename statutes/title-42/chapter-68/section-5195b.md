@@ -3,9 +3,9 @@ title: "Section 5195b - Administration of subchapter"
 usc_title: 42
 usc_section: "5195b"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5195b"
-generated_at: "2026-12-20T13:11:17.169Z"
+generated_at: "2026-12-20T13:13:00.557Z"
 status: "active"
 ---
 

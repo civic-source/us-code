@@ -3,9 +3,9 @@ title: "Section 929 - Municipal leases"
 usc_title: 11
 usc_section: "929"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 929"
-generated_at: "2026-12-20T13:10:35.002Z"
+generated_at: "2026-12-20T13:12:18.818Z"
 status: "active"
 ---
 

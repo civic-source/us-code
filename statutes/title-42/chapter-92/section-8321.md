@@ -3,9 +3,9 @@ title: "Section 8321 - Temporary exemptions"
 usc_title: 42
 usc_section: "8321"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8321"
-generated_at: "2026-12-20T13:11:17.472Z"
+generated_at: "2026-12-20T13:13:00.873Z"
 status: "active"
 ---
 

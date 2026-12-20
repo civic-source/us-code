@@ -3,9 +3,9 @@ title: "Section 8138 - Regular Marine Corps: judge advocates"
 usc_title: 10
 usc_section: "8138"
 chapter: 815
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8138"
-generated_at: "2026-12-20T13:10:33.160Z"
+generated_at: "2026-12-20T13:12:16.639Z"
 status: "active"
 ---
 

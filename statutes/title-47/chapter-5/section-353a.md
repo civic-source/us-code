@@ -3,9 +3,9 @@ title: "Section 353a - Operators and watches on radiotelephone equipped ships"
 usc_title: 47
 usc_section: "353a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 353a"
-generated_at: "2026-12-20T13:11:22.362Z"
+generated_at: "2026-12-20T13:13:03.514Z"
 status: "active"
 ---
 

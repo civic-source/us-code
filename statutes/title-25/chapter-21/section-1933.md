@@ -3,9 +3,9 @@ title: "Section 1933 - Funds for on and off reservation programs"
 usc_title: 25
 usc_section: "1933"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1933"
-generated_at: "2026-12-20T13:10:48.685Z"
+generated_at: "2026-12-20T13:12:33.307Z"
 status: "active"
 ---
 

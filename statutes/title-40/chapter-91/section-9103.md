@@ -3,9 +3,9 @@ title: "Section 9103 - Personnel"
 usc_title: 40
 usc_section: "9103"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 9103"
-generated_at: "2026-12-20T13:11:07.275Z"
+generated_at: "2026-12-20T13:12:50.513Z"
 status: "active"
 ---
 

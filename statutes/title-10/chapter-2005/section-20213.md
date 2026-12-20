@@ -3,9 +3,9 @@ title: "Section 20213 - Notice of convening of selection boards"
 usc_title: 10
 usc_section: "20213"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20213"
-generated_at: "2026-12-20T13:10:33.395Z"
+generated_at: "2026-12-20T13:12:16.874Z"
 status: "active"
 ---
 

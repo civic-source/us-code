@@ -3,9 +3,9 @@ title: "Section 1852 - Timber removed or transported"
 usc_title: 18
 usc_section: "1852"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1852"
-generated_at: "2026-12-20T13:10:41.344Z"
+generated_at: "2026-12-20T13:12:24.735Z"
 status: "active"
 ---
 

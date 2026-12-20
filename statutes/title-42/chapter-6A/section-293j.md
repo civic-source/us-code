@@ -3,9 +3,9 @@ title: "Section 293j - Repealed. Pub. L. 105–392, title I, § 102(2), Nov. 13,
 usc_title: 42
 usc_section: "293j"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 293j"
-generated_at: "2026-12-20T13:11:15.568Z"
+generated_at: "2026-12-20T13:12:59.014Z"
 status: "repealed"
 ---
 

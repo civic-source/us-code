@@ -3,9 +3,9 @@ title: "Section 5603 - Authorities of Secretary of State with respect to Convent
 usc_title: 16
 usc_section: "5603"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5603"
-generated_at: "2026-12-20T13:10:46.517Z"
+generated_at: "2026-12-20T13:12:29.737Z"
 status: "active"
 ---
 

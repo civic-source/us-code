@@ -3,9 +3,9 @@ title: "Section 25b - Repealed. Pub. L. 104–186, title II, § 202(1), Aug. 20,
 usc_title: 2
 usc_section: "25b"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 25b"
-generated_at: "2026-12-20T13:10:23.397Z"
+generated_at: "2026-12-20T13:12:07.016Z"
 status: "repealed"
 ---
 

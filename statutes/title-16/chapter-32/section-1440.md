@@ -3,9 +3,9 @@ title: "Section 1440 - Research, monitoring, and education"
 usc_title: 16
 usc_section: "1440"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1440"
-generated_at: "2026-12-20T13:10:46.332Z"
+generated_at: "2026-12-20T13:12:29.551Z"
 status: "active"
 ---
 

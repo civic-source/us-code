@@ -3,9 +3,9 @@ title: "Section 696a - Acquisition of title to properties for National Key Deer 
 usc_title: 16
 usc_section: "696a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 696a"
-generated_at: "2026-12-20T13:10:46.152Z"
+generated_at: "2026-12-20T13:12:29.368Z"
 status: "active"
 ---
 

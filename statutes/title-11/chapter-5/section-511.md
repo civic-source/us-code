@@ -3,9 +3,9 @@ title: "Section 511 - Rate of interest on tax claims"
 usc_title: 11
 usc_section: "511"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 511"
-generated_at: "2026-12-20T13:10:34.972Z"
+generated_at: "2026-12-20T13:12:18.788Z"
 status: "active"
 ---
 

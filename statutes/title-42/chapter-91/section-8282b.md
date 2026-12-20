@@ -3,9 +3,9 @@ title: "Section 8282b - Repealed. Pub. L. 99–412, title II, § 201(a), Aug. 28
 usc_title: 42
 usc_section: "8282b"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8282b"
-generated_at: "2026-12-20T13:11:17.469Z"
+generated_at: "2026-12-20T13:13:00.869Z"
 status: "repealed"
 ---
 

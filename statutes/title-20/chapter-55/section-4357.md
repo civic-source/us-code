@@ -3,9 +3,9 @@ title: "Section 4357 - Federal endowment programs for Gallaudet University and t
 usc_title: 20
 usc_section: "4357"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4357"
-generated_at: "2026-12-20T13:10:44.158Z"
+generated_at: "2026-12-20T13:12:27.431Z"
 status: "active"
 ---
 

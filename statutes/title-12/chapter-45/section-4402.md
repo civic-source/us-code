@@ -3,9 +3,9 @@ title: "Section 4402 - Definitions"
 usc_title: 12
 usc_section: "4402"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4402"
-generated_at: "2026-12-20T13:10:36.945Z"
+generated_at: "2026-12-20T13:12:20.375Z"
 status: "active"
 ---
 

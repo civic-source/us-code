@@ -3,9 +3,9 @@ title: "Section 1363 - Prohibition against control over educational institutions
 usc_title: 15
 usc_section: "1363"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1363"
-generated_at: "2026-12-20T13:10:38.848Z"
+generated_at: "2026-12-20T13:12:22.127Z"
 status: "active"
 ---
 

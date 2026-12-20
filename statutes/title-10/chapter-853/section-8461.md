@@ -3,9 +3,9 @@ title: "Section 8461 - Midshipmen: dismissal for best interests of the service"
 usc_title: 10
 usc_section: "8461"
 chapter: 853
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8461"
-generated_at: "2026-12-20T13:10:33.195Z"
+generated_at: "2026-12-20T13:12:16.673Z"
 status: "active"
 ---
 

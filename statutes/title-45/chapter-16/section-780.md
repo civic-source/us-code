@@ -3,9 +3,9 @@ title: "Section 780 - Repealed. Pub. L. 97–35, title XI, § 1144(a)(1), Aug. 1
 usc_title: 45
 usc_section: "780"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 780"
-generated_at: "2026-12-20T13:11:18.332Z"
+generated_at: "2026-12-20T13:13:01.735Z"
 status: "repealed"
 ---
 

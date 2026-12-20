@@ -3,9 +3,9 @@ title: "Section 9858q - Miscellaneous provisions"
 usc_title: 42
 usc_section: "9858q"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9858q"
-generated_at: "2026-12-20T13:11:17.591Z"
+generated_at: "2026-12-20T13:13:00.960Z"
 status: "active"
 ---
 

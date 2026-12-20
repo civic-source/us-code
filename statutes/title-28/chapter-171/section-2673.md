@@ -3,9 +3,9 @@ title: "Section 2673 - Reports to Congress"
 usc_title: 28
 usc_section: "2673"
 chapter: 171
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2673"
-generated_at: "2026-12-20T13:10:54.162Z"
+generated_at: "2026-12-20T13:12:37.556Z"
 status: "active"
 ---
 

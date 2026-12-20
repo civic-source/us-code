@@ -3,9 +3,9 @@ title: "Section 1326 - Thermal discharges"
 usc_title: 33
 usc_section: "1326"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1326"
-generated_at: "2026-12-20T13:11:03.048Z"
+generated_at: "2026-12-20T13:12:46.567Z"
 status: "active"
 ---
 

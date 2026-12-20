@@ -3,9 +3,9 @@ title: "Section 41307 - Reporting requirement for missing children"
 usc_title: 34
 usc_section: "41307"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41307"
-generated_at: "2026-12-20T13:11:01.647Z"
+generated_at: "2026-12-20T13:12:45.700Z"
 status: "active"
 ---
 

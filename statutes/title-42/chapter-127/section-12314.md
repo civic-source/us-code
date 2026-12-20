@@ -3,9 +3,9 @@ title: "Section 12314 - Omitted"
 usc_title: 42
 usc_section: "12314"
 chapter: 127
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12314"
-generated_at: "2026-12-20T13:11:17.680Z"
+generated_at: "2026-12-20T13:13:01.054Z"
 status: "omitted"
 ---
 

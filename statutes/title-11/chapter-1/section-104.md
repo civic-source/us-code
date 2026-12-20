@@ -3,9 +3,9 @@ title: "Section 104 - Adjustment of dollar amounts"
 usc_title: 11
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 104"
-generated_at: "2026-12-20T13:10:34.941Z"
+generated_at: "2026-12-20T13:12:18.757Z"
 status: "active"
 ---
 

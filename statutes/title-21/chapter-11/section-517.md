@@ -3,9 +3,9 @@ title: "Section 517 - Repealed. Pub. L. 91–513, title III, § 1101(a)(10), Oct
 usc_title: 21
 usc_section: "517"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 517"
-generated_at: "2026-12-20T13:10:50.166Z"
+generated_at: "2026-12-20T13:12:32.604Z"
 status: "repealed"
 ---
 

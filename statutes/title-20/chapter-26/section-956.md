@@ -3,9 +3,9 @@ title: "Section 956 - National Endowment for the Humanities"
 usc_title: 20
 usc_section: "956"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 956"
-generated_at: "2026-12-20T13:10:43.780Z"
+generated_at: "2026-12-20T13:12:27.120Z"
 status: "active"
 ---
 

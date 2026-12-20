@@ -3,9 +3,9 @@ title: "Section 80109 - Liens under negotiable bills"
 usc_title: 49
 usc_section: "80109"
 chapter: 801
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 80109"
-generated_at: "2026-12-20T13:11:24.338Z"
+generated_at: "2026-12-20T13:13:07.845Z"
 status: "active"
 ---
 

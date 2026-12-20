@@ -3,9 +3,9 @@ title: "Section 290l - Acceptance of membership"
 usc_title: 22
 usc_section: "290l"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 290l"
-generated_at: "2026-12-20T13:10:51.632Z"
+generated_at: "2026-12-20T13:12:34.802Z"
 status: "active"
 ---
 

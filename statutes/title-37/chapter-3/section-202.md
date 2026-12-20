@@ -3,9 +3,9 @@ title: "Section 202 - Pay grades: retired Coast Guard rear admirals (lower half)
 usc_title: 37
 usc_section: "202"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 202"
-generated_at: "2026-12-20T13:11:05.282Z"
+generated_at: "2026-12-20T13:12:48.189Z"
 status: "active"
 ---
 

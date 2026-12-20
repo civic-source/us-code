@@ -3,9 +3,9 @@ title: "Section 4652 - Semiconductor incentives"
 usc_title: 15
 usc_section: "4652"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4652"
-generated_at: "2026-12-20T13:10:39.031Z"
+generated_at: "2026-12-20T13:12:22.308Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8235f - Application of other laws"
 usc_title: 42
 usc_section: "8235f"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8235f"
-generated_at: "2026-12-20T13:11:17.457Z"
+generated_at: "2026-12-20T13:13:00.861Z"
 status: "active"
 ---
 

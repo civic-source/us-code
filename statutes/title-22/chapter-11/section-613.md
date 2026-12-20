@@ -3,9 +3,9 @@ title: "Section 613 - Exemptions"
 usc_title: 22
 usc_section: "613"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 613"
-generated_at: "2026-12-20T13:10:51.643Z"
+generated_at: "2026-12-20T13:12:34.815Z"
 status: "active"
 ---
 

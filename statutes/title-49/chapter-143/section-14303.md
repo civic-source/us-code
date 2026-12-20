@@ -3,9 +3,9 @@ title: "Section 14303 - Consolidation, merger, and acquisition of control of mot
 usc_title: 49
 usc_section: "14303"
 chapter: 143
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14303"
-generated_at: "2026-12-20T13:11:23.851Z"
+generated_at: "2026-12-20T13:13:07.360Z"
 status: "active"
 ---
 

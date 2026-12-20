@@ -3,9 +3,9 @@ title: "Section 551a - Cooperation by Secretary of Agriculture with States and p
 usc_title: 16
 usc_section: "551a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 551a"
-generated_at: "2026-12-20T13:10:46.095Z"
+generated_at: "2026-12-20T13:12:29.313Z"
 status: "active"
 ---
 

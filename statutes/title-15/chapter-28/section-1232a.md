@@ -3,9 +3,9 @@ title: "Section 1232a - Repealed. Pub. L. 92–178, title IV, § 401(g)(7)(A), D
 usc_title: 15
 usc_section: "1232a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1232a"
-generated_at: "2026-12-20T13:10:38.836Z"
+generated_at: "2026-12-20T13:12:22.113Z"
 status: "repealed"
 ---
 

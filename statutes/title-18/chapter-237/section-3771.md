@@ -3,9 +3,9 @@ title: "Section 3771 - Crime victims’ rights"
 usc_title: 18
 usc_section: "3771"
 chapter: 237
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3771"
-generated_at: "2026-12-20T13:10:41.471Z"
+generated_at: "2026-12-20T13:12:24.864Z"
 status: "active"
 ---
 

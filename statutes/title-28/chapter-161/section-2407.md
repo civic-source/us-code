@@ -3,9 +3,9 @@ title: "Section 2407 - Delinquents for public money; judgment at return term; co
 usc_title: 28
 usc_section: "2407"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2407"
-generated_at: "2026-12-20T13:10:54.149Z"
+generated_at: "2026-12-20T13:12:37.544Z"
 status: "active"
 ---
 

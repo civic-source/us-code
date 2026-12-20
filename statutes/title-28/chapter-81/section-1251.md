@@ -3,9 +3,9 @@ title: "Section 1251 - Original jurisdiction"
 usc_title: 28
 usc_section: "1251"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1251"
-generated_at: "2026-12-20T13:10:54.079Z"
+generated_at: "2026-12-20T13:12:37.475Z"
 status: "active"
 ---
 

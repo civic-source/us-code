@@ -3,9 +3,9 @@ title: "Section 707 - Reservation of mineral rights"
 usc_title: 30
 usc_section: "707"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 707"
-generated_at: "2026-12-20T13:10:55.418Z"
+generated_at: "2026-12-20T13:12:36.891Z"
 status: "active"
 ---
 

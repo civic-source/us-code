@@ -3,9 +3,9 @@ title: "Section 661f - Effect on other laws"
 usc_title: 2
 usc_section: "661f"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 661f"
-generated_at: "2026-12-20T13:10:23.479Z"
+generated_at: "2026-12-20T13:12:07.098Z"
 status: "active"
 ---
 

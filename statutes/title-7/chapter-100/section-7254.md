@@ -3,9 +3,9 @@ title: "Section 7254 - Effect on fluid milk standards in State of California"
 usc_title: 7
 usc_section: "7254"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7254"
-generated_at: "2026-12-20T13:10:29.042Z"
+generated_at: "2026-12-20T13:12:12.765Z"
 status: "active"
 ---
 

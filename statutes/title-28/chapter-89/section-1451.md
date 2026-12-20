@@ -3,9 +3,9 @@ title: "Section 1451 - Definitions"
 usc_title: 28
 usc_section: "1451"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1451"
-generated_at: "2026-12-20T13:10:54.100Z"
+generated_at: "2026-12-20T13:12:37.492Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 924 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17,
 usc_title: 22
 usc_section: "924"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 924"
-generated_at: "2026-12-20T13:10:51.648Z"
+generated_at: "2026-12-20T13:12:34.820Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1611 - Native land selections"
 usc_title: 43
 usc_section: "1611"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1611"
-generated_at: "2026-12-20T13:11:09.415Z"
+generated_at: "2026-12-20T13:12:52.570Z"
 status: "active"
 ---
 

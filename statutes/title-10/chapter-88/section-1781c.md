@@ -3,9 +3,9 @@ title: "Section 1781c - Office of Special Needs"
 usc_title: 10
 usc_section: "1781c"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1781c"
-generated_at: "2026-12-20T13:10:32.638Z"
+generated_at: "2026-12-20T13:12:16.100Z"
 status: "active"
 ---
 

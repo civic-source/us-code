@@ -3,9 +3,9 @@ title: "Section 2412 - Limitation on foreign assistance appropriations"
 usc_title: 22
 usc_section: "2412"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2412"
-generated_at: "2026-12-20T13:10:51.833Z"
+generated_at: "2026-12-20T13:12:35.028Z"
 status: "active"
 ---
 

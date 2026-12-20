@@ -3,9 +3,9 @@ title: "Section 1305 - Notices of change of address"
 usc_title: 8
 usc_section: "1305"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1305"
-generated_at: "2026-12-20T13:10:26.660Z"
+generated_at: "2026-12-20T13:12:10.233Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3 - Duties of United States Bureau of Mines"
 usc_title: 30
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 3"
-generated_at: "2026-12-20T13:10:55.384Z"
+generated_at: "2026-12-20T13:12:36.854Z"
 status: "active"
 ---
 

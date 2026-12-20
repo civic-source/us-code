@@ -3,9 +3,9 @@ title: "Section 20237 - Numbers to be recommended for promotion"
 usc_title: 10
 usc_section: "20237"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20237"
-generated_at: "2026-12-20T13:10:33.397Z"
+generated_at: "2026-12-20T13:12:16.876Z"
 status: "active"
 ---
 

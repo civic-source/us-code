@@ -3,9 +3,9 @@ title: "Section 1807 - Grants to tribally controlled colleges or universities"
 usc_title: 25
 usc_section: "1807"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1807"
-generated_at: "2026-12-20T13:10:48.680Z"
+generated_at: "2026-12-20T13:12:33.302Z"
 status: "active"
 ---
 

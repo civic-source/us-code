@@ -3,9 +3,9 @@ title: "Section 3314 - Registers; preference eligibles who resigned"
 usc_title: 5
 usc_section: "3314"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3314"
-generated_at: "2026-12-20T13:10:24.675Z"
+generated_at: "2026-12-20T13:12:08.240Z"
 status: "active"
 ---
 

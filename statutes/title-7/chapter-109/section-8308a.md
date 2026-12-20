@@ -3,9 +3,9 @@ title: "Section 8308a - Animal disease prevention and management"
 usc_title: 7
 usc_section: "8308a"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8308a"
-generated_at: "2026-12-20T13:10:29.096Z"
+generated_at: "2026-12-20T13:12:12.821Z"
 status: "active"
 ---
 

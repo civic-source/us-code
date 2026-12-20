@@ -3,9 +3,9 @@ title: "Section 305b - Rules and regulations; submission to Secretary of the Int
 usc_title: 25
 usc_section: "305b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 305b"
-generated_at: "2026-12-20T13:10:48.577Z"
+generated_at: "2026-12-20T13:12:33.202Z"
 status: "active"
 ---
 

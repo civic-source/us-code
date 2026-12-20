@@ -3,9 +3,9 @@ title: "Section 819 - Art. 19. Jurisdiction of special courts-martial"
 usc_title: 10
 usc_section: "819"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 819"
-generated_at: "2026-12-20T13:10:32.358Z"
+generated_at: "2026-12-20T13:12:15.822Z"
 status: "active"
 ---
 

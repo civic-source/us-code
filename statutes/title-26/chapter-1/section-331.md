@@ -3,9 +3,9 @@ title: "Section 331 - Gain or loss to shareholder in corporate liquidations"
 usc_title: 26
 usc_section: "331"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 331"
-generated_at: "2026-12-20T13:10:58.482Z"
+generated_at: "2026-12-20T13:12:41.988Z"
 status: "active"
 ---
 

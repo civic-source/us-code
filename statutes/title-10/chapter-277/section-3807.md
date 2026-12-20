@@ -3,9 +3,9 @@ title: "Section 3807 - Vesting of title in the United States"
 usc_title: 10
 usc_section: "3807"
 chapter: 277
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3807"
-generated_at: "2026-12-20T13:10:32.941Z"
+generated_at: "2026-12-20T13:12:16.423Z"
 status: "active"
 ---
 

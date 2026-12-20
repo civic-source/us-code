@@ -3,9 +3,9 @@ title: "Section 720c - Pipeline expansion"
 usc_title: 15
 usc_section: "720c"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 720c"
-generated_at: "2026-12-20T13:10:38.799Z"
+generated_at: "2026-12-20T13:12:22.077Z"
 status: "active"
 ---
 

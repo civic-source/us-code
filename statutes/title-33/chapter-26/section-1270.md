@@ -3,9 +3,9 @@ title: "Section 1270 - Patrick Leahy Lake Champlain Basin Program"
 usc_title: 33
 usc_section: "1270"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1270"
-generated_at: "2026-12-20T13:11:03.010Z"
+generated_at: "2026-12-20T13:12:46.510Z"
 status: "active"
 ---
 

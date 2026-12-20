@@ -3,9 +3,9 @@ title: "Section 5854 - Exportation of firearms exempt from transfer tax"
 usc_title: 26
 usc_section: "5854"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5854"
-generated_at: "2026-12-20T13:10:59.157Z"
+generated_at: "2026-12-20T13:12:42.618Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13904 - Registration of brokers"
 usc_title: 49
 usc_section: "13904"
 chapter: 139
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13904"
-generated_at: "2026-12-20T13:11:23.847Z"
+generated_at: "2026-12-20T13:13:07.355Z"
 status: "active"
 ---
 

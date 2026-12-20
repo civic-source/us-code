@@ -3,9 +3,9 @@ title: "Section 9058c - Emergency rental assistance"
 usc_title: 15
 usc_section: "9058c"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9058c"
-generated_at: "2026-12-20T13:10:39.131Z"
+generated_at: "2026-12-20T13:12:22.411Z"
 status: "active"
 ---
 

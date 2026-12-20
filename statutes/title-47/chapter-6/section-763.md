@@ -3,9 +3,9 @@ title: "Section 763 - General criteria to ensure a pro-competitive privatization
 usc_title: 47
 usc_section: "763"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 763"
-generated_at: "2026-12-20T13:11:22.398Z"
+generated_at: "2026-12-20T13:13:03.548Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 669b - Authorization of appropriations"
 usc_title: 16
 usc_section: "669b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 669b"
-generated_at: "2026-12-20T13:10:46.138Z"
+generated_at: "2026-12-20T13:12:29.355Z"
 status: "active"
 ---
 

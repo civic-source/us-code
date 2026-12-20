@@ -3,9 +3,9 @@ title: "Section 162 - Trade or business expenses"
 usc_title: 26
 usc_section: "162"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 162"
-generated_at: "2026-12-20T13:10:58.360Z"
+generated_at: "2026-12-20T13:12:41.870Z"
 status: "active"
 ---
 

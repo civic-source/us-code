@@ -3,9 +3,9 @@ title: "Section 238p - Recommendations and guidelines regarding automated extern
 usc_title: 42
 usc_section: "238p"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 238p"
-generated_at: "2026-12-20T13:11:15.294Z"
+generated_at: "2026-12-20T13:12:58.762Z"
 status: "active"
 ---
 

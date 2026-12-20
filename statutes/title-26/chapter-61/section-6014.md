@@ -3,9 +3,9 @@ title: "Section 6014 - Income tax return—tax not computed by taxpayer"
 usc_title: 26
 usc_section: "6014"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6014"
-generated_at: "2026-12-20T13:10:59.162Z"
+generated_at: "2026-12-20T13:12:42.624Z"
 status: "active"
 ---
 

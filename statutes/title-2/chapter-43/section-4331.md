@@ -3,9 +3,9 @@ title: "Section 4331 - Computation of compensation for stenographic assistance o
 usc_title: 2
 usc_section: "4331"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4331"
-generated_at: "2026-12-20T13:10:23.570Z"
+generated_at: "2026-12-20T13:12:07.182Z"
 status: "active"
 ---
 

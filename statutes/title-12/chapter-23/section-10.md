@@ -3,9 +3,9 @@ title: "Section 10 - Funding for guarantee; reserves of Corporation"
 usc_title: 12
 usc_section: "10"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 10"
-generated_at: "2026-12-20T13:10:36.888Z"
+generated_at: "2026-12-20T13:12:20.315Z"
 status: "active"
 ---
 

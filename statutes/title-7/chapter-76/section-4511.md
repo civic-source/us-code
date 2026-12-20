@@ -3,9 +3,9 @@ title: "Section 4511 - Investigations; power to subpena and take oaths and affir
 usc_title: 7
 usc_section: "4511"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4511"
-generated_at: "2026-12-20T13:10:28.967Z"
+generated_at: "2026-12-20T13:12:12.685Z"
 status: "active"
 ---
 

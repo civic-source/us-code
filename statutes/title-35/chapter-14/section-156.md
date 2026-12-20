@@ -3,9 +3,9 @@ title: "Section 156 - Extension of patent term"
 usc_title: 35
 usc_section: "156"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 156"
-generated_at: "2026-12-20T13:11:00.835Z"
+generated_at: "2026-12-20T13:12:44.474Z"
 status: "active"
 ---
 

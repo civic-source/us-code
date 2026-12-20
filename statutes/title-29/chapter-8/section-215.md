@@ -3,9 +3,9 @@ title: "Section 215 - Prohibited acts; prima facie evidence"
 usc_title: 29
 usc_section: "215"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 215"
-generated_at: "2026-12-20T13:10:54.802Z"
+generated_at: "2026-12-20T13:12:38.746Z"
 status: "active"
 ---
 

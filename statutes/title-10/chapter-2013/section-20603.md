@@ -3,9 +3,9 @@ title: "Section 20603 - Enlisted members: voluntary retirement for length of ser
 usc_title: 10
 usc_section: "20603"
 chapter: 2013
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20603"
-generated_at: "2026-12-20T13:10:33.401Z"
+generated_at: "2026-12-20T13:12:16.881Z"
 status: "active"
 ---
 

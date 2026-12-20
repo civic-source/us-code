@@ -3,9 +3,9 @@ title: "Section 50 - Grants to States or corporations not to include mineral lan
 usc_title: 30
 usc_section: "50"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 50"
-generated_at: "2026-12-20T13:10:55.391Z"
+generated_at: "2026-12-20T13:12:36.860Z"
 status: "active"
 ---
 

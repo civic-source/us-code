@@ -3,9 +3,9 @@ title: "Section 2128 - Recall to active duty with consent of officer"
 usc_title: 14
 usc_section: "2128"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2128"
-generated_at: "2026-12-20T13:10:35.375Z"
+generated_at: "2026-12-20T13:12:18.519Z"
 status: "active"
 ---
 

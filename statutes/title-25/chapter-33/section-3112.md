@@ -3,9 +3,9 @@ title: "Section 3112 - Alaska Native technical assistance program"
 usc_title: 25
 usc_section: "3112"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3112"
-generated_at: "2026-12-20T13:10:48.727Z"
+generated_at: "2026-12-20T13:12:33.348Z"
 status: "active"
 ---
 

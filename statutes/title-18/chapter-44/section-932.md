@@ -3,9 +3,9 @@ title: "Section 932 - Straw purchasing of firearms"
 usc_title: 18
 usc_section: "932"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 932"
-generated_at: "2026-12-20T13:10:41.289Z"
+generated_at: "2026-12-20T13:12:24.681Z"
 status: "active"
 ---
 

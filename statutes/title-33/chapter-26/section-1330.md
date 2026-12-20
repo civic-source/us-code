@@ -3,9 +3,9 @@ title: "Section 1330 - National estuary program"
 usc_title: 33
 usc_section: "1330"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1330"
-generated_at: "2026-12-20T13:11:03.049Z"
+generated_at: "2026-12-20T13:12:46.568Z"
 status: "active"
 ---
 

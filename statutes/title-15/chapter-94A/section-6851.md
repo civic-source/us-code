@@ -3,9 +3,9 @@ title: "Section 6851 - Civil action relating to disclosure of intimate images"
 usc_title: 15
 usc_section: "6851"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6851"
-generated_at: "2026-12-20T13:10:39.073Z"
+generated_at: "2026-12-20T13:12:22.351Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70901 - Organization"
 usc_title: 36
 usc_section: "70901"
 chapter: 709
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70901"
-generated_at: "2026-12-20T13:11:04.997Z"
+generated_at: "2026-12-20T13:12:48.758Z"
 status: "active"
 ---
 

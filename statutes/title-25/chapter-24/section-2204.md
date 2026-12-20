@@ -3,9 +3,9 @@ title: "Section 2204 - Purchase of trust or restricted or controlled lands at no
 usc_title: 25
 usc_section: "2204"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2204"
-generated_at: "2026-12-20T13:10:48.696Z"
+generated_at: "2026-12-20T13:12:33.317Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7707 - Congressional and public notification of candidate countr
 usc_title: 22
 usc_section: "7707"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7707"
-generated_at: "2026-12-20T13:10:52.138Z"
+generated_at: "2026-12-20T13:12:35.326Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 932 - Repealed. Pub. L. 94–579, title VII, § 706(a), Oct. 21,
 usc_title: 43
 usc_section: "932"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 932"
-generated_at: "2026-12-20T13:11:09.367Z"
+generated_at: "2026-12-20T13:12:52.522Z"
 status: "repealed"
 ---
 

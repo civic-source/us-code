@@ -3,9 +3,9 @@ title: "Section 624 - Limitation on imports; authority of President"
 usc_title: 7
 usc_section: "624"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 624"
-generated_at: "2026-12-20T13:10:28.627Z"
+generated_at: "2026-12-20T13:12:12.326Z"
 status: "active"
 ---
 

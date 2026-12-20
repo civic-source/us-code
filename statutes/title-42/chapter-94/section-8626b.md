@@ -3,9 +3,9 @@ title: "Section 8626b - Residential Energy Assistance Challenge option (R.E.A.Ch
 usc_title: 42
 usc_section: "8626b"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8626b"
-generated_at: "2026-12-20T13:11:17.517Z"
+generated_at: "2026-12-20T13:13:00.886Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 936 - Confidentiality of medical quality assurance records; qual
 usc_title: 14
 usc_section: "936"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 936"
-generated_at: "2026-12-20T13:10:35.354Z"
+generated_at: "2026-12-20T13:12:18.497Z"
 status: "active"
 ---
 

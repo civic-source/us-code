@@ -3,9 +3,9 @@ title: "Section 521 - Repealed. Pub. L. 88–665, title VI, § 602, Oct. 16, 196
 usc_title: 20
 usc_section: "521"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 521"
-generated_at: "2026-12-20T13:10:43.757Z"
+generated_at: "2026-12-20T13:12:27.104Z"
 status: "repealed"
 ---
 

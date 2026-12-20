@@ -3,9 +3,9 @@ title: "Section 256f - Designated dental health professional shortage area"
 usc_title: 42
 usc_section: "256f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 256f"
-generated_at: "2026-12-20T13:11:15.409Z"
+generated_at: "2026-12-20T13:12:58.852Z"
 status: "active"
 ---
 

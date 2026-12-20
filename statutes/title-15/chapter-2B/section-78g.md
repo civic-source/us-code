@@ -3,9 +3,9 @@ title: "Section 78g - Margin requirements"
 usc_title: 15
 usc_section: "78g"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78g"
-generated_at: "2026-12-20T13:10:38.507Z"
+generated_at: "2026-12-20T13:12:21.836Z"
 status: "active"
 ---
 

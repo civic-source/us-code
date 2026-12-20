@@ -3,9 +3,9 @@ title: "Section 47124a - Accessibility of certain flight data"
 usc_title: 49
 usc_section: "47124a"
 chapter: 471
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47124a"
-generated_at: "2026-12-20T13:11:24.276Z"
+generated_at: "2026-12-20T13:13:07.780Z"
 status: "active"
 ---
 

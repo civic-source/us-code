@@ -3,9 +3,9 @@ title: "Section 9819 - Maintenance of price comparison tool"
 usc_title: 26
 usc_section: "9819"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9819"
-generated_at: "2026-12-20T13:10:59.435Z"
+generated_at: "2026-12-20T13:12:42.890Z"
 status: "active"
 ---
 

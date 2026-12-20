@@ -3,9 +3,9 @@ title: "Section 6424 - Repealed. Pub. L. 97–424, title V, § 515(b)(5), Jan. 6
 usc_title: 26
 usc_section: "6424"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6424"
-generated_at: "2026-12-20T13:10:59.265Z"
+generated_at: "2026-12-20T13:12:42.724Z"
 status: "repealed"
 ---
 

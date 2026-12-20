@@ -3,9 +3,9 @@ title: "Section 4659 - Prohibition on contracting with entities that comply with
 usc_title: 10
 usc_section: "4659"
 chapter: 363
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4659"
-generated_at: "2026-12-20T13:10:33.006Z"
+generated_at: "2026-12-20T13:12:16.485Z"
 status: "active"
 ---
 

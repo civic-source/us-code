@@ -3,9 +3,9 @@ title: "Section 12212 - Officers: Air National Guard of the United States"
 usc_title: 10
 usc_section: "12212"
 chapter: 1205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12212"
-generated_at: "2026-12-20T13:10:33.342Z"
+generated_at: "2026-12-20T13:12:16.817Z"
 status: "active"
 ---
 

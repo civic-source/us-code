@@ -3,9 +3,9 @@ title: "Section 5387 - Directors not liable for acquiescing in appointment of re
 usc_title: 12
 usc_section: "5387"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5387"
-generated_at: "2026-12-20T13:10:37.005Z"
+generated_at: "2026-12-20T13:12:20.435Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 45W - Credit for qualified commercial clean vehicles"
 usc_title: 26
 usc_section: "45W"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45W"
-generated_at: "2026-12-20T13:10:58.227Z"
+generated_at: "2026-12-20T13:12:41.741Z"
 status: "active"
 ---
 

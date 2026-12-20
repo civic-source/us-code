@@ -3,9 +3,9 @@ title: "Section 883b - Omitted"
 usc_title: 25
 usc_section: "883b"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 883b"
-generated_at: "2026-12-20T13:10:48.618Z"
+generated_at: "2026-12-20T13:12:33.242Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 190305 - Governing body"
 usc_title: 36
 usc_section: "190305"
 chapter: 1903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 190305"
-generated_at: "2026-12-20T13:11:05.065Z"
+generated_at: "2026-12-20T13:12:48.824Z"
 status: "active"
 ---
 

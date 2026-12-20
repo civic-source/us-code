@@ -3,9 +3,9 @@ title: "Section 222e - Programs, projects, and activities that were internally c
 usc_title: 10
 usc_section: "222e"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 222e"
-generated_at: "2026-12-20T13:10:32.200Z"
+generated_at: "2026-12-20T13:12:15.678Z"
 status: "active"
 ---
 

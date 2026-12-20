@@ -3,9 +3,9 @@ title: "Section 5902 - State reciprocity of weapons licenses issued to armored c
 usc_title: 15
 usc_section: "5902"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5902"
-generated_at: "2026-12-20T13:10:39.050Z"
+generated_at: "2026-12-20T13:12:22.330Z"
 status: "active"
 ---
 

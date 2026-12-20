@@ -3,9 +3,9 @@ title: "Section 2564a - Provision of assistance for adaptive sports programs: me
 usc_title: 10
 usc_section: "2564a"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2564a"
-generated_at: "2026-12-20T13:10:32.769Z"
+generated_at: "2026-12-20T13:12:16.255Z"
 status: "active"
 ---
 

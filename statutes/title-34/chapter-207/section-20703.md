@@ -3,9 +3,9 @@ title: "Section 20703 - Victim-centered child human trafficking deterrence block
 usc_title: 34
 usc_section: "20703"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20703"
-generated_at: "2026-12-20T13:11:01.606Z"
+generated_at: "2026-12-20T13:12:45.661Z"
 status: "active"
 ---
 

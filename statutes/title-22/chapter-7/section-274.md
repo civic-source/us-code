@@ -3,9 +3,9 @@ title: "Section 274 - International Council of Scientific Unions and Associated 
 usc_title: 22
 usc_section: "274"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 274"
-generated_at: "2026-12-20T13:10:51.581Z"
+generated_at: "2026-12-20T13:12:34.753Z"
 status: "active"
 ---
 

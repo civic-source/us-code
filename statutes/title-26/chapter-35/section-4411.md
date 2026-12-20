@@ -3,9 +3,9 @@ title: "Section 4411 - Imposition of tax"
 usc_title: 26
 usc_section: "4411"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4411"
-generated_at: "2026-12-20T13:10:59.059Z"
+generated_at: "2026-12-20T13:12:42.526Z"
 status: "active"
 ---
 

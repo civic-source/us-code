@@ -3,9 +3,9 @@ title: "Section 624 - Entry of approval on land records"
 usc_title: 43
 usc_section: "624"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 624"
-generated_at: "2026-12-20T13:11:09.352Z"
+generated_at: "2026-12-20T13:12:52.510Z"
 status: "active"
 ---
 

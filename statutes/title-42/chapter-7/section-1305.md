@@ -3,9 +3,9 @@ title: "Section 1305 - Short title of chapter"
 usc_title: 42
 usc_section: "1305"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1305"
-generated_at: "2026-12-20T13:11:15.994Z"
+generated_at: "2026-12-20T13:12:59.460Z"
 status: "active"
 ---
 

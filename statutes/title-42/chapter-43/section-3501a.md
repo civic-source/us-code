@@ -3,9 +3,9 @@ title: "Section 3501a - Additional Assistant Secretaries"
 usc_title: 42
 usc_section: "3501a"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3501a"
-generated_at: "2026-12-20T13:11:17.011Z"
+generated_at: "2026-12-20T13:13:00.403Z"
 status: "active"
 ---
 

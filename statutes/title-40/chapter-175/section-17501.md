@@ -3,9 +3,9 @@ title: "Section 17501 - Definitions"
 usc_title: 40
 usc_section: "17501"
 chapter: 175
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17501"
-generated_at: "2026-12-20T13:11:07.306Z"
+generated_at: "2026-12-20T13:12:50.540Z"
 status: "active"
 ---
 

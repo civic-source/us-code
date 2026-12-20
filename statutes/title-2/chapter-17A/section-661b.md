@@ -3,9 +3,9 @@ title: "Section 661b - OMB and CBO analysis, coordination, and review"
 usc_title: 2
 usc_section: "661b"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 661b"
-generated_at: "2026-12-20T13:10:23.478Z"
+generated_at: "2026-12-20T13:12:07.097Z"
 status: "active"
 ---
 

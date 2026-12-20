@@ -3,9 +3,9 @@ title: "Section 2151 - Definitions"
 usc_title: 10
 usc_section: "2151"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2151"
-generated_at: "2026-12-20T13:10:32.669Z"
+generated_at: "2026-12-20T13:12:16.130Z"
 status: "active"
 ---
 

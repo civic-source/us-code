@@ -3,9 +3,9 @@ title: "Section 11261 - Research program"
 usc_title: 42
 usc_section: "11261"
 chapter: 118
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11261"
-generated_at: "2026-12-20T13:11:17.639Z"
+generated_at: "2026-12-20T13:13:01.013Z"
 status: "active"
 ---
 

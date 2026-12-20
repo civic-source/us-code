@@ -3,9 +3,9 @@ title: "Section 4011 - Responsibility of Secretary to account for daily and annu
 usc_title: 25
 usc_section: "4011"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4011"
-generated_at: "2026-12-20T13:10:48.744Z"
+generated_at: "2026-12-20T13:12:33.367Z"
 status: "active"
 ---
 

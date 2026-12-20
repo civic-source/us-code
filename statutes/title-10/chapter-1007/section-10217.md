@@ -3,9 +3,9 @@ title: "Section 10217 - Non-dual status technicians"
 usc_title: 10
 usc_section: "10217"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10217"
-generated_at: "2026-12-20T13:10:33.325Z"
+generated_at: "2026-12-20T13:12:16.798Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 300b - Repealed. Pub. L. 97–35, title XXI, § 2193(b)(1), Aug.
 usc_title: 42
 usc_section: "300b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 300b"
-generated_at: "2026-12-20T13:11:15.607Z"
+generated_at: "2026-12-20T13:12:59.053Z"
 status: "repealed"
 ---
 

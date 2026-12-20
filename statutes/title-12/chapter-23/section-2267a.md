@@ -3,9 +3,9 @@ title: "Section 2267a - Jurisdiction over institution-affiliated parties"
 usc_title: 12
 usc_section: "2267a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2267a"
-generated_at: "2026-12-20T13:10:36.875Z"
+generated_at: "2026-12-20T13:12:20.302Z"
 status: "active"
 ---
 

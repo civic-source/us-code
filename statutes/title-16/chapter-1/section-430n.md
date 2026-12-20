@@ -3,9 +3,9 @@ title: "Section 430n - Repealed. Pub. L. 94–578, title III, § 319(5), Oct. 21
 usc_title: 16
 usc_section: "430n"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 430n"
-generated_at: "2026-12-20T13:10:45.943Z"
+generated_at: "2026-12-20T13:12:29.166Z"
 status: "repealed"
 ---
 

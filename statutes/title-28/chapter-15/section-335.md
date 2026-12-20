@@ -3,9 +3,9 @@ title: "Section 335 - Judicial Conference of the Court of International Trade"
 usc_title: 28
 usc_section: "335"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 335"
-generated_at: "2026-12-20T13:10:54.006Z"
+generated_at: "2026-12-20T13:12:37.403Z"
 status: "active"
 ---
 

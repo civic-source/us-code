@@ -3,9 +3,9 @@ title: "Section 2664 - Repealed. Pub. L. 111–312, title III, § 301(a), Dec. 1
 usc_title: 26
 usc_section: "2664"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2664"
-generated_at: "2026-12-20T13:10:58.958Z"
+generated_at: "2026-12-20T13:12:42.431Z"
 status: "repealed"
 ---
 

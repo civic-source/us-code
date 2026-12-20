@@ -3,9 +3,9 @@ title: "Section 1005 - Army, Air Force, and Space Force: prompt payments require
 usc_title: 37
 usc_section: "1005"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 1005"
-generated_at: "2026-12-20T13:11:05.380Z"
+generated_at: "2026-12-20T13:12:48.285Z"
 status: "active"
 ---
 

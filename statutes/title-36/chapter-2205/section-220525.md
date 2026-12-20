@@ -3,9 +3,9 @@ title: "Section 220525 - Granting sanctions for amateur athletic competitions"
 usc_title: 36
 usc_section: "220525"
 chapter: 2205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 220525"
-generated_at: "2026-12-20T13:11:05.079Z"
+generated_at: "2026-12-20T13:12:48.839Z"
 status: "active"
 ---
 

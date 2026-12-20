@@ -3,9 +3,9 @@ title: "Section 3357 - Financial and administrative controls relating to fraud a
 usc_title: 31
 usc_section: "3357"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3357"
-generated_at: "2026-12-20T13:11:02.180Z"
+generated_at: "2026-12-20T13:12:44.991Z"
 status: "active"
 ---
 

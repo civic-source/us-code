@@ -3,9 +3,9 @@ title: "Section 27 - Mortgage lending business defined"
 usc_title: 18
 usc_section: "27"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 27"
-generated_at: "2026-12-20T13:10:41.215Z"
+generated_at: "2026-12-20T13:12:24.606Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5661 - Program controls for export programs"
 usc_title: 7
 usc_section: "5661"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5661"
-generated_at: "2026-12-20T13:10:28.988Z"
+generated_at: "2026-12-20T13:12:12.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1441 - Financing Corporation"
 usc_title: 12
 usc_section: "1441"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1441"
-generated_at: "2026-12-20T13:10:36.606Z"
+generated_at: "2026-12-20T13:12:20.033Z"
 status: "active"
 ---
 

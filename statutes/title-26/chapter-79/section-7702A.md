@@ -3,9 +3,9 @@ title: "Section 7702A - Modified endowment contract defined"
 usc_title: 26
 usc_section: "7702A"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7702A"
-generated_at: "2026-12-20T13:10:59.386Z"
+generated_at: "2026-12-20T13:12:42.844Z"
 status: "active"
 ---
 

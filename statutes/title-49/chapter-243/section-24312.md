@@ -3,9 +3,9 @@ title: "Section 24312 - Labor standards"
 usc_title: 49
 usc_section: "24312"
 chapter: 243
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24312"
-generated_at: "2026-12-20T13:11:23.919Z"
+generated_at: "2026-12-20T13:13:07.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4037 - Repealed. Pub. L. 100–297, title II, § 2303, Apr. 28, 
 usc_title: 20
 usc_section: "4037"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4037"
-generated_at: "2026-12-20T13:10:44.153Z"
+generated_at: "2026-12-20T13:12:27.427Z"
 status: "repealed"
 ---
 

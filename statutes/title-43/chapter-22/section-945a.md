@@ -3,9 +3,9 @@ title: "Section 945a - Compensation for rights-of-way for certain reclamation pr
 usc_title: 43
 usc_section: "945a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 945a"
-generated_at: "2026-12-20T13:11:09.370Z"
+generated_at: "2026-12-20T13:12:52.524Z"
 status: "active"
 ---
 

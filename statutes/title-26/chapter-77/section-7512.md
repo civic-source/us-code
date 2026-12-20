@@ -3,9 +3,9 @@ title: "Section 7512 - Separate accounting for certain collected taxes, etc."
 usc_title: 26
 usc_section: "7512"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7512"
-generated_at: "2026-12-20T13:10:59.359Z"
+generated_at: "2026-12-20T13:12:42.819Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 22510 - Annual report"
 usc_title: 36
 usc_section: "22510"
 chapter: 225
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22510"
-generated_at: "2026-12-20T13:11:04.967Z"
+generated_at: "2026-12-20T13:12:48.723Z"
 status: "active"
 ---
 

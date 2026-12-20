@@ -3,9 +3,9 @@ title: "Section 3508 - Department of Health and Human Services"
 usc_title: 20
 usc_section: "3508"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3508"
-generated_at: "2026-12-20T13:10:44.143Z"
+generated_at: "2026-12-20T13:12:27.418Z"
 status: "active"
 ---
 

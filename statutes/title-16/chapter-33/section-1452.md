@@ -3,9 +3,9 @@ title: "Section 1452 - Congressional declaration of policy"
 usc_title: 16
 usc_section: "1452"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1452"
-generated_at: "2026-12-20T13:10:46.336Z"
+generated_at: "2026-12-20T13:12:29.555Z"
 status: "active"
 ---
 

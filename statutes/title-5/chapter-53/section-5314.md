@@ -3,9 +3,9 @@ title: "Section 5314 - Positions at level III"
 usc_title: 5
 usc_section: "5314"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5314"
-generated_at: "2026-12-20T13:10:24.734Z"
+generated_at: "2026-12-20T13:12:08.296Z"
 status: "active"
 ---
 

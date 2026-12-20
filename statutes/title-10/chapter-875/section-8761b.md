@@ -3,9 +3,9 @@ title: "Section 8761b - Authority to make grants for purposes of Naval Sea Cadet
 usc_title: 10
 usc_section: "8761b"
 chapter: 875
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8761b"
-generated_at: "2026-12-20T13:10:33.235Z"
+generated_at: "2026-12-20T13:12:16.712Z"
 status: "active"
 ---
 

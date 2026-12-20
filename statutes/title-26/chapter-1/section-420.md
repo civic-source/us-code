@@ -3,9 +3,9 @@ title: "Section 420 - Transfers of excess pension assets to retiree health accou
 usc_title: 26
 usc_section: "420"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 420"
-generated_at: "2026-12-20T13:10:58.607Z"
+generated_at: "2026-12-20T13:12:42.090Z"
 status: "active"
 ---
 

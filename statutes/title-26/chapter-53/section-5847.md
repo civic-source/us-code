@@ -3,9 +3,9 @@ title: "Section 5847 - Effect on other laws"
 usc_title: 26
 usc_section: "5847"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5847"
-generated_at: "2026-12-20T13:10:59.156Z"
+generated_at: "2026-12-20T13:12:42.617Z"
 status: "active"
 ---
 

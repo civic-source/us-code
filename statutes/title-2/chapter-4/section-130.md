@@ -3,9 +3,9 @@ title: "Section 130 - Repealed. Pub. L. 95–391, title I, § 111, Sept. 30, 197
 usc_title: 2
 usc_section: "130"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 130"
-generated_at: "2026-12-20T13:10:23.420Z"
+generated_at: "2026-12-20T13:12:07.044Z"
 status: "repealed"
 ---
 

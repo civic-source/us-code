@@ -3,9 +3,9 @@ title: "Section 1101 - Policy"
 usc_title: 40
 usc_section: "1101"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 1101"
-generated_at: "2026-12-20T13:11:07.220Z"
+generated_at: "2026-12-20T13:12:50.457Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 408 - Order not for payment of money; when effective"
 usc_title: 47
 usc_section: "408"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 408"
-generated_at: "2026-12-20T13:11:22.372Z"
+generated_at: "2026-12-20T13:13:03.523Z"
 status: "active"
 ---
 

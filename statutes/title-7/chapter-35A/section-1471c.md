@@ -3,9 +3,9 @@ title: "Section 1471c - Eligible producers"
 usc_title: 7
 usc_section: "1471c"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1471c"
-generated_at: "2026-12-20T13:10:28.711Z"
+generated_at: "2026-12-20T13:12:12.410Z"
 status: "active"
 ---
 

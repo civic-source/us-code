@@ -3,9 +3,9 @@ title: "Section 2431g - Conservation Agreement"
 usc_title: 22
 usc_section: "2431g"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2431g"
-generated_at: "2026-12-20T13:10:51.840Z"
+generated_at: "2026-12-20T13:12:35.035Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40729 - Reservation of firearms, ammunition, and parts"
 usc_title: 36
 usc_section: "40729"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40729"
-generated_at: "2026-12-20T13:11:04.987Z"
+generated_at: "2026-12-20T13:12:48.748Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8348 - Civil Service Retirement and Disability Fund"
 usc_title: 5
 usc_section: "8348"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8348"
-generated_at: "2026-12-20T13:10:24.927Z"
+generated_at: "2026-12-20T13:12:08.489Z"
 status: "active"
 ---
 

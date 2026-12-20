@@ -3,9 +3,9 @@ title: "Section 166 - HOV facilities"
 usc_title: 23
 usc_section: "166"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 166"
-generated_at: "2026-12-20T13:10:49.160Z"
+generated_at: "2026-12-20T13:12:31.790Z"
 status: "active"
 ---
 

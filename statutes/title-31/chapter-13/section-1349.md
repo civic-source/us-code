@@ -3,9 +3,9 @@ title: "Section 1349 - Adverse personnel actions"
 usc_title: 31
 usc_section: "1349"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1349"
-generated_at: "2026-12-20T13:11:02.148Z"
+generated_at: "2026-12-20T13:12:44.957Z"
 status: "active"
 ---
 

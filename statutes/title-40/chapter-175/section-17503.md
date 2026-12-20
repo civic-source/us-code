@@ -3,9 +3,9 @@ title: "Section 17503 - Data collection"
 usc_title: 40
 usc_section: "17503"
 chapter: 175
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17503"
-generated_at: "2026-12-20T13:11:07.306Z"
+generated_at: "2026-12-20T13:12:50.540Z"
 status: "active"
 ---
 

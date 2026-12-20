@@ -3,9 +3,9 @@ title: "Section 1702 - Presidential authorities"
 usc_title: 50
 usc_section: "1702"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1702"
-generated_at: "2026-12-20T13:11:20.979Z"
+generated_at: "2026-12-20T13:13:05.666Z"
 status: "active"
 ---
 

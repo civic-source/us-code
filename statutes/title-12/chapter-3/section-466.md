@@ -3,9 +3,9 @@ title: "Section 466 - Reserves of banks in dependencies or insular possessions"
 usc_title: 12
 usc_section: "466"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 466"
-generated_at: "2026-12-20T13:10:36.568Z"
+generated_at: "2026-12-20T13:12:19.995Z"
 status: "active"
 ---
 

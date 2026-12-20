@@ -3,9 +3,9 @@ title: "Section 8502 - Sense of Congress regarding need for improved and better 
 usc_title: 7
 usc_section: "8502"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8502"
-generated_at: "2026-12-20T13:10:29.102Z"
+generated_at: "2026-12-20T13:12:12.827Z"
 status: "active"
 ---
 

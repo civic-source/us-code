@@ -3,9 +3,9 @@ title: "Section 3910 - Radio station deemed government station"
 usc_title: 14
 usc_section: "3910"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3910"
-generated_at: "2026-12-20T13:10:35.404Z"
+generated_at: "2026-12-20T13:12:18.550Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 543 - Regulation of rates"
 usc_title: 47
 usc_section: "543"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 543"
-generated_at: "2026-12-20T13:11:22.381Z"
+generated_at: "2026-12-20T13:13:03.530Z"
 status: "active"
 ---
 

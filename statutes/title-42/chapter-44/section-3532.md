@@ -3,9 +3,9 @@ title: "Section 3532 - Establishment of Department"
 usc_title: 42
 usc_section: "3532"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3532"
-generated_at: "2026-12-20T13:11:17.015Z"
+generated_at: "2026-12-20T13:13:00.407Z"
 status: "active"
 ---
 

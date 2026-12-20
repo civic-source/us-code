@@ -3,9 +3,9 @@ title: "Section 1022d - President’s Budget"
 usc_title: 15
 usc_section: "1022d"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1022d"
-generated_at: "2026-12-20T13:10:38.810Z"
+generated_at: "2026-12-20T13:12:22.090Z"
 status: "active"
 ---
 

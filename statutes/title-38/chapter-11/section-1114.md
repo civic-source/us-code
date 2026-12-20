@@ -3,9 +3,9 @@ title: "Section 1114 - Rates of wartime disability compensation"
 usc_title: 38
 usc_section: "1114"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1114"
-generated_at: "2026-12-20T13:11:06.487Z"
+generated_at: "2026-12-20T13:12:49.751Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 54 - Sources of matching funds"
 usc_title: 20
 usc_section: "54"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 54"
-generated_at: "2026-12-20T13:10:43.922Z"
+generated_at: "2026-12-20T13:12:27.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3783 - Technical data: time for contractors to submit justificat
 usc_title: 10
 usc_section: "3783"
 chapter: 275
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3783"
-generated_at: "2026-12-20T13:10:32.938Z"
+generated_at: "2026-12-20T13:12:16.418Z"
 status: "active"
 ---
 

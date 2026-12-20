@@ -3,9 +3,9 @@ title: "Section 16 - Ninth replenishment"
 usc_title: 22
 usc_section: "16"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 16"
-generated_at: "2026-12-20T13:10:51.628Z"
+generated_at: "2026-12-20T13:12:34.798Z"
 status: "active"
 ---
 

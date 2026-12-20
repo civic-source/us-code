@@ -3,9 +3,9 @@ title: "Section 283 - Establishment; purposes; boundaries"
 usc_title: 16
 usc_section: "283"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 283"
-generated_at: "2026-12-20T13:10:45.844Z"
+generated_at: "2026-12-20T13:12:29.062Z"
 status: "active"
 ---
 

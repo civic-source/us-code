@@ -3,9 +3,9 @@ title: "Section 790h - Congressional access to energy information; disclosure by
 usc_title: 15
 usc_section: "790h"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 790h"
-generated_at: "2026-12-20T13:10:38.806Z"
+generated_at: "2026-12-20T13:12:22.086Z"
 status: "active"
 ---
 

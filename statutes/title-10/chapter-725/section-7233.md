@@ -3,9 +3,9 @@ title: "Section 7233 - Requirement of exemplary conduct"
 usc_title: 10
 usc_section: "7233"
 chapter: 725
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7233"
-generated_at: "2026-12-20T13:10:33.097Z"
+generated_at: "2026-12-20T13:12:16.573Z"
 status: "active"
 ---
 

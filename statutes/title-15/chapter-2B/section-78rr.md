@@ -3,9 +3,9 @@ title: "Section 78rr - Data standards for security-based swap reporting"
 usc_title: 15
 usc_section: "78rr"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78rr"
-generated_at: "2026-12-20T13:10:38.605Z"
+generated_at: "2026-12-20T13:12:21.884Z"
 status: "active"
 ---
 

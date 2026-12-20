@@ -3,9 +3,9 @@ title: "Section 808 - Repealed. Pub. L. 92–310, title II, § 227(c), June 6, 1
 usc_title: 22
 usc_section: "808"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 808"
-generated_at: "2026-12-20T13:10:51.646Z"
+generated_at: "2026-12-20T13:12:34.818Z"
 status: "repealed"
 ---
 

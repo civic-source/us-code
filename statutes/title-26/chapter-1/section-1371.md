@@ -3,9 +3,9 @@ title: "Section 1371 - Coordination with subchapter C"
 usc_title: 26
 usc_section: "1371"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1371"
-generated_at: "2026-12-20T13:10:58.896Z"
+generated_at: "2026-12-20T13:12:42.369Z"
 status: "active"
 ---
 

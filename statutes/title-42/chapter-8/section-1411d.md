@@ -3,9 +3,9 @@ title: "Section 1411d - Repealed. Pub. L. 93–383, title II, § 204, Aug. 22, 1
 usc_title: 42
 usc_section: "1411d"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1411d"
-generated_at: "2026-12-20T13:11:16.605Z"
+generated_at: "2026-12-20T13:12:59.988Z"
 status: "repealed"
 ---
 

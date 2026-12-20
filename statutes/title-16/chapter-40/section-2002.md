@@ -3,9 +3,9 @@ title: "Section 2002 - Definitions"
 usc_title: 16
 usc_section: "2002"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2002"
-generated_at: "2026-12-20T13:10:46.404Z"
+generated_at: "2026-12-20T13:12:29.623Z"
 status: "active"
 ---
 

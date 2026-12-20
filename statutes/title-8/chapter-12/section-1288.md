@@ -3,9 +3,9 @@ title: "Section 1288 - Limitations on performance of longshore work by alien cre
 usc_title: 8
 usc_section: "1288"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1288"
-generated_at: "2026-12-20T13:10:26.659Z"
+generated_at: "2026-12-20T13:12:10.232Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 49 - Extension of cooperative work to Puerto Rico"
 usc_title: 43
 usc_section: "49"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 49"
-generated_at: "2026-12-20T13:11:09.277Z"
+generated_at: "2026-12-20T13:12:52.427Z"
 status: "active"
 ---
 

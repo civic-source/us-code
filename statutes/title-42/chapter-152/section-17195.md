@@ -3,9 +3,9 @@ title: "Section 17195 - Geothermal energy production from oil and gas fields and
 usc_title: 42
 usc_section: "17195"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17195"
-generated_at: "2026-12-20T13:11:17.877Z"
+generated_at: "2026-12-20T13:13:01.250Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3771 - Repealed. Pub. L. 107–95, § 5(d)(3), Dec. 21, 2001, 11
 usc_title: 38
 usc_section: "3771"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3771"
-generated_at: "2026-12-20T13:11:06.758Z"
+generated_at: "2026-12-20T13:12:50.013Z"
 status: "repealed"
 ---
 

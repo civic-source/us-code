@@ -3,9 +3,9 @@ title: "Section 513 - Expansion of existing facilities; appropriations; testing 
 usc_title: 50
 usc_section: "513"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 513"
-generated_at: "2026-12-20T13:11:20.918Z"
+generated_at: "2026-12-20T13:13:05.582Z"
 status: "active"
 ---
 

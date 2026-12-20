@@ -3,9 +3,9 @@ title: "Section 1865 - Prior approval for investments in bank service companies"
 usc_title: 12
 usc_section: "1865"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1865"
-generated_at: "2026-12-20T13:10:36.846Z"
+generated_at: "2026-12-20T13:12:20.273Z"
 status: "active"
 ---
 

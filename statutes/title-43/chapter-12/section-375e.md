@@ -3,9 +3,9 @@ title: "Section 375e - Moneys from sale of small tracts covered into reclamation
 usc_title: 43
 usc_section: "375e"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 375e"
-generated_at: "2026-12-20T13:11:09.301Z"
+generated_at: "2026-12-20T13:12:52.454Z"
 status: "active"
 ---
 

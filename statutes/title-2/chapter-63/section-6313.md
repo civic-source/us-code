@@ -3,9 +3,9 @@ title: "Section 6313 - Senators’ Official Personnel and Office Expense Account
 usc_title: 2
 usc_section: "6313"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6313"
-generated_at: "2026-12-20T13:10:23.608Z"
+generated_at: "2026-12-20T13:12:07.219Z"
 status: "active"
 ---
 

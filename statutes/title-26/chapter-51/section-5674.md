@@ -3,9 +3,9 @@ title: "Section 5674 - Penalty for unlawful production or removal of beer"
 usc_title: 26
 usc_section: "5674"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5674"
-generated_at: "2026-12-20T13:10:59.142Z"
+generated_at: "2026-12-20T13:12:42.606Z"
 status: "active"
 ---
 

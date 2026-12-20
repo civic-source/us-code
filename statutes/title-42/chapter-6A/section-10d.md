@@ -3,9 +3,9 @@ title: "Section 10d - National Advisory Committee on Individuals With Disabiliti
 usc_title: 42
 usc_section: "10d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10d"
-generated_at: "2026-12-20T13:11:15.757Z"
+generated_at: "2026-12-20T13:12:59.232Z"
 status: "active"
 ---
 

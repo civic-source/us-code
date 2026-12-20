@@ -3,9 +3,9 @@ title: "Section 4415 - President of Institute"
 usc_title: 20
 usc_section: "4415"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4415"
-generated_at: "2026-12-20T13:10:44.161Z"
+generated_at: "2026-12-20T13:12:27.434Z"
 status: "active"
 ---
 

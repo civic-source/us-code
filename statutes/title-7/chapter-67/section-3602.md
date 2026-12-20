@@ -3,9 +3,9 @@ title: "Section 3602 - Implementation of Agreement"
 usc_title: 7
 usc_section: "3602"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3602"
-generated_at: "2026-12-20T13:10:28.960Z"
+generated_at: "2026-12-20T13:12:12.674Z"
 status: "active"
 ---
 

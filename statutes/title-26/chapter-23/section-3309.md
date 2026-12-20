@@ -3,9 +3,9 @@ title: "Section 3309 - State law coverage of services performed for nonprofit or
 usc_title: 26
 usc_section: "3309"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3309"
-generated_at: "2026-12-20T13:10:59.010Z"
+generated_at: "2026-12-20T13:12:42.478Z"
 status: "active"
 ---
 

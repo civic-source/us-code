@@ -3,9 +3,9 @@ title: "Section 1703 - Broadband DATA maps"
 usc_title: 47
 usc_section: "1703"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1703"
-generated_at: "2026-12-20T13:11:22.430Z"
+generated_at: "2026-12-20T13:13:03.579Z"
 status: "active"
 ---
 

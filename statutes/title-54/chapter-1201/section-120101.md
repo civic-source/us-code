@@ -3,9 +3,9 @@ title: "Section 120101 - Definition of National Heritage Area"
 usc_title: 54
 usc_section: "120101"
 chapter: 1201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 120101"
-generated_at: "2026-12-20T13:11:26.082Z"
+generated_at: "2026-12-20T13:13:09.354Z"
 status: "active"
 ---
 

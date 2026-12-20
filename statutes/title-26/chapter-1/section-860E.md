@@ -3,9 +3,9 @@ title: "Section 860E - Treatment of income in excess of daily accruals on residu
 usc_title: 26
 usc_section: "860E"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 860E"
-generated_at: "2026-12-20T13:10:58.762Z"
+generated_at: "2026-12-20T13:12:42.239Z"
 status: "active"
 ---
 

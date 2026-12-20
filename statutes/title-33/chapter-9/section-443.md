@@ -3,9 +3,9 @@ title: "Section 443 - Permit for dumping; penalty for taking or towing boat or s
 usc_title: 33
 usc_section: "443"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 443"
-generated_at: "2026-12-20T13:11:02.910Z"
+generated_at: "2026-12-20T13:12:46.410Z"
 status: "active"
 ---
 

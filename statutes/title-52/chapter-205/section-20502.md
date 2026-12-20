@@ -3,9 +3,9 @@ title: "Section 20502 - Definitions"
 usc_title: 52
 usc_section: "20502"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20502"
-generated_at: "2026-12-20T13:11:25.604Z"
+generated_at: "2026-12-20T13:13:09.132Z"
 status: "active"
 ---
 

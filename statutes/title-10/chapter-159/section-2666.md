@@ -3,9 +3,9 @@ title: "Section 2666 - Repealed. Pub. L. 108–375, div. B, title XXVIII, § 282
 usc_title: 10
 usc_section: "2666"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2666"
-generated_at: "2026-12-20T13:10:32.791Z"
+generated_at: "2026-12-20T13:12:16.275Z"
 status: "repealed"
 ---
 

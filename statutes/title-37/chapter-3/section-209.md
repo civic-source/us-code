@@ -3,9 +3,9 @@ title: "Section 209 - Members of precommissioning programs"
 usc_title: 37
 usc_section: "209"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 209"
-generated_at: "2026-12-20T13:11:05.290Z"
+generated_at: "2026-12-20T13:12:48.197Z"
 status: "active"
 ---
 

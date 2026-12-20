@@ -3,9 +3,9 @@ title: "Section 83 - Loans by bank on its own stock"
 usc_title: 12
 usc_section: "83"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 83"
-generated_at: "2026-12-20T13:10:36.530Z"
+generated_at: "2026-12-20T13:12:19.956Z"
 status: "active"
 ---
 

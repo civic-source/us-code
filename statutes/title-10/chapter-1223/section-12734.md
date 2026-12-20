@@ -3,9 +3,9 @@ title: "Section 12734 - Time not creditable toward years of service"
 usc_title: 10
 usc_section: "12734"
 chapter: 1223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12734"
-generated_at: "2026-12-20T13:10:33.364Z"
+generated_at: "2026-12-20T13:12:16.836Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5515 - Supervision of very large banks, savings associations, an
 usc_title: 12
 usc_section: "5515"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5515"
-generated_at: "2026-12-20T13:10:37.021Z"
+generated_at: "2026-12-20T13:12:20.452Z"
 status: "active"
 ---
 

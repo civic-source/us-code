@@ -3,9 +3,9 @@ title: "Section 22 - Repealed. Pub. L. 115–271, title VII, § 7065(b), Oct. 24
 usc_title: 42
 usc_section: "22"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 22"
-generated_at: "2026-12-20T13:11:17.139Z"
+generated_at: "2026-12-20T13:13:00.528Z"
 status: "repealed"
 ---
 

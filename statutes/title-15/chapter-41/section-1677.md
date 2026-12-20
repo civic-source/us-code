@@ -3,9 +3,9 @@ title: "Section 1677 - Effect on State laws"
 usc_title: 15
 usc_section: "1677"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1677"
-generated_at: "2026-12-20T13:10:38.888Z"
+generated_at: "2026-12-20T13:12:22.164Z"
 status: "active"
 ---
 

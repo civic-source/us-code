@@ -3,9 +3,9 @@ title: "Section 1322 - Marine sanitation devices; discharges incidental to the n
 usc_title: 33
 usc_section: "1322"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1322"
-generated_at: "2026-12-20T13:11:03.041Z"
+generated_at: "2026-12-20T13:12:46.560Z"
 status: "active"
 ---
 

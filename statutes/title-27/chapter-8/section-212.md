@@ -3,9 +3,9 @@ title: "Section 212 - Omitted"
 usc_title: 27
 usc_section: "212"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 212"
-generated_at: "2026-12-20T13:10:53.480Z"
+generated_at: "2026-12-20T13:12:36.648Z"
 status: "omitted"
 ---
 

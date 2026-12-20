@@ -3,9 +3,9 @@ title: "Section 1459 - Reporting requirements for individuals"
 usc_title: 19
 usc_section: "1459"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1459"
-generated_at: "2026-12-20T13:10:42.223Z"
+generated_at: "2026-12-20T13:12:25.621Z"
 status: "active"
 ---
 

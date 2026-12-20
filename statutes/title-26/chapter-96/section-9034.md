@@ -3,9 +3,9 @@ title: "Section 9034 - Entitlement of eligible candidates to payments"
 usc_title: 26
 usc_section: "9034"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9034"
-generated_at: "2026-12-20T13:10:59.408Z"
+generated_at: "2026-12-20T13:12:42.864Z"
 status: "active"
 ---
 

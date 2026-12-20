@@ -3,9 +3,9 @@ title: "Section 3573 - Micro-purchase threshold"
 usc_title: 10
 usc_section: "3573"
 chapter: 251
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3573"
-generated_at: "2026-12-20T13:10:32.922Z"
+generated_at: "2026-12-20T13:12:16.405Z"
 status: "active"
 ---
 

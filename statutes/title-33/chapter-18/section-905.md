@@ -3,9 +3,9 @@ title: "Section 905 - Exclusiveness of liability"
 usc_title: 33
 usc_section: "905"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 905"
-generated_at: "2026-12-20T13:11:02.978Z"
+generated_at: "2026-12-20T13:12:46.477Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1984 - Agreements with Federated States of Micronesia"
 usc_title: 48
 usc_section: "1984"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1984"
-generated_at: "2026-12-20T13:11:20.197Z"
+generated_at: "2026-12-20T13:13:03.912Z"
 status: "active"
 ---
 

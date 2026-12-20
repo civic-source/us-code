@@ -3,9 +3,9 @@ title: "Section 5001 - Penalties for entering into commerce of imitation firearm
 usc_title: 15
 usc_section: "5001"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5001"
-generated_at: "2026-12-20T13:10:39.041Z"
+generated_at: "2026-12-20T13:12:22.318Z"
 status: "active"
 ---
 

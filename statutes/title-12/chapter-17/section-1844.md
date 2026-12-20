@@ -3,9 +3,9 @@ title: "Section 1844 - Administration"
 usc_title: 12
 usc_section: "1844"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1844"
-generated_at: "2026-12-20T13:10:36.841Z"
+generated_at: "2026-12-20T13:12:20.269Z"
 status: "active"
 ---
 

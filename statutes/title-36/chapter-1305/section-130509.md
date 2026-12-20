@@ -3,9 +3,9 @@ title: "Section 130509 - Records and inspection"
 usc_title: 36
 usc_section: "130509"
 chapter: 1305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 130509"
-generated_at: "2026-12-20T13:11:05.016Z"
+generated_at: "2026-12-20T13:12:48.773Z"
 status: "active"
 ---
 

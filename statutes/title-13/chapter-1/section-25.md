@@ -3,9 +3,9 @@ title: "Section 25 - Duties of supervisors, enumerators, and other employees"
 usc_title: 13
 usc_section: "25"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 25"
-generated_at: "2026-12-20T13:10:35.073Z"
+generated_at: "2026-12-20T13:12:18.138Z"
 status: "active"
 ---
 

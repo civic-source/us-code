@@ -3,9 +3,9 @@ title: "Section 210h - Repealed. Pub. L. 89–183, § 8, Sept. 14, 1965, 79 Stat
 usc_title: 24
 usc_section: "210h"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 210h"
-generated_at: "2026-12-20T13:10:47.942Z"
+generated_at: "2026-12-20T13:12:31.338Z"
 status: "repealed"
 ---
 

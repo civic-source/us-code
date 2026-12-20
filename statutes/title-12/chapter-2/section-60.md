@@ -3,9 +3,9 @@ title: "Section 60 - National bank dividends"
 usc_title: 12
 usc_section: "60"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 60"
-generated_at: "2026-12-20T13:10:36.528Z"
+generated_at: "2026-12-20T13:12:19.955Z"
 status: "active"
 ---
 

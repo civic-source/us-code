@@ -3,9 +3,9 @@ title: "Section 45K - Credit for producing fuel from a nonconventional source"
 usc_title: 26
 usc_section: "45K"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45K"
-generated_at: "2026-12-20T13:10:58.220Z"
+generated_at: "2026-12-20T13:12:41.734Z"
 status: "active"
 ---
 

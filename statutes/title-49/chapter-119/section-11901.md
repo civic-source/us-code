@@ -3,9 +3,9 @@ title: "Section 11901 - General civil penalties"
 usc_title: 49
 usc_section: "11901"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 11901"
-generated_at: "2026-12-20T13:11:23.813Z"
+generated_at: "2026-12-20T13:13:07.345Z"
 status: "active"
 ---
 

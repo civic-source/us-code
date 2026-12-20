@@ -3,9 +3,9 @@ title: "Section 4707 - Barry Goldwater Scholarship and Excellence in Education F
 usc_title: 20
 usc_section: "4707"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4707"
-generated_at: "2026-12-20T13:10:44.169Z"
+generated_at: "2026-12-20T13:12:27.440Z"
 status: "active"
 ---
 

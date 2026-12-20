@@ -3,9 +3,9 @@ title: "Section 1676 - Required consultations"
 usc_title: 19
 usc_section: "1676"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1676"
-generated_at: "2026-12-20T13:10:42.282Z"
+generated_at: "2026-12-20T13:12:25.682Z"
 status: "active"
 ---
 

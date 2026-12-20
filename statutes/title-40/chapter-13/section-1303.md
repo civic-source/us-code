@@ -3,9 +3,9 @@ title: "Section 1303 - Disposition of surplus real property"
 usc_title: 40
 usc_section: "1303"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 1303"
-generated_at: "2026-12-20T13:11:07.221Z"
+generated_at: "2026-12-20T13:12:50.458Z"
 status: "active"
 ---
 

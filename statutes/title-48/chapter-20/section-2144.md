@@ -3,9 +3,9 @@ title: "Section 2144 - Review of activities to ensure compliance with Fiscal Pla
 usc_title: 48
 usc_section: "2144"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2144"
-generated_at: "2026-12-20T13:11:20.203Z"
+generated_at: "2026-12-20T13:13:03.920Z"
 status: "active"
 ---
 

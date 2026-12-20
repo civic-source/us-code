@@ -3,9 +3,9 @@ title: "Section 1721 - Royalty terms and conditions, interest, and penalties"
 usc_title: 30
 usc_section: "1721"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1721"
-generated_at: "2026-12-20T13:10:55.481Z"
+generated_at: "2026-12-20T13:12:36.951Z"
 status: "active"
 ---
 

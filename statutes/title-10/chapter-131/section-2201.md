@@ -3,9 +3,9 @@ title: "Section 2201 - Apportionment of funds: authority for exemption; excepted
 usc_title: 10
 usc_section: "2201"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2201"
-generated_at: "2026-12-20T13:10:32.681Z"
+generated_at: "2026-12-20T13:12:16.142Z"
 status: "active"
 ---
 

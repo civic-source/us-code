@@ -3,9 +3,9 @@ title: "Section 558c - Authorization"
 usc_title: 16
 usc_section: "558c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 558c"
-generated_at: "2026-12-20T13:10:46.098Z"
+generated_at: "2026-12-20T13:12:29.316Z"
 status: "active"
 ---
 

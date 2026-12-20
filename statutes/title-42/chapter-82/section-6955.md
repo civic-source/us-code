@@ -3,9 +3,9 @@ title: "Section 6955 - Marketing policies, establishment; nondiscrimination requ
 usc_title: 42
 usc_section: "6955"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6955"
-generated_at: "2026-12-20T13:11:17.319Z"
+generated_at: "2026-12-20T13:13:00.705Z"
 status: "active"
 ---
 

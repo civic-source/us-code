@@ -3,9 +3,9 @@ title: "Section 343d - Transferred"
 usc_title: 7
 usc_section: "343d"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 343d"
-generated_at: "2026-12-20T13:10:28.589Z"
+generated_at: "2026-12-20T13:12:12.286Z"
 status: "transferred"
 ---
 

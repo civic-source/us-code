@@ -3,9 +3,9 @@ title: "Section 1122 - Supplies for Government establishments"
 usc_title: 44
 usc_section: "1122"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1122"
-generated_at: "2026-12-20T13:11:09.761Z"
+generated_at: "2026-12-20T13:12:52.839Z"
 status: "active"
 ---
 

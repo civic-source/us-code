@@ -3,9 +3,9 @@ title: "Section 831e - Officers and employees; nonpolitical appointment; removal
 usc_title: 16
 usc_section: "831e"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831e"
-generated_at: "2026-12-20T13:10:46.213Z"
+generated_at: "2026-12-20T13:12:29.431Z"
 status: "active"
 ---
 

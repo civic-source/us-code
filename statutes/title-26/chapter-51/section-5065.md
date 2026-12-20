@@ -3,9 +3,9 @@ title: "Section 5065 - Territorial extent of law"
 usc_title: 26
 usc_section: "5065"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5065"
-generated_at: "2026-12-20T13:10:59.118Z"
+generated_at: "2026-12-20T13:12:42.580Z"
 status: "active"
 ---
 

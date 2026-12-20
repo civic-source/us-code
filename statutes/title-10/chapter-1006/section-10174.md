@@ -3,9 +3,9 @@ title: "Section 10174 - Air Force Reserve Command"
 usc_title: 10
 usc_section: "10174"
 chapter: 1006
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10174"
-generated_at: "2026-12-20T13:10:33.322Z"
+generated_at: "2026-12-20T13:12:16.796Z"
 status: "active"
 ---
 

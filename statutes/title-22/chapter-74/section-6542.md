@@ -3,9 +3,9 @@ title: "Section 6542 - Transfer of broadcasting related funds, property, and per
 usc_title: 22
 usc_section: "6542"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6542"
-generated_at: "2026-12-20T13:10:52.093Z"
+generated_at: "2026-12-20T13:12:35.281Z"
 status: "active"
 ---
 

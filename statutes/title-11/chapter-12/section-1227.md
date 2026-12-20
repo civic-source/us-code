@@ -3,9 +3,9 @@ title: "Section 1227 - Effect of confirmation"
 usc_title: 11
 usc_section: "1227"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1227"
-generated_at: "2026-12-20T13:10:35.021Z"
+generated_at: "2026-12-20T13:12:18.840Z"
 status: "active"
 ---
 

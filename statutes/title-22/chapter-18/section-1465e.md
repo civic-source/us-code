@@ -3,9 +3,9 @@ title: "Section 1465e - Compensation for Cuban interference with broadcasting in
 usc_title: 22
 usc_section: "1465e"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1465e"
-generated_at: "2026-12-20T13:10:51.664Z"
+generated_at: "2026-12-20T13:12:34.834Z"
 status: "active"
 ---
 

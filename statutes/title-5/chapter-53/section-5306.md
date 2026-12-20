@@ -3,9 +3,9 @@ title: "Section 5306 - Pay fixed by administrative action"
 usc_title: 5
 usc_section: "5306"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5306"
-generated_at: "2026-12-20T13:10:24.730Z"
+generated_at: "2026-12-20T13:12:08.293Z"
 status: "active"
 ---
 

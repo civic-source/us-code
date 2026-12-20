@@ -3,9 +3,9 @@ title: "Section 5083 - Repealed. Pub. L. 95–510, § 102(b), Oct. 24, 1978, 92 
 usc_title: 42
 usc_section: "5083"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5083"
-generated_at: "2026-12-20T13:11:17.125Z"
+generated_at: "2026-12-20T13:13:00.511Z"
 status: "repealed"
 ---
 

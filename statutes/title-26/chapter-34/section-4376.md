@@ -3,9 +3,9 @@ title: "Section 4376 - Self-insured health plans"
 usc_title: 26
 usc_section: "4376"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4376"
-generated_at: "2026-12-20T13:10:59.058Z"
+generated_at: "2026-12-20T13:12:42.525Z"
 status: "active"
 ---
 

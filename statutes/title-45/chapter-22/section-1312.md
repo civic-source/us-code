@@ -3,9 +3,9 @@ title: "Section 1312 - Public offering"
 usc_title: 45
 usc_section: "1312"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1312"
-generated_at: "2026-12-20T13:11:18.346Z"
+generated_at: "2026-12-20T13:13:01.750Z"
 status: "active"
 ---
 

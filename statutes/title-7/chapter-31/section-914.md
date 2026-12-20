@@ -3,9 +3,9 @@ title: "Section 914 - Separability"
 usc_title: 7
 usc_section: "914"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 914"
-generated_at: "2026-12-20T13:10:28.634Z"
+generated_at: "2026-12-20T13:12:12.331Z"
 status: "active"
 ---
 

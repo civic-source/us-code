@@ -3,9 +3,9 @@ title: "Section 502 - Alteration, removal, or repair of bridge or accessory obst
 usc_title: 33
 usc_section: "502"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 502"
-generated_at: "2026-12-20T13:11:02.923Z"
+generated_at: "2026-12-20T13:12:46.419Z"
 status: "active"
 ---
 

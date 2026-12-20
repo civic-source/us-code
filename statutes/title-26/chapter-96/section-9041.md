@@ -3,9 +3,9 @@ title: "Section 9041 - Judicial review"
 usc_title: 26
 usc_section: "9041"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9041"
-generated_at: "2026-12-20T13:10:59.409Z"
+generated_at: "2026-12-20T13:12:42.864Z"
 status: "active"
 ---
 

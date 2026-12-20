@@ -3,9 +3,9 @@ title: "Section 2144 - Humane standards for animals by United States Government 
 usc_title: 7
 usc_section: "2144"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2144"
-generated_at: "2026-12-20T13:10:28.887Z"
+generated_at: "2026-12-20T13:12:12.598Z"
 status: "active"
 ---
 

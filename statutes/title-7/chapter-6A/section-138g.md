@@ -3,9 +3,9 @@ title: "Section 138g - Public disclosure"
 usc_title: 7
 usc_section: "138g"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 138g"
-generated_at: "2026-12-20T13:10:28.572Z"
+generated_at: "2026-12-20T13:12:12.266Z"
 status: "active"
 ---
 

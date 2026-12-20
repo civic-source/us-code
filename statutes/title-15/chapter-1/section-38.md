@@ -3,9 +3,9 @@ title: "Section 38 - Association of marine insurance companies; application of a
 usc_title: 15
 usc_section: "38"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 38"
-generated_at: "2026-12-20T13:10:38.447Z"
+generated_at: "2026-12-20T13:12:21.783Z"
 status: "active"
 ---
 

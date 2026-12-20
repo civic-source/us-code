@@ -3,9 +3,9 @@ title: "Section 5342 - Nutrition training report"
 usc_title: 7
 usc_section: "5342"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5342"
-generated_at: "2026-12-20T13:10:28.981Z"
+generated_at: "2026-12-20T13:12:12.699Z"
 status: "active"
 ---
 

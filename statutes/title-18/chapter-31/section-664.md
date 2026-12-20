@@ -3,9 +3,9 @@ title: "Section 664 - Theft or embezzlement from employee benefit plan"
 usc_title: 18
 usc_section: "664"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 664"
-generated_at: "2026-12-20T13:10:41.260Z"
+generated_at: "2026-12-20T13:12:24.651Z"
 status: "active"
 ---
 

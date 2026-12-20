@@ -3,9 +3,9 @@ title: "Section 5325 - Performance of duties by clerical assistants of dead or r
 usc_title: 2
 usc_section: "5325"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5325"
-generated_at: "2026-12-20T13:10:23.596Z"
+generated_at: "2026-12-20T13:12:07.208Z"
 status: "active"
 ---
 

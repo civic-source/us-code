@@ -3,9 +3,9 @@ title: "Section 2684b - Strengthening the Chief Information Officer of the Depar
 usc_title: 22
 usc_section: "2684b"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2684b"
-generated_at: "2026-12-20T13:10:51.893Z"
+generated_at: "2026-12-20T13:12:35.088Z"
 status: "active"
 ---
 

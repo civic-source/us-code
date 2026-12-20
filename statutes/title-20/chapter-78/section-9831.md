@@ -3,9 +3,9 @@ title: "Section 9831 - Purpose"
 usc_title: 20
 usc_section: "9831"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9831"
-generated_at: "2026-12-20T13:10:44.314Z"
+generated_at: "2026-12-20T13:12:27.571Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1061 - Survivors of certain Reserve and Guard members"
 usc_title: 10
 usc_section: "1061"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1061"
-generated_at: "2026-12-20T13:10:32.432Z"
+generated_at: "2026-12-20T13:12:15.896Z"
 status: "active"
 ---
 

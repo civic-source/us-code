@@ -3,9 +3,9 @@ title: "Section 1724 - Postage on mail delivered by foreign vessels"
 usc_title: 18
 usc_section: "1724"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1724"
-generated_at: "2026-12-20T13:10:41.339Z"
+generated_at: "2026-12-20T13:12:24.730Z"
 status: "active"
 ---
 

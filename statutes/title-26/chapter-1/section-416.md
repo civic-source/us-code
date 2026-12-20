@@ -3,9 +3,9 @@ title: "Section 416 - Special rules for top-heavy plans"
 usc_title: 26
 usc_section: "416"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 416"
-generated_at: "2026-12-20T13:10:58.600Z"
+generated_at: "2026-12-20T13:12:42.084Z"
 status: "active"
 ---
 

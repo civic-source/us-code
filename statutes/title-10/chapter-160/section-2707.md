@@ -3,9 +3,9 @@ title: "Section 2707 - Environmental restoration projects for environmental resp
 usc_title: 10
 usc_section: "2707"
 chapter: 160
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2707"
-generated_at: "2026-12-20T13:10:32.827Z"
+generated_at: "2026-12-20T13:12:16.311Z"
 status: "active"
 ---
 

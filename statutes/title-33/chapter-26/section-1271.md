@@ -3,9 +3,9 @@ title: "Section 1271 - Sediment survey and monitoring"
 usc_title: 33
 usc_section: "1271"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1271"
-generated_at: "2026-12-20T13:11:03.011Z"
+generated_at: "2026-12-20T13:12:46.511Z"
 status: "active"
 ---
 

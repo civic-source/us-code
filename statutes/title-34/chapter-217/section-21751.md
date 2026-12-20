@@ -3,9 +3,9 @@ title: "Section 21751 - Model power of attorney legislation"
 usc_title: 34
 usc_section: "21751"
 chapter: 217
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 21751"
-generated_at: "2026-12-20T13:11:01.621Z"
+generated_at: "2026-12-20T13:12:45.678Z"
 status: "active"
 ---
 

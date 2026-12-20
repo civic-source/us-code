@@ -3,9 +3,9 @@ title: "Section 1248 - Easements and rights-of-way"
 usc_title: 16
 usc_section: "1248"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1248"
-generated_at: "2026-12-20T13:10:46.285Z"
+generated_at: "2026-12-20T13:12:29.507Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40741 - Definitions"
 usc_title: 34
 usc_section: "40741"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40741"
-generated_at: "2026-12-20T13:11:01.641Z"
+generated_at: "2026-12-20T13:12:45.695Z"
 status: "active"
 ---
 

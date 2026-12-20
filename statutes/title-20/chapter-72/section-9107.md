@@ -3,9 +3,9 @@ title: "Section 9107 - Awards and medals"
 usc_title: 20
 usc_section: "9107"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9107"
-generated_at: "2026-12-20T13:10:44.295Z"
+generated_at: "2026-12-20T13:12:27.551Z"
 status: "active"
 ---
 

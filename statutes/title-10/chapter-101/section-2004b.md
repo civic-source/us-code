@@ -3,9 +3,9 @@ title: "Section 2004b - Detail of commissioned officers as students at schools o
 usc_title: 10
 usc_section: "2004b"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2004b"
-generated_at: "2026-12-20T13:10:32.649Z"
+generated_at: "2026-12-20T13:12:16.109Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4903 - Functions of Committee"
 usc_title: 15
 usc_section: "4903"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4903"
-generated_at: "2026-12-20T13:10:39.040Z"
+generated_at: "2026-12-20T13:12:22.318Z"
 status: "active"
 ---
 

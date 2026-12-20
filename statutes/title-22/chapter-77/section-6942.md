@@ -3,9 +3,9 @@ title: "Section 6942 - Purpose"
 usc_title: 22
 usc_section: "6942"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6942"
-generated_at: "2026-12-20T13:10:52.105Z"
+generated_at: "2026-12-20T13:12:35.295Z"
 status: "active"
 ---
 

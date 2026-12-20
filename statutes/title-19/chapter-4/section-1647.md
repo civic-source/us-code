@@ -3,9 +3,9 @@ title: "Section 1647 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, ef
 usc_title: 19
 usc_section: "1647"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1647"
-generated_at: "2026-12-20T13:10:42.267Z"
+generated_at: "2026-12-20T13:12:25.667Z"
 status: "repealed"
 ---
 

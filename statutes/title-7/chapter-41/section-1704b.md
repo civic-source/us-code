@@ -3,9 +3,9 @@ title: "Section 1704b - Repealed. Pub. L. 97–214, § 7(4), July 12, 1982, 96 S
 usc_title: 7
 usc_section: "1704b"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1704b"
-generated_at: "2026-12-20T13:10:28.759Z"
+generated_at: "2026-12-20T13:12:12.464Z"
 status: "repealed"
 ---
 

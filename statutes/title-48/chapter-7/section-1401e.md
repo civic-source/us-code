@@ -3,9 +3,9 @@ title: "Section 1401e - Repealed. Pub. L. 110–40, § 1(a), June 29, 2007, 121 
 usc_title: 48
 usc_section: "1401e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1401e"
-generated_at: "2026-12-20T13:11:20.106Z"
+generated_at: "2026-12-20T13:13:03.825Z"
 status: "repealed"
 ---
 

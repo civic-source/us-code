@@ -3,9 +3,9 @@ title: "Section 7719 - Methyl bromide"
 usc_title: 7
 usc_section: "7719"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7719"
-generated_at: "2026-12-20T13:10:29.070Z"
+generated_at: "2026-12-20T13:12:12.793Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7485 - Bond to stay assessment and collection"
 usc_title: 26
 usc_section: "7485"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7485"
-generated_at: "2026-12-20T13:10:59.356Z"
+generated_at: "2026-12-20T13:12:42.815Z"
 status: "active"
 ---
 

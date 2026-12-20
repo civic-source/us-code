@@ -3,9 +3,9 @@ title: "Section 6612 - Transfer and allocation of appropriations"
 usc_title: 22
 usc_section: "6612"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6612"
-generated_at: "2026-12-20T13:10:52.095Z"
+generated_at: "2026-12-20T13:12:35.283Z"
 status: "active"
 ---
 

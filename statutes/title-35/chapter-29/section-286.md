@@ -3,9 +3,9 @@ title: "Section 286 - Time limitation on damages"
 usc_title: 35
 usc_section: "286"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 286"
-generated_at: "2026-12-20T13:11:00.845Z"
+generated_at: "2026-12-20T13:12:44.485Z"
 status: "active"
 ---
 

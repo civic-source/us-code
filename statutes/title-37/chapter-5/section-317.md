@@ -3,9 +3,9 @@ title: "Section 317 - Special pay: officers in critical acquisition positions ex
 usc_title: 37
 usc_section: "317"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 317"
-generated_at: "2026-12-20T13:11:05.328Z"
+generated_at: "2026-12-20T13:12:48.237Z"
 status: "active"
 ---
 

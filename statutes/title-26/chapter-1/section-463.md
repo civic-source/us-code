@@ -3,9 +3,9 @@ title: "Section 463 - Repealed. Pub. L. 100–203, title X, § 10201(a), Dec. 22
 usc_title: 26
 usc_section: "463"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 463"
-generated_at: "2026-12-20T13:10:58.646Z"
+generated_at: "2026-12-20T13:12:42.128Z"
 status: "repealed"
 ---
 

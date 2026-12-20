@@ -3,9 +3,9 @@ title: "Section 757c - Approval for activities on land administered by other Fed
 usc_title: 16
 usc_section: "757c"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 757c"
-generated_at: "2026-12-20T13:10:46.177Z"
+generated_at: "2026-12-20T13:12:29.395Z"
 status: "active"
 ---
 

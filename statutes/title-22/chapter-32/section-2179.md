@@ -3,9 +3,9 @@ title: "Section 2179 - Prototype desalting plant"
 usc_title: 22
 usc_section: "2179"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2179"
-generated_at: "2026-12-20T13:10:51.750Z"
+generated_at: "2026-12-20T13:12:34.918Z"
 status: "active"
 ---
 

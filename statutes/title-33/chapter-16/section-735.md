@@ -3,9 +3,9 @@ title: "Section 735 - Marking pierheads in certain lakes"
 usc_title: 33
 usc_section: "735"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 735"
-generated_at: "2026-12-20T13:11:02.961Z"
+generated_at: "2026-12-20T13:12:46.460Z"
 status: "active"
 ---
 

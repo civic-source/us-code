@@ -3,9 +3,9 @@ title: "Section 2815 - State, tribal, and local law enforcement cooperation"
 usc_title: 25
 usc_section: "2815"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2815"
-generated_at: "2026-12-20T13:10:48.720Z"
+generated_at: "2026-12-20T13:12:33.341Z"
 status: "active"
 ---
 

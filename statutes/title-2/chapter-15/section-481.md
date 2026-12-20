@@ -3,9 +3,9 @@ title: "Section 481 - Authorization of appropriations; availability of appropria
 usc_title: 2
 usc_section: "481"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 481"
-generated_at: "2026-12-20T13:10:23.460Z"
+generated_at: "2026-12-20T13:12:07.083Z"
 status: "active"
 ---
 

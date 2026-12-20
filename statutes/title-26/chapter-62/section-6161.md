@@ -3,9 +3,9 @@ title: "Section 6161 - Extension of time for paying tax"
 usc_title: 26
 usc_section: "6161"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6161"
-generated_at: "2026-12-20T13:10:59.221Z"
+generated_at: "2026-12-20T13:12:42.681Z"
 status: "active"
 ---
 

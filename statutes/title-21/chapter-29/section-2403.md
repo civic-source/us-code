@@ -3,9 +3,9 @@ title: "Section 2403 - Criminal penalties and statute of limitations"
 usc_title: 21
 usc_section: "2403"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2403"
-generated_at: "2026-12-20T13:10:50.245Z"
+generated_at: "2026-12-20T13:12:32.686Z"
 status: "active"
 ---
 

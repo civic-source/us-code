@@ -3,9 +3,9 @@ title: "Section 1589a - Extension by President of dates for disposal and other a
 usc_title: 42
 usc_section: "1589a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1589a"
-generated_at: "2026-12-20T13:11:16.701Z"
+generated_at: "2026-12-20T13:13:00.081Z"
 status: "active"
 ---
 

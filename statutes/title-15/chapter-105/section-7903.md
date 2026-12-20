@@ -3,9 +3,9 @@ title: "Section 7903 - Definitions"
 usc_title: 15
 usc_section: "7903"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7903"
-generated_at: "2026-12-20T13:10:39.096Z"
+generated_at: "2026-12-20T13:12:22.376Z"
 status: "active"
 ---
 

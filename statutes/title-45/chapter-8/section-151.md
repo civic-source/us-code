@@ -3,9 +3,9 @@ title: "Section 151 - Definitions; short title"
 usc_title: 45
 usc_section: "151"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 151"
-generated_at: "2026-12-20T13:11:18.277Z"
+generated_at: "2026-12-20T13:13:01.678Z"
 status: "active"
 ---
 

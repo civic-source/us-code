@@ -3,9 +3,9 @@ title: "Section 3625 - Repealed. Pub. L. 109–435, title II, § 201(b), Dec. 20
 usc_title: 39
 usc_section: "3625"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3625"
-generated_at: "2026-12-20T13:11:04.552Z"
+generated_at: "2026-12-20T13:12:47.935Z"
 status: "repealed"
 ---
 

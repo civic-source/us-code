@@ -3,9 +3,9 @@ title: "Section 2185 - Programs to be consistent with programs administered by t
 usc_title: 10
 usc_section: "2185"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2185"
-generated_at: "2026-12-20T13:10:32.676Z"
+generated_at: "2026-12-20T13:12:16.137Z"
 status: "active"
 ---
 

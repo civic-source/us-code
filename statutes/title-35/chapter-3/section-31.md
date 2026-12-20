@@ -3,9 +3,9 @@ title: "Section 31 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(9) [title I
 usc_title: 35
 usc_section: "31"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 31"
-generated_at: "2026-12-20T13:11:00.813Z"
+generated_at: "2026-12-20T13:12:44.441Z"
 status: "repealed"
 ---
 

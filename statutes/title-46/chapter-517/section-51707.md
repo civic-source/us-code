@@ -3,9 +3,9 @@ title: "Section 51707 - Merchant mariner recruitment, training, and retention st
 usc_title: 46
 usc_section: "51707"
 chapter: 517
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51707"
-generated_at: "2026-12-20T13:11:21.949Z"
+generated_at: "2026-12-20T13:13:04.804Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2622 - Taxable amount in case of taxable termination"
 usc_title: 26
 usc_section: "2622"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2622"
-generated_at: "2026-12-20T13:10:58.955Z"
+generated_at: "2026-12-20T13:12:42.428Z"
 status: "active"
 ---
 

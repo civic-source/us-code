@@ -3,9 +3,9 @@ title: "Section 8452 - Repealed. Pub. L. 97–375, title I, § 106(d), Dec. 21, 
 usc_title: 42
 usc_section: "8452"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8452"
-generated_at: "2026-12-20T13:11:17.478Z"
+generated_at: "2026-12-20T13:13:00.879Z"
 status: "repealed"
 ---
 

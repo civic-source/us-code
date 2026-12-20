@@ -3,9 +3,9 @@ title: "Section 3143 - Reports by Government Accountability Office"
 usc_title: 22
 usc_section: "3143"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3143"
-generated_at: "2026-12-20T13:10:51.949Z"
+generated_at: "2026-12-20T13:12:35.141Z"
 status: "active"
 ---
 

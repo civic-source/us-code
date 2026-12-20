@@ -3,9 +3,9 @@ title: "Section 870 - Grants of land in aid of common or public schools; extensi
 usc_title: 43
 usc_section: "870"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 870"
-generated_at: "2026-12-20T13:11:09.365Z"
+generated_at: "2026-12-20T13:12:52.519Z"
 status: "active"
 ---
 

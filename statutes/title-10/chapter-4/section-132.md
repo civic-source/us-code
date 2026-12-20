@@ -3,9 +3,9 @@ title: "Section 132 - Deputy Secretary of Defense"
 usc_title: 10
 usc_section: "132"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 132"
-generated_at: "2026-12-20T13:10:32.155Z"
+generated_at: "2026-12-20T13:12:15.635Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 109 - Limitations on exclusive rights: Effect of transfer of par
 usc_title: 17
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 109"
-generated_at: "2026-12-20T13:10:40.517Z"
+generated_at: "2026-12-20T13:12:23.909Z"
 status: "active"
 ---
 

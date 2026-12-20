@@ -3,9 +3,9 @@ title: "Section 967 - Repealed. Pub. L. 86–723, § 52(4), Sept. 8, 1960, 74 St
 usc_title: 22
 usc_section: "967"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 967"
-generated_at: "2026-12-20T13:10:51.648Z"
+generated_at: "2026-12-20T13:12:34.821Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14706 - Computation of total years of service"
 usc_title: 10
 usc_section: "14706"
 chapter: 1409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14706"
-generated_at: "2026-12-20T13:10:33.376Z"
+generated_at: "2026-12-20T13:12:16.851Z"
 status: "active"
 ---
 

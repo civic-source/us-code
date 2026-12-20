@@ -3,9 +3,9 @@ title: "Section 2991d - Research, demonstration, and pilot projects"
 usc_title: 42
 usc_section: "2991d"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2991d"
-generated_at: "2026-12-20T13:11:16.935Z"
+generated_at: "2026-12-20T13:13:00.331Z"
 status: "active"
 ---
 

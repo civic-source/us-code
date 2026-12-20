@@ -3,9 +3,9 @@ title: "Section 2 - Arbitration"
 usc_title: 20
 usc_section: "2"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2"
-generated_at: "2026-12-20T13:10:43.747Z"
+generated_at: "2026-12-20T13:12:27.094Z"
 status: "active"
 ---
 

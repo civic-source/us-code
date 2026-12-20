@@ -3,9 +3,9 @@ title: "Section 8323 - Officers: 20 years"
 usc_title: 10
 usc_section: "8323"
 chapter: 841
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8323"
-generated_at: "2026-12-20T13:10:33.179Z"
+generated_at: "2026-12-20T13:12:16.655Z"
 status: "active"
 ---
 

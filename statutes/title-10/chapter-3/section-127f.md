@@ -3,9 +3,9 @@ title: "Section 127f - Expenditure of funds for clandestine activities that supp
 usc_title: 10
 usc_section: "127f"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 127f"
-generated_at: "2026-12-20T13:10:32.147Z"
+generated_at: "2026-12-20T13:12:15.626Z"
 status: "active"
 ---
 

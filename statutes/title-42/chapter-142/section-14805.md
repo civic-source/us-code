@@ -3,9 +3,9 @@ title: "Section 14805 - Repealed. Pub. L. 108–194, § 4, Dec. 19, 2003, 117 St
 usc_title: 42
 usc_section: "14805"
 chapter: 142
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14805"
-generated_at: "2026-12-20T13:11:17.782Z"
+generated_at: "2026-12-20T13:13:01.156Z"
 status: "repealed"
 ---
 

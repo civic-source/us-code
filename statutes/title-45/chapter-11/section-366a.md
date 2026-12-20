@@ -3,9 +3,9 @@ title: "Section 366a - Effect of Internal Revenue Code"
 usc_title: 45
 usc_section: "366a"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 366a"
-generated_at: "2026-12-20T13:11:18.313Z"
+generated_at: "2026-12-20T13:13:01.716Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1932 - Repealed. Pub. L. 86–472, ch. II, § 204(k), May 14, 19
 usc_title: 22
 usc_section: "1932"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1932"
-generated_at: "2026-12-20T13:10:51.698Z"
+generated_at: "2026-12-20T13:12:34.867Z"
 status: "repealed"
 ---
 

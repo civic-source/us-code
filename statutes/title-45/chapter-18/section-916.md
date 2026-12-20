@@ -3,9 +3,9 @@ title: "Section 916 - Repealed. Pub. L. 104–88, title III, § 328, Dec. 29, 19
 usc_title: 45
 usc_section: "916"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 916"
-generated_at: "2026-12-20T13:11:18.338Z"
+generated_at: "2026-12-20T13:13:01.742Z"
 status: "repealed"
 ---
 

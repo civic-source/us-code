@@ -3,9 +3,9 @@ title: "Section 12202 - Emerging community development corporation revolving loa
 usc_title: 34
 usc_section: "12202"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12202"
-generated_at: "2026-12-20T13:11:01.563Z"
+generated_at: "2026-12-20T13:12:45.619Z"
 status: "active"
 ---
 

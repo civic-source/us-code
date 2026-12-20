@@ -3,9 +3,9 @@ title: "Section 12710 - Capacity study"
 usc_title: 42
 usc_section: "12710"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12710"
-generated_at: "2026-12-20T13:11:17.728Z"
+generated_at: "2026-12-20T13:13:01.100Z"
 status: "active"
 ---
 

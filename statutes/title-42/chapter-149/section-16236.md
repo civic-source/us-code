@@ -3,9 +3,9 @@ title: "Section 16236 - Research and development into integrating renewable ener
 usc_title: 42
 usc_section: "16236"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16236"
-generated_at: "2026-12-20T13:11:17.824Z"
+generated_at: "2026-12-20T13:13:01.198Z"
 status: "active"
 ---
 

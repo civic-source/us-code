@@ -3,9 +3,9 @@ title: "Section 1978 - Actions under other Federal or State laws unaffected; reg
 usc_title: 12
 usc_section: "1978"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1978"
-generated_at: "2026-12-20T13:10:36.849Z"
+generated_at: "2026-12-20T13:12:20.276Z"
 status: "active"
 ---
 

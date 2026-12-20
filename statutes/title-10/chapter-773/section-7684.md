@@ -3,9 +3,9 @@ title: "Section 7684 - Surplus obsolete ordnance: sale to patriotic organization
 usc_title: 10
 usc_section: "7684"
 chapter: 773
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7684"
-generated_at: "2026-12-20T13:10:33.136Z"
+generated_at: "2026-12-20T13:12:16.612Z"
 status: "active"
 ---
 

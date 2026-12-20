@@ -3,9 +3,9 @@ title: "Section 618m - Effect on existing laws and States’ rights"
 usc_title: 43
 usc_section: "618m"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 618m"
-generated_at: "2026-12-20T13:11:09.346Z"
+generated_at: "2026-12-20T13:12:52.504Z"
 status: "active"
 ---
 

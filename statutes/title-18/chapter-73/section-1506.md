@@ -3,9 +3,9 @@ title: "Section 1506 - Theft or alteration of record or process; false bail"
 usc_title: 18
 usc_section: "1506"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1506"
-generated_at: "2026-12-20T13:10:41.326Z"
+generated_at: "2026-12-20T13:12:24.717Z"
 status: "active"
 ---
 

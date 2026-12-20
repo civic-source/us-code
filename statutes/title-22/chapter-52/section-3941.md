@@ -3,9 +3,9 @@ title: "Section 3941 - General provisions"
 usc_title: 22
 usc_section: "3941"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3941"
-generated_at: "2026-12-20T13:10:51.983Z"
+generated_at: "2026-12-20T13:12:35.174Z"
 status: "active"
 ---
 

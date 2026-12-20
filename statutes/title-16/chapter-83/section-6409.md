@@ -3,9 +3,9 @@ title: "Section 6409 - Coral Reef Disaster Fund"
 usc_title: 16
 usc_section: "6409"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6409"
-generated_at: "2026-12-20T13:10:46.527Z"
+generated_at: "2026-12-20T13:12:29.749Z"
 status: "active"
 ---
 

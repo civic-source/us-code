@@ -3,9 +3,9 @@ title: "Section 1141k - Duration, affidavits and fees"
 usc_title: 15
 usc_section: "1141k"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1141k"
-generated_at: "2026-12-20T13:10:38.830Z"
+generated_at: "2026-12-20T13:12:22.108Z"
 status: "active"
 ---
 

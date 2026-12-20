@@ -3,9 +3,9 @@ title: "Section 51501 - Establishment of Office of Spaceports"
 usc_title: 51
 usc_section: "51501"
 chapter: 515
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 51501"
-generated_at: "2026-12-20T13:11:25.828Z"
+generated_at: "2026-12-20T13:13:09.561Z"
 status: "active"
 ---
 

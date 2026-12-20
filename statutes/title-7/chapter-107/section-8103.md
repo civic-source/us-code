@@ -3,9 +3,9 @@ title: "Section 8103 - Biorefinery, renewable chemical, and biobased product man
 usc_title: 7
 usc_section: "8103"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8103"
-generated_at: "2026-12-20T13:10:29.088Z"
+generated_at: "2026-12-20T13:12:12.813Z"
 status: "active"
 ---
 

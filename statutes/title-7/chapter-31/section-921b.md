@@ -3,9 +3,9 @@ title: "Section 921b - Repealed. Pub. L. 115–334, title VI, § 6602(b)(13), (1
 usc_title: 7
 usc_section: "921b"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 921b"
-generated_at: "2026-12-20T13:10:28.635Z"
+generated_at: "2026-12-20T13:12:12.332Z"
 status: "repealed"
 ---
 

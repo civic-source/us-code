@@ -3,9 +3,9 @@ title: "Section 294r - State health care workforce development grants"
 usc_title: 42
 usc_section: "294r"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 294r"
-generated_at: "2026-12-20T13:11:15.580Z"
+generated_at: "2026-12-20T13:12:59.023Z"
 status: "active"
 ---
 

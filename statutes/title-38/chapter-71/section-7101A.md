@@ -3,9 +3,9 @@ title: "Section 7101A - Members of Board: appointment; pay; performance review"
 usc_title: 38
 usc_section: "7101A"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7101A"
-generated_at: "2026-12-20T13:11:06.813Z"
+generated_at: "2026-12-20T13:12:50.068Z"
 status: "active"
 ---
 

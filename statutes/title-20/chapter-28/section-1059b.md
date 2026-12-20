@@ -3,9 +3,9 @@ title: "Section 1059b - Goals for financial management and academic program"
 usc_title: 20
 usc_section: "1059b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1059b"
-generated_at: "2026-12-20T13:10:43.832Z"
+generated_at: "2026-12-20T13:12:27.154Z"
 status: "active"
 ---
 

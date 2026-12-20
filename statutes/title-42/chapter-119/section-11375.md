@@ -3,9 +3,9 @@ title: "Section 11375 - Responsibilities of recipients"
 usc_title: 42
 usc_section: "11375"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11375"
-generated_at: "2026-12-20T13:11:17.648Z"
+generated_at: "2026-12-20T13:13:01.022Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6071 - Time for filing returns and other documents"
 usc_title: 26
 usc_section: "6071"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6071"
-generated_at: "2026-12-20T13:10:59.195Z"
+generated_at: "2026-12-20T13:12:42.656Z"
 status: "active"
 ---
 

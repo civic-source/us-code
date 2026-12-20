@@ -3,9 +3,9 @@ title: "Section 371 - Retirement on salary; retirement in senior status"
 usc_title: 28
 usc_section: "371"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 371"
-generated_at: "2026-12-20T13:10:54.007Z"
+generated_at: "2026-12-20T13:12:37.404Z"
 status: "active"
 ---
 

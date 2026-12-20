@@ -3,9 +3,9 @@ title: "Section 328 - Rules and regulations"
 usc_title: 25
 usc_section: "328"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 328"
-generated_at: "2026-12-20T13:10:48.580Z"
+generated_at: "2026-12-20T13:12:33.204Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 500f - Evaluations of abilities of armed forces and combatant co
 usc_title: 10
 usc_section: "500f"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 500f"
-generated_at: "2026-12-20T13:10:32.262Z"
+generated_at: "2026-12-20T13:12:15.745Z"
 status: "active"
 ---
 

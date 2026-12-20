@@ -3,9 +3,9 @@ title: "Section 9703 - Observations and modeling for total water prediction"
 usc_title: 15
 usc_section: "9703"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9703"
-generated_at: "2026-12-20T13:10:39.146Z"
+generated_at: "2026-12-20T13:12:22.426Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 685 - Treatment of funeral trusts"
 usc_title: 26
 usc_section: "685"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 685"
-generated_at: "2026-12-20T13:10:58.716Z"
+generated_at: "2026-12-20T13:12:42.195Z"
 status: "active"
 ---
 

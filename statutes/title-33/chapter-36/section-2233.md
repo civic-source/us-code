@@ -3,9 +3,9 @@ title: "Section 2233 - Coordination and scheduling of Federal, State, and local 
 usc_title: 33
 usc_section: "2233"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2233"
-generated_at: "2026-12-20T13:11:03.097Z"
+generated_at: "2026-12-20T13:12:46.619Z"
 status: "active"
 ---
 

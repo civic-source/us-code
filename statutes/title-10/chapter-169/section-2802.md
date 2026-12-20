@@ -3,9 +3,9 @@ title: "Section 2802 - Military construction projects"
 usc_title: 10
 usc_section: "2802"
 chapter: 169
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2802"
-generated_at: "2026-12-20T13:10:32.840Z"
+generated_at: "2026-12-20T13:12:16.326Z"
 status: "active"
 ---
 

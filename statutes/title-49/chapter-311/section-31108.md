@@ -3,9 +3,9 @@ title: "Section 31108 - Motor carrier research and technology program"
 usc_title: 49
 usc_section: "31108"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31108"
-generated_at: "2026-12-20T13:11:23.976Z"
+generated_at: "2026-12-20T13:13:07.476Z"
 status: "active"
 ---
 

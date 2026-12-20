@@ -3,9 +3,9 @@ title: "Section 6706 - Institutes of Tropical Forestry"
 usc_title: 7
 usc_section: "6706"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6706"
-generated_at: "2026-12-20T13:10:29.020Z"
+generated_at: "2026-12-20T13:12:12.738Z"
 status: "active"
 ---
 

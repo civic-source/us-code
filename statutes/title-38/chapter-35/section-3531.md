@@ -3,9 +3,9 @@ title: "Section 3531 - Educational assistance allowance"
 usc_title: 38
 usc_section: "3531"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3531"
-generated_at: "2026-12-20T13:11:06.707Z"
+generated_at: "2026-12-20T13:12:49.963Z"
 status: "active"
 ---
 

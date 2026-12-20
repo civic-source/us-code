@@ -3,9 +3,9 @@ title: "Section 3543 - Postponing a distress warrant proceeding"
 usc_title: 31
 usc_section: "3543"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3543"
-generated_at: "2026-12-20T13:11:02.192Z"
+generated_at: "2026-12-20T13:12:44.999Z"
 status: "active"
 ---
 

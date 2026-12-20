@@ -3,9 +3,9 @@ title: "Section 18236 - Contributions to States; other use permitted by States"
 usc_title: 10
 usc_section: "18236"
 chapter: 1803
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 18236"
-generated_at: "2026-12-20T13:10:33.388Z"
+generated_at: "2026-12-20T13:12:16.869Z"
 status: "active"
 ---
 

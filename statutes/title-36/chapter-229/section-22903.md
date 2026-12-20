@@ -3,9 +3,9 @@ title: "Section 22903 - Purposes"
 usc_title: 36
 usc_section: "22903"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22903"
-generated_at: "2026-12-20T13:11:04.969Z"
+generated_at: "2026-12-20T13:12:48.725Z"
 status: "active"
 ---
 

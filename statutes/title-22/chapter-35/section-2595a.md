@@ -3,9 +3,9 @@ title: "Section 2595a - Policy coordination concerning implementation of on-site
 usc_title: 22
 usc_section: "2595a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2595a"
-generated_at: "2026-12-20T13:10:51.866Z"
+generated_at: "2026-12-20T13:12:35.060Z"
 status: "active"
 ---
 

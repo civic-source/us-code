@@ -3,9 +3,9 @@ title: "Section 1928 - Cadets; degree of bachelor of science"
 usc_title: 14
 usc_section: "1928"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1928"
-generated_at: "2026-12-20T13:10:35.365Z"
+generated_at: "2026-12-20T13:12:18.512Z"
 status: "active"
 ---
 

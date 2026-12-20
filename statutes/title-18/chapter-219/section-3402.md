@@ -3,9 +3,9 @@ title: "Section 3402 - Rules of procedure, practice and appeal 1 1 Section catch
 usc_title: 18
 usc_section: "3402"
 chapter: 219
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3402"
-generated_at: "2026-12-20T13:10:41.440Z"
+generated_at: "2026-12-20T13:12:24.832Z"
 status: "active"
 ---
 

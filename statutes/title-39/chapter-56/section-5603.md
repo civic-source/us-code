@@ -3,9 +3,9 @@ title: "Section 5603 - Transportation of mail by vessel as freight or express"
 usc_title: 39
 usc_section: "5603"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 5603"
-generated_at: "2026-12-20T13:11:04.563Z"
+generated_at: "2026-12-20T13:12:47.944Z"
 status: "active"
 ---
 

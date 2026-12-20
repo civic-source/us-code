@@ -3,9 +3,9 @@ title: "Section 3002 - Ownership"
 usc_title: 25
 usc_section: "3002"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3002"
-generated_at: "2026-12-20T13:10:48.721Z"
+generated_at: "2026-12-20T13:12:33.342Z"
 status: "active"
 ---
 

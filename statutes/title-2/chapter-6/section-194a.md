@@ -3,9 +3,9 @@ title: "Section 194a - Request by Congressional committees to officers or employ
 usc_title: 2
 usc_section: "194a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 194a"
-generated_at: "2026-12-20T13:10:23.444Z"
+generated_at: "2026-12-20T13:12:07.063Z"
 status: "active"
 ---
 

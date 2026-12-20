@@ -3,9 +3,9 @@ title: "Section 2430g - Americas Framework Agreements"
 usc_title: 22
 usc_section: "2430g"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2430g"
-generated_at: "2026-12-20T13:10:51.838Z"
+generated_at: "2026-12-20T13:12:35.033Z"
 status: "active"
 ---
 

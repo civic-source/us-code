@@ -3,9 +3,9 @@ title: "Section 35 - Organization of State banks as national banking association
 usc_title: 12
 usc_section: "35"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 35"
-generated_at: "2026-12-20T13:10:36.525Z"
+generated_at: "2026-12-20T13:12:19.952Z"
 status: "active"
 ---
 

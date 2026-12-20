@@ -3,9 +3,9 @@ title: "Section 134 - Metropolitan transportation planning"
 usc_title: 23
 usc_section: "134"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 134"
-generated_at: "2026-12-20T13:10:49.130Z"
+generated_at: "2026-12-20T13:12:31.759Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1471i - Availability of appropriations for services or rentals"
 usc_title: 43
 usc_section: "1471i"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1471i"
-generated_at: "2026-12-20T13:11:09.399Z"
+generated_at: "2026-12-20T13:12:52.554Z"
 status: "active"
 ---
 

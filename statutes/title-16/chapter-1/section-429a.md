@@ -3,9 +3,9 @@ title: "Section 429a - Jurisdiction and control; authorization of annual appropr
 usc_title: 16
 usc_section: "429a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 429a"
-generated_at: "2026-12-20T13:10:45.937Z"
+generated_at: "2026-12-20T13:12:29.159Z"
 status: "active"
 ---
 

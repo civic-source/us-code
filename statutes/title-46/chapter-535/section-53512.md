@@ -3,9 +3,9 @@ title: "Section 53512 - FIFO and LIFO withdrawals"
 usc_title: 46
 usc_section: "53512"
 chapter: 535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53512"
-generated_at: "2026-12-20T13:11:21.965Z"
+generated_at: "2026-12-20T13:13:04.820Z"
 status: "active"
 ---
 

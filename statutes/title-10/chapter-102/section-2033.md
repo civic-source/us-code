@@ -3,9 +3,9 @@ title: "Section 2033 - Instructor qualifications"
 usc_title: 10
 usc_section: "2033"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2033"
-generated_at: "2026-12-20T13:10:32.656Z"
+generated_at: "2026-12-20T13:12:16.116Z"
 status: "active"
 ---
 

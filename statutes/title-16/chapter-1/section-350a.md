@@ -3,9 +3,9 @@ title: "Section 350a - Repealed. Pub. L. 94–429, § 3(c), Sept. 28, 1976, 90 S
 usc_title: 16
 usc_section: "350a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 350a"
-generated_at: "2026-12-20T13:10:45.850Z"
+generated_at: "2026-12-20T13:12:29.067Z"
 status: "repealed"
 ---
 

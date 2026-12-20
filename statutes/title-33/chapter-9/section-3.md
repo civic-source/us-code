@@ -3,9 +3,9 @@ title: "Section 3 - Coastal storm damage reduction contracts"
 usc_title: 33
 usc_section: "3"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3"
-generated_at: "2026-12-20T13:11:02.907Z"
+generated_at: "2026-12-20T13:12:46.401Z"
 status: "active"
 ---
 

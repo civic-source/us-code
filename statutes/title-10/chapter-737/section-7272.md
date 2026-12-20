@@ -3,9 +3,9 @@ title: "Section 7272 - Distinguished-service cross: award"
 usc_title: 10
 usc_section: "7272"
 chapter: 737
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7272"
-generated_at: "2026-12-20T13:10:33.099Z"
+generated_at: "2026-12-20T13:12:16.575Z"
 status: "active"
 ---
 

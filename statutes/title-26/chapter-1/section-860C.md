@@ -3,9 +3,9 @@ title: "Section 860C - Taxation of residual interests"
 usc_title: 26
 usc_section: "860C"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 860C"
-generated_at: "2026-12-20T13:10:58.761Z"
+generated_at: "2026-12-20T13:12:42.238Z"
 status: "active"
 ---
 

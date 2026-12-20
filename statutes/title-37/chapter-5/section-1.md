@@ -3,9 +3,9 @@ title: "Section 1 - Special pay: accession and retention bonuses for psychologis
 usc_title: 37
 usc_section: "1"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 1"
-generated_at: "2026-12-20T13:11:05.302Z"
+generated_at: "2026-12-20T13:12:48.215Z"
 status: "active"
 ---
 

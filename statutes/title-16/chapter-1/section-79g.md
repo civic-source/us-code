@@ -3,9 +3,9 @@ title: "Section 79g - Contract authorization within prescribed cost limits; inst
 usc_title: 16
 usc_section: "79g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 79g"
-generated_at: "2026-12-20T13:10:45.814Z"
+generated_at: "2026-12-20T13:12:29.031Z"
 status: "active"
 ---
 

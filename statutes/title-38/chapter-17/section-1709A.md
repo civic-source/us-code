@@ -3,9 +3,9 @@ title: "Section 1709A - Teleconsultation"
 usc_title: 38
 usc_section: "1709A"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1709A"
-generated_at: "2026-12-20T13:11:06.554Z"
+generated_at: "2026-12-20T13:12:49.818Z"
 status: "active"
 ---
 

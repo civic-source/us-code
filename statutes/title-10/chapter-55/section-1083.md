@@ -3,9 +3,9 @@ title: "Section 1083 - Contracts for medical care for spouses and children: addi
 usc_title: 10
 usc_section: "1083"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1083"
-generated_at: "2026-12-20T13:10:32.489Z"
+generated_at: "2026-12-20T13:12:15.949Z"
 status: "active"
 ---
 

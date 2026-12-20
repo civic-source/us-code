@@ -3,9 +3,9 @@ title: "Section 38 - Acquired land, addition to State; State jurisdiction"
 usc_title: 22
 usc_section: "38"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 38"
-generated_at: "2026-12-20T13:10:51.588Z"
+generated_at: "2026-12-20T13:12:34.759Z"
 status: "active"
 ---
 

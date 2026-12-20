@@ -3,9 +3,9 @@ title: "Section 20944 - Expansion of training and technology efforts"
 usc_title: 34
 usc_section: "20944"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20944"
-generated_at: "2026-12-20T13:11:01.613Z"
+generated_at: "2026-12-20T13:12:45.668Z"
 status: "active"
 ---
 

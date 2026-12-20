@@ -3,9 +3,9 @@ title: "Section 294t - Programs to promote mental health among the health profes
 usc_title: 42
 usc_section: "294t"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 294t"
-generated_at: "2026-12-20T13:11:15.580Z"
+generated_at: "2026-12-20T13:12:59.024Z"
 status: "active"
 ---
 

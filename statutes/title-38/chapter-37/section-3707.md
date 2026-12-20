@@ -3,9 +3,9 @@ title: "Section 3707 - Adjustable rate mortgages"
 usc_title: 38
 usc_section: "3707"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3707"
-generated_at: "2026-12-20T13:11:06.739Z"
+generated_at: "2026-12-20T13:12:49.995Z"
 status: "active"
 ---
 

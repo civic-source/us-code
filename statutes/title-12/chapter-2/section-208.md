@@ -3,9 +3,9 @@ title: "Section 208 - Repealed. Pub. L. 101–73, title VIII, § 808, Aug. 9, 19
 usc_title: 12
 usc_section: "208"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 208"
-generated_at: "2026-12-20T13:10:36.538Z"
+generated_at: "2026-12-20T13:12:19.964Z"
 status: "repealed"
 ---
 

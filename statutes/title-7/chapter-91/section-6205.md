@@ -3,9 +3,9 @@ title: "Section 6205 - Permissive terms in orders"
 usc_title: 7
 usc_section: "6205"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6205"
-generated_at: "2026-12-20T13:10:29.007Z"
+generated_at: "2026-12-20T13:12:12.726Z"
 status: "active"
 ---
 

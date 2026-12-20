@@ -3,9 +3,9 @@ title: "Section 434 - Reservation of defenses and immunities"
 usc_title: 10
 usc_section: "434"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 434"
-generated_at: "2026-12-20T13:10:32.249Z"
+generated_at: "2026-12-20T13:12:15.723Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103 - Land Exchange, Tom J. Davis Livestock, Incorporated"
 usc_title: 16
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 103"
-generated_at: "2026-12-20T13:10:46.041Z"
+generated_at: "2026-12-20T13:12:29.258Z"
 status: "active"
 ---
 

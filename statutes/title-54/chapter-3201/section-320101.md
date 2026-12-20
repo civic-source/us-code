@@ -3,9 +3,9 @@ title: "Section 320101 - Declaration of national policy"
 usc_title: 54
 usc_section: "320101"
 chapter: 3201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 320101"
-generated_at: "2026-12-20T13:11:26.094Z"
+generated_at: "2026-12-20T13:13:09.365Z"
 status: "active"
 ---
 

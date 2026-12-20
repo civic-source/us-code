@@ -3,9 +3,9 @@ title: "Section 341 - Meetings of creditors and equity security holders"
 usc_title: 11
 usc_section: "341"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 341"
-generated_at: "2026-12-20T13:10:34.951Z"
+generated_at: "2026-12-20T13:12:18.772Z"
 status: "active"
 ---
 

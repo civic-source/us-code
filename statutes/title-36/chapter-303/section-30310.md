@@ -3,9 +3,9 @@ title: "Section 30310 - Service of process"
 usc_title: 36
 usc_section: "30310"
 chapter: 303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 30310"
-generated_at: "2026-12-20T13:11:04.975Z"
+generated_at: "2026-12-20T13:12:48.731Z"
 status: "active"
 ---
 

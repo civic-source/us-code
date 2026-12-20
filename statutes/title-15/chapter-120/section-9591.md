@@ -3,9 +3,9 @@ title: "Section 9591 - Administrative powers"
 usc_title: 15
 usc_section: "9591"
 chapter: 120
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9591"
-generated_at: "2026-12-20T13:10:39.145Z"
+generated_at: "2026-12-20T13:12:22.425Z"
 status: "active"
 ---
 

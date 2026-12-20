@@ -3,9 +3,9 @@ title: "Section 82 - Repealed. Pub. L. 97–320, title IV, § 402, Oct. 15, 1982
 usc_title: 12
 usc_section: "82"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 82"
-generated_at: "2026-12-20T13:10:36.530Z"
+generated_at: "2026-12-20T13:12:19.956Z"
 status: "repealed"
 ---
 

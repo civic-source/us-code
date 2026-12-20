@@ -3,9 +3,9 @@ title: "Section 15502 - Comprehensive economic and infrastructure development pl
 usc_title: 40
 usc_section: "15502"
 chapter: 155
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15502"
-generated_at: "2026-12-20T13:11:07.301Z"
+generated_at: "2026-12-20T13:12:50.536Z"
 status: "active"
 ---
 

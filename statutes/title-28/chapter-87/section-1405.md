@@ -3,9 +3,9 @@ title: "Section 1405 - Creation or alteration of district or division"
 usc_title: 28
 usc_section: "1405"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1405"
-generated_at: "2026-12-20T13:10:54.096Z"
+generated_at: "2026-12-20T13:12:37.488Z"
 status: "active"
 ---
 

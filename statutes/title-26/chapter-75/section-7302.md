@@ -3,9 +3,9 @@ title: "Section 7302 - Property used in violation of internal revenue laws"
 usc_title: 26
 usc_section: "7302"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7302"
-generated_at: "2026-12-20T13:10:59.336Z"
+generated_at: "2026-12-20T13:12:42.793Z"
 status: "active"
 ---
 

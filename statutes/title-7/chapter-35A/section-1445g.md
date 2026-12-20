@@ -3,9 +3,9 @@ title: "Section 1445g - Production of commodities for conversion into industrial
 usc_title: 7
 usc_section: "1445g"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1445g"
-generated_at: "2026-12-20T13:10:28.704Z"
+generated_at: "2026-12-20T13:12:12.403Z"
 status: "active"
 ---
 

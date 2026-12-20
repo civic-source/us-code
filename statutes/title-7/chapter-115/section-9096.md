@@ -3,9 +3,9 @@ title: "Section 9096 - Signature authority"
 usc_title: 7
 usc_section: "9096"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 9096"
-generated_at: "2026-12-20T13:10:29.128Z"
+generated_at: "2026-12-20T13:12:12.855Z"
 status: "active"
 ---
 

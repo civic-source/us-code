@@ -3,9 +3,9 @@ title: "Section 30114 - Use of contributed amounts for certain purposes"
 usc_title: 52
 usc_section: "30114"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 30114"
-generated_at: "2026-12-20T13:11:25.630Z"
+generated_at: "2026-12-20T13:13:09.158Z"
 status: "active"
 ---
 

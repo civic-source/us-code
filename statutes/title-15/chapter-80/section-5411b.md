@@ -3,9 +3,9 @@ title: "Section 5411b - Applicability"
 usc_title: 15
 usc_section: "5411b"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5411b"
-generated_at: "2026-12-20T13:10:39.045Z"
+generated_at: "2026-12-20T13:12:22.322Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 180 - Repealed. Pub. L. 106–398, § 1 [[div. A], title VI, § 
 usc_title: 28
 usc_section: "180"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 180"
-generated_at: "2026-12-20T13:10:54.000Z"
+generated_at: "2026-12-20T13:12:37.398Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10462 - Applications"
 usc_title: 34
 usc_section: "10462"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10462"
-generated_at: "2026-12-20T13:11:01.511Z"
+generated_at: "2026-12-20T13:12:45.569Z"
 status: "active"
 ---
 

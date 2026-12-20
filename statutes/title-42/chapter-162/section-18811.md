@@ -3,9 +3,9 @@ title: "Section 18811 - Definitions"
 usc_title: 42
 usc_section: "18811"
 chapter: 162
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18811"
-generated_at: "2026-12-20T13:11:17.935Z"
+generated_at: "2026-12-20T13:13:01.310Z"
 status: "active"
 ---
 

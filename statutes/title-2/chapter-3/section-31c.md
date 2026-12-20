@@ -3,9 +3,9 @@ title: "Section 31c - Repealed. Pub. L. 97–51, § 139(b)(2), Oct. 1, 1981, 95 
 usc_title: 2
 usc_section: "31c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 31c"
-generated_at: "2026-12-20T13:10:23.401Z"
+generated_at: "2026-12-20T13:12:07.019Z"
 status: "repealed"
 ---
 

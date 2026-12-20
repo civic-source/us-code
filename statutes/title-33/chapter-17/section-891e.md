@@ -3,9 +3,9 @@ title: "Section 891e - Restriction with respect to certain shipyard subsidies"
 usc_title: 33
 usc_section: "891e"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 891e"
-generated_at: "2026-12-20T13:11:02.973Z"
+generated_at: "2026-12-20T13:12:46.472Z"
 status: "active"
 ---
 

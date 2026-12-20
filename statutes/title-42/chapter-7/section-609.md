@@ -3,9 +3,9 @@ title: "Section 609 - Penalties"
 usc_title: 42
 usc_section: "609"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 609"
-generated_at: "2026-12-20T13:11:15.892Z"
+generated_at: "2026-12-20T13:12:59.363Z"
 status: "active"
 ---
 

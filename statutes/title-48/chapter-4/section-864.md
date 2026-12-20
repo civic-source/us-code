@@ -3,9 +3,9 @@ title: "Section 864 - Appeals, certiorari, removal of causes, etc.; use of Engli
 usc_title: 48
 usc_section: "864"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 864"
-generated_at: "2026-12-20T13:11:20.094Z"
+generated_at: "2026-12-20T13:13:03.818Z"
 status: "active"
 ---
 

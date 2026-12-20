@@ -3,9 +3,9 @@ title: "Section 2112 - Repealed. Pub. L. 113–79, title VIII, § 8003, Feb. 7, 
 usc_title: 16
 usc_section: "2112"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2112"
-generated_at: "2026-12-20T13:10:46.413Z"
+generated_at: "2026-12-20T13:12:29.632Z"
 status: "repealed"
 ---
 

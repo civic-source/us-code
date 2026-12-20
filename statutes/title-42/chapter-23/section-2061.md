@@ -3,9 +3,9 @@ title: "Section 2061 - Production facilities"
 usc_title: 42
 usc_section: "2061"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2061"
-generated_at: "2026-12-20T13:11:16.854Z"
+generated_at: "2026-12-20T13:13:00.227Z"
 status: "active"
 ---
 

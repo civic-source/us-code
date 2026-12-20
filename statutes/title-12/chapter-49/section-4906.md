@@ -3,9 +3,9 @@ title: "Section 4906 - Fees for disclosures"
 usc_title: 12
 usc_section: "4906"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4906"
-generated_at: "2026-12-20T13:10:36.979Z"
+generated_at: "2026-12-20T13:12:20.409Z"
 status: "active"
 ---
 

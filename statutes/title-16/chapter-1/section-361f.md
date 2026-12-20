@@ -3,9 +3,9 @@ title: "Section 361f - Exchange of lands"
 usc_title: 16
 usc_section: "361f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 361f"
-generated_at: "2026-12-20T13:10:45.851Z"
+generated_at: "2026-12-20T13:12:29.068Z"
 status: "active"
 ---
 

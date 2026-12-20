@@ -3,9 +3,9 @@ title: "Section 2277 - Contracts by Animal and Plant Health Inspection Service f
 usc_title: 7
 usc_section: "2277"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2277"
-generated_at: "2026-12-20T13:10:28.905Z"
+generated_at: "2026-12-20T13:12:12.618Z"
 status: "active"
 ---
 

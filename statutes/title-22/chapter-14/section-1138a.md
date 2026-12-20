@@ -3,9 +3,9 @@ title: "Section 1138a - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 1
 usc_title: 22
 usc_section: "1138a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1138a"
-generated_at: "2026-12-20T13:10:51.654Z"
+generated_at: "2026-12-20T13:12:34.823Z"
 status: "repealed"
 ---
 

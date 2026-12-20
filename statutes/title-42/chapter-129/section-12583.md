@@ -3,9 +3,9 @@ title: "Section 12583 - National service program assistance requirements"
 usc_title: 42
 usc_section: "12583"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12583"
-generated_at: "2026-12-20T13:11:17.696Z"
+generated_at: "2026-12-20T13:13:01.067Z"
 status: "active"
 ---
 

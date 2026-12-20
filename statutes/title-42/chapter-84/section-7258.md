@@ -3,9 +3,9 @@ title: "Section 7258 - Facilities construction"
 usc_title: 42
 usc_section: "7258"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7258"
-generated_at: "2026-12-20T13:11:17.345Z"
+generated_at: "2026-12-20T13:13:00.731Z"
 status: "active"
 ---
 

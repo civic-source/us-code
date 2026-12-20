@@ -3,9 +3,9 @@ title: "Section 2603 - Waste handling practices"
 usc_title: 33
 usc_section: "2603"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2603"
-generated_at: "2026-12-20T13:11:03.140Z"
+generated_at: "2026-12-20T13:12:46.659Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7104a - Compliance plan and certification requirement"
 usc_title: 22
 usc_section: "7104a"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7104a"
-generated_at: "2026-12-20T13:10:52.113Z"
+generated_at: "2026-12-20T13:12:35.302Z"
 status: "active"
 ---
 

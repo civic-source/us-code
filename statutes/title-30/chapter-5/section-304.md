@@ -3,9 +3,9 @@ title: "Section 304 - Provisions authorized in lease"
 usc_title: 30
 usc_section: "304"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 304"
-generated_at: "2026-12-20T13:10:55.410Z"
+generated_at: "2026-12-20T13:12:36.883Z"
 status: "active"
 ---
 

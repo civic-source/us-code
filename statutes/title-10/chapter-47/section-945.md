@@ -3,9 +3,9 @@ title: "Section 945 - Art. 145. Annuities for judges and survivors"
 usc_title: 10
 usc_section: "945"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 945"
-generated_at: "2026-12-20T13:10:32.400Z"
+generated_at: "2026-12-20T13:12:15.864Z"
 status: "active"
 ---
 

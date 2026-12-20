@@ -3,9 +3,9 @@ title: "Section 2013 - Establishment of supplemental nutrition assistance progra
 usc_title: 7
 usc_section: "2013"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2013"
-generated_at: "2026-12-20T13:10:28.841Z"
+generated_at: "2026-12-20T13:12:12.549Z"
 status: "active"
 ---
 

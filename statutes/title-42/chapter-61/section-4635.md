@@ -3,9 +3,9 @@ title: "Section 4635 - Planning and other preliminary expenses for additional ho
 usc_title: 42
 usc_section: "4635"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4635"
-generated_at: "2026-12-20T13:11:17.099Z"
+generated_at: "2026-12-20T13:13:00.489Z"
 status: "active"
 ---
 

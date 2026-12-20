@@ -3,9 +3,9 @@ title: "Section 1092f - Early awareness and outreach of financial aid eligibilit
 usc_title: 20
 usc_section: "1092f"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1092f"
-generated_at: "2026-12-20T13:10:43.979Z"
+generated_at: "2026-12-20T13:12:27.280Z"
 status: "active"
 ---
 

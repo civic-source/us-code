@@ -3,9 +3,9 @@ title: "Section 320 - Incentive pay: career enlisted flyers"
 usc_title: 37
 usc_section: "320"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 320"
-generated_at: "2026-12-20T13:11:05.329Z"
+generated_at: "2026-12-20T13:12:48.237Z"
 status: "active"
 ---
 

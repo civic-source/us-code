@@ -3,9 +3,9 @@ title: "Section 2604 - Manufacturing and processing notices"
 usc_title: 15
 usc_section: "2604"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2604"
-generated_at: "2026-12-20T13:10:38.965Z"
+generated_at: "2026-12-20T13:12:22.241Z"
 status: "active"
 ---
 

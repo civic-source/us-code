@@ -3,9 +3,9 @@ title: "Section 3123a - Specialty crop committee"
 usc_title: 7
 usc_section: "3123a"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3123a"
-generated_at: "2026-12-20T13:10:28.931Z"
+generated_at: "2026-12-20T13:12:12.644Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 28 - Repealed. Pub. L. 103–325, title VI, § 602(e)(1), Sept. 
 usc_title: 12
 usc_section: "28"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 28"
-generated_at: "2026-12-20T13:10:36.525Z"
+generated_at: "2026-12-20T13:12:19.951Z"
 status: "repealed"
 ---
 

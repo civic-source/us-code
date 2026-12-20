@@ -3,9 +3,9 @@ title: "Section 1912 - Pending court proceedings"
 usc_title: 25
 usc_section: "1912"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1912"
-generated_at: "2026-12-20T13:10:48.684Z"
+generated_at: "2026-12-20T13:12:33.306Z"
 status: "active"
 ---
 

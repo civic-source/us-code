@@ -3,9 +3,9 @@ title: "Section 141 - Collection, preparation and publication"
 usc_title: 4
 usc_section: "141"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 141"
-generated_at: "2026-12-20T13:10:22.738Z"
+generated_at: "2026-12-20T13:12:06.310Z"
 status: "active"
 ---
 

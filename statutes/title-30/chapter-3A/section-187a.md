@@ -3,9 +3,9 @@ title: "Section 187a - Oil or gas leases; partial assignments"
 usc_title: 30
 usc_section: "187a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 187a"
-generated_at: "2026-12-20T13:10:55.397Z"
+generated_at: "2026-12-20T13:12:36.866Z"
 status: "active"
 ---
 

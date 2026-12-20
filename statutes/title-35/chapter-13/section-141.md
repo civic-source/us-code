@@ -3,9 +3,9 @@ title: "Section 141 - Appeal to Court of Appeals for the Federal Circuit"
 usc_title: 35
 usc_section: "141"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 141"
-generated_at: "2026-12-20T13:11:00.831Z"
+generated_at: "2026-12-20T13:12:44.471Z"
 status: "active"
 ---
 

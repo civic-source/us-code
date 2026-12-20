@@ -3,9 +3,9 @@ title: "Section 931a - Authority of Attorney General to grant easements and righ
 usc_title: 43
 usc_section: "931a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 931a"
-generated_at: "2026-12-20T13:11:09.367Z"
+generated_at: "2026-12-20T13:12:52.522Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 209 - Repealed. Pub. L. 97–424, title I, § 126(d), Jan. 6, 19
 usc_title: 23
 usc_section: "209"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 209"
-generated_at: "2026-12-20T13:10:49.174Z"
+generated_at: "2026-12-20T13:12:31.804Z"
 status: "repealed"
 ---
 

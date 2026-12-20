@@ -3,9 +3,9 @@ title: "Section 2806 - Compliance improvement methods"
 usc_title: 12
 usc_section: "2806"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2806"
-generated_at: "2026-12-20T13:10:36.901Z"
+generated_at: "2026-12-20T13:12:20.328Z"
 status: "active"
 ---
 

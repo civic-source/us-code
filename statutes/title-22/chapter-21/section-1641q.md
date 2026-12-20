@@ -3,9 +3,9 @@ title: "Section 1641q - Applicability of administrative provisions of subchapter
 usc_title: 22
 usc_section: "1641q"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1641q"
-generated_at: "2026-12-20T13:10:51.679Z"
+generated_at: "2026-12-20T13:12:34.850Z"
 status: "active"
 ---
 

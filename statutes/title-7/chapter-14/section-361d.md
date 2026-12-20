@@ -3,9 +3,9 @@ title: "Section 361d - Use of funds"
 usc_title: 7
 usc_section: "361d"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 361d"
-generated_at: "2026-12-20T13:10:28.591Z"
+generated_at: "2026-12-20T13:12:12.289Z"
 status: "active"
 ---
 

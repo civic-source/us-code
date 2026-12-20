@@ -3,9 +3,9 @@ title: "Section 829a - Repealed. Pub. L. 97–300, title I, § 184(a)(2), Oct. 1
 usc_title: 29
 usc_section: "829a"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 829a"
-generated_at: "2026-12-20T13:10:54.857Z"
+generated_at: "2026-12-20T13:12:38.807Z"
 status: "repealed"
 ---
 

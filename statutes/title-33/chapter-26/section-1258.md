@@ -3,9 +3,9 @@ title: "Section 1258 - Pollution control in the Great Lakes"
 usc_title: 33
 usc_section: "1258"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1258"
-generated_at: "2026-12-20T13:11:03.003Z"
+generated_at: "2026-12-20T13:12:46.503Z"
 status: "active"
 ---
 

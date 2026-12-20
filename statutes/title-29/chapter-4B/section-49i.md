@@ -3,9 +3,9 @@ title: "Section 49i - Recordkeeping and accountability"
 usc_title: 29
 usc_section: "49i"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 49i"
-generated_at: "2026-12-20T13:10:54.778Z"
+generated_at: "2026-12-20T13:12:38.719Z"
 status: "active"
 ---
 

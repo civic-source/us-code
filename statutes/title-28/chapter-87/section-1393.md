@@ -3,9 +3,9 @@ title: "Section 1393 - Repealed. Pub. L. 100–702, title X, § 1001(a), Nov. 19
 usc_title: 28
 usc_section: "1393"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1393"
-generated_at: "2026-12-20T13:10:54.094Z"
+generated_at: "2026-12-20T13:12:37.487Z"
 status: "repealed"
 ---
 

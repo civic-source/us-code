@@ -3,9 +3,9 @@ title: "Section 248b - Annual independent audits of Federal reserve banks and Bo
 usc_title: 12
 usc_section: "248b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 248b"
-generated_at: "2026-12-20T13:10:36.548Z"
+generated_at: "2026-12-20T13:12:19.975Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 301 - Establishment"
 usc_title: 40
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 301"
-generated_at: "2026-12-20T13:11:07.190Z"
+generated_at: "2026-12-20T13:12:50.425Z"
 status: "active"
 ---
 

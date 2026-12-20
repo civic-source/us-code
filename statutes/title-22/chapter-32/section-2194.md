@@ -3,9 +3,9 @@ title: "Section 2194 - Repealed. Pub. L. 115–254, div. F, title VI, § 1464(2)
 usc_title: 22
 usc_section: "2194"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2194"
-generated_at: "2026-12-20T13:10:51.753Z"
+generated_at: "2026-12-20T13:12:34.922Z"
 status: "repealed"
 ---
 

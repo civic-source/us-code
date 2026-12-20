@@ -3,9 +3,9 @@ title: "Section 7701 - General"
 usc_title: 46
 usc_section: "7701"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7701"
-generated_at: "2026-12-20T13:11:21.846Z"
+generated_at: "2026-12-20T13:13:04.589Z"
 status: "active"
 ---
 

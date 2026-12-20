@@ -3,9 +3,9 @@ title: "Section 1314j - Repealed. Pub. L. 108–357, title VI, § 611(a), Oct. 2
 usc_title: 7
 usc_section: "1314j"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1314j"
-generated_at: "2026-12-20T13:10:28.659Z"
+generated_at: "2026-12-20T13:12:12.358Z"
 status: "repealed"
 ---
 

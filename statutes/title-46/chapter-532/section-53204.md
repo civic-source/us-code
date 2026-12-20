@@ -3,9 +3,9 @@ title: "Section 53204 - Effectiveness of operating agreements"
 usc_title: 46
 usc_section: "53204"
 chapter: 532
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53204"
-generated_at: "2026-12-20T13:11:21.957Z"
+generated_at: "2026-12-20T13:13:04.812Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5860 - Report on special nuclear materials"
 usc_title: 22
 usc_section: "5860"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5860"
-generated_at: "2026-12-20T13:10:52.064Z"
+generated_at: "2026-12-20T13:12:35.253Z"
 status: "active"
 ---
 

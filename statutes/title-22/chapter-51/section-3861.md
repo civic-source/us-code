@@ -3,9 +3,9 @@ title: "Section 3861 - Procurement system"
 usc_title: 22
 usc_section: "3861"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3861"
-generated_at: "2026-12-20T13:10:51.977Z"
+generated_at: "2026-12-20T13:12:35.168Z"
 status: "active"
 ---
 

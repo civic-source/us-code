@@ -3,9 +3,9 @@ title: "Section 539 - Repealed. Pub. L. 86–3, § 14(e), Mar. 18, 1959, 73 Stat
 usc_title: 48
 usc_section: "539"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 539"
-generated_at: "2026-12-20T13:11:20.081Z"
+generated_at: "2026-12-20T13:13:03.811Z"
 status: "repealed"
 ---
 

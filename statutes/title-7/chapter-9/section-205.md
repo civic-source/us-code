@@ -3,9 +3,9 @@ title: "Section 205 - General duty as to services; revocation of registration"
 usc_title: 7
 usc_section: "205"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 205"
-generated_at: "2026-12-20T13:10:28.578Z"
+generated_at: "2026-12-20T13:12:12.275Z"
 status: "active"
 ---
 

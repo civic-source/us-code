@@ -3,9 +3,9 @@ title: "Section 1382g - Payments to State for operation of supplementation progr
 usc_title: 42
 usc_section: "1382g"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1382g"
-generated_at: "2026-12-20T13:11:16.077Z"
+generated_at: "2026-12-20T13:12:59.545Z"
 status: "active"
 ---
 

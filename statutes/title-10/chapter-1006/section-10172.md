@@ -3,9 +3,9 @@ title: "Section 10172 - Navy Reserve Force"
 usc_title: 10
 usc_section: "10172"
 chapter: 1006
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10172"
-generated_at: "2026-12-20T13:10:33.322Z"
+generated_at: "2026-12-20T13:12:16.796Z"
 status: "active"
 ---
 

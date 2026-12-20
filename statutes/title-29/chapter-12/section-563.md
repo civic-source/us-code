@@ -3,9 +3,9 @@ title: "Section 563 - Working capital fund; establishment; availability; capital
 usc_title: 29
 usc_section: "563"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 563"
-generated_at: "2026-12-20T13:10:54.812Z"
+generated_at: "2026-12-20T13:12:38.760Z"
 status: "active"
 ---
 

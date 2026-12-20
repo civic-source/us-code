@@ -3,9 +3,9 @@ title: "Section 291 - Removal of Government property at schools"
 usc_title: 25
 usc_section: "291"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 291"
-generated_at: "2026-12-20T13:10:48.576Z"
+generated_at: "2026-12-20T13:12:33.200Z"
 status: "active"
 ---
 

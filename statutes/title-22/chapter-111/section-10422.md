@@ -3,9 +3,9 @@ title: "Section 10422 - Identification and pre-clearance of platforms, technolog
 usc_title: 22
 usc_section: "10422"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10422"
-generated_at: "2026-12-20T13:10:52.242Z"
+generated_at: "2026-12-20T13:12:35.413Z"
 status: "active"
 ---
 

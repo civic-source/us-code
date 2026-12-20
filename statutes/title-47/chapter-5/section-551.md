@@ -3,9 +3,9 @@ title: "Section 551 - Protection of subscriber privacy"
 usc_title: 47
 usc_section: "551"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 551"
-generated_at: "2026-12-20T13:11:22.384Z"
+generated_at: "2026-12-20T13:13:03.532Z"
 status: "active"
 ---
 

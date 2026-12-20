@@ -3,9 +3,9 @@ title: "Section 430ww - Establishment of Saratoga National Battlefield Park; bou
 usc_title: 16
 usc_section: "430ww"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 430ww"
-generated_at: "2026-12-20T13:10:45.946Z"
+generated_at: "2026-12-20T13:12:29.170Z"
 status: "active"
 ---
 

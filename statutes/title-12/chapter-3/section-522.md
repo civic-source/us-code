@@ -3,9 +3,9 @@ title: "Section 522 - Federal Reserve branch bank buildings"
 usc_title: 12
 usc_section: "522"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 522"
-generated_at: "2026-12-20T13:10:36.571Z"
+generated_at: "2026-12-20T13:12:19.998Z"
 status: "active"
 ---
 

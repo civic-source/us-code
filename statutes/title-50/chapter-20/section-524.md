@@ -3,9 +3,9 @@ title: "Section 524 - Authorization of appropriations"
 usc_title: 50
 usc_section: "524"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 524"
-generated_at: "2026-12-20T13:11:20.919Z"
+generated_at: "2026-12-20T13:13:05.583Z"
 status: "active"
 ---
 

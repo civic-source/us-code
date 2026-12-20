@@ -3,9 +3,9 @@ title: "Section 2632 - Special rules for allocation of GST exemption"
 usc_title: 26
 usc_section: "2632"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2632"
-generated_at: "2026-12-20T13:10:58.956Z"
+generated_at: "2026-12-20T13:12:42.428Z"
 status: "active"
 ---
 

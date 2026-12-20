@@ -3,9 +3,9 @@ title: "Section 3286 - Extension of statute of limitation for certain terrorism 
 usc_title: 18
 usc_section: "3286"
 chapter: 213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3286"
-generated_at: "2026-12-20T13:10:41.437Z"
+generated_at: "2026-12-20T13:12:24.829Z"
 status: "active"
 ---
 

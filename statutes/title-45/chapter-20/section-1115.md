@@ -3,9 +3,9 @@ title: "Section 1115 - Redemption of stock"
 usc_title: 45
 usc_section: "1115"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1115"
-generated_at: "2026-12-20T13:11:18.342Z"
+generated_at: "2026-12-20T13:13:01.746Z"
 status: "active"
 ---
 

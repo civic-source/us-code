@@ -3,9 +3,9 @@ title: "Section 960 - Prohibited acts A"
 usc_title: 21
 usc_section: "960"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 960"
-generated_at: "2026-12-20T13:10:50.210Z"
+generated_at: "2026-12-20T13:12:32.651Z"
 status: "active"
 ---
 

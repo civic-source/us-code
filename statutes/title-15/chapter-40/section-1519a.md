@@ -3,9 +3,9 @@ title: "Section 1519a - Repealed. Pub. L. 97–449, § 7(b), Jan. 12, 1983, 96 S
 usc_title: 15
 usc_section: "1519a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1519a"
-generated_at: "2026-12-20T13:10:38.859Z"
+generated_at: "2026-12-20T13:12:22.136Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20511 - Criminal penalties"
 usc_title: 52
 usc_section: "20511"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20511"
-generated_at: "2026-12-20T13:11:25.606Z"
+generated_at: "2026-12-20T13:13:09.134Z"
 status: "active"
 ---
 

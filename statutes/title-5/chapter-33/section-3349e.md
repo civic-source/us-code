@@ -3,9 +3,9 @@ title: "Section 3349e - Presidential explanation of failure to nominate an inspe
 usc_title: 5
 usc_section: "3349e"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3349e"
-generated_at: "2026-12-20T13:10:24.688Z"
+generated_at: "2026-12-20T13:12:08.252Z"
 status: "active"
 ---
 

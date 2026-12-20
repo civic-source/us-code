@@ -3,9 +3,9 @@ title: "Section 544c - Minority group participation in construction of the Tenne
 usc_title: 33
 usc_section: "544c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 544c"
-generated_at: "2026-12-20T13:11:02.927Z"
+generated_at: "2026-12-20T13:12:46.424Z"
 status: "active"
 ---
 

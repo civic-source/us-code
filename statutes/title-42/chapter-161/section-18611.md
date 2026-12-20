@@ -3,9 +3,9 @@ title: "Section 18611 - Sense of Congress on accelerating energy innovation"
 usc_title: 42
 usc_section: "18611"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18611"
-generated_at: "2026-12-20T13:11:17.918Z"
+generated_at: "2026-12-20T13:13:01.293Z"
 status: "active"
 ---
 

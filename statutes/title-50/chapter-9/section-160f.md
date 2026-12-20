@@ -3,9 +3,9 @@ title: "Section 160f - Repealed. Pub. L. 85–707, § 21(b)(5), July 7, 1958, 72
 usc_title: 50
 usc_section: "160f"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 160f"
-generated_at: "2026-12-20T13:11:20.906Z"
+generated_at: "2026-12-20T13:13:05.564Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3023 - Authorization of appropriations; uses of funds"
 usc_title: 42
 usc_section: "3023"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3023"
-generated_at: "2026-12-20T13:11:16.954Z"
+generated_at: "2026-12-20T13:13:00.352Z"
 status: "active"
 ---
 

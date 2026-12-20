@@ -3,9 +3,9 @@ title: "Section 962 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 28
 usc_section: "962"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 962"
-generated_at: "2026-12-20T13:10:54.076Z"
+generated_at: "2026-12-20T13:12:37.472Z"
 status: "repealed"
 ---
 

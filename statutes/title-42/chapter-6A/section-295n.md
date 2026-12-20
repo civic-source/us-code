@@ -3,9 +3,9 @@ title: "Section 295n - Repealed. Pub. L. 105–392, title I, § 101(b)(1), Nov. 
 usc_title: 42
 usc_section: "295n"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 295n"
-generated_at: "2026-12-20T13:11:15.586Z"
+generated_at: "2026-12-20T13:12:59.030Z"
 status: "repealed"
 ---
 

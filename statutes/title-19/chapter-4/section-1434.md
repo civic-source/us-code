@@ -3,9 +3,9 @@ title: "Section 1434 - Entry; vessels"
 usc_title: 19
 usc_section: "1434"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1434"
-generated_at: "2026-12-20T13:10:42.219Z"
+generated_at: "2026-12-20T13:12:25.617Z"
 status: "active"
 ---
 

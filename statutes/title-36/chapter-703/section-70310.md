@@ -3,9 +3,9 @@ title: "Section 70310 - Service of process"
 usc_title: 36
 usc_section: "70310"
 chapter: 703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70310"
-generated_at: "2026-12-20T13:11:04.994Z"
+generated_at: "2026-12-20T13:12:48.755Z"
 status: "active"
 ---
 

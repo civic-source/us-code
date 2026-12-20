@@ -3,9 +3,9 @@ title: "Section 2513 - Waiver of discriminatory purchasing requirements with res
 usc_title: 19
 usc_section: "2513"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2513"
-generated_at: "2026-12-20T13:10:42.385Z"
+generated_at: "2026-12-20T13:12:25.785Z"
 status: "active"
 ---
 

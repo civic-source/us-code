@@ -3,9 +3,9 @@ title: "Section 670i - Public land management area stamps for hunting, trapping,
 usc_title: 16
 usc_section: "670i"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 670i"
-generated_at: "2026-12-20T13:10:46.147Z"
+generated_at: "2026-12-20T13:12:29.362Z"
 status: "active"
 ---
 

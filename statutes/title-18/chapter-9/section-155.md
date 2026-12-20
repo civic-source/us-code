@@ -3,9 +3,9 @@ title: "Section 155 - Fee agreements in cases under title 11 and receiverships"
 usc_title: 18
 usc_section: "155"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 155"
-generated_at: "2026-12-20T13:10:41.222Z"
+generated_at: "2026-12-20T13:12:24.613Z"
 status: "active"
 ---
 

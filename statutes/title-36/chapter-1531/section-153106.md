@@ -3,9 +3,9 @@ title: "Section 153106 - Deposit of historical material in Smithsonian Instituti
 usc_title: 36
 usc_section: "153106"
 chapter: 1531
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 153106"
-generated_at: "2026-12-20T13:11:05.049Z"
+generated_at: "2026-12-20T13:12:48.805Z"
 status: "active"
 ---
 

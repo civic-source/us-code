@@ -3,9 +3,9 @@ title: "Section 4108 - Repealed. Pub. L. 100–297, title I, § 1003(c), Apr. 28
 usc_title: 20
 usc_section: "4108"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4108"
-generated_at: "2026-12-20T13:10:44.154Z"
+generated_at: "2026-12-20T13:12:27.428Z"
 status: "repealed"
 ---
 

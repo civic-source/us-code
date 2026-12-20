@@ -3,9 +3,9 @@ title: "Section 9877 - Definitions"
 usc_title: 42
 usc_section: "9877"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9877"
-generated_at: "2026-12-20T13:11:17.593Z"
+generated_at: "2026-12-20T13:13:00.962Z"
 status: "active"
 ---
 

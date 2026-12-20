@@ -3,9 +3,9 @@ title: "Section 303 - Definitions"
 usc_title: 3
 usc_section: "303"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 303"
-generated_at: "2026-12-20T13:10:22.912Z"
+generated_at: "2026-12-20T13:12:06.473Z"
 status: "active"
 ---
 

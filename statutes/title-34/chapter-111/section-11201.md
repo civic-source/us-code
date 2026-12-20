@@ -3,9 +3,9 @@ title: "Section 11201 - Findings"
 usc_title: 34
 usc_section: "11201"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11201"
-generated_at: "2026-12-20T13:11:01.544Z"
+generated_at: "2026-12-20T13:12:45.601Z"
 status: "active"
 ---
 

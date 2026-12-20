@@ -3,9 +3,9 @@ title: "Section 7716 - Recovery of compensation for unauthorized activities"
 usc_title: 7
 usc_section: "7716"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7716"
-generated_at: "2026-12-20T13:10:29.070Z"
+generated_at: "2026-12-20T13:12:12.793Z"
 status: "active"
 ---
 

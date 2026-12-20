@@ -3,9 +3,9 @@ title: "Section 1095 - Reservations between sections for highway purposes"
 usc_title: 43
 usc_section: "1095"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1095"
-generated_at: "2026-12-20T13:11:09.375Z"
+generated_at: "2026-12-20T13:12:52.529Z"
 status: "active"
 ---
 

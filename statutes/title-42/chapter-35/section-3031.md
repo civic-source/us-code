@@ -3,9 +3,9 @@ title: "Section 3031 - Purposes"
 usc_title: 42
 usc_section: "3031"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3031"
-generated_at: "2026-12-20T13:11:16.973Z"
+generated_at: "2026-12-20T13:13:00.366Z"
 status: "active"
 ---
 

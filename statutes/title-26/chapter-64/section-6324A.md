@@ -3,9 +3,9 @@ title: "Section 6324A - Special lien for estate tax deferred under section 6166"
 usc_title: 26
 usc_section: "6324A"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6324A"
-generated_at: "2026-12-20T13:10:59.240Z"
+generated_at: "2026-12-20T13:12:42.702Z"
 status: "active"
 ---
 

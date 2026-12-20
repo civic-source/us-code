@@ -3,9 +3,9 @@ title: "Section 839a - Definitions"
 usc_title: 16
 usc_section: "839a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 839a"
-generated_at: "2026-12-20T13:10:46.229Z"
+generated_at: "2026-12-20T13:12:29.445Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 892 - Income of foreign governments and of international organiz
 usc_title: 26
 usc_section: "892"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 892"
-generated_at: "2026-12-20T13:10:58.786Z"
+generated_at: "2026-12-20T13:12:42.262Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7502 - Nonattainment plan provisions in general"
 usc_title: 42
 usc_section: "7502"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7502"
-generated_at: "2026-12-20T13:11:17.390Z"
+generated_at: "2026-12-20T13:13:00.781Z"
 status: "active"
 ---
 

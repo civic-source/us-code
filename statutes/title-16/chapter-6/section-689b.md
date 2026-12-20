@@ -3,9 +3,9 @@ title: "Section 689b - Hunting, pursuing, capturing in Tahquitz National Game Pr
 usc_title: 16
 usc_section: "689b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 689b"
-generated_at: "2026-12-20T13:10:46.150Z"
+generated_at: "2026-12-20T13:12:29.365Z"
 status: "active"
 ---
 

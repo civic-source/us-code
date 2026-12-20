@@ -3,9 +3,9 @@ title: "Section 2219a - Repealed. Pub. L. 95–424, title I, § 104(b), Oct. 6, 
 usc_title: 22
 usc_section: "2219a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2219a"
-generated_at: "2026-12-20T13:10:51.760Z"
+generated_at: "2026-12-20T13:12:34.926Z"
 status: "repealed"
 ---
 

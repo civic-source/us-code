@@ -3,9 +3,9 @@ title: "Section 2055 - Repealed. Pub. L. 97–470, title V, § 523, Jan. 14, 198
 usc_title: 7
 usc_section: "2055"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2055"
-generated_at: "2026-12-20T13:10:28.881Z"
+generated_at: "2026-12-20T13:12:12.592Z"
 status: "repealed"
 ---
 

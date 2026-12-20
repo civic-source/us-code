@@ -3,9 +3,9 @@ title: "Section 1421c - Unusual mortality event response"
 usc_title: 16
 usc_section: "1421c"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1421c"
-generated_at: "2026-12-20T13:10:46.323Z"
+generated_at: "2026-12-20T13:12:29.544Z"
 status: "active"
 ---
 

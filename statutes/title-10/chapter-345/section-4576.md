@@ -3,9 +3,9 @@ title: "Section 4576 - Repealed. Pub. L. 119–60, div. A, title VIII, § 811(a)
 usc_title: 10
 usc_section: "4576"
 chapter: 345
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4576"
-generated_at: "2026-12-20T13:10:33.003Z"
+generated_at: "2026-12-20T13:12:16.483Z"
 status: "repealed"
 ---
 

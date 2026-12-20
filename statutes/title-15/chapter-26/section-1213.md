@@ -3,9 +3,9 @@ title: "Section 1213 - Publication of safety standards in Federal Register"
 usc_title: 15
 usc_section: "1213"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1213"
-generated_at: "2026-12-20T13:10:38.835Z"
+generated_at: "2026-12-20T13:12:22.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 360ss - State standards"
 usc_title: 21
 usc_section: "360ss"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 360ss"
-generated_at: "2026-12-20T13:10:50.090Z"
+generated_at: "2026-12-20T13:12:32.528Z"
 status: "active"
 ---
 

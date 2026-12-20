@@ -3,9 +3,9 @@ title: "Section 216 - Purpose"
 usc_title: 12
 usc_section: "216"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 216"
-generated_at: "2026-12-20T13:10:36.540Z"
+generated_at: "2026-12-20T13:12:19.966Z"
 status: "active"
 ---
 

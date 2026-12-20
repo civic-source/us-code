@@ -3,9 +3,9 @@ title: "Section 1 - Creation, purpose, and composition of council"
 usc_title: 50
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1"
-generated_at: "2026-12-20T13:11:20.895Z"
+generated_at: "2026-12-20T13:13:05.553Z"
 status: "active"
 ---
 

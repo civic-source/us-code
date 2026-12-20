@@ -3,9 +3,9 @@ title: "Section 60104 - Enforcement"
 usc_title: 34
 usc_section: "60104"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60104"
-generated_at: "2026-12-20T13:11:01.653Z"
+generated_at: "2026-12-20T13:12:45.708Z"
 status: "active"
 ---
 

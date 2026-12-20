@@ -3,9 +3,9 @@ title: "Section 1274 - Watershed pilot projects"
 usc_title: 33
 usc_section: "1274"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1274"
-generated_at: "2026-12-20T13:11:03.012Z"
+generated_at: "2026-12-20T13:12:46.512Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 134 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff
 usc_title: 16
 usc_section: "134"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 134"
-generated_at: "2026-12-20T13:10:45.822Z"
+generated_at: "2026-12-20T13:12:29.039Z"
 status: "repealed"
 ---
 

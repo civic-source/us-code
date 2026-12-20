@@ -3,9 +3,9 @@ title: "Section 1486 - Financial assistance to provide low-rent housing for dome
 usc_title: 42
 usc_section: "1486"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1486"
-generated_at: "2026-12-20T13:11:16.684Z"
+generated_at: "2026-12-20T13:13:00.062Z"
 status: "active"
 ---
 

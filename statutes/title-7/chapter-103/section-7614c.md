@@ -3,9 +3,9 @@ title: "Section 7614c - Budget submission and funding"
 usc_title: 7
 usc_section: "7614c"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7614c"
-generated_at: "2026-12-20T13:10:29.062Z"
+generated_at: "2026-12-20T13:12:12.785Z"
 status: "active"
 ---
 

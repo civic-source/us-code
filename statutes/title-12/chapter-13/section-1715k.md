@@ -3,9 +3,9 @@ title: "Section 1715k - Rehabilitation and neighborhood conservation housing ins
 usc_title: 12
 usc_section: "1715k"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1715k"
-generated_at: "2026-12-20T13:10:36.677Z"
+generated_at: "2026-12-20T13:12:20.105Z"
 status: "active"
 ---
 

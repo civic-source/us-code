@@ -3,9 +3,9 @@ title: "Section 439 - Land for use of Secretary of the Treasury"
 usc_title: 16
 usc_section: "439"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 439"
-generated_at: "2026-12-20T13:10:45.949Z"
+generated_at: "2026-12-20T13:12:29.172Z"
 status: "active"
 ---
 

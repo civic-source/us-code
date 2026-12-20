@@ -3,9 +3,9 @@ title: "Section 3401 - Task and delivery order contracts: definitions"
 usc_title: 10
 usc_section: "3401"
 chapter: 245
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3401"
-generated_at: "2026-12-20T13:10:32.914Z"
+generated_at: "2026-12-20T13:12:16.397Z"
 status: "active"
 ---
 

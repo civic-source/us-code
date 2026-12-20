@@ -3,9 +3,9 @@ title: "Section 2902 - Japan-United States Friendship Trust Fund"
 usc_title: 22
 usc_section: "2902"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2902"
-generated_at: "2026-12-20T13:10:51.945Z"
+generated_at: "2026-12-20T13:12:35.137Z"
 status: "active"
 ---
 

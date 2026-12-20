@@ -3,9 +3,9 @@ title: "Section 5310 - Investment of advance payments; restrictions"
 usc_title: 25
 usc_section: "5310"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5310"
-generated_at: "2026-12-20T13:10:48.772Z"
+generated_at: "2026-12-20T13:12:33.395Z"
 status: "active"
 ---
 

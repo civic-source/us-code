@@ -3,9 +3,9 @@ title: "Section 262e - Comparability of salaries and benefits of employees of in
 usc_title: 22
 usc_section: "262e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 262e"
-generated_at: "2026-12-20T13:10:51.562Z"
+generated_at: "2026-12-20T13:12:34.732Z"
 status: "active"
 ---
 

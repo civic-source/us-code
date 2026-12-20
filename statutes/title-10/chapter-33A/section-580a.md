@@ -3,9 +3,9 @@ title: "Section 580a - Enhanced authority for selective early discharges"
 usc_title: 10
 usc_section: "580a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 580a"
-generated_at: "2026-12-20T13:10:32.283Z"
+generated_at: "2026-12-20T13:12:15.768Z"
 status: "active"
 ---
 

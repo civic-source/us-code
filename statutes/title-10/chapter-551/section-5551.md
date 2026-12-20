@@ -3,9 +3,9 @@ title: "Section 5551 - Prohibitions relating to missile defense information and 
 usc_title: 10
 usc_section: "5551"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 5551"
-generated_at: "2026-12-20T13:10:33.051Z"
+generated_at: "2026-12-20T13:12:16.530Z"
 status: "active"
 ---
 

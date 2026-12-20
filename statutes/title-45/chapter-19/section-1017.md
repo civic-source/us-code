@@ -3,9 +3,9 @@ title: "Section 1017 - Temporary operating approval"
 usc_title: 45
 usc_section: "1017"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1017"
-generated_at: "2026-12-20T13:11:18.340Z"
+generated_at: "2026-12-20T13:13:01.744Z"
 status: "active"
 ---
 

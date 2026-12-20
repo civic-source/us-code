@@ -3,9 +3,9 @@ title: "Section 107 - Full and open competition"
 usc_title: 41
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 107"
-generated_at: "2026-12-20T13:11:08.644Z"
+generated_at: "2026-12-20T13:12:51.845Z"
 status: "active"
 ---
 

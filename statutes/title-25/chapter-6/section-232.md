@@ -3,9 +3,9 @@ title: "Section 232 - Jurisdiction of New York State over offenses committed on 
 usc_title: 25
 usc_section: "232"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 232"
-generated_at: "2026-12-20T13:10:48.574Z"
+generated_at: "2026-12-20T13:12:33.198Z"
 status: "active"
 ---
 

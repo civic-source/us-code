@@ -3,9 +3,9 @@ title: "Section 178l - Rules and regulations"
 usc_title: 7
 usc_section: "178l"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 178l"
-generated_at: "2026-12-20T13:10:28.575Z"
+generated_at: "2026-12-20T13:12:12.269Z"
 status: "active"
 ---
 

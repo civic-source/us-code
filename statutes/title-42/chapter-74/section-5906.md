@@ -3,9 +3,9 @@ title: "Section 5906 - Federal assistance and participation in programs"
 usc_title: 42
 usc_section: "5906"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5906"
-generated_at: "2026-12-20T13:11:17.220Z"
+generated_at: "2026-12-20T13:13:00.607Z"
 status: "active"
 ---
 

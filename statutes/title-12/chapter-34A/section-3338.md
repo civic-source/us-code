@@ -3,9 +3,9 @@ title: "Section 3338 - Roster of State, certified, licensed, and credentialed tr
 usc_title: 12
 usc_section: "3338"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3338"
-generated_at: "2026-12-20T13:10:36.914Z"
+generated_at: "2026-12-20T13:12:20.342Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4211 - 50-year leasehold interest in trust or restricted lands f
 usc_title: 25
 usc_section: "4211"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4211"
-generated_at: "2026-12-20T13:10:48.756Z"
+generated_at: "2026-12-20T13:12:33.377Z"
 status: "active"
 ---
 

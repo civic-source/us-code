@@ -3,9 +3,9 @@ title: "Section 2517 - Authorization for disclosure and use of intercepted wire,
 usc_title: 18
 usc_section: "2517"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2517"
-generated_at: "2026-12-20T13:10:41.400Z"
+generated_at: "2026-12-20T13:12:24.792Z"
 status: "active"
 ---
 

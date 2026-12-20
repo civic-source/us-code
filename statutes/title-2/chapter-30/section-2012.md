@@ -3,9 +3,9 @@ title: "Section 2012 - Furniture for House of Representatives"
 usc_title: 2
 usc_section: "2012"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2012"
-generated_at: "2026-12-20T13:10:23.551Z"
+generated_at: "2026-12-20T13:12:07.165Z"
 status: "active"
 ---
 

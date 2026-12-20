@@ -3,9 +3,9 @@ title: "Section 823f - Closed-loop pumped storage projects"
 usc_title: 16
 usc_section: "823f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 823f"
-generated_at: "2026-12-20T13:10:46.199Z"
+generated_at: "2026-12-20T13:12:29.417Z"
 status: "active"
 ---
 

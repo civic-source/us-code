@@ -3,9 +3,9 @@ title: "Section 41510 - Required adherence to foreign air transportation tariffs
 usc_title: 49
 usc_section: "41510"
 chapter: 415
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41510"
-generated_at: "2026-12-20T13:11:24.093Z"
+generated_at: "2026-12-20T13:13:07.588Z"
 status: "active"
 ---
 

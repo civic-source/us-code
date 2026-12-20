@@ -3,9 +3,9 @@ title: "Section 1762 - Repealed. Pub. L. 105–219, title III, § 301(g)(3), Aug
 usc_title: 12
 usc_section: "1762"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1762"
-generated_at: "2026-12-20T13:10:36.749Z"
+generated_at: "2026-12-20T13:12:20.178Z"
 status: "repealed"
 ---
 

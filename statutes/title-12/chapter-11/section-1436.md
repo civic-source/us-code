@@ -3,9 +3,9 @@ title: "Section 1436 - Reserves and dividends; emergency suspensions of requirem
 usc_title: 12
 usc_section: "1436"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1436"
-generated_at: "2026-12-20T13:10:36.603Z"
+generated_at: "2026-12-20T13:12:20.031Z"
 status: "active"
 ---
 

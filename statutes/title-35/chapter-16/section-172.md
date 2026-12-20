@@ -3,9 +3,9 @@ title: "Section 172 - Right of priority"
 usc_title: 35
 usc_section: "172"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 172"
-generated_at: "2026-12-20T13:11:00.837Z"
+generated_at: "2026-12-20T13:12:44.476Z"
 status: "active"
 ---
 

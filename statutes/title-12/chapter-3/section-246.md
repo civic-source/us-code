@@ -3,9 +3,9 @@ title: "Section 246 - Powers of Secretary of the Treasury as affected by chapter
 usc_title: 12
 usc_section: "246"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 246"
-generated_at: "2026-12-20T13:10:36.543Z"
+generated_at: "2026-12-20T13:12:19.969Z"
 status: "active"
 ---
 

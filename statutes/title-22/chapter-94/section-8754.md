@@ -3,9 +3,9 @@ title: "Section 8754 - Comprehensive strategy to promote Internet freedom and ac
 usc_title: 22
 usc_section: "8754"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8754"
-generated_at: "2026-12-20T13:10:52.187Z"
+generated_at: "2026-12-20T13:12:35.359Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 197 - Statutory trust established; poultry"
 usc_title: 7
 usc_section: "197"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 197"
-generated_at: "2026-12-20T13:10:28.577Z"
+generated_at: "2026-12-20T13:12:12.271Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3225 - Discussion of risk in cost estimates"
 usc_title: 10
 usc_section: "3225"
 chapter: 222
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3225"
-generated_at: "2026-12-20T13:10:32.906Z"
+generated_at: "2026-12-20T13:12:16.387Z"
 status: "active"
 ---
 

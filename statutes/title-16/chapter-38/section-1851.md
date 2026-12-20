@@ -3,9 +3,9 @@ title: "Section 1851 - National standards for fishery conservation and managemen
 usc_title: 16
 usc_section: "1851"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1851"
-generated_at: "2026-12-20T13:10:46.380Z"
+generated_at: "2026-12-20T13:12:29.601Z"
 status: "active"
 ---
 

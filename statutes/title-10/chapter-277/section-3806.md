@@ -3,9 +3,9 @@ title: "Section 3806 - Action in case of fraud"
 usc_title: 10
 usc_section: "3806"
 chapter: 277
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3806"
-generated_at: "2026-12-20T13:10:32.941Z"
+generated_at: "2026-12-20T13:12:16.422Z"
 status: "active"
 ---
 

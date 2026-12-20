@@ -3,9 +3,9 @@ title: "Section 1172 - Contents of plan"
 usc_title: 11
 usc_section: "1172"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1172"
-generated_at: "2026-12-20T13:10:35.015Z"
+generated_at: "2026-12-20T13:12:18.831Z"
 status: "active"
 ---
 

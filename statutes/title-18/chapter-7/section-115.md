@@ -3,9 +3,9 @@ title: "Section 115 - Influencing, impeding, or retaliating against a Federal of
 usc_title: 18
 usc_section: "115"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 115"
-generated_at: "2026-12-20T13:10:41.220Z"
+generated_at: "2026-12-20T13:12:24.611Z"
 status: "active"
 ---
 

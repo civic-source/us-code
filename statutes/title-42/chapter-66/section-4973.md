@@ -3,9 +3,9 @@ title: "Section 4973 - Repealed. Pub. L. 111–13, title II, § 2121, Apr. 21, 2
 usc_title: 42
 usc_section: "4973"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4973"
-generated_at: "2026-12-20T13:11:17.113Z"
+generated_at: "2026-12-20T13:13:00.503Z"
 status: "repealed"
 ---
 

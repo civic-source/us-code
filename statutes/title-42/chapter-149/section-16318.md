@@ -3,9 +3,9 @@ title: "Section 16318 - Fission and fusion energy materials research program"
 usc_title: 42
 usc_section: "16318"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16318"
-generated_at: "2026-12-20T13:11:17.843Z"
+generated_at: "2026-12-20T13:13:01.215Z"
 status: "active"
 ---
 

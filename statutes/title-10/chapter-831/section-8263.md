@@ -3,9 +3,9 @@ title: "Section 8263 - Emergency shore duty: advance of funds"
 usc_title: 10
 usc_section: "8263"
 chapter: 831
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8263"
-generated_at: "2026-12-20T13:10:33.172Z"
+generated_at: "2026-12-20T13:12:16.648Z"
 status: "active"
 ---
 

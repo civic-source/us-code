@@ -3,9 +3,9 @@ title: "Section 1958 - Repealed. Pub. L. 92–60, § 11, July 29, 1971, 85 Stat.
 usc_title: 42
 usc_section: "1958"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1958"
-generated_at: "2026-12-20T13:11:16.801Z"
+generated_at: "2026-12-20T13:13:00.174Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 24705 - Repealed. Pub. L. 105–134, title I, §§ 103–105(a),
 usc_title: 49
 usc_section: "24705"
 chapter: 247
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24705"
-generated_at: "2026-12-20T13:11:23.923Z"
+generated_at: "2026-12-20T13:13:07.428Z"
 status: "repealed"
 ---
 

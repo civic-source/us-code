@@ -3,9 +3,9 @@ title: "Section 4304 - Specific costs not allowable"
 usc_title: 41
 usc_section: "4304"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 4304"
-generated_at: "2026-12-20T13:11:08.690Z"
+generated_at: "2026-12-20T13:12:51.897Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 22704 - Governing body"
 usc_title: 36
 usc_section: "22704"
 chapter: 227
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22704"
-generated_at: "2026-12-20T13:11:04.968Z"
+generated_at: "2026-12-20T13:12:48.724Z"
 status: "active"
 ---
 

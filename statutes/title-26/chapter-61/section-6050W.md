@@ -3,9 +3,9 @@ title: "Section 6050W - Returns relating to payments made in settlement of payme
 usc_title: 26
 usc_section: "6050W"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050W"
-generated_at: "2026-12-20T13:10:59.189Z"
+generated_at: "2026-12-20T13:12:42.650Z"
 status: "active"
 ---
 

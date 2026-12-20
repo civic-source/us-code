@@ -3,9 +3,9 @@ title: "Section 200302 - Purposes"
 usc_title: 36
 usc_section: "200302"
 chapter: 2003
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 200302"
-generated_at: "2026-12-20T13:11:05.067Z"
+generated_at: "2026-12-20T13:12:48.826Z"
 status: "active"
 ---
 

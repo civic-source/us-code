@@ -3,9 +3,9 @@ title: "Section 62 - Distribution and repurchase of securities"
 usc_title: 15
 usc_section: "62"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 62"
-generated_at: "2026-12-20T13:10:38.627Z"
+generated_at: "2026-12-20T13:12:21.909Z"
 status: "active"
 ---
 

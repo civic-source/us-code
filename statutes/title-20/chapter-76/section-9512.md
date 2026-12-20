@@ -3,9 +3,9 @@ title: "Section 9512 - Functions"
 usc_title: 20
 usc_section: "9512"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9512"
-generated_at: "2026-12-20T13:10:44.303Z"
+generated_at: "2026-12-20T13:12:27.560Z"
 status: "active"
 ---
 

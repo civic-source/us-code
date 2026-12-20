@@ -3,9 +3,9 @@ title: "Section 3536a - Report on interagency family economic empowerment strate
 usc_title: 42
 usc_section: "3536a"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3536a"
-generated_at: "2026-12-20T13:11:17.019Z"
+generated_at: "2026-12-20T13:13:00.413Z"
 status: "active"
 ---
 

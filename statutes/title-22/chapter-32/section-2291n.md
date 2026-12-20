@@ -3,9 +3,9 @@ title: "Section 2291n - Exchange program on demand reduction matters relating to
 usc_title: 22
 usc_section: "2291n"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2291n"
-generated_at: "2026-12-20T13:10:51.776Z"
+generated_at: "2026-12-20T13:12:34.941Z"
 status: "active"
 ---
 

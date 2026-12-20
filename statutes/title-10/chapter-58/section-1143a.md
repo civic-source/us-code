@@ -3,9 +3,9 @@ title: "Section 1143a - Repealed. Pub. L. 115–232, div. A, title V, § 553(a)(
 usc_title: 10
 usc_section: "1143a"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1143a"
-generated_at: "2026-12-20T13:10:32.517Z"
+generated_at: "2026-12-20T13:12:15.978Z"
 status: "repealed"
 ---
 

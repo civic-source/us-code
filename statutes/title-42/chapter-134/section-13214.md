@@ -3,9 +3,9 @@ title: "Section 13214 - Federal agency promotion, education, and coordination"
 usc_title: 42
 usc_section: "13214"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13214"
-generated_at: "2026-12-20T13:11:17.750Z"
+generated_at: "2026-12-20T13:13:01.124Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1341 - Abolition of United States Railway Association"
 usc_title: 45
 usc_section: "1341"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1341"
-generated_at: "2026-12-20T13:11:18.347Z"
+generated_at: "2026-12-20T13:13:01.750Z"
 status: "active"
 ---
 

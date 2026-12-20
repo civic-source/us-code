@@ -3,9 +3,9 @@ title: "Section 8771 - Exclusion of citizens of Iran seeking education relating 
 usc_title: 22
 usc_section: "8771"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8771"
-generated_at: "2026-12-20T13:10:52.187Z"
+generated_at: "2026-12-20T13:12:35.360Z"
 status: "active"
 ---
 

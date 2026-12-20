@@ -3,9 +3,9 @@ title: "Section 1103 - Special provisions relating to claims based upon effects 
 usc_title: 38
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1103"
-generated_at: "2026-12-20T13:11:06.485Z"
+generated_at: "2026-12-20T13:12:49.749Z"
 status: "active"
 ---
 

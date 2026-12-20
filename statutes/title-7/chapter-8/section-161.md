@@ -3,9 +3,9 @@ title: "Section 161 - Repealed. Pub. L. 106–224, title IV, § 438(a)(1), June 
 usc_title: 7
 usc_section: "161"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 161"
-generated_at: "2026-12-20T13:10:28.572Z"
+generated_at: "2026-12-20T13:12:12.266Z"
 status: "repealed"
 ---
 

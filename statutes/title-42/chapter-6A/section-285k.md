@@ -3,9 +3,9 @@ title: "Section 285k - National Institute of General Medical Sciences"
 usc_title: 42
 usc_section: "285k"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 285k"
-generated_at: "2026-12-20T13:11:15.489Z"
+generated_at: "2026-12-20T13:12:58.936Z"
 status: "active"
 ---
 

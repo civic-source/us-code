@@ -3,9 +3,9 @@ title: "Section 20146 - Retrocession of jurisdiction"
 usc_title: 51
 usc_section: "20146"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20146"
-generated_at: "2026-12-20T13:11:25.784Z"
+generated_at: "2026-12-20T13:13:09.520Z"
 status: "active"
 ---
 

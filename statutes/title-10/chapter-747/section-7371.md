@@ -3,9 +3,9 @@ title: "Section 7371 - Army War College and United States Army Command and Gener
 usc_title: 10
 usc_section: "7371"
 chapter: 747
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7371"
-generated_at: "2026-12-20T13:10:33.108Z"
+generated_at: "2026-12-20T13:12:16.584Z"
 status: "active"
 ---
 

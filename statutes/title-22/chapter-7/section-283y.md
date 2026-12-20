@@ -3,9 +3,9 @@ title: "Section 283y - Repealed. Pub. L. 95–118, title VII, § 702, Oct. 3, 19
 usc_title: 22
 usc_section: "283y"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 283y"
-generated_at: "2026-12-20T13:10:51.594Z"
+generated_at: "2026-12-20T13:12:34.765Z"
 status: "repealed"
 ---
 

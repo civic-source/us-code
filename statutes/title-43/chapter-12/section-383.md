@@ -3,9 +3,9 @@ title: "Section 383 - Vested rights and State laws unaffected"
 usc_title: 43
 usc_section: "383"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 383"
-generated_at: "2026-12-20T13:11:09.302Z"
+generated_at: "2026-12-20T13:12:52.455Z"
 status: "active"
 ---
 

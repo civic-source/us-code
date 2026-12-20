@@ -3,9 +3,9 @@ title: "Section 273a - Acquisition of property; authority of Secretary; State pr
 usc_title: 16
 usc_section: "273a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 273a"
-generated_at: "2026-12-20T13:10:45.840Z"
+generated_at: "2026-12-20T13:12:29.061Z"
 status: "active"
 ---
 

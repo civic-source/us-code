@@ -3,9 +3,9 @@ title: "Section 1582 - Assistive technology, assistive technology devices, and a
 usc_title: 10
 usc_section: "1582"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1582"
-generated_at: "2026-12-20T13:10:32.609Z"
+generated_at: "2026-12-20T13:12:16.071Z"
 status: "active"
 ---
 

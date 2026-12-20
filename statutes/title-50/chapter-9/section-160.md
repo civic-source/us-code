@@ -3,9 +3,9 @@ title: "Section 160 - Omitted"
 usc_title: 50
 usc_section: "160"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 160"
-generated_at: "2026-12-20T13:11:20.906Z"
+generated_at: "2026-12-20T13:13:05.564Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31302 - Astronaut healthcare survey"
 usc_title: 51
 usc_section: "31302"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 31302"
-generated_at: "2026-12-20T13:11:25.804Z"
+generated_at: "2026-12-20T13:13:09.538Z"
 status: "active"
 ---
 

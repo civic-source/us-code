@@ -3,9 +3,9 @@ title: "Section 4658 - Debarment of persons convicted of fraudulent use of “Ma
 usc_title: 10
 usc_section: "4658"
 chapter: 363
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4658"
-generated_at: "2026-12-20T13:10:33.006Z"
+generated_at: "2026-12-20T13:12:16.485Z"
 status: "active"
 ---
 

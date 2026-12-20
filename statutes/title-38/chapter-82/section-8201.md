@@ -3,9 +3,9 @@ title: "Section 8201 - Coordination with public health programs; administration"
 usc_title: 38
 usc_section: "8201"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8201"
-generated_at: "2026-12-20T13:11:06.893Z"
+generated_at: "2026-12-20T13:12:50.147Z"
 status: "active"
 ---
 

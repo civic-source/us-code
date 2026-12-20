@@ -3,9 +3,9 @@ title: "Section 8922 - Agricultural biosecurity grant program"
 usc_title: 7
 usc_section: "8922"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8922"
-generated_at: "2026-12-20T13:10:29.113Z"
+generated_at: "2026-12-20T13:12:12.841Z"
 status: "active"
 ---
 

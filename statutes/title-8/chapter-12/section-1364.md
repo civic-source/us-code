@@ -3,9 +3,9 @@ title: "Section 1364 - Triennial comprehensive report on immigration"
 usc_title: 8
 usc_section: "1364"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1364"
-generated_at: "2026-12-20T13:10:26.677Z"
+generated_at: "2026-12-20T13:12:10.250Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9022 - Financial management"
 usc_title: 10
 usc_section: "9022"
 chapter: 903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9022"
-generated_at: "2026-12-20T13:10:33.259Z"
+generated_at: "2026-12-20T13:12:16.735Z"
 status: "active"
 ---
 

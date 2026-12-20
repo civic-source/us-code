@@ -3,9 +3,9 @@ title: "Section 950 - Right of way to canal and ditch companies for irrigation p
 usc_title: 43
 usc_section: "950"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 950"
-generated_at: "2026-12-20T13:11:09.370Z"
+generated_at: "2026-12-20T13:12:52.525Z"
 status: "active"
 ---
 

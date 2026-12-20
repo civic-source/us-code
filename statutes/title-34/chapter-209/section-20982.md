@@ -3,9 +3,9 @@ title: "Section 20982 - Assistance for prosecution of cases cleared through use 
 usc_title: 34
 usc_section: "20982"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20982"
-generated_at: "2026-12-20T13:11:01.614Z"
+generated_at: "2026-12-20T13:12:45.669Z"
 status: "active"
 ---
 

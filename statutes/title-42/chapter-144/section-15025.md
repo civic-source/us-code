@@ -3,9 +3,9 @@ title: "Section 15025 - State Councils on Developmental Disabilities and designa
 usc_title: 42
 usc_section: "15025"
 chapter: 144
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15025"
-generated_at: "2026-12-20T13:11:17.789Z"
+generated_at: "2026-12-20T13:13:01.163Z"
 status: "active"
 ---
 

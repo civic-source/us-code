@@ -3,9 +3,9 @@ title: "Section 355c - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [
 usc_title: 20
 usc_section: "355c"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 355c"
-generated_at: "2026-12-20T13:10:43.754Z"
+generated_at: "2026-12-20T13:12:27.102Z"
 status: "repealed"
 ---
 

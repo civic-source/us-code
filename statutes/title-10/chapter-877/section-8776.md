@@ -3,9 +3,9 @@ title: "Section 8776 - Quarters: extension telephones"
 usc_title: 10
 usc_section: "8776"
 chapter: 877
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8776"
-generated_at: "2026-12-20T13:10:33.238Z"
+generated_at: "2026-12-20T13:12:16.715Z"
 status: "active"
 ---
 

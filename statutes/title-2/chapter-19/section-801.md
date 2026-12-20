@@ -3,9 +3,9 @@ title: "Section 801 - Establishment, etc., of Congressional Award Board"
 usc_title: 2
 usc_section: "801"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 801"
-generated_at: "2026-12-20T13:10:23.482Z"
+generated_at: "2026-12-20T13:12:07.100Z"
 status: "active"
 ---
 

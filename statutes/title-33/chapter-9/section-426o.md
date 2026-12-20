@@ -3,9 +3,9 @@ title: "Section 426o - Great Lakes material disposal"
 usc_title: 33
 usc_section: "426o"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426o"
-generated_at: "2026-12-20T13:11:02.909Z"
+generated_at: "2026-12-20T13:12:46.409Z"
 status: "active"
 ---
 

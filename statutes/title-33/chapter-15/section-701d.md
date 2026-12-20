@@ -3,9 +3,9 @@ title: "Section 701d - Compacts between States; consent of Congress"
 usc_title: 33
 usc_section: "701d"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 701d"
-generated_at: "2026-12-20T13:11:02.947Z"
+generated_at: "2026-12-20T13:12:46.450Z"
 status: "active"
 ---
 

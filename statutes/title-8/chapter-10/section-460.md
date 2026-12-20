@@ -3,9 +3,9 @@ title: "Section 460 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(39),
 usc_title: 8
 usc_section: "460"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 460"
-generated_at: "2026-12-20T13:10:26.545Z"
+generated_at: "2026-12-20T13:12:10.119Z"
 status: "repealed"
 ---
 

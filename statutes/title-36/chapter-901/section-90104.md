@@ -3,9 +3,9 @@ title: "Section 90104 - Officers and employees"
 usc_title: 36
 usc_section: "90104"
 chapter: 901
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 90104"
-generated_at: "2026-12-20T13:11:05.008Z"
+generated_at: "2026-12-20T13:12:48.764Z"
 status: "active"
 ---
 

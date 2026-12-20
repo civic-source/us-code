@@ -3,9 +3,9 @@ title: "Section 1862a - Use of construction project funds to reimburse Capitol P
 usc_title: 2
 usc_section: "1862a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1862a"
-generated_at: "2026-12-20T13:10:23.532Z"
+generated_at: "2026-12-20T13:12:07.151Z"
 status: "active"
 ---
 

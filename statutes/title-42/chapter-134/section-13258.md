@@ -3,9 +3,9 @@ title: "Section 13258 - Credits"
 usc_title: 42
 usc_section: "13258"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13258"
-generated_at: "2026-12-20T13:11:17.753Z"
+generated_at: "2026-12-20T13:13:01.127Z"
 status: "active"
 ---
 

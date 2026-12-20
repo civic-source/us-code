@@ -3,9 +3,9 @@ title: "Section 50e - Appropriations for benefit of natives; purchase of supplie
 usc_title: 48
 usc_section: "50e"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 50e"
-generated_at: "2026-12-20T13:11:20.069Z"
+generated_at: "2026-12-20T13:13:03.797Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7653 - Annual reports on prevention of mother-to-child transmiss
 usc_title: 22
 usc_section: "7653"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7653"
-generated_at: "2026-12-20T13:10:52.135Z"
+generated_at: "2026-12-20T13:12:35.321Z"
 status: "active"
 ---
 

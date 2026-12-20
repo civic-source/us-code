@@ -3,9 +3,9 @@ title: "Section 407 - Deposit of copies or phonorecords for Library of Congress"
 usc_title: 17
 usc_section: "407"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 407"
-generated_at: "2026-12-20T13:10:40.547Z"
+generated_at: "2026-12-20T13:12:23.938Z"
 status: "active"
 ---
 

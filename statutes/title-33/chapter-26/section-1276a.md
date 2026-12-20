@@ -3,9 +3,9 @@ title: "Section 1276a - San Francisco Bay restoration grant program"
 usc_title: 33
 usc_section: "1276a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1276a"
-generated_at: "2026-12-20T13:11:03.013Z"
+generated_at: "2026-12-20T13:12:46.513Z"
 status: "active"
 ---
 

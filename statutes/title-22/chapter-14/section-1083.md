@@ -3,9 +3,9 @@ title: "Section 1083 - Repealed. Pub. L. 94–350, title V, § 516, July 12, 197
 usc_title: 22
 usc_section: "1083"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1083"
-generated_at: "2026-12-20T13:10:51.653Z"
+generated_at: "2026-12-20T13:12:34.822Z"
 status: "repealed"
 ---
 

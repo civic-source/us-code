@@ -3,9 +3,9 @@ title: "Section 3421 - Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2
 usc_title: 19
 usc_section: "3421"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3421"
-generated_at: "2026-12-20T13:10:42.417Z"
+generated_at: "2026-12-20T13:12:25.817Z"
 status: "repealed"
 ---
 

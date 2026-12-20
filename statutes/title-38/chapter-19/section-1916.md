@@ -3,9 +3,9 @@ title: "Section 1916 - Insurance which matured before August 1, 1946"
 usc_title: 38
 usc_section: "1916"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1916"
-generated_at: "2026-12-20T13:11:06.617Z"
+generated_at: "2026-12-20T13:12:49.875Z"
 status: "active"
 ---
 

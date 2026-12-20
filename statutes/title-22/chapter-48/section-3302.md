@@ -3,9 +3,9 @@ title: "Section 3302 - Implementation of United States policy with regard to Tai
 usc_title: 22
 usc_section: "3302"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3302"
-generated_at: "2026-12-20T13:10:51.954Z"
+generated_at: "2026-12-20T13:12:35.145Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1535 - Appeals"
 usc_title: 8
 usc_section: "1535"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1535"
-generated_at: "2026-12-20T13:10:26.705Z"
+generated_at: "2026-12-20T13:12:10.279Z"
 status: "active"
 ---
 

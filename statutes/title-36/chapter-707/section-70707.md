@@ -3,9 +3,9 @@ title: "Section 70707 - Misnomer not to affect transfer of property"
 usc_title: 36
 usc_section: "70707"
 chapter: 707
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70707"
-generated_at: "2026-12-20T13:11:04.997Z"
+generated_at: "2026-12-20T13:12:48.758Z"
 status: "active"
 ---
 

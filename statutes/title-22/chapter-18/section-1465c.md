@@ -3,9 +3,9 @@ title: "Section 1465c - Advisory Board for Cuba Broadcasting"
 usc_title: 22
 usc_section: "1465c"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1465c"
-generated_at: "2026-12-20T13:10:51.664Z"
+generated_at: "2026-12-20T13:12:34.833Z"
 status: "active"
 ---
 

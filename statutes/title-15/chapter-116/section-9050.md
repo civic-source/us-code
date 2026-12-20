@@ -3,9 +3,9 @@ title: "Section 9050 - Temporary relief for community banks"
 usc_title: 15
 usc_section: "9050"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9050"
-generated_at: "2026-12-20T13:10:39.126Z"
+generated_at: "2026-12-20T13:12:22.408Z"
 status: "active"
 ---
 

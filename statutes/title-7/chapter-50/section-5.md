@@ -3,9 +3,9 @@ title: "Section 5 - Issuance and guarantee of trust certificates"
 usc_title: 7
 usc_section: "5"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-12-20T13:10:28.833Z"
+generated_at: "2026-12-20T13:12:12.541Z"
 status: "active"
 ---
 

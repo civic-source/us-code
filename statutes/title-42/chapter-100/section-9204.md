@@ -3,9 +3,9 @@ title: "Section 9204 - Research, development, and demonstration"
 usc_title: 42
 usc_section: "9204"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9204"
-generated_at: "2026-12-20T13:11:17.531Z"
+generated_at: "2026-12-20T13:13:00.902Z"
 status: "active"
 ---
 

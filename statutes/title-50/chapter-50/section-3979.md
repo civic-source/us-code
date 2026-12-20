@@ -3,9 +3,9 @@ title: "Section 3979 - Review of findings of fact and conclusions of law"
 usc_title: 50
 usc_section: "3979"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3979"
-generated_at: "2026-12-20T13:11:21.188Z"
+generated_at: "2026-12-20T13:13:05.868Z"
 status: "active"
 ---
 

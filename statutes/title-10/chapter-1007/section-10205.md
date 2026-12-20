@@ -3,9 +3,9 @@ title: "Section 10205 - Members of Ready Reserve: requirement of notification of
 usc_title: 10
 usc_section: "10205"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10205"
-generated_at: "2026-12-20T13:10:33.323Z"
+generated_at: "2026-12-20T13:12:16.796Z"
 status: "active"
 ---
 

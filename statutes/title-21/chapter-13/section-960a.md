@@ -3,9 +3,9 @@ title: "Section 960a - Foreign terrorist organizations, terrorist persons and gr
 usc_title: 21
 usc_section: "960a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 960a"
-generated_at: "2026-12-20T13:10:50.211Z"
+generated_at: "2026-12-20T13:12:32.652Z"
 status: "active"
 ---
 

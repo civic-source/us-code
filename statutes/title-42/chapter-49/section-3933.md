@@ -3,9 +3,9 @@ title: "Section 3933 - Organization of corporation"
 usc_title: 42
 usc_section: "3933"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3933"
-generated_at: "2026-12-20T13:11:17.040Z"
+generated_at: "2026-12-20T13:13:00.431Z"
 status: "active"
 ---
 

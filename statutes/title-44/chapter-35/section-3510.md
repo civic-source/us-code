@@ -3,9 +3,9 @@ title: "Section 3510 - Cooperation of agencies in making information available"
 usc_title: 44
 usc_section: "3510"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3510"
-generated_at: "2026-12-20T13:11:09.810Z"
+generated_at: "2026-12-20T13:12:52.906Z"
 status: "active"
 ---
 

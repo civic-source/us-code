@@ -3,9 +3,9 @@ title: "Section 302 - Joint cases"
 usc_title: 11
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 302"
-generated_at: "2026-12-20T13:10:34.946Z"
+generated_at: "2026-12-20T13:12:18.762Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1574 - Modification of projects"
 usc_title: 43
 usc_section: "1574"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1574"
-generated_at: "2026-12-20T13:11:09.407Z"
+generated_at: "2026-12-20T13:12:52.561Z"
 status: "active"
 ---
 

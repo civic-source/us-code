@@ -3,9 +3,9 @@ title: "Section 652 - Jurisdiction"
 usc_title: 28
 usc_section: "652"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 652"
-generated_at: "2026-12-20T13:10:54.070Z"
+generated_at: "2026-12-20T13:12:37.465Z"
 status: "active"
 ---
 

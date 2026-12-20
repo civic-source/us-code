@@ -3,9 +3,9 @@ title: "Section 8952 - Research and coordination plan for enhanced response on e
 usc_title: 15
 usc_section: "8952"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8952"
-generated_at: "2026-12-20T13:10:39.113Z"
+generated_at: "2026-12-20T13:12:22.393Z"
 status: "active"
 ---
 

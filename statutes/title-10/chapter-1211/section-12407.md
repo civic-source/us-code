@@ -3,9 +3,9 @@ title: "Section 12407 - National Guard in Federal service: period of service; ap
 usc_title: 10
 usc_section: "12407"
 chapter: 1211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12407"
-generated_at: "2026-12-20T13:10:33.351Z"
+generated_at: "2026-12-20T13:12:16.827Z"
 status: "active"
 ---
 

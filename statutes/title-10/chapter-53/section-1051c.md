@@ -3,9 +3,9 @@ title: "Section 1051c - Repealed. Pub. L. 114–328, div. A, title XII, § 1253(
 usc_title: 10
 usc_section: "1051c"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1051c"
-generated_at: "2026-12-20T13:10:32.428Z"
+generated_at: "2026-12-20T13:12:15.892Z"
 status: "repealed"
 ---
 

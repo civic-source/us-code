@@ -3,9 +3,9 @@ title: "Section 3709 - Repealed. Pub. L. 99–502, § 9(a), Oct. 20, 1986, 100 S
 usc_title: 15
 usc_section: "3709"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3709"
-generated_at: "2026-12-20T13:10:39.006Z"
+generated_at: "2026-12-20T13:12:22.283Z"
 status: "repealed"
 ---
 

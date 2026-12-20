@@ -3,9 +3,9 @@ title: "Section 3652 - Annual reports to the Commission"
 usc_title: 39
 usc_section: "3652"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3652"
-generated_at: "2026-12-20T13:11:04.555Z"
+generated_at: "2026-12-20T13:12:47.938Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1704 - Service acquisition executives: authorities and responsib
 usc_title: 10
 usc_section: "1704"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1704"
-generated_at: "2026-12-20T13:10:32.624Z"
+generated_at: "2026-12-20T13:12:16.085Z"
 status: "active"
 ---
 

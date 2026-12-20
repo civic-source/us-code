@@ -3,9 +3,9 @@ title: "Section 15024 - State plan"
 usc_title: 42
 usc_section: "15024"
 chapter: 144
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15024"
-generated_at: "2026-12-20T13:11:17.788Z"
+generated_at: "2026-12-20T13:13:01.162Z"
 status: "active"
 ---
 

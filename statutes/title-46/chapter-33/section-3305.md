@@ -3,9 +3,9 @@ title: "Section 3305 - Scope and standards of inspection"
 usc_title: 46
 usc_section: "3305"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3305"
-generated_at: "2026-12-20T13:11:21.808Z"
+generated_at: "2026-12-20T13:13:04.462Z"
 status: "active"
 ---
 

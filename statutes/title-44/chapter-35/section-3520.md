@@ -3,9 +3,9 @@ title: "Section 3520 - Chief Data Officers"
 usc_title: 44
 usc_section: "3520"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3520"
-generated_at: "2026-12-20T13:11:09.812Z"
+generated_at: "2026-12-20T13:12:52.907Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8114 - Sun grant program"
 usc_title: 7
 usc_section: "8114"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8114"
-generated_at: "2026-12-20T13:10:29.093Z"
+generated_at: "2026-12-20T13:12:12.818Z"
 status: "active"
 ---
 

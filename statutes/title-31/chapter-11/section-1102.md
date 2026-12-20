@@ -3,9 +3,9 @@ title: "Section 1102 - Fiscal year"
 usc_title: 31
 usc_section: "1102"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1102"
-generated_at: "2026-12-20T13:11:02.126Z"
+generated_at: "2026-12-20T13:12:44.931Z"
 status: "active"
 ---
 

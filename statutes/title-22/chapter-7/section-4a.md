@@ -3,9 +3,9 @@ title: "Section 4a - Loan programs to reduce economic dependence on illicit narc
 usc_title: 22
 usc_section: "4a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4a"
-generated_at: "2026-12-20T13:10:51.568Z"
+generated_at: "2026-12-20T13:12:34.743Z"
 status: "active"
 ---
 

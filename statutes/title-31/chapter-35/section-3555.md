@@ -3,9 +3,9 @@ title: "Section 3555 - Regulations; authority of Comptroller General to verify a
 usc_title: 31
 usc_section: "3555"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3555"
-generated_at: "2026-12-20T13:11:02.194Z"
+generated_at: "2026-12-20T13:12:45.001Z"
 status: "active"
 ---
 

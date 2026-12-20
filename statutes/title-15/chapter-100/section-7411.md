@@ -3,9 +3,9 @@ title: "Section 7411 - Report on grant and fellowship programs"
 usc_title: 15
 usc_section: "7411"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7411"
-generated_at: "2026-12-20T13:10:39.085Z"
+generated_at: "2026-12-20T13:12:22.367Z"
 status: "active"
 ---
 

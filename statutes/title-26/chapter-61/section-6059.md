@@ -3,9 +3,9 @@ title: "Section 6059 - Periodic report of actuary"
 usc_title: 26
 usc_section: "6059"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6059"
-generated_at: "2026-12-20T13:10:59.194Z"
+generated_at: "2026-12-20T13:12:42.655Z"
 status: "active"
 ---
 

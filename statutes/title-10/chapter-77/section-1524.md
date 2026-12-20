@@ -3,9 +3,9 @@ title: "Section 1524 - Posthumous commissions and warrants: determination of dat
 usc_title: 10
 usc_section: "1524"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1524"
-generated_at: "2026-12-20T13:10:32.590Z"
+generated_at: "2026-12-20T13:12:16.051Z"
 status: "active"
 ---
 

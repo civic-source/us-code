@@ -3,9 +3,9 @@ title: "Section 506 - Office of Federal Procurement Policy"
 usc_title: 31
 usc_section: "506"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 506"
-generated_at: "2026-12-20T13:11:02.104Z"
+generated_at: "2026-12-20T13:12:44.913Z"
 status: "active"
 ---
 

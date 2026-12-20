@@ -3,9 +3,9 @@ title: "Section 2706 - Permissive terms and conditions in orders"
 usc_title: 7
 usc_section: "2706"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2706"
-generated_at: "2026-12-20T13:10:28.923Z"
+generated_at: "2026-12-20T13:12:12.635Z"
 status: "active"
 ---
 

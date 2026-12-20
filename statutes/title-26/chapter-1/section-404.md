@@ -3,9 +3,9 @@ title: "Section 404 - Deduction for contributions of an employer to an employees
 usc_title: 26
 usc_section: "404"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 404"
-generated_at: "2026-12-20T13:10:58.555Z"
+generated_at: "2026-12-20T13:12:42.041Z"
 status: "active"
 ---
 

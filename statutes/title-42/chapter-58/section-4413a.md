@@ -3,9 +3,9 @@ title: "Section 4413a - Transferred"
 usc_title: 42
 usc_section: "4413a"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4413a"
-generated_at: "2026-12-20T13:11:17.092Z"
+generated_at: "2026-12-20T13:13:00.479Z"
 status: "transferred"
 ---
 

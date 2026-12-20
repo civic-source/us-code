@@ -3,9 +3,9 @@ title: "Section 1187 - Visa waiver program for certain visitors"
 usc_title: 8
 usc_section: "1187"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1187"
-generated_at: "2026-12-20T13:10:26.623Z"
+generated_at: "2026-12-20T13:12:10.197Z"
 status: "active"
 ---
 

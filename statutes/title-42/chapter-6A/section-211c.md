@@ -3,9 +3,9 @@ title: "Section 211c - Promotion credit for medical officers in assistant grade"
 usc_title: 42
 usc_section: "211c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 211c"
-generated_at: "2026-12-20T13:11:15.275Z"
+generated_at: "2026-12-20T13:12:58.745Z"
 status: "active"
 ---
 

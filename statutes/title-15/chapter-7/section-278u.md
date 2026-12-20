@@ -3,9 +3,9 @@ title: "Section 278u - Xylazine detection and analysis"
 usc_title: 15
 usc_section: "278u"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278u"
-generated_at: "2026-12-20T13:10:38.661Z"
+generated_at: "2026-12-20T13:12:21.940Z"
 status: "active"
 ---
 

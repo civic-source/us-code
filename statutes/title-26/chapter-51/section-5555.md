@@ -3,9 +3,9 @@ title: "Section 5555 - Records, statements, and returns"
 usc_title: 26
 usc_section: "5555"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5555"
-generated_at: "2026-12-20T13:10:59.138Z"
+generated_at: "2026-12-20T13:12:42.602Z"
 status: "active"
 ---
 

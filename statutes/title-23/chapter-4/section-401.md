@@ -3,9 +3,9 @@ title: "Section 401 - Authority of the Secretary"
 usc_title: 23
 usc_section: "401"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 401"
-generated_at: "2026-12-20T13:10:49.186Z"
+generated_at: "2026-12-20T13:12:31.816Z"
 status: "active"
 ---
 

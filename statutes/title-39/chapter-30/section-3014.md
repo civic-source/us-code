@@ -3,9 +3,9 @@ title: "Section 3014 - Nonmailable plants"
 usc_title: 39
 usc_section: "3014"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3014"
-generated_at: "2026-12-20T13:11:04.545Z"
+generated_at: "2026-12-20T13:12:47.923Z"
 status: "active"
 ---
 

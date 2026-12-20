@@ -3,9 +3,9 @@ title: "Section 7301 - Environmental impact statements"
 usc_title: 42
 usc_section: "7301"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7301"
-generated_at: "2026-12-20T13:11:17.351Z"
+generated_at: "2026-12-20T13:13:00.737Z"
 status: "active"
 ---
 

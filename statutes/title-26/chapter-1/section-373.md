@@ -3,9 +3,9 @@ title: "Section 373 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(52), Oct
 usc_title: 26
 usc_section: "373"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 373"
-generated_at: "2026-12-20T13:10:58.496Z"
+generated_at: "2026-12-20T13:12:42.004Z"
 status: "repealed"
 ---
 

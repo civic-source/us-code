@@ -3,9 +3,9 @@ title: "Section 4336 - Procedure for determination of level of review"
 usc_title: 42
 usc_section: "4336"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4336"
-generated_at: "2026-12-20T13:11:17.078Z"
+generated_at: "2026-12-20T13:13:00.467Z"
 status: "active"
 ---
 

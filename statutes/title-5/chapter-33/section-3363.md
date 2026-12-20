@@ -3,9 +3,9 @@ title: "Section 3363 - Preference eligibles; promotion; physical qualifications;
 usc_title: 5
 usc_section: "3363"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3363"
-generated_at: "2026-12-20T13:10:24.689Z"
+generated_at: "2026-12-20T13:12:08.252Z"
 status: "active"
 ---
 

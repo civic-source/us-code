@@ -3,9 +3,9 @@ title: "Section 4004a - South Florida harmful algal blooms and hypoxia"
 usc_title: 33
 usc_section: "4004a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 4004a"
-generated_at: "2026-12-20T13:11:03.180Z"
+generated_at: "2026-12-20T13:12:46.701Z"
 status: "active"
 ---
 

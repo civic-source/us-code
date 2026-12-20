@@ -3,9 +3,9 @@ title: "Section 1639p - State and tribal plans"
 usc_title: 7
 usc_section: "1639p"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1639p"
-generated_at: "2026-12-20T13:10:28.753Z"
+generated_at: "2026-12-20T13:12:12.455Z"
 status: "active"
 ---
 

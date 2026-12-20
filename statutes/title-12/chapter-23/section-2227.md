@@ -3,9 +3,9 @@ title: "Section 2227 - Repealed. Pub. L. 100–399, title IV, § 409(d), Aug. 17
 usc_title: 12
 usc_section: "2227"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2227"
-generated_at: "2026-12-20T13:10:36.869Z"
+generated_at: "2026-12-20T13:12:20.297Z"
 status: "repealed"
 ---
 

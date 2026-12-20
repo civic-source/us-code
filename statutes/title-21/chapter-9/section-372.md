@@ -3,9 +3,9 @@ title: "Section 372 - Examinations and investigations"
 usc_title: 21
 usc_section: "372"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 372"
-generated_at: "2026-12-20T13:10:50.107Z"
+generated_at: "2026-12-20T13:12:32.547Z"
 status: "active"
 ---
 

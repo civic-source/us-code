@@ -3,9 +3,9 @@ title: "Section 4402 - Smokeless tobacco warning"
 usc_title: 15
 usc_section: "4402"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4402"
-generated_at: "2026-12-20T13:10:39.027Z"
+generated_at: "2026-12-20T13:12:22.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47131 - Repealed. Pub. L. 118–63, title II, § 218(d), May 16,
 usc_title: 49
 usc_section: "47131"
 chapter: 471
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47131"
-generated_at: "2026-12-20T13:11:24.278Z"
+generated_at: "2026-12-20T13:13:07.783Z"
 status: "repealed"
 ---
 

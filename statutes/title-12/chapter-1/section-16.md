@@ -3,9 +3,9 @@ title: "Section 16 - Funding of Office"
 usc_title: 12
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 16"
-generated_at: "2026-12-20T13:10:36.521Z"
+generated_at: "2026-12-20T13:12:19.947Z"
 status: "active"
 ---
 

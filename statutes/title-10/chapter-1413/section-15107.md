@@ -3,9 +3,9 @@ title: "Section 15107 - Retirement: retirement for years of service; selective e
 usc_title: 10
 usc_section: "15107"
 chapter: 1413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 15107"
-generated_at: "2026-12-20T13:10:33.378Z"
+generated_at: "2026-12-20T13:12:16.853Z"
 status: "active"
 ---
 

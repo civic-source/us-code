@@ -3,9 +3,9 @@ title: "Section 1654 - Appearance personally or by counsel"
 usc_title: 28
 usc_section: "1654"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1654"
-generated_at: "2026-12-20T13:10:54.110Z"
+generated_at: "2026-12-20T13:12:37.505Z"
 status: "active"
 ---
 

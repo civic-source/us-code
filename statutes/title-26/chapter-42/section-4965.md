@@ -3,9 +3,9 @@ title: "Section 4965 - Excise tax on certain tax-exempt entities entering into p
 usc_title: 26
 usc_section: "4965"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4965"
-generated_at: "2026-12-20T13:10:59.083Z"
+generated_at: "2026-12-20T13:12:42.546Z"
 status: "active"
 ---
 

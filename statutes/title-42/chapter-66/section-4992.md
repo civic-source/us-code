@@ -3,9 +3,9 @@ title: "Section 4992 - Authority to establish and operate special volunteer and 
 usc_title: 42
 usc_section: "4992"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4992"
-generated_at: "2026-12-20T13:11:17.113Z"
+generated_at: "2026-12-20T13:13:00.503Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 237 - Silvio O. Conte Senior Biomedical Research and Biomedical 
 usc_title: 42
 usc_section: "237"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 237"
-generated_at: "2026-12-20T13:11:15.285Z"
+generated_at: "2026-12-20T13:12:58.756Z"
 status: "active"
 ---
 

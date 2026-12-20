@@ -3,9 +3,9 @@ title: "Section 1207 - Disability from intentional misconduct or willful neglect
 usc_title: 10
 usc_section: "1207"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1207"
-generated_at: "2026-12-20T13:10:32.532Z"
+generated_at: "2026-12-20T13:12:15.995Z"
 status: "active"
 ---
 

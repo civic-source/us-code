@@ -3,9 +3,9 @@ title: "Section 2259 - Market-inspection certificates as prima facie evidence"
 usc_title: 7
 usc_section: "2259"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2259"
-generated_at: "2026-12-20T13:10:28.903Z"
+generated_at: "2026-12-20T13:12:12.616Z"
 status: "active"
 ---
 

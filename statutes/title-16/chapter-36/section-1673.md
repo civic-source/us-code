@@ -3,9 +3,9 @@ title: "Section 1673 - State programs"
 usc_title: 16
 usc_section: "1673"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1673"
-generated_at: "2026-12-20T13:10:46.360Z"
+generated_at: "2026-12-20T13:12:29.581Z"
 status: "active"
 ---
 

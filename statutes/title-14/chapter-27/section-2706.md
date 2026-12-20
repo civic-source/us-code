@@ -3,9 +3,9 @@ title: "Section 2706 - Right to wear uniform"
 usc_title: 14
 usc_section: "2706"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2706"
-generated_at: "2026-12-20T13:10:35.388Z"
+generated_at: "2026-12-20T13:12:18.532Z"
 status: "active"
 ---
 

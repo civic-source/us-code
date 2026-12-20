@@ -3,9 +3,9 @@ title: "Section 46105 - Regulations"
 usc_title: 46
 usc_section: "46105"
 chapter: 461
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 46105"
-generated_at: "2026-12-20T13:11:21.922Z"
+generated_at: "2026-12-20T13:13:04.774Z"
 status: "active"
 ---
 

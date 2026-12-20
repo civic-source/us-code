@@ -3,9 +3,9 @@ title: "Section 109 - Maintenance of other troops"
 usc_title: 32
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 109"
-generated_at: "2026-12-20T13:11:00.903Z"
+generated_at: "2026-12-20T13:12:44.172Z"
 status: "active"
 ---
 

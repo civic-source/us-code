@@ -3,9 +3,9 @@ title: "Section 20106 - Relationship to Voting Rights Act of 1965"
 usc_title: 52
 usc_section: "20106"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20106"
-generated_at: "2026-12-20T13:11:25.601Z"
+generated_at: "2026-12-20T13:13:09.129Z"
 status: "active"
 ---
 

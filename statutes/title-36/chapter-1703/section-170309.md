@@ -3,9 +3,9 @@ title: "Section 170309 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "170309"
 chapter: 1703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170309"
-generated_at: "2026-12-20T13:11:05.061Z"
+generated_at: "2026-12-20T13:12:48.820Z"
 status: "active"
 ---
 

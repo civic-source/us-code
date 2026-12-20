@@ -3,9 +3,9 @@ title: "Section 3006A - Adequate representation of defendants"
 usc_title: 18
 usc_section: "3006A"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3006A"
-generated_at: "2026-12-20T13:10:41.408Z"
+generated_at: "2026-12-20T13:12:24.799Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9121 - Suspension, revocation, and termination of licenses"
 usc_title: 42
 usc_section: "9121"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9121"
-generated_at: "2026-12-20T13:11:17.529Z"
+generated_at: "2026-12-20T13:13:00.899Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40301 - Organization"
 usc_title: 36
 usc_section: "40301"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40301"
-generated_at: "2026-12-20T13:11:04.982Z"
+generated_at: "2026-12-20T13:12:48.742Z"
 status: "active"
 ---
 

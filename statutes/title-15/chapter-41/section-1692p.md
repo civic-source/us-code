@@ -3,9 +3,9 @@ title: "Section 1692p - Exception for certain bad check enforcement programs ope
 usc_title: 15
 usc_section: "1692p"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1692p"
-generated_at: "2026-12-20T13:10:38.910Z"
+generated_at: "2026-12-20T13:12:22.186Z"
 status: "active"
 ---
 

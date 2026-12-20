@@ -3,9 +3,9 @@ title: "Section 6042 - Returns regarding payments of dividends and corporate ear
 usc_title: 26
 usc_section: "6042"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6042"
-generated_at: "2026-12-20T13:10:59.176Z"
+generated_at: "2026-12-20T13:12:42.639Z"
 status: "active"
 ---
 

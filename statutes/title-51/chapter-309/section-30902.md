@@ -3,9 +3,9 @@ title: "Section 30902 - Charles “Pete” Conrad Astronomy Awards"
 usc_title: 51
 usc_section: "30902"
 chapter: 309
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30902"
-generated_at: "2026-12-20T13:11:25.803Z"
+generated_at: "2026-12-20T13:13:09.537Z"
 status: "active"
 ---
 

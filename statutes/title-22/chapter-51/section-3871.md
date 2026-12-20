@@ -3,9 +3,9 @@ title: "Section 3871 - Annual report"
 usc_title: 22
 usc_section: "3871"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3871"
-generated_at: "2026-12-20T13:10:51.978Z"
+generated_at: "2026-12-20T13:12:35.169Z"
 status: "active"
 ---
 

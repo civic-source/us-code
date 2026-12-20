@@ -3,9 +3,9 @@ title: "Section 2046 - Bond of Architect, Assistant Architect, and other employe
 usc_title: 2
 usc_section: "2046"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2046"
-generated_at: "2026-12-20T13:10:23.555Z"
+generated_at: "2026-12-20T13:12:07.167Z"
 status: "active"
 ---
 

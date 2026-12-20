@@ -3,9 +3,9 @@ title: "Section 5985 - Applications"
 usc_title: 20
 usc_section: "5985"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5985"
-generated_at: "2026-12-20T13:10:44.182Z"
+generated_at: "2026-12-20T13:12:27.454Z"
 status: "active"
 ---
 

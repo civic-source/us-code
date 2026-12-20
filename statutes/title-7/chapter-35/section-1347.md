@@ -3,9 +3,9 @@ title: "Section 1347 - Repealed. Pub. L. 98–88, § 2, Aug. 26, 1983, 97 Stat. 
 usc_title: 7
 usc_section: "1347"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1347"
-generated_at: "2026-12-20T13:10:28.671Z"
+generated_at: "2026-12-20T13:12:12.368Z"
 status: "repealed"
 ---
 

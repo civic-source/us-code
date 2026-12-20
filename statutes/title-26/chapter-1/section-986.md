@@ -3,9 +3,9 @@ title: "Section 986 - Determination of foreign taxes and foreign corporation’s
 usc_title: 26
 usc_section: "986"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 986"
-generated_at: "2026-12-20T13:10:58.825Z"
+generated_at: "2026-12-20T13:12:42.299Z"
 status: "active"
 ---
 

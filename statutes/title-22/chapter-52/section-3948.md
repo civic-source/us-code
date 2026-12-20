@@ -3,9 +3,9 @@ title: "Section 3948 - Recall and reappointment of career members"
 usc_title: 22
 usc_section: "3948"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3948"
-generated_at: "2026-12-20T13:10:51.984Z"
+generated_at: "2026-12-20T13:12:35.175Z"
 status: "active"
 ---
 

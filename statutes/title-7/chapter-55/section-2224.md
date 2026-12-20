@@ -3,9 +3,9 @@ title: "Section 2224 - Details of employees from and to Division of Accounts and
 usc_title: 7
 usc_section: "2224"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2224"
-generated_at: "2026-12-20T13:10:28.899Z"
+generated_at: "2026-12-20T13:12:12.611Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 714 - Final settlement of accounts: deceased members"
 usc_title: 32
 usc_section: "714"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 714"
-generated_at: "2026-12-20T13:11:00.924Z"
+generated_at: "2026-12-20T13:12:44.253Z"
 status: "active"
 ---
 

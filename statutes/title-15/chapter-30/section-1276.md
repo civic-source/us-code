@@ -3,9 +3,9 @@ title: "Section 1276 - Congressional veto of hazardous substances regulations"
 usc_title: 15
 usc_section: "1276"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1276"
-generated_at: "2026-12-20T13:10:38.841Z"
+generated_at: "2026-12-20T13:12:22.120Z"
 status: "active"
 ---
 

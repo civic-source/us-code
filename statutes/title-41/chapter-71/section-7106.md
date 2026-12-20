@@ -3,9 +3,9 @@ title: "Section 7106 - Agency board procedures for accelerated and small claims"
 usc_title: 41
 usc_section: "7106"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 7106"
-generated_at: "2026-12-20T13:11:08.711Z"
+generated_at: "2026-12-20T13:12:51.914Z"
 status: "active"
 ---
 

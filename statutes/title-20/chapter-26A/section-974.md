@@ -3,9 +3,9 @@ title: "Section 974 - Indemnity limits"
 usc_title: 20
 usc_section: "974"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 974"
-generated_at: "2026-12-20T13:10:43.786Z"
+generated_at: "2026-12-20T13:12:27.128Z"
 status: "active"
 ---
 

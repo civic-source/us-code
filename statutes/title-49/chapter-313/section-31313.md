@@ -3,9 +3,9 @@ title: "Section 31313 - Commercial driver’s license program implementation fin
 usc_title: 49
 usc_section: "31313"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31313"
-generated_at: "2026-12-20T13:11:23.997Z"
+generated_at: "2026-12-20T13:13:07.500Z"
 status: "active"
 ---
 

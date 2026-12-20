@@ -3,9 +3,9 @@ title: "Section 26b - Application of antitrust laws to professional major league
 usc_title: 15
 usc_section: "26b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 26b"
-generated_at: "2026-12-20T13:10:38.445Z"
+generated_at: "2026-12-20T13:12:21.781Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40901 - Establishment"
 usc_title: 34
 usc_section: "40901"
 chapter: 409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40901"
-generated_at: "2026-12-20T13:11:01.642Z"
+generated_at: "2026-12-20T13:12:45.695Z"
 status: "active"
 ---
 

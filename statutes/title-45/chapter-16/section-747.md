@@ -3,9 +3,9 @@ title: "Section 747 - Protection of Federal funds"
 usc_title: 45
 usc_section: "747"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 747"
-generated_at: "2026-12-20T13:11:18.331Z"
+generated_at: "2026-12-20T13:13:01.735Z"
 status: "active"
 ---
 

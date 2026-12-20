@@ -3,9 +3,9 @@ title: "Section 228a - Authority of Secretary to request temporary injunction or
 usc_title: 7
 usc_section: "228a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 228a"
-generated_at: "2026-12-20T13:10:28.581Z"
+generated_at: "2026-12-20T13:12:12.277Z"
 status: "active"
 ---
 

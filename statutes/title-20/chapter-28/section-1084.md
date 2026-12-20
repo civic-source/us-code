@@ -3,9 +3,9 @@ title: "Section 1084 - Participation by Federal credit unions in Federal, State,
 usc_title: 20
 usc_section: "1084"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1084"
-generated_at: "2026-12-20T13:10:43.906Z"
+generated_at: "2026-12-20T13:12:27.216Z"
 status: "active"
 ---
 

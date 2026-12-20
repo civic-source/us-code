@@ -3,9 +3,9 @@ title: "Section 1980b - Sanctions for imposition of conditions on U.S. fishing v
 usc_title: 22
 usc_section: "1980b"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1980b"
-generated_at: "2026-12-20T13:10:51.703Z"
+generated_at: "2026-12-20T13:12:34.871Z"
 status: "active"
 ---
 

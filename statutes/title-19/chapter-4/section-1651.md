@@ -3,9 +3,9 @@ title: "Section 1651 - Repeals"
 usc_title: 19
 usc_section: "1651"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1651"
-generated_at: "2026-12-20T13:10:42.267Z"
+generated_at: "2026-12-20T13:12:25.667Z"
 status: "active"
 ---
 

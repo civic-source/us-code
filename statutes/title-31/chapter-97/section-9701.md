@@ -3,9 +3,9 @@ title: "Section 9701 - Fees and charges for Government services and things of va
 usc_title: 31
 usc_section: "9701"
 chapter: 97
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9701"
-generated_at: "2026-12-20T13:11:02.289Z"
+generated_at: "2026-12-20T13:12:45.101Z"
 status: "active"
 ---
 

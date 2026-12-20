@@ -3,9 +3,9 @@ title: "Section 265 - Insured banks as depositaries of public money; duties; sec
 usc_title: 12
 usc_section: "265"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 265"
-generated_at: "2026-12-20T13:10:36.550Z"
+generated_at: "2026-12-20T13:12:19.977Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Donald M. Payne International Development Fellowship Program
 usc_title: 22
 usc_section: "1"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1"
-generated_at: "2026-12-20T13:10:51.909Z"
+generated_at: "2026-12-20T13:12:35.102Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6161 - Annual Selected Acquisition Reports on certain hardware r
 usc_title: 10
 usc_section: "6161"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6161"
-generated_at: "2026-12-20T13:10:33.064Z"
+generated_at: "2026-12-20T13:12:16.541Z"
 status: "active"
 ---
 

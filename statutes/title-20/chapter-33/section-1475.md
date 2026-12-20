@@ -3,9 +3,9 @@ title: "Section 1475 - Authorization of appropriations"
 usc_title: 20
 usc_section: "1475"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1475"
-generated_at: "2026-12-20T13:10:44.086Z"
+generated_at: "2026-12-20T13:12:27.363Z"
 status: "active"
 ---
 

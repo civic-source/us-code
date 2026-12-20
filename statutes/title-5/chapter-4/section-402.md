@@ -3,9 +3,9 @@ title: "Section 402 - Establishment and purpose of Offices of Inspector General"
 usc_title: 5
 usc_section: "402"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 402"
-generated_at: "2026-12-20T13:10:24.559Z"
+generated_at: "2026-12-20T13:12:08.125Z"
 status: "active"
 ---
 

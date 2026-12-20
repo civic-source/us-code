@@ -3,9 +3,9 @@ title: "Section 193 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 S
 usc_title: 24
 usc_section: "193"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 193"
-generated_at: "2026-12-20T13:10:47.941Z"
+generated_at: "2026-12-20T13:12:31.337Z"
 status: "repealed"
 ---
 

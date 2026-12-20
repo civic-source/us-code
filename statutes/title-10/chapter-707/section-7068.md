@@ -3,9 +3,9 @@ title: "Section 7068 - Medical Service Corps: organization; Chief and assistant 
 usc_title: 10
 usc_section: "7068"
 chapter: 707
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7068"
-generated_at: "2026-12-20T13:10:33.087Z"
+generated_at: "2026-12-20T13:12:16.566Z"
 status: "active"
 ---
 

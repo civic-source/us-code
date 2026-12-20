@@ -3,9 +3,9 @@ title: "Section 3506 - Wind and hydropower feasibility study"
 usc_title: 25
 usc_section: "3506"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3506"
-generated_at: "2026-12-20T13:10:48.737Z"
+generated_at: "2026-12-20T13:12:33.360Z"
 status: "active"
 ---
 

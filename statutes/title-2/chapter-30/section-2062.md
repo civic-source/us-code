@@ -3,9 +3,9 @@ title: "Section 2062 - House of Representatives Child Care Center"
 usc_title: 2
 usc_section: "2062"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2062"
-generated_at: "2026-12-20T13:10:23.556Z"
+generated_at: "2026-12-20T13:12:07.168Z"
 status: "active"
 ---
 

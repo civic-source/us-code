@@ -3,9 +3,9 @@ title: "Section 50c - Payment of costs incidental to utilization of services of 
 usc_title: 43
 usc_section: "50c"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 50c"
-generated_at: "2026-12-20T13:11:09.278Z"
+generated_at: "2026-12-20T13:12:52.428Z"
 status: "active"
 ---
 

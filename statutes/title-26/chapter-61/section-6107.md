@@ -3,9 +3,9 @@ title: "Section 6107 - Tax return preparer must furnish copy of return to taxpay
 usc_title: 26
 usc_section: "6107"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6107"
-generated_at: "2026-12-20T13:10:59.213Z"
+generated_at: "2026-12-20T13:12:42.675Z"
 status: "active"
 ---
 

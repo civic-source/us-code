@@ -3,9 +3,9 @@ title: "Section 1370 - Regular commissioned officers"
 usc_title: 10
 usc_section: "1370"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1370"
-generated_at: "2026-12-20T13:10:32.539Z"
+generated_at: "2026-12-20T13:12:16.003Z"
 status: "active"
 ---
 

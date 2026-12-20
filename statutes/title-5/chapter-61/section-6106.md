@@ -3,9 +3,9 @@ title: "Section 6106 - Time clocks; restrictions"
 usc_title: 5
 usc_section: "6106"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6106"
-generated_at: "2026-12-20T13:10:24.826Z"
+generated_at: "2026-12-20T13:12:08.387Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 19 - Tubercular hospital at Fort Bayard"
 usc_title: 24
 usc_section: "19"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 19"
-generated_at: "2026-12-20T13:10:47.933Z"
+generated_at: "2026-12-20T13:12:31.331Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 26 - Effect of defective execution"
 usc_title: 35
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 26"
-generated_at: "2026-12-20T13:11:00.813Z"
+generated_at: "2026-12-20T13:12:44.440Z"
 status: "active"
 ---
 

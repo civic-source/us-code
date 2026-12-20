@@ -3,9 +3,9 @@ title: "Section 1204 - Removal of debtor as debtor in possession"
 usc_title: 11
 usc_section: "1204"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1204"
-generated_at: "2026-12-20T13:10:35.019Z"
+generated_at: "2026-12-20T13:12:18.835Z"
 status: "active"
 ---
 

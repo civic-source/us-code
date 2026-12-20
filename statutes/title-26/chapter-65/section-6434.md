@@ -3,9 +3,9 @@ title: "Section 6434 - Trump accounts contribution pilot program"
 usc_title: 26
 usc_section: "6434"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6434"
-generated_at: "2026-12-20T13:10:59.277Z"
+generated_at: "2026-12-20T13:12:42.737Z"
 status: "active"
 ---
 

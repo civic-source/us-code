@@ -3,9 +3,9 @@ title: "Section 3954 - National coastal wetlands conservation grants"
 usc_title: 16
 usc_section: "3954"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3954"
-generated_at: "2026-12-20T13:10:46.489Z"
+generated_at: "2026-12-20T13:12:29.710Z"
 status: "active"
 ---
 

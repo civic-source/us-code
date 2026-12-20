@@ -3,9 +3,9 @@ title: "Section 3552 - Presentence reports"
 usc_title: 18
 usc_section: "3552"
 chapter: 227
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3552"
-generated_at: "2026-12-20T13:10:41.447Z"
+generated_at: "2026-12-20T13:12:24.839Z"
 status: "active"
 ---
 

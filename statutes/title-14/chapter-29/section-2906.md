@@ -3,9 +3,9 @@ title: "Section 2906 - Dependent school children"
 usc_title: 14
 usc_section: "2906"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2906"
-generated_at: "2026-12-20T13:10:35.394Z"
+generated_at: "2026-12-20T13:12:18.540Z"
 status: "active"
 ---
 

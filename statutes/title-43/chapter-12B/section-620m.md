@@ -3,9 +3,9 @@ title: "Section 620m - Compliance with law required in operation of facilities; 
 usc_title: 43
 usc_section: "620m"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 620m"
-generated_at: "2026-12-20T13:11:09.352Z"
+generated_at: "2026-12-20T13:12:52.509Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1209 - Applicability of Federal labor laws"
 usc_title: 39
 usc_section: "1209"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 1209"
-generated_at: "2026-12-20T13:11:04.538Z"
+generated_at: "2026-12-20T13:12:47.915Z"
 status: "active"
 ---
 

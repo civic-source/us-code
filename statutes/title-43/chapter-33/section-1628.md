@@ -3,9 +3,9 @@ title: "Section 1628 - Assignments by Regional Corporations of rights to receive
 usc_title: 43
 usc_section: "1628"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1628"
-generated_at: "2026-12-20T13:11:09.424Z"
+generated_at: "2026-12-20T13:12:52.581Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1639b - Residential mortgage loan origination"
 usc_title: 15
 usc_section: "1639b"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1639b"
-generated_at: "2026-12-20T13:10:38.875Z"
+generated_at: "2026-12-20T13:12:22.151Z"
 status: "active"
 ---
 

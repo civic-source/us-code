@@ -3,9 +3,9 @@ title: "Section 104 - Beneficiary protections for qualified prescription drug co
 usc_title: 42
 usc_section: "104"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 104"
-generated_at: "2026-12-20T13:11:16.248Z"
+generated_at: "2026-12-20T13:12:59.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1484 - Pensioners, indigent patients, and persons who die on mil
 usc_title: 10
 usc_section: "1484"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1484"
-generated_at: "2026-12-20T13:10:32.583Z"
+generated_at: "2026-12-20T13:12:16.044Z"
 status: "active"
 ---
 

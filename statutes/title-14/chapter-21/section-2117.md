@@ -3,9 +3,9 @@ title: "Section 2117 - Selection boards; reports"
 usc_title: 14
 usc_section: "2117"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2117"
-generated_at: "2026-12-20T13:10:35.370Z"
+generated_at: "2026-12-20T13:12:18.517Z"
 status: "active"
 ---
 

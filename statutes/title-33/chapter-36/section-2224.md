@@ -3,9 +3,9 @@ title: "Section 2224 - Crediting authority for federally authorized navigation p
 usc_title: 33
 usc_section: "2224"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2224"
-generated_at: "2026-12-20T13:11:03.095Z"
+generated_at: "2026-12-20T13:12:46.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12111 - Support of Federal prisoners in non-Federal institutions
 usc_title: 34
 usc_section: "12111"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12111"
-generated_at: "2026-12-20T13:11:01.560Z"
+generated_at: "2026-12-20T13:12:45.615Z"
 status: "active"
 ---
 

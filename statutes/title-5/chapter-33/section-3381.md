@@ -3,9 +3,9 @@ title: "Section 3381 - Training"
 usc_title: 5
 usc_section: "3381"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3381"
-generated_at: "2026-12-20T13:10:24.691Z"
+generated_at: "2026-12-20T13:12:08.254Z"
 status: "active"
 ---
 

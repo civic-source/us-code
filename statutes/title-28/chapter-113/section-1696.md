@@ -3,9 +3,9 @@ title: "Section 1696 - Service in foreign and international litigation"
 usc_title: 28
 usc_section: "1696"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1696"
-generated_at: "2026-12-20T13:10:54.111Z"
+generated_at: "2026-12-20T13:12:37.506Z"
 status: "active"
 ---
 

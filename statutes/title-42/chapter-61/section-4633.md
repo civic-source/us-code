@@ -3,9 +3,9 @@ title: "Section 4633 - Duties of lead agency"
 usc_title: 42
 usc_section: "4633"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4633"
-generated_at: "2026-12-20T13:11:17.099Z"
+generated_at: "2026-12-20T13:13:00.488Z"
 status: "active"
 ---
 

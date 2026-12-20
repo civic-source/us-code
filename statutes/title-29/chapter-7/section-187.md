@@ -3,9 +3,9 @@ title: "Section 187 - Unlawful activities or conduct; right to sue; jurisdiction
 usc_title: 29
 usc_section: "187"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 187"
-generated_at: "2026-12-20T13:10:54.792Z"
+generated_at: "2026-12-20T13:12:38.735Z"
 status: "active"
 ---
 

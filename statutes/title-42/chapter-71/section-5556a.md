@@ -3,9 +3,9 @@ title: "Section 5556a - Solar photovoltaic energy systems studies and acquisitio
 usc_title: 42
 usc_section: "5556a"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5556a"
-generated_at: "2026-12-20T13:11:17.206Z"
+generated_at: "2026-12-20T13:13:00.593Z"
 status: "active"
 ---
 

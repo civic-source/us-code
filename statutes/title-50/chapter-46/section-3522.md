@@ -3,9 +3,9 @@ title: "Section 3522 - Detail of employees"
 usc_title: 50
 usc_section: "3522"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3522"
-generated_at: "2026-12-20T13:11:21.163Z"
+generated_at: "2026-12-20T13:13:05.841Z"
 status: "active"
 ---
 

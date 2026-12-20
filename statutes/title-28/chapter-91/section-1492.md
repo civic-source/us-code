@@ -3,9 +3,9 @@ title: "Section 1492 - Congressional reference cases"
 usc_title: 28
 usc_section: "1492"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1492"
-generated_at: "2026-12-20T13:10:54.101Z"
+generated_at: "2026-12-20T13:12:37.493Z"
 status: "active"
 ---
 

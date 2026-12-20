@@ -3,9 +3,9 @@ title: "Section 6033 - Prohibition against indirect financing of Cuba"
 usc_title: 22
 usc_section: "6033"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6033"
-generated_at: "2026-12-20T13:10:52.070Z"
+generated_at: "2026-12-20T13:12:35.261Z"
 status: "active"
 ---
 

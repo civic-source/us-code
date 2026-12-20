@@ -3,9 +3,9 @@ title: "Section 3773 - Partners for Fish and Wildlife Program"
 usc_title: 16
 usc_section: "3773"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3773"
-generated_at: "2026-12-20T13:10:46.457Z"
+generated_at: "2026-12-20T13:12:29.678Z"
 status: "active"
 ---
 

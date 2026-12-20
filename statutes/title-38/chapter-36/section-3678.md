@@ -3,9 +3,9 @@ title: "Section 3678 - Notice of approval of courses"
 usc_title: 38
 usc_section: "3678"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3678"
-generated_at: "2026-12-20T13:11:06.719Z"
+generated_at: "2026-12-20T13:12:49.975Z"
 status: "active"
 ---
 

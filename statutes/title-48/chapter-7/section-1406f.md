@@ -3,9 +3,9 @@ title: "Section 1406f - Judicial process; title of criminal prosecutions"
 usc_title: 48
 usc_section: "1406f"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1406f"
-generated_at: "2026-12-20T13:11:20.108Z"
+generated_at: "2026-12-20T13:13:03.827Z"
 status: "active"
 ---
 

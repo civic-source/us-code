@@ -3,9 +3,9 @@ title: "Section 7407 - Enforcement"
 usc_title: 16
 usc_section: "7407"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7407"
-generated_at: "2026-12-20T13:10:46.558Z"
+generated_at: "2026-12-20T13:12:29.786Z"
 status: "active"
 ---
 

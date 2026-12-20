@@ -3,9 +3,9 @@ title: "Section 24 - Secretary of Senate or assistant secretary may administer o
 usc_title: 2
 usc_section: "24"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 24"
-generated_at: "2026-12-20T13:10:23.397Z"
+generated_at: "2026-12-20T13:12:07.016Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4 - Fuse-plug levees"
 usc_title: 33
 usc_section: "4"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 4"
-generated_at: "2026-12-20T13:11:02.953Z"
+generated_at: "2026-12-20T13:12:46.455Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 433 - International agreements"
 usc_title: 42
 usc_section: "433"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 433"
-generated_at: "2026-12-20T13:11:15.872Z"
+generated_at: "2026-12-20T13:12:59.345Z"
 status: "active"
 ---
 

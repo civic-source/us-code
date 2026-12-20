@@ -3,9 +3,9 @@ title: "Section 6720C - Penalty for failure to notify health plan of cessation o
 usc_title: 26
 usc_section: "6720C"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6720C"
-generated_at: "2026-12-20T13:10:59.318Z"
+generated_at: "2026-12-20T13:12:42.779Z"
 status: "active"
 ---
 

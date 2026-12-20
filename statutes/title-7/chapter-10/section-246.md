@@ -3,9 +3,9 @@ title: "Section 246 - Maintenance of records"
 usc_title: 7
 usc_section: "246"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 246"
-generated_at: "2026-12-20T13:10:28.583Z"
+generated_at: "2026-12-20T13:12:12.280Z"
 status: "active"
 ---
 

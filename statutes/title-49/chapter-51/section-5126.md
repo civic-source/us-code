@@ -3,9 +3,9 @@ title: "Section 5126 - Relationship to other laws"
 usc_title: 49
 usc_section: "5126"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5126"
-generated_at: "2026-12-20T13:11:23.734Z"
+generated_at: "2026-12-20T13:13:07.264Z"
 status: "active"
 ---
 

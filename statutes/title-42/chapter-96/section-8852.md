@@ -3,9 +3,9 @@ title: "Section 8852 - Coordination of research and extension activities; consul
 usc_title: 42
 usc_section: "8852"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8852"
-generated_at: "2026-12-20T13:11:17.525Z"
+generated_at: "2026-12-20T13:13:00.895Z"
 status: "active"
 ---
 

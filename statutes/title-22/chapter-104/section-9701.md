@@ -3,9 +3,9 @@ title: "Section 9701 - Findings; sense of Congress in support of the Interim Pre
 usc_title: 22
 usc_section: "9701"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9701"
-generated_at: "2026-12-20T13:10:52.229Z"
+generated_at: "2026-12-20T13:12:35.401Z"
 status: "active"
 ---
 

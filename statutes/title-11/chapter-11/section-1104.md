@@ -3,9 +3,9 @@ title: "Section 1104 - Appointment of trustee or examiner"
 usc_title: 11
 usc_section: "1104"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1104"
-generated_at: "2026-12-20T13:10:35.003Z"
+generated_at: "2026-12-20T13:12:18.819Z"
 status: "active"
 ---
 

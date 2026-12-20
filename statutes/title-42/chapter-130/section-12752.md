@@ -3,9 +3,9 @@ title: "Section 12752 - Distribution of assistance"
 usc_title: 42
 usc_section: "12752"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12752"
-generated_at: "2026-12-20T13:11:17.734Z"
+generated_at: "2026-12-20T13:13:01.105Z"
 status: "active"
 ---
 

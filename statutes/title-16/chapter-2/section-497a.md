@@ -3,9 +3,9 @@ title: "Section 497a - Occupancy and use under permit of lands in Alaska for var
 usc_title: 16
 usc_section: "497a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 497a"
-generated_at: "2026-12-20T13:10:46.067Z"
+generated_at: "2026-12-20T13:12:29.285Z"
 status: "active"
 ---
 

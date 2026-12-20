@@ -3,9 +3,9 @@ title: "Section 5691 - Repealed. Pub. L. 109–59, title XI, § 11125(b)(19)(A),
 usc_title: 26
 usc_section: "5691"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5691"
-generated_at: "2026-12-20T13:10:59.146Z"
+generated_at: "2026-12-20T13:12:42.608Z"
 status: "repealed"
 ---
 

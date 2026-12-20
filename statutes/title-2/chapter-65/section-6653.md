@@ -3,9 +3,9 @@ title: "Section 6653 - Postage allowance for Chaplain of Senate"
 usc_title: 2
 usc_section: "6653"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6653"
-generated_at: "2026-12-20T13:10:23.620Z"
+generated_at: "2026-12-20T13:12:07.234Z"
 status: "active"
 ---
 

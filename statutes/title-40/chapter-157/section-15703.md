@@ -3,9 +3,9 @@ title: "Section 15703 - Counties eligible for assistance in more than one region
 usc_title: 40
 usc_section: "15703"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15703"
-generated_at: "2026-12-20T13:11:07.302Z"
+generated_at: "2026-12-20T13:12:50.537Z"
 status: "active"
 ---
 

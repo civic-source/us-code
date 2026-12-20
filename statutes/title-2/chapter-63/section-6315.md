@@ -3,9 +3,9 @@ title: "Section 6315 - Telecommunications services for Senators; payment of cost
 usc_title: 2
 usc_section: "6315"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6315"
-generated_at: "2026-12-20T13:10:23.609Z"
+generated_at: "2026-12-20T13:12:07.223Z"
 status: "active"
 ---
 

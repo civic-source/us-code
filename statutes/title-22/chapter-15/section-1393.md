@@ -3,9 +3,9 @@ title: "Section 1393 - Supplementary sinking fund for bond payments; purchase of
 usc_title: 22
 usc_section: "1393"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1393"
-generated_at: "2026-12-20T13:10:51.657Z"
+generated_at: "2026-12-20T13:12:34.827Z"
 status: "active"
 ---
 

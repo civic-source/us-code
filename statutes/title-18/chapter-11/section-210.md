@@ -3,9 +3,9 @@ title: "Section 210 - Offer to procure appointive public office"
 usc_title: 18
 usc_section: "210"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 210"
-generated_at: "2026-12-20T13:10:41.231Z"
+generated_at: "2026-12-20T13:12:24.622Z"
 status: "active"
 ---
 

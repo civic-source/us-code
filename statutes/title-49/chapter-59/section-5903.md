@@ -3,9 +3,9 @@ title: "Section 5903 - Prohibitions"
 usc_title: 49
 usc_section: "5903"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5903"
-generated_at: "2026-12-20T13:11:23.790Z"
+generated_at: "2026-12-20T13:13:07.323Z"
 status: "active"
 ---
 

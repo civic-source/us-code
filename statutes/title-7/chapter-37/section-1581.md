@@ -3,9 +3,9 @@ title: "Section 1581 - Prohibitions relating to importations"
 usc_title: 7
 usc_section: "1581"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1581"
-generated_at: "2026-12-20T13:10:28.733Z"
+generated_at: "2026-12-20T13:12:12.437Z"
 status: "active"
 ---
 

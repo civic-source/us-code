@@ -3,9 +3,9 @@ title: "Section 2034 - Survivor annuity for certain other former spouses"
 usc_title: 50
 usc_section: "2034"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2034"
-generated_at: "2026-12-20T13:11:21.012Z"
+generated_at: "2026-12-20T13:13:05.699Z"
 status: "active"
 ---
 

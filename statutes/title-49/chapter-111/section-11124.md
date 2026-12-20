@@ -3,9 +3,9 @@ title: "Section 11124 - War emergencies; embargoes imposed by carriers"
 usc_title: 49
 usc_section: "11124"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 11124"
-generated_at: "2026-12-20T13:11:23.809Z"
+generated_at: "2026-12-20T13:13:07.338Z"
 status: "active"
 ---
 

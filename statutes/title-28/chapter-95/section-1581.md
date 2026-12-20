@@ -3,9 +3,9 @@ title: "Section 1581 - Civil actions against the United States and agencies and 
 usc_title: 28
 usc_section: "1581"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1581"
-generated_at: "2026-12-20T13:10:54.104Z"
+generated_at: "2026-12-20T13:12:37.496Z"
 status: "active"
 ---
 

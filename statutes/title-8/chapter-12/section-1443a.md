@@ -3,9 +3,9 @@ title: "Section 1443a - Naturalization proceedings overseas for members of the A
 usc_title: 8
 usc_section: "1443a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1443a"
-generated_at: "2026-12-20T13:10:26.693Z"
+generated_at: "2026-12-20T13:12:10.266Z"
 status: "active"
 ---
 

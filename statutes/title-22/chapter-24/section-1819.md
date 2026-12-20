@@ -3,9 +3,9 @@ title: "Section 1819 - Repealed. Pub. L. 95–148, title I, Oct. 31, 1977, 91 St
 usc_title: 22
 usc_section: "1819"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1819"
-generated_at: "2026-12-20T13:10:51.690Z"
+generated_at: "2026-12-20T13:12:34.859Z"
 status: "repealed"
 ---
 

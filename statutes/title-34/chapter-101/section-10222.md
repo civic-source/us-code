@@ -3,9 +3,9 @@ title: "Section 10222 - Notice and hearing on denial or termination of grant"
 usc_title: 34
 usc_section: "10222"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10222"
-generated_at: "2026-12-20T13:11:01.486Z"
+generated_at: "2026-12-20T13:12:45.541Z"
 status: "active"
 ---
 

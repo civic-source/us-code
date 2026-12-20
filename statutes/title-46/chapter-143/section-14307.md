@@ -3,9 +3,9 @@ title: "Section 14307 - Inspection of foreign vessels"
 usc_title: 46
 usc_section: "14307"
 chapter: 143
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 14307"
-generated_at: "2026-12-20T13:11:21.886Z"
+generated_at: "2026-12-20T13:13:04.730Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10503 - Exhibiting merchant mariners’ documents"
 usc_title: 46
 usc_section: "10503"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10503"
-generated_at: "2026-12-20T13:11:21.864Z"
+generated_at: "2026-12-20T13:13:04.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6501 - Limitations on assessment and collection"
 usc_title: 26
 usc_section: "6501"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6501"
-generated_at: "2026-12-20T13:10:59.277Z"
+generated_at: "2026-12-20T13:12:42.738Z"
 status: "active"
 ---
 

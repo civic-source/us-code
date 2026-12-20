@@ -3,9 +3,9 @@ title: "Section 1292 - Interlocutory decisions"
 usc_title: 28
 usc_section: "1292"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1292"
-generated_at: "2026-12-20T13:10:54.081Z"
+generated_at: "2026-12-20T13:12:37.476Z"
 status: "active"
 ---
 

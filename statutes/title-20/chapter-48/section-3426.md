@@ -3,9 +3,9 @@ title: "Section 3426 - Liaison for Proprietary Institutions of Higher Education"
 usc_title: 20
 usc_section: "3426"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3426"
-generated_at: "2026-12-20T13:10:44.138Z"
+generated_at: "2026-12-20T13:12:27.411Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1067c - Use of funds"
 usc_title: 20
 usc_section: "1067c"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1067c"
-generated_at: "2026-12-20T13:10:43.843Z"
+generated_at: "2026-12-20T13:12:27.164Z"
 status: "active"
 ---
 

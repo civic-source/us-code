@@ -3,9 +3,9 @@ title: "Section 1722b - Special requirements for civilian employees in the acqui
 usc_title: 10
 usc_section: "1722b"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1722b"
-generated_at: "2026-12-20T13:10:32.627Z"
+generated_at: "2026-12-20T13:12:16.087Z"
 status: "active"
 ---
 

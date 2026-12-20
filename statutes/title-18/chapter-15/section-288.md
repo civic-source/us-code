@@ -3,9 +3,9 @@ title: "Section 288 - False claims for postal losses"
 usc_title: 18
 usc_section: "288"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 288"
-generated_at: "2026-12-20T13:10:41.237Z"
+generated_at: "2026-12-20T13:12:24.633Z"
 status: "active"
 ---
 

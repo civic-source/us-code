@@ -3,9 +3,9 @@ title: "Section 3405 - Markings"
 usc_title: 39
 usc_section: "3405"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3405"
-generated_at: "2026-12-20T13:11:04.551Z"
+generated_at: "2026-12-20T13:12:47.929Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1364 - Emergency powers"
 usc_title: 33
 usc_section: "1364"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1364"
-generated_at: "2026-12-20T13:11:03.055Z"
+generated_at: "2026-12-20T13:12:46.574Z"
 status: "active"
 ---
 

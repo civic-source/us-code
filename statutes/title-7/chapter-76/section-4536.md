@@ -3,9 +3,9 @@ title: "Section 4536 - Dairy Research Trust Fund"
 usc_title: 7
 usc_section: "4536"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4536"
-generated_at: "2026-12-20T13:10:28.968Z"
+generated_at: "2026-12-20T13:12:12.686Z"
 status: "active"
 ---
 

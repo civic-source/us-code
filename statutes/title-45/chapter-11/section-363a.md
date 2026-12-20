@@ -3,9 +3,9 @@ title: "Section 363a - Refunds of State unemployment contributions by employees;
 usc_title: 45
 usc_section: "363a"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 363a"
-generated_at: "2026-12-20T13:11:18.313Z"
+generated_at: "2026-12-20T13:13:01.716Z"
 status: "active"
 ---
 

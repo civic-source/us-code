@@ -3,9 +3,9 @@ title: "Section 2035 - Flexibility in authorities for management of programs and
 usc_title: 10
 usc_section: "2035"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2035"
-generated_at: "2026-12-20T13:10:32.656Z"
+generated_at: "2026-12-20T13:12:16.116Z"
 status: "active"
 ---
 

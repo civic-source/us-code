@@ -3,9 +3,9 @@ title: "Section 50a - Gellatly art collection; estimates of sums needed for pres
 usc_title: 20
 usc_section: "50a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 50a"
-generated_at: "2026-12-20T13:10:43.719Z"
+generated_at: "2026-12-20T13:12:27.067Z"
 status: "active"
 ---
 

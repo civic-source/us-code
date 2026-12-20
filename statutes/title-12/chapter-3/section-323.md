@@ -3,9 +3,9 @@ title: "Section 323 - Stock in Federal reserve banks; method of payment"
 usc_title: 12
 usc_section: "323"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 323"
-generated_at: "2026-12-20T13:10:36.552Z"
+generated_at: "2026-12-20T13:12:19.979Z"
 status: "active"
 ---
 

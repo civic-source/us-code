@@ -3,9 +3,9 @@ title: "Section 5033 - Custody prior to appearance before magistrate judge"
 usc_title: 18
 usc_section: "5033"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 5033"
-generated_at: "2026-12-20T13:10:41.490Z"
+generated_at: "2026-12-20T13:12:24.882Z"
 status: "active"
 ---
 

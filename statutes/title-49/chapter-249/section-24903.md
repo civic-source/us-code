@@ -3,9 +3,9 @@ title: "Section 24903 - General authority"
 usc_title: 49
 usc_section: "24903"
 chapter: 249
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24903"
-generated_at: "2026-12-20T13:11:23.928Z"
+generated_at: "2026-12-20T13:13:07.432Z"
 status: "active"
 ---
 

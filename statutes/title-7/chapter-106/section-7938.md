@@ -3,9 +3,9 @@ title: "Section 7938 - Special competitive provisions for extra long staple cott
 usc_title: 7
 usc_section: "7938"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7938"
-generated_at: "2026-12-20T13:10:29.080Z"
+generated_at: "2026-12-20T13:12:12.805Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3006 - Projects of national significance"
 usc_title: 29
 usc_section: "3006"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3006"
-generated_at: "2026-12-20T13:10:54.984Z"
+generated_at: "2026-12-20T13:12:38.939Z"
 status: "active"
 ---
 

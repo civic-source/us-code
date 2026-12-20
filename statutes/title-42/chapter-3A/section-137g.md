@@ -3,9 +3,9 @@ title: "Section 137g - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 
 usc_title: 42
 usc_section: "137g"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 137g"
-generated_at: "2026-12-20T13:11:15.257Z"
+generated_at: "2026-12-20T13:12:58.719Z"
 status: "repealed"
 ---
 

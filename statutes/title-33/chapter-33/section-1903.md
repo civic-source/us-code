@@ -3,9 +3,9 @@ title: "Section 1903 - Administration and enforcement"
 usc_title: 33
 usc_section: "1903"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1903"
-generated_at: "2026-12-20T13:11:03.079Z"
+generated_at: "2026-12-20T13:12:46.598Z"
 status: "active"
 ---
 

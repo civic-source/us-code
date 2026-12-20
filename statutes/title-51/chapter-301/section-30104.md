@@ -3,9 +3,9 @@ title: "Section 30104 - Baselines and cost controls"
 usc_title: 51
 usc_section: "30104"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30104"
-generated_at: "2026-12-20T13:11:25.800Z"
+generated_at: "2026-12-20T13:13:09.533Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 262 - Regulation of biological products"
 usc_title: 42
 usc_section: "262"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 262"
-generated_at: "2026-12-20T13:11:15.412Z"
+generated_at: "2026-12-20T13:12:58.857Z"
 status: "active"
 ---
 

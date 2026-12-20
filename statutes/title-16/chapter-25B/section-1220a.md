@@ -3,9 +3,9 @@ title: "Section 1220a - Transfer of title; terms and conditions"
 usc_title: 16
 usc_section: "1220a"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1220a"
-generated_at: "2026-12-20T13:10:46.278Z"
+generated_at: "2026-12-20T13:12:29.500Z"
 status: "active"
 ---
 

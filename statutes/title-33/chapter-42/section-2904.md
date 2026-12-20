@@ -3,9 +3,9 @@ title: "Section 2904 - Establishment of Estuary Habitat Restoration Council"
 usc_title: 33
 usc_section: "2904"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2904"
-generated_at: "2026-12-20T13:11:03.152Z"
+generated_at: "2026-12-20T13:12:46.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1338a - Transportation of captured animals; procedures and prohi
 usc_title: 16
 usc_section: "1338a"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1338a"
-generated_at: "2026-12-20T13:10:46.306Z"
+generated_at: "2026-12-20T13:12:29.526Z"
 status: "active"
 ---
 

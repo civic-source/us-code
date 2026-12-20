@@ -3,9 +3,9 @@ title: "Section 2204h - Local food production and program evaluation"
 usc_title: 7
 usc_section: "2204h"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2204h"
-generated_at: "2026-12-20T13:10:28.894Z"
+generated_at: "2026-12-20T13:12:12.605Z"
 status: "active"
 ---
 

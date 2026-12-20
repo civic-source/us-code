@@ -3,9 +3,9 @@ title: "Section 16093 - Fuel cell school buses"
 usc_title: 42
 usc_section: "16093"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16093"
-generated_at: "2026-12-20T13:11:17.814Z"
+generated_at: "2026-12-20T13:13:01.188Z"
 status: "active"
 ---
 

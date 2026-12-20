@@ -3,9 +3,9 @@ title: "Section 667h - Chronic Wasting Disease Task Force"
 usc_title: 16
 usc_section: "667h"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 667h"
-generated_at: "2026-12-20T13:10:46.130Z"
+generated_at: "2026-12-20T13:12:29.347Z"
 status: "active"
 ---
 

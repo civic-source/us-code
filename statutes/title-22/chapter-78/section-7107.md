@@ -3,9 +3,9 @@ title: "Section 7107 - Actions against governments failing to meet minimum stand
 usc_title: 22
 usc_section: "7107"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7107"
-generated_at: "2026-12-20T13:10:52.117Z"
+generated_at: "2026-12-20T13:12:35.305Z"
 status: "active"
 ---
 

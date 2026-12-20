@@ -3,9 +3,9 @@ title: "Section 390b - Development of water supplies for domestic, municipal, in
 usc_title: 43
 usc_section: "390b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 390b"
-generated_at: "2026-12-20T13:11:09.303Z"
+generated_at: "2026-12-20T13:12:52.461Z"
 status: "active"
 ---
 

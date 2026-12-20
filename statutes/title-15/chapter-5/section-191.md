@@ -3,9 +3,9 @@ title: "Section 191 - Terms of measure, weight, and money in commercial reports"
 usc_title: 15
 usc_section: "191"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 191"
-generated_at: "2026-12-20T13:10:38.642Z"
+generated_at: "2026-12-20T13:12:21.921Z"
 status: "active"
 ---
 

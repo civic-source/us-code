@@ -3,9 +3,9 @@ title: "Section 705 - Salmon River, Alaska; flood control work authorized"
 usc_title: 33
 usc_section: "705"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 705"
-generated_at: "2026-12-20T13:11:02.959Z"
+generated_at: "2026-12-20T13:12:46.458Z"
 status: "active"
 ---
 

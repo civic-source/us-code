@@ -3,9 +3,9 @@ title: "Section 22 - Repealed. July 30, 1947, ch. 354, § 2, 61 Stat. 522"
 usc_title: 43
 usc_section: "22"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 22"
-generated_at: "2026-12-20T13:11:09.268Z"
+generated_at: "2026-12-20T13:12:52.418Z"
 status: "repealed"
 ---
 

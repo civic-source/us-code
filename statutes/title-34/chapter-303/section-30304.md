@@ -3,9 +3,9 @@ title: "Section 30304 - Prison rape prevention and prosecution"
 usc_title: 34
 usc_section: "30304"
 chapter: 303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 30304"
-generated_at: "2026-12-20T13:11:01.625Z"
+generated_at: "2026-12-20T13:12:45.682Z"
 status: "active"
 ---
 

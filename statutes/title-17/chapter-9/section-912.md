@@ -3,9 +3,9 @@ title: "Section 912 - Relation to other laws"
 usc_title: 17
 usc_section: "912"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 912"
-generated_at: "2026-12-20T13:10:40.558Z"
+generated_at: "2026-12-20T13:12:23.949Z"
 status: "active"
 ---
 

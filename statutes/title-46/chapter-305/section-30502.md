@@ -3,9 +3,9 @@ title: "Section 30502 - Application"
 usc_title: 46
 usc_section: "30502"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30502"
-generated_at: "2026-12-20T13:11:21.891Z"
+generated_at: "2026-12-20T13:13:04.735Z"
 status: "active"
 ---
 

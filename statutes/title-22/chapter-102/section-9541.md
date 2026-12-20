@@ -3,9 +3,9 @@ title: "Section 9541 - Findings"
 usc_title: 22
 usc_section: "9541"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9541"
-generated_at: "2026-12-20T13:10:52.221Z"
+generated_at: "2026-12-20T13:12:35.392Z"
 status: "active"
 ---
 

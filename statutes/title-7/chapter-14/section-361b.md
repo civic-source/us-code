@@ -3,9 +3,9 @@ title: "Section 361b - Congressional statement of policy; researches, investigat
 usc_title: 7
 usc_section: "361b"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 361b"
-generated_at: "2026-12-20T13:10:28.591Z"
+generated_at: "2026-12-20T13:12:12.288Z"
 status: "active"
 ---
 

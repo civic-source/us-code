@@ -3,9 +3,9 @@ title: "Section 27e - Repealed. Pub. L. 111–203, title VII, § 725(g)(1)(A), J
 usc_title: 7
 usc_section: "27e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 27e"
-generated_at: "2026-12-20T13:10:28.531Z"
+generated_at: "2026-12-20T13:12:12.217Z"
 status: "repealed"
 ---
 

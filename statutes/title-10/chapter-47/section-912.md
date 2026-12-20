@@ -3,9 +3,9 @@ title: "Section 912 - Art. 112. Drunkenness and other incapacitation offenses"
 usc_title: 10
 usc_section: "912"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 912"
-generated_at: "2026-12-20T13:10:32.389Z"
+generated_at: "2026-12-20T13:12:15.853Z"
 status: "active"
 ---
 

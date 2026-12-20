@@ -3,9 +3,9 @@ title: "Section 1184 - Removal of officer: action by Secretary upon recommendati
 usc_title: 10
 usc_section: "1184"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1184"
-generated_at: "2026-12-20T13:10:32.529Z"
+generated_at: "2026-12-20T13:12:15.992Z"
 status: "active"
 ---
 

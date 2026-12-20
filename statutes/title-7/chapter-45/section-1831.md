@@ -3,9 +3,9 @@ title: "Section 1831 - Repealed. Pub. L. 89–321, title VI, § 601, Nov. 3, 196
 usc_title: 7
 usc_section: "1831"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1831"
-generated_at: "2026-12-20T13:10:28.783Z"
+generated_at: "2026-12-20T13:12:12.487Z"
 status: "repealed"
 ---
 

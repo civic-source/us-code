@@ -3,9 +3,9 @@ title: "Section 36 - Preventing landing or operating of cables; injunction"
 usc_title: 47
 usc_section: "36"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 36"
-generated_at: "2026-12-20T13:11:22.298Z"
+generated_at: "2026-12-20T13:13:03.416Z"
 status: "active"
 ---
 

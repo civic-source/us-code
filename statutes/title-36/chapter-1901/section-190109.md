@@ -3,9 +3,9 @@ title: "Section 190109 - Records and inspection"
 usc_title: 36
 usc_section: "190109"
 chapter: 1901
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 190109"
-generated_at: "2026-12-20T13:11:05.064Z"
+generated_at: "2026-12-20T13:12:48.823Z"
 status: "active"
 ---
 

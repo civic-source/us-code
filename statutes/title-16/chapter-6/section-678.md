@@ -3,9 +3,9 @@ title: "Section 678 - Exchange of lands with State of South Dakota and Norbeck W
 usc_title: 16
 usc_section: "678"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 678"
-generated_at: "2026-12-20T13:10:46.149Z"
+generated_at: "2026-12-20T13:12:29.364Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 544 - Aids to maritime navigation; penalty"
 usc_title: 14
 usc_section: "544"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 544"
-generated_at: "2026-12-20T13:10:35.345Z"
+generated_at: "2026-12-20T13:12:18.488Z"
 status: "active"
 ---
 

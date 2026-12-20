@@ -3,9 +3,9 @@ title: "Section 2273 - Local search and rescue operations"
 usc_title: 7
 usc_section: "2273"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2273"
-generated_at: "2026-12-20T13:10:28.904Z"
+generated_at: "2026-12-20T13:12:12.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 645 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 33
 usc_section: "645"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 645"
-generated_at: "2026-12-20T13:11:02.940Z"
+generated_at: "2026-12-20T13:12:46.438Z"
 status: "repealed"
 ---
 

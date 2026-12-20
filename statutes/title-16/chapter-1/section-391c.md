@@ -3,9 +3,9 @@ title: "Section 391c - Withdrawal of lands for use as bombing target range"
 usc_title: 16
 usc_section: "391c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 391c"
-generated_at: "2026-12-20T13:10:45.853Z"
+generated_at: "2026-12-20T13:12:29.071Z"
 status: "active"
 ---
 

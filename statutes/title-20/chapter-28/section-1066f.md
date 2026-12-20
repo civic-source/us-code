@@ -3,9 +3,9 @@ title: "Section 1066f - HBCU Capital Financing Advisory Board"
 usc_title: 20
 usc_section: "1066f"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1066f"
-generated_at: "2026-12-20T13:10:43.842Z"
+generated_at: "2026-12-20T13:12:27.164Z"
 status: "active"
 ---
 

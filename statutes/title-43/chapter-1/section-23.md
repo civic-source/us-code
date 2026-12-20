@@ -3,9 +3,9 @@ title: "Section 23 - Repealed. Pub. L. 86–649, title II, § 202(b), July 14, 1
 usc_title: 43
 usc_section: "23"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 23"
-generated_at: "2026-12-20T13:11:09.268Z"
+generated_at: "2026-12-20T13:12:52.418Z"
 status: "repealed"
 ---
 

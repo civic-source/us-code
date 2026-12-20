@@ -3,9 +3,9 @@ title: "Section 3516 - Reports consolidation"
 usc_title: 31
 usc_section: "3516"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3516"
-generated_at: "2026-12-20T13:11:02.183Z"
+generated_at: "2026-12-20T13:12:44.994Z"
 status: "active"
 ---
 

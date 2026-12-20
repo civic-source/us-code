@@ -3,9 +3,9 @@ title: "Section 2126 - Retirement of stock"
 usc_title: 12
 usc_section: "2126"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2126"
-generated_at: "2026-12-20T13:10:36.858Z"
+generated_at: "2026-12-20T13:12:20.286Z"
 status: "active"
 ---
 

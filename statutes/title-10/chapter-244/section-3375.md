@@ -3,9 +3,9 @@ title: "Section 3375 - Undefinitized contractual actions: time limit"
 usc_title: 10
 usc_section: "3375"
 chapter: 244
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3375"
-generated_at: "2026-12-20T13:10:32.914Z"
+generated_at: "2026-12-20T13:12:16.396Z"
 status: "active"
 ---
 

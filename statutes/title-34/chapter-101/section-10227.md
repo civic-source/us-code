@@ -3,9 +3,9 @@ title: "Section 10227 - Title to personal property"
 usc_title: 34
 usc_section: "10227"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10227"
-generated_at: "2026-12-20T13:11:01.487Z"
+generated_at: "2026-12-20T13:12:45.542Z"
 status: "active"
 ---
 

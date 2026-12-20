@@ -3,9 +3,9 @@ title: "Section 3143 - Operational files of the National Reconnaissance Office"
 usc_title: 50
 usc_section: "3143"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3143"
-generated_at: "2026-12-20T13:11:21.100Z"
+generated_at: "2026-12-20T13:13:05.778Z"
 status: "active"
 ---
 

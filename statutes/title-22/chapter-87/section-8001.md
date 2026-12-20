@@ -3,9 +3,9 @@ title: "Section 8001 - Sense of Congress"
 usc_title: 22
 usc_section: "8001"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8001"
-generated_at: "2026-12-20T13:10:52.147Z"
+generated_at: "2026-12-20T13:12:35.332Z"
 status: "active"
 ---
 

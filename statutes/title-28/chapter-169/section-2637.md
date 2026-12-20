@@ -3,9 +3,9 @@ title: "Section 2637 - Exhaustion of administrative remedies"
 usc_title: 28
 usc_section: "2637"
 chapter: 169
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2637"
-generated_at: "2026-12-20T13:10:54.159Z"
+generated_at: "2026-12-20T13:12:37.554Z"
 status: "active"
 ---
 

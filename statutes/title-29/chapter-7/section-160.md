@@ -3,9 +3,9 @@ title: "Section 160 - Prevention of unfair labor practices"
 usc_title: 29
 usc_section: "160"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 160"
-generated_at: "2026-12-20T13:10:54.784Z"
+generated_at: "2026-12-20T13:12:38.729Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 283i - Repealed. Pub. L. 101–240, title V, § 541(d)(3), Dec. 
 usc_title: 22
 usc_section: "283i"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 283i"
-generated_at: "2026-12-20T13:10:51.593Z"
+generated_at: "2026-12-20T13:12:34.764Z"
 status: "repealed"
 ---
 

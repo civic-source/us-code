@@ -3,9 +3,9 @@ title: "Section 3023 - Payment of supplemental educational assistance under this
 usc_title: 38
 usc_section: "3023"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3023"
-generated_at: "2026-12-20T13:11:06.669Z"
+generated_at: "2026-12-20T13:12:49.927Z"
 status: "active"
 ---
 

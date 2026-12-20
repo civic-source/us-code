@@ -3,9 +3,9 @@ title: "Section 823b - Enforcement"
 usc_title: 16
 usc_section: "823b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 823b"
-generated_at: "2026-12-20T13:10:46.198Z"
+generated_at: "2026-12-20T13:12:29.416Z"
 status: "active"
 ---
 

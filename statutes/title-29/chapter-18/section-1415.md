@@ -3,9 +3,9 @@ title: "Section 1415 - Transfers pursuant to change in bargaining representative
 usc_title: 29
 usc_section: "1415"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1415"
-generated_at: "2026-12-20T13:10:54.956Z"
+generated_at: "2026-12-20T13:12:38.913Z"
 status: "active"
 ---
 

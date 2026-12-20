@@ -3,9 +3,9 @@ title: "Section 1023 - Repealed. Pub. L. 102–567, title VIII, § 814, Oct. 29,
 usc_title: 16
 usc_section: "1023"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1023"
-generated_at: "2026-12-20T13:10:46.253Z"
+generated_at: "2026-12-20T13:12:29.471Z"
 status: "repealed"
 ---
 

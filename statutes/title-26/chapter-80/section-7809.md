@@ -3,9 +3,9 @@ title: "Section 7809 - Deposit of collections"
 usc_title: 26
 usc_section: "7809"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7809"
-generated_at: "2026-12-20T13:10:59.398Z"
+generated_at: "2026-12-20T13:12:42.854Z"
 status: "active"
 ---
 

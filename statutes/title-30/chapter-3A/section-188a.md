@@ -3,9 +3,9 @@ title: "Section 188a - Surrender of leases"
 usc_title: 30
 usc_section: "188a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 188a"
-generated_at: "2026-12-20T13:10:55.398Z"
+generated_at: "2026-12-20T13:12:36.873Z"
 status: "active"
 ---
 

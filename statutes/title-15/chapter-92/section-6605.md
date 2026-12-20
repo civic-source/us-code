@@ -3,9 +3,9 @@ title: "Section 6605 - Proportionate liability"
 usc_title: 15
 usc_section: "6605"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6605"
-generated_at: "2026-12-20T13:10:39.062Z"
+generated_at: "2026-12-20T13:12:22.341Z"
 status: "active"
 ---
 

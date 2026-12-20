@@ -3,9 +3,9 @@ title: "Section 1678a - North Dakota and South Dakota as contract health service
 usc_title: 25
 usc_section: "1678a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1678a"
-generated_at: "2026-12-20T13:10:48.667Z"
+generated_at: "2026-12-20T13:12:33.292Z"
 status: "active"
 ---
 

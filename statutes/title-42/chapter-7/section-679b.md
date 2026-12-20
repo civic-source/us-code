@@ -3,9 +3,9 @@ title: "Section 679b - Annual report"
 usc_title: 42
 usc_section: "679b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 679b"
-generated_at: "2026-12-20T13:11:15.959Z"
+generated_at: "2026-12-20T13:12:59.426Z"
 status: "active"
 ---
 

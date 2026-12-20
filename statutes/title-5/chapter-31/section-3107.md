@@ -3,9 +3,9 @@ title: "Section 3107 - Employment of publicity experts; restrictions"
 usc_title: 5
 usc_section: "3107"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3107"
-generated_at: "2026-12-20T13:10:24.659Z"
+generated_at: "2026-12-20T13:12:08.224Z"
 status: "active"
 ---
 

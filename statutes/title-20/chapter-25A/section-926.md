@@ -3,9 +3,9 @@ title: "Section 926 - School system for dependents in overseas areas"
 usc_title: 20
 usc_section: "926"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 926"
-generated_at: "2026-12-20T13:10:43.774Z"
+generated_at: "2026-12-20T13:12:27.115Z"
 status: "active"
 ---
 

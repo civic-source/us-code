@@ -3,9 +3,9 @@ title: "Section 436 - Regulations"
 usc_title: 10
 usc_section: "436"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 436"
-generated_at: "2026-12-20T13:10:32.249Z"
+generated_at: "2026-12-20T13:12:15.723Z"
 status: "active"
 ---
 

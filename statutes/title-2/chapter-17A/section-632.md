@@ -3,9 +3,9 @@ title: "Section 632 - Annual adoption of concurrent resolution on the budget"
 usc_title: 2
 usc_section: "632"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 632"
-generated_at: "2026-12-20T13:10:23.465Z"
+generated_at: "2026-12-20T13:12:07.088Z"
 status: "active"
 ---
 

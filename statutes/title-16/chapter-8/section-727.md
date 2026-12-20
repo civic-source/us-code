@@ -3,9 +3,9 @@ title: "Section 727 - Powers of employees of Department of the Interior"
 usc_title: 16
 usc_section: "727"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 727"
-generated_at: "2026-12-20T13:10:46.168Z"
+generated_at: "2026-12-20T13:12:29.386Z"
 status: "active"
 ---
 

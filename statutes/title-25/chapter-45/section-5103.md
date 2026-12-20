@@ -3,9 +3,9 @@ title: "Section 5103 - Restoration of lands to tribal ownership"
 usc_title: 25
 usc_section: "5103"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5103"
-generated_at: "2026-12-20T13:10:48.763Z"
+generated_at: "2026-12-20T13:12:33.384Z"
 status: "active"
 ---
 

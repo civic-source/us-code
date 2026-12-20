@@ -3,9 +3,9 @@ title: "Section 24a - Financial subsidiaries of national banks"
 usc_title: 12
 usc_section: "24a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 24a"
-generated_at: "2026-12-20T13:10:36.523Z"
+generated_at: "2026-12-20T13:12:19.949Z"
 status: "active"
 ---
 

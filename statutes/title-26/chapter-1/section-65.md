@@ -3,9 +3,9 @@ title: "Section 65 - Ordinary loss defined"
 usc_title: 26
 usc_section: "65"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 65"
-generated_at: "2026-12-20T13:10:58.275Z"
+generated_at: "2026-12-20T13:12:41.789Z"
 status: "active"
 ---
 

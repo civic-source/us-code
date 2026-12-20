@@ -3,9 +3,9 @@ title: "Section 3206 - Waiver of parental consent"
 usc_title: 25
 usc_section: "3206"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3206"
-generated_at: "2026-12-20T13:10:48.729Z"
+generated_at: "2026-12-20T13:12:33.350Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2994d - Repealed. Pub. L. 93–113, title VI, § 603, Oct. 1, 19
 usc_title: 42
 usc_section: "2994d"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2994d"
-generated_at: "2026-12-20T13:11:16.938Z"
+generated_at: "2026-12-20T13:13:00.333Z"
 status: "repealed"
 ---
 

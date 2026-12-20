@@ -3,9 +3,9 @@ title: "Section 2008w - Rural Innovation Stronger Economy Grant Program"
 usc_title: 7
 usc_section: "2008w"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2008w"
-generated_at: "2026-12-20T13:10:28.824Z"
+generated_at: "2026-12-20T13:12:12.530Z"
 status: "active"
 ---
 

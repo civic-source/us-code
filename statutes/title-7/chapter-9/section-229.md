@@ -3,9 +3,9 @@ title: "Section 229 - Repealed. Pub. L. 110–234, title XI, 11004(b), May 22, 2
 usc_title: 7
 usc_section: "229"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 229"
-generated_at: "2026-12-20T13:10:28.582Z"
+generated_at: "2026-12-20T13:12:12.278Z"
 status: "repealed"
 ---
 

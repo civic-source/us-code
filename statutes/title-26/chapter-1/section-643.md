@@ -3,9 +3,9 @@ title: "Section 643 - Definitions applicable to subparts A, B, C, and D"
 usc_title: 26
 usc_section: "643"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 643"
-generated_at: "2026-12-20T13:10:58.705Z"
+generated_at: "2026-12-20T13:12:42.186Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1831g - Contracts between depository institutions and persons pr
 usc_title: 12
 usc_section: "1831g"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1831g"
-generated_at: "2026-12-20T13:10:36.818Z"
+generated_at: "2026-12-20T13:12:20.246Z"
 status: "active"
 ---
 

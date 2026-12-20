@@ -3,9 +3,9 @@ title: "Section 7592 - Radiograms and telegrams: forwarding charges due connecti
 usc_title: 10
 usc_section: "7592"
 chapter: 767
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7592"
-generated_at: "2026-12-20T13:10:33.129Z"
+generated_at: "2026-12-20T13:12:16.607Z"
 status: "active"
 ---
 

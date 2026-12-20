@@ -3,9 +3,9 @@ title: "Section 1125 - Postpetition disclosure and solicitation"
 usc_title: 11
 usc_section: "1125"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1125"
-generated_at: "2026-12-20T13:10:35.008Z"
+generated_at: "2026-12-20T13:12:18.824Z"
 status: "active"
 ---
 

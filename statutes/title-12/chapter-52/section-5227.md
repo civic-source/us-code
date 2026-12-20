@@ -3,9 +3,9 @@ title: "Section 5227 - Study and report on margin authority"
 usc_title: 12
 usc_section: "5227"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5227"
-generated_at: "2026-12-20T13:10:36.990Z"
+generated_at: "2026-12-20T13:12:20.420Z"
 status: "active"
 ---
 

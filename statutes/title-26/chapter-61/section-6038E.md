@@ -3,9 +3,9 @@ title: "Section 6038E - Information with respect to assignment of lower rates or
 usc_title: 26
 usc_section: "6038E"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6038E"
-generated_at: "2026-12-20T13:10:59.171Z"
+generated_at: "2026-12-20T13:12:42.635Z"
 status: "active"
 ---
 

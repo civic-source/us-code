@@ -3,9 +3,9 @@ title: "Section 282e - Authorization of appropriations"
 usc_title: 2
 usc_section: "282e"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 282e"
-generated_at: "2026-12-20T13:10:23.447Z"
+generated_at: "2026-12-20T13:12:07.067Z"
 status: "active"
 ---
 

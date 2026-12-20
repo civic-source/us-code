@@ -3,9 +3,9 @@ title: "Section 188 - Repealed. Aug. 9, 1955, ch. 690, § 4(3), 69 Stat. 625"
 usc_title: 29
 usc_section: "188"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 188"
-generated_at: "2026-12-20T13:10:54.792Z"
+generated_at: "2026-12-20T13:12:38.735Z"
 status: "repealed"
 ---
 

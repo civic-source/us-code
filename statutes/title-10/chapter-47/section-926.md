@@ -3,9 +3,9 @@ title: "Section 926 - Art. 126. Arson; burning property with intent to defraud"
 usc_title: 10
 usc_section: "926"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 926"
-generated_at: "2026-12-20T13:10:32.394Z"
+generated_at: "2026-12-20T13:12:15.858Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3206a - Tsunami Science and Technology Advisory Panel"
 usc_title: 33
 usc_section: "3206a"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3206a"
-generated_at: "2026-12-20T13:11:03.161Z"
+generated_at: "2026-12-20T13:12:46.681Z"
 status: "active"
 ---
 

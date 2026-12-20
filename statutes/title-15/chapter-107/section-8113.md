@@ -3,9 +3,9 @@ title: "Section 8113 - Joint Strategic Plan"
 usc_title: 15
 usc_section: "8113"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8113"
-generated_at: "2026-12-20T13:10:39.098Z"
+generated_at: "2026-12-20T13:12:22.378Z"
 status: "active"
 ---
 

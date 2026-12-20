@@ -3,9 +3,9 @@ title: "Section 4205 - Weapon systems for which procurement funding requested in
 usc_title: 10
 usc_section: "4205"
 chapter: 321
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4205"
-generated_at: "2026-12-20T13:10:32.981Z"
+generated_at: "2026-12-20T13:12:16.462Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1232c - State agency monitoring and enforcement"
 usc_title: 20
 usc_section: "1232c"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1232c"
-generated_at: "2026-12-20T13:10:44.052Z"
+generated_at: "2026-12-20T13:12:27.335Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2315 - Sale or receipt of stolen goods, securities, moneys, or f
 usc_title: 18
 usc_section: "2315"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2315"
-generated_at: "2026-12-20T13:10:41.379Z"
+generated_at: "2026-12-20T13:12:24.770Z"
 status: "active"
 ---
 

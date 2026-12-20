@@ -3,9 +3,9 @@ title: "Section 1463 - Payments from the Fund"
 usc_title: 10
 usc_section: "1463"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1463"
-generated_at: "2026-12-20T13:10:32.574Z"
+generated_at: "2026-12-20T13:12:16.037Z"
 status: "active"
 ---
 

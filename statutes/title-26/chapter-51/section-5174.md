@@ -3,9 +3,9 @@ title: "Section 5174 - Repealed. Pub. L. 96–39, title VIII, § 807(a)(14), Jul
 usc_title: 26
 usc_section: "5174"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5174"
-generated_at: "2026-12-20T13:10:59.122Z"
+generated_at: "2026-12-20T13:12:42.584Z"
 status: "repealed"
 ---
 

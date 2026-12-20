@@ -3,9 +3,9 @@ title: "Section 602 - Maintenance of channel of South Pass of Mississippi River"
 usc_title: 33
 usc_section: "602"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 602"
-generated_at: "2026-12-20T13:11:02.936Z"
+generated_at: "2026-12-20T13:12:46.433Z"
 status: "active"
 ---
 

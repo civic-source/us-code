@@ -3,9 +3,9 @@ title: "Section 20706 - “Officer of election” defined"
 usc_title: 52
 usc_section: "20706"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20706"
-generated_at: "2026-12-20T13:11:25.606Z"
+generated_at: "2026-12-20T13:13:09.135Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 311 - Requirements as to certain applications in broadcasting se
 usc_title: 47
 usc_section: "311"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 311"
-generated_at: "2026-12-20T13:11:22.348Z"
+generated_at: "2026-12-20T13:13:03.498Z"
 status: "active"
 ---
 

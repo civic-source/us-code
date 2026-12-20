@@ -3,9 +3,9 @@ title: "Section 2282 - Repealed. Pub. L. 94–381, §§ 1, 2, Aug. 12, 1976, 90 
 usc_title: 28
 usc_section: "2282"
 chapter: 155
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2282"
-generated_at: "2026-12-20T13:10:54.145Z"
+generated_at: "2026-12-20T13:12:37.540Z"
 status: "repealed"
 ---
 

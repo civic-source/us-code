@@ -3,9 +3,9 @@ title: "Section 8342 - Savings clause"
 usc_title: 15
 usc_section: "8342"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8342"
-generated_at: "2026-12-20T13:10:39.103Z"
+generated_at: "2026-12-20T13:12:22.382Z"
 status: "active"
 ---
 

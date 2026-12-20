@@ -3,9 +3,9 @@ title: "Section 45A - Indian employment credit"
 usc_title: 26
 usc_section: "45A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45A"
-generated_at: "2026-12-20T13:10:58.211Z"
+generated_at: "2026-12-20T13:12:41.728Z"
 status: "active"
 ---
 

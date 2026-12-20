@@ -3,9 +3,9 @@ title: "Section 10006 - Support for accountability for war crimes, crimes agains
 usc_title: 22
 usc_section: "10006"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10006"
-generated_at: "2026-12-20T13:10:52.237Z"
+generated_at: "2026-12-20T13:12:35.407Z"
 status: "active"
 ---
 

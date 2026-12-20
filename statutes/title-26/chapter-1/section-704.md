@@ -3,9 +3,9 @@ title: "Section 704 - Partner’s distributive share"
 usc_title: 26
 usc_section: "704"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 704"
-generated_at: "2026-12-20T13:10:58.719Z"
+generated_at: "2026-12-20T13:12:42.198Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2127 - Budget and funding for operation of Oversight Board"
 usc_title: 48
 usc_section: "2127"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2127"
-generated_at: "2026-12-20T13:11:20.202Z"
+generated_at: "2026-12-20T13:13:03.919Z"
 status: "active"
 ---
 

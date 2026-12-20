@@ -3,9 +3,9 @@ title: "Section 3902 - Appointment of Inspector General; supervision; removal; p
 usc_title: 44
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3902"
-generated_at: "2026-12-20T13:11:09.826Z"
+generated_at: "2026-12-20T13:12:52.919Z"
 status: "active"
 ---
 

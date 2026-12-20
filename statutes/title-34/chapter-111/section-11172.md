@@ -3,9 +3,9 @@ title: "Section 11172 - Grants for technical assistance"
 usc_title: 34
 usc_section: "11172"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11172"
-generated_at: "2026-12-20T13:11:01.542Z"
+generated_at: "2026-12-20T13:12:45.598Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80c - Transfer or loan of objects, equipment and rec­ords to Sm
 usc_title: 20
 usc_section: "80c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 80c"
-generated_at: "2026-12-20T13:10:43.732Z"
+generated_at: "2026-12-20T13:12:27.077Z"
 status: "active"
 ---
 

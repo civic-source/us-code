@@ -3,9 +3,9 @@ title: "Section 5106 - Load line certificate"
 usc_title: 46
 usc_section: "5106"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 5106"
-generated_at: "2026-12-20T13:11:21.835Z"
+generated_at: "2026-12-20T13:13:04.500Z"
 status: "active"
 ---
 

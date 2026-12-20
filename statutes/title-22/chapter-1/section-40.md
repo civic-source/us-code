@@ -3,9 +3,9 @@ title: "Section 40 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(2), (3)
 usc_title: 22
 usc_section: "40"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 40"
-generated_at: "2026-12-20T13:10:51.553Z"
+generated_at: "2026-12-20T13:12:34.723Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 191b - Repealed. Pub. L. 96–70, title III, § 3303(a)(5), Sept
 usc_title: 50
 usc_section: "191b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 191b"
-generated_at: "2026-12-20T13:11:20.910Z"
+generated_at: "2026-12-20T13:13:05.574Z"
 status: "repealed"
 ---
 

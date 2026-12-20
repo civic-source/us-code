@@ -3,9 +3,9 @@ title: "Section 541 - Graduates of the United States Military, Naval, and Air Fo
 usc_title: 10
 usc_section: "541"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 541"
-generated_at: "2026-12-20T13:10:32.280Z"
+generated_at: "2026-12-20T13:12:15.765Z"
 status: "active"
 ---
 

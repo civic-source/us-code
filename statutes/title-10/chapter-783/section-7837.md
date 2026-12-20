@@ -3,9 +3,9 @@ title: "Section 7837 - Settlement of accounts: remission or cancellation of inde
 usc_title: 10
 usc_section: "7837"
 chapter: 783
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7837"
-generated_at: "2026-12-20T13:10:33.141Z"
+generated_at: "2026-12-20T13:12:16.617Z"
 status: "active"
 ---
 

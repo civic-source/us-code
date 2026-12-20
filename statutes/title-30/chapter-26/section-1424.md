@@ -3,9 +3,9 @@ title: "Section 1424 - Monitoring of activities of licensees and permittees"
 usc_title: 30
 usc_section: "1424"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1424"
-generated_at: "2026-12-20T13:10:55.473Z"
+generated_at: "2026-12-20T13:12:36.943Z"
 status: "active"
 ---
 

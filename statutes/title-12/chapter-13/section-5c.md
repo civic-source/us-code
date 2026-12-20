@@ -3,9 +3,9 @@ title: "Section 5c - Transfer of rehabilitation loan fund assets and liabilities
 usc_title: 12
 usc_section: "5c"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5c"
-generated_at: "2026-12-20T13:10:36.635Z"
+generated_at: "2026-12-20T13:12:20.063Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3319j - Borlaug International Agricultural Science and Technolog
 usc_title: 7
 usc_section: "3319j"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3319j"
-generated_at: "2026-12-20T13:10:28.954Z"
+generated_at: "2026-12-20T13:12:12.668Z"
 status: "active"
 ---
 

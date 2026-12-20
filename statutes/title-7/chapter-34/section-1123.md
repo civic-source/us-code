@@ -3,9 +3,9 @@ title: "Section 1123 - Repealed. Pub. L. 89–331, § 10, Nov. 8, 1965, 79 Stat.
 usc_title: 7
 usc_section: "1123"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1123"
-generated_at: "2026-12-20T13:10:28.651Z"
+generated_at: "2026-12-20T13:12:12.350Z"
 status: "repealed"
 ---
 

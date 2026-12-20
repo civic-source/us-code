@@ -3,9 +3,9 @@ title: "Section 5526 - Repealed. Pub. L. 114–329, title I, § 105(o), Jan. 6, 
 usc_title: 15
 usc_section: "5526"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5526"
-generated_at: "2026-12-20T13:10:39.048Z"
+generated_at: "2026-12-20T13:12:22.325Z"
 status: "repealed"
 ---
 

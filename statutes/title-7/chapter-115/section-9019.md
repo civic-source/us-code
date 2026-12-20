@@ -3,9 +3,9 @@ title: "Section 9019 - Repealed. Pub. L. 115–334, title I, § 1108, Dec. 20, 2
 usc_title: 7
 usc_section: "9019"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 9019"
-generated_at: "2026-12-20T13:10:29.118Z"
+generated_at: "2026-12-20T13:12:12.847Z"
 status: "repealed"
 ---
 

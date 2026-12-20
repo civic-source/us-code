@@ -3,9 +3,9 @@ title: "Section 3167 - Rights-of-way terms and conditions"
 usc_title: 16
 usc_section: "3167"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3167"
-generated_at: "2026-12-20T13:10:46.436Z"
+generated_at: "2026-12-20T13:12:29.654Z"
 status: "active"
 ---
 

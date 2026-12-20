@@ -3,9 +3,9 @@ title: "Section 64 - Pentagon/Shanksville Fund"
 usc_title: 42
 usc_section: "64"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 64"
-generated_at: "2026-12-20T13:11:15.777Z"
+generated_at: "2026-12-20T13:12:59.249Z"
 status: "active"
 ---
 

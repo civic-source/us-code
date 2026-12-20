@@ -3,9 +3,9 @@ title: "Section 2617 - Required terms and conditions of plans"
 usc_title: 7
 usc_section: "2617"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2617"
-generated_at: "2026-12-20T13:10:28.918Z"
+generated_at: "2026-12-20T13:12:12.630Z"
 status: "active"
 ---
 

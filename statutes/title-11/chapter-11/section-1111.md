@@ -3,9 +3,9 @@ title: "Section 1111 - Claims and interests"
 usc_title: 11
 usc_section: "1111"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1111"
-generated_at: "2026-12-20T13:10:35.005Z"
+generated_at: "2026-12-20T13:12:18.821Z"
 status: "active"
 ---
 

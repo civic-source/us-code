@@ -3,9 +3,9 @@ title: "Section 3331 - Congressional findings and declaration of purpose"
 usc_title: 42
 usc_section: "3331"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3331"
-generated_at: "2026-12-20T13:11:17.006Z"
+generated_at: "2026-12-20T13:13:00.398Z"
 status: "active"
 ---
 

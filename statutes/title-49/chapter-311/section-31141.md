@@ -3,9 +3,9 @@ title: "Section 31141 - Review and preemption of State laws and regulations"
 usc_title: 49
 usc_section: "31141"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31141"
-generated_at: "2026-12-20T13:11:23.985Z"
+generated_at: "2026-12-20T13:13:07.485Z"
 status: "active"
 ---
 

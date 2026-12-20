@@ -3,9 +3,9 @@ title: "Section 2021a - Storage or disposal facility planning"
 usc_title: 42
 usc_section: "2021a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2021a"
-generated_at: "2026-12-20T13:11:16.849Z"
+generated_at: "2026-12-20T13:13:00.221Z"
 status: "active"
 ---
 

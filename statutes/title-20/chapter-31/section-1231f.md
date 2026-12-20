@@ -3,9 +3,9 @@ title: "Section 1231f - Repealed. Pub. L. 103–382, title II, § 212(a)(1), Oct
 usc_title: 20
 usc_section: "1231f"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1231f"
-generated_at: "2026-12-20T13:10:44.051Z"
+generated_at: "2026-12-20T13:12:27.334Z"
 status: "repealed"
 ---
 

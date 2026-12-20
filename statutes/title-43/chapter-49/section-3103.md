@@ -3,9 +3,9 @@ title: "Section 3103 - Ground subsidence"
 usc_title: 43
 usc_section: "3103"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 3103"
-generated_at: "2026-12-20T13:11:09.474Z"
+generated_at: "2026-12-20T13:12:52.628Z"
 status: "active"
 ---
 

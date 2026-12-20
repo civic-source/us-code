@@ -3,9 +3,9 @@ title: "Section 6909a - United States conservation, management, and enforcement 
 usc_title: 16
 usc_section: "6909a"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6909a"
-generated_at: "2026-12-20T13:10:46.550Z"
+generated_at: "2026-12-20T13:12:29.774Z"
 status: "active"
 ---
 

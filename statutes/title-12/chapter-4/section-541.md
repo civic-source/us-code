@@ -3,9 +3,9 @@ title: "Section 541 - Tax on circulating notes generally"
 usc_title: 12
 usc_section: "541"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 541"
-generated_at: "2026-12-20T13:10:36.571Z"
+generated_at: "2026-12-20T13:12:19.998Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 170504 - Membership"
 usc_title: 36
 usc_section: "170504"
 chapter: 1705
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170504"
-generated_at: "2026-12-20T13:11:05.062Z"
+generated_at: "2026-12-20T13:12:48.821Z"
 status: "active"
 ---
 

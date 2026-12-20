@@ -3,9 +3,9 @@ title: "Section 20402 - Enlisted members: standards and qualifications for reten
 usc_title: 10
 usc_section: "20402"
 chapter: 2009
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20402"
-generated_at: "2026-12-20T13:10:33.400Z"
+generated_at: "2026-12-20T13:12:16.879Z"
 status: "active"
 ---
 

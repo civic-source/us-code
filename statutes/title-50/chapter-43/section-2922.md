@@ -3,9 +3,9 @@ title: "Section 2922 - Authorization of appropriations for the Department of Def
 usc_title: 50
 usc_section: "2922"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2922"
-generated_at: "2026-12-20T13:11:21.050Z"
+generated_at: "2026-12-20T13:13:05.729Z"
 status: "active"
 ---
 

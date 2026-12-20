@@ -3,9 +3,9 @@ title: "Section 883g - Repealed. Pub. L. 88–611, § 4(a)(2), Oct. 2, 1964, 78 
 usc_title: 33
 usc_section: "883g"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 883g"
-generated_at: "2026-12-20T13:11:02.971Z"
+generated_at: "2026-12-20T13:12:46.471Z"
 status: "repealed"
 ---
 

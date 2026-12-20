@@ -3,9 +3,9 @@ title: "Section 3508 - Right to examine contractor records"
 usc_title: 41
 usc_section: "3508"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3508"
-generated_at: "2026-12-20T13:11:08.684Z"
+generated_at: "2026-12-20T13:12:51.887Z"
 status: "active"
 ---
 

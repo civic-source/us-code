@@ -3,9 +3,9 @@ title: "Section 1804 - Repealed. Pub. L. 109–469, title V, § 501(b), Dec. 29,
 usc_title: 21
 usc_section: "1804"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1804"
-generated_at: "2026-12-20T13:10:50.236Z"
+generated_at: "2026-12-20T13:12:32.674Z"
 status: "repealed"
 ---
 

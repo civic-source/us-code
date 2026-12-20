@@ -3,9 +3,9 @@ title: "Section 163 - Authority of other agencies"
 usc_title: 13
 usc_section: "163"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 163"
-generated_at: "2026-12-20T13:10:35.077Z"
+generated_at: "2026-12-20T13:12:18.142Z"
 status: "active"
 ---
 

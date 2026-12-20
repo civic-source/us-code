@@ -3,9 +3,9 @@ title: "Section 1421g - Establishment and maintenance of public bodies and offic
 usc_title: 48
 usc_section: "1421g"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1421g"
-generated_at: "2026-12-20T13:11:20.111Z"
+generated_at: "2026-12-20T13:13:03.830Z"
 status: "active"
 ---
 

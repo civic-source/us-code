@@ -3,9 +3,9 @@ title: "Section 1720J - Emergent suicide care"
 usc_title: 38
 usc_section: "1720J"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1720J"
-generated_at: "2026-12-20T13:11:06.591Z"
+generated_at: "2026-12-20T13:12:49.854Z"
 status: "active"
 ---
 

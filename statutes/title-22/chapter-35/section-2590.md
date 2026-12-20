@@ -3,9 +3,9 @@ title: "Section 2590 - Repealed. Pub. L. 103–236, title VII, § 717(a)(1), Apr
 usc_title: 22
 usc_section: "2590"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2590"
-generated_at: "2026-12-20T13:10:51.862Z"
+generated_at: "2026-12-20T13:12:35.058Z"
 status: "repealed"
 ---
 

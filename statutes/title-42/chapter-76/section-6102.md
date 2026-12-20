@@ -3,9 +3,9 @@ title: "Section 6102 - Prohibition of discrimination"
 usc_title: 42
 usc_section: "6102"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6102"
-generated_at: "2026-12-20T13:11:17.227Z"
+generated_at: "2026-12-20T13:13:00.611Z"
 status: "active"
 ---
 

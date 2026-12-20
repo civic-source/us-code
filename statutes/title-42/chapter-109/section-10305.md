@@ -3,9 +3,9 @@ title: "Section 10305 - Development of water-related technology"
 usc_title: 42
 usc_section: "10305"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10305"
-generated_at: "2026-12-20T13:11:17.614Z"
+generated_at: "2026-12-20T13:13:00.987Z"
 status: "active"
 ---
 

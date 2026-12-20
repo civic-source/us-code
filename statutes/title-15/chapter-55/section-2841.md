@@ -3,9 +3,9 @@ title: "Section 2841 - Study by Secretary of Energy"
 usc_title: 15
 usc_section: "2841"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2841"
-generated_at: "2026-12-20T13:10:38.985Z"
+generated_at: "2026-12-20T13:12:22.265Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1806 - Use of information"
 usc_title: 50
 usc_section: "1806"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1806"
-generated_at: "2026-12-20T13:11:20.987Z"
+generated_at: "2026-12-20T13:13:05.676Z"
 status: "active"
 ---
 

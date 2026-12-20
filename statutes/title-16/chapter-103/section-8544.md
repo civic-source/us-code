@@ -3,9 +3,9 @@ title: "Section 8544 - Service First Initiative; permits for multijurisdictional
 usc_title: 16
 usc_section: "8544"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 8544"
-generated_at: "2026-12-20T13:10:46.578Z"
+generated_at: "2026-12-20T13:12:29.808Z"
 status: "active"
 ---
 

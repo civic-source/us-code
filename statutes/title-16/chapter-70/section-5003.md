@@ -3,9 +3,9 @@ title: "Section 5003 - United States Commissioners"
 usc_title: 16
 usc_section: "5003"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5003"
-generated_at: "2026-12-20T13:10:46.509Z"
+generated_at: "2026-12-20T13:12:29.728Z"
 status: "active"
 ---
 

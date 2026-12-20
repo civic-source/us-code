@@ -3,9 +3,9 @@ title: "Section 6311 - Organizational expenses of Senator-elect"
 usc_title: 2
 usc_section: "6311"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6311"
-generated_at: "2026-12-20T13:10:23.607Z"
+generated_at: "2026-12-20T13:12:07.219Z"
 status: "active"
 ---
 

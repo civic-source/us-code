@@ -3,9 +3,9 @@ title: "Section 2001 - Debt restructuring and loan servicing"
 usc_title: 7
 usc_section: "2001"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2001"
-generated_at: "2026-12-20T13:10:28.818Z"
+generated_at: "2026-12-20T13:12:12.524Z"
 status: "active"
 ---
 

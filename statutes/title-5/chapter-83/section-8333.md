@@ -3,9 +3,9 @@ title: "Section 8333 - Eligibility for annuity"
 usc_title: 5
 usc_section: "8333"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8333"
-generated_at: "2026-12-20T13:10:24.902Z"
+generated_at: "2026-12-20T13:12:08.463Z"
 status: "active"
 ---
 

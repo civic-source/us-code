@@ -3,9 +3,9 @@ title: "Section 5412 - Removal of beer in containers or by pipeline"
 usc_title: 26
 usc_section: "5412"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5412"
-generated_at: "2026-12-20T13:10:59.136Z"
+generated_at: "2026-12-20T13:12:42.600Z"
 status: "active"
 ---
 

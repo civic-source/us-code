@@ -3,9 +3,9 @@ title: "Section 153510 - Statement required in audit report"
 usc_title: 36
 usc_section: "153510"
 chapter: 1535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 153510"
-generated_at: "2026-12-20T13:11:05.051Z"
+generated_at: "2026-12-20T13:12:48.807Z"
 status: "active"
 ---
 

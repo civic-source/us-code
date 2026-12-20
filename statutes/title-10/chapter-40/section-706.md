@@ -3,9 +3,9 @@ title: "Section 706 - Administration of leave required to be taken"
 usc_title: 10
 usc_section: "706"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 706"
-generated_at: "2026-12-20T13:10:32.315Z"
+generated_at: "2026-12-20T13:12:15.800Z"
 status: "active"
 ---
 

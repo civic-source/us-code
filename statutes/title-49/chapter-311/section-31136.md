@@ -3,9 +3,9 @@ title: "Section 31136 - United States Government regulations"
 usc_title: 49
 usc_section: "31136"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31136"
-generated_at: "2026-12-20T13:11:23.980Z"
+generated_at: "2026-12-20T13:13:07.481Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 606 - War powers of President"
 usc_title: 47
 usc_section: "606"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 606"
-generated_at: "2026-12-20T13:11:22.388Z"
+generated_at: "2026-12-20T13:13:03.536Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5422 - Labor market transition in Poland and Hungary"
 usc_title: 22
 usc_section: "5422"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5422"
-generated_at: "2026-12-20T13:10:52.047Z"
+generated_at: "2026-12-20T13:12:35.236Z"
 status: "active"
 ---
 

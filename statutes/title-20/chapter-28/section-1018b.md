@@ -3,9 +3,9 @@ title: "Section 1018b - Administrative simplification of student aid delivery"
 usc_title: 20
 usc_section: "1018b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1018b"
-generated_at: "2026-12-20T13:10:43.819Z"
+generated_at: "2026-12-20T13:12:27.144Z"
 status: "active"
 ---
 

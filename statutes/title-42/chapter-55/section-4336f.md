@@ -3,9 +3,9 @@ title: "Section 4336f - Project sponsor opt-in fees for environmental reviews"
 usc_title: 42
 usc_section: "4336f"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4336f"
-generated_at: "2026-12-20T13:11:17.082Z"
+generated_at: "2026-12-20T13:13:00.468Z"
 status: "active"
 ---
 

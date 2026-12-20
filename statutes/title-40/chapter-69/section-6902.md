@@ -3,9 +3,9 @@ title: "Section 6902 - Assignment of right, title, and interest in the Union Sta
 usc_title: 40
 usc_section: "6902"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6902"
-generated_at: "2026-12-20T13:11:07.260Z"
+generated_at: "2026-12-20T13:12:50.496Z"
 status: "active"
 ---
 

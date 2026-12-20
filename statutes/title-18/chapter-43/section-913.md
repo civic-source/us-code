@@ -3,9 +3,9 @@ title: "Section 913 - Impersonator making arrest or search"
 usc_title: 18
 usc_section: "913"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 913"
-generated_at: "2026-12-20T13:10:41.273Z"
+generated_at: "2026-12-20T13:12:24.665Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1904 - Marine mineral research centers"
 usc_title: 30
 usc_section: "1904"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1904"
-generated_at: "2026-12-20T13:10:55.485Z"
+generated_at: "2026-12-20T13:12:36.955Z"
 status: "active"
 ---
 

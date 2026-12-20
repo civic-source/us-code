@@ -3,9 +3,9 @@ title: "Section 717q - Appointment of officers and employees"
 usc_title: 15
 usc_section: "717q"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 717q"
-generated_at: "2026-12-20T13:10:38.793Z"
+generated_at: "2026-12-20T13:12:22.071Z"
 status: "active"
 ---
 

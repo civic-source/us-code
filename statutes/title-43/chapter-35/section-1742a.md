@@ -3,9 +3,9 @@ title: "Section 1742a - Good Samaritan Search and Recovery Act"
 usc_title: 43
 usc_section: "1742a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1742a"
-generated_at: "2026-12-20T13:11:09.442Z"
+generated_at: "2026-12-20T13:12:52.596Z"
 status: "active"
 ---
 

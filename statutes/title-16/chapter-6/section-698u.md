@@ -3,9 +3,9 @@ title: "Section 698u - Tallgrass Prairie National Preserve: findings and purpose
 usc_title: 16
 usc_section: "698u"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 698u"
-generated_at: "2026-12-20T13:10:46.156Z"
+generated_at: "2026-12-20T13:12:29.371Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 175 - Repealed. Pub. L. 94–579, title VII, § 702, Oct. 21, 19
 usc_title: 43
 usc_section: "175"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 175"
-generated_at: "2026-12-20T13:11:09.287Z"
+generated_at: "2026-12-20T13:12:52.440Z"
 status: "repealed"
 ---
 

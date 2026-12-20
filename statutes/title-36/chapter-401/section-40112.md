@@ -3,9 +3,9 @@ title: "Section 40112 - Annual report"
 usc_title: 36
 usc_section: "40112"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40112"
-generated_at: "2026-12-20T13:11:04.982Z"
+generated_at: "2026-12-20T13:12:48.742Z"
 status: "active"
 ---
 

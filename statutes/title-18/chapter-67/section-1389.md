@@ -3,9 +3,9 @@ title: "Section 1389 - Prohibition on attacks on United States servicemen on acc
 usc_title: 18
 usc_section: "1389"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1389"
-generated_at: "2026-12-20T13:10:41.319Z"
+generated_at: "2026-12-20T13:12:24.713Z"
 status: "active"
 ---
 

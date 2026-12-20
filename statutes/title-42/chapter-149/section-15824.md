@@ -3,9 +3,9 @@ title: "Section 15824 - State Technologies Advancement Collaborative"
 usc_title: 42
 usc_section: "15824"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15824"
-generated_at: "2026-12-20T13:11:17.798Z"
+generated_at: "2026-12-20T13:13:01.172Z"
 status: "active"
 ---
 

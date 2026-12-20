@@ -3,9 +3,9 @@ title: "Section 5174b - Critical document fee waiver"
 usc_title: 42
 usc_section: "5174b"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5174b"
-generated_at: "2026-12-20T13:11:17.157Z"
+generated_at: "2026-12-20T13:13:00.543Z"
 status: "active"
 ---
 

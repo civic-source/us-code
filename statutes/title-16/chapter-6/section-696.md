@@ -3,9 +3,9 @@ title: "Section 696 - National Key Deer Refuge; establishment; acquisition of pr
 usc_title: 16
 usc_section: "696"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 696"
-generated_at: "2026-12-20T13:10:46.152Z"
+generated_at: "2026-12-20T13:12:29.367Z"
 status: "active"
 ---
 

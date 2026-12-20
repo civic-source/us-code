@@ -3,9 +3,9 @@ title: "Section 6365 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(45), N
 usc_title: 26
 usc_section: "6365"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6365"
-generated_at: "2026-12-20T13:10:59.247Z"
+generated_at: "2026-12-20T13:12:42.709Z"
 status: "repealed"
 ---
 

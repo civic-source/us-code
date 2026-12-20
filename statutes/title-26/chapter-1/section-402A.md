@@ -3,9 +3,9 @@ title: "Section 402A - Optional treatment of elective deferrals as Roth contribu
 usc_title: 26
 usc_section: "402A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 402A"
-generated_at: "2026-12-20T13:10:58.551Z"
+generated_at: "2026-12-20T13:12:42.036Z"
 status: "active"
 ---
 

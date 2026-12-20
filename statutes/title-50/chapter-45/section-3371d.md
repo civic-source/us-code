@@ -3,9 +3,9 @@ title: "Section 3371d - Designation of counterintelligence officer to lead elect
 usc_title: 50
 usc_section: "3371d"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3371d"
-generated_at: "2026-12-20T13:11:21.146Z"
+generated_at: "2026-12-20T13:13:05.826Z"
 status: "active"
 ---
 

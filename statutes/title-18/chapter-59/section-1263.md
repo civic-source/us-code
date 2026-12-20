@@ -3,9 +3,9 @@ title: "Section 1263 - Marks and labels on packages"
 usc_title: 18
 usc_section: "1263"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1263"
-generated_at: "2026-12-20T13:10:41.314Z"
+generated_at: "2026-12-20T13:12:24.708Z"
 status: "active"
 ---
 

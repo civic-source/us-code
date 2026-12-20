@@ -3,9 +3,9 @@ title: "Section 2314a - Repealed. Pub. L. 93–189, § 26(4), Dec. 17, 1973, 87 
 usc_title: 22
 usc_section: "2314a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2314a"
-generated_at: "2026-12-20T13:10:51.786Z"
+generated_at: "2026-12-20T13:12:34.953Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2752 - Coordination with foreign policy"
 usc_title: 22
 usc_section: "2752"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2752"
-generated_at: "2026-12-20T13:10:51.915Z"
+generated_at: "2026-12-20T13:12:35.107Z"
 status: "active"
 ---
 

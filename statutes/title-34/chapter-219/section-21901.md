@@ -3,9 +3,9 @@ title: "Section 21901 - Definitions"
 usc_title: 34
 usc_section: "21901"
 chapter: 219
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 21901"
-generated_at: "2026-12-20T13:11:01.621Z"
+generated_at: "2026-12-20T13:12:45.678Z"
 status: "active"
 ---
 

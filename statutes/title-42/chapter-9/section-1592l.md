@@ -3,9 +3,9 @@ title: "Section 1592l - Authorization of appropriations"
 usc_title: 42
 usc_section: "1592l"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1592l"
-generated_at: "2026-12-20T13:11:16.704Z"
+generated_at: "2026-12-20T13:13:00.084Z"
 status: "active"
 ---
 

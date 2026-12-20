@@ -3,9 +3,9 @@ title: "Section 529 - Authorization of development and administration considerat
 usc_title: 16
 usc_section: "529"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 529"
-generated_at: "2026-12-20T13:10:46.075Z"
+generated_at: "2026-12-20T13:12:29.291Z"
 status: "active"
 ---
 

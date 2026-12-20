@@ -3,9 +3,9 @@ title: "Section 4062 - Unfunded liability obligations"
 usc_title: 22
 usc_section: "4062"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4062"
-generated_at: "2026-12-20T13:10:52.001Z"
+generated_at: "2026-12-20T13:12:35.193Z"
 status: "active"
 ---
 

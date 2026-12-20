@@ -3,9 +3,9 @@ title: "Section 40504 - Governing body"
 usc_title: 36
 usc_section: "40504"
 chapter: 405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40504"
-generated_at: "2026-12-20T13:11:04.983Z"
+generated_at: "2026-12-20T13:12:48.744Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 864 - Art. 64. Judge advocate review of finding of guilty in sum
 usc_title: 10
 usc_section: "864"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 864"
-generated_at: "2026-12-20T13:10:32.377Z"
+generated_at: "2026-12-20T13:12:15.840Z"
 status: "active"
 ---
 

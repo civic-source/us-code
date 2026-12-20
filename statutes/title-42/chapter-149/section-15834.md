@@ -3,9 +3,9 @@ title: "Section 15834 - Report on failure to comply with deadlines for new or re
 usc_title: 42
 usc_section: "15834"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15834"
-generated_at: "2026-12-20T13:11:17.801Z"
+generated_at: "2026-12-20T13:13:01.173Z"
 status: "active"
 ---
 

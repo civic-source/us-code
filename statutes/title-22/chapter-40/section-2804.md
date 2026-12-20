@@ -3,9 +3,9 @@ title: "Section 2804 - Establishment of standards and criteria; publication in t
 usc_title: 22
 usc_section: "2804"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2804"
-generated_at: "2026-12-20T13:10:51.944Z"
+generated_at: "2026-12-20T13:12:35.136Z"
 status: "active"
 ---
 

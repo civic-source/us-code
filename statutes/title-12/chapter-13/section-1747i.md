@@ -3,9 +3,9 @@ title: "Section 1747i - Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 
 usc_title: 12
 usc_section: "1747i"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1747i"
-generated_at: "2026-12-20T13:10:36.735Z"
+generated_at: "2026-12-20T13:12:20.163Z"
 status: "repealed"
 ---
 

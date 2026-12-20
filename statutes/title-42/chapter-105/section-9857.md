@@ -3,9 +3,9 @@ title: "Section 9857 - Short title and purposes"
 usc_title: 42
 usc_section: "9857"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9857"
-generated_at: "2026-12-20T13:11:17.581Z"
+generated_at: "2026-12-20T13:13:00.953Z"
 status: "active"
 ---
 

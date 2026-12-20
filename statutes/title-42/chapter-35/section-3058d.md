@@ -3,9 +3,9 @@ title: "Section 3058d - Additional State plan requirements"
 usc_title: 42
 usc_section: "3058d"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3058d"
-generated_at: "2026-12-20T13:11:16.985Z"
+generated_at: "2026-12-20T13:13:00.381Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 450ff - Fort Vancouver National Historic Site; establishment"
 usc_title: 16
 usc_section: "450ff"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 450ff"
-generated_at: "2026-12-20T13:10:45.959Z"
+generated_at: "2026-12-20T13:12:29.179Z"
 status: "active"
 ---
 

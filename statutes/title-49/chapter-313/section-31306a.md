@@ -3,9 +3,9 @@ title: "Section 31306a - National clearinghouse for controlled substance and alc
 usc_title: 49
 usc_section: "31306a"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31306a"
-generated_at: "2026-12-20T13:11:23.993Z"
+generated_at: "2026-12-20T13:13:07.496Z"
 status: "active"
 ---
 

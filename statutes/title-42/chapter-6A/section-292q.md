@@ -3,9 +3,9 @@ title: "Section 292q - Agreements for operation of school loan funds"
 usc_title: 42
 usc_section: "292q"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 292q"
-generated_at: "2026-12-20T13:11:15.564Z"
+generated_at: "2026-12-20T13:12:59.010Z"
 status: "active"
 ---
 

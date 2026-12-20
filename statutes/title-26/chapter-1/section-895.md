@@ -3,9 +3,9 @@ title: "Section 895 - Income derived by a foreign central bank of issue from obl
 usc_title: 26
 usc_section: "895"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 895"
-generated_at: "2026-12-20T13:10:58.787Z"
+generated_at: "2026-12-20T13:12:42.262Z"
 status: "active"
 ---
 

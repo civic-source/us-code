@@ -3,9 +3,9 @@ title: "Section 1236 - Repealed. Pub. L. 115–282, title IV, § 406(c), Dec. 4,
 usc_title: 33
 usc_section: "1236"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1236"
-generated_at: "2026-12-20T13:11:02.999Z"
+generated_at: "2026-12-20T13:12:46.499Z"
 status: "repealed"
 ---
 

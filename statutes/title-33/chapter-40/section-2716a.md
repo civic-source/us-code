@@ -3,9 +3,9 @@ title: "Section 2716a - Financial responsibility civil penalties"
 usc_title: 33
 usc_section: "2716a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2716a"
-generated_at: "2026-12-20T13:11:03.146Z"
+generated_at: "2026-12-20T13:12:46.665Z"
 status: "active"
 ---
 

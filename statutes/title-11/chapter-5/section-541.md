@@ -3,9 +3,9 @@ title: "Section 541 - Property of the estate"
 usc_title: 11
 usc_section: "541"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 541"
-generated_at: "2026-12-20T13:10:34.980Z"
+generated_at: "2026-12-20T13:12:18.795Z"
 status: "active"
 ---
 

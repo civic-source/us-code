@@ -3,9 +3,9 @@ title: "Section 3804 - Compliance with international law"
 usc_title: 33
 usc_section: "3804"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3804"
-generated_at: "2026-12-20T13:11:03.175Z"
+generated_at: "2026-12-20T13:12:46.695Z"
 status: "active"
 ---
 

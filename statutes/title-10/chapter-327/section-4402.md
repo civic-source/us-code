@@ -3,9 +3,9 @@ title: "Section 4402 - Requirement to address modular open system approach in pr
 usc_title: 10
 usc_section: "4402"
 chapter: 327
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4402"
-generated_at: "2026-12-20T13:10:32.999Z"
+generated_at: "2026-12-20T13:12:16.478Z"
 status: "active"
 ---
 

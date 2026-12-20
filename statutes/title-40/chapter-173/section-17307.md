@@ -3,9 +3,9 @@ title: "Section 17307 - Purchase of insurance"
 usc_title: 40
 usc_section: "17307"
 chapter: 173
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17307"
-generated_at: "2026-12-20T13:11:07.306Z"
+generated_at: "2026-12-20T13:12:50.540Z"
 status: "active"
 ---
 

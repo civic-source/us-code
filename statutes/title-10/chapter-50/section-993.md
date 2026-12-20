@@ -3,9 +3,9 @@ title: "Section 993 - Notification of permanent reduction of sizable numbers of 
 usc_title: 10
 usc_section: "993"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 993"
-generated_at: "2026-12-20T13:10:32.418Z"
+generated_at: "2026-12-20T13:12:15.882Z"
 status: "active"
 ---
 

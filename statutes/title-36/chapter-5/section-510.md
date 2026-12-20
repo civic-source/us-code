@@ -3,9 +3,9 @@ title: "Section 510 - Disclosure of and prohibition on certain donations"
 usc_title: 36
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 510"
-generated_at: "2026-12-20T13:11:04.934Z"
+generated_at: "2026-12-20T13:12:48.689Z"
 status: "active"
 ---
 

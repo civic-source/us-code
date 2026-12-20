@@ -3,9 +3,9 @@ title: "Section 1228 - Expedited removal of aliens convicted of committing aggra
 usc_title: 8
 usc_section: "1228"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1228"
-generated_at: "2026-12-20T13:10:26.636Z"
+generated_at: "2026-12-20T13:12:10.211Z"
 status: "active"
 ---
 

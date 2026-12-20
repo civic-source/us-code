@@ -3,9 +3,9 @@ title: "Section 5102 - Appointment of consultants by Speaker, Majority Leader, a
 usc_title: 2
 usc_section: "5102"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5102"
-generated_at: "2026-12-20T13:10:23.593Z"
+generated_at: "2026-12-20T13:12:07.205Z"
 status: "active"
 ---
 

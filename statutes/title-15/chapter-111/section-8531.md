@@ -3,9 +3,9 @@ title: "Section 8531 - National Oceanic and Atmospheric Administration satellite
 usc_title: 15
 usc_section: "8531"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8531"
-generated_at: "2026-12-20T13:10:39.106Z"
+generated_at: "2026-12-20T13:12:22.385Z"
 status: "active"
 ---
 

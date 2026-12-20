@@ -3,9 +3,9 @@ title: "Section 15 - Suits by persons injured"
 usc_title: 15
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 15"
-generated_at: "2026-12-20T13:10:38.441Z"
+generated_at: "2026-12-20T13:12:21.777Z"
 status: "active"
 ---
 

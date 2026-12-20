@@ -3,9 +3,9 @@ title: "Section 471 - Statistics and estimates of grades and staple length of co
 usc_title: 7
 usc_section: "471"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 471"
-generated_at: "2026-12-20T13:10:28.602Z"
+generated_at: "2026-12-20T13:12:12.297Z"
 status: "active"
 ---
 

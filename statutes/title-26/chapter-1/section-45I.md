@@ -3,9 +3,9 @@ title: "Section 45I - Credit for producing oil and gas from marginal wells"
 usc_title: 26
 usc_section: "45I"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45I"
-generated_at: "2026-12-20T13:10:58.219Z"
+generated_at: "2026-12-20T13:12:41.734Z"
 status: "active"
 ---
 

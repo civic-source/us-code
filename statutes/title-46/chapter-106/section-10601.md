@@ -3,9 +3,9 @@ title: "Section 10601 - Fishing agreements"
 usc_title: 46
 usc_section: "10601"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10601"
-generated_at: "2026-12-20T13:11:21.865Z"
+generated_at: "2026-12-20T13:13:04.705Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60601 - Space weather"
 usc_title: 51
 usc_section: "60601"
 chapter: 606
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60601"
-generated_at: "2026-12-20T13:11:25.838Z"
+generated_at: "2026-12-20T13:13:09.570Z"
 status: "active"
 ---
 

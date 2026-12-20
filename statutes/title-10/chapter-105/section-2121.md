@@ -3,9 +3,9 @@ title: "Section 2121 - Establishment"
 usc_title: 10
 usc_section: "2121"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2121"
-generated_at: "2026-12-20T13:10:32.665Z"
+generated_at: "2026-12-20T13:12:16.126Z"
 status: "active"
 ---
 

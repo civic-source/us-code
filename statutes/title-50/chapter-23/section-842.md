@@ -3,9 +3,9 @@ title: "Section 842 - Proscription of Communist Party, its successors, and subsi
 usc_title: 50
 usc_section: "842"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 842"
-generated_at: "2026-12-20T13:11:20.927Z"
+generated_at: "2026-12-20T13:13:05.587Z"
 status: "active"
 ---
 

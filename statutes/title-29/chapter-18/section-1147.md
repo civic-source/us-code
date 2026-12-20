@@ -3,9 +3,9 @@ title: "Section 1147 - National Summit on Retirement Savings"
 usc_title: 29
 usc_section: "1147"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1147"
-generated_at: "2026-12-20T13:10:54.914Z"
+generated_at: "2026-12-20T13:12:38.862Z"
 status: "active"
 ---
 

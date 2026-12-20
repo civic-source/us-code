@@ -3,9 +3,9 @@ title: "Section 1175 - Omitted"
 usc_title: 33
 usc_section: "1175"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1175"
-generated_at: "2026-12-20T13:11:02.997Z"
+generated_at: "2026-12-20T13:12:46.497Z"
 status: "omitted"
 ---
 

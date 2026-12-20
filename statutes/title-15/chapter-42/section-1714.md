@@ -3,9 +3,9 @@ title: "Section 1714 - Investigations, injunctions, and prosecution of offenses"
 usc_title: 15
 usc_section: "1714"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1714"
-generated_at: "2026-12-20T13:10:38.918Z"
+generated_at: "2026-12-20T13:12:22.196Z"
 status: "active"
 ---
 

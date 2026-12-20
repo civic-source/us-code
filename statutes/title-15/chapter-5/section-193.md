@@ -3,9 +3,9 @@ title: "Section 193 - Repealed. Pub. L. 87–826, § 3, Oct. 15, 1962, 76 Stat. 
 usc_title: 15
 usc_section: "193"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 193"
-generated_at: "2026-12-20T13:10:38.642Z"
+generated_at: "2026-12-20T13:12:21.921Z"
 status: "repealed"
 ---
 

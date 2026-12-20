@@ -3,9 +3,9 @@ title: "Section 5962 - Safe schools program authorized"
 usc_title: 20
 usc_section: "5962"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5962"
-generated_at: "2026-12-20T13:10:44.181Z"
+generated_at: "2026-12-20T13:12:27.453Z"
 status: "active"
 ---
 

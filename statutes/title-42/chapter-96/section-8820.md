@@ -3,9 +3,9 @@ title: "Section 8820 - Office of Alcohol Fuels"
 usc_title: 42
 usc_section: "8820"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8820"
-generated_at: "2026-12-20T13:11:17.523Z"
+generated_at: "2026-12-20T13:13:00.891Z"
 status: "active"
 ---
 

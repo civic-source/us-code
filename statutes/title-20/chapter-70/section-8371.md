@@ -3,9 +3,9 @@ title: "Section 8371 - Repealed. Pub. L. 105–277, div. A, § 101(f) [title VII
 usc_title: 20
 usc_section: "8371"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 8371"
-generated_at: "2026-12-20T13:10:44.291Z"
+generated_at: "2026-12-20T13:12:27.547Z"
 status: "repealed"
 ---
 

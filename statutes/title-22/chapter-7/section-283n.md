@@ -3,9 +3,9 @@ title: "Section 283n - Increase in authorized capital stock; United States share
 usc_title: 22
 usc_section: "283n"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 283n"
-generated_at: "2026-12-20T13:10:51.594Z"
+generated_at: "2026-12-20T13:12:34.765Z"
 status: "active"
 ---
 

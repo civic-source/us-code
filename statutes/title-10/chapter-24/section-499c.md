@@ -3,9 +3,9 @@ title: "Section 499c - Portfolio management framework for nuclear forces"
 usc_title: 10
 usc_section: "499c"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 499c"
-generated_at: "2026-12-20T13:10:32.261Z"
+generated_at: "2026-12-20T13:12:15.743Z"
 status: "active"
 ---
 

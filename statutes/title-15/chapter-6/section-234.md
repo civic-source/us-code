@@ -3,9 +3,9 @@ title: "Section 234 - Standard barrel for fruits or other dry commodity"
 usc_title: 15
 usc_section: "234"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 234"
-generated_at: "2026-12-20T13:10:38.646Z"
+generated_at: "2026-12-20T13:12:21.925Z"
 status: "active"
 ---
 

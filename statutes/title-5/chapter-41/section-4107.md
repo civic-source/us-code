@@ -3,9 +3,9 @@ title: "Section 4107 - Academic degree training"
 usc_title: 5
 usc_section: "4107"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4107"
-generated_at: "2026-12-20T13:10:24.704Z"
+generated_at: "2026-12-20T13:12:08.267Z"
 status: "active"
 ---
 

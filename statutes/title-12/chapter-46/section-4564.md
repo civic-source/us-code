@@ -3,9 +3,9 @@ title: "Section 4564 - Discretionary adjustment of housing goals"
 usc_title: 12
 usc_section: "4564"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4564"
-generated_at: "2026-12-20T13:10:36.955Z"
+generated_at: "2026-12-20T13:12:20.385Z"
 status: "active"
 ---
 

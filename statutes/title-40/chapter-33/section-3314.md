@@ -3,9 +3,9 @@ title: "Section 3314 - Baby changing facilities in restrooms"
 usc_title: 40
 usc_section: "3314"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3314"
-generated_at: "2026-12-20T13:11:07.238Z"
+generated_at: "2026-12-20T13:12:50.480Z"
 status: "active"
 ---
 

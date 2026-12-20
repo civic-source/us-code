@@ -3,9 +3,9 @@ title: "Section 31303 - Certain civil actions not authorized"
 usc_title: 46
 usc_section: "31303"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31303"
-generated_at: "2026-12-20T13:11:21.902Z"
+generated_at: "2026-12-20T13:13:04.752Z"
 status: "active"
 ---
 

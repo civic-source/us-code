@@ -3,9 +3,9 @@ title: "Section 1508a - Double insurance and prevented planting"
 usc_title: 7
 usc_section: "1508a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1508a"
-generated_at: "2026-12-20T13:10:28.722Z"
+generated_at: "2026-12-20T13:12:12.425Z"
 status: "active"
 ---
 

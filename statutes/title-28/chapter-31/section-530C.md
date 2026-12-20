@@ -3,9 +3,9 @@ title: "Section 530C - Authority to use available funds"
 usc_title: 28
 usc_section: "530C"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 530C"
-generated_at: "2026-12-20T13:10:54.036Z"
+generated_at: "2026-12-20T13:12:37.432Z"
 status: "active"
 ---
 

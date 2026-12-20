@@ -3,9 +3,9 @@ title: "Section 2107 - Financial, technical, and related assistance to States"
 usc_title: 16
 usc_section: "2107"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2107"
-generated_at: "2026-12-20T13:10:46.412Z"
+generated_at: "2026-12-20T13:12:29.630Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3334r - Designation of a chief technology officer within certain
 usc_title: 50
 usc_section: "3334r"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3334r"
-generated_at: "2026-12-20T13:11:21.133Z"
+generated_at: "2026-12-20T13:13:05.812Z"
 status: "active"
 ---
 

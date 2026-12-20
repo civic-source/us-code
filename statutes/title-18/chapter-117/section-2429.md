@@ -3,9 +3,9 @@ title: "Section 2429 - Mandatory restitution"
 usc_title: 18
 usc_section: "2429"
 chapter: 117
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2429"
-generated_at: "2026-12-20T13:10:41.393Z"
+generated_at: "2026-12-20T13:12:24.787Z"
 status: "active"
 ---
 

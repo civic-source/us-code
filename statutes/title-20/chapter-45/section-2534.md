@@ -3,9 +3,9 @@ title: "Section 2534 - Contracts and grants to States, educational agencies, etc
 usc_title: 20
 usc_section: "2534"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2534"
-generated_at: "2026-12-20T13:10:44.114Z"
+generated_at: "2026-12-20T13:12:27.389Z"
 status: "active"
 ---
 

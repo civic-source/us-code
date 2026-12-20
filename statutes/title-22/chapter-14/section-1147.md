@@ -3,9 +3,9 @@ title: "Section 1147 - Repealed. Oct. 30, 1951, ch. 631, title II, § 207(a)(6),
 usc_title: 22
 usc_section: "1147"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1147"
-generated_at: "2026-12-20T13:10:51.654Z"
+generated_at: "2026-12-20T13:12:34.823Z"
 status: "repealed"
 ---
 

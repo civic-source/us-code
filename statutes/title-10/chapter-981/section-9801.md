@@ -3,9 +3,9 @@ title: "Section 9801 - Definition"
 usc_title: 10
 usc_section: "9801"
 chapter: 981
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9801"
-generated_at: "2026-12-20T13:10:33.312Z"
+generated_at: "2026-12-20T13:12:16.788Z"
 status: "active"
 ---
 

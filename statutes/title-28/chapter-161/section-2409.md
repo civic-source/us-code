@@ -3,9 +3,9 @@ title: "Section 2409 - Partition actions involving United States"
 usc_title: 28
 usc_section: "2409"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2409"
-generated_at: "2026-12-20T13:10:54.150Z"
+generated_at: "2026-12-20T13:12:37.544Z"
 status: "active"
 ---
 

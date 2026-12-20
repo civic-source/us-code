@@ -3,9 +3,9 @@ title: "Section 20971 - Jimmy Ryce State civil commitment programs for sexually 
 usc_title: 34
 usc_section: "20971"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20971"
-generated_at: "2026-12-20T13:11:01.614Z"
+generated_at: "2026-12-20T13:12:45.669Z"
 status: "active"
 ---
 

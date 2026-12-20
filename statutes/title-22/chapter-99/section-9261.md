@@ -3,9 +3,9 @@ title: "Section 9261 - Definitions"
 usc_title: 22
 usc_section: "9261"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9261"
-generated_at: "2026-12-20T13:10:52.209Z"
+generated_at: "2026-12-20T13:12:35.378Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4305 - Suspension of provisions relating to ally of enemy; regul
 usc_title: 50
 usc_section: "4305"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4305"
-generated_at: "2026-12-20T13:11:21.203Z"
+generated_at: "2026-12-20T13:13:05.881Z"
 status: "active"
 ---
 

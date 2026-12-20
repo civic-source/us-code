@@ -3,9 +3,9 @@ title: "Section 228b - Composition of park"
 usc_title: 16
 usc_section: "228b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 228b"
-generated_at: "2026-12-20T13:10:45.832Z"
+generated_at: "2026-12-20T13:12:29.053Z"
 status: "active"
 ---
 

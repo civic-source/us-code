@@ -3,9 +3,9 @@ title: "Section 178f - Assistance from States and public agencies; contracts and
 usc_title: 7
 usc_section: "178f"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 178f"
-generated_at: "2026-12-20T13:10:28.574Z"
+generated_at: "2026-12-20T13:12:12.268Z"
 status: "active"
 ---
 

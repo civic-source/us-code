@@ -3,9 +3,9 @@ title: "Section 164 - Repealed. Oct. 10, 1940, ch. 851, § 4, 54 Stat. 1111"
 usc_title: 45
 usc_section: "164"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 164"
-generated_at: "2026-12-20T13:11:18.285Z"
+generated_at: "2026-12-20T13:13:01.681Z"
 status: "repealed"
 ---
 

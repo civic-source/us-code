@@ -3,9 +3,9 @@ title: "Section 1341 - Limitations on expending and obligating amounts"
 usc_title: 31
 usc_section: "1341"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1341"
-generated_at: "2026-12-20T13:11:02.144Z"
+generated_at: "2026-12-20T13:12:44.954Z"
 status: "active"
 ---
 

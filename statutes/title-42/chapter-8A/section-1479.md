@@ -3,9 +3,9 @@ title: "Section 1479 - General powers of Secretary"
 usc_title: 42
 usc_section: "1479"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1479"
-generated_at: "2026-12-20T13:11:16.678Z"
+generated_at: "2026-12-20T13:13:00.056Z"
 status: "active"
 ---
 

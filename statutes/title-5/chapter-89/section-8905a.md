@@ -3,9 +3,9 @@ title: "Section 8905a - Continued coverage"
 usc_title: 5
 usc_section: "8905a"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8905a"
-generated_at: "2026-12-20T13:10:25.035Z"
+generated_at: "2026-12-20T13:12:08.604Z"
 status: "active"
 ---
 

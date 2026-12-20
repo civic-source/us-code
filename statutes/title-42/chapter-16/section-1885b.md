@@ -3,9 +3,9 @@ title: "Section 1885b - Participation in science and engineering of minorities a
 usc_title: 42
 usc_section: "1885b"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1885b"
-generated_at: "2026-12-20T13:11:16.799Z"
+generated_at: "2026-12-20T13:13:00.173Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1281 - Congressional declaration of purpose"
 usc_title: 33
 usc_section: "1281"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1281"
-generated_at: "2026-12-20T13:11:03.014Z"
+generated_at: "2026-12-20T13:12:46.514Z"
 status: "active"
 ---
 

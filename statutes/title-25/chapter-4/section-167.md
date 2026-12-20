@@ -3,9 +3,9 @@ title: "Section 167 - Trust status of lease payments"
 usc_title: 25
 usc_section: "167"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 167"
-generated_at: "2026-12-20T13:10:48.572Z"
+generated_at: "2026-12-20T13:12:33.196Z"
 status: "active"
 ---
 

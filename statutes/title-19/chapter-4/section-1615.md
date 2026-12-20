@@ -3,9 +3,9 @@ title: "Section 1615 - Burden of proof in forfeiture proceedings"
 usc_title: 19
 usc_section: "1615"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1615"
-generated_at: "2026-12-20T13:10:42.261Z"
+generated_at: "2026-12-20T13:12:25.661Z"
 status: "active"
 ---
 

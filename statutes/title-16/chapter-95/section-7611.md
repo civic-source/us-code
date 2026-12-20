@@ -3,9 +3,9 @@ title: "Section 7611 - Purposes"
 usc_title: 16
 usc_section: "7611"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7611"
-generated_at: "2026-12-20T13:10:46.560Z"
+generated_at: "2026-12-20T13:12:29.788Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 150907 - Principal office"
 usc_title: 36
 usc_section: "150907"
 chapter: 1509
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150907"
-generated_at: "2026-12-20T13:11:05.028Z"
+generated_at: "2026-12-20T13:12:48.789Z"
 status: "active"
 ---
 

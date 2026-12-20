@@ -3,9 +3,9 @@ title: "Section 5305a - Prohibition on sale, importation, or exportation of prod
 usc_title: 16
 usc_section: "5305a"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5305a"
-generated_at: "2026-12-20T13:10:46.514Z"
+generated_at: "2026-12-20T13:12:29.734Z"
 status: "active"
 ---
 

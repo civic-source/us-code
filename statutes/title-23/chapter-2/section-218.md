@@ -3,9 +3,9 @@ title: "Section 218 - Alaska Highway"
 usc_title: 23
 usc_section: "218"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 218"
-generated_at: "2026-12-20T13:10:49.176Z"
+generated_at: "2026-12-20T13:12:31.808Z"
 status: "active"
 ---
 

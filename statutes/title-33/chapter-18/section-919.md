@@ -3,9 +3,9 @@ title: "Section 919 - Procedure in respect of claims"
 usc_title: 33
 usc_section: "919"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 919"
-generated_at: "2026-12-20T13:11:02.981Z"
+generated_at: "2026-12-20T13:12:46.481Z"
 status: "active"
 ---
 

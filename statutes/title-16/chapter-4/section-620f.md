@@ -3,9 +3,9 @@ title: "Section 620f - Regulations and review"
 usc_title: 16
 usc_section: "620f"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 620f"
-generated_at: "2026-12-20T13:10:46.125Z"
+generated_at: "2026-12-20T13:12:29.340Z"
 status: "active"
 ---
 

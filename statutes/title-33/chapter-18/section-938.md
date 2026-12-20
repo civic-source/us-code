@@ -3,9 +3,9 @@ title: "Section 938 - Penalties"
 usc_title: 33
 usc_section: "938"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 938"
-generated_at: "2026-12-20T13:11:02.984Z"
+generated_at: "2026-12-20T13:12:46.486Z"
 status: "active"
 ---
 

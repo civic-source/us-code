@@ -3,9 +3,9 @@ title: "Section 50301 - Vessel Operations Revolving Fund"
 usc_title: 46
 usc_section: "50301"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50301"
-generated_at: "2026-12-20T13:11:21.926Z"
+generated_at: "2026-12-20T13:13:04.779Z"
 status: "active"
 ---
 

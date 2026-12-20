@@ -3,9 +3,9 @@ title: "Section 8231 - Advisory Committee on Democracy Promotion"
 usc_title: 22
 usc_section: "8231"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8231"
-generated_at: "2026-12-20T13:10:52.157Z"
+generated_at: "2026-12-20T13:12:35.337Z"
 status: "active"
 ---
 

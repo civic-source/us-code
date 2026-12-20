@@ -3,9 +3,9 @@ title: "Section 6308 - Use of multiple relationships for different parts of join
 usc_title: 31
 usc_section: "6308"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6308"
-generated_at: "2026-12-20T13:11:02.268Z"
+generated_at: "2026-12-20T13:12:45.077Z"
 status: "active"
 ---
 

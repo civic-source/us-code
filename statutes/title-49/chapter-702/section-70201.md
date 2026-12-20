@@ -3,9 +3,9 @@ title: "Section 70201 - State freight advisory committees"
 usc_title: 49
 usc_section: "70201"
 chapter: 702
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 70201"
-generated_at: "2026-12-20T13:11:24.336Z"
+generated_at: "2026-12-20T13:13:07.842Z"
 status: "active"
 ---
 

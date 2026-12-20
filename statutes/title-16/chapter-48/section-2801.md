@@ -3,9 +3,9 @@ title: "Section 2801 - Congressional findings, purpose, and policy"
 usc_title: 16
 usc_section: "2801"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2801"
-generated_at: "2026-12-20T13:10:46.425Z"
+generated_at: "2026-12-20T13:12:29.646Z"
 status: "active"
 ---
 

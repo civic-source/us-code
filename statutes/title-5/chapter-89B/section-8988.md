@@ -3,9 +3,9 @@ title: "Section 8988 - Premiums"
 usc_title: 5
 usc_section: "8988"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8988"
-generated_at: "2026-12-20T13:10:25.044Z"
+generated_at: "2026-12-20T13:12:08.612Z"
 status: "active"
 ---
 

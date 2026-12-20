@@ -3,9 +3,9 @@ title: "Section 8 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat.
 usc_title: 22
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8"
-generated_at: "2026-12-20T13:10:51.552Z"
+generated_at: "2026-12-20T13:12:34.722Z"
 status: "repealed"
 ---
 

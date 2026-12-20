@@ -3,9 +3,9 @@ title: "Section 1509 - No jurisdiction in cases involving refunds of tax shelter
 usc_title: 28
 usc_section: "1509"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1509"
-generated_at: "2026-12-20T13:10:54.104Z"
+generated_at: "2026-12-20T13:12:37.496Z"
 status: "active"
 ---
 

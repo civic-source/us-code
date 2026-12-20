@@ -3,9 +3,9 @@ title: "Section 214a - Repealed. Sept. 1, 1954, ch. 1211, § 5, 68 Stat. 1130"
 usc_title: 42
 usc_section: "214a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 214a"
-generated_at: "2026-12-20T13:11:15.277Z"
+generated_at: "2026-12-20T13:12:58.748Z"
 status: "repealed"
 ---
 

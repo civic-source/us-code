@@ -3,9 +3,9 @@ title: "Section 403 - Highway safety research and development"
 usc_title: 23
 usc_section: "403"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 403"
-generated_at: "2026-12-20T13:10:49.193Z"
+generated_at: "2026-12-20T13:12:31.850Z"
 status: "active"
 ---
 

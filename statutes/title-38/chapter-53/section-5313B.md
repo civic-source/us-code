@@ -3,9 +3,9 @@ title: "Section 5313B - Prohibition on providing certain benefits with respect t
 usc_title: 38
 usc_section: "5313B"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5313B"
-generated_at: "2026-12-20T13:11:06.798Z"
+generated_at: "2026-12-20T13:12:50.053Z"
 status: "active"
 ---
 

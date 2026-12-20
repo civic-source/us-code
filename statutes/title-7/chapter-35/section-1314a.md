@@ -3,9 +3,9 @@ title: "Section 1314a - Repealed. Pub. L. 90–51, § 2, July 7, 1967, 81 Stat. 
 usc_title: 7
 usc_section: "1314a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1314a"
-generated_at: "2026-12-20T13:10:28.659Z"
+generated_at: "2026-12-20T13:12:12.358Z"
 status: "repealed"
 ---
 

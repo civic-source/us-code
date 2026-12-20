@@ -3,9 +3,9 @@ title: "Section 1862 - Repealed. Pub. L. 95–200, § 3(c), Nov. 23, 1977, 91 St
 usc_title: 18
 usc_section: "1862"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1862"
-generated_at: "2026-12-20T13:10:41.345Z"
+generated_at: "2026-12-20T13:12:24.736Z"
 status: "repealed"
 ---
 

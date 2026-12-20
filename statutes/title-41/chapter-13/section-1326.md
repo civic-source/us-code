@@ -3,9 +3,9 @@ title: "Section 1326 - Requirements for executive agencies"
 usc_title: 41
 usc_section: "1326"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1326"
-generated_at: "2026-12-20T13:11:08.654Z"
+generated_at: "2026-12-20T13:12:51.861Z"
 status: "active"
 ---
 

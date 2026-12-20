@@ -3,9 +3,9 @@ title: "Section 101 - Report of disqualification; designation of officer to act"
 usc_title: 43
 usc_section: "101"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 101"
-generated_at: "2026-12-20T13:11:09.284Z"
+generated_at: "2026-12-20T13:12:52.435Z"
 status: "active"
 ---
 

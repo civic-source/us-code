@@ -3,9 +3,9 @@ title: "Section 635b - Capitalization of Bank; method of capital stock payments;
 usc_title: 12
 usc_section: "635b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 635b"
-generated_at: "2026-12-20T13:10:36.587Z"
+generated_at: "2026-12-20T13:12:20.015Z"
 status: "active"
 ---
 

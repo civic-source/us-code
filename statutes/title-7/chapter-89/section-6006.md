@@ -3,9 +3,9 @@ title: "Section 6006 - Permissive terms in plans"
 usc_title: 7
 usc_section: "6006"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6006"
-generated_at: "2026-12-20T13:10:29.003Z"
+generated_at: "2026-12-20T13:12:12.723Z"
 status: "active"
 ---
 

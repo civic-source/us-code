@@ -3,9 +3,9 @@ title: "Section 2347c - Small water storage projects"
 usc_title: 33
 usc_section: "2347c"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2347c"
-generated_at: "2026-12-20T13:11:03.133Z"
+generated_at: "2026-12-20T13:12:46.655Z"
 status: "active"
 ---
 

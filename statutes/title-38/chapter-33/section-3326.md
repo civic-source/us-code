@@ -3,9 +3,9 @@ title: "Section 3326 - Report on student progress"
 usc_title: 38
 usc_section: "3326"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3326"
-generated_at: "2026-12-20T13:11:06.693Z"
+generated_at: "2026-12-20T13:12:49.950Z"
 status: "active"
 ---
 

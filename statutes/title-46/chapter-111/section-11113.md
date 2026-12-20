@@ -3,9 +3,9 @@ title: "Section 11113 - Treatment of abandoned seafarers"
 usc_title: 46
 usc_section: "11113"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 11113"
-generated_at: "2026-12-20T13:11:21.869Z"
+generated_at: "2026-12-20T13:13:04.711Z"
 status: "active"
 ---
 

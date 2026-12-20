@@ -3,9 +3,9 @@ title: "Section 100106 - Powers"
 usc_title: 36
 usc_section: "100106"
 chapter: 1001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 100106"
-generated_at: "2026-12-20T13:11:05.009Z"
+generated_at: "2026-12-20T13:12:48.765Z"
 status: "active"
 ---
 

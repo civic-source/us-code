@@ -3,9 +3,9 @@ title: "Section 6130 - Authorization of workforce development and training partn
 usc_title: 10
 usc_section: "6130"
 chapter: 602
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6130"
-generated_at: "2026-12-20T13:10:33.059Z"
+generated_at: "2026-12-20T13:12:16.538Z"
 status: "active"
 ---
 

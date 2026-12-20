@@ -3,9 +3,9 @@ title: "Section 13706 - Liability for payment of rates"
 usc_title: 49
 usc_section: "13706"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13706"
-generated_at: "2026-12-20T13:11:23.819Z"
+generated_at: "2026-12-20T13:13:07.351Z"
 status: "active"
 ---
 

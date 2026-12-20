@@ -3,9 +3,9 @@ title: "Section 7460 - Provisions of special application to divisions"
 usc_title: 26
 usc_section: "7460"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7460"
-generated_at: "2026-12-20T13:10:59.352Z"
+generated_at: "2026-12-20T13:12:42.811Z"
 status: "active"
 ---
 

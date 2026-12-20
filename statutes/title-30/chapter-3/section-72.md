@@ -3,9 +3,9 @@ title: "Section 72 - Preference right of coal mine entry; acreage limitation"
 usc_title: 30
 usc_section: "72"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 72"
-generated_at: "2026-12-20T13:10:55.391Z"
+generated_at: "2026-12-20T13:12:36.861Z"
 status: "active"
 ---
 

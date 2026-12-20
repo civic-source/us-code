@@ -3,9 +3,9 @@ title: "Section 694b - Rules and regulations for administration of sanctuaries i
 usc_title: 16
 usc_section: "694b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 694b"
-generated_at: "2026-12-20T13:10:46.151Z"
+generated_at: "2026-12-20T13:12:29.366Z"
 status: "active"
 ---
 

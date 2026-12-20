@@ -3,9 +3,9 @@ title: "Section 324 - Special pay: accession bonus for new officers in critical 
 usc_title: 37
 usc_section: "324"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 324"
-generated_at: "2026-12-20T13:11:05.330Z"
+generated_at: "2026-12-20T13:12:48.238Z"
 status: "active"
 ---
 

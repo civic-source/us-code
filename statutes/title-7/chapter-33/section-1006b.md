@@ -3,9 +3,9 @@ title: "Section 1006b - Cancellation of entry or purchase upon loan default; ent
 usc_title: 7
 usc_section: "1006b"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1006b"
-generated_at: "2026-12-20T13:10:28.647Z"
+generated_at: "2026-12-20T13:12:12.344Z"
 status: "active"
 ---
 

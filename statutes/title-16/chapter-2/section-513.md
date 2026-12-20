@@ -3,9 +3,9 @@ title: "Section 513 - Repealed. Pub. L. 94–588, § 17(a)(1), (2), Oct. 22, 197
 usc_title: 16
 usc_section: "513"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 513"
-generated_at: "2026-12-20T13:10:46.072Z"
+generated_at: "2026-12-20T13:12:29.288Z"
 status: "repealed"
 ---
 

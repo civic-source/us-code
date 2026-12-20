@@ -3,9 +3,9 @@ title: "Section 3302 - Prohibition on construction of buildings except by Admini
 usc_title: 40
 usc_section: "3302"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3302"
-generated_at: "2026-12-20T13:11:07.234Z"
+generated_at: "2026-12-20T13:12:50.476Z"
 status: "active"
 ---
 

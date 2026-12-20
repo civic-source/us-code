@@ -3,9 +3,9 @@ title: "Section 564 - Reappraisal of town lots for sale"
 usc_title: 43
 usc_section: "564"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 564"
-generated_at: "2026-12-20T13:11:09.337Z"
+generated_at: "2026-12-20T13:12:52.492Z"
 status: "active"
 ---
 

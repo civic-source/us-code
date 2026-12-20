@@ -3,9 +3,9 @@ title: "Section 1625 - Authorization for verification of eligibility for State a
 usc_title: 8
 usc_section: "1625"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1625"
-generated_at: "2026-12-20T13:10:26.713Z"
+generated_at: "2026-12-20T13:12:10.286Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4503 - Security for advance payments"
 usc_title: 41
 usc_section: "4503"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 4503"
-generated_at: "2026-12-20T13:11:08.692Z"
+generated_at: "2026-12-20T13:12:51.899Z"
 status: "active"
 ---
 

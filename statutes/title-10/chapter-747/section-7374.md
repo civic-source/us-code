@@ -3,9 +3,9 @@ title: "Section 7374 - Expert accountant for Inspector General"
 usc_title: 10
 usc_section: "7374"
 chapter: 747
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7374"
-generated_at: "2026-12-20T13:10:33.108Z"
+generated_at: "2026-12-20T13:12:16.585Z"
 status: "active"
 ---
 

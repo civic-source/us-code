@@ -3,9 +3,9 @@ title: "Section 11283 - Repealed. Pub. L. 100–607, title I, § 142(c)(1)(A), N
 usc_title: 42
 usc_section: "11283"
 chapter: 118
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11283"
-generated_at: "2026-12-20T13:11:17.639Z"
+generated_at: "2026-12-20T13:13:01.013Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3443 - Transfers from Department of Labor"
 usc_title: 20
 usc_section: "3443"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3443"
-generated_at: "2026-12-20T13:10:44.139Z"
+generated_at: "2026-12-20T13:12:27.412Z"
 status: "active"
 ---
 

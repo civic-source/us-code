@@ -3,9 +3,9 @@ title: "Section 5103 - Notice to claimants of required information and evidence"
 usc_title: 38
 usc_section: "5103"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5103"
-generated_at: "2026-12-20T13:11:06.784Z"
+generated_at: "2026-12-20T13:12:50.042Z"
 status: "active"
 ---
 

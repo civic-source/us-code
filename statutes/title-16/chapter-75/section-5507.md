@@ -3,9 +3,9 @@ title: "Section 5507 - Civil penalties and permit sanctions"
 usc_title: 16
 usc_section: "5507"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5507"
-generated_at: "2026-12-20T13:10:46.516Z"
+generated_at: "2026-12-20T13:12:29.736Z"
 status: "active"
 ---
 

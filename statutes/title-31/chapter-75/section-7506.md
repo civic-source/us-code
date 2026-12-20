@@ -3,9 +3,9 @@ title: "Section 7506 - Effective date"
 usc_title: 31
 usc_section: "7506"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7506"
-generated_at: "2026-12-20T13:11:02.283Z"
+generated_at: "2026-12-20T13:12:45.092Z"
 status: "active"
 ---
 

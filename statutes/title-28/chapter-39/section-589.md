@@ -3,9 +3,9 @@ title: "Section 589 - Staff and other employees"
 usc_title: 28
 usc_section: "589"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 589"
-generated_at: "2026-12-20T13:10:54.050Z"
+generated_at: "2026-12-20T13:12:37.446Z"
 status: "active"
 ---
 

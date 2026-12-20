@@ -3,9 +3,9 @@ title: "Section 3608 - Repealed. Pub. L. 116–271, title I, § 107(a), Dec. 31,
 usc_title: 33
 usc_section: "3608"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3608"
-generated_at: "2026-12-20T13:11:03.169Z"
+generated_at: "2026-12-20T13:12:46.691Z"
 status: "repealed"
 ---
 

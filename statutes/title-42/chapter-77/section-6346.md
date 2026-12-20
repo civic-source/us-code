@@ -3,9 +3,9 @@ title: "Section 6346 - Sustainable manufacturing initiative"
 usc_title: 42
 usc_section: "6346"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6346"
-generated_at: "2026-12-20T13:11:17.269Z"
+generated_at: "2026-12-20T13:13:00.653Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1f - Prevention of falls among older adults"
 usc_title: 42
 usc_section: "1f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1f"
-generated_at: "2026-12-20T13:11:15.433Z"
+generated_at: "2026-12-20T13:12:58.876Z"
 status: "active"
 ---
 

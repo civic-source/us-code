@@ -3,9 +3,9 @@ title: "Section 453 - Donations of land for park purposes near or adjacent to Na
 usc_title: 16
 usc_section: "453"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 453"
-generated_at: "2026-12-20T13:10:45.965Z"
+generated_at: "2026-12-20T13:12:29.185Z"
 status: "active"
 ---
 

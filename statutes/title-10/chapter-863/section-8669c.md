@@ -3,9 +3,9 @@ title: "Section 8669c - Assessments required prior to start of construction on f
 usc_title: 10
 usc_section: "8669c"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8669c"
-generated_at: "2026-12-20T13:10:33.217Z"
+generated_at: "2026-12-20T13:12:16.692Z"
 status: "active"
 ---
 

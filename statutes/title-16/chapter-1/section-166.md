@@ -3,9 +3,9 @@ title: "Section 166 - Exchange of timber for private holdings; valuations"
 usc_title: 16
 usc_section: "166"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 166"
-generated_at: "2026-12-20T13:10:45.826Z"
+generated_at: "2026-12-20T13:12:29.043Z"
 status: "active"
 ---
 

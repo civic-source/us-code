@@ -3,9 +3,9 @@ title: "Section 2253 - Appeal"
 usc_title: 28
 usc_section: "2253"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2253"
-generated_at: "2026-12-20T13:10:54.136Z"
+generated_at: "2026-12-20T13:12:37.528Z"
 status: "active"
 ---
 

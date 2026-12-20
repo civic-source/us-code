@@ -3,9 +3,9 @@ title: "Section 2461 - Public-private competition required before conversion to 
 usc_title: 10
 usc_section: "2461"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2461"
-generated_at: "2026-12-20T13:10:32.750Z"
+generated_at: "2026-12-20T13:12:16.234Z"
 status: "active"
 ---
 

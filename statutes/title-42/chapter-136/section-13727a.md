@@ -3,9 +3,9 @@ title: "Section 13727a - Transferred"
 usc_title: 42
 usc_section: "13727a"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13727a"
-generated_at: "2026-12-20T13:11:17.773Z"
+generated_at: "2026-12-20T13:13:01.147Z"
 status: "transferred"
 ---
 

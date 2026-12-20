@@ -3,9 +3,9 @@ title: "Section 221a - Instructions of citizens from American republics; United 
 usc_title: 20
 usc_section: "221a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 221a"
-generated_at: "2026-12-20T13:10:43.750Z"
+generated_at: "2026-12-20T13:12:27.098Z"
 status: "active"
 ---
 

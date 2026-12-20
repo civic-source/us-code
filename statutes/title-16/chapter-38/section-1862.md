@@ -3,9 +3,9 @@ title: "Section 1862 - North Pacific fisheries conservation"
 usc_title: 16
 usc_section: "1862"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1862"
-generated_at: "2026-12-20T13:10:46.399Z"
+generated_at: "2026-12-20T13:12:29.617Z"
 status: "active"
 ---
 

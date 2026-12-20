@@ -3,9 +3,9 @@ title: "Section 7641 - Repealed. Pub. L. 94–455, title XIX, § 1906(a)(54), Oc
 usc_title: 26
 usc_section: "7641"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7641"
-generated_at: "2026-12-20T13:10:59.375Z"
+generated_at: "2026-12-20T13:12:42.831Z"
 status: "repealed"
 ---
 

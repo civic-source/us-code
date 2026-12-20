@@ -3,9 +3,9 @@ title: "Section 9773 - Acquisition and construction: installations and depots"
 usc_title: 10
 usc_section: "9773"
 chapter: 979
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9773"
-generated_at: "2026-12-20T13:10:33.310Z"
+generated_at: "2026-12-20T13:12:16.786Z"
 status: "active"
 ---
 

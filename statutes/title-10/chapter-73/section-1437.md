@@ -3,9 +3,9 @@ title: "Section 1437 - Payment of annuity"
 usc_title: 10
 usc_section: "1437"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1437"
-generated_at: "2026-12-20T13:10:32.560Z"
+generated_at: "2026-12-20T13:12:16.023Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1820 - Administration of Corporation"
 usc_title: 12
 usc_section: "1820"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1820"
-generated_at: "2026-12-20T13:10:36.788Z"
+generated_at: "2026-12-20T13:12:20.216Z"
 status: "active"
 ---
 

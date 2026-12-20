@@ -3,9 +3,9 @@ title: "Section 3308 - Supplementary provision"
 usc_title: 28
 usc_section: "3308"
 chapter: 176
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 3308"
-generated_at: "2026-12-20T13:10:54.171Z"
+generated_at: "2026-12-20T13:12:37.563Z"
 status: "active"
 ---
 

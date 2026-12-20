@@ -3,9 +3,9 @@ title: "Section 3402 - Program established"
 usc_title: 33
 usc_section: "3402"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3402"
-generated_at: "2026-12-20T13:11:03.164Z"
+generated_at: "2026-12-20T13:12:46.687Z"
 status: "active"
 ---
 

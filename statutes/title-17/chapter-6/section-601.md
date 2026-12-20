@@ -3,9 +3,9 @@ title: "Section 601 - Repealed. Pub. L. 111–295, § 4(a), Dec. 9, 2010, 124 St
 usc_title: 17
 usc_section: "601"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 601"
-generated_at: "2026-12-20T13:10:40.552Z"
+generated_at: "2026-12-20T13:12:23.943Z"
 status: "repealed"
 ---
 

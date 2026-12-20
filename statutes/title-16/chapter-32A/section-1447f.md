@@ -3,9 +3,9 @@ title: "Section 1447f - Authorization of appropriations"
 usc_title: 16
 usc_section: "1447f"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1447f"
-generated_at: "2026-12-20T13:10:46.335Z"
+generated_at: "2026-12-20T13:12:29.554Z"
 status: "active"
 ---
 

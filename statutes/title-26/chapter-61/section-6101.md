@@ -3,9 +3,9 @@ title: "Section 6101 - Period covered by returns or other documents"
 usc_title: 26
 usc_section: "6101"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6101"
-generated_at: "2026-12-20T13:10:59.198Z"
+generated_at: "2026-12-20T13:12:42.659Z"
 status: "active"
 ---
 

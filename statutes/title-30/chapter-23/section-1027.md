@@ -3,9 +3,9 @@ title: "Section 1027 - Land subject to prohibition on leasing"
 usc_title: 30
 usc_section: "1027"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1027"
-generated_at: "2026-12-20T13:10:55.446Z"
+generated_at: "2026-12-20T13:12:36.917Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2780 - Debt collection"
 usc_title: 10
 usc_section: "2780"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2780"
-generated_at: "2026-12-20T13:10:32.837Z"
+generated_at: "2026-12-20T13:12:16.324Z"
 status: "active"
 ---
 

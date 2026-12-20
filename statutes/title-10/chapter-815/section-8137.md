@@ -3,9 +3,9 @@ title: "Section 8137 - Repealed. Pub. L. 116–283, div. A, title V, § 509(a), 
 usc_title: 10
 usc_section: "8137"
 chapter: 815
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8137"
-generated_at: "2026-12-20T13:10:33.160Z"
+generated_at: "2026-12-20T13:12:16.639Z"
 status: "repealed"
 ---
 

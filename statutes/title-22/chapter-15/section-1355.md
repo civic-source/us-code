@@ -3,9 +3,9 @@ title: "Section 1355 - Suspension of processing tax on coconut oil"
 usc_title: 22
 usc_section: "1355"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1355"
-generated_at: "2026-12-20T13:10:51.656Z"
+generated_at: "2026-12-20T13:12:34.825Z"
 status: "active"
 ---
 

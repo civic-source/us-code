@@ -3,9 +3,9 @@ title: "Section 138 - Assistant Secretaries of Defense"
 usc_title: 10
 usc_section: "138"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 138"
-generated_at: "2026-12-20T13:10:32.161Z"
+generated_at: "2026-12-20T13:12:15.640Z"
 status: "active"
 ---
 

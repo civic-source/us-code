@@ -3,9 +3,9 @@ title: "Section 453a - Additional uses of appropriated funds"
 usc_title: 6
 usc_section: "453a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 453a"
-generated_at: "2026-12-20T13:10:27.145Z"
+generated_at: "2026-12-20T13:12:10.689Z"
 status: "active"
 ---
 

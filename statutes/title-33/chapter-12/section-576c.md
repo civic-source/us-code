@@ -3,9 +3,9 @@ title: "Section 576c - Corps of Engineers operation of unmanned aircraft systems
 usc_title: 33
 usc_section: "576c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 576c"
-generated_at: "2026-12-20T13:11:02.931Z"
+generated_at: "2026-12-20T13:12:46.429Z"
 status: "active"
 ---
 

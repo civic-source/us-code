@@ -3,9 +3,9 @@ title: "Section 1656 - Creation of new district or division or transfer of terri
 usc_title: 28
 usc_section: "1656"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1656"
-generated_at: "2026-12-20T13:10:54.110Z"
+generated_at: "2026-12-20T13:12:37.505Z"
 status: "active"
 ---
 

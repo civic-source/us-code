@@ -3,9 +3,9 @@ title: "Section 94 - Venue of suits"
 usc_title: 12
 usc_section: "94"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 94"
-generated_at: "2026-12-20T13:10:36.533Z"
+generated_at: "2026-12-20T13:12:19.959Z"
 status: "active"
 ---
 

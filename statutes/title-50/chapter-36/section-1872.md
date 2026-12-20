@@ -3,9 +3,9 @@ title: "Section 1872 - Declassification of significant decisions, orders, and op
 usc_title: 50
 usc_section: "1872"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1872"
-generated_at: "2026-12-20T13:11:20.994Z"
+generated_at: "2026-12-20T13:13:05.684Z"
 status: "active"
 ---
 

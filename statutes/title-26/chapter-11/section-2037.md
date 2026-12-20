@@ -3,9 +3,9 @@ title: "Section 2037 - Transfers taking effect at death"
 usc_title: 26
 usc_section: "2037"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2037"
-generated_at: "2026-12-20T13:10:58.936Z"
+generated_at: "2026-12-20T13:12:42.407Z"
 status: "active"
 ---
 

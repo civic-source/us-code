@@ -3,9 +3,9 @@ title: "Section 826a - Art. 26a. Military magistrates"
 usc_title: 10
 usc_section: "826a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 826a"
-generated_at: "2026-12-20T13:10:32.361Z"
+generated_at: "2026-12-20T13:12:15.825Z"
 status: "active"
 ---
 

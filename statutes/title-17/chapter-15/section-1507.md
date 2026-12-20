@@ -3,9 +3,9 @@ title: "Section 1507 - Effect of proceeding"
 usc_title: 17
 usc_section: "1507"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 1507"
-generated_at: "2026-12-20T13:10:40.569Z"
+generated_at: "2026-12-20T13:12:23.957Z"
 status: "active"
 ---
 

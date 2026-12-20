@@ -3,9 +3,9 @@ title: "Section 4841 - Definitions"
 usc_title: 42
 usc_section: "4841"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4841"
-generated_at: "2026-12-20T13:11:17.105Z"
+generated_at: "2026-12-20T13:13:00.495Z"
 status: "active"
 ---
 

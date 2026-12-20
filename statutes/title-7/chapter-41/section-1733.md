@@ -3,9 +3,9 @@ title: "Section 1733 - General provisions"
 usc_title: 7
 usc_section: "1733"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1733"
-generated_at: "2026-12-20T13:10:28.766Z"
+generated_at: "2026-12-20T13:12:12.471Z"
 status: "active"
 ---
 

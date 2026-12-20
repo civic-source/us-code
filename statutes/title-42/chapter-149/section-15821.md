@@ -3,9 +3,9 @@ title: "Section 15821 - Energy efficient appliance rebate programs"
 usc_title: 42
 usc_section: "15821"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15821"
-generated_at: "2026-12-20T13:11:17.798Z"
+generated_at: "2026-12-20T13:13:01.172Z"
 status: "active"
 ---
 

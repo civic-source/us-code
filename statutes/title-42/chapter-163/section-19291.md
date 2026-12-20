@@ -3,9 +3,9 @@ title: "Section 19291 - Definitions"
 usc_title: 42
 usc_section: "19291"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19291"
-generated_at: "2026-12-20T13:11:17.958Z"
+generated_at: "2026-12-20T13:13:01.339Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3683 - Uniform rates for books; films; other materials"
 usc_title: 39
 usc_section: "3683"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3683"
-generated_at: "2026-12-20T13:11:04.556Z"
+generated_at: "2026-12-20T13:12:47.939Z"
 status: "active"
 ---
 

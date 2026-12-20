@@ -3,9 +3,9 @@ title: "Section 591h - Relationship to other Department components and Federal a
 usc_title: 6
 usc_section: "591h"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 591h"
-generated_at: "2026-12-20T13:10:27.160Z"
+generated_at: "2026-12-20T13:12:10.706Z"
 status: "active"
 ---
 

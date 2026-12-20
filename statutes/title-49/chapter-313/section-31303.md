@@ -3,9 +3,9 @@ title: "Section 31303 - Notification requirements"
 usc_title: 49
 usc_section: "31303"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31303"
-generated_at: "2026-12-20T13:11:23.990Z"
+generated_at: "2026-12-20T13:13:07.493Z"
 status: "active"
 ---
 

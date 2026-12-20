@@ -3,9 +3,9 @@ title: "Section 6851 - Definitions"
 usc_title: 16
 usc_section: "6851"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6851"
-generated_at: "2026-12-20T13:10:46.547Z"
+generated_at: "2026-12-20T13:12:29.769Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 386 - Repealed. Pub. L. 100–647, title I, § 1006(e)(8)(A), No
 usc_title: 26
 usc_section: "386"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 386"
-generated_at: "2026-12-20T13:10:58.525Z"
+generated_at: "2026-12-20T13:12:42.010Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2406 - Development programs for dependable fuel supplies"
 usc_title: 22
 usc_section: "2406"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2406"
-generated_at: "2026-12-20T13:10:51.832Z"
+generated_at: "2026-12-20T13:12:35.027Z"
 status: "active"
 ---
 

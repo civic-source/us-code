@@ -3,9 +3,9 @@ title: "Section 859 - Distribution to persons under age twenty-one"
 usc_title: 21
 usc_section: "859"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 859"
-generated_at: "2026-12-20T13:10:50.201Z"
+generated_at: "2026-12-20T13:12:32.639Z"
 status: "active"
 ---
 

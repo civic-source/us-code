@@ -3,9 +3,9 @@ title: "Section 1379 - Transfer of management authority"
 usc_title: 16
 usc_section: "1379"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1379"
-generated_at: "2026-12-20T13:10:46.312Z"
+generated_at: "2026-12-20T13:12:29.534Z"
 status: "active"
 ---
 

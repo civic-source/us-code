@@ -3,9 +3,9 @@ title: "Section 8715 - Naval Observatory: administration"
 usc_title: 10
 usc_section: "8715"
 chapter: 867
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8715"
-generated_at: "2026-12-20T13:10:33.224Z"
+generated_at: "2026-12-20T13:12:16.702Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7932 - No priority"
 usc_title: 16
 usc_section: "7932"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7932"
-generated_at: "2026-12-20T13:10:46.564Z"
+generated_at: "2026-12-20T13:12:29.793Z"
 status: "active"
 ---
 

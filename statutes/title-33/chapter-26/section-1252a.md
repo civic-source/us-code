@@ -3,9 +3,9 @@ title: "Section 1252a - Reservoir projects, water storage; modification; storage
 usc_title: 33
 usc_section: "1252a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1252a"
-generated_at: "2026-12-20T13:11:03.001Z"
+generated_at: "2026-12-20T13:12:46.501Z"
 status: "active"
 ---
 

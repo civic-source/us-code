@@ -3,9 +3,9 @@ title: "Section 3402 - State facilities and personnel for care and treatment; en
 usc_title: 42
 usc_section: "3402"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3402"
-generated_at: "2026-12-20T13:11:17.009Z"
+generated_at: "2026-12-20T13:13:00.401Z"
 status: "active"
 ---
 

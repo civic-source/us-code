@@ -3,9 +3,9 @@ title: "Section 1433 - Definitions"
 usc_title: 22
 usc_section: "1433"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1433"
-generated_at: "2026-12-20T13:10:51.659Z"
+generated_at: "2026-12-20T13:12:34.828Z"
 status: "active"
 ---
 

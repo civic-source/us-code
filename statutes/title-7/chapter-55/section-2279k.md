@@ -3,9 +3,9 @@ title: "Section 2279k - Authorization of protection operations for the Secretary
 usc_title: 7
 usc_section: "2279k"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2279k"
-generated_at: "2026-12-20T13:10:28.909Z"
+generated_at: "2026-12-20T13:12:12.622Z"
 status: "active"
 ---
 

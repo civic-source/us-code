@@ -3,9 +3,9 @@ title: "Section 375d - Disposition of estates of intestate members of Cherokee, 
 usc_title: 25
 usc_section: "375d"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 375d"
-generated_at: "2026-12-20T13:10:48.589Z"
+generated_at: "2026-12-20T13:12:33.217Z"
 status: "active"
 ---
 

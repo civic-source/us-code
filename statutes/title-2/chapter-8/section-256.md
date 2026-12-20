@@ -3,9 +3,9 @@ title: "Section 256 - Repealed. Pub. L. 92–225, title IV, § 405, Feb. 7, 1972
 usc_title: 2
 usc_section: "256"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 256"
-generated_at: "2026-12-20T13:10:23.445Z"
+generated_at: "2026-12-20T13:12:07.064Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 373a - Disposition of trust or restricted estate of intestate wi
 usc_title: 25
 usc_section: "373a"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 373a"
-generated_at: "2026-12-20T13:10:48.589Z"
+generated_at: "2026-12-20T13:12:33.216Z"
 status: "active"
 ---
 

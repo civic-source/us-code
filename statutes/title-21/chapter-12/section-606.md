@@ -3,9 +3,9 @@ title: "Section 606 - Inspection and labeling of meat food products"
 usc_title: 21
 usc_section: "606"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 606"
-generated_at: "2026-12-20T13:10:50.168Z"
+generated_at: "2026-12-20T13:12:32.606Z"
 status: "active"
 ---
 

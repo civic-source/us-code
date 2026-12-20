@@ -3,9 +3,9 @@ title: "Section 3315 - Disclosure of defects and protection of informants"
 usc_title: 46
 usc_section: "3315"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3315"
-generated_at: "2026-12-20T13:11:21.812Z"
+generated_at: "2026-12-20T13:13:04.468Z"
 status: "active"
 ---
 

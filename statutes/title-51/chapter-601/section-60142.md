@@ -3,9 +3,9 @@ title: "Section 60142 - Archiving of data"
 usc_title: 51
 usc_section: "60142"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60142"
-generated_at: "2026-12-20T13:11:25.835Z"
+generated_at: "2026-12-20T13:13:09.564Z"
 status: "active"
 ---
 

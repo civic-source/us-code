@@ -3,9 +3,9 @@ title: "Section 636 - Additional powers"
 usc_title: 15
 usc_section: "636"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 636"
-generated_at: "2026-12-20T13:10:38.691Z"
+generated_at: "2026-12-20T13:12:21.970Z"
 status: "active"
 ---
 

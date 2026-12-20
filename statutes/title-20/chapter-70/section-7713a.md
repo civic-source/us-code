@@ -3,9 +3,9 @@ title: "Section 7713a - School facilities for children of Government employees a
 usc_title: 20
 usc_section: "7713a"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7713a"
-generated_at: "2026-12-20T13:10:44.273Z"
+generated_at: "2026-12-20T13:12:27.533Z"
 status: "active"
 ---
 

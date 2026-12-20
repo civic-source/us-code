@@ -3,9 +3,9 @@ title: "Section 60902 - Application"
 usc_title: 34
 usc_section: "60902"
 chapter: 609
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60902"
-generated_at: "2026-12-20T13:11:01.658Z"
+generated_at: "2026-12-20T13:12:45.713Z"
 status: "active"
 ---
 

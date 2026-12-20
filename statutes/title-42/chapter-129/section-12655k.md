@@ -3,9 +3,9 @@ title: "Section 12655k - Repealed. Pub. L. 103–82, title I, § 101(e)(8)(A), S
 usc_title: 42
 usc_section: "12655k"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12655k"
-generated_at: "2026-12-20T13:11:17.720Z"
+generated_at: "2026-12-20T13:13:01.093Z"
 status: "repealed"
 ---
 

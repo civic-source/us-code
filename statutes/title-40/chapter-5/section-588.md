@@ -3,9 +3,9 @@ title: "Section 588 - Movement and supply of office furniture"
 usc_title: 40
 usc_section: "588"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 588"
-generated_at: "2026-12-20T13:11:07.214Z"
+generated_at: "2026-12-20T13:12:50.451Z"
 status: "active"
 ---
 

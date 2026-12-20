@@ -3,9 +3,9 @@ title: "Section 20351 - Requirement for background checks"
 usc_title: 34
 usc_section: "20351"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20351"
-generated_at: "2026-12-20T13:11:01.604Z"
+generated_at: "2026-12-20T13:12:45.659Z"
 status: "active"
 ---
 

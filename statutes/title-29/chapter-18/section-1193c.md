@@ -3,9 +3,9 @@ title: "Section 1193c - Report to Congress on emergency savings accounts"
 usc_title: 29
 usc_section: "1193c"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1193c"
-generated_at: "2026-12-20T13:10:54.928Z"
+generated_at: "2026-12-20T13:12:38.879Z"
 status: "active"
 ---
 

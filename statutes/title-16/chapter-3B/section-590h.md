@@ -3,9 +3,9 @@ title: "Section 590h - Payments and grants of aid"
 usc_title: 16
 usc_section: "590h"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 590h"
-generated_at: "2026-12-20T13:10:46.115Z"
+generated_at: "2026-12-20T13:12:29.330Z"
 status: "active"
 ---
 

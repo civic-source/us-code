@@ -3,9 +3,9 @@ title: "Section 2507g - Establishment of a confidentiality protection policy"
 usc_title: 22
 usc_section: "2507g"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2507g"
-generated_at: "2026-12-20T13:10:51.854Z"
+generated_at: "2026-12-20T13:12:35.051Z"
 status: "active"
 ---
 

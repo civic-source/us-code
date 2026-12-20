@@ -3,9 +3,9 @@ title: "Section 7815 - United Nations Commission on Human Rights"
 usc_title: 22
 usc_section: "7815"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7815"
-generated_at: "2026-12-20T13:10:52.143Z"
+generated_at: "2026-12-20T13:12:35.329Z"
 status: "active"
 ---
 

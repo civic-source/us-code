@@ -3,9 +3,9 @@ title: "Section 301a - Repealed. Pub. L. 97–468, title VI, § 615(a)(2), Jan. 
 usc_title: 48
 usc_section: "301a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 301a"
-generated_at: "2026-12-20T13:11:20.074Z"
+generated_at: "2026-12-20T13:13:03.807Z"
 status: "repealed"
 ---
 

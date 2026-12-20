@@ -3,9 +3,9 @@ title: "Section 5511 - Ballistic missile defense programs: program elements"
 usc_title: 10
 usc_section: "5511"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 5511"
-generated_at: "2026-12-20T13:10:33.048Z"
+generated_at: "2026-12-20T13:12:16.528Z"
 status: "active"
 ---
 

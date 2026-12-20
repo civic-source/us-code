@@ -3,9 +3,9 @@ title: "Section 8701 - Definitions"
 usc_title: 5
 usc_section: "8701"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8701"
-generated_at: "2026-12-20T13:10:25.019Z"
+generated_at: "2026-12-20T13:12:08.524Z"
 status: "active"
 ---
 

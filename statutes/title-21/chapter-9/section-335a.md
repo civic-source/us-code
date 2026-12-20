@@ -3,9 +3,9 @@ title: "Section 335a - Debarment, temporary denial of approval, and suspension"
 usc_title: 21
 usc_section: "335a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 335a"
-generated_at: "2026-12-20T13:10:49.942Z"
+generated_at: "2026-12-20T13:12:32.443Z"
 status: "active"
 ---
 

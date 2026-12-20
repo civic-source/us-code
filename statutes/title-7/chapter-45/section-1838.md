@@ -3,9 +3,9 @@ title: "Section 1838 - Conversion of cropland into vegetative cover, water stora
 usc_title: 7
 usc_section: "1838"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1838"
-generated_at: "2026-12-20T13:10:28.783Z"
+generated_at: "2026-12-20T13:12:12.487Z"
 status: "active"
 ---
 

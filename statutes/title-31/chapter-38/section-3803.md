@@ -3,9 +3,9 @@ title: "Section 3803 - Hearing and determinations"
 usc_title: 31
 usc_section: "3803"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3803"
-generated_at: "2026-12-20T13:11:02.210Z"
+generated_at: "2026-12-20T13:12:45.017Z"
 status: "active"
 ---
 

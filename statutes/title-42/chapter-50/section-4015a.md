@@ -3,9 +3,9 @@ title: "Section 4015a - Premium surcharge"
 usc_title: 42
 usc_section: "4015a"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4015a"
-generated_at: "2026-12-20T13:11:17.052Z"
+generated_at: "2026-12-20T13:13:00.439Z"
 status: "active"
 ---
 

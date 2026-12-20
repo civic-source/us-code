@@ -3,9 +3,9 @@ title: "Section 5111 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 2
 usc_title: 20
 usc_section: "5111"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5111"
-generated_at: "2026-12-20T13:10:44.171Z"
+generated_at: "2026-12-20T13:12:27.442Z"
 status: "repealed"
 ---
 

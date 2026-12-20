@@ -3,9 +3,9 @@ title: "Section 1862n - Mathematics and science education partnerships"
 usc_title: 42
 usc_section: "1862n"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1862n"
-generated_at: "2026-12-20T13:11:16.776Z"
+generated_at: "2026-12-20T13:13:00.151Z"
 status: "active"
 ---
 

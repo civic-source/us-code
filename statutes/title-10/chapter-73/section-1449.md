@@ -3,9 +3,9 @@ title: "Section 1449 - Mental incompetency of member"
 usc_title: 10
 usc_section: "1449"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1449"
-generated_at: "2026-12-20T13:10:32.568Z"
+generated_at: "2026-12-20T13:12:16.031Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50103 - Contract preference for domestic firms"
 usc_title: 49
 usc_section: "50103"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 50103"
-generated_at: "2026-12-20T13:11:24.307Z"
+generated_at: "2026-12-20T13:13:07.811Z"
 status: "active"
 ---
 

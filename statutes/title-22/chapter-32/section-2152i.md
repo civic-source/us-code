@@ -3,9 +3,9 @@ title: "Section 2152i - Small Grants Program"
 usc_title: 22
 usc_section: "2152i"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2152i"
-generated_at: "2026-12-20T13:10:51.747Z"
+generated_at: "2026-12-20T13:12:34.913Z"
 status: "active"
 ---
 

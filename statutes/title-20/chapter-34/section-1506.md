@@ -3,9 +3,9 @@ title: "Section 1506 - Repealed. Pub. L. 111–340, title IV, § 401(a), Dec. 22
 usc_title: 20
 usc_section: "1506"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1506"
-generated_at: "2026-12-20T13:10:44.089Z"
+generated_at: "2026-12-20T13:12:27.364Z"
 status: "repealed"
 ---
 

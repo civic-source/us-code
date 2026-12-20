@@ -3,9 +3,9 @@ title: "Section 469g - Ice Age National Scientific Reserve; recommendations for 
 usc_title: 16
 usc_section: "469g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 469g"
-generated_at: "2026-12-20T13:10:46.053Z"
+generated_at: "2026-12-20T13:12:29.272Z"
 status: "active"
 ---
 

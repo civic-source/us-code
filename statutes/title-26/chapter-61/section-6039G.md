@@ -3,9 +3,9 @@ title: "Section 6039G - Information on individuals losing United States citizens
 usc_title: 26
 usc_section: "6039G"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6039G"
-generated_at: "2026-12-20T13:10:59.173Z"
+generated_at: "2026-12-20T13:12:42.636Z"
 status: "active"
 ---
 

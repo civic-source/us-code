@@ -3,9 +3,9 @@ title: "Section 216 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(7) [div. A
 usc_title: 22
 usc_section: "216"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 216"
-generated_at: "2026-12-20T13:10:51.557Z"
+generated_at: "2026-12-20T13:12:34.727Z"
 status: "repealed"
 ---
 

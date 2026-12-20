@@ -3,9 +3,9 @@ title: "Section 114b - Manufacturer rebate for certain drugs with prices increas
 usc_title: 42
 usc_section: "114b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 114b"
-generated_at: "2026-12-20T13:11:16.260Z"
+generated_at: "2026-12-20T13:12:59.714Z"
 status: "active"
 ---
 

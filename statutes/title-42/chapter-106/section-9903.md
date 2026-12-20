@@ -3,9 +3,9 @@ title: "Section 9903 - Authorization of appropriations"
 usc_title: 42
 usc_section: "9903"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9903"
-generated_at: "2026-12-20T13:11:17.594Z"
+generated_at: "2026-12-20T13:13:00.964Z"
 status: "active"
 ---
 

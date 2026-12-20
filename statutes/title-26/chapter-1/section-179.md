@@ -3,9 +3,9 @@ title: "Section 179 - Election to expense certain depreciable business assets"
 usc_title: 26
 usc_section: "179"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 179"
-generated_at: "2026-12-20T13:10:58.417Z"
+generated_at: "2026-12-20T13:12:41.926Z"
 status: "active"
 ---
 

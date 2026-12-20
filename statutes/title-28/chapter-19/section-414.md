@@ -3,9 +3,9 @@ title: "Section 414 - Transmittal of books to successors"
 usc_title: 28
 usc_section: "414"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 414"
-generated_at: "2026-12-20T13:10:54.014Z"
+generated_at: "2026-12-20T13:12:37.412Z"
 status: "active"
 ---
 

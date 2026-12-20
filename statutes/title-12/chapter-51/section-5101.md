@@ -3,9 +3,9 @@ title: "Section 5101 - Purposes and methods for establishing a mortgage licensin
 usc_title: 12
 usc_section: "5101"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5101"
-generated_at: "2026-12-20T13:10:36.983Z"
+generated_at: "2026-12-20T13:12:20.413Z"
 status: "active"
 ---
 

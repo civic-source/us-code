@@ -3,9 +3,9 @@ title: "Section 892c - Hydrographic Services Review Panel"
 usc_title: 33
 usc_section: "892c"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 892c"
-generated_at: "2026-12-20T13:11:02.974Z"
+generated_at: "2026-12-20T13:12:46.473Z"
 status: "active"
 ---
 

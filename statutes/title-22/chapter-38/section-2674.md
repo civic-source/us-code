@@ -3,9 +3,9 @@ title: "Section 2674 - Availability of exchange allowances or proceeds derived f
 usc_title: 22
 usc_section: "2674"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2674"
-generated_at: "2026-12-20T13:10:51.889Z"
+generated_at: "2026-12-20T13:12:35.082Z"
 status: "active"
 ---
 

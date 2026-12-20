@@ -3,9 +3,9 @@ title: "Section 17113 - Industrial emissions reduction technology development pr
 usc_title: 42
 usc_section: "17113"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17113"
-generated_at: "2026-12-20T13:11:17.871Z"
+generated_at: "2026-12-20T13:13:01.243Z"
 status: "active"
 ---
 

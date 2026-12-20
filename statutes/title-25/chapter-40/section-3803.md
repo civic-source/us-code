@@ -3,9 +3,9 @@ title: "Section 3803 - Dam Safety Maintenance and Repair Program"
 usc_title: 25
 usc_section: "3803"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3803"
-generated_at: "2026-12-20T13:10:48.741Z"
+generated_at: "2026-12-20T13:12:33.365Z"
 status: "active"
 ---
 

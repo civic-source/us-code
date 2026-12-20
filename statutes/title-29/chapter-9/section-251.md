@@ -3,9 +3,9 @@ title: "Section 251 - Congressional findings and declaration of policy"
 usc_title: 29
 usc_section: "251"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 251"
-generated_at: "2026-12-20T13:10:54.805Z"
+generated_at: "2026-12-20T13:12:38.749Z"
 status: "active"
 ---
 

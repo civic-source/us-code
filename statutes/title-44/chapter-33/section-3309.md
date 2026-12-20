@@ -3,9 +3,9 @@ title: "Section 3309 - Preservation of claims of Government until settled in Gov
 usc_title: 44
 usc_section: "3309"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3309"
-generated_at: "2026-12-20T13:11:09.799Z"
+generated_at: "2026-12-20T13:12:52.889Z"
 status: "active"
 ---
 

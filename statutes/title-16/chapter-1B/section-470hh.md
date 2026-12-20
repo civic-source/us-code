@@ -3,9 +3,9 @@ title: "Section 470hh - Confidentiality of information concerning nature and loc
 usc_title: 16
 usc_section: "470hh"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 470hh"
-generated_at: "2026-12-20T13:10:46.057Z"
+generated_at: "2026-12-20T13:12:29.276Z"
 status: "active"
 ---
 

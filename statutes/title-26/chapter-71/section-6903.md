@@ -3,9 +3,9 @@ title: "Section 6903 - Notice of fiduciary relationship"
 usc_title: 26
 usc_section: "6903"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6903"
-generated_at: "2026-12-20T13:10:59.328Z"
+generated_at: "2026-12-20T13:12:42.786Z"
 status: "active"
 ---
 

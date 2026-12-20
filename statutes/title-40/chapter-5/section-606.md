@@ -3,9 +3,9 @@ title: "Section 606 - Regulations related to operation"
 usc_title: 40
 usc_section: "606"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 606"
-generated_at: "2026-12-20T13:11:07.217Z"
+generated_at: "2026-12-20T13:12:50.454Z"
 status: "active"
 ---
 

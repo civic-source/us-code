@@ -3,9 +3,9 @@ title: "Section 2753 - Repealed. Pub. L. 104–134, title I, § 101(c) [title I,
 usc_title: 33
 usc_section: "2753"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2753"
-generated_at: "2026-12-20T13:11:03.149Z"
+generated_at: "2026-12-20T13:12:46.669Z"
 status: "repealed"
 ---
 

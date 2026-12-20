@@ -3,9 +3,9 @@ title: "Section 377 - General expenses of Bureau of Reclamation chargeable to ge
 usc_title: 43
 usc_section: "377"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 377"
-generated_at: "2026-12-20T13:11:09.301Z"
+generated_at: "2026-12-20T13:12:52.454Z"
 status: "active"
 ---
 

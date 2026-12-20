@@ -3,9 +3,9 @@ title: "Section 123 - Amounts received under insurance contracts for certain liv
 usc_title: 26
 usc_section: "123"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 123"
-generated_at: "2026-12-20T13:10:58.313Z"
+generated_at: "2026-12-20T13:12:41.827Z"
 status: "active"
 ---
 

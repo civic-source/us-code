@@ -3,9 +3,9 @@ title: "Section 2301 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2301"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2301"
-generated_at: "2026-12-20T13:10:28.910Z"
+generated_at: "2026-12-20T13:12:12.623Z"
 status: "active"
 ---
 

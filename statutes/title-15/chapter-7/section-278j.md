@@ -3,9 +3,9 @@ title: "Section 278j - Studies by National Research Council"
 usc_title: 15
 usc_section: "278j"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278j"
-generated_at: "2026-12-20T13:10:38.657Z"
+generated_at: "2026-12-20T13:12:21.936Z"
 status: "active"
 ---
 

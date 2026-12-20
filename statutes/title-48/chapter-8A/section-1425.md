@@ -3,9 +3,9 @@ title: "Section 1425 - Omitted"
 usc_title: 48
 usc_section: "1425"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1425"
-generated_at: "2026-12-20T13:11:20.116Z"
+generated_at: "2026-12-20T13:13:03.835Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2433 - United States personnel missing in action in Southeast As
 usc_title: 19
 usc_section: "2433"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2433"
-generated_at: "2026-12-20T13:10:42.367Z"
+generated_at: "2026-12-20T13:12:25.768Z"
 status: "active"
 ---
 

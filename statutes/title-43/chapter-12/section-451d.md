@@ -3,9 +3,9 @@ title: "Section 451d - Disposal of improvements; water rights; revertibil­ity o
 usc_title: 43
 usc_section: "451d"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 451d"
-generated_at: "2026-12-20T13:11:09.326Z"
+generated_at: "2026-12-20T13:12:52.481Z"
 status: "active"
 ---
 

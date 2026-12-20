@@ -3,9 +3,9 @@ title: "Section 301 - License for radio communication or transmission of energy"
 usc_title: 47
 usc_section: "301"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 301"
-generated_at: "2026-12-20T13:11:22.333Z"
+generated_at: "2026-12-20T13:13:03.487Z"
 status: "active"
 ---
 

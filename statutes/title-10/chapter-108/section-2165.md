@@ -3,9 +3,9 @@ title: "Section 2165 - National Defense University: component institutions"
 usc_title: 10
 usc_section: "2165"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2165"
-generated_at: "2026-12-20T13:10:32.673Z"
+generated_at: "2026-12-20T13:12:16.135Z"
 status: "active"
 ---
 

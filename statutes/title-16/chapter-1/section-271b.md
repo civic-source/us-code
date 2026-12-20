@@ -3,9 +3,9 @@ title: "Section 271b - Grazing privileges; right of occupancy or use for fixed t
 usc_title: 16
 usc_section: "271b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 271b"
-generated_at: "2026-12-20T13:10:45.838Z"
+generated_at: "2026-12-20T13:12:29.060Z"
 status: "active"
 ---
 

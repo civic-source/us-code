@@ -3,9 +3,9 @@ title: "Section 7174 - Referral of other rulemaking proceedings to Commission"
 usc_title: 42
 usc_section: "7174"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7174"
-generated_at: "2026-12-20T13:11:17.340Z"
+generated_at: "2026-12-20T13:13:00.724Z"
 status: "active"
 ---
 

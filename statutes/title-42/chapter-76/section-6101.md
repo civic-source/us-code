@@ -3,9 +3,9 @@ title: "Section 6101 - Statement of purpose"
 usc_title: 42
 usc_section: "6101"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6101"
-generated_at: "2026-12-20T13:11:17.227Z"
+generated_at: "2026-12-20T13:13:00.611Z"
 status: "active"
 ---
 

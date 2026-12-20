@@ -3,9 +3,9 @@ title: "Section 408 - International money-order exchanges"
 usc_title: 39
 usc_section: "408"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 408"
-generated_at: "2026-12-20T13:11:04.522Z"
+generated_at: "2026-12-20T13:12:47.907Z"
 status: "active"
 ---
 

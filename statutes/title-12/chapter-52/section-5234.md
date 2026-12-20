@@ -3,9 +3,9 @@ title: "Section 5234 - Cooperation with the FBI"
 usc_title: 12
 usc_section: "5234"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5234"
-generated_at: "2026-12-20T13:10:36.991Z"
+generated_at: "2026-12-20T13:12:20.421Z"
 status: "active"
 ---
 

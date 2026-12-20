@@ -3,9 +3,9 @@ title: "Section 3512 - Office to assist small manufacturers of medical devices; 
 usc_title: 42
 usc_section: "3512"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3512"
-generated_at: "2026-12-20T13:11:17.013Z"
+generated_at: "2026-12-20T13:13:00.405Z"
 status: "active"
 ---
 

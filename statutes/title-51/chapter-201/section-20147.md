@@ -3,9 +3,9 @@ title: "Section 20147 - Recovery and disposition authority"
 usc_title: 51
 usc_section: "20147"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20147"
-generated_at: "2026-12-20T13:11:25.784Z"
+generated_at: "2026-12-20T13:13:09.521Z"
 status: "active"
 ---
 

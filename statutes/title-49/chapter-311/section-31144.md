@@ -3,9 +3,9 @@ title: "Section 31144 - Safety fitness of owners and operators"
 usc_title: 49
 usc_section: "31144"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31144"
-generated_at: "2026-12-20T13:11:23.986Z"
+generated_at: "2026-12-20T13:13:07.486Z"
 status: "active"
 ---
 

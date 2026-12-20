@@ -3,9 +3,9 @@ title: "Section 1101 - Omitted"
 usc_title: 7
 usc_section: "1101"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1101"
-generated_at: "2026-12-20T13:10:28.650Z"
+generated_at: "2026-12-20T13:12:12.347Z"
 status: "omitted"
 ---
 

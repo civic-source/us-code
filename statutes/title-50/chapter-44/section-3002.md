@@ -3,9 +3,9 @@ title: "Section 3002 - Congressional declaration of purpose"
 usc_title: 50
 usc_section: "3002"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3002"
-generated_at: "2026-12-20T13:11:21.058Z"
+generated_at: "2026-12-20T13:13:05.737Z"
 status: "active"
 ---
 

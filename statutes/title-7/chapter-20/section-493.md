@@ -3,9 +3,9 @@ title: "Section 493 - Enforcement of provisions; prosecution of cases"
 usc_title: 7
 usc_section: "493"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 493"
-generated_at: "2026-12-20T13:10:28.603Z"
+generated_at: "2026-12-20T13:12:12.298Z"
 status: "active"
 ---
 

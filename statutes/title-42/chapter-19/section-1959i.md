@@ -3,9 +3,9 @@ title: "Section 1959i - Transferred"
 usc_title: 42
 usc_section: "1959i"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1959i"
-generated_at: "2026-12-20T13:11:16.801Z"
+generated_at: "2026-12-20T13:13:00.175Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7686 - Obsolete ordnance: gift to State homes for soldiers and s
 usc_title: 10
 usc_section: "7686"
 chapter: 773
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7686"
-generated_at: "2026-12-20T13:10:33.136Z"
+generated_at: "2026-12-20T13:12:16.612Z"
 status: "active"
 ---
 

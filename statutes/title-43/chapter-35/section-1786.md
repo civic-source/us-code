@@ -3,9 +3,9 @@ title: "Section 1786 - Piedras Blancas Historic Light Station"
 usc_title: 43
 usc_section: "1786"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1786"
-generated_at: "2026-12-20T13:11:09.452Z"
+generated_at: "2026-12-20T13:12:52.607Z"
 status: "active"
 ---
 

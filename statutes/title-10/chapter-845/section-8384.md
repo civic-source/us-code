@@ -3,9 +3,9 @@ title: "Section 8384 - Promotion of retired members to higher enlisted grades: r
 usc_title: 10
 usc_section: "8384"
 chapter: 845
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8384"
-generated_at: "2026-12-20T13:10:33.188Z"
+generated_at: "2026-12-20T13:12:16.666Z"
 status: "active"
 ---
 

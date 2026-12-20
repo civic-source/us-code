@@ -3,9 +3,9 @@ title: "Section 1085a - Minimum funding standards"
 usc_title: 29
 usc_section: "1085a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1085a"
-generated_at: "2026-12-20T13:10:54.899Z"
+generated_at: "2026-12-20T13:12:38.847Z"
 status: "active"
 ---
 

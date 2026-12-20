@@ -3,9 +3,9 @@ title: "Section 636 - Income tax treatment of mineral production payments"
 usc_title: 26
 usc_section: "636"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 636"
-generated_at: "2026-12-20T13:10:58.703Z"
+generated_at: "2026-12-20T13:12:42.184Z"
 status: "active"
 ---
 

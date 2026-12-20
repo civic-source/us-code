@@ -3,9 +3,9 @@ title: "Section 1981b - Farm loan interest rates"
 usc_title: 7
 usc_section: "1981b"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1981b"
-generated_at: "2026-12-20T13:10:28.806Z"
+generated_at: "2026-12-20T13:12:12.513Z"
 status: "active"
 ---
 

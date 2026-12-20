@@ -3,9 +3,9 @@ title: "Section 1667 - Repealed. Pub. L. 90–576, title I, § 103, Oct. 16, 196
 usc_title: 48
 usc_section: "1667"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1667"
-generated_at: "2026-12-20T13:11:20.130Z"
+generated_at: "2026-12-20T13:13:03.852Z"
 status: "repealed"
 ---
 

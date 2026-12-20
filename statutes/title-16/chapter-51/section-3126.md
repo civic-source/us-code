@@ -3,9 +3,9 @@ title: "Section 3126 - Closure to subsistence uses"
 usc_title: 16
 usc_section: "3126"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3126"
-generated_at: "2026-12-20T13:10:46.431Z"
+generated_at: "2026-12-20T13:12:29.652Z"
 status: "active"
 ---
 

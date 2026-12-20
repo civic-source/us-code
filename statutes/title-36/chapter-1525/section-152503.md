@@ -3,9 +3,9 @@ title: "Section 152503 - Membership"
 usc_title: 36
 usc_section: "152503"
 chapter: 1525
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 152503"
-generated_at: "2026-12-20T13:11:05.044Z"
+generated_at: "2026-12-20T13:12:48.801Z"
 status: "active"
 ---
 

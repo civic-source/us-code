@@ -3,9 +3,9 @@ title: "Section 1815 - Repealed. Pub. L. 109–58, title I, § 101(c), Aug. 8, 2
 usc_title: 2
 usc_section: "1815"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1815"
-generated_at: "2026-12-20T13:10:23.527Z"
+generated_at: "2026-12-20T13:12:07.144Z"
 status: "repealed"
 ---
 

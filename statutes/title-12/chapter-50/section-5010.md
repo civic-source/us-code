@@ -3,9 +3,9 @@ title: "Section 5010 - Statute of limitations and notice of claim"
 usc_title: 12
 usc_section: "5010"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5010"
-generated_at: "2026-12-20T13:10:36.982Z"
+generated_at: "2026-12-20T13:12:20.411Z"
 status: "active"
 ---
 

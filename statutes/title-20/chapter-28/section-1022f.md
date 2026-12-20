@@ -3,9 +3,9 @@ title: "Section 1022f - State functions"
 usc_title: 20
 usc_section: "1022f"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1022f"
-generated_at: "2026-12-20T13:10:43.825Z"
+generated_at: "2026-12-20T13:12:27.149Z"
 status: "active"
 ---
 

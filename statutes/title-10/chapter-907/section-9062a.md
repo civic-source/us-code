@@ -3,9 +3,9 @@ title: "Section 9062a - Annual report on Air Force tactical fighter aircraft for
 usc_title: 10
 usc_section: "9062a"
 chapter: 907
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9062a"
-generated_at: "2026-12-20T13:10:33.264Z"
+generated_at: "2026-12-20T13:12:16.741Z"
 status: "active"
 ---
 

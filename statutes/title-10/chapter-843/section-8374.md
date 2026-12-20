@@ -3,9 +3,9 @@ title: "Section 8374 - Treatment of fractions of years of service in computing r
 usc_title: 10
 usc_section: "8374"
 chapter: 843
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8374"
-generated_at: "2026-12-20T13:10:33.187Z"
+generated_at: "2026-12-20T13:12:16.665Z"
 status: "active"
 ---
 

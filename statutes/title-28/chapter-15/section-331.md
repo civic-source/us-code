@@ -3,9 +3,9 @@ title: "Section 331 - Judicial Conference of the United States"
 usc_title: 28
 usc_section: "331"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 331"
-generated_at: "2026-12-20T13:10:54.004Z"
+generated_at: "2026-12-20T13:12:37.402Z"
 status: "active"
 ---
 

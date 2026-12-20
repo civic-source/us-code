@@ -3,9 +3,9 @@ title: "Section 5116i - Authorization of appropriations"
 usc_title: 42
 usc_section: "5116i"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5116i"
-generated_at: "2026-12-20T13:11:17.138Z"
+generated_at: "2026-12-20T13:13:00.527Z"
 status: "active"
 ---
 

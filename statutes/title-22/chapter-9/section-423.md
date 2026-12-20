@@ -3,9 +3,9 @@ title: "Section 423 - Omitted"
 usc_title: 22
 usc_section: "423"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 423"
-generated_at: "2026-12-20T13:10:51.640Z"
+generated_at: "2026-12-20T13:12:34.810Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2462 - Repealed. Pub. L. 113–291, div. A, title X, § 1060(a)(
 usc_title: 10
 usc_section: "2462"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2462"
-generated_at: "2026-12-20T13:10:32.754Z"
+generated_at: "2026-12-20T13:12:16.237Z"
 status: "repealed"
 ---
 

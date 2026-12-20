@@ -3,9 +3,9 @@ title: "Section 4864 - Miscellaneous limitations on the procurement of goods oth
 usc_title: 10
 usc_section: "4864"
 chapter: 385
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4864"
-generated_at: "2026-12-20T13:10:33.033Z"
+generated_at: "2026-12-20T13:12:16.512Z"
 status: "active"
 ---
 

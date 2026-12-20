@@ -3,9 +3,9 @@ title: "Section 3030 - Temporary appointment or advancement of commissioned offi
 usc_title: 33
 usc_section: "3030"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3030"
-generated_at: "2026-12-20T13:11:03.155Z"
+generated_at: "2026-12-20T13:12:46.675Z"
 status: "active"
 ---
 

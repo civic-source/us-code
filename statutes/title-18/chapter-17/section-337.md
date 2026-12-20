@@ -3,9 +3,9 @@ title: "Section 337 - Coins as security for loans"
 usc_title: 18
 usc_section: "337"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 337"
-generated_at: "2026-12-20T13:10:41.239Z"
+generated_at: "2026-12-20T13:12:24.634Z"
 status: "active"
 ---
 

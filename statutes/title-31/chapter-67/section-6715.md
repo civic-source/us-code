@@ -3,9 +3,9 @@ title: "Section 6715 - Enforcement by the Attorney General of prohibitions on di
 usc_title: 31
 usc_section: "6715"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6715"
-generated_at: "2026-12-20T13:11:02.275Z"
+generated_at: "2026-12-20T13:12:45.084Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 842 - Foreign companies carrying on insurance business"
 usc_title: 26
 usc_section: "842"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 842"
-generated_at: "2026-12-20T13:10:58.741Z"
+generated_at: "2026-12-20T13:12:42.221Z"
 status: "active"
 ---
 

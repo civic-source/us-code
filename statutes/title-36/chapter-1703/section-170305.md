@@ -3,9 +3,9 @@ title: "Section 170305 - Governing body"
 usc_title: 36
 usc_section: "170305"
 chapter: 1703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170305"
-generated_at: "2026-12-20T13:11:05.060Z"
+generated_at: "2026-12-20T13:12:48.816Z"
 status: "active"
 ---
 

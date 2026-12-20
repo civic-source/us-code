@@ -3,9 +3,9 @@ title: "Section 14102 - Leased motor vehicles"
 usc_title: 49
 usc_section: "14102"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14102"
-generated_at: "2026-12-20T13:11:23.849Z"
+generated_at: "2026-12-20T13:13:07.358Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1729 - Post office conducted without authority"
 usc_title: 18
 usc_section: "1729"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1729"
-generated_at: "2026-12-20T13:10:41.340Z"
+generated_at: "2026-12-20T13:12:24.730Z"
 status: "active"
 ---
 

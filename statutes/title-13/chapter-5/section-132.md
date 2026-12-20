@@ -3,9 +3,9 @@ title: "Section 132 - Controlling law; effect on other agencies"
 usc_title: 13
 usc_section: "132"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 132"
-generated_at: "2026-12-20T13:10:35.076Z"
+generated_at: "2026-12-20T13:12:18.141Z"
 status: "active"
 ---
 

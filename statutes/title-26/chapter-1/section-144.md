@@ -3,9 +3,9 @@ title: "Section 144 - Qualified small issue bond; qualified student loan bond; q
 usc_title: 26
 usc_section: "144"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 144"
-generated_at: "2026-12-20T13:10:58.346Z"
+generated_at: "2026-12-20T13:12:41.859Z"
 status: "active"
 ---
 

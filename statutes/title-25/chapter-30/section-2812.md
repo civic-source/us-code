@@ -3,9 +3,9 @@ title: "Section 2812 - Indian Law and Order Commission"
 usc_title: 25
 usc_section: "2812"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2812"
-generated_at: "2026-12-20T13:10:48.719Z"
+generated_at: "2026-12-20T13:12:33.340Z"
 status: "active"
 ---
 

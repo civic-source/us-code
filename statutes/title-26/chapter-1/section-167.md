@@ -3,9 +3,9 @@ title: "Section 167 - Depreciation"
 usc_title: 26
 usc_section: "167"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 167"
-generated_at: "2026-12-20T13:10:58.375Z"
+generated_at: "2026-12-20T13:12:41.885Z"
 status: "active"
 ---
 

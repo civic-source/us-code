@@ -3,9 +3,9 @@ title: "Section 78a - Short title"
 usc_title: 15
 usc_section: "78a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78a"
-generated_at: "2026-12-20T13:10:38.490Z"
+generated_at: "2026-12-20T13:12:21.823Z"
 status: "active"
 ---
 
@@ -23,6 +23,7 @@ This chapter may be cited as the “Securities Exchange Act of 1934.”
 Editorial Notes
 References in Text This chapter, referred to in text, was in the original “This Act” meaning the Securities Exchange Act of 1934, act June 6, 1934, ch. 404. The act was divided into two titles as follows: “Title I—Regulation of Securities Exchanges” and “Title II—Amendments to Securities Act of 1933.” This section was section 1 of title I of the Act, which title, as amended, is set out as sections 78a to 78d–5, 78e to 78l, 78m, 78m–1, 78n to 78o, 78o–3, 78o–4, 78o–5 to 78o–7, 78o–10 to 78u–6, 78v to 78dd–1, 78ee to 78hh, 78mm, and 78pp to 78rr of this title. Sections 78kk, 78ll, 78nn, 78oo, and 78rr of this title, which were directed to be added at the end of the Securities Exchange Act of 1934, have been treated in the Code as added to title I of the Act to reflect the probable intent of Congress. See Codification notes set out under those sections. Title II of the act amended or repealed sections 77b, 77c, 77d, 77e, 77j, 77k, 77m, 77o, and 77s of this title, and added former sections 78ii and 78jj of this title. For complete classification of this Act to the Code, see Tables.
 Statutory Notes and Related Subsidiaries
+Short Title of 2026 Amendment Pub. L. 119–158, § 1, Dec. 9, 2026, 140 Stat. 1327, provided that: “This Act [amending section 78d of this title] may be cited as the ‘Expanding Access to Capital for Rural Job Creators Act’.”
 Short Title of 2025 Amendment Pub. L. 119–60, div. H, title LXXXI, § 8103(a), Dec. 18, 2025, 139 Stat. 1838, provided that: “This section [amending section 78p of this title and enacting provisions set out as notes under section 78p of this title] may be cited as the ‘Holding Foreign Insiders Accountable Act’.”
 Short Title 2022 Amendment Pub. L. 117–263, div. E, title LVIII, § 5801, Dec. 23, 2022, 136 Stat. 3421, provided that: “This title [enacting sections 77z–4 and 78rr of this title and sections 14a, 253, 1772e, 1772f, 1831cc, 1831dd, 4527, 4528, 5334, 5335, 5498, and 5499 of Title 12, Banks and Banking, amending sections 77g, 78d, 78m, 78n, 78o–3, 78o–4, 78o–7, 80a–8, 80a–29, and 80b–4 of this title and sections 1467a, 1844, 5361, and 5468 of Title 12, enacting provisions set out as notes under sections 77g, 78o–3, 78o–4, and 78rr of this title and sections 14a, 253, 1772e, 1831cc, 4527, 5334, 5335, and 5498 of Title 12, and amending provisions set out as a note under section 5491 of Title 12] may be cited as the ‘Financial Data Transparency Act of 2022’.”
 Short Title of 2018 Amendment Pub. L. 115–141, div. S, title IX, § 901, Mar. 23, 2018, 132 Stat. 1143, provided that: “This title [amending section 78d of this title] may be cited as the ‘Small Business Access to Capital After a Natural Disaster Act’.”

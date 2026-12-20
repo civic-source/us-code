@@ -3,9 +3,9 @@ title: "Section 8913 - Regulations"
 usc_title: 5
 usc_section: "8913"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8913"
-generated_at: "2026-12-20T13:10:25.042Z"
+generated_at: "2026-12-20T13:12:08.610Z"
 status: "active"
 ---
 

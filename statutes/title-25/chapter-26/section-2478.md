@@ -3,9 +3,9 @@ title: "Section 2478 - Repealed. Pub. L. 102–573, title VII, § 702(b)(2), Oct
 usc_title: 25
 usc_section: "2478"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2478"
-generated_at: "2026-12-20T13:10:48.707Z"
+generated_at: "2026-12-20T13:12:33.330Z"
 status: "repealed"
 ---
 

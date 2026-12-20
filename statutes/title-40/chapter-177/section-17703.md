@@ -3,9 +3,9 @@ title: "Section 17703 - National defense considerations and qualification of tra
 usc_title: 40
 usc_section: "17703"
 chapter: 177
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17703"
-generated_at: "2026-12-20T13:11:07.307Z"
+generated_at: "2026-12-20T13:12:50.542Z"
 status: "active"
 ---
 

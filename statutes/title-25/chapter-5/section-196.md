@@ -3,9 +3,9 @@ title: "Section 196 - Sale or other disposition of dead timber"
 usc_title: 25
 usc_section: "196"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 196"
-generated_at: "2026-12-20T13:10:48.573Z"
+generated_at: "2026-12-20T13:12:33.197Z"
 status: "active"
 ---
 

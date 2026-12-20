@@ -3,9 +3,9 @@ title: "Section 1430b - Advances to nonmember mortgagee; terms and conditions"
 usc_title: 12
 usc_section: "1430b"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1430b"
-generated_at: "2026-12-20T13:10:36.601Z"
+generated_at: "2026-12-20T13:12:20.029Z"
 status: "active"
 ---
 

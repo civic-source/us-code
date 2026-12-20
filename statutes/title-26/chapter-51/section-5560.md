@@ -3,9 +3,9 @@ title: "Section 5560 - Other provisions applicable"
 usc_title: 26
 usc_section: "5560"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5560"
-generated_at: "2026-12-20T13:10:59.139Z"
+generated_at: "2026-12-20T13:12:42.603Z"
 status: "active"
 ---
 

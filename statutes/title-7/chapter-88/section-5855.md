@@ -3,9 +3,9 @@ title: "Section 5855 - Funding"
 usc_title: 7
 usc_section: "5855"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5855"
-generated_at: "2026-12-20T13:10:28.994Z"
+generated_at: "2026-12-20T13:12:12.710Z"
 status: "active"
 ---
 

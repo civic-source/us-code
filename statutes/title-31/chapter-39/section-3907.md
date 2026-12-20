@@ -3,9 +3,9 @@ title: "Section 3907 - Relationship to other laws"
 usc_title: 31
 usc_section: "3907"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3907"
-generated_at: "2026-12-20T13:11:02.214Z"
+generated_at: "2026-12-20T13:12:45.025Z"
 status: "active"
 ---
 

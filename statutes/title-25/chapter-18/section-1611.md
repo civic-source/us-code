@@ -3,9 +3,9 @@ title: "Section 1611 - Congressional statement of purpose"
 usc_title: 25
 usc_section: "1611"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1611"
-generated_at: "2026-12-20T13:10:48.637Z"
+generated_at: "2026-12-20T13:12:33.264Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8531 - Definitions"
 usc_title: 22
 usc_section: "8531"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8531"
-generated_at: "2026-12-20T13:10:52.171Z"
+generated_at: "2026-12-20T13:12:35.346Z"
 status: "active"
 ---
 

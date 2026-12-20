@@ -3,9 +3,9 @@ title: "Section 6304 - Certain contracts limited to one-year term"
 usc_title: 41
 usc_section: "6304"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6304"
-generated_at: "2026-12-20T13:11:08.699Z"
+generated_at: "2026-12-20T13:12:51.906Z"
 status: "active"
 ---
 

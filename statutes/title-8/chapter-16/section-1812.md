@@ -3,9 +3,9 @@ title: "Section 1812 - Fees relating to applications for adjustment of status"
 usc_title: 8
 usc_section: "1812"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1812"
-generated_at: "2026-12-20T13:10:26.722Z"
+generated_at: "2026-12-20T13:12:10.295Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8678 - Chief of Naval Operations: certification required for dis
 usc_title: 10
 usc_section: "8678"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8678"
-generated_at: "2026-12-20T13:10:33.219Z"
+generated_at: "2026-12-20T13:12:16.697Z"
 status: "active"
 ---
 

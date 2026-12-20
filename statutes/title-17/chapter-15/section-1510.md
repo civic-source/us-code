@@ -3,9 +3,9 @@ title: "Section 1510 - Implementation by Copyright Office"
 usc_title: 17
 usc_section: "1510"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 1510"
-generated_at: "2026-12-20T13:10:40.569Z"
+generated_at: "2026-12-20T13:12:23.958Z"
 status: "active"
 ---
 

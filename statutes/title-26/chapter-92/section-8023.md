@@ -3,9 +3,9 @@ title: "Section 8023 - Additional powers to obtain data"
 usc_title: 26
 usc_section: "8023"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 8023"
-generated_at: "2026-12-20T13:10:59.404Z"
+generated_at: "2026-12-20T13:12:42.860Z"
 status: "active"
 ---
 

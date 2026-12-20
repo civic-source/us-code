@@ -3,9 +3,9 @@ title: "Section 393 - Sale of pathological and zoological specimens; disposition
 usc_title: 7
 usc_section: "393"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 393"
-generated_at: "2026-12-20T13:10:28.597Z"
+generated_at: "2026-12-20T13:12:12.292Z"
 status: "active"
 ---
 

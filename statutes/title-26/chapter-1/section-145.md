@@ -3,9 +3,9 @@ title: "Section 145 - Qualified 501(c)(3) bond"
 usc_title: 26
 usc_section: "145"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 145"
-generated_at: "2026-12-20T13:10:58.348Z"
+generated_at: "2026-12-20T13:12:41.861Z"
 status: "active"
 ---
 

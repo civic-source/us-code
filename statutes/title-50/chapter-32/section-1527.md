@@ -3,9 +3,9 @@ title: "Section 1527 - Improved biosafety for handling of select agents and toxi
 usc_title: 50
 usc_section: "1527"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1527"
-generated_at: "2026-12-20T13:11:20.939Z"
+generated_at: "2026-12-20T13:13:05.599Z"
 status: "active"
 ---
 

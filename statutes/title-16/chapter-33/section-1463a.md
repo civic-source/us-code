@@ -3,9 +3,9 @@ title: "Section 1463a - Omitted"
 usc_title: 16
 usc_section: "1463a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1463a"
-generated_at: "2026-12-20T13:10:46.342Z"
+generated_at: "2026-12-20T13:12:29.561Z"
 status: "omitted"
 ---
 

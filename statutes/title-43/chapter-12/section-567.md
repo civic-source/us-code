@@ -3,9 +3,9 @@ title: "Section 567 - Water rights for towns and cities; charges"
 usc_title: 43
 usc_section: "567"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 567"
-generated_at: "2026-12-20T13:11:09.337Z"
+generated_at: "2026-12-20T13:12:52.492Z"
 status: "active"
 ---
 

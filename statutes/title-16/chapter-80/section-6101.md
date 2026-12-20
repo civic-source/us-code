@@ -3,9 +3,9 @@ title: "Section 6101 - Findings"
 usc_title: 16
 usc_section: "6101"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6101"
-generated_at: "2026-12-20T13:10:46.521Z"
+generated_at: "2026-12-20T13:12:29.743Z"
 status: "active"
 ---
 

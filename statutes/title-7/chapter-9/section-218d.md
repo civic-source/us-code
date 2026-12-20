@@ -3,9 +3,9 @@ title: "Section 218d - Repealed. Pub. L. 100–173, § 10, Nov. 23, 1987, 101 St
 usc_title: 7
 usc_section: "218d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 218d"
-generated_at: "2026-12-20T13:10:28.580Z"
+generated_at: "2026-12-20T13:12:12.276Z"
 status: "repealed"
 ---
 

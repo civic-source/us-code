@@ -3,9 +3,9 @@ title: "Section 6194 - Plan for deactivation and decommissioning of nonoperation
 usc_title: 10
 usc_section: "6194"
 chapter: 604
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6194"
-generated_at: "2026-12-20T13:10:33.066Z"
+generated_at: "2026-12-20T13:12:16.543Z"
 status: "active"
 ---
 

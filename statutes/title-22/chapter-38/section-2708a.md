@@ -3,9 +3,9 @@ title: "Section 2708a - Award of Thomas Jefferson Star for Foreign Service"
 usc_title: 22
 usc_section: "2708a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2708a"
-generated_at: "2026-12-20T13:10:51.900Z"
+generated_at: "2026-12-20T13:12:35.093Z"
 status: "active"
 ---
 

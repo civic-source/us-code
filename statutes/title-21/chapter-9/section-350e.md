@@ -3,9 +3,9 @@ title: "Section 350e - Sanitary transportation practices"
 usc_title: 21
 usc_section: "350e"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 350e"
-generated_at: "2026-12-20T13:10:49.966Z"
+generated_at: "2026-12-20T13:12:32.460Z"
 status: "active"
 ---
 

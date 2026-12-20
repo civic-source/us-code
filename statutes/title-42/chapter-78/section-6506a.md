@@ -3,9 +3,9 @@ title: "Section 6506a - Competitive leasing of oil and gas"
 usc_title: 42
 usc_section: "6506a"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6506a"
-generated_at: "2026-12-20T13:11:17.279Z"
+generated_at: "2026-12-20T13:13:00.666Z"
 status: "active"
 ---
 

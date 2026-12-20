@@ -3,9 +3,9 @@ title: "Section 197b - Choice of law and venue"
 usc_title: 7
 usc_section: "197b"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 197b"
-generated_at: "2026-12-20T13:10:28.577Z"
+generated_at: "2026-12-20T13:12:12.273Z"
 status: "active"
 ---
 

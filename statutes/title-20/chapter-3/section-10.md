@@ -3,9 +3,9 @@ title: "Section 10 - Special committee to review inventory, identification, and 
 usc_title: 20
 usc_section: "10"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 10"
-generated_at: "2026-12-20T13:10:43.736Z"
+generated_at: "2026-12-20T13:12:27.080Z"
 status: "active"
 ---
 

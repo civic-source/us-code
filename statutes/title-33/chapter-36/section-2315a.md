@@ -3,9 +3,9 @@ title: "Section 2315a - Transparency in accounting and administrative expenses"
 usc_title: 33
 usc_section: "2315a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2315a"
-generated_at: "2026-12-20T13:11:03.120Z"
+generated_at: "2026-12-20T13:12:46.639Z"
 status: "active"
 ---
 

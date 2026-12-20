@@ -3,9 +3,9 @@ title: "Section 7655a - Food safety education initiatives"
 usc_title: 7
 usc_section: "7655a"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7655a"
-generated_at: "2026-12-20T13:10:29.067Z"
+generated_at: "2026-12-20T13:12:12.790Z"
 status: "active"
 ---
 

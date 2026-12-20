@@ -3,9 +3,9 @@ title: "Section 1980a - Reimbursement of owner for fee paid to navigate foreign 
 usc_title: 22
 usc_section: "1980a"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1980a"
-generated_at: "2026-12-20T13:10:51.703Z"
+generated_at: "2026-12-20T13:12:34.871Z"
 status: "active"
 ---
 

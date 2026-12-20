@@ -3,9 +3,9 @@ title: "Section 2704 - Loan rates and repayment"
 usc_title: 16
 usc_section: "2704"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2704"
-generated_at: "2026-12-20T13:10:46.424Z"
+generated_at: "2026-12-20T13:12:29.645Z"
 status: "active"
 ---
 
