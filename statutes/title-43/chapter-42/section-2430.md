@@ -3,9 +3,9 @@ title: "Section 2430 - Full faith and credit"
 usc_title: 43
 usc_section: "2430"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2430"
-generated_at: "2026-11-23T21:26:19.896Z"
+generated_at: "2026-12-20T13:12:52.621Z"
 status: "active"
 ---
 

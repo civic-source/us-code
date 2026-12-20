@@ -3,9 +3,9 @@ title: "Section 3939 - Applicability of antitrust laws"
 usc_title: 42
 usc_section: "3939"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3939"
-generated_at: "2026-11-23T21:26:32.606Z"
+generated_at: "2026-12-20T13:13:00.432Z"
 status: "active"
 ---
 

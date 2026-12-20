@@ -3,9 +3,9 @@ title: "Section 63 - Acquisition of stock of export trade corporation"
 usc_title: 15
 usc_section: "63"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 63"
-generated_at: "2026-11-23T21:25:39.490Z"
+generated_at: "2026-12-20T13:12:21.795Z"
 status: "active"
 ---
 

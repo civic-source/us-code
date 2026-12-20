@@ -3,9 +3,9 @@ title: "Section 6915 - Expenditure of appropriations"
 usc_title: 22
 usc_section: "6915"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6915"
-generated_at: "2026-11-23T21:25:58.700Z"
+generated_at: "2026-12-20T13:12:35.295Z"
 status: "active"
 ---
 

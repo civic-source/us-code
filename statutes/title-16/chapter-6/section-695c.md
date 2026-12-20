@@ -3,9 +3,9 @@ title: "Section 695c - Availability of funds for construction of dams, buildings
 usc_title: 16
 usc_section: "695c"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 695c"
-generated_at: "2026-11-23T21:25:51.724Z"
+generated_at: "2026-12-20T13:12:29.367Z"
 status: "active"
 ---
 

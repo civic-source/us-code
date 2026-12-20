@@ -3,9 +3,9 @@ title: "Section 20 - Twelfth replenishment"
 usc_title: 22
 usc_section: "20"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 20"
-generated_at: "2026-11-23T21:25:58.375Z"
+generated_at: "2026-12-20T13:12:34.798Z"
 status: "active"
 ---
 

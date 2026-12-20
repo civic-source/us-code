@@ -3,9 +3,9 @@ title: "Section 3502 - Admissibility in evidence of eye witness testimony"
 usc_title: 18
 usc_section: "3502"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3502"
-generated_at: "2026-11-23T21:25:44.203Z"
+generated_at: "2026-12-20T13:12:24.834Z"
 status: "active"
 ---
 

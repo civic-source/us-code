@@ -3,9 +3,9 @@ title: "Section 1684 - Blindness or visual impairment; prohibition against discr
 usc_title: 20
 usc_section: "1684"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1684"
-generated_at: "2026-11-23T21:25:47.354Z"
+generated_at: "2026-12-20T13:12:27.366Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6413 - Establishment of religious freedom Internet site"
 usc_title: 22
 usc_section: "6413"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6413"
-generated_at: "2026-11-23T21:25:58.686Z"
+generated_at: "2026-12-20T13:12:35.275Z"
 status: "active"
 ---
 

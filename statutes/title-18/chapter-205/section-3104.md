@@ -3,16 +3,14 @@ title: "Section 3104 - Issuance of search warrant; contents—(Rule)"
 usc_title: 18
 usc_section: "3104"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3104"
-generated_at: "2026-11-23T21:25:44.178Z"
+generated_at: "2026-12-20T13:12:24.808Z"
 status: "active"
 ---
 
 # § 3104. Issuance of search warrant; contents—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

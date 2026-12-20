@@ -3,9 +3,9 @@ title: "Section 1862b - Transfer of amounts appropriated for Architect of the Ca
 usc_title: 2
 usc_section: "1862b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1862b"
-generated_at: "2026-11-23T21:25:21.249Z"
+generated_at: "2026-12-20T13:12:07.151Z"
 status: "active"
 ---
 

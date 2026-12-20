@@ -3,9 +3,9 @@ title: "Section 13337 - Metallurgical coal development"
 usc_title: 42
 usc_section: "13337"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13337"
-generated_at: "2026-11-23T21:26:33.594Z"
+generated_at: "2026-12-20T13:13:01.130Z"
 status: "active"
 ---
 

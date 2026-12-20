@@ -3,9 +3,9 @@ title: "Section 2344 - Cash sales"
 usc_title: 42
 usc_section: "2344"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2344"
-generated_at: "2026-11-23T21:26:32.416Z"
+generated_at: "2026-12-20T13:13:00.311Z"
 status: "active"
 ---
 

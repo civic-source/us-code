@@ -3,9 +3,9 @@ title: "Section 19 - Petty offense defined"
 usc_title: 18
 usc_section: "19"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 19"
-generated_at: "2026-11-25T01:39:48.293Z"
+generated_at: "2026-12-20T13:12:24.605Z"
 status: "active"
 ---
 

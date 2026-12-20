@@ -3,9 +3,9 @@ title: "Section 689d - Acceptance of title to privately owned lands within Tahqu
 usc_title: 16
 usc_section: "689d"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 689d"
-generated_at: "2026-11-23T21:25:51.723Z"
+generated_at: "2026-12-20T13:12:29.365Z"
 status: "active"
 ---
 

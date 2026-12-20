@@ -3,9 +3,9 @@ title: "Section 75g - Authorization of appropriations"
 usc_title: 20
 usc_section: "75g"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 75g"
-generated_at: "2026-11-23T21:25:46.918Z"
+generated_at: "2026-12-20T13:12:27.070Z"
 status: "active"
 ---
 

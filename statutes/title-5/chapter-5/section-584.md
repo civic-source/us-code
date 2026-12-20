@@ -3,9 +3,9 @@ title: "Section 584 - Authorization of appropriations"
 usc_title: 5
 usc_section: "584"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 584"
-generated_at: "2026-11-23T21:25:23.075Z"
+generated_at: "2026-12-20T13:12:08.166Z"
 status: "active"
 ---
 

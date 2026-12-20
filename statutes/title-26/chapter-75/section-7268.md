@@ -3,9 +3,9 @@ title: "Section 7268 - Possession with intent to sell in fraud of law or to evad
 usc_title: 26
 usc_section: "7268"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7268"
-generated_at: "2026-11-23T21:26:06.948Z"
+generated_at: "2026-12-20T13:12:42.792Z"
 status: "active"
 ---
 

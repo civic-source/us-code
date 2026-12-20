@@ -3,9 +3,9 @@ title: "Section 6364 - Establishment of Leave Bank Boards"
 usc_title: 5
 usc_section: "6364"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6364"
-generated_at: "2026-11-23T21:25:23.329Z"
+generated_at: "2026-12-20T13:12:08.401Z"
 status: "active"
 ---
 

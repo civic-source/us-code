@@ -3,9 +3,9 @@ title: "Section 2057 - Authorization of appropriations"
 usc_title: 22
 usc_section: "2057"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2057"
-generated_at: "2026-11-23T21:25:58.422Z"
+generated_at: "2026-12-20T13:12:34.873Z"
 status: "active"
 ---
 

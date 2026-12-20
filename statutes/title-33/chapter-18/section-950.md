@@ -3,9 +3,9 @@ title: "Section 950 - Separability"
 usc_title: 33
 usc_section: "950"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 950"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-12-20T13:12:46.488Z"
 status: "active"
 ---
 

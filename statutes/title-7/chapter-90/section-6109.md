@@ -3,9 +3,9 @@ title: "Section 6109 - Savings provision"
 usc_title: 7
 usc_section: "6109"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6109"
-generated_at: "2026-11-23T21:25:28.382Z"
+generated_at: "2026-12-20T13:12:12.725Z"
 status: "active"
 ---
 

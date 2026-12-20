@@ -3,9 +3,9 @@ title: "Section 282c - Expenditures"
 usc_title: 2
 usc_section: "282c"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 282c"
-generated_at: "2026-11-23T21:25:21.152Z"
+generated_at: "2026-12-20T13:12:07.067Z"
 status: "active"
 ---
 

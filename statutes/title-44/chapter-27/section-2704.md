@@ -3,9 +3,9 @@ title: "Section 2704 - Powers of the Committee"
 usc_title: 44
 usc_section: "2704"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2704"
-generated_at: "2026-11-23T21:26:18.415Z"
+generated_at: "2026-12-20T13:12:52.883Z"
 status: "active"
 ---
 

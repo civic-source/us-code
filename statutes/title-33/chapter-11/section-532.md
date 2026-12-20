@@ -3,9 +3,9 @@ title: "Section 532 - Eminent domain"
 usc_title: 33
 usc_section: "532"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 532"
-generated_at: "2026-11-23T21:26:11.312Z"
+generated_at: "2026-12-20T13:12:46.422Z"
 status: "active"
 ---
 

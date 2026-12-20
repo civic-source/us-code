@@ -3,9 +3,9 @@ title: "Section 60 - Rule of construction regarding delegation of authority to S
 usc_title: 42
 usc_section: "60"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 60"
-generated_at: "2026-11-23T21:26:30.809Z"
+generated_at: "2026-12-20T13:12:59.126Z"
 status: "active"
 ---
 

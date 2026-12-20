@@ -3,9 +3,9 @@ title: "Section 2237 - Information for national security"
 usc_title: 33
 usc_section: "2237"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2237"
-generated_at: "2026-11-23T21:26:11.427Z"
+generated_at: "2026-12-20T13:12:46.619Z"
 status: "active"
 ---
 

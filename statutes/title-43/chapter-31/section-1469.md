@@ -3,9 +3,9 @@ title: "Section 1469 - Employment and compensation of personnel to perform work 
 usc_title: 43
 usc_section: "1469"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1469"
-generated_at: "2026-11-23T21:26:19.839Z"
+generated_at: "2026-12-20T13:12:52.552Z"
 status: "active"
 ---
 

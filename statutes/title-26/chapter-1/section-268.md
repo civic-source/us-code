@@ -3,9 +3,9 @@ title: "Section 268 - Sale of land with unharvested crop"
 usc_title: 26
 usc_section: "268"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 268"
-generated_at: "2026-11-23T21:26:06.116Z"
+generated_at: "2026-12-20T13:12:41.967Z"
 status: "active"
 ---
 

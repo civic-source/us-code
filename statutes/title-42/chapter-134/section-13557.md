@@ -3,9 +3,9 @@ title: "Section 13557 - Sense of Congress on risk assessments"
 usc_title: 42
 usc_section: "13557"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13557"
-generated_at: "2026-11-23T21:26:33.619Z"
+generated_at: "2026-12-20T13:13:01.141Z"
 status: "active"
 ---
 

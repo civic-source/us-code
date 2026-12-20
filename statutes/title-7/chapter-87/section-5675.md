@@ -3,9 +3,9 @@ title: "Section 5675 - Technical assistance in trade negotiations"
 usc_title: 7
 usc_section: "5675"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5675"
-generated_at: "2026-11-23T21:25:28.365Z"
+generated_at: "2026-12-20T13:12:12.705Z"
 status: "active"
 ---
 

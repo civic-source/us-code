@@ -3,16 +3,14 @@ title: "Section 3446 - New trial—(Rule)"
 usc_title: 18
 usc_section: "3446"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3446"
-generated_at: "2026-11-23T21:25:44.201Z"
+generated_at: "2026-12-20T13:12:24.832Z"
 status: "active"
 ---
 
 # § 3446. New trial—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

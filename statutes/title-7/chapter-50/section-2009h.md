@@ -3,9 +3,9 @@ title: "Section 2009h - Local involvement"
 usc_title: 7
 usc_section: "2009h"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2009h"
-generated_at: "2026-11-23T21:25:28.234Z"
+generated_at: "2026-12-20T13:12:12.534Z"
 status: "active"
 ---
 

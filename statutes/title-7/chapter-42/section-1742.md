@@ -3,9 +3,9 @@ title: "Section 1742 - Determination of commodity value for set-aside"
 usc_title: 7
 usc_section: "1742"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1742"
-generated_at: "2026-11-23T21:25:28.180Z"
+generated_at: "2026-12-20T13:12:12.483Z"
 status: "active"
 ---
 

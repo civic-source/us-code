@@ -3,9 +3,9 @@ title: "Section 569a - Extension of section 569 to tract of land in Idaho"
 usc_title: 43
 usc_section: "569a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 569a"
-generated_at: "2026-11-23T21:26:19.791Z"
+generated_at: "2026-12-20T13:12:52.492Z"
 status: "active"
 ---
 

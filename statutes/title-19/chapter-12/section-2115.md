@@ -3,9 +3,9 @@ title: "Section 2115 - Bilateral trade agreements"
 usc_title: 19
 usc_section: "2115"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2115"
-generated_at: "2026-11-23T21:25:42.772Z"
+generated_at: "2026-12-20T13:12:25.720Z"
 status: "active"
 ---
 

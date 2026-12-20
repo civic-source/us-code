@@ -3,9 +3,9 @@ title: "Section 773k - Location of office space and other facilities on or near 
 usc_title: 16
 usc_section: "773k"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 773k"
-generated_at: "2026-11-23T21:25:51.750Z"
+generated_at: "2026-12-20T13:12:29.400Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 911 - Regulations"
 usc_title: 43
 usc_section: "911"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 911"
-generated_at: "2026-11-23T21:26:19.814Z"
+generated_at: "2026-12-20T13:12:52.521Z"
 status: "active"
 ---
 

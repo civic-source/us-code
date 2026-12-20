@@ -3,9 +3,9 @@ title: "Section 1447 - Books and materials"
 usc_title: 22
 usc_section: "1447"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1447"
-generated_at: "2026-11-23T21:25:58.396Z"
+generated_at: "2026-12-20T13:12:34.829Z"
 status: "active"
 ---
 

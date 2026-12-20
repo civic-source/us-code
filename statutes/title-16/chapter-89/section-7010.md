@@ -3,9 +3,9 @@ title: "Section 7010 - Authorization of appropriations"
 usc_title: 16
 usc_section: "7010"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7010"
-generated_at: "2026-11-23T21:25:52.060Z"
+generated_at: "2026-12-20T13:12:29.775Z"
 status: "active"
 ---
 

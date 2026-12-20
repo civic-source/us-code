@@ -3,9 +3,9 @@ title: "Section 3484 - Funds transfer"
 usc_title: 20
 usc_section: "3484"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3484"
-generated_at: "2026-11-23T21:25:47.415Z"
+generated_at: "2026-12-20T13:12:27.414Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284x - Sixteenth replenishment"
 usc_title: 22
 usc_section: "284x"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 284x"
-generated_at: "2026-11-23T21:25:58.357Z"
+generated_at: "2026-12-20T13:12:34.768Z"
 status: "active"
 ---
 

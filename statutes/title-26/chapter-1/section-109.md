@@ -3,9 +3,9 @@ title: "Section 109 - Improvements by lessee on lessor’s property"
 usc_title: 26
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 109"
-generated_at: "2026-11-23T21:26:06.003Z"
+generated_at: "2026-12-20T13:12:41.820Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6555 - Relation to other laws"
 usc_title: 16
 usc_section: "6555"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6555"
-generated_at: "2026-11-23T21:25:52.044Z"
+generated_at: "2026-12-20T13:12:29.755Z"
 status: "active"
 ---
 

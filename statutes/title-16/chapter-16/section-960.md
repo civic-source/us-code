@@ -3,9 +3,9 @@ title: "Section 960 - Commissions’ functions not restrained by this chapter or
 usc_title: 16
 usc_section: "960"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 960"
-generated_at: "2026-11-23T21:25:51.797Z"
+generated_at: "2026-12-20T13:12:29.460Z"
 status: "active"
 ---
 

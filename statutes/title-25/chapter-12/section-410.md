@@ -3,9 +3,9 @@ title: "Section 410 - Moneys from lease or sale of trust lands not liable for ce
 usc_title: 25
 usc_section: "410"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 410"
-generated_at: "2026-11-23T21:25:54.575Z"
+generated_at: "2026-12-20T13:12:33.221Z"
 status: "active"
 ---
 

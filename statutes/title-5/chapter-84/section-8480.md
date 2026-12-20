@@ -3,9 +3,9 @@ title: "Section 8480 - Subpoena authority"
 usc_title: 5
 usc_section: "8480"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8480"
-generated_at: "2026-11-23T21:25:23.438Z"
+generated_at: "2026-12-20T13:12:08.521Z"
 status: "active"
 ---
 

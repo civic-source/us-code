@@ -3,9 +3,9 @@ title: "Section 17 - Separability"
 usc_title: 7
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 17"
-generated_at: "2026-11-23T21:25:27.864Z"
+generated_at: "2026-12-20T13:12:12.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4308 - Referendum; necessity, etc."
 usc_title: 7
 usc_section: "4308"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4308"
-generated_at: "2026-11-23T21:25:28.344Z"
+generated_at: "2026-12-20T13:12:12.680Z"
 status: "active"
 ---
 

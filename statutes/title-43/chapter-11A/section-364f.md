@@ -3,9 +3,9 @@ title: "Section 364f - Application to naming of offices or establishments"
 usc_title: 43
 usc_section: "364f"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 364f"
-generated_at: "2026-11-23T21:26:19.756Z"
+generated_at: "2026-12-20T13:12:52.452Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1912 - International law"
 usc_title: 33
 usc_section: "1912"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1912"
-generated_at: "2026-11-23T21:26:11.416Z"
+generated_at: "2026-12-20T13:12:46.600Z"
 status: "active"
 ---
 

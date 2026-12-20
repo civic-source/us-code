@@ -3,9 +3,9 @@ title: "Section 43 - Saint Marys River, Ohio and Indiana"
 usc_title: 33
 usc_section: "43"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 43"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-20T13:12:46.383Z"
 status: "active"
 ---
 

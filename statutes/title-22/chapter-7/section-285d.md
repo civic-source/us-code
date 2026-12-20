@@ -3,9 +3,9 @@ title: "Section 285d - Federal Reserve banks as depositories"
 usc_title: 22
 usc_section: "285d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 285d"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-12-20T13:12:34.769Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1511 - Funding"
 usc_title: 17
 usc_section: "1511"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 1511"
-generated_at: "2026-11-23T21:25:41.748Z"
+generated_at: "2026-12-20T13:12:23.958Z"
 status: "active"
 ---
 

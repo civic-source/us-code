@@ -3,9 +3,9 @@ title: "Section 2432 - Internal review"
 usc_title: 15
 usc_section: "2432"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2432"
-generated_at: "2026-11-23T21:25:39.928Z"
+generated_at: "2026-12-20T13:12:22.237Z"
 status: "active"
 ---
 

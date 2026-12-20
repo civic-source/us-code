@@ -3,9 +3,9 @@ title: "Section 6916 - Testimony of witnesses, production of evidence; issuance 
 usc_title: 22
 usc_section: "6916"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6916"
-generated_at: "2026-11-23T21:25:58.700Z"
+generated_at: "2026-12-20T13:12:35.295Z"
 status: "active"
 ---
 

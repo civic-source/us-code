@@ -3,9 +3,9 @@ title: "Section 59t - Burnham Canal, Milwaukee, Wisconsin"
 usc_title: 33
 usc_section: "59t"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59t"
-generated_at: "2026-11-23T21:26:11.285Z"
+generated_at: "2026-12-20T13:12:46.386Z"
 status: "active"
 ---
 

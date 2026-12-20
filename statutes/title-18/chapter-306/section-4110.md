@@ -3,9 +3,9 @@ title: "Section 4110 - Transfer of juveniles"
 usc_title: 18
 usc_section: "4110"
 chapter: 306
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4110"
-generated_at: "2026-11-23T21:25:44.240Z"
+generated_at: "2026-12-20T13:12:24.873Z"
 status: "active"
 ---
 

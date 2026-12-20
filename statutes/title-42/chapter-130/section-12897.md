@@ -3,9 +3,9 @@ title: "Section 12897 - Limitation on selection criteria"
 usc_title: 42
 usc_section: "12897"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12897"
-generated_at: "2026-11-23T21:26:33.571Z"
+generated_at: "2026-12-20T13:13:01.117Z"
 status: "active"
 ---
 

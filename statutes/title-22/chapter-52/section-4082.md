@@ -3,9 +3,9 @@ title: "Section 4082 - Loan of household effects"
 usc_title: 22
 usc_section: "4082"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4082"
-generated_at: "2026-11-23T21:25:58.624Z"
+generated_at: "2026-12-20T13:12:35.201Z"
 status: "active"
 ---
 

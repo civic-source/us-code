@@ -3,9 +3,9 @@ title: "Section 960 - Limitation on issuance of temporary restraining order or p
 usc_title: 30
 usc_section: "960"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 960"
-generated_at: "2026-11-23T21:26:00.410Z"
+generated_at: "2026-12-20T13:12:36.912Z"
 status: "active"
 ---
 

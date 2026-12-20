@@ -3,9 +3,9 @@ title: "Section 3334 - Officers and staff"
 usc_title: 12
 usc_section: "3334"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3334"
-generated_at: "2026-11-23T21:25:37.131Z"
+generated_at: "2026-12-20T13:12:20.342Z"
 status: "active"
 ---
 

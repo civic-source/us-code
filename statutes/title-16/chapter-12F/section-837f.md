@@ -3,9 +3,9 @@ title: "Section 837f - Purchaser priority on Pacific Northwest power; amendment 
 usc_title: 16
 usc_section: "837f"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 837f"
-generated_at: "2026-11-23T21:25:51.785Z"
+generated_at: "2026-12-20T13:12:29.442Z"
 status: "active"
 ---
 

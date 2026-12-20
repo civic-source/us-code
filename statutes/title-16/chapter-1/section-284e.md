@@ -3,9 +3,9 @@ title: "Section 284e - Vested property of United States; status of Foundation"
 usc_title: 16
 usc_section: "284e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 284e"
-generated_at: "2026-11-23T21:25:51.407Z"
+generated_at: "2026-12-20T13:12:29.064Z"
 status: "active"
 ---
 

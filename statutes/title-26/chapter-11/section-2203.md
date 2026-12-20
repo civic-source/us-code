@@ -3,9 +3,9 @@ title: "Section 2203 - Definition of executor"
 usc_title: 26
 usc_section: "2203"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2203"
-generated_at: "2026-11-23T21:26:06.535Z"
+generated_at: "2026-12-20T13:12:42.417Z"
 status: "active"
 ---
 

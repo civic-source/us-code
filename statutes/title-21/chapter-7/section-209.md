@@ -3,9 +3,9 @@ title: "Section 209 - Poisons; book entry of sale; labels"
 usc_title: 21
 usc_section: "209"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 209"
-generated_at: "2026-11-23T21:25:55.965Z"
+generated_at: "2026-12-20T13:12:32.426Z"
 status: "active"
 ---
 

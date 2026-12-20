@@ -3,9 +3,9 @@ title: "Section 16161 - Purpose"
 usc_title: 10
 usc_section: "16161"
 chapter: 1607
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 16161"
-generated_at: "2026-11-23T21:25:33.073Z"
+generated_at: "2026-12-20T13:12:16.860Z"
 status: "active"
 ---
 

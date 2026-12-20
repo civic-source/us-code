@@ -3,16 +3,14 @@ title: "Section 3483 - Indigent defendants, process to produce evidence—(Rule)
 usc_title: 18
 usc_section: "3483"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3483"
-generated_at: "2026-11-23T21:25:44.201Z"
+generated_at: "2026-12-20T13:12:24.833Z"
 status: "active"
 ---
 
 # § 3483. Indigent defendants, process to produce evidence—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

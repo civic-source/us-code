@@ -3,9 +3,9 @@ title: "Section 4045 - Authority to conduct autopsies"
 usc_title: 18
 usc_section: "4045"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4045"
-generated_at: "2026-11-23T21:25:44.235Z"
+generated_at: "2026-12-20T13:12:24.870Z"
 status: "active"
 ---
 

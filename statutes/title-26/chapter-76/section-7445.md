@@ -3,9 +3,9 @@ title: "Section 7445 - Offices"
 usc_title: 26
 usc_section: "7445"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7445"
-generated_at: "2026-11-23T21:26:06.963Z"
+generated_at: "2026-12-20T13:12:42.806Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 48 - Noxubee River, Mississippi"
 usc_title: 33
 usc_section: "48"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 48"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-20T13:12:46.383Z"
 status: "active"
 ---
 

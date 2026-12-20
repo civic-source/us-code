@@ -3,9 +3,9 @@ title: "Section 364b - Formulation of principles, policies and procedures; actio
 usc_title: 43
 usc_section: "364b"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 364b"
-generated_at: "2026-11-23T21:26:19.756Z"
+generated_at: "2026-12-20T13:12:52.452Z"
 status: "active"
 ---
 

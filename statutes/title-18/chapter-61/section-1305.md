@@ -3,9 +3,9 @@ title: "Section 1305 - Fishing contests"
 usc_title: 18
 usc_section: "1305"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1305"
-generated_at: "2026-11-23T21:25:44.054Z"
+generated_at: "2026-12-20T13:12:24.709Z"
 status: "active"
 ---
 

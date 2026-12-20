@@ -3,9 +3,9 @@ title: "Section 6403 - Overpayment of installment"
 usc_title: 26
 usc_section: "6403"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6403"
-generated_at: "2026-11-23T21:26:06.858Z"
+generated_at: "2026-12-20T13:12:42.712Z"
 status: "active"
 ---
 

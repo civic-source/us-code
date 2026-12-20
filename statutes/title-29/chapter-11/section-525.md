@@ -3,9 +3,9 @@ title: "Section 525 - Service of process"
 usc_title: 29
 usc_section: "525"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 525"
-generated_at: "2026-11-23T21:26:02.183Z"
+generated_at: "2026-12-20T13:12:38.754Z"
 status: "active"
 ---
 

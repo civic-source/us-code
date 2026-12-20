@@ -3,9 +3,9 @@ title: "Section 425a - Eligibility of transferred lands owned by States, etc., f
 usc_title: 43
 usc_section: "425a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 425a"
-generated_at: "2026-11-23T21:26:19.780Z"
+generated_at: "2026-12-20T13:12:52.479Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 282d - Federal Reserve banks as depositories"
 usc_title: 22
 usc_section: "282d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 282d"
-generated_at: "2026-11-23T21:25:58.352Z"
+generated_at: "2026-12-20T13:12:34.763Z"
 status: "active"
 ---
 

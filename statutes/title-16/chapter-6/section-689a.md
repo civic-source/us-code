@@ -3,9 +3,9 @@ title: "Section 689a - Other uses of land permitted in Tahquitz National Game Pr
 usc_title: 16
 usc_section: "689a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 689a"
-generated_at: "2026-11-23T21:25:51.723Z"
+generated_at: "2026-12-20T13:12:29.365Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 539 - Counterintelligence official reception and representation 
 usc_title: 28
 usc_section: "539"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 539"
-generated_at: "2026-11-23T21:26:01.055Z"
+generated_at: "2026-12-20T13:12:37.438Z"
 status: "active"
 ---
 

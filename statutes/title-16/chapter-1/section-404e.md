@@ -3,9 +3,9 @@ title: "Section 404e - Donations of money; acquisition of title to lands"
 usc_title: 16
 usc_section: "404e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 404e"
-generated_at: "2026-11-23T21:25:51.427Z"
+generated_at: "2026-12-20T13:12:29.078Z"
 status: "active"
 ---
 

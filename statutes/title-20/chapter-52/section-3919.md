@@ -3,9 +3,9 @@ title: "Section 3919 - Special consideration of underrepresented and underserved
 usc_title: 20
 usc_section: "3919"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3919"
-generated_at: "2026-11-23T21:25:47.425Z"
+generated_at: "2026-12-20T13:12:27.422Z"
 status: "active"
 ---
 

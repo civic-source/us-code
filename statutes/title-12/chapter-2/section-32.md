@@ -3,9 +3,9 @@ title: "Section 32 - Liabilities and suits as affected by change of name or loca
 usc_title: 12
 usc_section: "32"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 32"
-generated_at: "2026-11-23T21:25:36.764Z"
+generated_at: "2026-12-20T13:12:19.952Z"
 status: "active"
 ---
 

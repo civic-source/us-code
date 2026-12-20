@@ -3,9 +3,9 @@ title: "Section 1213 - Conflict with other laws"
 usc_title: 45
 usc_section: "1213"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1213"
-generated_at: "2026-11-23T21:26:19.241Z"
+generated_at: "2026-12-20T13:13:01.749Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1512 - Loan size limitation"
 usc_title: 30
 usc_section: "1512"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1512"
-generated_at: "2026-11-23T21:26:00.440Z"
+generated_at: "2026-12-20T13:12:36.945Z"
 status: "active"
 ---
 

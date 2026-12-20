@@ -3,9 +3,9 @@ title: "Section 510d - Authorization of appropriations"
 usc_title: 43
 usc_section: "510d"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 510d"
-generated_at: "2026-11-23T21:26:19.789Z"
+generated_at: "2026-12-20T13:12:52.490Z"
 status: "active"
 ---
 

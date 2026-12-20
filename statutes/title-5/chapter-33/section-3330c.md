@@ -3,9 +3,9 @@ title: "Section 3330c - Preference eligibles; remedy"
 usc_title: 5
 usc_section: "3330c"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3330c"
-generated_at: "2026-11-23T21:25:23.155Z"
+generated_at: "2026-12-20T13:12:08.244Z"
 status: "active"
 ---
 

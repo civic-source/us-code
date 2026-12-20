@@ -3,9 +3,9 @@ title: "Section 1644c - Ownership of claims by nationals"
 usc_title: 22
 usc_section: "1644c"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1644c"
-generated_at: "2026-11-23T21:25:58.410Z"
+generated_at: "2026-12-20T13:12:34.853Z"
 status: "active"
 ---
 

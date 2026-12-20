@@ -3,9 +3,9 @@ title: "Section 2810 - Disclaimer"
 usc_title: 16
 usc_section: "2810"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2810"
-generated_at: "2026-11-23T21:25:51.956Z"
+generated_at: "2026-12-20T13:12:29.647Z"
 status: "active"
 ---
 

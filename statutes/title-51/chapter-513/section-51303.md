@@ -3,9 +3,9 @@ title: "Section 51303 - Asteroid resource and space resource rights"
 usc_title: 51
 usc_section: "51303"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 51303"
-generated_at: "2026-11-23T21:26:42.556Z"
+generated_at: "2026-12-20T13:13:09.561Z"
 status: "active"
 ---
 

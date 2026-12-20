@@ -3,9 +3,9 @@ title: "Section 46a - Employment of aliens by Secretary"
 usc_title: 20
 usc_section: "46a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 46a"
-generated_at: "2026-11-23T21:25:46.913Z"
+generated_at: "2026-12-20T13:12:27.066Z"
 status: "active"
 ---
 

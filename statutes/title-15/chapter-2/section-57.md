@@ -3,9 +3,9 @@ title: "Section 57 - Separability clause"
 usc_title: 15
 usc_section: "57"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 57"
-generated_at: "2026-11-23T21:25:39.485Z"
+generated_at: "2026-12-20T13:12:21.790Z"
 status: "active"
 ---
 
