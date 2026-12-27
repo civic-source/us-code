@@ -3,9 +3,9 @@ title: "Section 171 - Repealed. Pub. L. 90–620, § 3, Oct. 22, 1968, 82 Stat. 
 usc_title: 15
 usc_section: "171"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 171"
-generated_at: "2026-12-27T14:20:39.084Z"
+generated_at: "2026-12-27T14:21:58.418Z"
 status: "repealed"
 ---
 

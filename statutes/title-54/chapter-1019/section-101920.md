@@ -3,9 +3,9 @@ title: "Section 101920 - Contracting for services"
 usc_title: 54
 usc_section: "101920"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101920"
-generated_at: "2026-12-27T14:21:23.471Z"
+generated_at: "2026-12-27T14:22:43.575Z"
 status: "active"
 ---
 

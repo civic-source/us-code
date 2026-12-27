@@ -3,9 +3,9 @@ title: "Section 206 - Uniform clauses and regulations"
 usc_title: 35
 usc_section: "206"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 206"
-generated_at: "2026-12-27T14:21:00.123Z"
+generated_at: "2026-12-27T14:22:18.173Z"
 status: "active"
 ---
 

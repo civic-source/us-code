@@ -3,9 +3,9 @@ title: "Section 3283 - Offenses against children"
 usc_title: 18
 usc_section: "3283"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3283"
-generated_at: "2026-12-27T14:20:43.044Z"
+generated_at: "2026-12-27T14:22:01.827Z"
 status: "active"
 ---
 

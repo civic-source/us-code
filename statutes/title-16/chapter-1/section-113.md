@@ -3,9 +3,9 @@ title: "Section 113 - Examinations, excavations, and gathering objects of intere
 usc_title: 16
 usc_section: "113"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 113"
-generated_at: "2026-12-27T14:20:45.429Z"
+generated_at: "2026-12-27T14:22:04.618Z"
 status: "active"
 ---
 

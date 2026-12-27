@@ -3,9 +3,9 @@ title: "Section 2285a - Acquisition of obligations involving loan guarantees for
 usc_title: 12
 usc_section: "2285a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2285a"
-generated_at: "2026-12-27T14:20:40.954Z"
+generated_at: "2026-12-27T14:21:57.073Z"
 status: "active"
 ---
 

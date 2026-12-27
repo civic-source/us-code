@@ -3,9 +3,9 @@ title: "Section 452 - Taking shellfish or otherwise interfering with navigation 
 usc_title: 33
 usc_section: "452"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 452"
-generated_at: "2026-12-27T14:21:00.701Z"
+generated_at: "2026-12-27T14:22:19.391Z"
 status: "active"
 ---
 

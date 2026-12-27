@@ -3,9 +3,9 @@ title: "Section 255 - Three-judge trials"
 usc_title: 28
 usc_section: "255"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 255"
-generated_at: "2026-12-27T14:20:54.169Z"
+generated_at: "2026-12-27T14:22:12.349Z"
 status: "active"
 ---
 

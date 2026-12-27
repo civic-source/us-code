@@ -3,9 +3,9 @@ title: "Section 159 - Representatives and elections"
 usc_title: 29
 usc_section: "159"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 159"
-generated_at: "2026-12-27T14:20:55.144Z"
+generated_at: "2026-12-27T14:22:13.194Z"
 status: "active"
 ---
 

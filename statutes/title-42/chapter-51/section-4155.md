@@ -3,9 +3,9 @@ title: "Section 4155 - Effective date of standards"
 usc_title: 42
 usc_section: "4155"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4155"
-generated_at: "2026-12-27T14:21:14.417Z"
+generated_at: "2026-12-27T14:22:35.739Z"
 status: "active"
 ---
 

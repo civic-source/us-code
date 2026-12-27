@@ -3,9 +3,9 @@ title: "Section 712 - Foreign governments: detail to assist"
 usc_title: 10
 usc_section: "712"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 712"
-generated_at: "2026-12-27T14:20:34.939Z"
+generated_at: "2026-12-27T14:21:52.962Z"
 status: "active"
 ---
 

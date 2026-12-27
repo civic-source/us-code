@@ -3,9 +3,9 @@ title: "Section 3132 - Definitions and exclusions"
 usc_title: 5
 usc_section: "3132"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3132"
-generated_at: "2026-12-27T14:20:28.025Z"
+generated_at: "2026-12-27T14:21:46.144Z"
 status: "active"
 ---
 

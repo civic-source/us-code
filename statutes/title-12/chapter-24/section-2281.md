@@ -3,9 +3,9 @@ title: "Section 2281 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "2281"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2281"
-generated_at: "2026-12-27T14:20:40.954Z"
+generated_at: "2026-12-27T14:21:57.073Z"
 status: "active"
 ---
 

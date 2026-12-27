@@ -3,9 +3,9 @@ title: "Section 384 - Filing date"
 usc_title: 35
 usc_section: "384"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 384"
-generated_at: "2026-12-27T14:21:00.137Z"
+generated_at: "2026-12-27T14:22:18.187Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 453 - Regulations for navigation of Ambrose Channel; exclusion o
 usc_title: 33
 usc_section: "453"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 453"
-generated_at: "2026-12-27T14:21:00.701Z"
+generated_at: "2026-12-27T14:22:19.392Z"
 status: "active"
 ---
 

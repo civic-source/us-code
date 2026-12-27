@@ -3,9 +3,9 @@ title: "Section 6009 - Enforcement"
 usc_title: 22
 usc_section: "6009"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6009"
-generated_at: "2026-12-27T14:20:52.388Z"
+generated_at: "2026-12-27T14:22:10.236Z"
 status: "active"
 ---
 

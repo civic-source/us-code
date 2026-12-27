@@ -3,9 +3,9 @@ title: "Section 2103 - Superintendence of the merchant marine"
 usc_title: 46
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 2103"
-generated_at: "2026-12-27T14:21:18.843Z"
+generated_at: "2026-12-27T14:22:40.156Z"
 status: "active"
 ---
 

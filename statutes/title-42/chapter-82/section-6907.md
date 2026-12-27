@@ -3,9 +3,9 @@ title: "Section 6907 - Solid waste management information and guidelines"
 usc_title: 42
 usc_section: "6907"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6907"
-generated_at: "2026-12-27T14:21:14.632Z"
+generated_at: "2026-12-27T14:22:35.961Z"
 status: "active"
 ---
 

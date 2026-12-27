@@ -3,9 +3,9 @@ title: "Section 6 - Repealed. Pub. L. 92–152, § 3, Nov. 5, 1971, 85 Stat. 419
 usc_title: 21
 usc_section: "6"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 6"
-generated_at: "2026-12-27T14:20:49.299Z"
+generated_at: "2026-12-27T14:22:08.211Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1883 - Insurance rates; report to Congress"
 usc_title: 12
 usc_section: "1883"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1883"
-generated_at: "2026-12-27T14:20:40.913Z"
+generated_at: "2026-12-27T14:21:57.032Z"
 status: "active"
 ---
 

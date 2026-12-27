@@ -3,9 +3,9 @@ title: "Section 5031 - Definitions"
 usc_title: 18
 usc_section: "5031"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5031"
-generated_at: "2026-12-27T14:20:43.096Z"
+generated_at: "2026-12-27T14:22:01.876Z"
 status: "active"
 ---
 

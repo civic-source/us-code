@@ -3,9 +3,9 @@ title: "Section 1712 - Repealed. Pub. L. 115–271, title VIII, § 8202(b)(2), O
 usc_title: 21
 usc_section: "1712"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1712"
-generated_at: "2026-12-27T14:20:49.534Z"
+generated_at: "2026-12-27T14:22:08.446Z"
 status: "repealed"
 ---
 

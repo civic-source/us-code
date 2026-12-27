@@ -3,9 +3,9 @@ title: "Section 1208 - Pipeline security and incident recovery plan"
 usc_title: 6
 usc_section: "1208"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 1208"
-generated_at: "2026-12-27T14:20:29.910Z"
+generated_at: "2026-12-27T14:21:48.037Z"
 status: "active"
 ---
 

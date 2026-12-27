@@ -3,9 +3,9 @@ title: "Section 3007 - Perishable personal property"
 usc_title: 28
 usc_section: "3007"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3007"
-generated_at: "2026-12-27T14:20:54.330Z"
+generated_at: "2026-12-27T14:22:12.501Z"
 status: "active"
 ---
 

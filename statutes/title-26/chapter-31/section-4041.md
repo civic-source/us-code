@@ -3,9 +3,9 @@ title: "Section 4041 - Imposition of tax"
 usc_title: 26
 usc_section: "4041"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4041"
-generated_at: "2026-12-27T14:20:58.382Z"
+generated_at: "2026-12-27T14:22:16.500Z"
 status: "active"
 ---
 

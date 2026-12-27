@@ -3,9 +3,9 @@ title: "Section 1623 - Authorization of appropriations; allotments to States"
 usc_title: 7
 usc_section: "1623"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1623"
-generated_at: "2026-12-27T14:20:31.694Z"
+generated_at: "2026-12-27T14:21:49.383Z"
 status: "active"
 ---
 

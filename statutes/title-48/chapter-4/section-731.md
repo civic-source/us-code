@@ -3,9 +3,9 @@ title: "Section 731 - Territory included under name Puerto Rico"
 usc_title: 48
 usc_section: "731"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 731"
-generated_at: "2026-12-27T14:21:18.265Z"
+generated_at: "2026-12-27T14:22:39.633Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1931 - Repealed. Pub. L. 104–127, title VII, § 746, Apr. 4, 1
 usc_title: 7
 usc_section: "1931"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1931"
-generated_at: "2026-12-27T14:20:31.745Z"
+generated_at: "2026-12-27T14:21:49.434Z"
 status: "repealed"
 ---
 

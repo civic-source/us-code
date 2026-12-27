@@ -3,9 +3,9 @@ title: "Section 10243 - Appropriate congressional committees defined"
 usc_title: 22
 usc_section: "10243"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10243"
-generated_at: "2026-12-27T14:20:52.537Z"
+generated_at: "2026-12-27T14:22:10.382Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 285g - Availability of applicable accounts of House"
 usc_title: 2
 usc_section: "285g"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 285g"
-generated_at: "2026-12-27T14:20:26.964Z"
+generated_at: "2026-12-27T14:21:45.067Z"
 status: "active"
 ---
 

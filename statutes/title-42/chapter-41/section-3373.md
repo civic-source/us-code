@@ -3,9 +3,9 @@ title: "Section 3373 - Repealed. Pub. L. 91–609, title V, § 503(6), Dec. 31, 
 usc_title: 42
 usc_section: "3373"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3373"
-generated_at: "2026-12-27T14:21:14.361Z"
+generated_at: "2026-12-27T14:22:35.686Z"
 status: "repealed"
 ---
 

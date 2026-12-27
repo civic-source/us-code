@@ -3,9 +3,9 @@ title: "Section 10309 - Post Data Pilot Program"
 usc_title: 22
 usc_section: "10309"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10309"
-generated_at: "2026-12-27T14:20:52.539Z"
+generated_at: "2026-12-27T14:22:10.384Z"
 status: "active"
 ---
 

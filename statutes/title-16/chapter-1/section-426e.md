@@ -3,9 +3,9 @@ title: "Section 426e - Lands acquired declared national battlefield; name"
 usc_title: 16
 usc_section: "426e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 426e"
-generated_at: "2026-12-27T14:20:45.533Z"
+generated_at: "2026-12-27T14:22:04.723Z"
 status: "active"
 ---
 

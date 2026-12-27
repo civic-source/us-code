@@ -3,9 +3,9 @@ title: "Section 10302 - Shipping articles agreements"
 usc_title: 46
 usc_section: "10302"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10302"
-generated_at: "2026-12-27T14:21:18.896Z"
+generated_at: "2026-12-27T14:22:40.208Z"
 status: "active"
 ---
 

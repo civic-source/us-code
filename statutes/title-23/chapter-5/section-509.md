@@ -3,9 +3,9 @@ title: "Section 509 - Repealed. Pub. L. 112–141, div. E, title II, § 52008(a)
 usc_title: 23
 usc_section: "509"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 509"
-generated_at: "2026-12-27T14:20:49.967Z"
+generated_at: "2026-12-27T14:22:07.729Z"
 status: "repealed"
 ---
 

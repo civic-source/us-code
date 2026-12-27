@@ -3,9 +3,9 @@ title: "Section 1231c - Advice, counsel, and technical assistance"
 usc_title: 20
 usc_section: "1231c"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1231c"
-generated_at: "2026-12-27T14:20:47.232Z"
+generated_at: "2026-12-27T14:22:03.157Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5322 - Criminal penalties"
 usc_title: 31
 usc_section: "5322"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5322"
-generated_at: "2026-12-27T14:21:01.563Z"
+generated_at: "2026-12-27T14:22:18.812Z"
 status: "active"
 ---
 

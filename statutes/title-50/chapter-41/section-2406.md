@@ -3,9 +3,9 @@ title: "Section 2406 - Deputy Administrator for Naval Reactors"
 usc_title: 50
 usc_section: "2406"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2406"
-generated_at: "2026-12-27T14:21:21.588Z"
+generated_at: "2026-12-27T14:22:38.757Z"
 status: "active"
 ---
 

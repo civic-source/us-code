@@ -3,9 +3,9 @@ title: "Section 4882 - Industrial mobilization: orders; priorities; possession o
 usc_title: 10
 usc_section: "4882"
 chapter: 385
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4882"
-generated_at: "2026-12-27T14:20:35.606Z"
+generated_at: "2026-12-27T14:21:53.606Z"
 status: "active"
 ---
 

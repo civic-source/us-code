@@ -3,9 +3,9 @@ title: "Section 1558 - Availability of funds following resolution of a formal pr
 usc_title: 31
 usc_section: "1558"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1558"
-generated_at: "2026-12-27T14:21:01.475Z"
+generated_at: "2026-12-27T14:22:18.722Z"
 status: "active"
 ---
 

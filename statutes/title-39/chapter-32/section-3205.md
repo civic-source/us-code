@@ -3,9 +3,9 @@ title: "Section 3205 - Accounting for penalty covers"
 usc_title: 39
 usc_section: "3205"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3205"
-generated_at: "2026-12-27T14:21:05.306Z"
+generated_at: "2026-12-27T14:22:24.274Z"
 status: "active"
 ---
 

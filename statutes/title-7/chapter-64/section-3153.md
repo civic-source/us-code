@@ -3,9 +3,9 @@ title: "Section 3153 - National Agricultural Science Award"
 usc_title: 7
 usc_section: "3153"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3153"
-generated_at: "2026-12-27T14:20:31.876Z"
+generated_at: "2026-12-27T14:21:49.565Z"
 status: "active"
 ---
 

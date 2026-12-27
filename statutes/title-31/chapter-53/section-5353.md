@@ -3,9 +3,9 @@ title: "Section 5353 - Information collection and dissemination with respect to 
 usc_title: 31
 usc_section: "5353"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5353"
-generated_at: "2026-12-27T14:21:01.572Z"
+generated_at: "2026-12-27T14:22:18.818Z"
 status: "active"
 ---
 

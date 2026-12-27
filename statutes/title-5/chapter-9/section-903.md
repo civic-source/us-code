@@ -3,9 +3,9 @@ title: "Section 903 - Reorganization plans"
 usc_title: 5
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 903"
-generated_at: "2026-12-27T14:20:27.982Z"
+generated_at: "2026-12-27T14:21:46.108Z"
 status: "active"
 ---
 

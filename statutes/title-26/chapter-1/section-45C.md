@@ -3,9 +3,9 @@ title: "Section 45C - Clinical testing expenses for certain drugs for rare disea
 usc_title: 26
 usc_section: "45C"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45C"
-generated_at: "2026-12-27T14:20:57.639Z"
+generated_at: "2026-12-27T14:22:15.735Z"
 status: "active"
 ---
 

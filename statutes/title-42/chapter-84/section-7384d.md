@@ -3,9 +3,9 @@ title: "Section 7384d - Establishment of Energy Employees Occupational Illness C
 usc_title: 42
 usc_section: "7384d"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7384d"
-generated_at: "2026-12-27T14:21:14.678Z"
+generated_at: "2026-12-27T14:22:36.009Z"
 status: "active"
 ---
 

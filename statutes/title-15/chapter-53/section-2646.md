@@ -3,9 +3,9 @@ title: "Section 2646 - Contractor and laboratory accreditation"
 usc_title: 15
 usc_section: "2646"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2646"
-generated_at: "2026-12-27T14:20:39.410Z"
+generated_at: "2026-12-27T14:21:58.729Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40903 - Established Program to Stimulate Competitive Research—
 usc_title: 51
 usc_section: "40903"
 chapter: 409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40903"
-generated_at: "2026-12-27T14:21:23.150Z"
+generated_at: "2026-12-27T14:22:43.766Z"
 status: "active"
 ---
 

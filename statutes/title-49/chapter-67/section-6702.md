@@ -3,9 +3,9 @@ title: "Section 6702 - Local and regional project assistance"
 usc_title: 49
 usc_section: "6702"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 6702"
-generated_at: "2026-12-27T14:21:20.252Z"
+generated_at: "2026-12-27T14:22:41.592Z"
 status: "active"
 ---
 

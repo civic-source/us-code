@@ -3,9 +3,9 @@ title: "Section 8122 - Authority to procure and dispose of property and to negot
 usc_title: 38
 usc_section: "8122"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8122"
-generated_at: "2026-12-27T14:21:05.112Z"
+generated_at: "2026-12-27T14:22:23.396Z"
 status: "active"
 ---
 

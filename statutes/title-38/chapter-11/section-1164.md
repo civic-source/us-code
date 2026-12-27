@@ -3,9 +3,9 @@ title: "Section 1164 - Presumptions of service-connection for Coronavirus Diseas
 usc_title: 38
 usc_section: "1164"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1164"
-generated_at: "2026-12-27T14:21:04.780Z"
+generated_at: "2026-12-27T14:22:23.047Z"
 status: "active"
 ---
 

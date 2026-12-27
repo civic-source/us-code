@@ -3,9 +3,9 @@ title: "Section 9160 - Repealed. Pub. L. 118–159, div. A, title V, § 509D(a),
 usc_title: 10
 usc_section: "9160"
 chapter: 915
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9160"
-generated_at: "2026-12-27T14:20:35.822Z"
+generated_at: "2026-12-27T14:21:53.818Z"
 status: "repealed"
 ---
 

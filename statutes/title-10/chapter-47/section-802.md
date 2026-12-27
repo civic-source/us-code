@@ -3,9 +3,9 @@ title: "Section 802 - Art. 2. Persons subject to this chapter"
 usc_title: 10
 usc_section: "802"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 802"
-generated_at: "2026-12-27T14:20:34.952Z"
+generated_at: "2026-12-27T14:21:52.974Z"
 status: "active"
 ---
 

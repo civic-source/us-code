@@ -3,9 +3,9 @@ title: "Section 3771 - Findings and purpose"
 usc_title: 16
 usc_section: "3771"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3771"
-generated_at: "2026-12-27T14:20:46.012Z"
+generated_at: "2026-12-27T14:22:05.228Z"
 status: "active"
 ---
 

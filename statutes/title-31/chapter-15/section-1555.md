@@ -3,9 +3,9 @@ title: "Section 1555 - Closing of appropriation accounts available for indefinit
 usc_title: 31
 usc_section: "1555"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1555"
-generated_at: "2026-12-27T14:21:01.474Z"
+generated_at: "2026-12-27T14:22:18.721Z"
 status: "active"
 ---
 

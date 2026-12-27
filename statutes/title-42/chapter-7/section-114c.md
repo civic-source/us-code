@@ -3,9 +3,9 @@ title: "Section 114c - Manufacturer discount program"
 usc_title: 42
 usc_section: "114c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 114c"
-generated_at: "2026-12-27T14:21:13.734Z"
+generated_at: "2026-12-27T14:22:35.042Z"
 status: "active"
 ---
 

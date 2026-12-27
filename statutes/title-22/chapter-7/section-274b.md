@@ -3,9 +3,9 @@ title: "Section 274b - Cooperation of Federal and non-Federal departments, agenc
 usc_title: 22
 usc_section: "274b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 274b"
-generated_at: "2026-12-27T14:20:51.917Z"
+generated_at: "2026-12-27T14:22:09.787Z"
 status: "active"
 ---
 

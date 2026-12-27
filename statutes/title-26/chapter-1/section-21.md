@@ -3,9 +3,9 @@ title: "Section 21 - Expenses for household and dependent care services necessar
 usc_title: 26
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 21"
-generated_at: "2026-12-27T14:20:57.580Z"
+generated_at: "2026-12-27T14:22:15.672Z"
 status: "active"
 ---
 

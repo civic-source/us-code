@@ -3,9 +3,9 @@ title: "Section 923 - Identification of reallocable frequencies"
 usc_title: 47
 usc_section: "923"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 923"
-generated_at: "2026-12-27T14:21:18.052Z"
+generated_at: "2026-12-27T14:22:39.417Z"
 status: "active"
 ---
 

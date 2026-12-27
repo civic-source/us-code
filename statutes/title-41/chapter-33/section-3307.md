@@ -3,9 +3,9 @@ title: "Section 3307 - Preference for commercial products and commercial service
 usc_title: 41
 usc_section: "3307"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3307"
-generated_at: "2026-12-27T14:21:07.115Z"
+generated_at: "2026-12-27T14:22:28.300Z"
 status: "active"
 ---
 

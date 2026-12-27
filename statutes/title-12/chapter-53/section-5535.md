@@ -3,9 +3,9 @@ title: "Section 5535 - Private Education Loan Ombudsman"
 usc_title: 12
 usc_section: "5535"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5535"
-generated_at: "2026-12-27T14:20:41.091Z"
+generated_at: "2026-12-27T14:21:57.193Z"
 status: "active"
 ---
 

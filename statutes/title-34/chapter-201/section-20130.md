@@ -3,9 +3,9 @@ title: "Section 20130 - Study and reports on barriers to survivors’ economic s
 usc_title: 34
 usc_section: "20130"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20130"
-generated_at: "2026-12-27T14:21:02.044Z"
+generated_at: "2026-12-27T14:22:20.133Z"
 status: "active"
 ---
 

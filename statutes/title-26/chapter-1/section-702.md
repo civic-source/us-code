@@ -3,9 +3,9 @@ title: "Section 702 - Income and credits of partner"
 usc_title: 26
 usc_section: "702"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 702"
-generated_at: "2026-12-27T14:20:58.085Z"
+generated_at: "2026-12-27T14:22:16.206Z"
 status: "active"
 ---
 

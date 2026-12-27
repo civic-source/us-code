@@ -3,9 +3,9 @@ title: "Section 5501 - National Intermodal Transportation System policy"
 usc_title: 49
 usc_section: "5501"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5501"
-generated_at: "2026-12-27T14:21:20.242Z"
+generated_at: "2026-12-27T14:22:41.582Z"
 status: "active"
 ---
 

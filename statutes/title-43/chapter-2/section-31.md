@@ -3,9 +3,9 @@ title: "Section 31 - Director of United States Geological Survey"
 usc_title: 43
 usc_section: "31"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 31"
-generated_at: "2026-12-27T14:21:15.861Z"
+generated_at: "2026-12-27T14:22:28.888Z"
 status: "active"
 ---
 

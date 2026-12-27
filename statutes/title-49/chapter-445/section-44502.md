@@ -3,9 +3,9 @@ title: "Section 44502 - General facilities and personnel authority"
 usc_title: 49
 usc_section: "44502"
 chapter: 445
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44502"
-generated_at: "2026-12-27T14:21:20.530Z"
+generated_at: "2026-12-27T14:22:41.876Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 140707 - Restrictions"
 usc_title: 36
 usc_section: "140707"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140707"
-generated_at: "2026-12-27T14:21:03.914Z"
+generated_at: "2026-12-27T14:22:21.749Z"
 status: "active"
 ---
 

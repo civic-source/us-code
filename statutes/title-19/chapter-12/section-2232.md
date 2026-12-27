@@ -3,9 +3,9 @@ title: "Section 2232 - Independent budget and authorization of appropriations"
 usc_title: 19
 usc_section: "2232"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2232"
-generated_at: "2026-12-27T14:20:44.051Z"
+generated_at: "2026-12-27T14:22:00.931Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9561 - Establishment"
 usc_title: 20
 usc_section: "9561"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9561"
-generated_at: "2026-12-27T14:20:47.434Z"
+generated_at: "2026-12-27T14:22:03.369Z"
 status: "active"
 ---
 

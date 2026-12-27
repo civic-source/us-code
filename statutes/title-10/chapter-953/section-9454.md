@@ -3,9 +3,9 @@ title: "Section 9454 - Buildings and grounds: buildings for religious worship"
 usc_title: 10
 usc_section: "9454"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9454"
-generated_at: "2026-12-27T14:20:35.844Z"
+generated_at: "2026-12-27T14:21:53.842Z"
 status: "active"
 ---
 

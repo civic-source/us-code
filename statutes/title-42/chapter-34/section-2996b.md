@@ -3,9 +3,9 @@ title: "Section 2996b - Legal Services Corporation"
 usc_title: 42
 usc_section: "2996b"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2996b"
-generated_at: "2026-12-27T14:21:14.299Z"
+generated_at: "2026-12-27T14:22:35.621Z"
 status: "active"
 ---
 

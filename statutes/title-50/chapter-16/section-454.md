@@ -3,9 +3,9 @@ title: "Section 454 - Repealed. Pub. L. 101–510, div. A, title XIII, § 1303(a
 usc_title: 50
 usc_section: "454"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 454"
-generated_at: "2026-12-27T14:21:21.488Z"
+generated_at: "2026-12-27T14:22:38.648Z"
 status: "repealed"
 ---
 

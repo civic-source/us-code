@@ -3,9 +3,9 @@ title: "Section 2465 - Repealed. Pub. L. 105–362, title XI, § 1101(f), Nov. 1
 usc_title: 42
 usc_section: "2465"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2465"
-generated_at: "2026-12-27T14:21:14.279Z"
+generated_at: "2026-12-27T14:22:35.601Z"
 status: "repealed"
 ---
 

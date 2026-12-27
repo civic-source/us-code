@@ -3,9 +3,9 @@ title: "Section 3192 - Definitions"
 usc_title: 29
 usc_section: "3192"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3192"
-generated_at: "2026-12-27T14:20:55.363Z"
+generated_at: "2026-12-27T14:22:13.427Z"
 status: "active"
 ---
 

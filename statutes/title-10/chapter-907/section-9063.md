@@ -3,9 +3,9 @@ title: "Section 9063 - Designation: officers to perform certain professional fun
 usc_title: 10
 usc_section: "9063"
 chapter: 907
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9063"
-generated_at: "2026-12-27T14:20:35.815Z"
+generated_at: "2026-12-27T14:21:53.812Z"
 status: "active"
 ---
 

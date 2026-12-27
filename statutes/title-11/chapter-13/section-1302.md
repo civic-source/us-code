@@ -3,9 +3,9 @@ title: "Section 1302 - Trustee"
 usc_title: 11
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1302"
-generated_at: "2026-12-27T14:20:37.470Z"
+generated_at: "2026-12-27T14:21:55.752Z"
 status: "active"
 ---
 

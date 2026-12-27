@@ -3,9 +3,9 @@ title: "Section 284 - Eradication and control of undesirable species and subspec
 usc_title: 7
 usc_section: "284"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 284"
-generated_at: "2026-12-27T14:20:31.548Z"
+generated_at: "2026-12-27T14:21:49.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 427j - Repealed. Aug. 11, 1955, ch. 790, § 2, 69 Stat. 674"
 usc_title: 7
 usc_section: "427j"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 427j"
-generated_at: "2026-12-27T14:20:31.561Z"
+generated_at: "2026-12-27T14:21:49.252Z"
 status: "repealed"
 ---
 

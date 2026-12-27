@@ -3,9 +3,9 @@ title: "Section 6726 - Failure to comply with information reporting requirements
 usc_title: 26
 usc_section: "6726"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6726"
-generated_at: "2026-12-27T14:20:58.655Z"
+generated_at: "2026-12-27T14:22:16.786Z"
 status: "active"
 ---
 

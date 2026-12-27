@@ -3,9 +3,9 @@ title: "Section 4370i - Regional liaisons for minority, tribal, and low-income c
 usc_title: 42
 usc_section: "4370i"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4370i"
-generated_at: "2026-12-27T14:21:14.432Z"
+generated_at: "2026-12-27T14:22:35.755Z"
 status: "active"
 ---
 

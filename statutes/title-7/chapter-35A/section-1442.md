@@ -3,9 +3,9 @@ title: "Section 1442 - Price support and acreage requirements for corn and other
 usc_title: 7
 usc_section: "1442"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1442"
-generated_at: "2026-12-27T14:20:31.653Z"
+generated_at: "2026-12-27T14:21:49.342Z"
 status: "active"
 ---
 

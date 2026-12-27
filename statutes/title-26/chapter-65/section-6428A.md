@@ -3,9 +3,9 @@ title: "Section 6428A - Additional 2020 recovery rebates for individuals"
 usc_title: 26
 usc_section: "6428A"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6428A"
-generated_at: "2026-12-27T14:20:58.610Z"
+generated_at: "2026-12-27T14:22:16.737Z"
 status: "active"
 ---
 

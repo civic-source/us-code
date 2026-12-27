@@ -3,9 +3,9 @@ title: "Section 197 - Compensation of employees"
 usc_title: 2
 usc_section: "197"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 197"
-generated_at: "2026-12-27T14:20:26.961Z"
+generated_at: "2026-12-27T14:21:45.064Z"
 status: "active"
 ---
 

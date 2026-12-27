@@ -3,9 +3,9 @@ title: "Section 101901 - Utility services"
 usc_title: 54
 usc_section: "101901"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101901"
-generated_at: "2026-12-27T14:21:23.469Z"
+generated_at: "2026-12-27T14:22:43.573Z"
 status: "active"
 ---
 

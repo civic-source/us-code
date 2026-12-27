@@ -3,9 +3,9 @@ title: "Section 1585 - Seizure, detention, transportation or sale of slaves"
 usc_title: 18
 usc_section: "1585"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1585"
-generated_at: "2026-12-27T14:20:42.947Z"
+generated_at: "2026-12-27T14:22:01.733Z"
 status: "active"
 ---
 

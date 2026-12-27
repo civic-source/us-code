@@ -3,9 +3,9 @@ title: "Section 1303 - Terms of agreement; required provisions"
 usc_title: 16
 usc_section: "1303"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1303"
-generated_at: "2026-12-27T14:20:45.871Z"
+generated_at: "2026-12-27T14:22:05.067Z"
 status: "active"
 ---
 

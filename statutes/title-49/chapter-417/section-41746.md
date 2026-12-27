@@ -3,9 +3,9 @@ title: "Section 41746 - Tracking service"
 usc_title: 49
 usc_section: "41746"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41746"
-generated_at: "2026-12-27T14:21:20.514Z"
+generated_at: "2026-12-27T14:22:41.859Z"
 status: "active"
 ---
 

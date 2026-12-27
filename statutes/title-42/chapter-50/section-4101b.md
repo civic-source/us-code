@@ -3,9 +3,9 @@ title: "Section 4101b - National Flood Mapping Program"
 usc_title: 42
 usc_section: "4101b"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4101b"
-generated_at: "2026-12-27T14:21:14.411Z"
+generated_at: "2026-12-27T14:22:35.733Z"
 status: "active"
 ---
 

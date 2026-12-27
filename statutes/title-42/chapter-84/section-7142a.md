@@ -3,9 +3,9 @@ title: "Section 7142a - Designation of American Museum of Science and Energy"
 usc_title: 42
 usc_section: "7142a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7142a"
-generated_at: "2026-12-27T14:21:14.659Z"
+generated_at: "2026-12-27T14:22:35.989Z"
 status: "active"
 ---
 

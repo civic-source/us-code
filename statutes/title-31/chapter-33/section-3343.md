@@ -3,9 +3,9 @@ title: "Section 3343 - Check forgery insurance fund"
 usc_title: 31
 usc_section: "3343"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3343"
-generated_at: "2026-12-27T14:21:01.493Z"
+generated_at: "2026-12-27T14:22:18.742Z"
 status: "active"
 ---
 

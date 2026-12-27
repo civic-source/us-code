@@ -3,9 +3,9 @@ title: "Section 854a - Service credit as deck officer or junior engineer for pro
 usc_title: 33
 usc_section: "854a"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 854a"
-generated_at: "2026-12-27T14:21:00.751Z"
+generated_at: "2026-12-27T14:22:19.438Z"
 status: "active"
 ---
 

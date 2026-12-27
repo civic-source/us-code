@@ -3,9 +3,9 @@ title: "Section 9461 - Policy on sexual harassment and sexual violence"
 usc_title: 10
 usc_section: "9461"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9461"
-generated_at: "2026-12-27T14:20:35.846Z"
+generated_at: "2026-12-27T14:21:53.843Z"
 status: "active"
 ---
 

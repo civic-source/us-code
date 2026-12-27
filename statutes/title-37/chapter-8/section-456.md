@@ -3,9 +3,9 @@ title: "Section 456 - Managed travel program refunds"
 usc_title: 37
 usc_section: "456"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 456"
-generated_at: "2026-12-27T14:21:03.456Z"
+generated_at: "2026-12-27T14:22:22.096Z"
 status: "active"
 ---
 

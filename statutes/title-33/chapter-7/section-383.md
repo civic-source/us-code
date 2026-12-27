@@ -3,9 +3,9 @@ title: "Section 383 - Resistance of pirates by merchant vessels"
 usc_title: 33
 usc_section: "383"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 383"
-generated_at: "2026-12-27T14:21:00.691Z"
+generated_at: "2026-12-27T14:22:19.377Z"
 status: "active"
 ---
 

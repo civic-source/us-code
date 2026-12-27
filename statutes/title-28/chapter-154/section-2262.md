@@ -3,9 +3,9 @@ title: "Section 2262 - Mandatory stay of execution; duration; limits on stays of
 usc_title: 28
 usc_section: "2262"
 chapter: 154
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2262"
-generated_at: "2026-12-27T14:20:54.308Z"
+generated_at: "2026-12-27T14:22:12.483Z"
 status: "active"
 ---
 

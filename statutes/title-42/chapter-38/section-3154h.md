@@ -3,9 +3,9 @@ title: "Section 3154h - Critical Supply Chain Site Development grant program"
 usc_title: 42
 usc_section: "3154h"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3154h"
-generated_at: "2026-12-27T14:21:14.354Z"
+generated_at: "2026-12-27T14:22:35.679Z"
 status: "active"
 ---
 

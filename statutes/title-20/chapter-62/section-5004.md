@@ -3,9 +3,9 @@ title: "Section 5004 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 2
 usc_title: 20
 usc_section: "5004"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5004"
-generated_at: "2026-12-27T14:20:47.327Z"
+generated_at: "2026-12-27T14:22:03.255Z"
 status: "repealed"
 ---
 

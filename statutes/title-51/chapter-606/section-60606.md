@@ -3,9 +3,9 @@ title: "Section 60606 - Space weather knowledge transfer and information exchang
 usc_title: 51
 usc_section: "60606"
 chapter: 606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 60606"
-generated_at: "2026-12-27T14:21:23.175Z"
+generated_at: "2026-12-27T14:22:43.794Z"
 status: "active"
 ---
 

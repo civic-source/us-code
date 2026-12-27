@@ -3,9 +3,9 @@ title: "Section 1769 - Separability; right to alter, amend, or repeal chapter"
 usc_title: 12
 usc_section: "1769"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1769"
-generated_at: "2026-12-27T14:20:40.821Z"
+generated_at: "2026-12-27T14:21:56.924Z"
 status: "active"
 ---
 

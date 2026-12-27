@@ -3,9 +3,9 @@ title: "Section 12642 - Coordination of substance abuse treatment and prevention
 usc_title: 34
 usc_section: "12642"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12642"
-generated_at: "2026-12-27T14:21:02.036Z"
+generated_at: "2026-12-27T14:22:20.126Z"
 status: "active"
 ---
 

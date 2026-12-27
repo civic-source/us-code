@@ -3,9 +3,9 @@ title: "Section 15841 - Energy-efficient appliances"
 usc_title: 42
 usc_section: "15841"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15841"
-generated_at: "2026-12-27T14:21:15.062Z"
+generated_at: "2026-12-27T14:22:36.383Z"
 status: "active"
 ---
 

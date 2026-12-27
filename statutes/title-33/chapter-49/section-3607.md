@@ -3,9 +3,9 @@ title: "Section 3607 - Public-private use policy"
 usc_title: 33
 usc_section: "3607"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3607"
-generated_at: "2026-12-27T14:21:00.935Z"
+generated_at: "2026-12-27T14:22:19.648Z"
 status: "active"
 ---
 

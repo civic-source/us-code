@@ -3,9 +3,9 @@ title: "Section 2101 - Senate Commission on Art"
 usc_title: 2
 usc_section: "2101"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2101"
-generated_at: "2026-12-27T14:20:27.065Z"
+generated_at: "2026-12-27T14:21:45.166Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 629 - Federal Judicial Center Foundation"
 usc_title: 28
 usc_section: "629"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 629"
-generated_at: "2026-12-27T14:20:54.231Z"
+generated_at: "2026-12-27T14:22:12.409Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 421 - Funds for foreign cryptologic support"
 usc_title: 10
 usc_section: "421"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 421"
-generated_at: "2026-12-27T14:20:34.871Z"
+generated_at: "2026-12-27T14:21:52.897Z"
 status: "active"
 ---
 

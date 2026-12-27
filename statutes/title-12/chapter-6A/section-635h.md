@@ -3,9 +3,9 @@ title: "Section 635h - Exemption from prohibition of section 955 of title 18"
 usc_title: 12
 usc_section: "635h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 635h"
-generated_at: "2026-12-27T14:20:40.666Z"
+generated_at: "2026-12-27T14:21:56.769Z"
 status: "active"
 ---
 

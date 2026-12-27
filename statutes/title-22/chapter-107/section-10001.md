@@ -3,9 +3,9 @@ title: "Section 10001 - Definitions"
 usc_title: 22
 usc_section: "10001"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10001"
-generated_at: "2026-12-27T14:20:52.533Z"
+generated_at: "2026-12-27T14:22:10.377Z"
 status: "active"
 ---
 

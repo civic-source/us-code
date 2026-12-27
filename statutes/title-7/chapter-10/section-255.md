@@ -3,9 +3,9 @@ title: "Section 255 - Jurisdiction and arbitration"
 usc_title: 7
 usc_section: "255"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 255"
-generated_at: "2026-12-27T14:20:31.547Z"
+generated_at: "2026-12-27T14:21:49.239Z"
 status: "active"
 ---
 

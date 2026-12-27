@@ -3,9 +3,9 @@ title: "Section 101915 - Protection of concessioner investment"
 usc_title: 54
 usc_section: "101915"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101915"
-generated_at: "2026-12-27T14:21:23.470Z"
+generated_at: "2026-12-27T14:22:43.574Z"
 status: "active"
 ---
 

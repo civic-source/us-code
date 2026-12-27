@@ -3,9 +3,9 @@ title: "Section 150411 - Records and inspection"
 usc_title: 36
 usc_section: "150411"
 chapter: 1504
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150411"
-generated_at: "2026-12-27T14:21:03.918Z"
+generated_at: "2026-12-27T14:22:21.752Z"
 status: "active"
 ---
 

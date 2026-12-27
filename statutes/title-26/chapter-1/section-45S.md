@@ -3,9 +3,9 @@ title: "Section 45S - Employer credit for paid family and medical leave"
 usc_title: 26
 usc_section: "45S"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45S"
-generated_at: "2026-12-27T14:20:57.649Z"
+generated_at: "2026-12-27T14:22:15.745Z"
 status: "active"
 ---
 

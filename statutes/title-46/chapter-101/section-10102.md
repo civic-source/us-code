@@ -3,9 +3,9 @@ title: "Section 10102 - Repealed. Pub. L. 103–206, title IV, § 422(c)(1), Dec
 usc_title: 46
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10102"
-generated_at: "2026-12-27T14:21:18.895Z"
+generated_at: "2026-12-27T14:22:40.207Z"
 status: "repealed"
 ---
 

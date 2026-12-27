@@ -3,9 +3,9 @@ title: "Section 1423g - Vacancies"
 usc_title: 48
 usc_section: "1423g"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1423g"
-generated_at: "2026-12-27T14:21:18.284Z"
+generated_at: "2026-12-27T14:22:39.657Z"
 status: "active"
 ---
 

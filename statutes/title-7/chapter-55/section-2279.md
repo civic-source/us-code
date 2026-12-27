@@ -3,9 +3,9 @@ title: "Section 2279 - Farming opportunities training and outreach"
 usc_title: 7
 usc_section: "2279"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2279"
-generated_at: "2026-12-27T14:20:31.848Z"
+generated_at: "2026-12-27T14:21:49.537Z"
 status: "active"
 ---
 

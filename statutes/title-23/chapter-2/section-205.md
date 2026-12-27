@@ -3,9 +3,9 @@ title: "Section 205 - Forest development roads and trails"
 usc_title: 23
 usc_section: "205"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 205"
-generated_at: "2026-12-27T14:20:49.931Z"
+generated_at: "2026-12-27T14:22:07.691Z"
 status: "active"
 ---
 

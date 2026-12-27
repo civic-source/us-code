@@ -3,9 +3,9 @@ title: "Section 1503 - Millimeter wave spectrum"
 usc_title: 47
 usc_section: "1503"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1503"
-generated_at: "2026-12-27T14:21:18.070Z"
+generated_at: "2026-12-27T14:22:39.432Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6613 - Functions of the Director"
 usc_title: 42
 usc_section: "6613"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6613"
-generated_at: "2026-12-27T14:21:14.614Z"
+generated_at: "2026-12-27T14:22:35.942Z"
 status: "active"
 ---
 

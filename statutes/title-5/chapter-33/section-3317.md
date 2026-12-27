@@ -3,9 +3,9 @@ title: "Section 3317 - Competitive service; certification using numerical rating
 usc_title: 5
 usc_section: "3317"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3317"
-generated_at: "2026-12-27T14:20:28.039Z"
+generated_at: "2026-12-27T14:21:46.157Z"
 status: "active"
 ---
 

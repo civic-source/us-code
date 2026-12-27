@@ -3,9 +3,9 @@ title: "Section 3211 - Repealed. Pub. L. 105–362, title VIII, § 801(a), Nov. 
 usc_title: 25
 usc_section: "3211"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3211"
-generated_at: "2026-12-27T14:20:50.549Z"
+generated_at: "2026-12-27T14:22:07.269Z"
 status: "repealed"
 ---
 

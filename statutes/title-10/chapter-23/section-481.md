@@ -3,9 +3,9 @@ title: "Section 481 - Racial and ethnic issues; gender issues: surveys"
 usc_title: 10
 usc_section: "481"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 481"
-generated_at: "2026-12-27T14:20:34.878Z"
+generated_at: "2026-12-27T14:21:52.904Z"
 status: "active"
 ---
 

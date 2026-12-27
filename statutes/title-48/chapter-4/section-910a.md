@@ -3,9 +3,9 @@ title: "Section 910a - Authorization of loans, conveyances, etc., by government 
 usc_title: 48
 usc_section: "910a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 910a"
-generated_at: "2026-12-27T14:21:18.271Z"
+generated_at: "2026-12-27T14:22:39.639Z"
 status: "active"
 ---
 

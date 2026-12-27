@@ -3,9 +3,9 @@ title: "Section 484d - Omitted"
 usc_title: 48
 usc_section: "484d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 484d"
-generated_at: "2026-12-27T14:21:18.262Z"
+generated_at: "2026-12-27T14:22:39.630Z"
 status: "omitted"
 ---
 

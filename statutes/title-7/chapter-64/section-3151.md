@@ -3,9 +3,9 @@ title: "Section 3151 - Grants to enhance research capacity in schools of veterin
 usc_title: 7
 usc_section: "3151"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3151"
-generated_at: "2026-12-27T14:20:31.875Z"
+generated_at: "2026-12-27T14:21:49.564Z"
 status: "active"
 ---
 

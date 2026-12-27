@@ -3,9 +3,9 @@ title: "Section 60n - Repealed. Pub. L. 104–1, title V, § 504(b), Jan. 23, 19
 usc_title: 2
 usc_section: "60n"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 60n"
-generated_at: "2026-12-27T14:20:26.929Z"
+generated_at: "2026-12-27T14:21:45.038Z"
 status: "repealed"
 ---
 

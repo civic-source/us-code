@@ -3,9 +3,9 @@ title: "Section 326 - Conduct of post-grant review"
 usc_title: 35
 usc_section: "326"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 326"
-generated_at: "2026-12-27T14:21:00.133Z"
+generated_at: "2026-12-27T14:22:18.183Z"
 status: "active"
 ---
 

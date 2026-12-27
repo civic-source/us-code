@@ -3,9 +3,9 @@ title: "Section 6002 - Statement of policy"
 usc_title: 22
 usc_section: "6002"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6002"
-generated_at: "2026-12-27T14:20:52.387Z"
+generated_at: "2026-12-27T14:22:10.235Z"
 status: "active"
 ---
 

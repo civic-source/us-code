@@ -3,9 +3,9 @@ title: "Section 200505 - State action"
 usc_title: 54
 usc_section: "200505"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200505"
-generated_at: "2026-12-27T14:21:23.493Z"
+generated_at: "2026-12-27T14:22:43.597Z"
 status: "active"
 ---
 

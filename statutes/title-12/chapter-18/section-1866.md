@@ -3,9 +3,9 @@ title: "Section 1866 - Services to nonstockholders or nonmembers"
 usc_title: 12
 usc_section: "1866"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1866"
-generated_at: "2026-12-27T14:20:40.913Z"
+generated_at: "2026-12-27T14:21:57.032Z"
 status: "active"
 ---
 

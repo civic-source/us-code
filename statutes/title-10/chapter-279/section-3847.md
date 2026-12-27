@@ -3,9 +3,9 @@ title: "Section 3847 - Defense Contract Audit Agency: annual report"
 usc_title: 10
 usc_section: "3847"
 chapter: 279
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3847"
-generated_at: "2026-12-27T14:20:35.516Z"
+generated_at: "2026-12-27T14:21:53.517Z"
 status: "active"
 ---
 

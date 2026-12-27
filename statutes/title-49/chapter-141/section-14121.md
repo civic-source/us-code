@@ -3,9 +3,9 @@ title: "Section 14121 - Definitions"
 usc_title: 49
 usc_section: "14121"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14121"
-generated_at: "2026-12-27T14:21:20.278Z"
+generated_at: "2026-12-27T14:22:41.619Z"
 status: "active"
 ---
 

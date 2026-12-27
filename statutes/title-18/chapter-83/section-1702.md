@@ -3,9 +3,9 @@ title: "Section 1702 - Obstruction of correspondence"
 usc_title: 18
 usc_section: "1702"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1702"
-generated_at: "2026-12-27T14:20:42.950Z"
+generated_at: "2026-12-27T14:22:01.736Z"
 status: "active"
 ---
 

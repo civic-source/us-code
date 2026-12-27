@@ -3,9 +3,9 @@ title: "Section 3123 - Repealed. Pub. L. 112–277, title III, § 310(a)(4)(A), 
 usc_title: 50
 usc_section: "3123"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3123"
-generated_at: "2026-12-27T14:21:21.648Z"
+generated_at: "2026-12-27T14:22:38.818Z"
 status: "repealed"
 ---
 

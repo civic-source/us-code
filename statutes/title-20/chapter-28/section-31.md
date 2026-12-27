@@ -3,9 +3,9 @@ title: "Section 31 - Statement of purpose"
 usc_title: 20
 usc_section: "31"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 31"
-generated_at: "2026-12-27T14:20:47.102Z"
+generated_at: "2026-12-27T14:22:03.002Z"
 status: "active"
 ---
 

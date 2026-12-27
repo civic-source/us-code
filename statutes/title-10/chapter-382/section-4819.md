@@ -3,9 +3,9 @@ title: "Section 4819 - Modernization of acquisition processes to ensure integrit
 usc_title: 10
 usc_section: "4819"
 chapter: 382
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4819"
-generated_at: "2026-12-27T14:20:35.592Z"
+generated_at: "2026-12-27T14:21:53.590Z"
 status: "active"
 ---
 

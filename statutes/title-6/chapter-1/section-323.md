@@ -3,9 +3,9 @@ title: "Section 323 - Guidance on how to prevent exposure to and release of PFAS
 usc_title: 6
 usc_section: "323"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 323"
-generated_at: "2026-12-27T14:20:29.839Z"
+generated_at: "2026-12-27T14:21:47.968Z"
 status: "active"
 ---
 

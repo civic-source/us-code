@@ -3,9 +3,9 @@ title: "Section 58106 - Concerted discriminatory activities"
 usc_title: 46
 usc_section: "58106"
 chapter: 581
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 58106"
-generated_at: "2026-12-27T14:21:19.027Z"
+generated_at: "2026-12-27T14:22:40.343Z"
 status: "active"
 ---
 

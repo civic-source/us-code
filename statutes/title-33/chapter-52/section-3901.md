@@ -3,9 +3,9 @@ title: "Section 3901 - Definitions"
 usc_title: 33
 usc_section: "3901"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3901"
-generated_at: "2026-12-27T14:21:00.940Z"
+generated_at: "2026-12-27T14:22:19.653Z"
 status: "active"
 ---
 

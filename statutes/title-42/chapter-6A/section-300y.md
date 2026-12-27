@@ -3,9 +3,9 @@ title: "Section 300y - Data infrastructure development"
 usc_title: 42
 usc_section: "300y"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300y"
-generated_at: "2026-12-27T14:21:13.189Z"
+generated_at: "2026-12-27T14:22:34.475Z"
 status: "active"
 ---
 

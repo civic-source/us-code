@@ -3,9 +3,9 @@ title: "Section 695r - Regulations by Secretary"
 usc_title: 16
 usc_section: "695r"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 695r"
-generated_at: "2026-12-27T14:20:45.730Z"
+generated_at: "2026-12-27T14:22:04.921Z"
 status: "active"
 ---
 

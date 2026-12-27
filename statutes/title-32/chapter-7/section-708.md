@@ -3,9 +3,9 @@ title: "Section 708 - Property and fiscal officers"
 usc_title: 32
 usc_section: "708"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 708"
-generated_at: "2026-12-27T14:20:59.967Z"
+generated_at: "2026-12-27T14:22:18.285Z"
 status: "active"
 ---
 

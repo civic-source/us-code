@@ -3,9 +3,9 @@ title: "Section 6604 - Interagency working group on research regulation"
 usc_title: 42
 usc_section: "6604"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6604"
-generated_at: "2026-12-27T14:21:14.613Z"
+generated_at: "2026-12-27T14:22:35.941Z"
 status: "active"
 ---
 

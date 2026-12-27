@@ -3,9 +3,9 @@ title: "Section 1284 - Control of alien crewmen"
 usc_title: 8
 usc_section: "1284"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1284"
-generated_at: "2026-12-27T14:20:30.359Z"
+generated_at: "2026-12-27T14:21:50.421Z"
 status: "active"
 ---
 

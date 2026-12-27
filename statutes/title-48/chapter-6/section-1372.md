@@ -3,9 +3,9 @@ title: "Section 1372 - Repealed. Pub. L. 87–845, § 26(b), Oct. 18, 1962, 76A 
 usc_title: 48
 usc_section: "1372"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1372"
-generated_at: "2026-12-27T14:21:18.276Z"
+generated_at: "2026-12-27T14:22:39.649Z"
 status: "repealed"
 ---
 

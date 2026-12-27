@@ -3,9 +3,9 @@ title: "Section 554 - Duty of shipowners and officers to furnish information to 
 usc_title: 33
 usc_section: "554"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 554"
-generated_at: "2026-12-27T14:21:00.716Z"
+generated_at: "2026-12-27T14:22:19.403Z"
 status: "active"
 ---
 

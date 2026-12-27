@@ -3,9 +3,9 @@ title: "Section 32503 - Judicial review of bumper standards"
 usc_title: 49
 usc_section: "32503"
 chapter: 325
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32503"
-generated_at: "2026-12-27T14:21:20.422Z"
+generated_at: "2026-12-27T14:22:41.764Z"
 status: "active"
 ---
 

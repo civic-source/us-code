@@ -3,9 +3,9 @@ title: "Section 21706 - Political activities"
 usc_title: 36
 usc_section: "21706"
 chapter: 217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21706"
-generated_at: "2026-12-27T14:21:03.862Z"
+generated_at: "2026-12-27T14:22:21.697Z"
 status: "active"
 ---
 

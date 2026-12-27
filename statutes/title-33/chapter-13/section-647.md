@@ -3,9 +3,9 @@ title: "Section 647 - Mississippi River survey"
 usc_title: 33
 usc_section: "647"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 647"
-generated_at: "2026-12-27T14:21:00.727Z"
+generated_at: "2026-12-27T14:22:19.414Z"
 status: "active"
 ---
 

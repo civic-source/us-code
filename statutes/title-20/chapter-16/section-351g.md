@@ -3,9 +3,9 @@ title: "Section 351g - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [
 usc_title: 20
 usc_section: "351g"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 351g"
-generated_at: "2026-12-27T14:20:47.023Z"
+generated_at: "2026-12-27T14:22:02.923Z"
 status: "repealed"
 ---
 

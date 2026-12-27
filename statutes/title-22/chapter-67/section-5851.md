@@ -3,9 +3,9 @@ title: "Section 5851 - Findings"
 usc_title: 22
 usc_section: "5851"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5851"
-generated_at: "2026-12-27T14:20:52.381Z"
+generated_at: "2026-12-27T14:22:10.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10702 - Duties of masters"
 usc_title: 46
 usc_section: "10702"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10702"
-generated_at: "2026-12-27T14:21:18.900Z"
+generated_at: "2026-12-27T14:22:40.212Z"
 status: "active"
 ---
 

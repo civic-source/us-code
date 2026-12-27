@@ -3,9 +3,9 @@ title: "Section 5964 - Applications and plans"
 usc_title: 20
 usc_section: "5964"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5964"
-generated_at: "2026-12-27T14:20:47.336Z"
+generated_at: "2026-12-27T14:22:03.266Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1008 - Payment of costs of telecommunications carriers to comply
 usc_title: 47
 usc_section: "1008"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1008"
-generated_at: "2026-12-27T14:21:18.057Z"
+generated_at: "2026-12-27T14:22:39.422Z"
 status: "active"
 ---
 

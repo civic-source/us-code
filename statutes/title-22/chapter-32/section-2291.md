@@ -3,9 +3,9 @@ title: "Section 2291 - Policy, general authorities, coordination, foreign police
 usc_title: 22
 usc_section: "2291"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2291"
-generated_at: "2026-12-27T14:20:52.091Z"
+generated_at: "2026-12-27T14:22:09.957Z"
 status: "active"
 ---
 

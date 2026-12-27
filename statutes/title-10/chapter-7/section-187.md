@@ -3,9 +3,9 @@ title: "Section 187 - Repealed. Pub. L. 117–263, div. A, title XIV, § 1411(a)
 usc_title: 10
 usc_section: "187"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 187"
-generated_at: "2026-12-27T14:20:34.817Z"
+generated_at: "2026-12-27T14:21:52.835Z"
 status: "repealed"
 ---
 

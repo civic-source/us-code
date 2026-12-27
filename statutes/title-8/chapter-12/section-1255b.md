@@ -3,9 +3,9 @@ title: "Section 1255b - Adjustment of status of certain nonimmigrants to that of
 usc_title: 8
 usc_section: "1255b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1255b"
-generated_at: "2026-12-27T14:20:30.358Z"
+generated_at: "2026-12-27T14:21:50.419Z"
 status: "active"
 ---
 

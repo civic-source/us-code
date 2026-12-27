@@ -3,9 +3,9 @@ title: "Section 2601 - Conservation management by Department of the Interior; pe
 usc_title: 43
 usc_section: "2601"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2601"
-generated_at: "2026-12-27T14:21:16.027Z"
+generated_at: "2026-12-27T14:22:29.086Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3069 - Buy-to-budget acquisition: end items"
 usc_title: 10
 usc_section: "3069"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3069"
-generated_at: "2026-12-27T14:20:35.471Z"
+generated_at: "2026-12-27T14:21:53.472Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1805c - Repealed. Pub. L. 110–261, title IV, § 403(a)(1)(A), 
 usc_title: 50
 usc_section: "1805c"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1805c"
-generated_at: "2026-12-27T14:21:21.550Z"
+generated_at: "2026-12-27T14:22:38.717Z"
 status: "repealed"
 ---
 

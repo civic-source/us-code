@@ -3,9 +3,9 @@ title: "Section 1447 - Price support levels for other nonbasic agricultural comm
 usc_title: 7
 usc_section: "1447"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1447"
-generated_at: "2026-12-27T14:20:31.666Z"
+generated_at: "2026-12-27T14:21:49.353Z"
 status: "active"
 ---
 

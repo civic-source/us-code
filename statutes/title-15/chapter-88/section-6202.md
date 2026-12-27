@@ -3,9 +3,9 @@ title: "Section 6202 - Investigations to assist foreign antitrust authority in o
 usc_title: 15
 usc_section: "6202"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6202"
-generated_at: "2026-12-27T14:20:39.481Z"
+generated_at: "2026-12-27T14:21:58.799Z"
 status: "active"
 ---
 

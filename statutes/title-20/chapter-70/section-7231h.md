@@ -3,9 +3,9 @@ title: "Section 7231h - Limitations"
 usc_title: 20
 usc_section: "7231h"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7231h"
-generated_at: "2026-12-27T14:20:47.382Z"
+generated_at: "2026-12-27T14:22:03.313Z"
 status: "active"
 ---
 

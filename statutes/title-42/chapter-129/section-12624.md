@@ -3,9 +3,9 @@ title: "Section 12624 - Evaluations"
 usc_title: 42
 usc_section: "12624"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12624"
-generated_at: "2026-12-27T14:21:14.977Z"
+generated_at: "2026-12-27T14:22:36.297Z"
 status: "active"
 ---
 

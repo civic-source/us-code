@@ -3,9 +3,9 @@ title: "Section 9221a - Prohibition on indirect correspondent accounts"
 usc_title: 22
 usc_section: "9221a"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9221a"
-generated_at: "2026-12-27T14:20:52.503Z"
+generated_at: "2026-12-27T14:22:10.351Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1771 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "1771"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1771"
-generated_at: "2026-12-27T14:21:14.128Z"
+generated_at: "2026-12-27T14:22:35.446Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2094 - Rules and regulations"
 usc_title: 19
 usc_section: "2094"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2094"
-generated_at: "2026-12-27T14:20:44.012Z"
+generated_at: "2026-12-27T14:22:00.908Z"
 status: "active"
 ---
 

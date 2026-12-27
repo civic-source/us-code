@@ -3,9 +3,9 @@ title: "Section 5066 - Repealed. Pub. L. 103–382, title III, § 391(i), (k), O
 usc_title: 20
 usc_section: "5066"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5066"
-generated_at: "2026-12-27T14:20:47.327Z"
+generated_at: "2026-12-27T14:22:03.255Z"
 status: "repealed"
 ---
 

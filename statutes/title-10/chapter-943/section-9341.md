@@ -3,9 +3,9 @@ title: "Section 9341 - General rule"
 usc_title: 10
 usc_section: "9341"
 chapter: 943
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9341"
-generated_at: "2026-12-27T14:20:35.830Z"
+generated_at: "2026-12-27T14:21:53.826Z"
 status: "active"
 ---
 

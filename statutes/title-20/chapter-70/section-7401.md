@@ -3,9 +3,9 @@ title: "Section 7401 - Statement of policy"
 usc_title: 20
 usc_section: "7401"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7401"
-generated_at: "2026-12-27T14:20:47.390Z"
+generated_at: "2026-12-27T14:22:03.320Z"
 status: "active"
 ---
 

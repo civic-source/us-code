@@ -3,9 +3,9 @@ title: "Section 741a - Internal-revenue taxes; levy and collection; discriminati
 usc_title: 48
 usc_section: "741a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 741a"
-generated_at: "2026-12-27T14:21:18.267Z"
+generated_at: "2026-12-27T14:22:39.635Z"
 status: "active"
 ---
 

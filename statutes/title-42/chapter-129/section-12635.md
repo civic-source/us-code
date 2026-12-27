@@ -3,9 +3,9 @@ title: "Section 12635 - Nondiscrimination"
 usc_title: 42
 usc_section: "12635"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12635"
-generated_at: "2026-12-27T14:21:14.978Z"
+generated_at: "2026-12-27T14:22:36.298Z"
 status: "active"
 ---
 

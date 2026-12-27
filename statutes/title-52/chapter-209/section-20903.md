@@ -3,9 +3,9 @@ title: "Section 20903 - Guaranteed minimum payment amount"
 usc_title: 52
 usc_section: "20903"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20903"
-generated_at: "2026-12-27T14:21:23.292Z"
+generated_at: "2026-12-27T14:22:43.882Z"
 status: "active"
 ---
 

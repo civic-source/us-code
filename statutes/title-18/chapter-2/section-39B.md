@@ -3,9 +3,9 @@ title: "Section 39B - Unsafe operation of unmanned aircraft"
 usc_title: 18
 usc_section: "39B"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 39B"
-generated_at: "2026-12-27T14:20:42.835Z"
+generated_at: "2026-12-27T14:22:01.625Z"
 status: "active"
 ---
 

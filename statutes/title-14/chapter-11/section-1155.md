@@ -3,9 +3,9 @@ title: "Section 1155 - Contract termination"
 usc_title: 14
 usc_section: "1155"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1155"
-generated_at: "2026-12-27T14:20:37.717Z"
+generated_at: "2026-12-27T14:21:55.407Z"
 status: "active"
 ---
 

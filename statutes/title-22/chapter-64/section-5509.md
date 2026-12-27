@@ -3,9 +3,9 @@ title: "Section 5509 - Official Department of State recognition"
 usc_title: 22
 usc_section: "5509"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5509"
-generated_at: "2026-12-27T14:20:52.368Z"
+generated_at: "2026-12-27T14:22:10.217Z"
 status: "active"
 ---
 

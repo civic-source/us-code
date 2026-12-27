@@ -3,9 +3,9 @@ title: "Section 1536 - Custody and release pending removal hearing"
 usc_title: 8
 usc_section: "1536"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1536"
-generated_at: "2026-12-27T14:20:30.403Z"
+generated_at: "2026-12-27T14:21:50.466Z"
 status: "active"
 ---
 

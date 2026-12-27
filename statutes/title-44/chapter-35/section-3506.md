@@ -3,9 +3,9 @@ title: "Section 3506 - Federal agency responsibilities"
 usc_title: 44
 usc_section: "3506"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3506"
-generated_at: "2026-12-27T14:21:15.507Z"
+generated_at: "2026-12-27T14:22:29.521Z"
 status: "active"
 ---
 

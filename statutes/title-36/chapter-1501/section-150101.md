@@ -3,9 +3,9 @@ title: "Section 150101 - Definition"
 usc_title: 36
 usc_section: "150101"
 chapter: 1501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150101"
-generated_at: "2026-12-27T14:21:03.915Z"
+generated_at: "2026-12-27T14:22:21.749Z"
 status: "active"
 ---
 

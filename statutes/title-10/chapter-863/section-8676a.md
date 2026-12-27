@@ -3,9 +3,9 @@ title: "Section 8676a - Vessels stricken from Naval Vessel Register: use for exp
 usc_title: 10
 usc_section: "8676a"
 chapter: 863
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8676a"
-generated_at: "2026-12-27T14:20:35.772Z"
+generated_at: "2026-12-27T14:21:53.771Z"
 status: "active"
 ---
 

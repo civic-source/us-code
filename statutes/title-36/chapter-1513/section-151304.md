@@ -3,9 +3,9 @@ title: "Section 151304 - Officers and employees"
 usc_title: 36
 usc_section: "151304"
 chapter: 1513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 151304"
-generated_at: "2026-12-27T14:21:03.924Z"
+generated_at: "2026-12-27T14:22:21.761Z"
 status: "active"
 ---
 

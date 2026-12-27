@@ -3,9 +3,9 @@ title: "Section 8483 - Submission of reports"
 usc_title: 42
 usc_section: "8483"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8483"
-generated_at: "2026-12-27T14:21:14.803Z"
+generated_at: "2026-12-27T14:22:36.122Z"
 status: "active"
 ---
 

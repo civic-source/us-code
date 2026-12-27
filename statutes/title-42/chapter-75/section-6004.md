@@ -3,9 +3,9 @@ title: "Section 6004 - Repealed. Pub. L. 103–230, title I, § 106, Apr. 6, 199
 usc_title: 42
 usc_section: "6004"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6004"
-generated_at: "2026-12-27T14:21:14.559Z"
+generated_at: "2026-12-27T14:22:35.887Z"
 status: "repealed"
 ---
 

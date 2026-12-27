@@ -3,9 +3,9 @@ title: "Section 535e - Ownership"
 usc_title: 33
 usc_section: "535e"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 535e"
-generated_at: "2026-12-27T14:21:00.715Z"
+generated_at: "2026-12-27T14:22:19.401Z"
 status: "active"
 ---
 

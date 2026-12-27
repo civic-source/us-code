@@ -3,9 +3,9 @@ title: "Section 3402 - Definitions"
 usc_title: 25
 usc_section: "3402"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3402"
-generated_at: "2026-12-27T14:20:50.550Z"
+generated_at: "2026-12-27T14:22:07.270Z"
 status: "active"
 ---
 

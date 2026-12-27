@@ -3,9 +3,9 @@ title: "Section 217a - Advisory councils or committees"
 usc_title: 42
 usc_section: "217a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 217a"
-generated_at: "2026-12-27T14:21:12.851Z"
+generated_at: "2026-12-27T14:22:33.954Z"
 status: "active"
 ---
 

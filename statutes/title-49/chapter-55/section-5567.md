@@ -3,9 +3,9 @@ title: "Section 5567 - Preference for preserving buildings of historic or archit
 usc_title: 49
 usc_section: "5567"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5567"
-generated_at: "2026-12-27T14:21:20.244Z"
+generated_at: "2026-12-27T14:22:41.585Z"
 status: "active"
 ---
 

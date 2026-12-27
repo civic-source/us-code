@@ -3,9 +3,9 @@ title: "Section 1971 - “Vessel of the United States” defined"
 usc_title: 22
 usc_section: "1971"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1971"
-generated_at: "2026-12-27T14:20:52.030Z"
+generated_at: "2026-12-27T14:22:09.895Z"
 status: "active"
 ---
 

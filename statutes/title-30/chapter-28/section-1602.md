@@ -3,9 +3,9 @@ title: "Section 1602 - Congressional declaration of policies"
 usc_title: 30
 usc_section: "1602"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1602"
-generated_at: "2026-12-27T14:20:54.653Z"
+generated_at: "2026-12-27T14:22:11.986Z"
 status: "active"
 ---
 

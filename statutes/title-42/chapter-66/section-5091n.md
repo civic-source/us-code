@@ -3,9 +3,9 @@ title: "Section 5091n - Repealed. Pub. L. 103–82, title III, § 385, Sept. 21,
 usc_title: 42
 usc_section: "5091n"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5091n"
-generated_at: "2026-12-27T14:21:14.468Z"
+generated_at: "2026-12-27T14:22:35.792Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3503 - Repealed. Pub. L. 107–273, div. B, title IV, § 4002(c)
 usc_title: 18
 usc_section: "3503"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3503"
-generated_at: "2026-12-27T14:20:43.051Z"
+generated_at: "2026-12-27T14:22:01.833Z"
 status: "repealed"
 ---
 

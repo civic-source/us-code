@@ -3,9 +3,9 @@ title: "Section 417 - Repealed. Pub. L. 104–186, title II, § 212(1)(A), (2), 
 usc_title: 2
 usc_section: "417"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 417"
-generated_at: "2026-12-27T14:20:26.972Z"
+generated_at: "2026-12-27T14:21:45.079Z"
 status: "repealed"
 ---
 

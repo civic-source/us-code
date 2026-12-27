@@ -3,9 +3,9 @@ title: "Section 2347a - Determination of project completion"
 usc_title: 33
 usc_section: "2347a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2347a"
-generated_at: "2026-12-27T14:21:00.902Z"
+generated_at: "2026-12-27T14:22:19.614Z"
 status: "active"
 ---
 

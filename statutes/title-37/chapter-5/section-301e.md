@@ -3,9 +3,9 @@ title: "Section 301e - Multiyear retention bonus: dental officers of the armed f
 usc_title: 37
 usc_section: "301e"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 301e"
-generated_at: "2026-12-27T14:21:03.396Z"
+generated_at: "2026-12-27T14:22:22.042Z"
 status: "active"
 ---
 

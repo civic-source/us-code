@@ -3,9 +3,9 @@ title: "Section 570 - Judicial review"
 usc_title: 5
 usc_section: "570"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 570"
-generated_at: "2026-12-27T14:20:27.960Z"
+generated_at: "2026-12-27T14:21:46.084Z"
 status: "active"
 ---
 

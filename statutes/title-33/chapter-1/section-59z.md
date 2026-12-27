@@ -3,9 +3,9 @@ title: "Section 59z - Declaration of nonnavigability of bodies of water in Ridge
 usc_title: 33
 usc_section: "59z"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59z"
-generated_at: "2026-12-27T14:21:00.685Z"
+generated_at: "2026-12-27T14:22:19.371Z"
 status: "active"
 ---
 

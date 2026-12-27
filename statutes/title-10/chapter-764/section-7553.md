@@ -3,9 +3,9 @@ title: "Section 7553 - Armament Retooling and Manufacturing Support Initiative"
 usc_title: 10
 usc_section: "7553"
 chapter: 764
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7553"
-generated_at: "2026-12-27T14:20:35.690Z"
+generated_at: "2026-12-27T14:21:53.687Z"
 status: "active"
 ---
 

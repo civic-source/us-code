@@ -3,9 +3,9 @@ title: "Section 6564 - Travel expenses of Secretary of Senate; advancement of tr
 usc_title: 2
 usc_section: "6564"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6564"
-generated_at: "2026-12-27T14:20:27.117Z"
+generated_at: "2026-12-27T14:21:45.223Z"
 status: "active"
 ---
 

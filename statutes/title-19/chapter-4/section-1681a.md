@@ -3,9 +3,9 @@ title: "Section 1681a - Requirements for entry of certain cigarettes and smokele
 usc_title: 19
 usc_section: "1681a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1681a"
-generated_at: "2026-12-27T14:20:43.998Z"
+generated_at: "2026-12-27T14:22:00.895Z"
 status: "active"
 ---
 

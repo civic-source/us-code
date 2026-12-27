@@ -3,9 +3,9 @@ title: "Section 5522 - Advance payments; rates; amounts recoverable"
 usc_title: 5
 usc_section: "5522"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5522"
-generated_at: "2026-12-27T14:20:28.131Z"
+generated_at: "2026-12-27T14:21:46.251Z"
 status: "active"
 ---
 

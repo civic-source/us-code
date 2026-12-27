@@ -3,9 +3,9 @@ title: "Section 217 - Injunction proceedings"
 usc_title: 29
 usc_section: "217"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 217"
-generated_at: "2026-12-27T14:20:55.160Z"
+generated_at: "2026-12-27T14:22:13.210Z"
 status: "active"
 ---
 

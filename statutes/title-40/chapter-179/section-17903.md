@@ -3,9 +3,9 @@ title: "Section 17903 - Purchase of electric power"
 usc_title: 40
 usc_section: "17903"
 chapter: 179
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17903"
-generated_at: "2026-12-27T14:21:05.659Z"
+generated_at: "2026-12-27T14:22:24.647Z"
 status: "active"
 ---
 

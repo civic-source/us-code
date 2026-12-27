@@ -3,9 +3,9 @@ title: "Section 666d - Skagit National Wildlife Refuge; exchange of lands"
 usc_title: 16
 usc_section: "666d"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 666d"
-generated_at: "2026-12-27T14:20:45.708Z"
+generated_at: "2026-12-27T14:22:04.898Z"
 status: "active"
 ---
 

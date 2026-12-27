@@ -3,9 +3,9 @@ title: "Section 476 - Taking impressions of tools used for obligations or securi
 usc_title: 18
 usc_section: "476"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 476"
-generated_at: "2026-12-27T14:20:42.863Z"
+generated_at: "2026-12-27T14:22:01.653Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1364 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 42
 usc_section: "1364"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1364"
-generated_at: "2026-12-27T14:21:13.539Z"
+generated_at: "2026-12-27T14:22:34.831Z"
 status: "repealed"
 ---
 

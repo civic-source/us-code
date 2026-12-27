@@ -3,9 +3,9 @@ title: "Section 841 - Findings and declarations of fact"
 usc_title: 50
 usc_section: "841"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 841"
-generated_at: "2026-12-27T14:21:21.497Z"
+generated_at: "2026-12-27T14:22:38.653Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 168b - Printing and distribution of additional copies of Constit
 usc_title: 2
 usc_section: "168b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 168b"
-generated_at: "2026-12-27T14:20:26.954Z"
+generated_at: "2026-12-27T14:21:45.058Z"
 status: "active"
 ---
 

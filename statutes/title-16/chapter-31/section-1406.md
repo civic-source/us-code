@@ -3,9 +3,9 @@ title: "Section 1406 - Administration"
 usc_title: 16
 usc_section: "1406"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1406"
-generated_at: "2026-12-27T14:20:45.885Z"
+generated_at: "2026-12-27T14:22:05.081Z"
 status: "active"
 ---
 

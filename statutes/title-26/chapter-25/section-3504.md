@@ -3,9 +3,9 @@ title: "Section 3504 - Acts to be performed by agents"
 usc_title: 26
 usc_section: "3504"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3504"
-generated_at: "2026-12-27T14:20:58.380Z"
+generated_at: "2026-12-27T14:22:16.498Z"
 status: "active"
 ---
 

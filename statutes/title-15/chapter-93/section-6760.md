@@ -3,9 +3,9 @@ title: "Section 6760 - Relationship to State law"
 usc_title: 15
 usc_section: "6760"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6760"
-generated_at: "2026-12-27T14:20:39.494Z"
+generated_at: "2026-12-27T14:21:58.814Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1918 - District courts; fines, forfeitures and criminal proceedi
 usc_title: 28
 usc_section: "1918"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1918"
-generated_at: "2026-12-27T14:20:54.286Z"
+generated_at: "2026-12-27T14:22:12.462Z"
 status: "active"
 ---
 

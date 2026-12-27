@@ -3,9 +3,9 @@ title: "Section 70507 - Forfeitures"
 usc_title: 46
 usc_section: "70507"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70507"
-generated_at: "2026-12-27T14:21:19.052Z"
+generated_at: "2026-12-27T14:22:40.364Z"
 status: "active"
 ---
 

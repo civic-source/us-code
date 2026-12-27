@@ -3,9 +3,9 @@ title: "Section 51706 - Centers of excellence for domestic maritime workforce tr
 usc_title: 46
 usc_section: "51706"
 chapter: 517
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51706"
-generated_at: "2026-12-27T14:21:18.973Z"
+generated_at: "2026-12-27T14:22:40.287Z"
 status: "active"
 ---
 

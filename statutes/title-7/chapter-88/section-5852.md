@@ -3,9 +3,9 @@ title: "Section 5852 - Agricultural Weather Office"
 usc_title: 7
 usc_section: "5852"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5852"
-generated_at: "2026-12-27T14:20:31.931Z"
+generated_at: "2026-12-27T14:21:49.616Z"
 status: "active"
 ---
 

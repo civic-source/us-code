@@ -3,9 +3,9 @@ title: "Section 102 - Program efficiencies"
 usc_title: 23
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:49.849Z"
+generated_at: "2026-12-27T14:22:07.608Z"
 status: "active"
 ---
 

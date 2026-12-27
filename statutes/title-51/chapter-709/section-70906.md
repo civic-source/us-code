@@ -3,9 +3,9 @@ title: "Section 70906 - International Space Station National Laboratory Advisory
 usc_title: 51
 usc_section: "70906"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70906"
-generated_at: "2026-12-27T14:21:23.180Z"
+generated_at: "2026-12-27T14:22:43.799Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2308 - Annual report"
 usc_title: 36
 usc_section: "2308"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2308"
-generated_at: "2026-12-27T14:21:03.843Z"
+generated_at: "2026-12-27T14:22:21.678Z"
 status: "active"
 ---
 

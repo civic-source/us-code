@@ -3,9 +3,9 @@ title: "Section 3104 - Certifications and determinations on transferred records"
 usc_title: 44
 usc_section: "3104"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3104"
-generated_at: "2026-12-27T14:21:15.495Z"
+generated_at: "2026-12-27T14:22:29.510Z"
 status: "active"
 ---
 

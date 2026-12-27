@@ -3,9 +3,9 @@ title: "Section 240h - Repealed. Pub. L. 119–60, div. A, title X, § 1002(c), 
 usc_title: 10
 usc_section: "240h"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240h"
-generated_at: "2026-12-27T14:20:34.832Z"
+generated_at: "2026-12-27T14:21:52.862Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1164 - Applicable premium"
 usc_title: 29
 usc_section: "1164"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1164"
-generated_at: "2026-12-27T14:20:55.280Z"
+generated_at: "2026-12-27T14:22:13.327Z"
 status: "active"
 ---
 

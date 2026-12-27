@@ -3,9 +3,9 @@ title: "Section 3733 - Civil investigative demands"
 usc_title: 31
 usc_section: "3733"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3733"
-generated_at: "2026-12-27T14:21:01.522Z"
+generated_at: "2026-12-27T14:22:18.769Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 390nn - Trusts"
 usc_title: 43
 usc_section: "390nn"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390nn"
-generated_at: "2026-12-27T14:21:15.895Z"
+generated_at: "2026-12-27T14:22:28.939Z"
 status: "active"
 ---
 

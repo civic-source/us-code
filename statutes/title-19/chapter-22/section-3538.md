@@ -3,9 +3,9 @@ title: "Section 3538 - Administrative action following WTO panel reports"
 usc_title: 19
 usc_section: "3538"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3538"
-generated_at: "2026-12-27T14:20:44.142Z"
+generated_at: "2026-12-27T14:22:01.018Z"
 status: "active"
 ---
 

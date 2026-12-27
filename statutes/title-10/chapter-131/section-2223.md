@@ -3,9 +3,9 @@ title: "Section 2223 - Information technology: additional responsibilities of Ch
 usc_title: 10
 usc_section: "2223"
 chapter: 131
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2223"
-generated_at: "2026-12-27T14:20:35.281Z"
+generated_at: "2026-12-27T14:21:53.287Z"
 status: "active"
 ---
 

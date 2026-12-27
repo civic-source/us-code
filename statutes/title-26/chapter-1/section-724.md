@@ -3,9 +3,9 @@ title: "Section 724 - Character of gain or loss on contributed unrealized receiv
 usc_title: 26
 usc_section: "724"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 724"
-generated_at: "2026-12-27T14:20:58.088Z"
+generated_at: "2026-12-27T14:22:16.210Z"
 status: "active"
 ---
 

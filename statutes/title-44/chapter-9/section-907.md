@@ -3,9 +3,9 @@ title: "Section 907 - Congressional Record: extracts for Members of Congress; ma
 usc_title: 44
 usc_section: "907"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 907"
-generated_at: "2026-12-27T14:21:15.465Z"
+generated_at: "2026-12-27T14:22:29.478Z"
 status: "active"
 ---
 

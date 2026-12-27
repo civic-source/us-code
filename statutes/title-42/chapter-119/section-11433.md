@@ -3,9 +3,9 @@ title: "Section 11433 - Local educational agency subgrants for the education of 
 usc_title: 42
 usc_section: "11433"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11433"
-generated_at: "2026-12-27T14:21:14.934Z"
+generated_at: "2026-12-27T14:22:36.255Z"
 status: "active"
 ---
 

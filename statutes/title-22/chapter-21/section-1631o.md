@@ -3,9 +3,9 @@ title: "Section 1631o - Eligibility for return of interest in property"
 usc_title: 22
 usc_section: "1631o"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1631o"
-generated_at: "2026-12-27T14:20:52.009Z"
+generated_at: "2026-12-27T14:22:09.875Z"
 status: "active"
 ---
 

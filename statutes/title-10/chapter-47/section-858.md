@@ -3,9 +3,9 @@ title: "Section 858 - Art. 58. Execution of confinement"
 usc_title: 10
 usc_section: "858"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 858"
-generated_at: "2026-12-27T14:20:34.973Z"
+generated_at: "2026-12-27T14:21:52.994Z"
 status: "active"
 ---
 

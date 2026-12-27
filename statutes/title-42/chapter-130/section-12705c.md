@@ -3,9 +3,9 @@ title: "Section 12705c - Grants for regulatory barrier removal strategies and im
 usc_title: 42
 usc_section: "12705c"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12705c"
-generated_at: "2026-12-27T14:21:14.996Z"
+generated_at: "2026-12-27T14:22:36.316Z"
 status: "active"
 ---
 

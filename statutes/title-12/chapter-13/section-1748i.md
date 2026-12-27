@@ -3,9 +3,9 @@ title: "Section 1748i - Omitted"
 usc_title: 12
 usc_section: "1748i"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1748i"
-generated_at: "2026-12-27T14:20:40.810Z"
+generated_at: "2026-12-27T14:21:56.913Z"
 status: "omitted"
 ---
 

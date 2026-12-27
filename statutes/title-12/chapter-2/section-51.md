@@ -3,9 +3,9 @@ title: "Section 51 - Repealed. Pub. L. 106–569, title XII, § 1233(c), Dec. 27
 usc_title: 12
 usc_section: "51"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 51"
-generated_at: "2026-12-27T14:20:40.607Z"
+generated_at: "2026-12-27T14:21:56.710Z"
 status: "repealed"
 ---
 

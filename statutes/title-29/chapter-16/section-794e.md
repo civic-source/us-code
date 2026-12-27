@@ -3,9 +3,9 @@ title: "Section 794e - Protection and advocacy of individual rights"
 usc_title: 29
 usc_section: "794e"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 794e"
-generated_at: "2026-12-27T14:20:55.203Z"
+generated_at: "2026-12-27T14:22:13.257Z"
 status: "active"
 ---
 

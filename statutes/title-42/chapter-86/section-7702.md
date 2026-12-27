@@ -3,9 +3,9 @@ title: "Section 7702 - Congressional statement of purpose"
 usc_title: 42
 usc_section: "7702"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7702"
-generated_at: "2026-12-27T14:21:14.751Z"
+generated_at: "2026-12-27T14:22:36.087Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 152501 - Organization"
 usc_title: 36
 usc_section: "152501"
 chapter: 1525
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152501"
-generated_at: "2026-12-27T14:21:03.935Z"
+generated_at: "2026-12-27T14:22:21.770Z"
 status: "active"
 ---
 

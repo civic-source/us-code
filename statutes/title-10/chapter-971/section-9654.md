@@ -3,9 +3,9 @@ title: "Section 9654 - Supplies: military instruction camps"
 usc_title: 10
 usc_section: "9654"
 chapter: 971
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9654"
-generated_at: "2026-12-27T14:20:35.856Z"
+generated_at: "2026-12-27T14:21:53.852Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2309a - Project modifications for improvement of environment or 
 usc_title: 33
 usc_section: "2309a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2309a"
-generated_at: "2026-12-27T14:21:00.889Z"
+generated_at: "2026-12-27T14:22:19.597Z"
 status: "active"
 ---
 

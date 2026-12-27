@@ -3,9 +3,9 @@ title: "Section 2242 - Application"
 usc_title: 28
 usc_section: "2242"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2242"
-generated_at: "2026-12-27T14:20:54.299Z"
+generated_at: "2026-12-27T14:22:12.474Z"
 status: "active"
 ---
 

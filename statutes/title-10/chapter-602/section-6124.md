@@ -3,9 +3,9 @@ title: "Section 6124 - Reports on critical difficulties at national security lab
 usc_title: 10
 usc_section: "6124"
 chapter: 602
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6124"
-generated_at: "2026-12-27T14:20:35.625Z"
+generated_at: "2026-12-27T14:21:53.623Z"
 status: "active"
 ---
 

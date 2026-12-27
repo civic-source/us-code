@@ -3,9 +3,9 @@ title: "Section 409 - Establishment; acquisition of land"
 usc_title: 16
 usc_section: "409"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 409"
-generated_at: "2026-12-27T14:20:45.470Z"
+generated_at: "2026-12-27T14:22:04.660Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12594 - Living allowances for national service participants"
 usc_title: 42
 usc_section: "12594"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12594"
-generated_at: "2026-12-27T14:21:14.971Z"
+generated_at: "2026-12-27T14:22:36.291Z"
 status: "active"
 ---
 

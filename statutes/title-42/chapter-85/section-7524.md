@@ -3,9 +3,9 @@ title: "Section 7524 - Civil penalties"
 usc_title: 42
 usc_section: "7524"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7524"
-generated_at: "2026-12-27T14:21:14.718Z"
+generated_at: "2026-12-27T14:22:36.053Z"
 status: "active"
 ---
 

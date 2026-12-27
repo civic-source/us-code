@@ -3,9 +3,9 @@ title: "Section 6396 - State laws or programs"
 usc_title: 42
 usc_section: "6396"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6396"
-generated_at: "2026-12-27T14:21:14.606Z"
+generated_at: "2026-12-27T14:22:35.934Z"
 status: "active"
 ---
 

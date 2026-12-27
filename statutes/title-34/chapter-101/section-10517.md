@@ -3,9 +3,9 @@ title: "Section 10517 - Expenditure records"
 usc_title: 34
 usc_section: "10517"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10517"
-generated_at: "2026-12-27T14:21:01.971Z"
+generated_at: "2026-12-27T14:22:20.061Z"
 status: "active"
 ---
 

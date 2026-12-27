@@ -3,9 +3,9 @@ title: "Section 12106 - Army and Air Force Reserve: transfer to upon withdrawal 
 usc_title: 10
 usc_section: "12106"
 chapter: 1203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12106"
-generated_at: "2026-12-27T14:20:35.882Z"
+generated_at: "2026-12-27T14:21:53.879Z"
 status: "active"
 ---
 

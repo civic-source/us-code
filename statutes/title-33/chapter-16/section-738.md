@@ -3,9 +3,9 @@ title: "Section 738 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 1180
 usc_title: 33
 usc_section: "738"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 738"
-generated_at: "2026-12-27T14:21:00.747Z"
+generated_at: "2026-12-27T14:22:19.434Z"
 status: "repealed"
 ---
 

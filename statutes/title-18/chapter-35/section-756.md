@@ -3,9 +3,9 @@ title: "Section 756 - Internee of belligerent nation"
 usc_title: 18
 usc_section: "756"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 756"
-generated_at: "2026-12-27T14:20:42.884Z"
+generated_at: "2026-12-27T14:22:01.670Z"
 status: "active"
 ---
 

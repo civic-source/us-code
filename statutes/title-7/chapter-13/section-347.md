@@ -3,9 +3,9 @@ title: "Section 347 - Repealed. Pub. L. 86–533, § 1(21), June 29, 1960, 74 St
 usc_title: 7
 usc_section: "347"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 347"
-generated_at: "2026-12-27T14:20:31.553Z"
+generated_at: "2026-12-27T14:21:49.245Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 459t - Secretary of the Interior authorized to execute deeds and
 usc_title: 16
 usc_section: "459t"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 459t"
-generated_at: "2026-12-27T14:20:45.573Z"
+generated_at: "2026-12-27T14:22:04.760Z"
 status: "active"
 ---
 

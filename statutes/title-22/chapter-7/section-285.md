@@ -3,9 +3,9 @@ title: "Section 285 - Acceptance of membership by United States in Asian Develop
 usc_title: 22
 usc_section: "285"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 285"
-generated_at: "2026-12-27T14:20:51.936Z"
+generated_at: "2026-12-27T14:22:09.802Z"
 status: "active"
 ---
 

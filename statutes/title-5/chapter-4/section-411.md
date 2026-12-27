@@ -3,9 +3,9 @@ title: "Section 411 - Special provisions concerning the Federal Deposit Insuranc
 usc_title: 5
 usc_section: "411"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 411"
-generated_at: "2026-12-27T14:20:27.929Z"
+generated_at: "2026-12-27T14:21:46.050Z"
 status: "active"
 ---
 

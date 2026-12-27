@@ -3,9 +3,9 @@ title: "Section 724 - Non-Federal share for establishment of program or construc
 usc_title: 29
 usc_section: "724"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 724"
-generated_at: "2026-12-27T14:20:55.187Z"
+generated_at: "2026-12-27T14:22:13.240Z"
 status: "active"
 ---
 

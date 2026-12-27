@@ -3,9 +3,9 @@ title: "Section 268c - Limitation on expenditure of funds for compensation of In
 usc_title: 22
 usc_section: "268c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 268c"
-generated_at: "2026-12-27T14:20:51.915Z"
+generated_at: "2026-12-27T14:22:09.785Z"
 status: "active"
 ---
 

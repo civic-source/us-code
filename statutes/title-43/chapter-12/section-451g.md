@@ -3,9 +3,9 @@ title: "Section 451g - Preferences; veterans; timely applicants"
 usc_title: 43
 usc_section: "451g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 451g"
-generated_at: "2026-12-27T14:21:15.904Z"
+generated_at: "2026-12-27T14:22:28.953Z"
 status: "active"
 ---
 

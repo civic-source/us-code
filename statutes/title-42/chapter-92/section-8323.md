@@ -3,9 +3,9 @@ title: "Section 8323 - General requirements for exemptions"
 usc_title: 42
 usc_section: "8323"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8323"
-generated_at: "2026-12-27T14:21:14.797Z"
+generated_at: "2026-12-27T14:22:36.114Z"
 status: "active"
 ---
 

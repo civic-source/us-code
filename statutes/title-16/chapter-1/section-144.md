@@ -3,9 +3,9 @@ title: "Section 144 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028"
 usc_title: 16
 usc_section: "144"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 144"
-generated_at: "2026-12-27T14:20:45.431Z"
+generated_at: "2026-12-27T14:22:04.620Z"
 status: "repealed"
 ---
 

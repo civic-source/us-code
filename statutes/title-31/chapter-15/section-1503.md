@@ -3,9 +3,9 @@ title: "Section 1503 - Comptroller General reports of amounts for which no accou
 usc_title: 31
 usc_section: "1503"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1503"
-generated_at: "2026-12-27T14:21:01.469Z"
+generated_at: "2026-12-27T14:22:18.716Z"
 status: "active"
 ---
 

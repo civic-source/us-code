@@ -3,9 +3,9 @@ title: "Section 3225 - Discharge or release under conditions which would bar the
 usc_title: 38
 usc_section: "3225"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3225"
-generated_at: "2026-12-27T14:21:04.933Z"
+generated_at: "2026-12-27T14:22:23.210Z"
 status: "active"
 ---
 

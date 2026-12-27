@@ -3,9 +3,9 @@ title: "Section 1441 - Removal of civil actions"
 usc_title: 28
 usc_section: "1441"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1441"
-generated_at: "2026-12-27T14:20:54.262Z"
+generated_at: "2026-12-27T14:22:12.438Z"
 status: "active"
 ---
 

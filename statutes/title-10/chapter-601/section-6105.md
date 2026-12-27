@@ -3,9 +3,9 @@ title: "Section 6105 - Common financial reporting system for the nuclear securit
 usc_title: 10
 usc_section: "6105"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6105"
-generated_at: "2026-12-27T14:20:35.622Z"
+generated_at: "2026-12-27T14:21:53.620Z"
 status: "active"
 ---
 

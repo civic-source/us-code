@@ -3,9 +3,9 @@ title: "Section 4902 - Authorizations of appropriations"
 usc_title: 14
 usc_section: "4902"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 4902"
-generated_at: "2026-12-27T14:20:37.761Z"
+generated_at: "2026-12-27T14:21:55.448Z"
 status: "active"
 ---
 

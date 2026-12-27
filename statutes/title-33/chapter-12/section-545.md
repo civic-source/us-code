@@ -3,9 +3,9 @@ title: "Section 545 - Preliminary examinations and reports; surveys; contents of
 usc_title: 33
 usc_section: "545"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 545"
-generated_at: "2026-12-27T14:21:00.716Z"
+generated_at: "2026-12-27T14:22:19.402Z"
 status: "active"
 ---
 

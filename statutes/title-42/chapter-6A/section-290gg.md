@@ -3,9 +3,9 @@ title: "Section 290gg - Repealed. Pub. L. 106–310, div. B, title XXXIII, § 33
 usc_title: 42
 usc_section: "290gg"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 290gg"
-generated_at: "2026-12-27T14:21:13.070Z"
+generated_at: "2026-12-27T14:22:34.354Z"
 status: "repealed"
 ---
 

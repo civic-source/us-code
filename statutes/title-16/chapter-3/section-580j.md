@@ -3,9 +3,9 @@ title: "Section 580j - Injury benefits for temporary employees"
 usc_title: 16
 usc_section: "580j"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580j"
-generated_at: "2026-12-27T14:20:45.686Z"
+generated_at: "2026-12-27T14:22:04.879Z"
 status: "active"
 ---
 

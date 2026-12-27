@@ -3,9 +3,9 @@ title: "Section 384 - Limitation on use of preacquisition losses to offset built
 usc_title: 26
 usc_section: "384"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 384"
-generated_at: "2026-12-27T14:20:57.905Z"
+generated_at: "2026-12-27T14:22:16.017Z"
 status: "active"
 ---
 

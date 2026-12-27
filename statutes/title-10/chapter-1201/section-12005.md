@@ -3,9 +3,9 @@ title: "Section 12005 - Strength in grade: commissioned officers in grades below
 usc_title: 10
 usc_section: "12005"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12005"
-generated_at: "2026-12-27T14:20:35.876Z"
+generated_at: "2026-12-27T14:21:53.873Z"
 status: "active"
 ---
 

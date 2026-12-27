@@ -3,9 +3,9 @@ title: "Section 3037 - Deputy Director of the Central Intelligence Agency"
 usc_title: 50
 usc_section: "3037"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3037"
-generated_at: "2026-12-27T14:21:21.628Z"
+generated_at: "2026-12-27T14:22:38.800Z"
 status: "active"
 ---
 

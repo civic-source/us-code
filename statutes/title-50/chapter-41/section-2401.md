@@ -3,9 +3,9 @@ title: "Section 2401 - Establishment and mission"
 usc_title: 50
 usc_section: "2401"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2401"
-generated_at: "2026-12-27T14:21:21.586Z"
+generated_at: "2026-12-27T14:22:38.756Z"
 status: "active"
 ---
 

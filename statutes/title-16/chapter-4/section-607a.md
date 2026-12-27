@@ -3,9 +3,9 @@ title: "Section 607a - Cutting and use of timber in Alaska by settlers, resident
 usc_title: 16
 usc_section: "607a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 607a"
-generated_at: "2026-12-27T14:20:45.701Z"
+generated_at: "2026-12-27T14:22:04.892Z"
 status: "active"
 ---
 

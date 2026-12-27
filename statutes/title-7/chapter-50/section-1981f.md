@@ -3,9 +3,9 @@ title: "Section 1981f - Underwriting forms and standards"
 usc_title: 7
 usc_section: "1981f"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1981f"
-generated_at: "2026-12-27T14:20:31.756Z"
+generated_at: "2026-12-27T14:21:49.445Z"
 status: "active"
 ---
 

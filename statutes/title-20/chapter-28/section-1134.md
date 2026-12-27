@@ -3,9 +3,9 @@ title: "Section 1134 - Award of Jacob K. Javits fellowships"
 usc_title: 20
 usc_section: "1134"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1134"
-generated_at: "2026-12-27T14:20:47.205Z"
+generated_at: "2026-12-27T14:22:03.130Z"
 status: "active"
 ---
 

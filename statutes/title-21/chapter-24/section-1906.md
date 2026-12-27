@@ -3,9 +3,9 @@ title: "Section 1906 - Enforcement"
 usc_title: 21
 usc_section: "1906"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1906"
-generated_at: "2026-12-27T14:20:49.535Z"
+generated_at: "2026-12-27T14:22:08.447Z"
 status: "active"
 ---
 

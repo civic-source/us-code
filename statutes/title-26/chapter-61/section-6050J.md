@@ -3,9 +3,9 @@ title: "Section 6050J - Returns relating to foreclosures and abandonments of sec
 usc_title: 26
 usc_section: "6050J"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6050J"
-generated_at: "2026-12-27T14:20:58.529Z"
+generated_at: "2026-12-27T14:22:16.656Z"
 status: "active"
 ---
 

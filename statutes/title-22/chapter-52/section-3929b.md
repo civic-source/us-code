@@ -3,9 +3,9 @@ title: "Section 3929b - Cooperation with Office of the Inspector General"
 usc_title: 22
 usc_section: "3929b"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3929b"
-generated_at: "2026-12-27T14:20:52.306Z"
+generated_at: "2026-12-27T14:22:10.156Z"
 status: "active"
 ---
 

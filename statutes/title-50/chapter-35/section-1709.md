@@ -3,9 +3,9 @@ title: "Section 1709 - Imposition of sanctions with respect to theft of trade se
 usc_title: 50
 usc_section: "1709"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1709"
-generated_at: "2026-12-27T14:21:21.544Z"
+generated_at: "2026-12-27T14:22:38.707Z"
 status: "active"
 ---
 

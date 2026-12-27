@@ -3,9 +3,9 @@ title: "Section 9308 - Civil penalty"
 usc_title: 31
 usc_section: "9308"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9308"
-generated_at: "2026-12-27T14:21:01.599Z"
+generated_at: "2026-12-27T14:22:18.849Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3112 - Revolving fund loans"
 usc_title: 38
 usc_section: "3112"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3112"
-generated_at: "2026-12-27T14:21:04.929Z"
+generated_at: "2026-12-27T14:22:23.206Z"
 status: "active"
 ---
 

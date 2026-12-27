@@ -3,9 +3,9 @@ title: "Section 779 - Coordination with, and technical assistance to, State gove
 usc_title: 15
 usc_section: "779"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 779"
-generated_at: "2026-12-27T14:20:39.240Z"
+generated_at: "2026-12-27T14:21:58.572Z"
 status: "active"
 ---
 

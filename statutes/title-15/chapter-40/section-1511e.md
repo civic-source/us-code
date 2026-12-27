@@ -3,9 +3,9 @@ title: "Section 1511e - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 15
 usc_section: "1511e"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1511e"
-generated_at: "2026-12-27T14:20:39.292Z"
+generated_at: "2026-12-27T14:21:58.619Z"
 status: "repealed"
 ---
 

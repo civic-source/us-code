@@ -3,9 +3,9 @@ title: "Section 2799c - Notifications and reports to Congress"
 usc_title: 22
 usc_section: "2799c"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2799c"
-generated_at: "2026-12-27T14:20:52.269Z"
+generated_at: "2026-12-27T14:22:10.120Z"
 status: "active"
 ---
 

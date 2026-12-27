@@ -3,9 +3,9 @@ title: "Section 414 - Special provisions concerning the Corporation for National
 usc_title: 5
 usc_section: "414"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 414"
-generated_at: "2026-12-27T14:20:27.931Z"
+generated_at: "2026-12-27T14:21:46.054Z"
 status: "active"
 ---
 

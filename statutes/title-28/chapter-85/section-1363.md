@@ -3,9 +3,9 @@ title: "Section 1363 - Jurors’ employment rights"
 usc_title: 28
 usc_section: "1363"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1363"
-generated_at: "2026-12-27T14:20:54.258Z"
+generated_at: "2026-12-27T14:22:12.432Z"
 status: "active"
 ---
 

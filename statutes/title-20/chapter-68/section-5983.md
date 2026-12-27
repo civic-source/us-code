@@ -3,9 +3,9 @@ title: "Section 5983 - Grants authorized; authorization of appropriations"
 usc_title: 20
 usc_section: "5983"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5983"
-generated_at: "2026-12-27T14:20:47.336Z"
+generated_at: "2026-12-27T14:22:03.267Z"
 status: "active"
 ---
 

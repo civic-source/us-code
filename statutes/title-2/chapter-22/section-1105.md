@@ -3,9 +3,9 @@ title: "Section 1105 - John C. Stennis Center for Public Service Development Tru
 usc_title: 2
 usc_section: "1105"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1105"
-generated_at: "2026-12-27T14:20:27.019Z"
+generated_at: "2026-12-27T14:21:45.118Z"
 status: "active"
 ---
 

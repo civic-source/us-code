@@ -3,9 +3,9 @@ title: "Section 8805 - Imposition of sanctions with respect to the provision of 
 usc_title: 22
 usc_section: "8805"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8805"
-generated_at: "2026-12-27T14:20:52.492Z"
+generated_at: "2026-12-27T14:22:10.338Z"
 status: "active"
 ---
 

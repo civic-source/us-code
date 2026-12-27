@@ -3,9 +3,9 @@ title: "Section 70503 - Prohibited acts"
 usc_title: 46
 usc_section: "70503"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70503"
-generated_at: "2026-12-27T14:21:19.051Z"
+generated_at: "2026-12-27T14:22:40.363Z"
 status: "active"
 ---
 

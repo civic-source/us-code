@@ -3,9 +3,9 @@ title: "Section 4562 - Single-family housing goals"
 usc_title: 12
 usc_section: "4562"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4562"
-generated_at: "2026-12-27T14:20:41.029Z"
+generated_at: "2026-12-27T14:21:57.130Z"
 status: "active"
 ---
 

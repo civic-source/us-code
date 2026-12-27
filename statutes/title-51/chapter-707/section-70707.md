@@ -3,9 +3,9 @@ title: "Section 70707 - Staff of Commission"
 usc_title: 51
 usc_section: "70707"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70707"
-generated_at: "2026-12-27T14:21:23.179Z"
+generated_at: "2026-12-27T14:22:43.797Z"
 status: "active"
 ---
 

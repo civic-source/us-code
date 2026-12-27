@@ -3,9 +3,9 @@ title: "Section 1761b - Board of directors; meetings; powers and duties; executi
 usc_title: 12
 usc_section: "1761b"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1761b"
-generated_at: "2026-12-27T14:20:40.819Z"
+generated_at: "2026-12-27T14:21:56.922Z"
 status: "active"
 ---
 

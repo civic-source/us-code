@@ -3,9 +3,9 @@ title: "Section 2164 - Transportation of House Pages by Capitol Grounds shuttle 
 usc_title: 2
 usc_section: "2164"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2164"
-generated_at: "2026-12-27T14:20:27.068Z"
+generated_at: "2026-12-27T14:21:45.170Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7 - Marriage"
 usc_title: 1
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 7"
-generated_at: "2026-12-27T14:20:26.335Z"
+generated_at: "2026-12-27T14:21:44.547Z"
 status: "active"
 ---
 

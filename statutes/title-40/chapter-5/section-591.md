@@ -3,9 +3,9 @@ title: "Section 591 - Purchase of electricity"
 usc_title: 40
 usc_section: "591"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 591"
-generated_at: "2026-12-27T14:21:05.578Z"
+generated_at: "2026-12-27T14:22:24.557Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 824g - Ascertainment of cost of property and depreciation"
 usc_title: 16
 usc_section: "824g"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824g"
-generated_at: "2026-12-27T14:20:45.777Z"
+generated_at: "2026-12-27T14:22:04.969Z"
 status: "active"
 ---
 

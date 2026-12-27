@@ -3,9 +3,9 @@ title: "Section 1519 - Repealed. Pub. L. 104–127, title I, § 196(j), Apr. 4, 
 usc_title: 7
 usc_section: "1519"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1519"
-generated_at: "2026-12-27T14:20:31.682Z"
+generated_at: "2026-12-27T14:21:49.371Z"
 status: "repealed"
 ---
 

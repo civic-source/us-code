@@ -3,9 +3,9 @@ title: "Section 773 - When distinctive insignia required"
 usc_title: 10
 usc_section: "773"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 773"
-generated_at: "2026-12-27T14:20:34.943Z"
+generated_at: "2026-12-27T14:21:52.966Z"
 status: "active"
 ---
 

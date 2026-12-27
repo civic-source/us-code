@@ -3,9 +3,9 @@ title: "Section 7142 - Army: percentage of high-school graduates"
 usc_title: 10
 usc_section: "7142"
 chapter: 713
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7142"
-generated_at: "2026-12-27T14:20:35.656Z"
+generated_at: "2026-12-27T14:21:53.654Z"
 status: "active"
 ---
 

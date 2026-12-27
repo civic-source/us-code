@@ -3,9 +3,9 @@ title: "Section 873 - Blasting and explosives"
 usc_title: 30
 usc_section: "873"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 873"
-generated_at: "2026-12-27T14:20:54.609Z"
+generated_at: "2026-12-27T14:22:11.946Z"
 status: "active"
 ---
 

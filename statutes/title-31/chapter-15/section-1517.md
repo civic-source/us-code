@@ -3,9 +3,9 @@ title: "Section 1517 - Prohibited obligations and expenditures"
 usc_title: 31
 usc_section: "1517"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1517"
-generated_at: "2026-12-27T14:21:01.470Z"
+generated_at: "2026-12-27T14:22:18.717Z"
 status: "active"
 ---
 

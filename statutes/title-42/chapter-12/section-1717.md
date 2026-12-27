@@ -3,9 +3,9 @@ title: "Section 1717 - Assignment of benefits; execution, levy, etc., against be
 usc_title: 42
 usc_section: "1717"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1717"
-generated_at: "2026-12-27T14:21:14.094Z"
+generated_at: "2026-12-27T14:22:35.411Z"
 status: "active"
 ---
 

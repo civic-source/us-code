@@ -3,9 +3,9 @@ title: "Section 1347 - Appropriations or authorizations required for agencies in
 usc_title: 31
 usc_section: "1347"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1347"
-generated_at: "2026-12-27T14:21:01.466Z"
+generated_at: "2026-12-27T14:22:18.713Z"
 status: "active"
 ---
 

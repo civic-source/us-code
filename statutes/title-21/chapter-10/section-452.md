@@ -3,9 +3,9 @@ title: "Section 452 - Congressional declaration of policy"
 usc_title: 21
 usc_section: "452"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 452"
-generated_at: "2026-12-27T14:20:49.466Z"
+generated_at: "2026-12-27T14:22:08.377Z"
 status: "active"
 ---
 

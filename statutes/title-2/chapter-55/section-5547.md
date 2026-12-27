@@ -3,9 +3,9 @@ title: "Section 5547 - Emergency expenditures for meals, refreshments, and other
 usc_title: 2
 usc_section: "5547"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5547"
-generated_at: "2026-12-27T14:20:27.105Z"
+generated_at: "2026-12-27T14:21:45.209Z"
 status: "active"
 ---
 

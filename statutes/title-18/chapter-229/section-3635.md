@@ -3,9 +3,9 @@ title: "Section 3635 - Definitions"
 usc_title: 18
 usc_section: "3635"
 chapter: 229
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3635"
-generated_at: "2026-12-27T14:20:43.072Z"
+generated_at: "2026-12-27T14:22:01.855Z"
 status: "active"
 ---
 

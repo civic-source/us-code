@@ -3,9 +3,9 @@ title: "Section 3327 - General authority to issue checks and other drafts"
 usc_title: 31
 usc_section: "3327"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3327"
-generated_at: "2026-12-27T14:21:01.489Z"
+generated_at: "2026-12-27T14:22:18.736Z"
 status: "active"
 ---
 

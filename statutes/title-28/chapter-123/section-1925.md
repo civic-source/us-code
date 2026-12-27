@@ -3,9 +3,9 @@ title: "Section 1925 - Admiralty and maritime cases"
 usc_title: 28
 usc_section: "1925"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1925"
-generated_at: "2026-12-27T14:20:54.287Z"
+generated_at: "2026-12-27T14:22:12.463Z"
 status: "active"
 ---
 

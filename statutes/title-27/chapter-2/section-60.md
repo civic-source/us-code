@@ -3,9 +3,9 @@ title: "Section 60 - Repealed. Mar. 22, 1933, ch. 4, § 2, 48 Stat. 17"
 usc_title: 27
 usc_section: "60"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 60"
-generated_at: "2026-12-27T14:20:54.372Z"
+generated_at: "2026-12-27T14:22:11.557Z"
 status: "repealed"
 ---
 

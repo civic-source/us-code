@@ -3,9 +3,9 @@ title: "Section 8943 - Supplies: military instruction camps"
 usc_title: 10
 usc_section: "8943"
 chapter: 895
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8943"
-generated_at: "2026-12-27T14:20:35.805Z"
+generated_at: "2026-12-27T14:21:53.803Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1162 - Authority of Secretary to operate, maintain, and repair G
 usc_title: 16
 usc_section: "1162"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1162"
-generated_at: "2026-12-27T14:20:45.843Z"
+generated_at: "2026-12-27T14:22:05.037Z"
 status: "active"
 ---
 

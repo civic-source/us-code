@@ -3,9 +3,9 @@ title: "Section 3955 - Termination of residential or motor vehicle leases"
 usc_title: 50
 usc_section: "3955"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3955"
-generated_at: "2026-12-27T14:21:21.728Z"
+generated_at: "2026-12-27T14:22:38.905Z"
 status: "active"
 ---
 

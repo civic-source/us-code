@@ -3,9 +3,9 @@ title: "Section 7817 - Special Envoy on North Korean human rights issues"
 usc_title: 22
 usc_section: "7817"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7817"
-generated_at: "2026-12-27T14:20:52.457Z"
+generated_at: "2026-12-27T14:22:10.307Z"
 status: "active"
 ---
 

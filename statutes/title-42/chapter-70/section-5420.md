@@ -3,9 +3,9 @@ title: "Section 5420 - Failure to report violations; penalties"
 usc_title: 42
 usc_section: "5420"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5420"
-generated_at: "2026-12-27T14:21:14.539Z"
+generated_at: "2026-12-27T14:22:35.866Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1302 - Conservation agreements to effectuate water bank program;
 usc_title: 16
 usc_section: "1302"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1302"
-generated_at: "2026-12-27T14:20:45.871Z"
+generated_at: "2026-12-27T14:22:05.067Z"
 status: "active"
 ---
 

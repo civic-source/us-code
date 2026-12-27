@@ -3,9 +3,9 @@ title: "Section 1205 - Funding"
 usc_title: 47
 usc_section: "1205"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1205"
-generated_at: "2026-12-27T14:21:18.059Z"
+generated_at: "2026-12-27T14:22:39.424Z"
 status: "active"
 ---
 

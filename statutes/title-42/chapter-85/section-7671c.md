@@ -3,9 +3,9 @@ title: "Section 7671c - Phase-out of production and consumption of class I subst
 usc_title: 42
 usc_section: "7671c"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7671c"
-generated_at: "2026-12-27T14:21:14.747Z"
+generated_at: "2026-12-27T14:22:36.081Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 510 - Authorization for FireGuard Program"
 usc_title: 32
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 510"
-generated_at: "2026-12-27T14:20:59.966Z"
+generated_at: "2026-12-27T14:22:18.284Z"
 status: "active"
 ---
 

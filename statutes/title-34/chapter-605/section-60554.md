@@ -3,9 +3,9 @@ title: "Section 60554 - Repealed. Pub. L. 115–391, title V, § 504(d), Dec. 21
 usc_title: 34
 usc_section: "60554"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60554"
-generated_at: "2026-12-27T14:21:02.100Z"
+generated_at: "2026-12-27T14:22:20.189Z"
 status: "repealed"
 ---
 

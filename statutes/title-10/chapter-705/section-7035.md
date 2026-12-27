@@ -3,9 +3,9 @@ title: "Section 7035 - Deputy Chiefs of Staff and Assistant Chiefs of Staff"
 usc_title: 10
 usc_section: "7035"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7035"
-generated_at: "2026-12-27T14:20:35.647Z"
+generated_at: "2026-12-27T14:21:53.647Z"
 status: "active"
 ---
 

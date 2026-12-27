@@ -3,9 +3,9 @@ title: "Section 1961b - Repealed. Pub. L. 95–467, title IV, § 410(a), Oct. 17
 usc_title: 42
 usc_section: "1961b"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1961b"
-generated_at: "2026-12-27T14:21:14.176Z"
+generated_at: "2026-12-27T14:22:35.495Z"
 status: "repealed"
 ---
 

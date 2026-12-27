@@ -3,9 +3,9 @@ title: "Section 8258b - Survey of energy saving potential"
 usc_title: 42
 usc_section: "8258b"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8258b"
-generated_at: "2026-12-27T14:21:14.791Z"
+generated_at: "2026-12-27T14:22:36.108Z"
 status: "active"
 ---
 

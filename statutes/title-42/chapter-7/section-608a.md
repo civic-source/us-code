@@ -3,9 +3,9 @@ title: "Section 608a - Fraud under means-tested welfare and public assistance pr
 usc_title: 42
 usc_section: "608a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 608a"
-generated_at: "2026-12-27T14:21:13.382Z"
+generated_at: "2026-12-27T14:22:34.670Z"
 status: "active"
 ---
 

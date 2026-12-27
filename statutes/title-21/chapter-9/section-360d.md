@@ -3,9 +3,9 @@ title: "Section 360d - Performance standards"
 usc_title: 21
 usc_section: "360d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360d"
-generated_at: "2026-12-27T14:20:49.382Z"
+generated_at: "2026-12-27T14:22:08.292Z"
 status: "active"
 ---
 

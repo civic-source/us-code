@@ -3,9 +3,9 @@ title: "Section 1805 - Special immigrant juvenile fee"
 usc_title: 8
 usc_section: "1805"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1805"
-generated_at: "2026-12-27T14:20:30.419Z"
+generated_at: "2026-12-27T14:21:50.482Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7806 - Limitation"
 usc_title: 15
 usc_section: "7806"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7806"
-generated_at: "2026-12-27T14:20:39.518Z"
+generated_at: "2026-12-27T14:21:58.838Z"
 status: "active"
 ---
 

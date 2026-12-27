@@ -3,9 +3,9 @@ title: "Section 240c - Audit: consolidated corrective action plan; centralized r
 usc_title: 10
 usc_section: "240c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240c"
-generated_at: "2026-12-27T14:20:34.831Z"
+generated_at: "2026-12-27T14:21:52.861Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17391 - Voluntary state, regional, and local electricity distrib
 usc_title: 42
 usc_section: "17391"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17391"
-generated_at: "2026-12-27T14:21:15.144Z"
+generated_at: "2026-12-27T14:22:36.467Z"
 status: "active"
 ---
 

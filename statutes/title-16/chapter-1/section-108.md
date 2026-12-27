@@ -3,9 +3,9 @@ title: "Section 108 - Other laws extended to added lands"
 usc_title: 16
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 108"
-generated_at: "2026-12-27T14:20:45.428Z"
+generated_at: "2026-12-27T14:22:04.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 146 - Civil action in case of derivation proceeding"
 usc_title: 35
 usc_section: "146"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 146"
-generated_at: "2026-12-27T14:21:00.117Z"
+generated_at: "2026-12-27T14:22:18.167Z"
 status: "active"
 ---
 

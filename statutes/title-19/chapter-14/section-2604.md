@@ -3,9 +3,9 @@ title: "Section 2604 - Designation of materials covered by agreements or emergen
 usc_title: 19
 usc_section: "2604"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2604"
-generated_at: "2026-12-27T14:20:44.111Z"
+generated_at: "2026-12-27T14:22:00.988Z"
 status: "active"
 ---
 

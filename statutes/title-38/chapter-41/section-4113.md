@@ -3,9 +3,9 @@ title: "Section 4113 - Transition Assistance Program personnel"
 usc_title: 38
 usc_section: "4113"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4113"
-generated_at: "2026-12-27T14:21:05.013Z"
+generated_at: "2026-12-27T14:22:23.293Z"
 status: "active"
 ---
 

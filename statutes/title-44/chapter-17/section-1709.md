@@ -3,9 +3,9 @@ title: "Section 1709 - Blank forms: printing and sale to public"
 usc_title: 44
 usc_section: "1709"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1709"
-generated_at: "2026-12-27T14:21:15.476Z"
+generated_at: "2026-12-27T14:22:29.485Z"
 status: "active"
 ---
 

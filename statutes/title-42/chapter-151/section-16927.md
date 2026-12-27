@@ -3,9 +3,9 @@ title: "Section 16927 - Transferred"
 usc_title: 42
 usc_section: "16927"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16927"
-generated_at: "2026-12-27T14:21:15.117Z"
+generated_at: "2026-12-27T14:22:36.438Z"
 status: "transferred"
 ---
 

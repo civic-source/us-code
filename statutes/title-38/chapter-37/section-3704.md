@@ -3,9 +3,9 @@ title: "Section 3704 - Restrictions on loans"
 usc_title: 38
 usc_section: "3704"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3704"
-generated_at: "2026-12-27T14:21:04.985Z"
+generated_at: "2026-12-27T14:22:23.263Z"
 status: "active"
 ---
 

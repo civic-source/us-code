@@ -3,9 +3,9 @@ title: "Section 1755 - Compensation, privileges, and immunities"
 usc_title: 48
 usc_section: "1755"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1755"
-generated_at: "2026-12-27T14:21:18.306Z"
+generated_at: "2026-12-27T14:22:39.675Z"
 status: "active"
 ---
 

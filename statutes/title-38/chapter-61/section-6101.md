@@ -3,9 +3,9 @@ title: "Section 6101 - Misappropriation by fiduciaries"
 usc_title: 38
 usc_section: "6101"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 6101"
-generated_at: "2026-12-27T14:21:05.048Z"
+generated_at: "2026-12-27T14:22:23.329Z"
 status: "active"
 ---
 

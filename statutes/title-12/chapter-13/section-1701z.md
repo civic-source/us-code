@@ -3,9 +3,9 @@ title: "Section 1701z - New technologies in the development of housing for lower
 usc_title: 12
 usc_section: "1701z"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1701z"
-generated_at: "2026-12-27T14:20:40.724Z"
+generated_at: "2026-12-27T14:21:56.829Z"
 status: "active"
 ---
 

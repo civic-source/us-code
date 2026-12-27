@@ -3,9 +3,9 @@ title: "Section 222 - Repealed. Pub. L. 116–260, div. EE, title I, § 104(b)(1
 usc_title: 26
 usc_section: "222"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 222"
-generated_at: "2026-12-27T14:20:57.849Z"
+generated_at: "2026-12-27T14:22:15.956Z"
 status: "repealed"
 ---
 

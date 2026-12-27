@@ -3,9 +3,9 @@ title: "Section 20983 - Grants to combat sexual abuse of children"
 usc_title: 34
 usc_section: "20983"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20983"
-generated_at: "2026-12-27T14:21:02.063Z"
+generated_at: "2026-12-27T14:22:20.149Z"
 status: "active"
 ---
 

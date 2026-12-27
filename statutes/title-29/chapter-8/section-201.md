@@ -3,9 +3,9 @@ title: "Section 201 - Short title"
 usc_title: 29
 usc_section: "201"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 201"
-generated_at: "2026-12-27T14:20:55.148Z"
+generated_at: "2026-12-27T14:22:13.198Z"
 status: "active"
 ---
 

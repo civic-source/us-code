@@ -3,9 +3,9 @@ title: "Section 1518 - Disposal; detoxification; report to Congress; emergencies
 usc_title: 50
 usc_section: "1518"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1518"
-generated_at: "2026-12-27T14:21:21.504Z"
+generated_at: "2026-12-27T14:22:38.661Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 300112 - Office of the Ombudsman"
 usc_title: 36
 usc_section: "300112"
 chapter: 3001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 300112"
-generated_at: "2026-12-27T14:21:03.984Z"
+generated_at: "2026-12-27T14:22:21.815Z"
 status: "active"
 ---
 

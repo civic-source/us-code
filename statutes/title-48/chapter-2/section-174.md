@@ -3,9 +3,9 @@ title: "Section 174 - Repealed. Oct. 31, 1951, ch. 654, § 1(125), 65 Stat. 706"
 usc_title: 48
 usc_section: "174"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 174"
-generated_at: "2026-12-27T14:21:18.253Z"
+generated_at: "2026-12-27T14:22:39.626Z"
 status: "repealed"
 ---
 

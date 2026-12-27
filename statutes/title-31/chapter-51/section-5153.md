@@ -3,9 +3,9 @@ title: "Section 5153 - Counterfeit currency"
 usc_title: 31
 usc_section: "5153"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5153"
-generated_at: "2026-12-27T14:21:01.549Z"
+generated_at: "2026-12-27T14:22:18.796Z"
 status: "active"
 ---
 

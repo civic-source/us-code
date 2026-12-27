@@ -3,9 +3,9 @@ title: "Section 8134 - Funeral expenses; transportation of body"
 usc_title: 5
 usc_section: "8134"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8134"
-generated_at: "2026-12-27T14:20:28.225Z"
+generated_at: "2026-12-27T14:21:46.348Z"
 status: "active"
 ---
 

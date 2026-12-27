@@ -3,9 +3,9 @@ title: "Section 1142 - Establishment of program"
 usc_title: 33
 usc_section: "1142"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1142"
-generated_at: "2026-12-27T14:21:00.779Z"
+generated_at: "2026-12-27T14:22:19.466Z"
 status: "active"
 ---
 

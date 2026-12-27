@@ -3,9 +3,9 @@ title: "Section 954 - Transshipment and in-transit shipment of controlled substa
 usc_title: 21
 usc_section: "954"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 954"
-generated_at: "2026-12-27T14:20:49.510Z"
+generated_at: "2026-12-27T14:22:08.421Z"
 status: "active"
 ---
 

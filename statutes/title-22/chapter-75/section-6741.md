@@ -3,9 +3,9 @@ title: "Section 6741 - Reports required by United States National Authority"
 usc_title: 22
 usc_section: "6741"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6741"
-generated_at: "2026-12-27T14:20:52.415Z"
+generated_at: "2026-12-27T14:22:10.268Z"
 status: "active"
 ---
 

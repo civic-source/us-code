@@ -3,9 +3,9 @@ title: "Section 2835 - Long-term leasing of military family housing to be constr
 usc_title: 10
 usc_section: "2835"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2835"
-generated_at: "2026-12-27T14:20:35.437Z"
+generated_at: "2026-12-27T14:21:53.439Z"
 status: "active"
 ---
 

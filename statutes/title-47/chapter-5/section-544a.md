@@ -3,9 +3,9 @@ title: "Section 544a - Consumer electronics equipment compatibility"
 usc_title: 47
 usc_section: "544a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 544a"
-generated_at: "2026-12-27T14:21:18.029Z"
+generated_at: "2026-12-27T14:22:39.392Z"
 status: "active"
 ---
 

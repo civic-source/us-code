@@ -3,9 +3,9 @@ title: "Section 1176 - Enlisted members: retention after completion of 18 or mor
 usc_title: 10
 usc_section: "1176"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1176"
-generated_at: "2026-12-27T14:20:35.125Z"
+generated_at: "2026-12-27T14:21:53.135Z"
 status: "active"
 ---
 

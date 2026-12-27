@@ -3,9 +3,9 @@ title: "Section 2231 - Reference to chapter 1803"
 usc_title: 10
 usc_section: "2231"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2231"
-generated_at: "2026-12-27T14:20:35.298Z"
+generated_at: "2026-12-27T14:21:53.302Z"
 status: "active"
 ---
 

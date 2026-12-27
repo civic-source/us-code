@@ -3,9 +3,9 @@ title: "Section 2263 - Study of Corps capability to conserve fish and wildlife"
 usc_title: 33
 usc_section: "2263"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2263"
-generated_at: "2026-12-27T14:21:00.878Z"
+generated_at: "2026-12-27T14:22:19.586Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5115 - Major grants, contracts, or other transactions"
 usc_title: 14
 usc_section: "5115"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 5115"
-generated_at: "2026-12-27T14:20:37.765Z"
+generated_at: "2026-12-27T14:21:55.452Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 674c - Boundary and division fences for White Horse Hill Nationa
 usc_title: 16
 usc_section: "674c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 674c"
-generated_at: "2026-12-27T14:20:45.726Z"
+generated_at: "2026-12-27T14:22:04.917Z"
 status: "active"
 ---
 

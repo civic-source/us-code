@@ -3,9 +3,9 @@ title: "Section 5913 - Evaluation by National Institute of Standards and Technol
 usc_title: 42
 usc_section: "5913"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5913"
-generated_at: "2026-12-27T14:21:14.558Z"
+generated_at: "2026-12-27T14:22:35.885Z"
 status: "active"
 ---
 

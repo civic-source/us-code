@@ -3,9 +3,9 @@ title: "Section 912a - Rescheduling and refinancing of loans"
 usc_title: 7
 usc_section: "912a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 912a"
-generated_at: "2026-12-27T14:20:31.591Z"
+generated_at: "2026-12-27T14:21:49.283Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7504 - Regulations"
 usc_title: 5
 usc_section: "7504"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7504"
-generated_at: "2026-12-27T14:20:28.211Z"
+generated_at: "2026-12-27T14:21:46.331Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 818 - Injunctions"
 usc_title: 30
 usc_section: "818"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 818"
-generated_at: "2026-12-27T14:20:54.604Z"
+generated_at: "2026-12-27T14:22:11.942Z"
 status: "active"
 ---
 

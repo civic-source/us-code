@@ -3,9 +3,9 @@ title: "Section 77p - Additional remedies; limitation on remedies"
 usc_title: 15
 usc_section: "77p"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77p"
-generated_at: "2026-12-27T14:20:38.980Z"
+generated_at: "2026-12-27T14:21:58.317Z"
 status: "active"
 ---
 

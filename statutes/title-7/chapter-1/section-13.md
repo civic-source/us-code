@@ -3,9 +3,9 @@ title: "Section 13 - Violations generally; punishment; costs of prosecution"
 usc_title: 7
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 13"
-generated_at: "2026-12-27T14:20:31.485Z"
+generated_at: "2026-12-27T14:21:49.178Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1514 - Basic authority for performance of certain functions and 
 usc_title: 15
 usc_section: "1514"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1514"
-generated_at: "2026-12-27T14:20:39.293Z"
+generated_at: "2026-12-27T14:21:58.621Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2034 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 S
 usc_title: 15
 usc_section: "2034"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2034"
-generated_at: "2026-12-27T14:20:39.360Z"
+generated_at: "2026-12-27T14:21:58.682Z"
 status: "repealed"
 ---
 

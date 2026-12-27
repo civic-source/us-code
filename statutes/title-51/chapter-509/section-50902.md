@@ -3,9 +3,9 @@ title: "Section 50902 - Definitions"
 usc_title: 51
 usc_section: "50902"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50902"
-generated_at: "2026-12-27T14:21:23.156Z"
+generated_at: "2026-12-27T14:22:43.778Z"
 status: "active"
 ---
 

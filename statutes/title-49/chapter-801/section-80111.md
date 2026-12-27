@@ -3,9 +3,9 @@ title: "Section 80111 - Liability for delivery of goods"
 usc_title: 49
 usc_section: "80111"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 80111"
-generated_at: "2026-12-27T14:21:20.729Z"
+generated_at: "2026-12-27T14:22:42.080Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2703 - Required disclosure of customer communications or records
 usc_title: 18
 usc_section: "2703"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2703"
-generated_at: "2026-12-27T14:20:43.015Z"
+generated_at: "2026-12-27T14:22:01.799Z"
 status: "active"
 ---
 

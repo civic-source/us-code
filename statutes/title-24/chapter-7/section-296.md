@@ -3,9 +3,9 @@ title: "Section 296 - Repealed. Pub. L. 93–43, § 7(a)(9), June 18, 1973, 87 S
 usc_title: 24
 usc_section: "296"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 296"
-generated_at: "2026-12-27T14:20:48.767Z"
+generated_at: "2026-12-27T14:22:06.651Z"
 status: "repealed"
 ---
 

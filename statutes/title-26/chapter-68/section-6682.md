@@ -3,9 +3,9 @@ title: "Section 6682 - False information with respect to withholding"
 usc_title: 26
 usc_section: "6682"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6682"
-generated_at: "2026-12-27T14:20:58.644Z"
+generated_at: "2026-12-27T14:22:16.772Z"
 status: "active"
 ---
 

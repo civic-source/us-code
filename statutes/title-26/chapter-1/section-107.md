@@ -3,9 +3,9 @@ title: "Section 107 - Rental value of parsonages"
 usc_title: 26
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 107"
-generated_at: "2026-12-27T14:20:57.722Z"
+generated_at: "2026-12-27T14:22:15.820Z"
 status: "active"
 ---
 

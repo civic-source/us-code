@@ -3,9 +3,9 @@ title: "Section 2151b - Population planning and health programs"
 usc_title: 22
 usc_section: "2151b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2151b"
-generated_at: "2026-12-27T14:20:52.056Z"
+generated_at: "2026-12-27T14:22:09.922Z"
 status: "active"
 ---
 

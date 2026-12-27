@@ -3,9 +3,9 @@ title: "Section 1471 - Authority of Secretary of State"
 usc_title: 22
 usc_section: "1471"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1471"
-generated_at: "2026-12-27T14:20:51.999Z"
+generated_at: "2026-12-27T14:22:09.864Z"
 status: "active"
 ---
 

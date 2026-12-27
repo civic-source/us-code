@@ -3,9 +3,9 @@ title: "Section 16502 - Advanced Biofuel Technologies Program"
 usc_title: 42
 usc_section: "16502"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16502"
-generated_at: "2026-12-27T14:21:15.110Z"
+generated_at: "2026-12-27T14:22:36.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2104 - Permits for construction and management of artificial ree
 usc_title: 33
 usc_section: "2104"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2104"
-generated_at: "2026-12-27T14:21:00.861Z"
+generated_at: "2026-12-27T14:22:19.568Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3931 - National wetlands inventory project"
 usc_title: 16
 usc_section: "3931"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3931"
-generated_at: "2026-12-27T14:20:46.041Z"
+generated_at: "2026-12-27T14:22:05.258Z"
 status: "active"
 ---
 

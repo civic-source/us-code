@@ -3,9 +3,9 @@ title: "Section 1 - Establishment of Museum"
 usc_title: 20
 usc_section: "1"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1"
-generated_at: "2026-12-27T14:20:47.011Z"
+generated_at: "2026-12-27T14:22:02.910Z"
 status: "active"
 ---
 

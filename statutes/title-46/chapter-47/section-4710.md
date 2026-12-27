@@ -3,9 +3,9 @@ title: "Section 4710 - Definitions"
 usc_title: 46
 usc_section: "4710"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 4710"
-generated_at: "2026-12-27T14:21:18.874Z"
+generated_at: "2026-12-27T14:22:40.182Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80504 - Approval and examination"
 usc_title: 46
 usc_section: "80504"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 80504"
-generated_at: "2026-12-27T14:21:19.054Z"
+generated_at: "2026-12-27T14:22:40.366Z"
 status: "active"
 ---
 

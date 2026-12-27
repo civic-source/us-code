@@ -3,9 +3,9 @@ title: "Section 2113 - Eligibility of officers for consideration for promotion"
 usc_title: 14
 usc_section: "2113"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2113"
-generated_at: "2026-12-27T14:20:37.728Z"
+generated_at: "2026-12-27T14:21:55.415Z"
 status: "active"
 ---
 

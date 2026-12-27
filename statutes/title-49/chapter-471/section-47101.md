@@ -3,9 +3,9 @@ title: "Section 47101 - Policies"
 usc_title: 49
 usc_section: "47101"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47101"
-generated_at: "2026-12-27T14:21:20.638Z"
+generated_at: "2026-12-27T14:22:41.990Z"
 status: "active"
 ---
 

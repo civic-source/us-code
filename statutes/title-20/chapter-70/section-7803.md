@@ -3,9 +3,9 @@ title: "Section 7803 - Applicability to Bureau of Indian Education operated scho
 usc_title: 20
 usc_section: "7803"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7803"
-generated_at: "2026-12-27T14:20:47.411Z"
+generated_at: "2026-12-27T14:22:03.343Z"
 status: "active"
 ---
 

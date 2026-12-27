@@ -3,9 +3,9 @@ title: "Section 220701 - Definition"
 usc_title: 36
 usc_section: "220701"
 chapter: 2207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220701"
-generated_at: "2026-12-27T14:21:03.976Z"
+generated_at: "2026-12-27T14:22:21.806Z"
 status: "active"
 ---
 

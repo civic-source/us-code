@@ -3,9 +3,9 @@ title: "Section 1252b - Repealed. Pub. L. 104–208, div. C, title III, § 308(b
 usc_title: 8
 usc_section: "1252b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1252b"
-generated_at: "2026-12-27T14:20:30.348Z"
+generated_at: "2026-12-27T14:21:50.409Z"
 status: "repealed"
 ---
 

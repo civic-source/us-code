@@ -3,9 +3,9 @@ title: "Section 6921 - Office of Tribal Relations"
 usc_title: 7
 usc_section: "6921"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6921"
-generated_at: "2026-12-27T14:20:32.053Z"
+generated_at: "2026-12-27T14:21:49.646Z"
 status: "active"
 ---
 

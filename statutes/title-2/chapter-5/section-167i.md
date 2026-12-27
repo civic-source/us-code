@@ -3,9 +3,9 @@ title: "Section 167i - Suspension of prohibitions against use of Library buildin
 usc_title: 2
 usc_section: "167i"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 167i"
-generated_at: "2026-12-27T14:20:26.954Z"
+generated_at: "2026-12-27T14:21:45.057Z"
 status: "active"
 ---
 

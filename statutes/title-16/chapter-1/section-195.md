@@ -3,9 +3,9 @@ title: "Section 195 - Control; regulations; leases; sale and removal of timber"
 usc_title: 16
 usc_section: "195"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 195"
-generated_at: "2026-12-27T14:20:45.436Z"
+generated_at: "2026-12-27T14:22:04.624Z"
 status: "active"
 ---
 

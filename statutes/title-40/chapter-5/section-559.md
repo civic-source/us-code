@@ -3,9 +3,9 @@ title: "Section 559 - Advice of Attorney General with respect to antitrust law"
 usc_title: 40
 usc_section: "559"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 559"
-generated_at: "2026-12-27T14:21:05.572Z"
+generated_at: "2026-12-27T14:22:24.551Z"
 status: "active"
 ---
 

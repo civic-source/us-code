@@ -3,9 +3,9 @@ title: "Section 11363 - Protection of personally identifying information by vict
 usc_title: 42
 usc_section: "11363"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11363"
-generated_at: "2026-12-27T14:21:14.925Z"
+generated_at: "2026-12-27T14:22:36.244Z"
 status: "active"
 ---
 

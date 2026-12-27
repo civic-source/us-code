@@ -3,9 +3,9 @@ title: "Section 2323 - Transfer of defense articles or services"
 usc_title: 22
 usc_section: "2323"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2323"
-generated_at: "2026-12-27T14:20:52.115Z"
+generated_at: "2026-12-27T14:22:09.980Z"
 status: "active"
 ---
 

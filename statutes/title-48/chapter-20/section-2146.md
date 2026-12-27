@@ -3,9 +3,9 @@ title: "Section 2146 - Oversight Board duties related to restructuring"
 usc_title: 48
 usc_section: "2146"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2146"
-generated_at: "2026-12-27T14:21:18.364Z"
+generated_at: "2026-12-27T14:22:39.739Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1660 - Urban Health Programs Branch"
 usc_title: 25
 usc_section: "1660"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1660"
-generated_at: "2026-12-27T14:20:50.485Z"
+generated_at: "2026-12-27T14:22:07.203Z"
 status: "active"
 ---
 

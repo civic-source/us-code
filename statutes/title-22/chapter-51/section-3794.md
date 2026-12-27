@@ -3,9 +3,9 @@ title: "Section 3794 - Procedures"
 usc_title: 22
 usc_section: "3794"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3794"
-generated_at: "2026-12-27T14:20:52.301Z"
+generated_at: "2026-12-27T14:22:10.151Z"
 status: "active"
 ---
 

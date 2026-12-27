@@ -3,9 +3,9 @@ title: "Section 156 - Procedure in changing rates of pay, rules, and working con
 usc_title: 45
 usc_section: "156"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 156"
-generated_at: "2026-12-27T14:21:16.319Z"
+generated_at: "2026-12-27T14:22:29.214Z"
 status: "active"
 ---
 

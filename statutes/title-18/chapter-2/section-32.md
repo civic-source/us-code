@@ -3,9 +3,9 @@ title: "Section 32 - Destruction of aircraft or aircraft facilities"
 usc_title: 18
 usc_section: "32"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 32"
-generated_at: "2026-12-27T14:20:42.829Z"
+generated_at: "2026-12-27T14:22:01.624Z"
 status: "active"
 ---
 

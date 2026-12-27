@@ -3,9 +3,9 @@ title: "Section 51905 - Flags and grave markers"
 usc_title: 46
 usc_section: "51905"
 chapter: 519
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51905"
-generated_at: "2026-12-27T14:21:18.974Z"
+generated_at: "2026-12-27T14:22:40.288Z"
 status: "active"
 ---
 

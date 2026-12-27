@@ -3,9 +3,9 @@ title: "Section 100902 - Rights of way for public utilities and power and commun
 usc_title: 54
 usc_section: "100902"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100902"
-generated_at: "2026-12-27T14:21:23.461Z"
+generated_at: "2026-12-27T14:22:43.564Z"
 status: "active"
 ---
 

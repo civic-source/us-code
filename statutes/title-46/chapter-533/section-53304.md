@@ -3,9 +3,9 @@ title: "Section 53304 - Vessel ownership"
 usc_title: 46
 usc_section: "53304"
 chapter: 533
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53304"
-generated_at: "2026-12-27T14:21:18.985Z"
+generated_at: "2026-12-27T14:22:40.299Z"
 status: "active"
 ---
 

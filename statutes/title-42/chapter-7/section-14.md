@@ -3,9 +3,9 @@ title: "Section 14 - Outreach efforts to increase awareness of the availability 
 usc_title: 42
 usc_section: "14"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14"
-generated_at: "2026-12-27T14:21:13.515Z"
+generated_at: "2026-12-27T14:22:34.807Z"
 status: "active"
 ---
 

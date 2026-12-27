@@ -3,9 +3,9 @@ title: "Section 2237 - Criminal sanctions for failure to heave to, obstruction o
 usc_title: 18
 usc_section: "2237"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2237"
-generated_at: "2026-12-27T14:20:42.974Z"
+generated_at: "2026-12-27T14:22:01.761Z"
 status: "active"
 ---
 

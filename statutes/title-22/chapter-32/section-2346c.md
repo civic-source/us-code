@@ -3,9 +3,9 @@ title: "Section 2346c - Administration of justice"
 usc_title: 22
 usc_section: "2346c"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2346c"
-generated_at: "2026-12-27T14:20:52.117Z"
+generated_at: "2026-12-27T14:22:09.981Z"
 status: "active"
 ---
 

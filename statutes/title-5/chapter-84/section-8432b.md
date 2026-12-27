@@ -3,9 +3,9 @@ title: "Section 8432b - Contributions of persons who perform military service"
 usc_title: 5
 usc_section: "8432b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8432b"
-generated_at: "2026-12-27T14:20:28.291Z"
+generated_at: "2026-12-27T14:21:46.411Z"
 status: "active"
 ---
 

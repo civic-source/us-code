@@ -3,9 +3,9 @@ title: "Section 3703 - Coast Guard Reserve Boards"
 usc_title: 14
 usc_section: "3703"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3703"
-generated_at: "2026-12-27T14:20:37.752Z"
+generated_at: "2026-12-27T14:21:55.441Z"
 status: "active"
 ---
 

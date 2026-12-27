@@ -3,9 +3,9 @@ title: "Section 2050 - Transfer of appropriations for management personnel and m
 usc_title: 2
 usc_section: "2050"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2050"
-generated_at: "2026-12-27T14:20:27.062Z"
+generated_at: "2026-12-27T14:21:45.163Z"
 status: "active"
 ---
 

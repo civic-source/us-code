@@ -3,9 +3,9 @@ title: "Section 282 - Leases to permittees of lands showing valuable deposits; r
 usc_title: 30
 usc_section: "282"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 282"
-generated_at: "2026-12-27T14:20:54.593Z"
+generated_at: "2026-12-27T14:22:11.928Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1702 - Congressional findings"
 usc_title: 20
 usc_section: "1702"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1702"
-generated_at: "2026-12-27T14:20:47.262Z"
+generated_at: "2026-12-27T14:22:03.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2214 - Establishing fair market value"
 usc_title: 25
 usc_section: "2214"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2214"
-generated_at: "2026-12-27T14:20:50.523Z"
+generated_at: "2026-12-27T14:22:07.242Z"
 status: "active"
 ---
 

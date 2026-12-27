@@ -3,9 +3,9 @@ title: "Section 4852d - Disclosure of information concerning lead upon transfer 
 usc_title: 42
 usc_section: "4852d"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4852d"
-generated_at: "2026-12-27T14:21:14.452Z"
+generated_at: "2026-12-27T14:22:35.775Z"
 status: "active"
 ---
 

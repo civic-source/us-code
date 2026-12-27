@@ -3,9 +3,9 @@ title: "Section 521d - Sale, exchange, or interchange of National Forest System 
 usc_title: 16
 usc_section: "521d"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 521d"
-generated_at: "2026-12-27T14:20:45.655Z"
+generated_at: "2026-12-27T14:22:04.847Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1554 - Review of retirement or separation without pay for physic
 usc_title: 10
 usc_section: "1554"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1554"
-generated_at: "2026-12-27T14:20:35.186Z"
+generated_at: "2026-12-27T14:21:53.194Z"
 status: "active"
 ---
 

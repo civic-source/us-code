@@ -3,9 +3,9 @@ title: "Section 2164b - Eligibility of certain dependents for enrollment in dome
 usc_title: 10
 usc_section: "2164b"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2164b"
-generated_at: "2026-12-27T14:20:35.263Z"
+generated_at: "2026-12-27T14:21:53.267Z"
 status: "active"
 ---
 

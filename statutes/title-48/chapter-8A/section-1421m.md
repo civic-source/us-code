@@ -3,9 +3,9 @@ title: "Section 1421m - Repealed. Pub. L. 91–513, title III, § 1101(a)(8), Oc
 usc_title: 48
 usc_section: "1421m"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1421m"
-generated_at: "2026-12-27T14:21:18.282Z"
+generated_at: "2026-12-27T14:22:39.655Z"
 status: "repealed"
 ---
 

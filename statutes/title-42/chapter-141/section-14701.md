@@ -3,9 +3,9 @@ title: "Section 14701 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "14701"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14701"
-generated_at: "2026-12-27T14:21:15.047Z"
+generated_at: "2026-12-27T14:22:36.367Z"
 status: "repealed"
 ---
 

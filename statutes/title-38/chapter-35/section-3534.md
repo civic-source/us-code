@@ -3,9 +3,9 @@ title: "Section 3534 - Apprenticeship or other on-job training; correspondence c
 usc_title: 38
 usc_section: "3534"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3534"
-generated_at: "2026-12-27T14:21:04.958Z"
+generated_at: "2026-12-27T14:22:23.235Z"
 status: "active"
 ---
 

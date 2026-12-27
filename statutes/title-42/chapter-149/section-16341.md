@@ -3,9 +3,9 @@ title: "Section 16341 - Western Hemisphere energy cooperation"
 usc_title: 42
 usc_section: "16341"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16341"
-generated_at: "2026-12-27T14:21:15.102Z"
+generated_at: "2026-12-27T14:22:36.423Z"
 status: "active"
 ---
 

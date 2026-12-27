@@ -3,9 +3,9 @@ title: "Section 11703 - Enforcement by the Attorney General"
 usc_title: 49
 usc_section: "11703"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11703"
-generated_at: "2026-12-27T14:21:20.263Z"
+generated_at: "2026-12-27T14:22:41.606Z"
 status: "active"
 ---
 

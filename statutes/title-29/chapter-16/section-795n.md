@@ -3,9 +3,9 @@ title: "Section 795n - Advisory Committee on Increasing Competitive Integrated E
 usc_title: 29
 usc_section: "795n"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 795n"
-generated_at: "2026-12-27T14:20:55.205Z"
+generated_at: "2026-12-27T14:22:13.262Z"
 status: "active"
 ---
 

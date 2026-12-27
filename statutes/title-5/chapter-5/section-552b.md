@@ -3,9 +3,9 @@ title: "Section 552b - Open meetings"
 usc_title: 5
 usc_section: "552b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 552b"
-generated_at: "2026-12-27T14:20:27.957Z"
+generated_at: "2026-12-27T14:21:46.081Z"
 status: "active"
 ---
 

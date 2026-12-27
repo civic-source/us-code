@@ -3,9 +3,9 @@ title: "Section 858a - Art. 58a. Sentences: reduction in enlisted grade"
 usc_title: 10
 usc_section: "858a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 858a"
-generated_at: "2026-12-27T14:20:34.973Z"
+generated_at: "2026-12-27T14:21:52.995Z"
 status: "active"
 ---
 

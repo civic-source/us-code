@@ -3,9 +3,9 @@ title: "Section 239b - Certain intelligence-related programs: budget justificati
 usc_title: 10
 usc_section: "239b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 239b"
-generated_at: "2026-12-27T14:20:34.830Z"
+generated_at: "2026-12-27T14:21:52.860Z"
 status: "active"
 ---
 

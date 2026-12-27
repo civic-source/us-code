@@ -3,9 +3,9 @@ title: "Section 406 - Authority of Inspector General"
 usc_title: 5
 usc_section: "406"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 406"
-generated_at: "2026-12-27T14:20:27.927Z"
+generated_at: "2026-12-27T14:21:46.046Z"
 status: "active"
 ---
 

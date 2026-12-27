@@ -3,9 +3,9 @@ title: "Section 287 - Limitation on damages and other remedies; marking and noti
 usc_title: 35
 usc_section: "287"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 287"
-generated_at: "2026-12-27T14:21:00.128Z"
+generated_at: "2026-12-27T14:22:18.178Z"
 status: "active"
 ---
 

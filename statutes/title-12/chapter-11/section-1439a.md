@@ -3,9 +3,9 @@ title: "Section 1439a - Deposits in special fund; availability for all purposes 
 usc_title: 12
 usc_section: "1439a"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1439a"
-generated_at: "2026-12-27T14:20:40.681Z"
+generated_at: "2026-12-27T14:21:56.784Z"
 status: "active"
 ---
 

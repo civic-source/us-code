@@ -3,9 +3,9 @@ title: "Section 3418 - Injunctive relief"
 usc_title: 12
 usc_section: "3418"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3418"
-generated_at: "2026-12-27T14:20:41.001Z"
+generated_at: "2026-12-27T14:21:57.102Z"
 status: "active"
 ---
 

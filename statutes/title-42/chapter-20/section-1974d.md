@@ -3,9 +3,9 @@ title: "Section 1974d - Transferred"
 usc_title: 42
 usc_section: "1974d"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1974d"
-generated_at: "2026-12-27T14:21:14.189Z"
+generated_at: "2026-12-27T14:22:35.508Z"
 status: "transferred"
 ---
 

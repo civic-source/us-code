@@ -3,9 +3,9 @@ title: "Section 3020f - Authorization of appropriations"
 usc_title: 42
 usc_section: "3020f"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3020f"
-generated_at: "2026-12-27T14:21:14.313Z"
+generated_at: "2026-12-27T14:22:35.635Z"
 status: "active"
 ---
 

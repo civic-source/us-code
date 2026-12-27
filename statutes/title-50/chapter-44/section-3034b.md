@@ -3,9 +3,9 @@ title: "Section 3034b - Intelligence Community Chief Data Officer"
 usc_title: 50
 usc_section: "3034b"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3034b"
-generated_at: "2026-12-27T14:21:21.627Z"
+generated_at: "2026-12-27T14:22:38.799Z"
 status: "active"
 ---
 

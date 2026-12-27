@@ -3,9 +3,9 @@ title: "Section 212 - Repealed. Pub. L. 112–141, div. A, title I, § 1519(b)(1
 usc_title: 23
 usc_section: "212"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 212"
-generated_at: "2026-12-27T14:20:49.934Z"
+generated_at: "2026-12-27T14:22:07.694Z"
 status: "repealed"
 ---
 

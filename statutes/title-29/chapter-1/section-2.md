@@ -3,9 +3,9 @@ title: "Section 2 - Collection, collation, and reports of labor statistics"
 usc_title: 29
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2"
-generated_at: "2026-12-27T14:20:55.128Z"
+generated_at: "2026-12-27T14:22:13.173Z"
 status: "active"
 ---
 

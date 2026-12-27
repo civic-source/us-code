@@ -3,9 +3,9 @@ title: "Section 2 - Public awareness and outreach for dam safety"
 usc_title: 33
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2"
-generated_at: "2026-12-27T14:21:00.705Z"
+generated_at: "2026-12-27T14:22:19.396Z"
 status: "active"
 ---
 

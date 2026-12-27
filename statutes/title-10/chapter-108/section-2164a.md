@@ -3,9 +3,9 @@ title: "Section 2164a - Rights of parents of children attending schools operated
 usc_title: 10
 usc_section: "2164a"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2164a"
-generated_at: "2026-12-27T14:20:35.263Z"
+generated_at: "2026-12-27T14:21:53.267Z"
 status: "active"
 ---
 

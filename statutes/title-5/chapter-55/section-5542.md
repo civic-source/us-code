@@ -3,9 +3,9 @@ title: "Section 5542 - Overtime rates; computation"
 usc_title: 5
 usc_section: "5542"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5542"
-generated_at: "2026-12-27T14:20:28.136Z"
+generated_at: "2026-12-27T14:21:46.256Z"
 status: "active"
 ---
 

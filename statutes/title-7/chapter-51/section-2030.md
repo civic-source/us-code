@@ -3,9 +3,9 @@ title: "Section 2030 - Repealed. Pub. L. 110–234, title IV, § 4115(b)(14), Ma
 usc_title: 7
 usc_section: "2030"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2030"
-generated_at: "2026-12-27T14:20:31.822Z"
+generated_at: "2026-12-27T14:21:49.510Z"
 status: "repealed"
 ---
 

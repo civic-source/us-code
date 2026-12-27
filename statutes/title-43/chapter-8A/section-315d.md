@@ -3,9 +3,9 @@ title: "Section 315d - Grazing stock for domestic purposes; use of natural resou
 usc_title: 43
 usc_section: "315d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315d"
-generated_at: "2026-12-27T14:21:15.875Z"
+generated_at: "2026-12-27T14:22:28.921Z"
 status: "active"
 ---
 

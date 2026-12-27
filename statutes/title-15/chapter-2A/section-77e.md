@@ -3,9 +3,9 @@ title: "Section 77e - Prohibitions relating to interstate commerce and the mails
 usc_title: 15
 usc_section: "77e"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77e"
-generated_at: "2026-12-27T14:20:38.977Z"
+generated_at: "2026-12-27T14:21:58.313Z"
 status: "active"
 ---
 

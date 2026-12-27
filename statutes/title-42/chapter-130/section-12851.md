@@ -3,9 +3,9 @@ title: "Section 12851 - National Homeownership Trust"
 usc_title: 42
 usc_section: "12851"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12851"
-generated_at: "2026-12-27T14:21:15.008Z"
+generated_at: "2026-12-27T14:22:36.328Z"
 status: "active"
 ---
 

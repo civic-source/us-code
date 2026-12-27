@@ -3,9 +3,9 @@ title: "Section 3014 - Capitalization"
 usc_title: 12
 usc_section: "3014"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3014"
-generated_at: "2026-12-27T14:20:40.985Z"
+generated_at: "2026-12-27T14:21:57.086Z"
 status: "active"
 ---
 

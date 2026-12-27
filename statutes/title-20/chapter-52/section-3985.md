@@ -3,9 +3,9 @@ title: "Section 3985 - Application"
 usc_title: 20
 usc_section: "3985"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3985"
-generated_at: "2026-12-27T14:20:47.310Z"
+generated_at: "2026-12-27T14:22:03.238Z"
 status: "active"
 ---
 

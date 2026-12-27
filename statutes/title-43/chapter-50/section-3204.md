@@ -3,9 +3,9 @@ title: "Section 3204 - Critical maintenance and repair"
 usc_title: 43
 usc_section: "3204"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 3204"
-generated_at: "2026-12-27T14:21:16.034Z"
+generated_at: "2026-12-27T14:22:29.093Z"
 status: "active"
 ---
 

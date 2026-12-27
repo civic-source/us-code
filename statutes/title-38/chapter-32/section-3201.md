@@ -3,9 +3,9 @@ title: "Section 3201 - Purpose"
 usc_title: 38
 usc_section: "3201"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3201"
-generated_at: "2026-12-27T14:21:04.932Z"
+generated_at: "2026-12-27T14:22:23.208Z"
 status: "active"
 ---
 

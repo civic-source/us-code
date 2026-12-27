@@ -3,9 +3,9 @@ title: "Section 3997 - Approval of applications"
 usc_title: 20
 usc_section: "3997"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3997"
-generated_at: "2026-12-27T14:20:47.311Z"
+generated_at: "2026-12-27T14:22:03.239Z"
 status: "active"
 ---
 

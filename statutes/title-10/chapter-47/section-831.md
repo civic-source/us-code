@@ -3,9 +3,9 @@ title: "Section 831 - Art. 31. Compulsory self-incrimination prohibited"
 usc_title: 10
 usc_section: "831"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 831"
-generated_at: "2026-12-27T14:20:34.962Z"
+generated_at: "2026-12-27T14:21:52.983Z"
 status: "active"
 ---
 

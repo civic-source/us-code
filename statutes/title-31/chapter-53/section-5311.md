@@ -3,9 +3,9 @@ title: "Section 5311 - Declaration of purpose"
 usc_title: 31
 usc_section: "5311"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5311"
-generated_at: "2026-12-27T14:21:01.551Z"
+generated_at: "2026-12-27T14:22:18.798Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1874 - Public reporting by persons subject to orders"
 usc_title: 50
 usc_section: "1874"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1874"
-generated_at: "2026-12-27T14:21:21.558Z"
+generated_at: "2026-12-27T14:22:38.725Z"
 status: "active"
 ---
 

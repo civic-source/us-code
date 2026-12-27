@@ -3,9 +3,9 @@ title: "Section 9824 - Increasing transparency by removing gag clauses on price 
 usc_title: 26
 usc_section: "9824"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9824"
-generated_at: "2026-12-27T14:20:58.756Z"
+generated_at: "2026-12-27T14:22:16.890Z"
 status: "active"
 ---
 

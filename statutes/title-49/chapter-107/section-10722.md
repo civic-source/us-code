@@ -3,9 +3,9 @@ title: "Section 10722 - Car utilization"
 usc_title: 49
 usc_section: "10722"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 10722"
-generated_at: "2026-12-27T14:21:20.256Z"
+generated_at: "2026-12-27T14:22:41.596Z"
 status: "active"
 ---
 

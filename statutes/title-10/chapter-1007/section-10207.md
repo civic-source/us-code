@@ -3,9 +3,9 @@ title: "Section 10207 - Mobilization forces: maintenance"
 usc_title: 10
 usc_section: "10207"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10207"
-generated_at: "2026-12-27T14:20:35.868Z"
+generated_at: "2026-12-27T14:21:53.864Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2819 - Strategy and assessment with respect to non-operational, 
 usc_title: 10
 usc_section: "2819"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2819"
-generated_at: "2026-12-27T14:20:35.432Z"
+generated_at: "2026-12-27T14:21:53.434Z"
 status: "active"
 ---
 

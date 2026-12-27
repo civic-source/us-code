@@ -3,9 +3,9 @@ title: "Section 6941a - Energy and materials conservation and recovery; Congress
 usc_title: 42
 usc_section: "6941a"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6941a"
-generated_at: "2026-12-27T14:21:14.641Z"
+generated_at: "2026-12-27T14:22:35.970Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2627 - Relationship to State law"
 usc_title: 16
 usc_section: "2627"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2627"
-generated_at: "2026-12-27T14:20:45.981Z"
+generated_at: "2026-12-27T14:22:05.196Z"
 status: "active"
 ---
 

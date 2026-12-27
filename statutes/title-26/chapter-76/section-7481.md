@@ -3,9 +3,9 @@ title: "Section 7481 - Date when Tax Court decision becomes final"
 usc_title: 26
 usc_section: "7481"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7481"
-generated_at: "2026-12-27T14:20:58.683Z"
+generated_at: "2026-12-27T14:22:16.812Z"
 status: "active"
 ---
 

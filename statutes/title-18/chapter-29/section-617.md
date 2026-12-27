@@ -3,9 +3,9 @@ title: "Section 617 - Repealed. Pub. L. 94–283, title II, § 201(a), May 11, 1
 usc_title: 18
 usc_section: "617"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 617"
-generated_at: "2026-12-27T14:20:42.875Z"
+generated_at: "2026-12-27T14:22:01.661Z"
 status: "repealed"
 ---
 

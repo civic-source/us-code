@@ -3,9 +3,9 @@ title: "Section 8471 - Midshipmen’s store, trade shops, dairy, and laundry: no
 usc_title: 10
 usc_section: "8471"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8471"
-generated_at: "2026-12-27T14:20:35.755Z"
+generated_at: "2026-12-27T14:21:53.751Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 44104 - Civil penalty"
 usc_title: 46
 usc_section: "44104"
 chapter: 441
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 44104"
-generated_at: "2026-12-27T14:21:18.951Z"
+generated_at: "2026-12-27T14:22:40.265Z"
 status: "active"
 ---
 

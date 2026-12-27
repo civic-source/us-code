@@ -3,9 +3,9 @@ title: "Section 6331 - Levy and distraint"
 usc_title: 26
 usc_section: "6331"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6331"
-generated_at: "2026-12-27T14:20:58.582Z"
+generated_at: "2026-12-27T14:22:16.708Z"
 status: "active"
 ---
 

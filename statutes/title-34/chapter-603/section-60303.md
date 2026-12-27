@@ -3,9 +3,9 @@ title: "Section 60303 - Applications"
 usc_title: 34
 usc_section: "60303"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60303"
-generated_at: "2026-12-27T14:21:02.097Z"
+generated_at: "2026-12-27T14:22:20.184Z"
 status: "active"
 ---
 

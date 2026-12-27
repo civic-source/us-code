@@ -3,9 +3,9 @@ title: "Section 776 - Payment of survivor benefits"
 usc_title: 31
 usc_section: "776"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 776"
-generated_at: "2026-12-27T14:21:01.439Z"
+generated_at: "2026-12-27T14:22:18.685Z"
 status: "active"
 ---
 

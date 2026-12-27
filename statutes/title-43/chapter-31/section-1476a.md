@@ -3,9 +3,9 @@ title: "Section 1476a - Unsworn written statements subject to penalties of prese
 usc_title: 43
 usc_section: "1476a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1476a"
-generated_at: "2026-12-27T14:21:15.969Z"
+generated_at: "2026-12-27T14:22:29.022Z"
 status: "active"
 ---
 

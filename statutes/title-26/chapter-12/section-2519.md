@@ -3,9 +3,9 @@ title: "Section 2519 - Dispositions of certain life estates"
 usc_title: 26
 usc_section: "2519"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2519"
-generated_at: "2026-12-27T14:20:58.299Z"
+generated_at: "2026-12-27T14:22:16.430Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 111 - Assaulting, resisting, or impeding certain officers or emp
 usc_title: 18
 usc_section: "111"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 111"
-generated_at: "2026-12-27T14:20:42.838Z"
+generated_at: "2026-12-27T14:22:01.627Z"
 status: "active"
 ---
 

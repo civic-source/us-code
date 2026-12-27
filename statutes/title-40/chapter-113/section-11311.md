@@ -3,9 +3,9 @@ title: "Section 11311 - Responsibilities"
 usc_title: 40
 usc_section: "11311"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11311"
-generated_at: "2026-12-27T14:21:05.639Z"
+generated_at: "2026-12-27T14:22:24.626Z"
 status: "active"
 ---
 

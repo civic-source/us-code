@@ -3,9 +3,9 @@ title: "Section 467e - Non-Federal jurisdiction of federally regulated matters; 
 usc_title: 21
 usc_section: "467e"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 467e"
-generated_at: "2026-12-27T14:20:49.469Z"
+generated_at: "2026-12-27T14:22:08.380Z"
 status: "active"
 ---
 

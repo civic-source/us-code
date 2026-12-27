@@ -3,9 +3,9 @@ title: "Section 1009 - Repealed. Pub. L. 101–73, title IX, §§ 961(g)(1), 962
 usc_title: 18
 usc_section: "1009"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1009"
-generated_at: "2026-12-27T14:20:42.915Z"
+generated_at: "2026-12-27T14:22:01.702Z"
 status: "repealed"
 ---
 

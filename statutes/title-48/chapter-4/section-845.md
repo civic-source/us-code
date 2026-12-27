@@ -3,9 +3,9 @@ title: "Section 845 - Income tax laws; modification or repeal by legislature"
 usc_title: 48
 usc_section: "845"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 845"
-generated_at: "2026-12-27T14:21:18.270Z"
+generated_at: "2026-12-27T14:22:39.638Z"
 status: "active"
 ---
 

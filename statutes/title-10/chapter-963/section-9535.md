@@ -3,9 +3,9 @@ title: "Section 9535 - Repealed. Pub. L. 103–160, div. A, title VIII, § 823(4
 usc_title: 10
 usc_section: "9535"
 chapter: 963
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9535"
-generated_at: "2026-12-27T14:20:35.850Z"
+generated_at: "2026-12-27T14:21:53.848Z"
 status: "repealed"
 ---
 

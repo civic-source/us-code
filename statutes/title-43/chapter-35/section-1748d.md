@@ -3,9 +3,9 @@ title: "Section 1748d - Report on wildfire, insect infestation, and disease prev
 usc_title: 43
 usc_section: "1748d"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1748d"
-generated_at: "2026-12-27T14:21:16.008Z"
+generated_at: "2026-12-27T14:22:29.067Z"
 status: "active"
 ---
 

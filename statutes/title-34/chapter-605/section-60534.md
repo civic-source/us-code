@@ -3,9 +3,9 @@ title: "Section 60534 - Bureau of Prisons policy on chapel library materials"
 usc_title: 34
 usc_section: "60534"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 60534"
-generated_at: "2026-12-27T14:21:02.099Z"
+generated_at: "2026-12-27T14:22:20.189Z"
 status: "active"
 ---
 

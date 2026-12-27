@@ -3,9 +3,9 @@ title: "Section 6801 - Definitions"
 usc_title: 22
 usc_section: "6801"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6801"
-generated_at: "2026-12-27T14:20:52.416Z"
+generated_at: "2026-12-27T14:22:10.269Z"
 status: "active"
 ---
 

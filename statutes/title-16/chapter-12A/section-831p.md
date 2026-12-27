@@ -3,9 +3,9 @@ title: "Section 831p - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 16
 usc_section: "831p"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 831p"
-generated_at: "2026-12-27T14:20:45.788Z"
+generated_at: "2026-12-27T14:22:04.983Z"
 status: "repealed"
 ---
 

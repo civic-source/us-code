@@ -3,9 +3,9 @@ title: "Section 2103a - Students not eligible for advanced training: commitment 
 usc_title: 10
 usc_section: "2103a"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2103a"
-generated_at: "2026-12-27T14:20:35.247Z"
+generated_at: "2026-12-27T14:21:53.254Z"
 status: "active"
 ---
 

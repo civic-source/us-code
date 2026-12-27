@@ -3,9 +3,9 @@ title: "Section 41502 - Morgan P. Hardiman Child Abduction and Serial Murder Inv
 usc_title: 34
 usc_section: "41502"
 chapter: 415
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 41502"
-generated_at: "2026-12-27T14:21:02.092Z"
+generated_at: "2026-12-27T14:22:20.179Z"
 status: "active"
 ---
 

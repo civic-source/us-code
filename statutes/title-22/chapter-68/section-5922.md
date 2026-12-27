@@ -3,9 +3,9 @@ title: "Section 5922 - Quarterly reports on programs"
 usc_title: 22
 usc_section: "5922"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5922"
-generated_at: "2026-12-27T14:20:52.384Z"
+generated_at: "2026-12-27T14:22:10.232Z"
 status: "active"
 ---
 

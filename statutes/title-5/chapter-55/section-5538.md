@@ -3,9 +3,9 @@ title: "Section 5538 - Nonreduction in pay while serving in the uniformed servic
 usc_title: 5
 usc_section: "5538"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5538"
-generated_at: "2026-12-27T14:20:28.135Z"
+generated_at: "2026-12-27T14:21:46.254Z"
 status: "active"
 ---
 

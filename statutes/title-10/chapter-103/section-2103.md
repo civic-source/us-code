@@ -3,9 +3,9 @@ title: "Section 2103 - Eligibility for membership"
 usc_title: 10
 usc_section: "2103"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2103"
-generated_at: "2026-12-27T14:20:35.247Z"
+generated_at: "2026-12-27T14:21:53.253Z"
 status: "active"
 ---
 

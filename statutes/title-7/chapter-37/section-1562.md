@@ -3,9 +3,9 @@ title: "Section 1562 - False representations as certified seed; required provisi
 usc_title: 7
 usc_section: "1562"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1562"
-generated_at: "2026-12-27T14:20:31.688Z"
+generated_at: "2026-12-27T14:21:49.377Z"
 status: "active"
 ---
 

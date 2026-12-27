@@ -3,9 +3,9 @@ title: "Section 25 - Scholarship component"
 usc_title: 20
 usc_section: "25"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 25"
-generated_at: "2026-12-27T14:20:47.097Z"
+generated_at: "2026-12-27T14:22:02.994Z"
 status: "active"
 ---
 

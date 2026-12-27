@@ -3,9 +3,9 @@ title: "Section 311 - Omitted"
 usc_title: 20
 usc_section: "311"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 311"
-generated_at: "2026-12-27T14:20:47.022Z"
+generated_at: "2026-12-27T14:22:02.922Z"
 status: "omitted"
 ---
 

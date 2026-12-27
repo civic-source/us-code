@@ -3,9 +3,9 @@ title: "Section 746b - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 565"
 usc_title: 33
 usc_section: "746b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 746b"
-generated_at: "2026-12-27T14:21:00.747Z"
+generated_at: "2026-12-27T14:22:19.435Z"
 status: "repealed"
 ---
 

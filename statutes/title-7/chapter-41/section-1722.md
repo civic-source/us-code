@@ -3,9 +3,9 @@ title: "Section 1722 - Provision of agricultural commodities"
 usc_title: 7
 usc_section: "1722"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1722"
-generated_at: "2026-12-27T14:20:31.713Z"
+generated_at: "2026-12-27T14:21:49.402Z"
 status: "active"
 ---
 

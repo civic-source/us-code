@@ -3,9 +3,9 @@ title: "Section 6712 - Greenhouse Gas Technical Assistance Provider and Third-Pa
 usc_title: 7
 usc_section: "6712"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6712"
-generated_at: "2026-12-27T14:20:32.046Z"
+generated_at: "2026-12-27T14:21:49.641Z"
 status: "active"
 ---
 

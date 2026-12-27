@@ -3,9 +3,9 @@ title: "Section 8191 - Determination of eligibility"
 usc_title: 5
 usc_section: "8191"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8191"
-generated_at: "2026-12-27T14:20:28.233Z"
+generated_at: "2026-12-27T14:21:46.354Z"
 status: "active"
 ---
 

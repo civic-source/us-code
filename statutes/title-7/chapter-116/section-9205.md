@@ -3,9 +3,9 @@ title: "Section 9205 - Budget and report"
 usc_title: 7
 usc_section: "9205"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9205"
-generated_at: "2026-12-27T14:20:32.148Z"
+generated_at: "2026-12-27T14:21:49.740Z"
 status: "active"
 ---
 

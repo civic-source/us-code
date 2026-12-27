@@ -3,9 +3,9 @@ title: "Section 2326f - Maintenance dredging data"
 usc_title: 33
 usc_section: "2326f"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2326f"
-generated_at: "2026-12-27T14:21:00.896Z"
+generated_at: "2026-12-27T14:22:19.605Z"
 status: "active"
 ---
 

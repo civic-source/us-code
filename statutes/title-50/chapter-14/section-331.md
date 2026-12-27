@@ -3,9 +3,9 @@ title: "Section 331 - Repealed. Aug. 9, 1955, ch. 656, title III, § 307, 69 Sta
 usc_title: 50
 usc_section: "331"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 331"
-generated_at: "2026-12-27T14:21:21.483Z"
+generated_at: "2026-12-27T14:22:38.643Z"
 status: "repealed"
 ---
 

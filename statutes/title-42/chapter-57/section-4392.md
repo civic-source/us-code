@@ -3,9 +3,9 @@ title: "Section 4392 - Presidential study"
 usc_title: 42
 usc_section: "4392"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4392"
-generated_at: "2026-12-27T14:21:14.437Z"
+generated_at: "2026-12-27T14:22:35.760Z"
 status: "active"
 ---
 

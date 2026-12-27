@@ -3,9 +3,9 @@ title: "Section 5133 - Settlement of accounts"
 usc_title: 31
 usc_section: "5133"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5133"
-generated_at: "2026-12-27T14:21:01.546Z"
+generated_at: "2026-12-27T14:22:18.793Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3308 - Competitive service; examinations; educational requiremen
 usc_title: 5
 usc_section: "3308"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3308"
-generated_at: "2026-12-27T14:20:28.037Z"
+generated_at: "2026-12-27T14:21:46.156Z"
 status: "active"
 ---
 

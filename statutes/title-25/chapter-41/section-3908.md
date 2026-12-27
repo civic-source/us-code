@@ -3,9 +3,9 @@ title: "Section 3908 - Disclaimers"
 usc_title: 25
 usc_section: "3908"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3908"
-generated_at: "2026-12-27T14:20:50.563Z"
+generated_at: "2026-12-27T14:22:07.281Z"
 status: "active"
 ---
 

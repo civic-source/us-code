@@ -3,9 +3,9 @@ title: "Section 5384 - Performance awards in the Senior Executive Service"
 usc_title: 5
 usc_section: "5384"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5384"
-generated_at: "2026-12-27T14:20:28.123Z"
+generated_at: "2026-12-27T14:21:46.244Z"
 status: "active"
 ---
 

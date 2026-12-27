@@ -3,9 +3,9 @@ title: "Section 8301 - Findings; statement of purposes"
 usc_title: 42
 usc_section: "8301"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8301"
-generated_at: "2026-12-27T14:21:14.796Z"
+generated_at: "2026-12-27T14:22:36.112Z"
 status: "active"
 ---
 

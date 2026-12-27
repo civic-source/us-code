@@ -3,9 +3,9 @@ title: "Section 701 - The Copyright Office: General responsibilities and organiz
 usc_title: 17
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 701"
-generated_at: "2026-12-27T14:20:43.272Z"
+generated_at: "2026-12-27T14:22:00.198Z"
 status: "active"
 ---
 

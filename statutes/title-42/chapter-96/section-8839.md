@@ -3,9 +3,9 @@ title: "Section 8839 - Office of Energy from Municipal Waste"
 usc_title: 42
 usc_section: "8839"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8839"
-generated_at: "2026-12-27T14:21:14.815Z"
+generated_at: "2026-12-27T14:22:36.133Z"
 status: "active"
 ---
 

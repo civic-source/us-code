@@ -3,9 +3,9 @@ title: "Section 2211 - Congressional advisers for trade policy and negotiations"
 usc_title: 19
 usc_section: "2211"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2211"
-generated_at: "2026-12-27T14:20:44.049Z"
+generated_at: "2026-12-27T14:22:00.930Z"
 status: "active"
 ---
 

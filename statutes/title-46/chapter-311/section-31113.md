@@ -3,9 +3,9 @@ title: "Section 31113 - Reports"
 usc_title: 46
 usc_section: "31113"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31113"
-generated_at: "2026-12-27T14:21:18.932Z"
+generated_at: "2026-12-27T14:22:40.244Z"
 status: "active"
 ---
 

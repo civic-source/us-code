@@ -3,9 +3,9 @@ title: "Section 4085 - Entertainment and representation expenses"
 usc_title: 22
 usc_section: "4085"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4085"
-generated_at: "2026-12-27T14:20:52.332Z"
+generated_at: "2026-12-27T14:22:10.182Z"
 status: "active"
 ---
 

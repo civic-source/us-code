@@ -3,9 +3,9 @@ title: "Section 1308 - Telephone and metered services"
 usc_title: 31
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1308"
-generated_at: "2026-12-27T14:21:01.458Z"
+generated_at: "2026-12-27T14:22:18.708Z"
 status: "active"
 ---
 

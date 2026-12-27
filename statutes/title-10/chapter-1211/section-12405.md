@@ -3,9 +3,9 @@ title: "Section 12405 - National Guard in Federal service: status"
 usc_title: 10
 usc_section: "12405"
 chapter: 1211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12405"
-generated_at: "2026-12-27T14:20:35.898Z"
+generated_at: "2026-12-27T14:21:53.891Z"
 status: "active"
 ---
 

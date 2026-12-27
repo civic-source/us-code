@@ -3,9 +3,9 @@ title: "Section 282 - Presumption of validity; defenses"
 usc_title: 35
 usc_section: "282"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 282"
-generated_at: "2026-12-27T14:21:00.127Z"
+generated_at: "2026-12-27T14:22:18.177Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 355 - Administrative support services"
 usc_title: 2
 usc_section: "355"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 355"
-generated_at: "2026-12-27T14:20:26.968Z"
+generated_at: "2026-12-27T14:21:45.075Z"
 status: "active"
 ---
 

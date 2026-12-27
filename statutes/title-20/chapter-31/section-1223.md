@@ -3,9 +3,9 @@ title: "Section 1223 - Forward funding"
 usc_title: 20
 usc_section: "1223"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1223"
-generated_at: "2026-12-27T14:20:47.229Z"
+generated_at: "2026-12-27T14:22:03.154Z"
 status: "active"
 ---
 

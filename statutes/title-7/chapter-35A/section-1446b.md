@@ -3,9 +3,9 @@ title: "Section 1446b - Policy with regard to dairy products"
 usc_title: 7
 usc_section: "1446b"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1446b"
-generated_at: "2026-12-27T14:20:31.665Z"
+generated_at: "2026-12-27T14:21:49.353Z"
 status: "active"
 ---
 

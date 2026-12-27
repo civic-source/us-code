@@ -3,9 +3,9 @@ title: "Section 2669b - Reaffirming United States international telecommunicatio
 usc_title: 22
 usc_section: "2669b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2669b"
-generated_at: "2026-12-27T14:20:52.220Z"
+generated_at: "2026-12-27T14:22:10.069Z"
 status: "active"
 ---
 

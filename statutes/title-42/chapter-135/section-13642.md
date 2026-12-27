@@ -3,9 +3,9 @@ title: "Section 13642 - Applicability"
 usc_title: 42
 usc_section: "13642"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13642"
-generated_at: "2026-12-27T14:21:15.038Z"
+generated_at: "2026-12-27T14:22:36.358Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10602 - Recovery of wages and shares of fish under agreement"
 usc_title: 46
 usc_section: "10602"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10602"
-generated_at: "2026-12-27T14:21:18.900Z"
+generated_at: "2026-12-27T14:22:40.212Z"
 status: "active"
 ---
 

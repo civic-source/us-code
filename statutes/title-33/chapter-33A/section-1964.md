@@ -3,9 +3,9 @@ title: "Section 1964 - Administrative services and support"
 usc_title: 33
 usc_section: "1964"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1964"
-generated_at: "2026-12-27T14:21:00.858Z"
+generated_at: "2026-12-27T14:22:19.565Z"
 status: "active"
 ---
 

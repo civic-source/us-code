@@ -3,9 +3,9 @@ title: "Section 2601 - Findings and purposes"
 usc_title: 29
 usc_section: "2601"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2601"
-generated_at: "2026-12-27T14:20:55.335Z"
+generated_at: "2026-12-27T14:22:13.398Z"
 status: "active"
 ---
 

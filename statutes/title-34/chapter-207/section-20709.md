@@ -3,9 +3,9 @@ title: "Section 20709 - Combat Human Trafficking Act"
 usc_title: 34
 usc_section: "20709"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20709"
-generated_at: "2026-12-27T14:21:02.057Z"
+generated_at: "2026-12-27T14:22:20.144Z"
 status: "active"
 ---
 

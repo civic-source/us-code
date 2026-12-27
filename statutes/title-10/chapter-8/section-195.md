@@ -3,9 +3,9 @@ title: "Section 195 - Defense Automated Printing Service: applicability of Feder
 usc_title: 10
 usc_section: "195"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 195"
-generated_at: "2026-12-27T14:20:34.820Z"
+generated_at: "2026-12-27T14:21:52.838Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 635g - Report to Congress; time for submission; contents"
 usc_title: 12
 usc_section: "635g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 635g"
-generated_at: "2026-12-27T14:20:40.665Z"
+generated_at: "2026-12-27T14:21:56.769Z"
 status: "active"
 ---
 

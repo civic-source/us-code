@@ -3,9 +3,9 @@ title: "Section 10812 - Increase in duties on goods imported from the Russian Fe
 usc_title: 22
 usc_section: "10812"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10812"
-generated_at: "2026-12-27T14:20:52.548Z"
+generated_at: "2026-12-27T14:22:10.391Z"
 status: "active"
 ---
 

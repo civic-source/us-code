@@ -3,9 +3,9 @@ title: "Section 1443 - Omitted"
 usc_title: 7
 usc_section: "1443"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1443"
-generated_at: "2026-12-27T14:20:31.653Z"
+generated_at: "2026-12-27T14:21:49.342Z"
 status: "omitted"
 ---
 

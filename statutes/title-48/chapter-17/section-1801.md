@@ -3,9 +3,9 @@ title: "Section 1801 - Approval of Covenant to Establish a Commonwealth of the N
 usc_title: 48
 usc_section: "1801"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1801"
-generated_at: "2026-12-27T14:21:18.306Z"
+generated_at: "2026-12-27T14:22:39.675Z"
 status: "active"
 ---
 

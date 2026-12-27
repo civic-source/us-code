@@ -3,9 +3,9 @@ title: "Section 2073 - Repealed. Pub. L. 115–282, title VI, § 601(c)(5), Dec.
 usc_title: 33
 usc_section: "2073"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2073"
-generated_at: "2026-12-27T14:21:00.860Z"
+generated_at: "2026-12-27T14:22:19.568Z"
 status: "repealed"
 ---
 

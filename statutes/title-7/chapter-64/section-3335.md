@@ -3,9 +3,9 @@ title: "Section 3335 - Repealed. Pub. L. 104–127, title VIII, § 857, Apr. 4, 
 usc_title: 7
 usc_section: "3335"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3335"
-generated_at: "2026-12-27T14:20:31.895Z"
+generated_at: "2026-12-27T14:21:49.583Z"
 status: "repealed"
 ---
 

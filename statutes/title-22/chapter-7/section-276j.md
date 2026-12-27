@@ -3,9 +3,9 @@ title: "Section 276j - Report to Congress"
 usc_title: 22
 usc_section: "276j"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 276j"
-generated_at: "2026-12-27T14:20:51.919Z"
+generated_at: "2026-12-27T14:22:09.789Z"
 status: "active"
 ---
 

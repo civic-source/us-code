@@ -3,9 +3,9 @@ title: "Section 332 - Mobile services"
 usc_title: 47
 usc_section: "332"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 332"
-generated_at: "2026-12-27T14:21:18.004Z"
+generated_at: "2026-12-27T14:22:39.363Z"
 status: "active"
 ---
 

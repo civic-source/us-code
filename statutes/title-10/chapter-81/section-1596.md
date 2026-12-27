@@ -3,9 +3,9 @@ title: "Section 1596 - Foreign language proficiency: special pay for proficiency
 usc_title: 10
 usc_section: "1596"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1596"
-generated_at: "2026-12-27T14:20:35.207Z"
+generated_at: "2026-12-27T14:21:53.213Z"
 status: "active"
 ---
 

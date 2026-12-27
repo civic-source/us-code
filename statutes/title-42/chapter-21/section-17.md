@@ -3,9 +3,9 @@ title: "Section 17 - Procedure for denial, withholding, termination, or suspensi
 usc_title: 42
 usc_section: "17"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17"
-generated_at: "2026-12-27T14:21:14.205Z"
+generated_at: "2026-12-27T14:22:35.525Z"
 status: "active"
 ---
 

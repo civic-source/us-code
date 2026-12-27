@@ -3,9 +3,9 @@ title: "Section 3011 - Definitions incorporated from title 41"
 usc_title: 10
 usc_section: "3011"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3011"
-generated_at: "2026-12-27T14:20:35.468Z"
+generated_at: "2026-12-27T14:21:53.470Z"
 status: "active"
 ---
 

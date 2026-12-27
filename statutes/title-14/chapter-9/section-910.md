@@ -3,9 +3,9 @@ title: "Section 910 - Small boat station closures"
 usc_title: 14
 usc_section: "910"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 910"
-generated_at: "2026-12-27T14:20:37.710Z"
+generated_at: "2026-12-27T14:21:55.396Z"
 status: "active"
 ---
 

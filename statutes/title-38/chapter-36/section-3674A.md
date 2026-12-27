@@ -3,9 +3,9 @@ title: "Section 3674A - Evaluations of agency performance; qualifications and pe
 usc_title: 38
 usc_section: "3674A"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3674A"
-generated_at: "2026-12-27T14:21:04.963Z"
+generated_at: "2026-12-27T14:22:23.241Z"
 status: "active"
 ---
 

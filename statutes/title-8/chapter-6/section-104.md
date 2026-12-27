@@ -3,9 +3,9 @@ title: "Section 104 - Repealed. Dec. 17, 1943, ch. 344, § 1, 57 Stat. 600"
 usc_title: 8
 usc_section: "104"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 104"
-generated_at: "2026-12-27T14:20:30.254Z"
+generated_at: "2026-12-27T14:21:50.303Z"
 status: "repealed"
 ---
 

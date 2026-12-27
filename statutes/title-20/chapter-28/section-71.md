@@ -3,9 +3,9 @@ title: "Section 71 - Repealed. Pub. L. 105–244, title IV, § 405, Oct. 7, 1998
 usc_title: 20
 usc_section: "71"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 71"
-generated_at: "2026-12-27T14:20:47.098Z"
+generated_at: "2026-12-27T14:22:02.995Z"
 status: "repealed"
 ---
 

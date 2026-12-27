@@ -3,9 +3,9 @@ title: "Section 543 - Advisory Committee on Prosthetics and Special-Disabilities
 usc_title: 38
 usc_section: "543"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 543"
-generated_at: "2026-12-27T14:21:04.748Z"
+generated_at: "2026-12-27T14:22:23.011Z"
 status: "active"
 ---
 

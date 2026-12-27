@@ -3,9 +3,9 @@ title: "Section 1704 - Coordination with National Drug Control Program agencies 
 usc_title: 21
 usc_section: "1704"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1704"
-generated_at: "2026-12-27T14:20:49.530Z"
+generated_at: "2026-12-27T14:22:08.442Z"
 status: "active"
 ---
 

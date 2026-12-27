@@ -3,9 +3,9 @@ title: "Section 100901 - Authority of Secretary to carry out certain activities"
 usc_title: 54
 usc_section: "100901"
 chapter: 1009
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100901"
-generated_at: "2026-12-27T14:21:23.461Z"
+generated_at: "2026-12-27T14:22:43.564Z"
 status: "active"
 ---
 

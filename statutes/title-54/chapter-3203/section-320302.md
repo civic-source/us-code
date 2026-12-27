@@ -3,9 +3,9 @@ title: "Section 320302 - Permits"
 usc_title: 54
 usc_section: "320302"
 chapter: 3203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 320302"
-generated_at: "2026-12-27T14:21:23.504Z"
+generated_at: "2026-12-27T14:22:43.608Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5904 - Recognition of agents and attorneys generally"
 usc_title: 38
 usc_section: "5904"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5904"
-generated_at: "2026-12-27T14:21:05.047Z"
+generated_at: "2026-12-27T14:22:23.328Z"
 status: "active"
 ---
 

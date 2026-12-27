@@ -3,9 +3,9 @@ title: "Section 3221 - Extension at 1890 land-grant colleges, including Tuskegee
 usc_title: 7
 usc_section: "3221"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3221"
-generated_at: "2026-12-27T14:20:31.883Z"
+generated_at: "2026-12-27T14:21:49.572Z"
 status: "active"
 ---
 

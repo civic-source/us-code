@@ -3,9 +3,9 @@ title: "Section 14e - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "14e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 14e"
-generated_at: "2026-12-27T14:20:45.415Z"
+generated_at: "2026-12-27T14:22:04.603Z"
 status: "repealed"
 ---
 

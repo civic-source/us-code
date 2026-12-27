@@ -3,9 +3,9 @@ title: "Section 5154a - Prohibited flood disaster assistance"
 usc_title: 42
 usc_section: "5154a"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5154a"
-generated_at: "2026-12-27T14:21:14.488Z"
+generated_at: "2026-12-27T14:22:35.815Z"
 status: "active"
 ---
 

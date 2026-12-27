@@ -3,9 +3,9 @@ title: "Section 11377 - Repealed. Pub. L. 111–22, div. B, title II, § 1201(2)
 usc_title: 42
 usc_section: "11377"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11377"
-generated_at: "2026-12-27T14:21:14.927Z"
+generated_at: "2026-12-27T14:22:36.245Z"
 status: "repealed"
 ---
 

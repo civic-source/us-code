@@ -3,9 +3,9 @@ title: "Section 6310 - Notification of supervising boxing commission"
 usc_title: 15
 usc_section: "6310"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6310"
-generated_at: "2026-12-27T14:20:39.484Z"
+generated_at: "2026-12-27T14:21:58.803Z"
 status: "active"
 ---
 

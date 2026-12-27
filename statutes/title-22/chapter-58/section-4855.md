@@ -3,9 +3,9 @@ title: "Section 4855 - Cost overruns"
 usc_title: 22
 usc_section: "4855"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4855"
-generated_at: "2026-12-27T14:20:52.356Z"
+generated_at: "2026-12-27T14:22:10.204Z"
 status: "active"
 ---
 

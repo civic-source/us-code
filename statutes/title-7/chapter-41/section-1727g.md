@@ -3,9 +3,9 @@ title: "Section 1727g - Omitted"
 usc_title: 7
 usc_section: "1727g"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1727g"
-generated_at: "2026-12-27T14:20:31.717Z"
+generated_at: "2026-12-27T14:21:49.406Z"
 status: "omitted"
 ---
 

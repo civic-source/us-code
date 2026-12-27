@@ -3,9 +3,9 @@ title: "Section 830 - Art. 30. Charges and specifications"
 usc_title: 10
 usc_section: "830"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 830"
-generated_at: "2026-12-27T14:20:34.961Z"
+generated_at: "2026-12-27T14:21:52.983Z"
 status: "active"
 ---
 

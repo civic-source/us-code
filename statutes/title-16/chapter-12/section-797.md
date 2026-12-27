@@ -3,9 +3,9 @@ title: "Section 797 - General powers of Commission"
 usc_title: 16
 usc_section: "797"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 797"
-generated_at: "2026-12-27T14:20:45.767Z"
+generated_at: "2026-12-27T14:22:04.959Z"
 status: "active"
 ---
 

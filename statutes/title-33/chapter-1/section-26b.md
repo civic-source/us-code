@@ -3,9 +3,9 @@ title: "Section 26b - Portion of Calumet River, Chicago, as nonnavigable stream"
 usc_title: 33
 usc_section: "26b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 26b"
-generated_at: "2026-12-27T14:21:00.682Z"
+generated_at: "2026-12-27T14:22:19.368Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 505 - Office of Information and Regulatory Affairs"
 usc_title: 31
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 505"
-generated_at: "2026-12-27T14:21:01.413Z"
+generated_at: "2026-12-27T14:22:18.671Z"
 status: "active"
 ---
 

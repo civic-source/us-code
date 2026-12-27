@@ -3,9 +3,9 @@ title: "Section 7431 - Federal cybersecurity research and development"
 usc_title: 15
 usc_section: "7431"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7431"
-generated_at: "2026-12-27T14:20:39.511Z"
+generated_at: "2026-12-27T14:21:58.829Z"
 status: "active"
 ---
 

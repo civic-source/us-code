@@ -3,9 +3,9 @@ title: "Section 187 - Homeland Security Advanced Research Projects Agency"
 usc_title: 6
 usc_section: "187"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 187"
-generated_at: "2026-12-27T14:20:29.810Z"
+generated_at: "2026-12-27T14:21:47.939Z"
 status: "active"
 ---
 

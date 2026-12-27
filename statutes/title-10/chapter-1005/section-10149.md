@@ -3,9 +3,9 @@ title: "Section 10149 - Ready Reserve: continuous screening"
 usc_title: 10
 usc_section: "10149"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10149"
-generated_at: "2026-12-27T14:20:35.866Z"
+generated_at: "2026-12-27T14:21:53.862Z"
 status: "active"
 ---
 

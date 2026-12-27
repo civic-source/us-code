@@ -3,9 +3,9 @@ title: "Section 1593 - Uniform allowance: civilian employees"
 usc_title: 10
 usc_section: "1593"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1593"
-generated_at: "2026-12-27T14:20:35.206Z"
+generated_at: "2026-12-27T14:21:53.212Z"
 status: "active"
 ---
 

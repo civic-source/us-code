@@ -3,9 +3,9 @@ title: "Section 1503 - Acquisition by inheritance, in collection of debts, etc."
 usc_title: 48
 usc_section: "1503"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1503"
-generated_at: "2026-12-27T14:21:18.290Z"
+generated_at: "2026-12-27T14:22:39.663Z"
 status: "active"
 ---
 

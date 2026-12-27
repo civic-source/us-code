@@ -3,9 +3,9 @@ title: "Section 1513 - Deployment, storage, and disposal; notification to host c
 usc_title: 50
 usc_section: "1513"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1513"
-generated_at: "2026-12-27T14:21:21.504Z"
+generated_at: "2026-12-27T14:22:38.660Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 457 - Records; obsolete papers"
 usc_title: 28
 usc_section: "457"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 457"
-generated_at: "2026-12-27T14:20:54.187Z"
+generated_at: "2026-12-27T14:22:12.362Z"
 status: "active"
 ---
 

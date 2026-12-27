@@ -3,9 +3,9 @@ title: "Section 5303A - Minimum active-duty service requirement"
 usc_title: 38
 usc_section: "5303A"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5303A"
-generated_at: "2026-12-27T14:21:05.034Z"
+generated_at: "2026-12-27T14:22:23.315Z"
 status: "active"
 ---
 

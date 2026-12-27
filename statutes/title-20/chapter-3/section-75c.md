@@ -3,9 +3,9 @@ title: "Section 75c - Creation of National Portrait Gallery Commission; members;
 usc_title: 20
 usc_section: "75c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 75c"
-generated_at: "2026-12-27T14:20:46.997Z"
+generated_at: "2026-12-27T14:22:02.896Z"
 status: "active"
 ---
 

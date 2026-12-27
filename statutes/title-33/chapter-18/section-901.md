@@ -3,9 +3,9 @@ title: "Section 901 - Short title"
 usc_title: 33
 usc_section: "901"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 901"
-generated_at: "2026-12-27T14:21:00.760Z"
+generated_at: "2026-12-27T14:22:19.448Z"
 status: "active"
 ---
 

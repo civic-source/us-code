@@ -3,9 +3,9 @@ title: "Section 621 - By what methods river and harbor work may be authorized to
 usc_title: 33
 usc_section: "621"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 621"
-generated_at: "2026-12-27T14:21:00.726Z"
+generated_at: "2026-12-27T14:22:19.412Z"
 status: "active"
 ---
 

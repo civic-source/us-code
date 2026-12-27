@@ -3,9 +3,9 @@ title: "Section 8710 - Suspension or termination"
 usc_title: 15
 usc_section: "8710"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8710"
-generated_at: "2026-12-27T14:20:39.532Z"
+generated_at: "2026-12-27T14:21:58.850Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 421 - Examination of plates and dies"
 usc_title: 12
 usc_section: "421"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 421"
-generated_at: "2026-12-27T14:20:40.644Z"
+generated_at: "2026-12-27T14:21:56.747Z"
 status: "active"
 ---
 

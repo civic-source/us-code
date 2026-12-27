@@ -3,9 +3,9 @@ title: "Section 12381 - Authorization of circuit studies; education and training
 usc_title: 34
 usc_section: "12381"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12381"
-generated_at: "2026-12-27T14:21:02.023Z"
+generated_at: "2026-12-27T14:22:20.110Z"
 status: "active"
 ---
 

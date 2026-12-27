@@ -3,9 +3,9 @@ title: "Section 281e - Contracts and cooperative agreements with State of Idaho,
 usc_title: 16
 usc_section: "281e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 281e"
-generated_at: "2026-12-27T14:20:45.450Z"
+generated_at: "2026-12-27T14:22:04.639Z"
 status: "active"
 ---
 

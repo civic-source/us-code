@@ -3,9 +3,9 @@ title: "Section 518 - Vehicle-to-vehicle and vehicle-to-infrastructure communica
 usc_title: 23
 usc_section: "518"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 518"
-generated_at: "2026-12-27T14:20:49.970Z"
+generated_at: "2026-12-27T14:22:07.733Z"
 status: "active"
 ---
 

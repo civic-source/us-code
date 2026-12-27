@@ -3,9 +3,9 @@ title: "Section 7345 - Use of applicable funding"
 usc_title: 20
 usc_section: "7345"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7345"
-generated_at: "2026-12-27T14:20:47.388Z"
+generated_at: "2026-12-27T14:22:03.318Z"
 status: "active"
 ---
 

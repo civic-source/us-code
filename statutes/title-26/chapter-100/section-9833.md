@@ -3,9 +3,9 @@ title: "Section 9833 - Regulations"
 usc_title: 26
 usc_section: "9833"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9833"
-generated_at: "2026-12-27T14:20:58.758Z"
+generated_at: "2026-12-27T14:22:16.892Z"
 status: "active"
 ---
 

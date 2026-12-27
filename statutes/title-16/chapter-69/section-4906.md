@@ -3,9 +3,9 @@ title: "Section 4906 - Qualifying facilities"
 usc_title: 16
 usc_section: "4906"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4906"
-generated_at: "2026-12-27T14:20:46.057Z"
+generated_at: "2026-12-27T14:22:05.276Z"
 status: "active"
 ---
 

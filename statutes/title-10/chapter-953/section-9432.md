@@ -3,9 +3,9 @@ title: "Section 9432 - Departments and professors: titles"
 usc_title: 10
 usc_section: "9432"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9432"
-generated_at: "2026-12-27T14:20:35.838Z"
+generated_at: "2026-12-27T14:21:53.834Z"
 status: "active"
 ---
 

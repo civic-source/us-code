@@ -3,9 +3,9 @@ title: "Section 85 - Rate of interest on loans, discounts and purchases"
 usc_title: 12
 usc_section: "85"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 85"
-generated_at: "2026-12-27T14:20:40.611Z"
+generated_at: "2026-12-27T14:21:56.714Z"
 status: "active"
 ---
 

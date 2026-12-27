@@ -3,9 +3,9 @@ title: "Section 182b - Revolving fund for sales shop and other services"
 usc_title: 2
 usc_section: "182b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 182b"
-generated_at: "2026-12-27T14:20:26.957Z"
+generated_at: "2026-12-27T14:21:45.061Z"
 status: "active"
 ---
 

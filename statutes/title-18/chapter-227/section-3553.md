@@ -3,9 +3,9 @@ title: "Section 3553 - Imposition of a sentence"
 usc_title: 18
 usc_section: "3553"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3553"
-generated_at: "2026-12-27T14:20:43.056Z"
+generated_at: "2026-12-27T14:22:01.838Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1557l - Repealed. Oct. 10, 1951, ch. 479, title V, § 528(c), 65
 usc_title: 22
 usc_section: "1557l"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1557l"
-generated_at: "2026-12-27T14:20:52.003Z"
+generated_at: "2026-12-27T14:22:09.868Z"
 status: "repealed"
 ---
 

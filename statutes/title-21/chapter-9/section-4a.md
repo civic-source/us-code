@@ -3,9 +3,9 @@ title: "Section 4a - Priority review to encourage treatments for agents that pre
 usc_title: 21
 usc_section: "4a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 4a"
-generated_at: "2026-12-27T14:20:49.403Z"
+generated_at: "2026-12-27T14:22:08.314Z"
 status: "active"
 ---
 

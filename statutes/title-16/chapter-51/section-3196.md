@@ -3,9 +3,9 @@ title: "Section 3196 - Administrative sites and visitor facilities"
 usc_title: 16
 usc_section: "3196"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3196"
-generated_at: "2026-12-27T14:20:45.993Z"
+generated_at: "2026-12-27T14:22:05.210Z"
 status: "active"
 ---
 

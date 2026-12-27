@@ -3,9 +3,9 @@ title: "Section 9858d - Limitations on State allotments"
 usc_title: 42
 usc_section: "9858d"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9858d"
-generated_at: "2026-12-27T14:21:14.871Z"
+generated_at: "2026-12-27T14:22:36.189Z"
 status: "active"
 ---
 

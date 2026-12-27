@@ -3,9 +3,9 @@ title: "Section 70204 - Multi-State freight corridor planning"
 usc_title: 49
 usc_section: "70204"
 chapter: 702
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 70204"
-generated_at: "2026-12-27T14:21:20.726Z"
+generated_at: "2026-12-27T14:22:42.077Z"
 status: "active"
 ---
 

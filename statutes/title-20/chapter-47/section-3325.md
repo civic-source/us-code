@@ -3,9 +3,9 @@ title: "Section 3325 - Omitted"
 usc_title: 20
 usc_section: "3325"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3325"
-generated_at: "2026-12-27T14:20:47.290Z"
+generated_at: "2026-12-27T14:22:03.217Z"
 status: "omitted"
 ---
 

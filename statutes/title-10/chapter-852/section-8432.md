@@ -3,9 +3,9 @@ title: "Section 8432 - Recruit basic training: privacy"
 usc_title: 10
 usc_section: "8432"
 chapter: 852
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8432"
-generated_at: "2026-12-27T14:20:35.747Z"
+generated_at: "2026-12-27T14:21:53.745Z"
 status: "active"
 ---
 

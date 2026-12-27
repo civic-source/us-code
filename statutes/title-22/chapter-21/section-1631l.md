@@ -3,9 +3,9 @@ title: "Section 1631l - Determination of expenses and time for filing suit, noti
 usc_title: 22
 usc_section: "1631l"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1631l"
-generated_at: "2026-12-27T14:20:52.009Z"
+generated_at: "2026-12-27T14:22:09.875Z"
 status: "active"
 ---
 

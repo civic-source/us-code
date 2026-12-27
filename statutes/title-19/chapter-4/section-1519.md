@@ -3,9 +3,9 @@ title: "Section 1519 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, ef
 usc_title: 19
 usc_section: "1519"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1519"
-generated_at: "2026-12-27T14:20:43.953Z"
+generated_at: "2026-12-27T14:22:00.852Z"
 status: "repealed"
 ---
 

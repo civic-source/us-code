@@ -3,9 +3,9 @@ title: "Section 2582 - Repealed. Pub. L. 98–67, title II, § 214(d), Aug. 5, 1
 usc_title: 19
 usc_section: "2582"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2582"
-generated_at: "2026-12-27T14:20:44.109Z"
+generated_at: "2026-12-27T14:22:00.986Z"
 status: "repealed"
 ---
 

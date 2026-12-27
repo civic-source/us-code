@@ -3,9 +3,9 @@ title: "Section 146 - Repealed. May 20, 1926, ch. 347, § 14, 44 Stat. 587"
 usc_title: 45
 usc_section: "146"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 146"
-generated_at: "2026-12-27T14:21:16.316Z"
+generated_at: "2026-12-27T14:22:29.212Z"
 status: "repealed"
 ---
 

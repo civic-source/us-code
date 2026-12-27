@@ -3,9 +3,9 @@ title: "Section 4191 - General application of provisions to consular officers"
 usc_title: 22
 usc_section: "4191"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4191"
-generated_at: "2026-12-27T14:20:52.338Z"
+generated_at: "2026-12-27T14:22:10.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 904 - Disposal"
 usc_title: 40
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 904"
-generated_at: "2026-12-27T14:21:05.582Z"
+generated_at: "2026-12-27T14:22:24.562Z"
 status: "active"
 ---
 

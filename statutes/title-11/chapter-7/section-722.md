@@ -3,9 +3,9 @@ title: "Section 722 - Redemption"
 usc_title: 11
 usc_section: "722"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 722"
-generated_at: "2026-12-27T14:20:37.438Z"
+generated_at: "2026-12-27T14:21:55.721Z"
 status: "active"
 ---
 

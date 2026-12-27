@@ -3,9 +3,9 @@ title: "Section 329 - Prohibition on private funding for interstate deployment"
 usc_title: 32
 usc_section: "329"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 329"
-generated_at: "2026-12-27T14:20:59.956Z"
+generated_at: "2026-12-27T14:22:18.276Z"
 status: "active"
 ---
 

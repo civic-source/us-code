@@ -3,9 +3,9 @@ title: "Section 2612 - Repealed. Pub. L. 97–35, title V, § 587(a)(4), Aug. 13
 usc_title: 20
 usc_section: "2612"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2612"
-generated_at: "2026-12-27T14:20:47.283Z"
+generated_at: "2026-12-27T14:22:03.210Z"
 status: "repealed"
 ---
 

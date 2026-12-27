@@ -3,9 +3,9 @@ title: "Section 12146 - Definitions"
 usc_title: 34
 usc_section: "12146"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12146"
-generated_at: "2026-12-27T14:21:02.012Z"
+generated_at: "2026-12-27T14:22:20.101Z"
 status: "active"
 ---
 

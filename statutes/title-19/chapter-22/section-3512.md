@@ -3,9 +3,9 @@ title: "Section 3512 - Relationship of agreements to United States law and State
 usc_title: 19
 usc_section: "3512"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3512"
-generated_at: "2026-12-27T14:20:44.138Z"
+generated_at: "2026-12-27T14:22:01.012Z"
 status: "active"
 ---
 

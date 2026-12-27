@@ -3,9 +3,9 @@ title: "Section 2158 - Protection of pets"
 usc_title: 7
 usc_section: "2158"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2158"
-generated_at: "2026-12-27T14:20:31.834Z"
+generated_at: "2026-12-27T14:21:49.521Z"
 status: "active"
 ---
 

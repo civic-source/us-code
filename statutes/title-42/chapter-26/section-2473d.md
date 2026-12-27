@@ -3,9 +3,9 @@ title: "Section 2473d - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "2473d"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2473d"
-generated_at: "2026-12-27T14:21:14.280Z"
+generated_at: "2026-12-27T14:22:35.602Z"
 status: "repealed"
 ---
 

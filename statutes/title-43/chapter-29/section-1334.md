@@ -3,9 +3,9 @@ title: "Section 1334 - Administration of leasing"
 usc_title: 43
 usc_section: "1334"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1334"
-generated_at: "2026-12-27T14:21:15.951Z"
+generated_at: "2026-12-27T14:22:29.005Z"
 status: "active"
 ---
 

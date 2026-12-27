@@ -3,9 +3,9 @@ title: "Section 1631b - Cancellation and issuance of shares of stock or other be
 usc_title: 22
 usc_section: "1631b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1631b"
-generated_at: "2026-12-27T14:20:52.008Z"
+generated_at: "2026-12-27T14:22:09.874Z"
 status: "active"
 ---
 

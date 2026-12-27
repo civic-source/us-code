@@ -3,9 +3,9 @@ title: "Section 6613 - Local uses of funds"
 usc_title: 20
 usc_section: "6613"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6613"
-generated_at: "2026-12-27T14:20:47.363Z"
+generated_at: "2026-12-27T14:22:03.292Z"
 status: "active"
 ---
 

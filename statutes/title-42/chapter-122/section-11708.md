@@ -3,9 +3,9 @@ title: "Section 11708 - Assignment of personnel"
 usc_title: 42
 usc_section: "11708"
 chapter: 122
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11708"
-generated_at: "2026-12-27T14:21:14.941Z"
+generated_at: "2026-12-27T14:22:36.260Z"
 status: "active"
 ---
 

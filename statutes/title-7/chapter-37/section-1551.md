@@ -3,9 +3,9 @@ title: "Section 1551 - Short title"
 usc_title: 7
 usc_section: "1551"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1551"
-generated_at: "2026-12-27T14:20:31.687Z"
+generated_at: "2026-12-27T14:21:49.377Z"
 status: "active"
 ---
 

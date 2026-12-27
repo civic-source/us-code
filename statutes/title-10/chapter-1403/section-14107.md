@@ -3,9 +3,9 @@ title: "Section 14107 - Information furnished by the Secretary concerned to prom
 usc_title: 10
 usc_section: "14107"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14107"
-generated_at: "2026-12-27T14:20:35.911Z"
+generated_at: "2026-12-27T14:21:53.905Z"
 status: "active"
 ---
 

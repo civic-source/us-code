@@ -3,9 +3,9 @@ title: "Section 1025 - Federal reservation of certain mineral rights"
 usc_title: 30
 usc_section: "1025"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1025"
-generated_at: "2026-12-27T14:20:54.625Z"
+generated_at: "2026-12-27T14:22:11.959Z"
 status: "active"
 ---
 

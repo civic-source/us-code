@@ -3,9 +3,9 @@ title: "Section 296a - Maintenance management of overseas prop­erty"
 usc_title: 22
 usc_section: "296a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 296a"
-generated_at: "2026-12-27T14:20:51.972Z"
+generated_at: "2026-12-27T14:22:09.838Z"
 status: "active"
 ---
 

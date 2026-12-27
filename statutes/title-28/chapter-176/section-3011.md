@@ -3,9 +3,9 @@ title: "Section 3011 - Assessment of surcharge on a debt"
 usc_title: 28
 usc_section: "3011"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3011"
-generated_at: "2026-12-27T14:20:54.330Z"
+generated_at: "2026-12-27T14:22:12.502Z"
 status: "active"
 ---
 

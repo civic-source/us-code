@@ -3,9 +3,9 @@ title: "Section 5515 - Crediting amounts received for jury or witness service"
 usc_title: 5
 usc_section: "5515"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5515"
-generated_at: "2026-12-27T14:20:28.129Z"
+generated_at: "2026-12-27T14:21:46.248Z"
 status: "active"
 ---
 

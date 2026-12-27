@@ -3,9 +3,9 @@ title: "Section 5520a - Garnishment of pay"
 usc_title: 5
 usc_section: "5520a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5520a"
-generated_at: "2026-12-27T14:20:28.130Z"
+generated_at: "2026-12-27T14:21:46.250Z"
 status: "active"
 ---
 

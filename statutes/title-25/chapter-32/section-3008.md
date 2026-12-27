@@ -3,9 +3,9 @@ title: "Section 3008 - Grants"
 usc_title: 25
 usc_section: "3008"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3008"
-generated_at: "2026-12-27T14:20:50.541Z"
+generated_at: "2026-12-27T14:22:07.261Z"
 status: "active"
 ---
 

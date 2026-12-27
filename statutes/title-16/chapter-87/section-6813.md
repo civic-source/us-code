@@ -3,9 +3,9 @@ title: "Section 6813 - Relation to other laws and fee collection authorities"
 usc_title: 16
 usc_section: "6813"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6813"
-generated_at: "2026-12-27T14:20:46.097Z"
+generated_at: "2026-12-27T14:22:05.313Z"
 status: "active"
 ---
 

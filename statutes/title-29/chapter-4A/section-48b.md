@@ -3,9 +3,9 @@ title: "Section 48b - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 29
 usc_section: "48b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 48b"
-generated_at: "2026-12-27T14:20:55.131Z"
+generated_at: "2026-12-27T14:22:13.178Z"
 status: "repealed"
 ---
 

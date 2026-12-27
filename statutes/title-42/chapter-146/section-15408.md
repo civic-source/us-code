@@ -3,9 +3,9 @@ title: "Section 15408 - Transferred"
 usc_title: 42
 usc_section: "15408"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15408"
-generated_at: "2026-12-27T14:21:15.059Z"
+generated_at: "2026-12-27T14:22:36.379Z"
 status: "transferred"
 ---
 

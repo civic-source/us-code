@@ -3,9 +3,9 @@ title: "Section 141 - Population and other census information"
 usc_title: 13
 usc_section: "141"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 141"
-generated_at: "2026-12-27T14:20:37.223Z"
+generated_at: "2026-12-27T14:21:55.506Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50924 - Space launch and reentry licensing and permitting user f
 usc_title: 51
 usc_section: "50924"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50924"
-generated_at: "2026-12-27T14:21:23.164Z"
+generated_at: "2026-12-27T14:22:43.786Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 45g - Addition to Sequoia National Park"
 usc_title: 16
 usc_section: "45g"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 45g"
-generated_at: "2026-12-27T14:20:45.420Z"
+generated_at: "2026-12-27T14:22:04.608Z"
 status: "active"
 ---
 

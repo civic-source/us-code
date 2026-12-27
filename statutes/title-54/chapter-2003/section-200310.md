@@ -3,9 +3,9 @@ title: "Section 200310 - Transfers to and from Fund"
 usc_title: 54
 usc_section: "200310"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200310"
-generated_at: "2026-12-27T14:21:23.486Z"
+generated_at: "2026-12-27T14:22:43.596Z"
 status: "active"
 ---
 

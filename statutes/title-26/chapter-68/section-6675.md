@@ -3,9 +3,9 @@ title: "Section 6675 - Excessive claims with respect to the use of certain fuels
 usc_title: 26
 usc_section: "6675"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6675"
-generated_at: "2026-12-27T14:20:58.643Z"
+generated_at: "2026-12-27T14:22:16.771Z"
 status: "active"
 ---
 

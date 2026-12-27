@@ -3,9 +3,9 @@ title: "Section 950g - Review by United States Court of Appeals for the District
 usc_title: 10
 usc_section: "950g"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 950g"
-generated_at: "2026-12-27T14:20:35.006Z"
+generated_at: "2026-12-27T14:21:53.025Z"
 status: "active"
 ---
 

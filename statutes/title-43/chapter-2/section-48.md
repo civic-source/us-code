@@ -3,9 +3,9 @@ title: "Section 48 - Omitted"
 usc_title: 43
 usc_section: "48"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 48"
-generated_at: "2026-12-27T14:21:15.865Z"
+generated_at: "2026-12-27T14:22:28.904Z"
 status: "omitted"
 ---
 

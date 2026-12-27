@@ -3,9 +3,9 @@ title: "Section 607 - Labeling, marking, and container requirements"
 usc_title: 21
 usc_section: "607"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 607"
-generated_at: "2026-12-27T14:20:49.471Z"
+generated_at: "2026-12-27T14:22:08.383Z"
 status: "active"
 ---
 

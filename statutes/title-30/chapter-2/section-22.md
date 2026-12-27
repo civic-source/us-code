@@ -3,9 +3,9 @@ title: "Section 22 - Lands open to purchase by citizens"
 usc_title: 30
 usc_section: "22"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 22"
-generated_at: "2026-12-27T14:20:54.567Z"
+generated_at: "2026-12-27T14:22:11.908Z"
 status: "active"
 ---
 

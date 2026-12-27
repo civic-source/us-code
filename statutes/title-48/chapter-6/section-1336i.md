@@ -3,9 +3,9 @@ title: "Section 1336i - Repealed. June 24, 1936, ch. 754, § 10, 49 Stat. 1906"
 usc_title: 48
 usc_section: "1336i"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1336i"
-generated_at: "2026-12-27T14:21:18.275Z"
+generated_at: "2026-12-27T14:22:39.648Z"
 status: "repealed"
 ---
 

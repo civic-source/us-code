@@ -3,9 +3,9 @@ title: "Section 2469a - Repealed. Pub. L. 107–314, div. A, title III, § 333(a
 usc_title: 10
 usc_section: "2469a"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2469a"
-generated_at: "2026-12-27T14:20:35.340Z"
+generated_at: "2026-12-27T14:21:53.343Z"
 status: "repealed"
 ---
 

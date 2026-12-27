@@ -3,9 +3,9 @@ title: "Section 159a - Special procedure for commuter service"
 usc_title: 45
 usc_section: "159a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 159a"
-generated_at: "2026-12-27T14:21:16.323Z"
+generated_at: "2026-12-27T14:22:29.214Z"
 status: "active"
 ---
 

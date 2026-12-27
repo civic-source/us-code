@@ -3,9 +3,9 @@ title: "Section 1592f - Preservation of local civil and criminal jurisdiction, a
 usc_title: 42
 usc_section: "1592f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1592f"
-generated_at: "2026-12-27T14:21:14.087Z"
+generated_at: "2026-12-27T14:22:35.405Z"
 status: "active"
 ---
 

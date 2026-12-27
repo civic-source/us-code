@@ -3,9 +3,9 @@ title: "Section 1902 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "1902"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1902"
-generated_at: "2026-12-27T14:20:45.962Z"
+generated_at: "2026-12-27T14:22:05.179Z"
 status: "repealed"
 ---
 

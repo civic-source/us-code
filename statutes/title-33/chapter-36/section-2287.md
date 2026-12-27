@@ -3,9 +3,9 @@ title: "Section 2287 - Continued planning and investigations"
 usc_title: 33
 usc_section: "2287"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2287"
-generated_at: "2026-12-27T14:21:00.886Z"
+generated_at: "2026-12-27T14:22:19.595Z"
 status: "active"
 ---
 

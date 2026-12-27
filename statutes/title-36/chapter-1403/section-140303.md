@@ -3,9 +3,9 @@ title: "Section 140303 - Powers"
 usc_title: 36
 usc_section: "140303"
 chapter: 1403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140303"
-generated_at: "2026-12-27T14:21:03.912Z"
+generated_at: "2026-12-27T14:22:21.746Z"
 status: "active"
 ---
 

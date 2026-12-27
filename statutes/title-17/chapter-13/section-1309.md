@@ -3,9 +3,9 @@ title: "Section 1309 - Infringement"
 usc_title: 17
 usc_section: "1309"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1309"
-generated_at: "2026-12-27T14:20:43.281Z"
+generated_at: "2026-12-27T14:22:00.210Z"
 status: "active"
 ---
 

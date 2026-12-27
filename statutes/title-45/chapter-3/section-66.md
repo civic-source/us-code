@@ -3,9 +3,9 @@ title: "Section 66 - Repealed. Pub. L. 104–287, § 10(b), Oct. 11, 1996, 110 S
 usc_title: 45
 usc_section: "66"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 66"
-generated_at: "2026-12-27T14:21:16.314Z"
+generated_at: "2026-12-27T14:22:29.211Z"
 status: "repealed"
 ---
 

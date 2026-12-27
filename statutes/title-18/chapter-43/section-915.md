@@ -3,9 +3,9 @@ title: "Section 915 - Foreign diplomats, consuls or officers"
 usc_title: 18
 usc_section: "915"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 915"
-generated_at: "2026-12-27T14:20:42.892Z"
+generated_at: "2026-12-27T14:22:01.682Z"
 status: "active"
 ---
 

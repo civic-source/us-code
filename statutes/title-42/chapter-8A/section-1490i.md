@@ -3,9 +3,9 @@ title: "Section 1490i - Repealed. Pub. L. 98–181, title I [title V, § 506(b)]
 usc_title: 42
 usc_section: "1490i"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490i"
-generated_at: "2026-12-27T14:21:14.072Z"
+generated_at: "2026-12-27T14:22:35.389Z"
 status: "repealed"
 ---
 

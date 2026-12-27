@@ -3,9 +3,9 @@ title: "Section 1436 - Repealed. Pub. L. 91–609, title V, § 503(4), Dec. 31, 
 usc_title: 42
 usc_section: "1436"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1436"
-generated_at: "2026-12-27T14:21:13.996Z"
+generated_at: "2026-12-27T14:22:35.311Z"
 status: "repealed"
 ---
 

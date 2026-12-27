@@ -3,9 +3,9 @@ title: "Section 109 - Granting of restraining order or injunction as dependent o
 usc_title: 29
 usc_section: "109"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 109"
-generated_at: "2026-12-27T14:20:55.142Z"
+generated_at: "2026-12-27T14:22:13.191Z"
 status: "active"
 ---
 

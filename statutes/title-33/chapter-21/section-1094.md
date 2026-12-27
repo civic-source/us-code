@@ -3,9 +3,9 @@ title: "Section 1094 - Repealed. Pub. L. 95–75, § 10, July 27, 1977, 91 Stat.
 usc_title: 33
 usc_section: "1094"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1094"
-generated_at: "2026-12-27T14:21:00.772Z"
+generated_at: "2026-12-27T14:22:19.462Z"
 status: "repealed"
 ---
 

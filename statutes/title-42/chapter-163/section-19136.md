@@ -3,9 +3,9 @@ title: "Section 19136 - Rule of construction"
 usc_title: 42
 usc_section: "19136"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19136"
-generated_at: "2026-12-27T14:21:15.198Z"
+generated_at: "2026-12-27T14:22:36.521Z"
 status: "active"
 ---
 

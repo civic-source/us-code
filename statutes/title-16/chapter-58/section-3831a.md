@@ -3,9 +3,9 @@ title: "Section 3831a - Conservation reserve enhancement program"
 usc_title: 16
 usc_section: "3831a"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3831a"
-generated_at: "2026-12-27T14:20:46.018Z"
+generated_at: "2026-12-27T14:22:05.234Z"
 status: "active"
 ---
 

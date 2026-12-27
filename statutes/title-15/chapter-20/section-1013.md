@@ -3,9 +3,9 @@ title: "Section 1013 - Suspension until June 30, 1948, of application of certain
 usc_title: 15
 usc_section: "1013"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1013"
-generated_at: "2026-12-27T14:20:39.244Z"
+generated_at: "2026-12-27T14:21:58.577Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2523 - Gift to spouse"
 usc_title: 26
 usc_section: "2523"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2523"
-generated_at: "2026-12-27T14:20:58.300Z"
+generated_at: "2026-12-27T14:22:16.432Z"
 status: "active"
 ---
 

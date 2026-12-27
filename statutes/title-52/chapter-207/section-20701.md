@@ -3,9 +3,9 @@ title: "Section 20701 - Retention and preservation of records and papers by offi
 usc_title: 52
 usc_section: "20701"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20701"
-generated_at: "2026-12-27T14:21:23.291Z"
+generated_at: "2026-12-27T14:22:43.882Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3051 - Repealed. Pub. L. 111–259, title III, § 347(c), Oct. 7
 usc_title: 50
 usc_section: "3051"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3051"
-generated_at: "2026-12-27T14:21:21.635Z"
+generated_at: "2026-12-27T14:22:38.806Z"
 status: "repealed"
 ---
 

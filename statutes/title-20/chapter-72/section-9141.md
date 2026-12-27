@@ -3,9 +3,9 @@ title: "Section 9141 - Grants to States"
 usc_title: 20
 usc_section: "9141"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9141"
-generated_at: "2026-12-27T14:20:47.428Z"
+generated_at: "2026-12-27T14:22:03.362Z"
 status: "active"
 ---
 

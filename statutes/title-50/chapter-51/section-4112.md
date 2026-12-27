@@ -3,9 +3,9 @@ title: "Section 4112 - United States citizens serving in allied forces"
 usc_title: 50
 usc_section: "4112"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4112"
-generated_at: "2026-12-27T14:21:21.737Z"
+generated_at: "2026-12-27T14:22:38.914Z"
 status: "active"
 ---
 

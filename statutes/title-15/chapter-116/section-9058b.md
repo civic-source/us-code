@@ -3,9 +3,9 @@ title: "Section 9058b - Funding for water assistance program"
 usc_title: 15
 usc_section: "9058b"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9058b"
-generated_at: "2026-12-27T14:20:39.550Z"
+generated_at: "2026-12-27T14:21:58.869Z"
 status: "active"
 ---
 

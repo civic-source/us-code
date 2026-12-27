@@ -3,9 +3,9 @@ title: "Section 24706 - Discontinuance"
 usc_title: 49
 usc_section: "24706"
 chapter: 247
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24706"
-generated_at: "2026-12-27T14:21:20.343Z"
+generated_at: "2026-12-27T14:22:41.684Z"
 status: "active"
 ---
 

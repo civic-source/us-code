@@ -3,9 +3,9 @@ title: "Section 3627 - Adjusting free rates"
 usc_title: 39
 usc_section: "3627"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3627"
-generated_at: "2026-12-27T14:21:05.311Z"
+generated_at: "2026-12-27T14:22:24.280Z"
 status: "active"
 ---
 

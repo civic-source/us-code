@@ -3,9 +3,9 @@ title: "Section 1954 - Offer, acceptance, or solicitation to influence operation
 usc_title: 18
 usc_section: "1954"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1954"
-generated_at: "2026-12-27T14:20:42.964Z"
+generated_at: "2026-12-27T14:22:01.751Z"
 status: "active"
 ---
 

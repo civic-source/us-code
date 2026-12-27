@@ -3,9 +3,9 @@ title: "Section 6672 - Failure to collect and pay over tax, or attempt to evade 
 usc_title: 26
 usc_section: "6672"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6672"
-generated_at: "2026-12-27T14:20:58.642Z"
+generated_at: "2026-12-27T14:22:16.770Z"
 status: "active"
 ---
 

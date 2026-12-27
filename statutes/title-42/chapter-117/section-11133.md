@@ -3,9 +3,9 @@ title: "Section 11133 - Reporting of certain professional review actions taken b
 usc_title: 42
 usc_section: "11133"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11133"
-generated_at: "2026-12-27T14:21:14.916Z"
+generated_at: "2026-12-27T14:22:36.234Z"
 status: "active"
 ---
 

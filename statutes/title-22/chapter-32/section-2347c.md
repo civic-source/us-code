@@ -3,9 +3,9 @@ title: "Section 2347c - Exchange training; reciprocity agreement"
 usc_title: 22
 usc_section: "2347c"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2347c"
-generated_at: "2026-12-27T14:20:52.119Z"
+generated_at: "2026-12-27T14:22:09.985Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17171 - Thermal energy storage research and development program"
 usc_title: 42
 usc_section: "17171"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17171"
-generated_at: "2026-12-27T14:21:15.131Z"
+generated_at: "2026-12-27T14:22:36.453Z"
 status: "active"
 ---
 

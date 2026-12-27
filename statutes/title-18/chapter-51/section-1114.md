@@ -3,9 +3,9 @@ title: "Section 1114 - Protection of officers and employees of the United States
 usc_title: 18
 usc_section: "1114"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1114"
-generated_at: "2026-12-27T14:20:42.925Z"
+generated_at: "2026-12-27T14:22:01.713Z"
 status: "active"
 ---
 

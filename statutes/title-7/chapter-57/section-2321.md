@@ -3,9 +3,9 @@ title: "Section 2321 - Establishment"
 usc_title: 7
 usc_section: "2321"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2321"
-generated_at: "2026-12-27T14:20:31.853Z"
+generated_at: "2026-12-27T14:21:49.542Z"
 status: "active"
 ---
 

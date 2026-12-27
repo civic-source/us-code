@@ -3,9 +3,9 @@ title: "Section 1111 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(134), O
 usc_title: 26
 usc_section: "1111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1111"
-generated_at: "2026-12-27T14:20:58.205Z"
+generated_at: "2026-12-27T14:22:16.334Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 392 - Omitted"
 usc_title: 48
 usc_section: "392"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 392"
-generated_at: "2026-12-27T14:21:18.261Z"
+generated_at: "2026-12-27T14:22:39.629Z"
 status: "omitted"
 ---
 

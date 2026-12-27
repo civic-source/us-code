@@ -3,9 +3,9 @@ title: "Section 9858m - Amounts reserved; allotments"
 usc_title: 42
 usc_section: "9858m"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9858m"
-generated_at: "2026-12-27T14:21:14.874Z"
+generated_at: "2026-12-27T14:22:36.192Z"
 status: "active"
 ---
 

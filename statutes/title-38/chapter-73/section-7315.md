@@ -3,9 +3,9 @@ title: "Section 7315 - Geriatrics and Gerontology Advisory Committee"
 usc_title: 38
 usc_section: "7315"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7315"
-generated_at: "2026-12-27T14:21:05.068Z"
+generated_at: "2026-12-27T14:22:23.350Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1304 - Special provisions relating to surviving spouses"
 usc_title: 38
 usc_section: "1304"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1304"
-generated_at: "2026-12-27T14:21:04.783Z"
+generated_at: "2026-12-27T14:22:23.050Z"
 status: "active"
 ---
 

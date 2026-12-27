@@ -3,9 +3,9 @@ title: "Section 8350 - Retirement counseling"
 usc_title: 5
 usc_section: "8350"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8350"
-generated_at: "2026-12-27T14:20:28.278Z"
+generated_at: "2026-12-27T14:21:46.398Z"
 status: "active"
 ---
 

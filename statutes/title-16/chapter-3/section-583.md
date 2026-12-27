@@ -3,9 +3,9 @@ title: "Section 583 - Establishment of sustained-yield units to stabilize forest
 usc_title: 16
 usc_section: "583"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 583"
-generated_at: "2026-12-27T14:20:45.691Z"
+generated_at: "2026-12-27T14:22:04.881Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2102 - The competitive service"
 usc_title: 5
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2102"
-generated_at: "2026-12-27T14:20:28.007Z"
+generated_at: "2026-12-27T14:21:46.126Z"
 status: "active"
 ---
 

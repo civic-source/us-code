@@ -3,9 +3,9 @@ title: "Section 51319 - Sexual assault response coordinators and sexual assault 
 usc_title: 46
 usc_section: "51319"
 chapter: 513
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 51319"
-generated_at: "2026-12-27T14:21:18.968Z"
+generated_at: "2026-12-27T14:22:40.282Z"
 status: "active"
 ---
 

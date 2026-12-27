@@ -3,9 +3,9 @@ title: "Section 6311 - Authorization of appropriations; regulations"
 usc_title: 7
 usc_section: "6311"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6311"
-generated_at: "2026-12-27T14:20:31.958Z"
+generated_at: "2026-12-27T14:21:49.633Z"
 status: "active"
 ---
 

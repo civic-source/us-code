@@ -3,9 +3,9 @@ title: "Section 396 - Return of contributions to cooperative investigations of p
 usc_title: 43
 usc_section: "396"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 396"
-generated_at: "2026-12-27T14:21:15.897Z"
+generated_at: "2026-12-27T14:22:28.941Z"
 status: "active"
 ---
 

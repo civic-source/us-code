@@ -3,9 +3,9 @@ title: "Section 1710 - Confronting asymmetric and malicious cyber activities"
 usc_title: 50
 usc_section: "1710"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1710"
-generated_at: "2026-12-27T14:21:21.545Z"
+generated_at: "2026-12-27T14:22:38.708Z"
 status: "active"
 ---
 

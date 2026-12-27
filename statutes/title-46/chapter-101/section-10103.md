@@ -3,9 +3,9 @@ title: "Section 10103 - Reports"
 usc_title: 46
 usc_section: "10103"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10103"
-generated_at: "2026-12-27T14:21:18.895Z"
+generated_at: "2026-12-27T14:22:40.207Z"
 status: "active"
 ---
 

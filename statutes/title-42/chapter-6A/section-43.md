@@ -3,9 +3,9 @@ title: "Section 43 - Certification of coverage"
 usc_title: 42
 usc_section: "43"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 43"
-generated_at: "2026-12-27T14:21:13.244Z"
+generated_at: "2026-12-27T14:22:34.531Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1208 - Computation of service"
 usc_title: 10
 usc_section: "1208"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1208"
-generated_at: "2026-12-27T14:20:35.131Z"
+generated_at: "2026-12-27T14:21:53.139Z"
 status: "active"
 ---
 

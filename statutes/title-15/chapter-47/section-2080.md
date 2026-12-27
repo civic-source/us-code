@@ -3,9 +3,9 @@ title: "Section 2080 - Limitations on jurisdiction of Consumer Product Safety Co
 usc_title: 15
 usc_section: "2080"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2080"
-generated_at: "2026-12-27T14:20:39.377Z"
+generated_at: "2026-12-27T14:21:58.697Z"
 status: "active"
 ---
 

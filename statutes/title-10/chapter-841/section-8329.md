@@ -3,9 +3,9 @@ title: "Section 8329 - Officers not to be retired for misconduct"
 usc_title: 10
 usc_section: "8329"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8329"
-generated_at: "2026-12-27T14:20:35.739Z"
+generated_at: "2026-12-27T14:21:53.737Z"
 status: "active"
 ---
 

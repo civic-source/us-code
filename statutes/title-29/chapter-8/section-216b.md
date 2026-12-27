@@ -3,9 +3,9 @@ title: "Section 216b - Liability for overtime work performed prior to July 20, 1
 usc_title: 29
 usc_section: "216b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 216b"
-generated_at: "2026-12-27T14:20:55.160Z"
+generated_at: "2026-12-27T14:22:13.210Z"
 status: "active"
 ---
 

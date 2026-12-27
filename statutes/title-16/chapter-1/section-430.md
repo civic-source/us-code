@@ -3,9 +3,9 @@ title: "Section 430 - Kings Mountain National Military Park; establishment"
 usc_title: 16
 usc_section: "430"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430"
-generated_at: "2026-12-27T14:20:45.536Z"
+generated_at: "2026-12-27T14:22:04.726Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46b - Repealed. Oct. 31, 1951, ch. 655, § 56(c), 65 Stat. 729"
 usc_title: 50
 usc_section: "46b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 46b"
-generated_at: "2026-12-27T14:21:21.466Z"
+generated_at: "2026-12-27T14:22:38.614Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 100 - Disqualification"
 usc_title: 43
 usc_section: "100"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 100"
-generated_at: "2026-12-27T14:21:15.869Z"
+generated_at: "2026-12-27T14:22:28.911Z"
 status: "active"
 ---
 

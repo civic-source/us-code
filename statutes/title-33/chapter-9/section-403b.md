@@ -3,9 +3,9 @@ title: "Section 403b - Lighting at docks and boat launching facilities"
 usc_title: 33
 usc_section: "403b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 403b"
-generated_at: "2026-12-27T14:21:00.692Z"
+generated_at: "2026-12-27T14:22:19.378Z"
 status: "active"
 ---
 

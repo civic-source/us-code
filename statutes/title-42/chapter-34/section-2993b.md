@@ -3,9 +3,9 @@ title: "Section 2993b - Repealed. Pub. L. 93–113, title VI, § 603, Oct. 1, 19
 usc_title: 42
 usc_section: "2993b"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2993b"
-generated_at: "2026-12-27T14:21:14.298Z"
+generated_at: "2026-12-27T14:22:35.621Z"
 status: "repealed"
 ---
 

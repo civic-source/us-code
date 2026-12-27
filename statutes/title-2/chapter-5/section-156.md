@@ -3,9 +3,9 @@ title: "Section 156 - Gifts, etc., to Library of Congress Trust Fund Board"
 usc_title: 2
 usc_section: "156"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 156"
-generated_at: "2026-12-27T14:20:26.950Z"
+generated_at: "2026-12-27T14:21:45.054Z"
 status: "active"
 ---
 

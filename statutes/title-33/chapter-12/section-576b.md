@@ -3,9 +3,9 @@ title: "Section 576b - Lease authority"
 usc_title: 33
 usc_section: "576b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 576b"
-generated_at: "2026-12-27T14:21:00.719Z"
+generated_at: "2026-12-27T14:22:19.406Z"
 status: "active"
 ---
 

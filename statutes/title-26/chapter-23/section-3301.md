@@ -3,9 +3,9 @@ title: "Section 3301 - Rate of tax"
 usc_title: 26
 usc_section: "3301"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3301"
-generated_at: "2026-12-27T14:20:58.350Z"
+generated_at: "2026-12-27T14:22:16.466Z"
 status: "active"
 ---
 

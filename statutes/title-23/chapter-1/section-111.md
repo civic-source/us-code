@@ -3,9 +3,9 @@ title: "Section 111 - Agreements relating to use of and access to rights-of-wayâ
 usc_title: 23
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. Â§ 111"
-generated_at: "2026-12-27T14:20:49.867Z"
+generated_at: "2026-12-27T14:22:07.624Z"
 status: "active"
 ---
 

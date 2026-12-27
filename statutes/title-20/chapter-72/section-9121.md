@@ -3,9 +3,9 @@ title: "Section 9121 - Purpose"
 usc_title: 20
 usc_section: "9121"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9121"
-generated_at: "2026-12-27T14:20:47.426Z"
+generated_at: "2026-12-27T14:22:03.358Z"
 status: "active"
 ---
 

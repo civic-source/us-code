@@ -3,9 +3,9 @@ title: "Section 7415 - Permissive terms in orders"
 usc_title: 7
 usc_section: "7415"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7415"
-generated_at: "2026-12-27T14:20:32.076Z"
+generated_at: "2026-12-27T14:21:49.668Z"
 status: "active"
 ---
 

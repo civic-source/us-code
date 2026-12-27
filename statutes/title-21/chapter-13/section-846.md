@@ -3,9 +3,9 @@ title: "Section 846 - Attempt and conspiracy"
 usc_title: 21
 usc_section: "846"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 846"
-generated_at: "2026-12-27T14:20:49.500Z"
+generated_at: "2026-12-27T14:22:08.412Z"
 status: "active"
 ---
 

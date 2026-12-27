@@ -3,9 +3,9 @@ title: "Section 1211 - Denali National Park and Preserve lands"
 usc_title: 45
 usc_section: "1211"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1211"
-generated_at: "2026-12-27T14:21:16.390Z"
+generated_at: "2026-12-27T14:22:29.279Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8440d - Judges of the United States Court of Appeals for Veteran
 usc_title: 5
 usc_section: "8440d"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8440d"
-generated_at: "2026-12-27T14:20:28.298Z"
+generated_at: "2026-12-27T14:21:46.419Z"
 status: "active"
 ---
 

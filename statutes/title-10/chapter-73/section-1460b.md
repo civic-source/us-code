@@ -3,9 +3,9 @@ title: "Section 1460b - Repealed. Pub. L. 108–375, div. A, title VI, § 644(b)
 usc_title: 10
 usc_section: "1460b"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1460b"
-generated_at: "2026-12-27T14:20:35.170Z"
+generated_at: "2026-12-27T14:21:53.177Z"
 status: "repealed"
 ---
 

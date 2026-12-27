@@ -3,9 +3,9 @@ title: "Section 8727 - Identification of, and immigration restrictions on, senio
 usc_title: 22
 usc_section: "8727"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8727"
-generated_at: "2026-12-27T14:20:52.486Z"
+generated_at: "2026-12-27T14:22:10.333Z"
 status: "active"
 ---
 

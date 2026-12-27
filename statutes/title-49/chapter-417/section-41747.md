@@ -3,9 +3,9 @@ title: "Section 41747 - Repealed. Pub. L. 112–95, title IV, § 430, Feb. 14, 2
 usc_title: 49
 usc_section: "41747"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41747"
-generated_at: "2026-12-27T14:21:20.514Z"
+generated_at: "2026-12-27T14:22:41.859Z"
 status: "repealed"
 ---
 

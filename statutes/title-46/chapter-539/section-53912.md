@@ -3,9 +3,9 @@ title: "Section 53912 - Repealed. Pub. L. 115–232, div. C, title XXXV, § 3504
 usc_title: 46
 usc_section: "53912"
 chapter: 539
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53912"
-generated_at: "2026-12-27T14:21:19.004Z"
+generated_at: "2026-12-27T14:22:40.318Z"
 status: "repealed"
 ---
 

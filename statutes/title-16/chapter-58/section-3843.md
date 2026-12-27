@@ -3,9 +3,9 @@ title: "Section 3843 - Repealed. Pub. L. 113–79, title II, § 2710(a), Feb. 7,
 usc_title: 16
 usc_section: "3843"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3843"
-generated_at: "2026-12-27T14:20:46.034Z"
+generated_at: "2026-12-27T14:22:05.251Z"
 status: "repealed"
 ---
 

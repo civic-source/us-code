@@ -3,9 +3,9 @@ title: "Section 113 - Assaults within maritime and territorial jurisdiction"
 usc_title: 18
 usc_section: "113"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 113"
-generated_at: "2026-12-27T14:20:42.839Z"
+generated_at: "2026-12-27T14:22:01.628Z"
 status: "active"
 ---
 

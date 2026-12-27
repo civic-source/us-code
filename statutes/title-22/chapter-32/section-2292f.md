@@ -3,9 +3,9 @@ title: "Section 2292f - Repealed. Pub. L. 112–74, div. I, title VII, § 7034(l
 usc_title: 22
 usc_section: "2292f"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2292f"
-generated_at: "2026-12-27T14:20:52.102Z"
+generated_at: "2026-12-27T14:22:09.967Z"
 status: "repealed"
 ---
 

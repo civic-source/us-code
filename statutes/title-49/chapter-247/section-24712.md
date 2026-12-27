@@ -3,9 +3,9 @@ title: "Section 24712 - State-supported routes operated by Amtrak"
 usc_title: 49
 usc_section: "24712"
 chapter: 247
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24712"
-generated_at: "2026-12-27T14:21:20.345Z"
+generated_at: "2026-12-27T14:22:41.686Z"
 status: "active"
 ---
 

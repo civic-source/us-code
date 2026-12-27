@@ -3,9 +3,9 @@ title: "Section 220310 - Principal office"
 usc_title: 36
 usc_section: "220310"
 chapter: 2203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220310"
-generated_at: "2026-12-27T14:21:03.963Z"
+generated_at: "2026-12-27T14:22:21.798Z"
 status: "active"
 ---
 

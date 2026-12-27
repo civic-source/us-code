@@ -3,9 +3,9 @@ title: "Section 70908 - Restrictions"
 usc_title: 36
 usc_section: "70908"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70908"
-generated_at: "2026-12-27T14:21:03.899Z"
+generated_at: "2026-12-27T14:22:21.734Z"
 status: "active"
 ---
 

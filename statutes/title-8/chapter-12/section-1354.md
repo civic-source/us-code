@@ -3,9 +3,9 @@ title: "Section 1354 - Applicability to members of the Armed Forces"
 usc_title: 8
 usc_section: "1354"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1354"
-generated_at: "2026-12-27T14:20:30.371Z"
+generated_at: "2026-12-27T14:21:50.433Z"
 status: "active"
 ---
 

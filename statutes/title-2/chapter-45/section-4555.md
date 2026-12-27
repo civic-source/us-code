@@ -3,9 +3,9 @@ title: "Section 4555 - Withholding of State income tax by Chief Administrative O
 usc_title: 2
 usc_section: "4555"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4555"
-generated_at: "2026-12-27T14:20:27.081Z"
+generated_at: "2026-12-27T14:21:45.185Z"
 status: "active"
 ---
 

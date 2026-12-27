@@ -3,9 +3,9 @@ title: "Section 5514 - Regulations"
 usc_title: 42
 usc_section: "5514"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5514"
-generated_at: "2026-12-27T14:21:14.541Z"
+generated_at: "2026-12-27T14:22:35.868Z"
 status: "active"
 ---
 

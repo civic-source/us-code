@@ -3,9 +3,9 @@ title: "Section 1435 - Obligations as lawful investments; liability of United St
 usc_title: 12
 usc_section: "1435"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1435"
-generated_at: "2026-12-27T14:20:40.679Z"
+generated_at: "2026-12-27T14:21:56.782Z"
 status: "active"
 ---
 

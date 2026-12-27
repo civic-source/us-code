@@ -3,9 +3,9 @@ title: "Section 391 - Certification and filing of depositions"
 usc_title: 2
 usc_section: "391"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 391"
-generated_at: "2026-12-27T14:20:26.972Z"
+generated_at: "2026-12-27T14:21:45.078Z"
 status: "active"
 ---
 

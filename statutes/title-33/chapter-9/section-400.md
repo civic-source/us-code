@@ -3,9 +3,9 @@ title: "Section 400 - Continuing authority programs"
 usc_title: 33
 usc_section: "400"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 400"
-generated_at: "2026-12-27T14:21:00.692Z"
+generated_at: "2026-12-27T14:22:19.377Z"
 status: "active"
 ---
 

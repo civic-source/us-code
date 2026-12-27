@@ -3,9 +3,9 @@ title: "Section 4617 - Authority over critically undercapitalized regulated enti
 usc_title: 12
 usc_section: "4617"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4617"
-generated_at: "2026-12-27T14:20:41.034Z"
+generated_at: "2026-12-27T14:21:57.135Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3704 - Post-award debriefings"
 usc_title: 41
 usc_section: "3704"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3704"
-generated_at: "2026-12-27T14:21:07.119Z"
+generated_at: "2026-12-27T14:22:28.304Z"
 status: "active"
 ---
 

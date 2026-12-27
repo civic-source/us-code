@@ -3,9 +3,9 @@ title: "Section 2932 - Committee on Earth and Environmental Sciences"
 usc_title: 15
 usc_section: "2932"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2932"
-generated_at: "2026-12-27T14:20:39.419Z"
+generated_at: "2026-12-27T14:21:58.740Z"
 status: "active"
 ---
 

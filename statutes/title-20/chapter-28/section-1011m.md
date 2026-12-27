@@ -3,9 +3,9 @@ title: "Section 1011m - Certification regarding the use of certain Federal funds
 usc_title: 20
 usc_section: "1011m"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1011m"
-generated_at: "2026-12-27T14:20:47.056Z"
+generated_at: "2026-12-27T14:22:02.957Z"
 status: "active"
 ---
 

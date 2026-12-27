@@ -3,9 +3,9 @@ title: "Section 831ee - Essential stewardship activities"
 usc_title: 16
 usc_section: "831ee"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 831ee"
-generated_at: "2026-12-27T14:20:45.789Z"
+generated_at: "2026-12-27T14:22:04.984Z"
 status: "active"
 ---
 

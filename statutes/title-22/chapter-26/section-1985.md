@@ -3,9 +3,9 @@ title: "Section 1985 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Sta
 usc_title: 22
 usc_section: "1985"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1985"
-generated_at: "2026-12-27T14:20:52.033Z"
+generated_at: "2026-12-27T14:22:09.898Z"
 status: "repealed"
 ---
 

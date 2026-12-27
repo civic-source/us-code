@@ -3,9 +3,9 @@ title: "Section 5903 - Establishment of Realty Ombudsman position"
 usc_title: 25
 usc_section: "5903"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5903"
-generated_at: "2026-12-27T14:20:50.607Z"
+generated_at: "2026-12-27T14:22:07.330Z"
 status: "active"
 ---
 

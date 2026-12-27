@@ -3,9 +3,9 @@ title: "Section 1383a - Interim exemption for commercial fisheries"
 usc_title: 16
 usc_section: "1383a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1383a"
-generated_at: "2026-12-27T14:20:45.880Z"
+generated_at: "2026-12-27T14:22:05.075Z"
 status: "active"
 ---
 

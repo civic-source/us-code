@@ -3,9 +3,9 @@ title: "Section 284i - Third replenishment; authorization of appropriations"
 usc_title: 22
 usc_section: "284i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 284i"
-generated_at: "2026-12-27T14:20:51.935Z"
+generated_at: "2026-12-27T14:22:09.801Z"
 status: "active"
 ---
 

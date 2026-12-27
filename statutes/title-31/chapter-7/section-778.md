@@ -3,9 +3,9 @@ title: "Section 778 - Dependency and disability decisions"
 usc_title: 31
 usc_section: "778"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 778"
-generated_at: "2026-12-27T14:21:01.440Z"
+generated_at: "2026-12-27T14:22:18.686Z"
 status: "active"
 ---
 

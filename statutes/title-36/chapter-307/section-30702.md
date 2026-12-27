@@ -3,9 +3,9 @@ title: "Section 30702 - Purpose"
 usc_title: 36
 usc_section: "30702"
 chapter: 307
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30702"
-generated_at: "2026-12-27T14:21:03.875Z"
+generated_at: "2026-12-27T14:22:21.710Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 56 - Disposal of unappropriated money"
 usc_title: 20
 usc_section: "56"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 56"
-generated_at: "2026-12-27T14:20:46.995Z"
+generated_at: "2026-12-27T14:22:02.890Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6851 - Termination assessments of income tax"
 usc_title: 26
 usc_section: "6851"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6851"
-generated_at: "2026-12-27T14:20:58.656Z"
+generated_at: "2026-12-27T14:22:16.787Z"
 status: "active"
 ---
 

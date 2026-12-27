@@ -3,9 +3,9 @@ title: "Section 1751 - Designation of fairs"
 usc_title: 19
 usc_section: "1751"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1751"
-generated_at: "2026-12-27T14:20:44.001Z"
+generated_at: "2026-12-27T14:22:00.898Z"
 status: "active"
 ---
 

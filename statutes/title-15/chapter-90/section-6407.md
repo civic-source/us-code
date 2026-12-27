@@ -3,9 +3,9 @@ title: "Section 6407 - Lobbying restrictions"
 usc_title: 15
 usc_section: "6407"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6407"
-generated_at: "2026-12-27T14:20:39.485Z"
+generated_at: "2026-12-27T14:21:58.804Z"
 status: "active"
 ---
 

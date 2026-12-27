@@ -3,9 +3,9 @@ title: "Section 53401 - Definitions"
 usc_title: 46
 usc_section: "53401"
 chapter: 534
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53401"
-generated_at: "2026-12-27T14:21:18.986Z"
+generated_at: "2026-12-27T14:22:40.300Z"
 status: "active"
 ---
 

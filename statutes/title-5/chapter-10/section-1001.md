@@ -3,9 +3,9 @@ title: "Section 1001 - Definitions"
 usc_title: 5
 usc_section: "1001"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1001"
-generated_at: "2026-12-27T14:20:27.986Z"
+generated_at: "2026-12-27T14:21:46.111Z"
 status: "active"
 ---
 

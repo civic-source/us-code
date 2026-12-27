@@ -3,9 +3,9 @@ title: "Section 1703 - Insurance of financial institutions"
 usc_title: 12
 usc_section: "1703"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1703"
-generated_at: "2026-12-27T14:20:40.732Z"
+generated_at: "2026-12-27T14:21:56.835Z"
 status: "active"
 ---
 

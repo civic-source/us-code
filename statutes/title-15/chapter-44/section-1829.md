@@ -3,9 +3,9 @@ title: "Section 1829 - Preemption of State laws; concurrent jurisdiction; prohib
 usc_title: 15
 usc_section: "1829"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1829"
-generated_at: "2026-12-27T14:20:39.357Z"
+generated_at: "2026-12-27T14:21:58.679Z"
 status: "active"
 ---
 

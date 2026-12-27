@@ -3,9 +3,9 @@ title: "Section 1079b - Procedures for charging fees for care provided to civili
 usc_title: 10
 usc_section: "1079b"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1079b"
-generated_at: "2026-12-27T14:20:35.080Z"
+generated_at: "2026-12-27T14:21:53.097Z"
 status: "active"
 ---
 

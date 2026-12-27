@@ -3,9 +3,9 @@ title: "Section 1343 - Repealed. Pub. L. 105–362, title IX, § 901(l)(1), Nov.
 usc_title: 43
 usc_section: "1343"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1343"
-generated_at: "2026-12-27T14:21:15.957Z"
+generated_at: "2026-12-27T14:22:29.010Z"
 status: "repealed"
 ---
 

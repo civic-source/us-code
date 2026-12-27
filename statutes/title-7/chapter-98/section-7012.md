@@ -3,9 +3,9 @@ title: "Section 7012 - Purchase of American-made equipment and products"
 usc_title: 7
 usc_section: "7012"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7012"
-generated_at: "2026-12-27T14:20:32.062Z"
+generated_at: "2026-12-27T14:21:49.654Z"
 status: "active"
 ---
 

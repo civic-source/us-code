@@ -3,9 +3,9 @@ title: "Section 611 - Allowance of deduction for depletion"
 usc_title: 26
 usc_section: "611"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 611"
-generated_at: "2026-12-27T14:20:58.067Z"
+generated_at: "2026-12-27T14:22:16.186Z"
 status: "active"
 ---
 

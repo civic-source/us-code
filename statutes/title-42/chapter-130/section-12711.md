@@ -3,9 +3,9 @@ title: "Section 12711 - Protection of State and local authority"
 usc_title: 42
 usc_section: "12711"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12711"
-generated_at: "2026-12-27T14:21:14.997Z"
+generated_at: "2026-12-27T14:22:36.317Z"
 status: "active"
 ---
 

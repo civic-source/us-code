@@ -3,9 +3,9 @@ title: "Section 8161 - Reservation of parking spaces for Members of Congress"
 usc_title: 40
 usc_section: "8161"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8161"
-generated_at: "2026-12-27T14:21:05.621Z"
+generated_at: "2026-12-27T14:22:24.607Z"
 status: "active"
 ---
 

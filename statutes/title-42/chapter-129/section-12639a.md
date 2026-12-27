@@ -3,9 +3,9 @@ title: "Section 12639a - Civic Health Assessment and volunteering research and e
 usc_title: 42
 usc_section: "12639a"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12639a"
-generated_at: "2026-12-27T14:21:14.981Z"
+generated_at: "2026-12-27T14:22:36.300Z"
 status: "active"
 ---
 

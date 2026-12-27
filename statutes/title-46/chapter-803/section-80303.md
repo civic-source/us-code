@@ -3,9 +3,9 @@ title: "Section 80303 - Speed of vessel in ice region"
 usc_title: 46
 usc_section: "80303"
 chapter: 803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 80303"
-generated_at: "2026-12-27T14:21:19.053Z"
+generated_at: "2026-12-27T14:22:40.366Z"
 status: "active"
 ---
 

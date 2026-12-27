@@ -3,9 +3,9 @@ title: "Section 508 - Safety performance history of new drivers; limitation on l
 usc_title: 49
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 508"
-generated_at: "2026-12-27T14:21:20.160Z"
+generated_at: "2026-12-27T14:22:41.500Z"
 status: "active"
 ---
 

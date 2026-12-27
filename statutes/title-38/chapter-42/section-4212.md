@@ -3,9 +3,9 @@ title: "Section 4212 - Veterans’ employment emphasis under Federal contracts"
 usc_title: 38
 usc_section: "4212"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 4212"
-generated_at: "2026-12-27T14:21:05.014Z"
+generated_at: "2026-12-27T14:22:23.294Z"
 status: "active"
 ---
 

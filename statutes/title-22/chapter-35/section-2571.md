@@ -3,9 +3,9 @@ title: "Section 2571 - Research, development and other studies"
 usc_title: 22
 usc_section: "2571"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2571"
-generated_at: "2026-12-27T14:20:52.179Z"
+generated_at: "2026-12-27T14:22:10.043Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8962 - Repealed. Pub. L. 107–110, title X, § 1011(5)(C), Jan.
 usc_title: 20
 usc_section: "8962"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 8962"
-generated_at: "2026-12-27T14:20:47.423Z"
+generated_at: "2026-12-27T14:22:03.355Z"
 status: "repealed"
 ---
 

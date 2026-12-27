@@ -3,9 +3,9 @@ title: "Section 20604 - Enlisted members: computation of years of service for vo
 usc_title: 10
 usc_section: "20604"
 chapter: 2013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20604"
-generated_at: "2026-12-27T14:20:35.940Z"
+generated_at: "2026-12-27T14:21:53.931Z"
 status: "active"
 ---
 

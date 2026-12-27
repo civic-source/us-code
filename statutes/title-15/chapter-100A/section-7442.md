@@ -3,9 +3,9 @@ title: "Section 7442 - Federal Cyber Scholarship-for-Service Program"
 usc_title: 15
 usc_section: "7442"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7442"
-generated_at: "2026-12-27T14:20:39.512Z"
+generated_at: "2026-12-27T14:21:58.829Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 860b - Art. 60b. Post-trial actions in summary courts-martial an
 usc_title: 10
 usc_section: "860b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 860b"
-generated_at: "2026-12-27T14:20:34.974Z"
+generated_at: "2026-12-27T14:21:52.996Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2011 - Grants"
 usc_title: 38
 usc_section: "2011"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2011"
-generated_at: "2026-12-27T14:21:04.887Z"
+generated_at: "2026-12-27T14:22:23.164Z"
 status: "active"
 ---
 

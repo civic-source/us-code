@@ -3,9 +3,9 @@ title: "Section 726 - Annual report on performance awards and bonuses awarded to
 usc_title: 38
 usc_section: "726"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 726"
-generated_at: "2026-12-27T14:21:04.754Z"
+generated_at: "2026-12-27T14:22:23.018Z"
 status: "active"
 ---
 

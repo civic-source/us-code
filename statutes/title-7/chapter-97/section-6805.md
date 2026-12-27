@@ -3,9 +3,9 @@ title: "Section 6805 - Exclusion; determinations"
 usc_title: 7
 usc_section: "6805"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6805"
-generated_at: "2026-12-27T14:20:32.050Z"
+generated_at: "2026-12-27T14:21:49.644Z"
 status: "active"
 ---
 

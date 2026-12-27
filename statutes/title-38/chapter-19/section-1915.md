@@ -3,9 +3,9 @@ title: "Section 1915 - Total disability income provision"
 usc_title: 38
 usc_section: "1915"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1915"
-generated_at: "2026-12-27T14:21:04.870Z"
+generated_at: "2026-12-27T14:22:23.146Z"
 status: "active"
 ---
 

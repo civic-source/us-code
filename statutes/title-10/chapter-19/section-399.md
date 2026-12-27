@@ -3,9 +3,9 @@ title: "Section 399 - Notifications relating to military operations in the infor
 usc_title: 10
 usc_section: "399"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 399"
-generated_at: "2026-12-27T14:20:34.868Z"
+generated_at: "2026-12-27T14:21:52.894Z"
 status: "active"
 ---
 

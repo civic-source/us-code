@@ -3,9 +3,9 @@ title: "Section 2120 - Online access of founding fathers documents"
 usc_title: 44
 usc_section: "2120"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2120"
-generated_at: "2026-12-27T14:21:15.488Z"
+generated_at: "2026-12-27T14:22:29.503Z"
 status: "active"
 ---
 

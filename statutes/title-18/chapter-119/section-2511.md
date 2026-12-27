@@ -3,9 +3,9 @@ title: "Section 2511 - Interception and disclosure of wire, oral, or electronic 
 usc_title: 18
 usc_section: "2511"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2511"
-generated_at: "2026-12-27T14:20:43.006Z"
+generated_at: "2026-12-27T14:22:01.792Z"
 status: "active"
 ---
 

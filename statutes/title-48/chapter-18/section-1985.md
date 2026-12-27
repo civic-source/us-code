@@ -3,9 +3,9 @@ title: "Section 1985 - Agreements with and other provisions related to the Repub
 usc_title: 48
 usc_section: "1985"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1985"
-generated_at: "2026-12-27T14:21:18.359Z"
+generated_at: "2026-12-27T14:22:39.733Z"
 status: "active"
 ---
 

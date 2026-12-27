@@ -3,9 +3,9 @@ title: "Section 286aa - Instructions to United States Executive Director; Commun
 usc_title: 22
 usc_section: "286aa"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286aa"
-generated_at: "2026-12-27T14:20:51.944Z"
+generated_at: "2026-12-27T14:22:09.810Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40308 - Space grant review panel"
 usc_title: 51
 usc_section: "40308"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40308"
-generated_at: "2026-12-27T14:21:23.148Z"
+generated_at: "2026-12-27T14:22:43.764Z"
 status: "active"
 ---
 

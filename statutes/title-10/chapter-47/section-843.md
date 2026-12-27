@@ -3,9 +3,9 @@ title: "Section 843 - Art. 43. Statute of limitations"
 usc_title: 10
 usc_section: "843"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 843"
-generated_at: "2026-12-27T14:20:34.965Z"
+generated_at: "2026-12-27T14:21:52.987Z"
 status: "active"
 ---
 

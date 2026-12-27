@@ -3,9 +3,9 @@ title: "Section 60303 - Fees for compliance reviews of liquefied natural gas fac
 usc_title: 49
 usc_section: "60303"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 60303"
-generated_at: "2026-12-27T14:21:20.724Z"
+generated_at: "2026-12-27T14:22:42.075Z"
 status: "active"
 ---
 

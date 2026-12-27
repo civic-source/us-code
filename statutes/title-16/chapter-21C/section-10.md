@@ -3,9 +3,9 @@ title: "Section 10 - Omitted"
 usc_title: 16
 usc_section: "10"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 10"
-generated_at: "2026-12-27T14:20:45.821Z"
+generated_at: "2026-12-27T14:22:05.016Z"
 status: "omitted"
 ---
 

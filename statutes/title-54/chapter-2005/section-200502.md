@@ -3,9 +3,9 @@ title: "Section 200502 - Federal assistance"
 usc_title: 54
 usc_section: "200502"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200502"
-generated_at: "2026-12-27T14:21:23.488Z"
+generated_at: "2026-12-27T14:22:43.597Z"
 status: "active"
 ---
 

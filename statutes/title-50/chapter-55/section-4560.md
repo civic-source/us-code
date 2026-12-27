@@ -3,9 +3,9 @@ title: "Section 4560 - Employment of personnel; appointment policies; nucleus ex
 usc_title: 50
 usc_section: "4560"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4560"
-generated_at: "2026-12-27T14:21:21.763Z"
+generated_at: "2026-12-27T14:22:38.941Z"
 status: "active"
 ---
 

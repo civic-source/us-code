@@ -3,9 +3,9 @@ title: "Section 1094a - Regulatory relief and improvement"
 usc_title: 20
 usc_section: "1094a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1094a"
-generated_at: "2026-12-27T14:20:47.187Z"
+generated_at: "2026-12-27T14:22:03.110Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410dd - Establishment"
 usc_title: 16
 usc_section: "410dd"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410dd"
-generated_at: "2026-12-27T14:20:45.480Z"
+generated_at: "2026-12-27T14:22:04.672Z"
 status: "active"
 ---
 

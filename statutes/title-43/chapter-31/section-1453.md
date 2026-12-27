@@ -3,9 +3,9 @@ title: "Section 1453 - Assistant Secretaries of the Interior"
 usc_title: 43
 usc_section: "1453"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1453"
-generated_at: "2026-12-27T14:21:15.962Z"
+generated_at: "2026-12-27T14:22:29.015Z"
 status: "active"
 ---
 

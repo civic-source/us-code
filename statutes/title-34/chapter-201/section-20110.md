@@ -3,9 +3,9 @@ title: "Section 20110 - Administrative provisions"
 usc_title: 34
 usc_section: "20110"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20110"
-generated_at: "2026-12-27T14:21:02.040Z"
+generated_at: "2026-12-27T14:22:20.130Z"
 status: "active"
 ---
 

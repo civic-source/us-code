@@ -3,9 +3,9 @@ title: "Section 1396u - Community supported living arrangements services"
 usc_title: 42
 usc_section: "1396u"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396u"
-generated_at: "2026-12-27T14:21:13.960Z"
+generated_at: "2026-12-27T14:22:35.275Z"
 status: "active"
 ---
 

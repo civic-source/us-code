@@ -3,9 +3,9 @@ title: "Section 53101 - Definitions"
 usc_title: 46
 usc_section: "53101"
 chapter: 531
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53101"
-generated_at: "2026-12-27T14:21:18.978Z"
+generated_at: "2026-12-27T14:22:40.288Z"
 status: "active"
 ---
 

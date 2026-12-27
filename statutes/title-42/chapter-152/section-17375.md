@@ -3,9 +3,9 @@ title: "Section 17375 - Regional clean energy innovation program"
 usc_title: 42
 usc_section: "17375"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17375"
-generated_at: "2026-12-27T14:21:15.142Z"
+generated_at: "2026-12-27T14:22:36.464Z"
 status: "active"
 ---
 

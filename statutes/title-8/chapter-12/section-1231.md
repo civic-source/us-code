@@ -3,9 +3,9 @@ title: "Section 1231 - Detention and removal of aliens ordered removed"
 usc_title: 8
 usc_section: "1231"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1231"
-generated_at: "2026-12-27T14:20:30.343Z"
+generated_at: "2026-12-27T14:21:50.405Z"
 status: "active"
 ---
 

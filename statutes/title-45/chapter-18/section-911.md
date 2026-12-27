@@ -3,9 +3,9 @@ title: "Section 911 - New career training assistance"
 usc_title: 45
 usc_section: "911"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 911"
-generated_at: "2026-12-27T14:21:16.379Z"
+generated_at: "2026-12-27T14:22:29.268Z"
 status: "active"
 ---
 

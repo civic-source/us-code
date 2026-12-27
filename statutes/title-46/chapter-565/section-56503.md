@@ -3,9 +3,9 @@ title: "Section 56503 - Types of adjustments and arrangements"
 usc_title: 46
 usc_section: "56503"
 chapter: 565
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 56503"
-generated_at: "2026-12-27T14:21:19.020Z"
+generated_at: "2026-12-27T14:22:40.335Z"
 status: "active"
 ---
 

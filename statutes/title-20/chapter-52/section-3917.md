@@ -3,9 +3,9 @@ title: "Section 3917 - Repealed. Pub. L. 104–66, title II, § 2141(a), Dec. 21
 usc_title: 20
 usc_section: "3917"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3917"
-generated_at: "2026-12-27T14:20:47.310Z"
+generated_at: "2026-12-27T14:22:03.237Z"
 status: "repealed"
 ---
 

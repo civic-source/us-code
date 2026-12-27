@@ -3,9 +3,9 @@ title: "Section 8375 - Repealed. Pub. L. 100–42, § 1(a)(5), May 21, 1987, 101
 usc_title: 42
 usc_section: "8375"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8375"
-generated_at: "2026-12-27T14:21:14.800Z"
+generated_at: "2026-12-27T14:22:36.116Z"
 status: "repealed"
 ---
 

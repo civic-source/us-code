@@ -3,9 +3,9 @@ title: "Section 1113 - Attempt to commit murder or manslaughter"
 usc_title: 18
 usc_section: "1113"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1113"
-generated_at: "2026-12-27T14:20:42.924Z"
+generated_at: "2026-12-27T14:22:01.713Z"
 status: "active"
 ---
 

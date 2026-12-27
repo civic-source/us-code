@@ -3,9 +3,9 @@ title: "Section 607 - Regulations"
 usc_title: 23
 usc_section: "607"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 607"
-generated_at: "2026-12-27T14:20:49.975Z"
+generated_at: "2026-12-27T14:22:07.738Z"
 status: "active"
 ---
 

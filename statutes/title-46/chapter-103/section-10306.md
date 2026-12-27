@@ -3,9 +3,9 @@ title: "Section 10306 - Exhibiting merchant mariners’ documents"
 usc_title: 46
 usc_section: "10306"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10306"
-generated_at: "2026-12-27T14:21:18.897Z"
+generated_at: "2026-12-27T14:22:40.209Z"
 status: "active"
 ---
 

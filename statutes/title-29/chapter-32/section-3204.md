@@ -3,9 +3,9 @@ title: "Section 3204 - Workforce councils"
 usc_title: 29
 usc_section: "3204"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3204"
-generated_at: "2026-12-27T14:20:55.365Z"
+generated_at: "2026-12-27T14:22:13.429Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1715 - Statistical and economic surveys"
 usc_title: 12
 usc_section: "1715"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715"
-generated_at: "2026-12-27T14:20:40.748Z"
+generated_at: "2026-12-27T14:21:56.851Z"
 status: "active"
 ---
 

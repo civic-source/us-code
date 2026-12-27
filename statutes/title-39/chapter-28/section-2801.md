@@ -3,9 +3,9 @@ title: "Section 2801 - Definitions"
 usc_title: 39
 usc_section: "2801"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2801"
-generated_at: "2026-12-27T14:21:05.300Z"
+generated_at: "2026-12-27T14:22:24.269Z"
 status: "active"
 ---
 

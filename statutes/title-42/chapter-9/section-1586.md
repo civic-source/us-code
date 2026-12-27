@@ -3,9 +3,9 @@ title: "Section 1586 - Sale of specific housing projects"
 usc_title: 42
 usc_section: "1586"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1586"
-generated_at: "2026-12-27T14:21:14.083Z"
+generated_at: "2026-12-27T14:22:35.400Z"
 status: "active"
 ---
 

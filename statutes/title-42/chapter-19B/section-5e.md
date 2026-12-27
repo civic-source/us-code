@@ -3,9 +3,9 @@ title: "Section 5e - Wetland areas"
 usc_title: 42
 usc_section: "5e"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5e"
-generated_at: "2026-12-27T14:21:14.182Z"
+generated_at: "2026-12-27T14:22:35.501Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 66 - Personal liability of representatives of stockholders"
 usc_title: 12
 usc_section: "66"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 66"
-generated_at: "2026-12-27T14:20:40.609Z"
+generated_at: "2026-12-27T14:21:56.712Z"
 status: "active"
 ---
 

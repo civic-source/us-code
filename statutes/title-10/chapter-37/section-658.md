@@ -3,9 +3,9 @@ title: "Section 658 - Medical accession standards for members of the armed force
 usc_title: 10
 usc_section: "658"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 658"
-generated_at: "2026-12-27T14:20:34.929Z"
+generated_at: "2026-12-27T14:21:52.950Z"
 status: "active"
 ---
 

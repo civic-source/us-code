@@ -3,9 +3,9 @@ title: "Section 643 - Chaplains: discharge or retirement upon loss of profession
 usc_title: 10
 usc_section: "643"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 643"
-generated_at: "2026-12-27T14:20:34.926Z"
+generated_at: "2026-12-27T14:21:52.948Z"
 status: "active"
 ---
 

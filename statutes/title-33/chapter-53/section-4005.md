@@ -3,9 +3,9 @@ title: "Section 4005 - Great Lakes hypoxia and harmful algal blooms"
 usc_title: 33
 usc_section: "4005"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4005"
-generated_at: "2026-12-27T14:21:00.946Z"
+generated_at: "2026-12-27T14:22:19.657Z"
 status: "active"
 ---
 

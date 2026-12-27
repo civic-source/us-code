@@ -3,9 +3,9 @@ title: "Section 1662 - Advertising of downpayments and installments"
 usc_title: 15
 usc_section: "1662"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1662"
-generated_at: "2026-12-27T14:20:39.320Z"
+generated_at: "2026-12-27T14:21:58.644Z"
 status: "active"
 ---
 

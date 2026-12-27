@@ -3,9 +3,9 @@ title: "Section 3324 - Prohibition on using journalists as agents or assets"
 usc_title: 50
 usc_section: "3324"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3324"
-generated_at: "2026-12-27T14:21:21.674Z"
+generated_at: "2026-12-27T14:22:38.846Z"
 status: "active"
 ---
 

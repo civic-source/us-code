@@ -3,9 +3,9 @@ title: "Section 110 - Flag Day"
 usc_title: 36
 usc_section: "110"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 110"
-generated_at: "2026-12-27T14:21:03.829Z"
+generated_at: "2026-12-27T14:22:21.665Z"
 status: "active"
 ---
 

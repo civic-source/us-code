@@ -3,9 +3,9 @@ title: "Section 403j - Authorization of appropriation"
 usc_title: 16
 usc_section: "403j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 403j"
-generated_at: "2026-12-27T14:20:45.465Z"
+generated_at: "2026-12-27T14:22:04.654Z"
 status: "active"
 ---
 

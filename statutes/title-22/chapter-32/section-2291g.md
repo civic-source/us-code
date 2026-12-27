@@ -3,9 +3,9 @@ title: "Section 2291g - Limitations on acquisition of real property and construc
 usc_title: 22
 usc_section: "2291g"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2291g"
-generated_at: "2026-12-27T14:20:52.098Z"
+generated_at: "2026-12-27T14:22:09.963Z"
 status: "active"
 ---
 

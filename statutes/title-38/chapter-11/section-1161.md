@@ -3,9 +3,9 @@ title: "Section 1161 - Payment of disability compensation in disability severanc
 usc_title: 38
 usc_section: "1161"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1161"
-generated_at: "2026-12-27T14:21:04.779Z"
+generated_at: "2026-12-27T14:22:23.045Z"
 status: "active"
 ---
 

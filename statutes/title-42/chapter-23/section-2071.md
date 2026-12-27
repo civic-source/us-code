@@ -3,9 +3,9 @@ title: "Section 2071 - Determination of other material as special nuclear materi
 usc_title: 42
 usc_section: "2071"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2071"
-generated_at: "2026-12-27T14:21:14.227Z"
+generated_at: "2026-12-27T14:22:35.548Z"
 status: "active"
 ---
 

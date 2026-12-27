@@ -3,9 +3,9 @@ title: "Section 3375 - Enforcement"
 usc_title: 16
 usc_section: "3375"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3375"
-generated_at: "2026-12-27T14:20:46.001Z"
+generated_at: "2026-12-27T14:22:05.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 541a - Claims located prior to May 25, 1955; extra­lateral righ
 usc_title: 30
 usc_section: "541a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 541a"
-generated_at: "2026-12-27T14:20:54.597Z"
+generated_at: "2026-12-27T14:22:11.931Z"
 status: "active"
 ---
 

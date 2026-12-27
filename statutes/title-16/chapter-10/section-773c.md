@@ -3,9 +3,9 @@ title: "Section 773c - General responsibility"
 usc_title: 16
 usc_section: "773c"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 773c"
-generated_at: "2026-12-27T14:20:45.756Z"
+generated_at: "2026-12-27T14:22:04.950Z"
 status: "active"
 ---
 

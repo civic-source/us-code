@@ -3,9 +3,9 @@ title: "Section 299b - Health care outcome improvement research"
 usc_title: 42
 usc_section: "299b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 299b"
-generated_at: "2026-12-27T14:21:13.113Z"
+generated_at: "2026-12-27T14:22:34.398Z"
 status: "active"
 ---
 

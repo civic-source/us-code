@@ -3,9 +3,9 @@ title: "Section 291 - Lease of buildings, etc., for offices, living quarters, he
 usc_title: 22
 usc_section: "291"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 291"
-generated_at: "2026-12-27T14:20:51.970Z"
+generated_at: "2026-12-27T14:22:09.836Z"
 status: "active"
 ---
 

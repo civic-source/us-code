@@ -3,9 +3,9 @@ title: "Section 3014 - Nontraditional defense contractor"
 usc_title: 10
 usc_section: "3014"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3014"
-generated_at: "2026-12-27T14:20:35.469Z"
+generated_at: "2026-12-27T14:21:53.470Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 687j - Repealed. Pub. L. 104–208, div. D, title II, § 208(h)(
 usc_title: 15
 usc_section: "687j"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 687j"
-generated_at: "2026-12-27T14:20:39.209Z"
+generated_at: "2026-12-27T14:21:58.540Z"
 status: "repealed"
 ---
 

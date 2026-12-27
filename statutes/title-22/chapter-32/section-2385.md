@@ -3,9 +3,9 @@ title: "Section 2385 - Employment of personnel"
 usc_title: 22
 usc_section: "2385"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2385"
-generated_at: "2026-12-27T14:20:52.143Z"
+generated_at: "2026-12-27T14:22:10.006Z"
 status: "active"
 ---
 

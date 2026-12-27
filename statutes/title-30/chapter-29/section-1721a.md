@@ -3,9 +3,9 @@ title: "Section 1721a - Adjustments and refunds"
 usc_title: 30
 usc_section: "1721a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1721a"
-generated_at: "2026-12-27T14:20:54.658Z"
+generated_at: "2026-12-27T14:22:11.990Z"
 status: "active"
 ---
 

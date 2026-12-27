@@ -3,9 +3,9 @@ title: "Section 3704 - United States-Sub-Saharan Africa Trade and Economic Coope
 usc_title: 19
 usc_section: "3704"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3704"
-generated_at: "2026-12-27T14:20:44.146Z"
+generated_at: "2026-12-27T14:22:01.023Z"
 status: "active"
 ---
 

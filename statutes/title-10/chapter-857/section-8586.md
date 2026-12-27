@@ -3,9 +3,9 @@ title: "Section 8586 - Physical disability retirement"
 usc_title: 10
 usc_section: "8586"
 chapter: 857
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8586"
-generated_at: "2026-12-27T14:20:35.762Z"
+generated_at: "2026-12-27T14:21:53.758Z"
 status: "active"
 ---
 

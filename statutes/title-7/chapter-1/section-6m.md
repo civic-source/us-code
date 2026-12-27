@@ -3,9 +3,9 @@ title: "Section 6m - Use of mails or other means or instrumentalities of interst
 usc_title: 7
 usc_section: "6m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6m"
-generated_at: "2026-12-27T14:20:31.475Z"
+generated_at: "2026-12-27T14:21:49.168Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 144 - Copies of Statutes at Large"
 usc_title: 2
 usc_section: "144"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 144"
-generated_at: "2026-12-27T14:20:26.950Z"
+generated_at: "2026-12-27T14:21:45.053Z"
 status: "active"
 ---
 

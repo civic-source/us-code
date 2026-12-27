@@ -3,9 +3,9 @@ title: "Section 12651k - Study of involvement of veterans"
 usc_title: 42
 usc_section: "12651k"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12651k"
-generated_at: "2026-12-27T14:21:14.987Z"
+generated_at: "2026-12-27T14:22:36.306Z"
 status: "active"
 ---
 

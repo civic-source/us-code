@@ -3,9 +3,9 @@ title: "Section 52 - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff.
 usc_title: 8
 usc_section: "52"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 52"
-generated_at: "2026-12-27T14:20:30.254Z"
+generated_at: "2026-12-27T14:21:50.302Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 220109 - Duty to maintain corporate status"
 usc_title: 36
 usc_section: "220109"
 chapter: 2201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220109"
-generated_at: "2026-12-27T14:21:03.962Z"
+generated_at: "2026-12-27T14:22:21.796Z"
 status: "active"
 ---
 

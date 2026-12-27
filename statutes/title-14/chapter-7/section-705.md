@@ -3,9 +3,9 @@ title: "Section 705 - Navy Department"
 usc_title: 14
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 705"
-generated_at: "2026-12-27T14:20:37.706Z"
+generated_at: "2026-12-27T14:21:55.392Z"
 status: "active"
 ---
 

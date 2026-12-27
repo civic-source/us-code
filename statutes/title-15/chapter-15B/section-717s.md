@@ -3,9 +3,9 @@ title: "Section 717s - Enforcement of chapter"
 usc_title: 15
 usc_section: "717s"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 717s"
-generated_at: "2026-12-27T14:20:39.231Z"
+generated_at: "2026-12-27T14:21:58.562Z"
 status: "active"
 ---
 

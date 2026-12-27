@@ -3,9 +3,9 @@ title: "Section 104 - Repealed. Pub. L. 112–29, § 3(d), Sept. 16, 2011, 125 S
 usc_title: 35
 usc_section: "104"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 104"
-generated_at: "2026-12-27T14:21:00.110Z"
+generated_at: "2026-12-27T14:22:18.160Z"
 status: "repealed"
 ---
 

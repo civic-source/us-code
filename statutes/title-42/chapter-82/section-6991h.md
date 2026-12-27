@@ -3,9 +3,9 @@ title: "Section 6991h - Study of underground storage tanks"
 usc_title: 42
 usc_section: "6991h"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6991h"
-generated_at: "2026-12-27T14:21:14.654Z"
+generated_at: "2026-12-27T14:22:35.984Z"
 status: "active"
 ---
 

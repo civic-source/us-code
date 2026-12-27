@@ -3,9 +3,9 @@ title: "Section 839h - Separability"
 usc_title: 16
 usc_section: "839h"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 839h"
-generated_at: "2026-12-27T14:20:45.804Z"
+generated_at: "2026-12-27T14:22:04.997Z"
 status: "active"
 ---
 

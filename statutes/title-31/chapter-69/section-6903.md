@@ -3,9 +3,9 @@ title: "Section 6903 - Payments"
 usc_title: 31
 usc_section: "6903"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6903"
-generated_at: "2026-12-27T14:21:01.589Z"
+generated_at: "2026-12-27T14:22:18.835Z"
 status: "active"
 ---
 

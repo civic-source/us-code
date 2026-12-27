@@ -3,9 +3,9 @@ title: "Section 16132a - Authority to transfer unused education benefits to fami
 usc_title: 10
 usc_section: "16132a"
 chapter: 1606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 16132a"
-generated_at: "2026-12-27T14:20:35.922Z"
+generated_at: "2026-12-27T14:21:53.916Z"
 status: "active"
 ---
 

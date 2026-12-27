@@ -3,9 +3,9 @@ title: "Section 24201 - Efficient environmental reviews"
 usc_title: 49
 usc_section: "24201"
 chapter: 242
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 24201"
-generated_at: "2026-12-27T14:21:20.329Z"
+generated_at: "2026-12-27T14:22:41.672Z"
 status: "active"
 ---
 

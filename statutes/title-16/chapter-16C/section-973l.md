@@ -3,9 +3,9 @@ title: "Section 973l - Repealed. Pub. L. 119–60, div. H, title LXXXIV, § 8422
 usc_title: 16
 usc_section: "973l"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 973l"
-generated_at: "2026-12-27T14:20:45.815Z"
+generated_at: "2026-12-27T14:22:05.008Z"
 status: "repealed"
 ---
 

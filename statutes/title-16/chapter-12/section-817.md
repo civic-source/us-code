@@ -3,9 +3,9 @@ title: "Section 817 - Projects not affecting navigable waters; necessity for Fed
 usc_title: 16
 usc_section: "817"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 817"
-generated_at: "2026-12-27T14:20:45.771Z"
+generated_at: "2026-12-27T14:22:04.963Z"
 status: "active"
 ---
 

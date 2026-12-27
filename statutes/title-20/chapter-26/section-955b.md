@@ -3,9 +3,9 @@ title: "Section 955b - National Medal of Arts"
 usc_title: 20
 usc_section: "955b"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 955b"
-generated_at: "2026-12-27T14:20:47.039Z"
+generated_at: "2026-12-27T14:22:02.942Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6823 - State and specially qualified agency plans"
 usc_title: 20
 usc_section: "6823"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6823"
-generated_at: "2026-12-27T14:20:47.368Z"
+generated_at: "2026-12-27T14:22:03.300Z"
 status: "active"
 ---
 

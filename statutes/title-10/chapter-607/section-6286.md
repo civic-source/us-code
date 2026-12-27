@@ -3,9 +3,9 @@ title: "Section 6286 - Use of best practices for capital asset projects and nucl
 usc_title: 10
 usc_section: "6286"
 chapter: 607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6286"
-generated_at: "2026-12-27T14:20:35.636Z"
+generated_at: "2026-12-27T14:21:53.636Z"
 status: "active"
 ---
 

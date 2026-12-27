@@ -3,9 +3,9 @@ title: "Section 2669 - Transfer of land and facilities to support contracts with
 usc_title: 10
 usc_section: "2669"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2669"
-generated_at: "2026-12-27T14:20:35.376Z"
+generated_at: "2026-12-27T14:21:53.378Z"
 status: "active"
 ---
 

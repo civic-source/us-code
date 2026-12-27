@@ -3,9 +3,9 @@ title: "Section 4628 - State acting as agent for Federal program"
 usc_title: 42
 usc_section: "4628"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4628"
-generated_at: "2026-12-27T14:21:14.444Z"
+generated_at: "2026-12-27T14:22:35.767Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1832 - Wages, supplies, and other working arrangements"
 usc_title: 29
 usc_section: "1832"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1832"
-generated_at: "2026-12-27T14:20:55.329Z"
+generated_at: "2026-12-27T14:22:13.392Z"
 status: "active"
 ---
 

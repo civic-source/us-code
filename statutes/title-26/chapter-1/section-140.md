@@ -3,9 +3,9 @@ title: "Section 140 - Cross references to other Acts"
 usc_title: 26
 usc_section: "140"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 140"
-generated_at: "2026-12-27T14:20:57.747Z"
+generated_at: "2026-12-27T14:22:15.846Z"
 status: "active"
 ---
 

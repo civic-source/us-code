@@ -3,9 +3,9 @@ title: "Section 8421 - Purposes of assistance"
 usc_title: 22
 usc_section: "8421"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8421"
-generated_at: "2026-12-27T14:20:52.468Z"
+generated_at: "2026-12-27T14:22:10.318Z"
 status: "active"
 ---
 

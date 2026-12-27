@@ -3,9 +3,9 @@ title: "Section 415 - Limitations of actions"
 usc_title: 47
 usc_section: "415"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 415"
-generated_at: "2026-12-27T14:21:18.022Z"
+generated_at: "2026-12-27T14:22:39.386Z"
 status: "active"
 ---
 

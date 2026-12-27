@@ -3,9 +3,9 @@ title: "Section 4597 - Repealed. Pub. L. 94–455, title XIX, § 1904(a)(15), Oc
 usc_title: 26
 usc_section: "4597"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4597"
-generated_at: "2026-12-27T14:20:58.421Z"
+generated_at: "2026-12-27T14:22:16.541Z"
 status: "repealed"
 ---
 

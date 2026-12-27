@@ -3,9 +3,9 @@ title: "Section 2575a - Inquiry point"
 usc_title: 19
 usc_section: "2575a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2575a"
-generated_at: "2026-12-27T14:20:44.108Z"
+generated_at: "2026-12-27T14:22:00.985Z"
 status: "active"
 ---
 

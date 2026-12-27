@@ -3,9 +3,9 @@ title: "Section 562 - Timing of damage measurement in connection with swap agree
 usc_title: 11
 usc_section: "562"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 562"
-generated_at: "2026-12-27T14:20:37.436Z"
+generated_at: "2026-12-27T14:21:55.718Z"
 status: "active"
 ---
 

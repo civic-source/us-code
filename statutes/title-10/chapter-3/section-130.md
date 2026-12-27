@@ -3,9 +3,9 @@ title: "Section 130 - Authority to withhold from public disclosure certain techn
 usc_title: 10
 usc_section: "130"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 130"
-generated_at: "2026-12-27T14:20:34.780Z"
+generated_at: "2026-12-27T14:21:52.797Z"
 status: "active"
 ---
 

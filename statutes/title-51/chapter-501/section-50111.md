@@ -3,9 +3,9 @@ title: "Section 50111 - Commercialization of Space Station"
 usc_title: 51
 usc_section: "50111"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50111"
-generated_at: "2026-12-27T14:21:23.151Z"
+generated_at: "2026-12-27T14:22:43.773Z"
 status: "active"
 ---
 

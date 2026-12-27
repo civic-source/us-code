@@ -3,9 +3,9 @@ title: "Section 773j - Authorization of appropriations"
 usc_title: 16
 usc_section: "773j"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 773j"
-generated_at: "2026-12-27T14:20:45.757Z"
+generated_at: "2026-12-27T14:22:04.951Z"
 status: "active"
 ---
 

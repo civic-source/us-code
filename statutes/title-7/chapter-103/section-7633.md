@@ -3,9 +3,9 @@ title: "Section 7633 - Food and agriculture service learning program"
 usc_title: 7
 usc_section: "7633"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7633"
-generated_at: "2026-12-27T14:20:32.090Z"
+generated_at: "2026-12-27T14:21:49.683Z"
 status: "active"
 ---
 

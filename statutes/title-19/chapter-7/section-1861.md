@@ -3,9 +3,9 @@ title: "Section 1861 - Repealed. Pub. L. 93–618, title VI, § 602(d), Jan. 3, 
 usc_title: 19
 usc_section: "1861"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1861"
-generated_at: "2026-12-27T14:20:44.002Z"
+generated_at: "2026-12-27T14:22:00.899Z"
 status: "repealed"
 ---
 

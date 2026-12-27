@@ -3,9 +3,9 @@ title: "Section 2503 - Status of recalled personnel"
 usc_title: 14
 usc_section: "2503"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2503"
-generated_at: "2026-12-27T14:20:37.739Z"
+generated_at: "2026-12-27T14:21:55.425Z"
 status: "active"
 ---
 

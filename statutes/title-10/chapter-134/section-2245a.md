@@ -3,9 +3,9 @@ title: "Section 2245a - Repealed. Pub. L. 114–328, div. A, title VIII, § 833(
 usc_title: 10
 usc_section: "2245a"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2245a"
-generated_at: "2026-12-27T14:20:35.301Z"
+generated_at: "2026-12-27T14:21:53.304Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 396a - Lease of lands to native Hawaiians, residence requirement
 usc_title: 16
 usc_section: "396a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 396a"
-generated_at: "2026-12-27T14:20:45.460Z"
+generated_at: "2026-12-27T14:22:04.649Z"
 status: "active"
 ---
 

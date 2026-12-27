@@ -3,9 +3,9 @@ title: "Section 5b - Transferred"
 usc_title: 50
 usc_section: "5b"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 5b"
-generated_at: "2026-12-27T14:21:21.485Z"
+generated_at: "2026-12-27T14:22:38.644Z"
 status: "transferred"
 ---
 

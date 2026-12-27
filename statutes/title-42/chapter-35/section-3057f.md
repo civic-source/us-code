@@ -3,9 +3,9 @@ title: "Section 3057f - Surplus educational facilities"
 usc_title: 42
 usc_section: "3057f"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3057f"
-generated_at: "2026-12-27T14:21:14.339Z"
+generated_at: "2026-12-27T14:22:35.663Z"
 status: "active"
 ---
 

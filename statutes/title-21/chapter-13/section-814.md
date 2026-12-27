@@ -3,9 +3,9 @@ title: "Section 814 - Removal of exemption of certain drugs"
 usc_title: 21
 usc_section: "814"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 814"
-generated_at: "2026-12-27T14:20:49.486Z"
+generated_at: "2026-12-27T14:22:08.398Z"
 status: "active"
 ---
 

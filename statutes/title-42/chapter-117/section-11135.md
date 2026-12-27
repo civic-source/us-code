@@ -3,9 +3,9 @@ title: "Section 11135 - Duty of hospitals to obtain information"
 usc_title: 42
 usc_section: "11135"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11135"
-generated_at: "2026-12-27T14:21:14.916Z"
+generated_at: "2026-12-27T14:22:36.235Z"
 status: "active"
 ---
 

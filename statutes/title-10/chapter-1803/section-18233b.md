@@ -3,9 +3,9 @@ title: "Section 18233b - Authority to carry out small projects with operation an
 usc_title: 10
 usc_section: "18233b"
 chapter: 1803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18233b"
-generated_at: "2026-12-27T14:20:35.931Z"
+generated_at: "2026-12-27T14:21:53.924Z"
 status: "active"
 ---
 

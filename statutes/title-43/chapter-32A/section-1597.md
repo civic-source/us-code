@@ -3,9 +3,9 @@ title: "Section 1597 - Construction of provisions of subchapter"
 usc_title: 43
 usc_section: "1597"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1597"
-generated_at: "2026-12-27T14:21:15.975Z"
+generated_at: "2026-12-27T14:22:29.032Z"
 status: "active"
 ---
 

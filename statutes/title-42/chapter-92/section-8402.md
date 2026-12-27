@@ -3,9 +3,9 @@ title: "Section 8402 - Loans to assist powerplant acquisitions of air pollution 
 usc_title: 42
 usc_section: "8402"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8402"
-generated_at: "2026-12-27T14:21:14.800Z"
+generated_at: "2026-12-27T14:22:36.117Z"
 status: "active"
 ---
 

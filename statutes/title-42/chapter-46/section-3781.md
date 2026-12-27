@@ -3,9 +3,9 @@ title: "Section 3781 - Repealed. Pub. L. 98–473, title II, § 609B(a), Oct. 12
 usc_title: 42
 usc_section: "3781"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3781"
-generated_at: "2026-12-27T14:21:14.386Z"
+generated_at: "2026-12-27T14:22:35.707Z"
 status: "repealed"
 ---
 

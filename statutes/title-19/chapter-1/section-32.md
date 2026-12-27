@@ -3,9 +3,9 @@ title: "Section 32 - Repealed. Pub. L. 92–310, title II, § 226, June 6, 1972,
 usc_title: 19
 usc_section: "32"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 32"
-generated_at: "2026-12-27T14:20:43.888Z"
+generated_at: "2026-12-27T14:22:00.794Z"
 status: "repealed"
 ---
 

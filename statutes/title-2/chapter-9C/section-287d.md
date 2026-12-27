@@ -3,9 +3,9 @@ title: "Section 287d - Expenditures"
 usc_title: 2
 usc_section: "287d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 287d"
-generated_at: "2026-12-27T14:20:26.964Z"
+generated_at: "2026-12-27T14:21:45.068Z"
 status: "active"
 ---
 

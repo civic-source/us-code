@@ -3,9 +3,9 @@ title: "Section 296 - Powers upon designation and assignment"
 usc_title: 28
 usc_section: "296"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 296"
-generated_at: "2026-12-27T14:20:54.171Z"
+generated_at: "2026-12-27T14:22:12.350Z"
 status: "active"
 ---
 

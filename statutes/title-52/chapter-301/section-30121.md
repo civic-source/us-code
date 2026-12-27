@@ -3,9 +3,9 @@ title: "Section 30121 - Contributions and donations by foreign nationals"
 usc_title: 52
 usc_section: "30121"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30121"
-generated_at: "2026-12-27T14:21:23.315Z"
+generated_at: "2026-12-27T14:22:43.905Z"
 status: "active"
 ---
 

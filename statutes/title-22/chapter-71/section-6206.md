@@ -3,9 +3,9 @@ title: "Section 6206 - Grantee corporate boards of directors"
 usc_title: 22
 usc_section: "6206"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6206"
-generated_at: "2026-12-27T14:20:52.395Z"
+generated_at: "2026-12-27T14:22:10.243Z"
 status: "active"
 ---
 

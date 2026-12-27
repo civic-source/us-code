@@ -3,9 +3,9 @@ title: "Section 9 - Lands, easements, and rights-of-way; acquisition by local au
 usc_title: 33
 usc_section: "9"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 9"
-generated_at: "2026-12-27T14:21:00.740Z"
+generated_at: "2026-12-27T14:22:19.430Z"
 status: "active"
 ---
 

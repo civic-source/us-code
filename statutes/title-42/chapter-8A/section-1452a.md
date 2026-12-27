@@ -3,9 +3,9 @@ title: "Section 1452a - Repealed. Pub. L. 91–609, title V, § 503(2), Dec. 31,
 usc_title: 42
 usc_section: "1452a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1452a"
-generated_at: "2026-12-27T14:21:14.054Z"
+generated_at: "2026-12-27T14:22:35.372Z"
 status: "repealed"
 ---
 

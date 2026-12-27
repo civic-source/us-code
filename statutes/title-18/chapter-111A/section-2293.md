@@ -3,9 +3,9 @@ title: "Section 2293 - Bar to prosecution"
 usc_title: 18
 usc_section: "2293"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2293"
-generated_at: "2026-12-27T14:20:42.990Z"
+generated_at: "2026-12-27T14:22:01.775Z"
 status: "active"
 ---
 

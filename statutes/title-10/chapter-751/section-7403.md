@@ -3,9 +3,9 @@ title: "Section 7403 - Army Ranger training: instructor staffing; safety"
 usc_title: 10
 usc_section: "7403"
 chapter: 751
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7403"
-generated_at: "2026-12-27T14:20:35.671Z"
+generated_at: "2026-12-27T14:21:53.671Z"
 status: "active"
 ---
 

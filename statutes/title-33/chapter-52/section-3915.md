@@ -3,9 +3,9 @@ title: "Section 3915 - Outreach plan"
 usc_title: 33
 usc_section: "3915"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3915"
-generated_at: "2026-12-27T14:21:00.945Z"
+generated_at: "2026-12-27T14:22:19.655Z"
 status: "active"
 ---
 

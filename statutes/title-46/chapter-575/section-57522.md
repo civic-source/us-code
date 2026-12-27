@@ -3,9 +3,9 @@ title: "Section 57522 - Books and records, balance sheets, and inspection and au
 usc_title: 46
 usc_section: "57522"
 chapter: 575
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57522"
-generated_at: "2026-12-27T14:21:19.026Z"
+generated_at: "2026-12-27T14:22:40.341Z"
 status: "active"
 ---
 

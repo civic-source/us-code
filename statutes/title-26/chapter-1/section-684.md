@@ -3,9 +3,9 @@ title: "Section 684 - Recognition of gain on certain transfers to certain foreig
 usc_title: 26
 usc_section: "684"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 684"
-generated_at: "2026-12-27T14:20:58.081Z"
+generated_at: "2026-12-27T14:22:16.204Z"
 status: "active"
 ---
 

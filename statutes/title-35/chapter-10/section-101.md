@@ -3,9 +3,9 @@ title: "Section 101 - Inventions patentable"
 usc_title: 35
 usc_section: "101"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 101"
-generated_at: "2026-12-27T14:21:00.103Z"
+generated_at: "2026-12-27T14:22:18.159Z"
 status: "active"
 ---
 

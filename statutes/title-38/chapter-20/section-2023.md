@@ -3,9 +3,9 @@ title: "Section 2023 - Referral and counseling services: veterans at risk of hom
 usc_title: 38
 usc_section: "2023"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2023"
-generated_at: "2026-12-27T14:21:04.891Z"
+generated_at: "2026-12-27T14:22:23.168Z"
 status: "active"
 ---
 

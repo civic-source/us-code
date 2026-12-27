@@ -3,9 +3,9 @@ title: "Section 36c - Acceptance of contributions from public and private source
 usc_title: 43
 usc_section: "36c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 36c"
-generated_at: "2026-12-27T14:21:15.864Z"
+generated_at: "2026-12-27T14:22:28.895Z"
 status: "active"
 ---
 

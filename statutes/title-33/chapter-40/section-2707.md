@@ -3,9 +3,9 @@ title: "Section 2707 - Recovery by foreign claimants"
 usc_title: 33
 usc_section: "2707"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2707"
-generated_at: "2026-12-27T14:21:00.912Z"
+generated_at: "2026-12-27T14:22:19.622Z"
 status: "active"
 ---
 

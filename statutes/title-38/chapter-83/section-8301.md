@@ -3,9 +3,9 @@ title: "Section 8301 - Authority to accept gifts, devises, and bequests"
 usc_title: 38
 usc_section: "8301"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8301"
-generated_at: "2026-12-27T14:21:05.126Z"
+generated_at: "2026-12-27T14:22:23.410Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 126 - Change of location of land offices"
 usc_title: 43
 usc_section: "126"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 126"
-generated_at: "2026-12-27T14:21:15.870Z"
+generated_at: "2026-12-27T14:22:28.912Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2323a - Renumbered § 3902]"
 usc_title: 10
 usc_section: "2323a"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2323a"
-generated_at: "2026-12-27T14:20:35.315Z"
+generated_at: "2026-12-27T14:21:53.319Z"
 status: "renumbered"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1372 - Grade on retirement for physical disability: members of a
 usc_title: 10
 usc_section: "1372"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1372"
-generated_at: "2026-12-27T14:20:35.139Z"
+generated_at: "2026-12-27T14:21:53.147Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1474a - Security for direct or insured rural housing loans to fa
 usc_title: 42
 usc_section: "1474a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1474a"
-generated_at: "2026-12-27T14:21:14.061Z"
+generated_at: "2026-12-27T14:22:35.378Z"
 status: "active"
 ---
 

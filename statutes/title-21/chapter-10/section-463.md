@@ -3,9 +3,9 @@ title: "Section 463 - Rules and regulations"
 usc_title: 21
 usc_section: "463"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 463"
-generated_at: "2026-12-27T14:20:49.467Z"
+generated_at: "2026-12-27T14:22:08.379Z"
 status: "active"
 ---
 

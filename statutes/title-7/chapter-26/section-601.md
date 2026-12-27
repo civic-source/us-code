@@ -3,9 +3,9 @@ title: "Section 601 - Declaration of conditions"
 usc_title: 7
 usc_section: "601"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 601"
-generated_at: "2026-12-27T14:20:31.573Z"
+generated_at: "2026-12-27T14:21:49.266Z"
 status: "active"
 ---
 

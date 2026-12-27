@@ -3,9 +3,9 @@ title: "Section 13 - National Advisory Committee on Oceans and Atmosphere"
 usc_title: 33
 usc_section: "13"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 13"
-generated_at: "2026-12-27T14:21:00.751Z"
+generated_at: "2026-12-27T14:22:19.439Z"
 status: "active"
 ---
 

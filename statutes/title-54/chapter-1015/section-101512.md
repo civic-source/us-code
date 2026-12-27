@@ -3,9 +3,9 @@ title: "Section 101512 - Conveyance to States of roads leading to certain histor
 usc_title: 54
 usc_section: "101512"
 chapter: 1015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101512"
-generated_at: "2026-12-27T14:21:23.467Z"
+generated_at: "2026-12-27T14:22:43.571Z"
 status: "active"
 ---
 

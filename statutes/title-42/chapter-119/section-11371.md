@@ -3,9 +3,9 @@ title: "Section 11371 - Definitions"
 usc_title: 42
 usc_section: "11371"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11371"
-generated_at: "2026-12-27T14:21:14.925Z"
+generated_at: "2026-12-27T14:22:36.244Z"
 status: "active"
 ---
 

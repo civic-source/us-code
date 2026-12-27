@@ -3,9 +3,9 @@ title: "Section 12224 - Allocation of funds; limitations on grants"
 usc_title: 34
 usc_section: "12224"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12224"
-generated_at: "2026-12-27T14:21:02.014Z"
+generated_at: "2026-12-27T14:22:20.103Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 752b - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 118
 usc_title: 33
 usc_section: "752b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 752b"
-generated_at: "2026-12-27T14:21:00.748Z"
+generated_at: "2026-12-27T14:22:19.435Z"
 status: "repealed"
 ---
 

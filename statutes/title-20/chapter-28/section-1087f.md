@@ -3,9 +3,9 @@ title: "Section 1087f - Contracts"
 usc_title: 20
 usc_section: "1087f"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087f"
-generated_at: "2026-12-27T14:20:47.150Z"
+generated_at: "2026-12-27T14:22:03.051Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 860 - Repealed. Pub. L. 87–649, § 14b, Sept. 7, 1962, 76 Stat
 usc_title: 33
 usc_section: "860"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 860"
-generated_at: "2026-12-27T14:21:00.753Z"
+generated_at: "2026-12-27T14:22:19.441Z"
 status: "repealed"
 ---
 

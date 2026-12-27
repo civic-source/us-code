@@ -3,9 +3,9 @@ title: "Section 6961 - Application of Federal, State, and local law to Federal f
 usc_title: 42
 usc_section: "6961"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6961"
-generated_at: "2026-12-27T14:21:14.644Z"
+generated_at: "2026-12-27T14:22:35.973Z"
 status: "active"
 ---
 

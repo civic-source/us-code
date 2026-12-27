@@ -3,9 +3,9 @@ title: "Section 1236 - Transferred"
 usc_title: 48
 usc_section: "1236"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1236"
-generated_at: "2026-12-27T14:21:18.272Z"
+generated_at: "2026-12-27T14:22:39.645Z"
 status: "transferred"
 ---
 

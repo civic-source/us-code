@@ -3,9 +3,9 @@ title: "Section 19503 - Unlocking Housing Supply Through Streamlined and Moderni
 usc_title: 42
 usc_section: "19503"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19503"
-generated_at: "2026-12-27T14:21:15.206Z"
+generated_at: "2026-12-27T14:22:36.530Z"
 status: "active"
 ---
 

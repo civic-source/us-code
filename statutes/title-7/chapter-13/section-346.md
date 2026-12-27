@@ -3,9 +3,9 @@ title: "Section 346 - Repealed. Pub. L. 105–185, title I, § 103(f)(1), June 2
 usc_title: 7
 usc_section: "346"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 346"
-generated_at: "2026-12-27T14:20:31.553Z"
+generated_at: "2026-12-27T14:21:49.245Z"
 status: "repealed"
 ---
 

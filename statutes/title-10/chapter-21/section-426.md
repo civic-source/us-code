@@ -3,9 +3,9 @@ title: "Section 426 - Integration of Department of Defense intelligence, surveil
 usc_title: 10
 usc_section: "426"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 426"
-generated_at: "2026-12-27T14:20:34.872Z"
+generated_at: "2026-12-27T14:21:52.897Z"
 status: "active"
 ---
 

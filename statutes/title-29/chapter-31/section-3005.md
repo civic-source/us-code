@@ -3,9 +3,9 @@ title: "Section 3005 - Technical assistance and data collection support"
 usc_title: 29
 usc_section: "3005"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3005"
-generated_at: "2026-12-27T14:20:55.344Z"
+generated_at: "2026-12-27T14:22:13.408Z"
 status: "active"
 ---
 

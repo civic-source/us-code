@@ -3,9 +3,9 @@ title: "Section 331 - Prohibited acts"
 usc_title: 21
 usc_section: "331"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 331"
-generated_at: "2026-12-27T14:20:49.311Z"
+generated_at: "2026-12-27T14:22:08.221Z"
 status: "active"
 ---
 

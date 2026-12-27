@@ -3,9 +3,9 @@ title: "Section 9817 - Ending surprise air ambulance bills"
 usc_title: 26
 usc_section: "9817"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9817"
-generated_at: "2026-12-27T14:20:58.755Z"
+generated_at: "2026-12-27T14:22:16.888Z"
 status: "active"
 ---
 

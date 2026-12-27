@@ -3,9 +3,9 @@ title: "Section 1563 - Definitions and special rules"
 usc_title: 26
 usc_section: "1563"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1563"
-generated_at: "2026-12-27T14:20:58.275Z"
+generated_at: "2026-12-27T14:22:16.405Z"
 status: "active"
 ---
 

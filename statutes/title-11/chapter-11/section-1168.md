@@ -3,9 +3,9 @@ title: "Section 1168 - Rolling stock equipment"
 usc_title: 11
 usc_section: "1168"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1168"
-generated_at: "2026-12-27T14:20:37.462Z"
+generated_at: "2026-12-27T14:21:55.744Z"
 status: "active"
 ---
 

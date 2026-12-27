@@ -3,9 +3,9 @@ title: "Section 53508 - Separate accounts within a fund"
 usc_title: 46
 usc_section: "53508"
 chapter: 535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53508"
-generated_at: "2026-12-27T14:21:18.989Z"
+generated_at: "2026-12-27T14:22:40.304Z"
 status: "active"
 ---
 

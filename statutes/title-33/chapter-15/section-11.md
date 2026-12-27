@@ -3,9 +3,9 @@ title: "Section 11 - Morganza Floodway; Eudora Floodway"
 usc_title: 33
 usc_section: "11"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 11"
-generated_at: "2026-12-27T14:21:00.740Z"
+generated_at: "2026-12-27T14:22:19.430Z"
 status: "active"
 ---
 

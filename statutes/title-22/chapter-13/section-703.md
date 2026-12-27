@@ -3,9 +3,9 @@ title: "Section 703 - Attendance of witnesses"
 usc_title: 22
 usc_section: "703"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 703"
-generated_at: "2026-12-27T14:20:51.979Z"
+generated_at: "2026-12-27T14:22:09.845Z"
 status: "active"
 ---
 

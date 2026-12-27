@@ -3,9 +3,9 @@ title: "Section 922 - Judicial review"
 usc_title: 2
 usc_section: "922"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 922"
-generated_at: "2026-12-27T14:20:27.015Z"
+generated_at: "2026-12-27T14:21:45.115Z"
 status: "active"
 ---
 

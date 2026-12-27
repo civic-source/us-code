@@ -3,9 +3,9 @@ title: "Section 1907 - Libraries of executive departments, service academies, an
 usc_title: 44
 usc_section: "1907"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1907"
-generated_at: "2026-12-27T14:21:15.477Z"
+generated_at: "2026-12-27T14:22:29.487Z"
 status: "active"
 ---
 

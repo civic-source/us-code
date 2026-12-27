@@ -3,9 +3,9 @@ title: "Section 1091 - Student eligibility"
 usc_title: 20
 usc_section: "1091"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1091"
-generated_at: "2026-12-27T14:20:47.171Z"
+generated_at: "2026-12-27T14:22:03.092Z"
 status: "active"
 ---
 

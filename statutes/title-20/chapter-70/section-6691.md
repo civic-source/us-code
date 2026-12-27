@@ -3,9 +3,9 @@ title: "Section 6691 - Supplement, not supplant"
 usc_title: 20
 usc_section: "6691"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6691"
-generated_at: "2026-12-27T14:20:47.367Z"
+generated_at: "2026-12-27T14:22:03.299Z"
 status: "active"
 ---
 

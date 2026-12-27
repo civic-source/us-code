@@ -3,9 +3,9 @@ title: "Section 7513b - Issuance of RACM and BACM guidance"
 usc_title: 42
 usc_section: "7513b"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7513b"
-generated_at: "2026-12-27T14:21:14.714Z"
+generated_at: "2026-12-27T14:22:36.046Z"
 status: "active"
 ---
 

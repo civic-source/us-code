@@ -3,9 +3,9 @@ title: "Section 16164 - Time limitation for use of entitlement"
 usc_title: 10
 usc_section: "16164"
 chapter: 1607
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 16164"
-generated_at: "2026-12-27T14:20:35.926Z"
+generated_at: "2026-12-27T14:21:53.919Z"
 status: "active"
 ---
 

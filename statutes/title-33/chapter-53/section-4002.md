@@ -3,9 +3,9 @@ title: "Section 4002 - National harmful algal bloom and hypoxia program"
 usc_title: 33
 usc_section: "4002"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4002"
-generated_at: "2026-12-27T14:21:00.945Z"
+generated_at: "2026-12-27T14:22:19.656Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1855g - Repealed. Pub. L. 91–606, title III, § 302(1), Dec. 3
 usc_title: 42
 usc_section: "1855g"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1855g"
-generated_at: "2026-12-27T14:21:14.145Z"
+generated_at: "2026-12-27T14:22:35.463Z"
 status: "repealed"
 ---
 

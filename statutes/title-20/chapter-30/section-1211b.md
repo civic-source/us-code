@@ -3,9 +3,9 @@ title: "Section 1211b - Repealed. Pub. L. 105–220, title II, § 251(a)(1), Aug
 usc_title: 20
 usc_section: "1211b"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1211b"
-generated_at: "2026-12-27T14:20:47.226Z"
+generated_at: "2026-12-27T14:22:03.151Z"
 status: "repealed"
 ---
 

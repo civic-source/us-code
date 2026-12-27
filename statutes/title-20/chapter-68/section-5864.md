@@ -3,9 +3,9 @@ title: "Section 5864 - Repealed. Pub. L. 103–382, title III, § 361(a), Oct. 2
 usc_title: 20
 usc_section: "5864"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5864"
-generated_at: "2026-12-27T14:20:47.334Z"
+generated_at: "2026-12-27T14:22:03.264Z"
 status: "repealed"
 ---
 

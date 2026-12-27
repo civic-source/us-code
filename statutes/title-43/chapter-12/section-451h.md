@@ -3,9 +3,9 @@ title: "Section 451h - Establishment of farm units; size; contiguous or nonconti
 usc_title: 43
 usc_section: "451h"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 451h"
-generated_at: "2026-12-27T14:21:15.904Z"
+generated_at: "2026-12-27T14:22:28.953Z"
 status: "active"
 ---
 

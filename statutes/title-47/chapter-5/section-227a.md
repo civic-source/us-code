@@ -3,9 +3,9 @@ title: "Section 227a - Consumer education materials on how to avoid scams that r
 usc_title: 47
 usc_section: "227a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 227a"
-generated_at: "2026-12-27T14:21:17.976Z"
+generated_at: "2026-12-27T14:22:39.338Z"
 status: "active"
 ---
 

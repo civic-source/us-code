@@ -3,9 +3,9 @@ title: "Section 44708 - Inspecting and rating air navigation facilities"
 usc_title: 49
 usc_section: "44708"
 chapter: 447
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44708"
-generated_at: "2026-12-27T14:21:20.565Z"
+generated_at: "2026-12-27T14:22:41.912Z"
 status: "active"
 ---
 

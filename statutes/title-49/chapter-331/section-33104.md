@@ -3,9 +3,9 @@ title: "Section 33104 - Designation of high theft vehicle lines and parts"
 usc_title: 49
 usc_section: "33104"
 chapter: 331
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 33104"
-generated_at: "2026-12-27T14:21:20.437Z"
+generated_at: "2026-12-27T14:22:41.783Z"
 status: "active"
 ---
 

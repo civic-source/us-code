@@ -3,9 +3,9 @@ title: "Section 3199 - Counseling and job placement"
 usc_title: 29
 usc_section: "3199"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3199"
-generated_at: "2026-12-27T14:20:55.364Z"
+generated_at: "2026-12-27T14:22:13.429Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31301 - Healthcare program"
 usc_title: 51
 usc_section: "31301"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 31301"
-generated_at: "2026-12-27T14:21:23.144Z"
+generated_at: "2026-12-27T14:22:43.760Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1306 - Civil Service Commission: report"
 usc_title: 44
 usc_section: "1306"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1306"
-generated_at: "2026-12-27T14:21:15.467Z"
+generated_at: "2026-12-27T14:22:29.480Z"
 status: "active"
 ---
 

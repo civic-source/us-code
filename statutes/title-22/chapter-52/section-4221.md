@@ -3,9 +3,9 @@ title: "Section 4221 - Depositions and notarial acts; perjury"
 usc_title: 22
 usc_section: "4221"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4221"
-generated_at: "2026-12-27T14:20:52.340Z"
+generated_at: "2026-12-27T14:22:10.190Z"
 status: "active"
 ---
 

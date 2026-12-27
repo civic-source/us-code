@@ -3,9 +3,9 @@ title: "Section 7605 - Representation in litigation"
 usc_title: 42
 usc_section: "7605"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7605"
-generated_at: "2026-12-27T14:21:14.734Z"
+generated_at: "2026-12-27T14:22:36.067Z"
 status: "active"
 ---
 

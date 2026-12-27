@@ -3,9 +3,9 @@ title: "Section 2482 - How issued"
 usc_title: 7
 usc_section: "2482"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2482"
-generated_at: "2026-12-27T14:20:31.856Z"
+generated_at: "2026-12-27T14:21:49.545Z"
 status: "active"
 ---
 

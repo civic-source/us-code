@@ -3,9 +3,9 @@ title: "Section 11b - Best practices for long-term follow-up services for pediat
 usc_title: 42
 usc_section: "11b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11b"
-generated_at: "2026-12-27T14:21:13.006Z"
+generated_at: "2026-12-27T14:22:34.279Z"
 status: "active"
 ---
 

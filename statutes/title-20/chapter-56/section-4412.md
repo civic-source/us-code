@@ -3,9 +3,9 @@ title: "Section 4412 - Board of Trustees"
 usc_title: 20
 usc_section: "4412"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4412"
-generated_at: "2026-12-27T14:20:47.320Z"
+generated_at: "2026-12-27T14:22:03.248Z"
 status: "active"
 ---
 

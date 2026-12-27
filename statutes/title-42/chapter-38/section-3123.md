@@ -3,9 +3,9 @@ title: "Section 3123 - Discrimination on basis of sex prohibited in federally as
 usc_title: 42
 usc_section: "3123"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3123"
-generated_at: "2026-12-27T14:21:14.349Z"
+generated_at: "2026-12-27T14:22:35.673Z"
 status: "active"
 ---
 

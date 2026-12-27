@@ -3,9 +3,9 @@ title: "Section 1138c - Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10
 usc_title: 12
 usc_section: "1138c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1138c"
-generated_at: "2026-12-27T14:20:40.670Z"
+generated_at: "2026-12-27T14:21:56.773Z"
 status: "repealed"
 ---
 

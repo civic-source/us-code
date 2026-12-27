@@ -3,9 +3,9 @@ title: "Section 1376 - Data on nonimmigrant overstay rates"
 usc_title: 8
 usc_section: "1376"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1376"
-generated_at: "2026-12-27T14:20:30.382Z"
+generated_at: "2026-12-27T14:21:50.445Z"
 status: "active"
 ---
 

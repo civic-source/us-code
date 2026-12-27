@@ -3,9 +3,9 @@ title: "Section 9 - Regulations by President"
 usc_title: 25
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 9"
-generated_at: "2026-12-27T14:20:50.397Z"
+generated_at: "2026-12-27T14:22:07.106Z"
 status: "active"
 ---
 

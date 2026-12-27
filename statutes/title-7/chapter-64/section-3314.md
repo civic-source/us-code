@@ -3,9 +3,9 @@ title: "Section 3314 - Repealed. Pub. L. 105–185, title I, § 103(f)(3)(C), Ju
 usc_title: 7
 usc_section: "3314"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3314"
-generated_at: "2026-12-27T14:20:31.890Z"
+generated_at: "2026-12-27T14:21:49.578Z"
 status: "repealed"
 ---
 

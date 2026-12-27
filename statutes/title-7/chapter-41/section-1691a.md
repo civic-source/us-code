@@ -3,9 +3,9 @@ title: "Section 1691a - Food aid to developing countries"
 usc_title: 7
 usc_section: "1691a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1691a"
-generated_at: "2026-12-27T14:20:31.708Z"
+generated_at: "2026-12-27T14:21:49.398Z"
 status: "active"
 ---
 

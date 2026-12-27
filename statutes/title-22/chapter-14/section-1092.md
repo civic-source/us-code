@@ -3,9 +3,9 @@ title: "Section 1092 - Repealed. Pub. L. 94–350, title V, § 516, July 12, 197
 usc_title: 22
 usc_section: "1092"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1092"
-generated_at: "2026-12-27T14:20:51.984Z"
+generated_at: "2026-12-27T14:22:09.852Z"
 status: "repealed"
 ---
 

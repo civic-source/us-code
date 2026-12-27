@@ -3,9 +3,9 @@ title: "Section 6354 - Pilot program relating to use of proceeds of disposal or 
 usc_title: 10
 usc_section: "6354"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6354"
-generated_at: "2026-12-27T14:20:35.640Z"
+generated_at: "2026-12-27T14:21:53.639Z"
 status: "active"
 ---
 

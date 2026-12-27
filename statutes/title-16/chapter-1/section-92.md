@@ -3,9 +3,9 @@ title: "Section 92 - Release from wilderness study area status"
 usc_title: 16
 usc_section: "92"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 92"
-generated_at: "2026-12-27T14:20:45.628Z"
+generated_at: "2026-12-27T14:22:04.817Z"
 status: "active"
 ---
 

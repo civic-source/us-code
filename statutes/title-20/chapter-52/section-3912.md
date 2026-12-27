@@ -3,9 +3,9 @@ title: "Section 3912 - Functional objectives; uses of funds"
 usc_title: 20
 usc_section: "3912"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3912"
-generated_at: "2026-12-27T14:20:47.309Z"
+generated_at: "2026-12-27T14:22:03.236Z"
 status: "active"
 ---
 

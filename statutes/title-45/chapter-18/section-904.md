@@ -3,9 +3,9 @@ title: "Section 904 - Court approved abandonments and sales"
 usc_title: 45
 usc_section: "904"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 904"
-generated_at: "2026-12-27T14:21:16.378Z"
+generated_at: "2026-12-27T14:22:29.267Z"
 status: "active"
 ---
 

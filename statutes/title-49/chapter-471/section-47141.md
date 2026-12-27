@@ -3,9 +3,9 @@ title: "Section 47141 - Compatible land use planning and projects by State and l
 usc_title: 49
 usc_section: "47141"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47141"
-generated_at: "2026-12-27T14:21:20.672Z"
+generated_at: "2026-12-27T14:22:42.025Z"
 status: "active"
 ---
 

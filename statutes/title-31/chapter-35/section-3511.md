@@ -3,9 +3,9 @@ title: "Section 3511 - Prescribing accounting requirements and developing accoun
 usc_title: 31
 usc_section: "3511"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3511"
-generated_at: "2026-12-27T14:21:01.496Z"
+generated_at: "2026-12-27T14:22:18.746Z"
 status: "active"
 ---
 

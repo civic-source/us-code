@@ -3,9 +3,9 @@ title: "Section 5121 - Payment of certain accrued benefits upon death of a benef
 usc_title: 38
 usc_section: "5121"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5121"
-generated_at: "2026-12-27T14:21:05.032Z"
+generated_at: "2026-12-27T14:22:23.312Z"
 status: "active"
 ---
 

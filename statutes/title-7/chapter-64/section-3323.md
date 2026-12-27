@@ -3,9 +3,9 @@ title: "Section 3323 - Repealed. Pub. L. 105–185, title III, § 302(a), June 2
 usc_title: 7
 usc_section: "3323"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3323"
-generated_at: "2026-12-27T14:20:31.893Z"
+generated_at: "2026-12-27T14:21:49.582Z"
 status: "repealed"
 ---
 

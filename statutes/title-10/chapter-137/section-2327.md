@@ -3,9 +3,9 @@ title: "Section 2327 - Renumbered § 4871]"
 usc_title: 10
 usc_section: "2327"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2327"
-generated_at: "2026-12-27T14:20:35.315Z"
+generated_at: "2026-12-27T14:21:53.319Z"
 status: "renumbered"
 ---
 

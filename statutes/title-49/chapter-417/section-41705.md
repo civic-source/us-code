@@ -3,9 +3,9 @@ title: "Section 41705 - Discrimination against individuals with disabilities"
 usc_title: 49
 usc_section: "41705"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41705"
-generated_at: "2026-12-27T14:21:20.498Z"
+generated_at: "2026-12-27T14:22:41.843Z"
 status: "active"
 ---
 

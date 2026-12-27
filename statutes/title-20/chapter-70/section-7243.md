@@ -3,9 +3,9 @@ title: "Section 7243 - Applications"
 usc_title: 20
 usc_section: "7243"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7243"
-generated_at: "2026-12-27T14:20:47.383Z"
+generated_at: "2026-12-27T14:22:03.313Z"
 status: "active"
 ---
 

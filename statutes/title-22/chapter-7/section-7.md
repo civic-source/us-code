@@ -3,9 +3,9 @@ title: "Section 7 - Exemption from securities laws for certain securities issued
 usc_title: 22
 usc_section: "7"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7"
-generated_at: "2026-12-27T14:20:51.970Z"
+generated_at: "2026-12-27T14:22:09.836Z"
 status: "active"
 ---
 

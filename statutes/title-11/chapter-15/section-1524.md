@@ -3,9 +3,9 @@ title: "Section 1524 - Intervention by a foreign representative"
 usc_title: 11
 usc_section: "1524"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1524"
-generated_at: "2026-12-27T14:20:37.476Z"
+generated_at: "2026-12-27T14:21:55.758Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284c - Certain uses of funds"
 usc_title: 42
 usc_section: "284c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284c"
-generated_at: "2026-12-27T14:21:12.997Z"
+generated_at: "2026-12-27T14:22:34.262Z"
 status: "active"
 ---
 

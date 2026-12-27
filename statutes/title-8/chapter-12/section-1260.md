@@ -3,9 +3,9 @@ title: "Section 1260 - Removal of aliens falling into distress"
 usc_title: 8
 usc_section: "1260"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1260"
-generated_at: "2026-12-27T14:20:30.359Z"
+generated_at: "2026-12-27T14:21:50.420Z"
 status: "active"
 ---
 

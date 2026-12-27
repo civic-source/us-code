@@ -3,9 +3,9 @@ title: "Section 1714 - Publications for use of National Archives and Records Adm
 usc_title: 44
 usc_section: "1714"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1714"
-generated_at: "2026-12-27T14:21:15.476Z"
+generated_at: "2026-12-27T14:22:29.486Z"
 status: "active"
 ---
 

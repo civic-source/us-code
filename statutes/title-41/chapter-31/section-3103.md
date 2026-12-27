@@ -3,9 +3,9 @@ title: "Section 3103 - Acquisition programs"
 usc_title: 41
 usc_section: "3103"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3103"
-generated_at: "2026-12-27T14:21:07.112Z"
+generated_at: "2026-12-27T14:22:28.297Z"
 status: "active"
 ---
 

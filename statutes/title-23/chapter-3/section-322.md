@@ -3,9 +3,9 @@ title: "Section 322 - Magnetic levitation transportation technology deployment p
 usc_title: 23
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 322"
-generated_at: "2026-12-27T14:20:49.939Z"
+generated_at: "2026-12-27T14:22:07.701Z"
 status: "active"
 ---
 

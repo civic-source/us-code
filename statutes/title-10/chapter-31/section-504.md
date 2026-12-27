@@ -3,9 +3,9 @@ title: "Section 504 - Persons not qualified"
 usc_title: 10
 usc_section: "504"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 504"
-generated_at: "2026-12-27T14:20:34.891Z"
+generated_at: "2026-12-27T14:21:52.916Z"
 status: "active"
 ---
 

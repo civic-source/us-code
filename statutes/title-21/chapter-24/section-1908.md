@@ -3,9 +3,9 @@ title: "Section 1908 - Judicial Review Commission on Foreign Asset Control"
 usc_title: 21
 usc_section: "1908"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1908"
-generated_at: "2026-12-27T14:20:49.535Z"
+generated_at: "2026-12-27T14:22:08.447Z"
 status: "active"
 ---
 

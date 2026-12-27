@@ -3,9 +3,9 @@ title: "Section 791 - Employment of individuals with disabilities"
 usc_title: 29
 usc_section: "791"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 791"
-generated_at: "2026-12-27T14:20:55.198Z"
+generated_at: "2026-12-27T14:22:13.251Z"
 status: "active"
 ---
 

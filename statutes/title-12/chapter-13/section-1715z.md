@@ -3,9 +3,9 @@ title: "Section 1715z - Homeownership or membership in cooperative association f
 usc_title: 12
 usc_section: "1715z"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715z"
-generated_at: "2026-12-27T14:20:40.767Z"
+generated_at: "2026-12-27T14:21:56.870Z"
 status: "active"
 ---
 

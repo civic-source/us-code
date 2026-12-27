@@ -3,9 +3,9 @@ title: "Section 7843 - Facilitating submission of applications for admission as 
 usc_title: 22
 usc_section: "7843"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7843"
-generated_at: "2026-12-27T14:20:52.459Z"
+generated_at: "2026-12-27T14:22:10.308Z"
 status: "active"
 ---
 

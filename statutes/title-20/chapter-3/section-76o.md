@@ -3,9 +3,9 @@ title: "Section 76o - Borrowing authority to finance parking facilities"
 usc_title: 20
 usc_section: "76o"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 76o"
-generated_at: "2026-12-27T14:20:47.000Z"
+generated_at: "2026-12-27T14:22:02.900Z"
 status: "active"
 ---
 

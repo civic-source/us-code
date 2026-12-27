@@ -3,9 +3,9 @@ title: "Section 70702 - Establishment of Commission"
 usc_title: 51
 usc_section: "70702"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70702"
-generated_at: "2026-12-27T14:21:23.178Z"
+generated_at: "2026-12-27T14:22:43.796Z"
 status: "active"
 ---
 

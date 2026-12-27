@@ -3,9 +3,9 @@ title: "Section 7486 - Refund, credit, or abatement of amounts dis­allowed"
 usc_title: 26
 usc_section: "7486"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7486"
-generated_at: "2026-12-27T14:20:58.685Z"
+generated_at: "2026-12-27T14:22:16.814Z"
 status: "active"
 ---
 

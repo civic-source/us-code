@@ -3,9 +3,9 @@ title: "Section 218 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 50
 usc_section: "218"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 218"
-generated_at: "2026-12-27T14:21:21.482Z"
+generated_at: "2026-12-27T14:22:38.642Z"
 status: "repealed"
 ---
 

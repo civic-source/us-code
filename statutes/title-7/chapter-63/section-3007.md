@@ -3,9 +3,9 @@ title: "Section 3007 - Seniors farmers’ market nutrition program"
 usc_title: 7
 usc_section: "3007"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3007"
-generated_at: "2026-12-27T14:20:31.868Z"
+generated_at: "2026-12-27T14:21:49.555Z"
 status: "active"
 ---
 

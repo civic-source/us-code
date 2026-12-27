@@ -3,9 +3,9 @@ title: "Section 2056d - Performance standards to protect against portable fuel c
 usc_title: 15
 usc_section: "2056d"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2056d"
-generated_at: "2026-12-27T14:20:39.368Z"
+generated_at: "2026-12-27T14:21:58.687Z"
 status: "active"
 ---
 

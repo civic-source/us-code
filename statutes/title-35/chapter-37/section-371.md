@@ -3,9 +3,9 @@ title: "Section 371 - National stage: Commencement"
 usc_title: 35
 usc_section: "371"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 371"
-generated_at: "2026-12-27T14:21:00.135Z"
+generated_at: "2026-12-27T14:22:18.185Z"
 status: "active"
 ---
 

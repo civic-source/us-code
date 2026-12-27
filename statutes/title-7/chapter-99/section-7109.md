@@ -3,9 +3,9 @@ title: "Section 7109 - Administrative provisions"
 usc_title: 7
 usc_section: "7109"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7109"
-generated_at: "2026-12-27T14:20:32.065Z"
+generated_at: "2026-12-27T14:21:49.658Z"
 status: "active"
 ---
 

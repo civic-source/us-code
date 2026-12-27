@@ -3,9 +3,9 @@ title: "Section 1710D - Traumatic brain injury: comprehensive program for long-t
 usc_title: 38
 usc_section: "1710D"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1710D"
-generated_at: "2026-12-27T14:21:04.828Z"
+generated_at: "2026-12-27T14:22:23.102Z"
 status: "active"
 ---
 

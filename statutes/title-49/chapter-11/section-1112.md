@@ -3,9 +3,9 @@ title: "Section 1112 - Special boards of inquiry on air transportation safety"
 usc_title: 49
 usc_section: "1112"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 1112"
-generated_at: "2026-12-27T14:21:20.164Z"
+generated_at: "2026-12-27T14:22:41.504Z"
 status: "active"
 ---
 

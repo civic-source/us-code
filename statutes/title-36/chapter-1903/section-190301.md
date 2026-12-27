@@ -3,9 +3,9 @@ title: "Section 190301 - Definition"
 usc_title: 36
 usc_section: "190301"
 chapter: 1903
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 190301"
-generated_at: "2026-12-27T14:21:03.955Z"
+generated_at: "2026-12-27T14:22:21.786Z"
 status: "active"
 ---
 

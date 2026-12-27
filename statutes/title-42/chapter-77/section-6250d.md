@@ -3,9 +3,9 @@ title: "Section 6250d - Exemptions"
 usc_title: 42
 usc_section: "6250d"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6250d"
-generated_at: "2026-12-27T14:21:14.571Z"
+generated_at: "2026-12-27T14:22:35.898Z"
 status: "active"
 ---
 

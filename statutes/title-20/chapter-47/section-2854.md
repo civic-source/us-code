@@ -3,9 +3,9 @@ title: "Section 2854 - Omitted"
 usc_title: 20
 usc_section: "2854"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2854"
-generated_at: "2026-12-27T14:20:47.285Z"
+generated_at: "2026-12-27T14:22:03.212Z"
 status: "omitted"
 ---
 

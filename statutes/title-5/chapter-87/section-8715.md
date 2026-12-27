@@ -3,9 +3,9 @@ title: "Section 8715 - Jurisdiction of courts"
 usc_title: 5
 usc_section: "8715"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8715"
-generated_at: "2026-12-27T14:20:28.321Z"
+generated_at: "2026-12-27T14:21:46.436Z"
 status: "active"
 ---
 

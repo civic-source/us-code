@@ -3,9 +3,9 @@ title: "Section 7201 - Antidiscrimination policy; minority recruitment program"
 usc_title: 5
 usc_section: "7201"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7201"
-generated_at: "2026-12-27T14:20:28.203Z"
+generated_at: "2026-12-27T14:21:46.323Z"
 status: "active"
 ---
 

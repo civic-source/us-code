@@ -3,9 +3,9 @@ title: "Section 1177 - Members diagnosed with or reasonably asserting post-traum
 usc_title: 10
 usc_section: "1177"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1177"
-generated_at: "2026-12-27T14:20:35.125Z"
+generated_at: "2026-12-27T14:21:53.135Z"
 status: "active"
 ---
 

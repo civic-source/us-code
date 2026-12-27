@@ -3,9 +3,9 @@ title: "Section 1471 - Forensic pathology investigations"
 usc_title: 10
 usc_section: "1471"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1471"
-generated_at: "2026-12-27T14:20:35.172Z"
+generated_at: "2026-12-27T14:21:53.179Z"
 status: "active"
 ---
 

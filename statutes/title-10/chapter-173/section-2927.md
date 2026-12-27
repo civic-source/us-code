@@ -3,9 +3,9 @@ title: "Section 2927 - Global bulk fuel management and delivery"
 usc_title: 10
 usc_section: "2927"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2927"
-generated_at: "2026-12-27T14:20:35.467Z"
+generated_at: "2026-12-27T14:21:53.469Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5001 - Repealed. Pub. L. 103–149, § 4(a)(2), Nov. 23, 1993, 1
 usc_title: 22
 usc_section: "5001"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5001"
-generated_at: "2026-12-27T14:20:52.360Z"
+generated_at: "2026-12-27T14:22:10.207Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2350e - NATO Airborne Warning and Control System (AWACS) program
 usc_title: 10
 usc_section: "2350e"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2350e"
-generated_at: "2026-12-27T14:20:35.321Z"
+generated_at: "2026-12-27T14:21:53.325Z"
 status: "active"
 ---
 

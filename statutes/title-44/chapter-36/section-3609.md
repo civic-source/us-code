@@ -3,9 +3,9 @@ title: "Section 3609 - Roles and responsibilities of the General Services Admini
 usc_title: 44
 usc_section: "3609"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3609"
-generated_at: "2026-12-27T14:21:15.519Z"
+generated_at: "2026-12-27T14:22:29.537Z"
 status: "active"
 ---
 

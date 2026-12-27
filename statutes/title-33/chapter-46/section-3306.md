@@ -3,9 +3,9 @@ title: "Section 3306 - Certain levee improvements"
 usc_title: 33
 usc_section: "3306"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3306"
-generated_at: "2026-12-27T14:21:00.931Z"
+generated_at: "2026-12-27T14:22:19.641Z"
 status: "active"
 ---
 

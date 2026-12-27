@@ -3,9 +3,9 @@ title: "Section 6991a - Notification"
 usc_title: 42
 usc_section: "6991a"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6991a"
-generated_at: "2026-12-27T14:21:14.650Z"
+generated_at: "2026-12-27T14:22:35.980Z"
 status: "active"
 ---
 

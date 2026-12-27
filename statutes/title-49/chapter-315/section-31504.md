@@ -3,9 +3,9 @@ title: "Section 31504 - Identification of motor vehicles"
 usc_title: 49
 usc_section: "31504"
 chapter: 315
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31504"
-generated_at: "2026-12-27T14:21:20.416Z"
+generated_at: "2026-12-27T14:22:41.759Z"
 status: "active"
 ---
 

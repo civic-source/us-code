@@ -3,9 +3,9 @@ title: "Section 2605 - Use of funds and personnel; savings provision"
 usc_title: 22
 usc_section: "2605"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2605"
-generated_at: "2026-12-27T14:20:52.186Z"
+generated_at: "2026-12-27T14:22:10.051Z"
 status: "active"
 ---
 

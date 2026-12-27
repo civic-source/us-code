@@ -3,9 +3,9 @@ title: "Section 320105 - Criminal penalties"
 usc_title: 54
 usc_section: "320105"
 chapter: 3201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 320105"
-generated_at: "2026-12-27T14:21:23.497Z"
+generated_at: "2026-12-27T14:22:43.602Z"
 status: "active"
 ---
 

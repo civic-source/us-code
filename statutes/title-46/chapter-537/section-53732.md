@@ -3,9 +3,9 @@ title: "Section 53732 - Repealed. Pub. L. 116–92, div. C, title XXXV, § 3506(
 usc_title: 46
 usc_section: "53732"
 chapter: 537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53732"
-generated_at: "2026-12-27T14:21:19.001Z"
+generated_at: "2026-12-27T14:22:40.315Z"
 status: "repealed"
 ---
 

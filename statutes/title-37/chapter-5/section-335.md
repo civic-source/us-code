@@ -3,9 +3,9 @@ title: "Section 335 - Special bonus and incentive pay authorities for officers i
 usc_title: 37
 usc_section: "335"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 335"
-generated_at: "2026-12-27T14:21:03.430Z"
+generated_at: "2026-12-27T14:22:22.074Z"
 status: "active"
 ---
 

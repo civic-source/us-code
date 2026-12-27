@@ -3,9 +3,9 @@ title: "Section 209 - Appointment of personnel"
 usc_title: 42
 usc_section: "209"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 209"
-generated_at: "2026-12-27T14:21:12.844Z"
+generated_at: "2026-12-27T14:22:33.943Z"
 status: "active"
 ---
 

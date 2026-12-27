@@ -3,9 +3,9 @@ title: "Section 1152 - Numerical limitations on individual foreign states"
 usc_title: 8
 usc_section: "1152"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1152"
-generated_at: "2026-12-27T14:20:30.283Z"
+generated_at: "2026-12-27T14:21:50.340Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1855ii - Repealed. Pub. L. 91–606, title III, § 302(2), Dec. 
 usc_title: 42
 usc_section: "1855ii"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1855ii"
-generated_at: "2026-12-27T14:21:14.145Z"
+generated_at: "2026-12-27T14:22:35.463Z"
 status: "repealed"
 ---
 

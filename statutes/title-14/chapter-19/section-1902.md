@@ -3,9 +3,9 @@ title: "Section 1902 - Academy policy and report on covered misconduct"
 usc_title: 14
 usc_section: "1902"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1902"
-generated_at: "2026-12-27T14:20:37.722Z"
+generated_at: "2026-12-27T14:21:55.408Z"
 status: "active"
 ---
 

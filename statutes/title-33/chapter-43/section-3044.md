@@ -3,9 +3,9 @@ title: "Section 3044 - Retirement for length of service"
 usc_title: 33
 usc_section: "3044"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3044"
-generated_at: "2026-12-27T14:21:00.924Z"
+generated_at: "2026-12-27T14:22:19.634Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 49j - Notice of strikes and lockouts to applicants"
 usc_title: 29
 usc_section: "49j"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 49j"
-generated_at: "2026-12-27T14:20:55.139Z"
+generated_at: "2026-12-27T14:22:13.188Z"
 status: "active"
 ---
 

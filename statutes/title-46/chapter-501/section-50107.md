@@ -3,9 +3,9 @@ title: "Section 50107 - Studies on marine insurance"
 usc_title: 46
 usc_section: "50107"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50107"
-generated_at: "2026-12-27T14:21:18.955Z"
+generated_at: "2026-12-27T14:22:40.268Z"
 status: "active"
 ---
 

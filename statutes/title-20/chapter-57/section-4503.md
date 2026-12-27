@@ -3,9 +3,9 @@ title: "Section 4503 - Fellowship recipients"
 usc_title: 20
 usc_section: "4503"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4503"
-generated_at: "2026-12-27T14:20:47.323Z"
+generated_at: "2026-12-27T14:22:03.251Z"
 status: "active"
 ---
 

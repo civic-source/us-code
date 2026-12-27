@@ -3,9 +3,9 @@ title: "Section 701b - Supervision of Secretary of the Army; reclamation project
 usc_title: 33
 usc_section: "701b"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701b"
-generated_at: "2026-12-27T14:21:00.732Z"
+generated_at: "2026-12-27T14:22:19.422Z"
 status: "active"
 ---
 

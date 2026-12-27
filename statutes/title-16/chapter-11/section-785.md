@@ -3,9 +3,9 @@ title: "Section 785 - Enforcement of law prohibiting taking of sponges of specif
 usc_title: 16
 usc_section: "785"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 785"
-generated_at: "2026-12-27T14:20:45.766Z"
+generated_at: "2026-12-27T14:22:04.957Z"
 status: "active"
 ---
 

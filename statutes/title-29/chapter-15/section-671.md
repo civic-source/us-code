@@ -3,9 +3,9 @@ title: "Section 671 - National Institute for Occupational Safety and Health"
 usc_title: 29
 usc_section: "671"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 671"
-generated_at: "2026-12-27T14:20:55.181Z"
+generated_at: "2026-12-27T14:22:13.233Z"
 status: "active"
 ---
 

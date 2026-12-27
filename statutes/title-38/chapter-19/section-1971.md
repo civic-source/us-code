@@ -3,9 +3,9 @@ title: "Section 1971 - Basic tables of premiums; readjustment of rates"
 usc_title: 38
 usc_section: "1971"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1971"
-generated_at: "2026-12-27T14:21:04.882Z"
+generated_at: "2026-12-27T14:22:23.159Z"
 status: "active"
 ---
 

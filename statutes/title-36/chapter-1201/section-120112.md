@@ -3,9 +3,9 @@ title: "Section 120112 - Definition"
 usc_title: 36
 usc_section: "120112"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 120112"
-generated_at: "2026-12-27T14:21:03.907Z"
+generated_at: "2026-12-27T14:22:21.742Z"
 status: "active"
 ---
 

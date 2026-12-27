@@ -3,9 +3,9 @@ title: "Section 202c - Omitted"
 usc_title: 27
 usc_section: "202c"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 202c"
-generated_at: "2026-12-27T14:20:54.374Z"
+generated_at: "2026-12-27T14:22:11.559Z"
 status: "omitted"
 ---
 

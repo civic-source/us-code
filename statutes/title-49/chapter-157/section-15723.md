@@ -3,9 +3,9 @@ title: "Section 15723 - Reports by carriers, lessors, and associations"
 usc_title: 49
 usc_section: "15723"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 15723"
-generated_at: "2026-12-27T14:21:20.286Z"
+generated_at: "2026-12-27T14:22:41.627Z"
 status: "active"
 ---
 

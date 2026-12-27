@@ -3,9 +3,9 @@ title: "Section 3903 - Effect of failure to issue regulations"
 usc_title: 28
 usc_section: "3903"
 chapter: 179
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3903"
-generated_at: "2026-12-27T14:20:54.334Z"
+generated_at: "2026-12-27T14:22:12.508Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 871 - Omitted"
 usc_title: 48
 usc_section: "871"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 871"
-generated_at: "2026-12-27T14:21:18.270Z"
+generated_at: "2026-12-27T14:22:39.639Z"
 status: "omitted"
 ---
 

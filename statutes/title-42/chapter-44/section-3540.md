@@ -3,9 +3,9 @@ title: "Section 3540 - Repealed. Pub. L. 100–242, title IV, § 420, Feb. 5, 19
 usc_title: 42
 usc_section: "3540"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3540"
-generated_at: "2026-12-27T14:21:14.375Z"
+generated_at: "2026-12-27T14:22:35.697Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1511 - Definition and application"
 usc_title: 31
 usc_section: "1511"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1511"
-generated_at: "2026-12-27T14:21:01.469Z"
+generated_at: "2026-12-27T14:22:18.716Z"
 status: "active"
 ---
 

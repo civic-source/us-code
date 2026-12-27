@@ -3,9 +3,9 @@ title: "Section 937 - Certificate of compliance with chapter"
 usc_title: 33
 usc_section: "937"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 937"
-generated_at: "2026-12-27T14:21:00.768Z"
+generated_at: "2026-12-27T14:22:19.458Z"
 status: "active"
 ---
 

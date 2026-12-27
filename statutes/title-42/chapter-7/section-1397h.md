@@ -3,9 +3,9 @@ title: "Section 1397h - Program for early detection of certain medical condition
 usc_title: 42
 usc_section: "1397h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397h"
-generated_at: "2026-12-27T14:21:13.976Z"
+generated_at: "2026-12-27T14:22:35.292Z"
 status: "active"
 ---
 

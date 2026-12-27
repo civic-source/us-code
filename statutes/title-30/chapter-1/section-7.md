@@ -3,9 +3,9 @@ title: "Section 7 - Fees for tests or investigations"
 usc_title: 30
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 7"
-generated_at: "2026-12-27T14:20:54.567Z"
+generated_at: "2026-12-27T14:22:11.907Z"
 status: "active"
 ---
 

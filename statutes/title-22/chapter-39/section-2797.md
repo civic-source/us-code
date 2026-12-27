@@ -3,9 +3,9 @@ title: "Section 2797 - Licensing"
 usc_title: 22
 usc_section: "2797"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2797"
-generated_at: "2026-12-27T14:20:52.267Z"
+generated_at: "2026-12-27T14:22:10.118Z"
 status: "active"
 ---
 

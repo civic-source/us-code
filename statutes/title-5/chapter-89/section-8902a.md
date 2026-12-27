@@ -3,9 +3,9 @@ title: "Section 8902a - Debarment and other sanctions"
 usc_title: 5
 usc_section: "8902a"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8902a"
-generated_at: "2026-12-27T14:20:28.325Z"
+generated_at: "2026-12-27T14:21:46.440Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3232 - Counterintelligence initiatives"
 usc_title: 50
 usc_section: "3232"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3232"
-generated_at: "2026-12-27T14:21:21.665Z"
+generated_at: "2026-12-27T14:22:38.839Z"
 status: "active"
 ---
 

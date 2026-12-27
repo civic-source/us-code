@@ -3,9 +3,9 @@ title: "Section 7111 - Report to Congress"
 usc_title: 31
 usc_section: "7111"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 7111"
-generated_at: "2026-12-27T14:21:01.592Z"
+generated_at: "2026-12-27T14:22:18.839Z"
 status: "active"
 ---
 

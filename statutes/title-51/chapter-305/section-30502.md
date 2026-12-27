@@ -3,9 +3,9 @@ title: "Section 30502 - Whistleblower protection"
 usc_title: 51
 usc_section: "30502"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30502"
-generated_at: "2026-12-27T14:21:23.142Z"
+generated_at: "2026-12-27T14:22:43.758Z"
 status: "active"
 ---
 

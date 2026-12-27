@@ -3,9 +3,9 @@ title: "Section 1980B - Periodic review of automatic maximum coverage"
 usc_title: 38
 usc_section: "1980B"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1980B"
-generated_at: "2026-12-27T14:21:04.885Z"
+generated_at: "2026-12-27T14:22:23.162Z"
 status: "active"
 ---
 

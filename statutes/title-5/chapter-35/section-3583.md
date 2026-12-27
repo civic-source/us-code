@@ -3,9 +3,9 @@ title: "Section 3583 - Computations"
 usc_title: 5
 usc_section: "3583"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3583"
-generated_at: "2026-12-27T14:20:28.057Z"
+generated_at: "2026-12-27T14:21:46.177Z"
 status: "active"
 ---
 

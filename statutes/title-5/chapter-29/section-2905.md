@@ -3,9 +3,9 @@ title: "Section 2905 - Oath; renewal"
 usc_title: 5
 usc_section: "2905"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2905"
-generated_at: "2026-12-27T14:20:28.016Z"
+generated_at: "2026-12-27T14:21:46.135Z"
 status: "active"
 ---
 

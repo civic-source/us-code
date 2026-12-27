@@ -3,9 +3,9 @@ title: "Section 542 - Entry of goods by means of false statements"
 usc_title: 18
 usc_section: "542"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 542"
-generated_at: "2026-12-27T14:20:42.868Z"
+generated_at: "2026-12-27T14:22:01.658Z"
 status: "active"
 ---
 

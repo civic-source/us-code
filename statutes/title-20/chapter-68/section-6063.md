@@ -3,9 +3,9 @@ title: "Section 6063 - Study of Goals 2000 and students with disabilities"
 usc_title: 20
 usc_section: "6063"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6063"
-generated_at: "2026-12-27T14:20:47.338Z"
+generated_at: "2026-12-27T14:22:03.268Z"
 status: "active"
 ---
 

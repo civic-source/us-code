@@ -3,9 +3,9 @@ title: "Section 301 - Authorization for lease of oil and gas deposits; by and to
 usc_title: 30
 usc_section: "301"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 301"
-generated_at: "2026-12-27T14:20:54.593Z"
+generated_at: "2026-12-27T14:22:11.928Z"
 status: "active"
 ---
 

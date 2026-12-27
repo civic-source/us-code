@@ -3,9 +3,9 @@ title: "Section 251a - State authority over fees"
 usc_title: 47
 usc_section: "251a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 251a"
-generated_at: "2026-12-27T14:21:17.979Z"
+generated_at: "2026-12-27T14:22:39.341Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 210 - Distribution of Supplements to Code of Laws of United Stat
 usc_title: 1
 usc_section: "210"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 210"
-generated_at: "2026-12-27T14:20:26.343Z"
+generated_at: "2026-12-27T14:21:44.552Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2276 - Commercial space launch cooperation"
 usc_title: 10
 usc_section: "2276"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2276"
-generated_at: "2026-12-27T14:20:35.308Z"
+generated_at: "2026-12-27T14:21:53.312Z"
 status: "active"
 ---
 

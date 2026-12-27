@@ -3,9 +3,9 @@ title: "Section 313c - Authorized activities of the National Oceanic and Atmosph
 usc_title: 15
 usc_section: "313c"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 313c"
-generated_at: "2026-12-27T14:20:39.110Z"
+generated_at: "2026-12-27T14:21:58.444Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Regulation of plastic ring carriers"
 usc_title: 42
 usc_section: "1"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1"
-generated_at: "2026-12-27T14:21:14.633Z"
+generated_at: "2026-12-27T14:22:35.962Z"
 status: "active"
 ---
 

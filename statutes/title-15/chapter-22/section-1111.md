@@ -3,9 +3,9 @@ title: "Section 1111 - Notice of registration; display with mark; recovery of pr
 usc_title: 15
 usc_section: "1111"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1111"
-generated_at: "2026-12-27T14:20:39.256Z"
+generated_at: "2026-12-27T14:21:58.589Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6678 - Repealed. Pub. L. 99–514, title XV, § 1501(d)(2), Oct.
 usc_title: 26
 usc_section: "6678"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6678"
-generated_at: "2026-12-27T14:20:58.644Z"
+generated_at: "2026-12-27T14:22:16.771Z"
 status: "repealed"
 ---
 

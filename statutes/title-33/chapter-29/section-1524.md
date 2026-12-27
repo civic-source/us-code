@@ -3,9 +3,9 @@ title: "Section 1524 - Repealed. Pub. L. 118–159, div. C, title XXXV, § 3535(
 usc_title: 33
 usc_section: "1524"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1524"
-generated_at: "2026-12-27T14:21:00.849Z"
+generated_at: "2026-12-27T14:22:19.556Z"
 status: "repealed"
 ---
 

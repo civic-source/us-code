@@ -3,9 +3,9 @@ title: "Section 53103 - Award of operating agreements"
 usc_title: 46
 usc_section: "53103"
 chapter: 531
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53103"
-generated_at: "2026-12-27T14:21:18.981Z"
+generated_at: "2026-12-27T14:22:40.292Z"
 status: "active"
 ---
 

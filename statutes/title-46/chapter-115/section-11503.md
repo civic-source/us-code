@@ -3,9 +3,9 @@ title: "Section 11503 - Duties of consular officers related to insubordination"
 usc_title: 46
 usc_section: "11503"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 11503"
-generated_at: "2026-12-27T14:21:18.907Z"
+generated_at: "2026-12-27T14:22:40.216Z"
 status: "active"
 ---
 

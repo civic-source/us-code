@@ -3,9 +3,9 @@ title: "Section 45E - Small employer pension plan startup costs"
 usc_title: 26
 usc_section: "45E"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 45E"
-generated_at: "2026-12-27T14:20:57.642Z"
+generated_at: "2026-12-27T14:22:15.737Z"
 status: "active"
 ---
 

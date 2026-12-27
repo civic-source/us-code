@@ -3,9 +3,9 @@ title: "Section 48110 - Facilities for advanced training of maintenance technici
 usc_title: 49
 usc_section: "48110"
 chapter: 481
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 48110"
-generated_at: "2026-12-27T14:21:20.691Z"
+generated_at: "2026-12-27T14:22:42.041Z"
 status: "active"
 ---
 

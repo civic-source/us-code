@@ -3,9 +3,9 @@ title: "Section 6504 - Committee on Rules and Administration; designation of emp
 usc_title: 2
 usc_section: "6504"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6504"
-generated_at: "2026-12-27T14:20:27.114Z"
+generated_at: "2026-12-27T14:21:45.220Z"
 status: "active"
 ---
 

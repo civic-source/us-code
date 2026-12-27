@@ -3,9 +3,9 @@ title: "Section 5605 - Contracts for transportation of mail by vessel"
 usc_title: 39
 usc_section: "5605"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 5605"
-generated_at: "2026-12-27T14:21:05.322Z"
+generated_at: "2026-12-27T14:22:24.292Z"
 status: "active"
 ---
 

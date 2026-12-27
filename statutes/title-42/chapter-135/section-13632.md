@@ -3,9 +3,9 @@ title: "Section 13632 - Grants for costs of providing service coordinators in ce
 usc_title: 42
 usc_section: "13632"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13632"
-generated_at: "2026-12-27T14:21:15.037Z"
+generated_at: "2026-12-27T14:22:36.358Z"
 status: "active"
 ---
 

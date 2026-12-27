@@ -3,9 +3,9 @@ title: "Section 3334b - Collection, analysis, and dissemination of workforce dat
 usc_title: 50
 usc_section: "3334b"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334b"
-generated_at: "2026-12-27T14:21:21.676Z"
+generated_at: "2026-12-27T14:22:38.848Z"
 status: "active"
 ---
 

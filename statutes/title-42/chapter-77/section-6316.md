@@ -3,9 +3,9 @@ title: "Section 6316 - Administration, penalties, enforcement, and preemption"
 usc_title: 42
 usc_section: "6316"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6316"
-generated_at: "2026-12-27T14:21:14.594Z"
+generated_at: "2026-12-27T14:22:35.922Z"
 status: "active"
 ---
 

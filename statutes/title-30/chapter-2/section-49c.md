@@ -3,9 +3,9 @@ title: "Section 49c - Recording notices of location of Alaskan mining claims"
 usc_title: 30
 usc_section: "49c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 49c"
-generated_at: "2026-12-27T14:20:54.571Z"
+generated_at: "2026-12-27T14:22:11.912Z"
 status: "active"
 ---
 

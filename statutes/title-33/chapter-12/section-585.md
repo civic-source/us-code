@@ -3,9 +3,9 @@ title: "Section 585 - Reserve component training at water resources development 
 usc_title: 33
 usc_section: "585"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 585"
-generated_at: "2026-12-27T14:21:00.722Z"
+generated_at: "2026-12-27T14:22:19.409Z"
 status: "active"
 ---
 

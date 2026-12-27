@@ -3,9 +3,9 @@ title: "Section 7612a - HIV/AIDS Working Capital Fund"
 usc_title: 22
 usc_section: "7612a"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7612a"
-generated_at: "2026-12-27T14:20:52.448Z"
+generated_at: "2026-12-27T14:22:10.298Z"
 status: "active"
 ---
 

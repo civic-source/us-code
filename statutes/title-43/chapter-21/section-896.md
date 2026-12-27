@@ -3,9 +3,9 @@ title: "Section 896 - Erroneous cancellation of bona fide entries corrected"
 usc_title: 43
 usc_section: "896"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 896"
-generated_at: "2026-12-27T14:21:15.938Z"
+generated_at: "2026-12-27T14:22:28.991Z"
 status: "active"
 ---
 

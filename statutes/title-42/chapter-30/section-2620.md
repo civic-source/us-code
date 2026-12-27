@@ -3,9 +3,9 @@ title: "Section 2620 - Repealed. Pub. L. 93–203, title VII, § 714, formerly t
 usc_title: 42
 usc_section: "2620"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2620"
-generated_at: "2026-12-27T14:21:14.282Z"
+generated_at: "2026-12-27T14:22:35.604Z"
 status: "repealed"
 ---
 

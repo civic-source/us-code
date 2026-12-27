@@ -3,9 +3,9 @@ title: "Section 2234 - Nonapplicability to Saint Lawrence Seaway"
 usc_title: 33
 usc_section: "2234"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2234"
-generated_at: "2026-12-27T14:21:00.871Z"
+generated_at: "2026-12-27T14:22:19.581Z"
 status: "active"
 ---
 

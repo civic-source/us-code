@@ -3,9 +3,9 @@ title: "Section 105 - Books for Library of Congress"
 usc_title: 20
 usc_section: "105"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 105"
-generated_at: "2026-12-27T14:20:47.014Z"
+generated_at: "2026-12-27T14:22:02.914Z"
 status: "active"
 ---
 

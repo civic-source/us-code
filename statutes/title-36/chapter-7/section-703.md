@@ -3,9 +3,9 @@ title: "Section 703 - Duties of Federal land management agency"
 usc_title: 36
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 703"
-generated_at: "2026-12-27T14:21:03.837Z"
+generated_at: "2026-12-27T14:22:21.672Z"
 status: "active"
 ---
 

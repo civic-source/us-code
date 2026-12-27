@@ -3,9 +3,9 @@ title: "Section 710 - Cremation urns for military use"
 usc_title: 18
 usc_section: "710"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 710"
-generated_at: "2026-12-27T14:20:42.882Z"
+generated_at: "2026-12-27T14:22:01.669Z"
 status: "active"
 ---
 

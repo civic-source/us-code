@@ -3,9 +3,9 @@ title: "Section 842 - Unlawful acts"
 usc_title: 18
 usc_section: "842"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 842"
-generated_at: "2026-12-27T14:20:42.888Z"
+generated_at: "2026-12-27T14:22:01.673Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 284k - References"
 usc_title: 16
 usc_section: "284k"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 284k"
-generated_at: "2026-12-27T14:20:45.452Z"
+generated_at: "2026-12-27T14:22:04.641Z"
 status: "active"
 ---
 

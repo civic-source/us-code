@@ -3,9 +3,9 @@ title: "Section 3624 - Additional program funding"
 usc_title: 19
 usc_section: "3624"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3624"
-generated_at: "2026-12-27T14:20:44.145Z"
+generated_at: "2026-12-27T14:22:01.022Z"
 status: "active"
 ---
 

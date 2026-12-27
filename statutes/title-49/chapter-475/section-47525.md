@@ -3,9 +3,9 @@ title: "Section 47525 - Decision about airport noise and access restrictions on 
 usc_title: 49
 usc_section: "47525"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47525"
-generated_at: "2026-12-27T14:21:20.685Z"
+generated_at: "2026-12-27T14:22:42.035Z"
 status: "active"
 ---
 

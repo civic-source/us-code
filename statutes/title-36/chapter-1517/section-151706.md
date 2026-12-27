@@ -3,9 +3,9 @@ title: "Section 151706 - Principal office"
 usc_title: 36
 usc_section: "151706"
 chapter: 1517
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 151706"
-generated_at: "2026-12-27T14:21:03.930Z"
+generated_at: "2026-12-27T14:22:21.765Z"
 status: "active"
 ---
 

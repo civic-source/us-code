@@ -3,9 +3,9 @@ title: "Section 20 - Repealed. Pub. L. 116–221, § 10, Dec. 18, 2020, 134 Stat
 usc_title: 33
 usc_section: "20"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 20"
-generated_at: "2026-12-27T14:21:00.753Z"
+generated_at: "2026-12-27T14:22:19.440Z"
 status: "repealed"
 ---
 

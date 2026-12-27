@@ -3,9 +3,9 @@ title: "Section 392 - Exemption of meats and meat food products"
 usc_title: 21
 usc_section: "392"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 392"
-generated_at: "2026-12-27T14:20:49.461Z"
+generated_at: "2026-12-27T14:22:08.373Z"
 status: "active"
 ---
 

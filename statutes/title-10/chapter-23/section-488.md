@@ -3,9 +3,9 @@ title: "Section 488 - Management and review of electromagnetic spectrum"
 usc_title: 10
 usc_section: "488"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 488"
-generated_at: "2026-12-27T14:20:34.882Z"
+generated_at: "2026-12-27T14:21:52.906Z"
 status: "active"
 ---
 

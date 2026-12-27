@@ -3,9 +3,9 @@ title: "Section 16271 - Nuclear energy"
 usc_title: 42
 usc_section: "16271"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16271"
-generated_at: "2026-12-27T14:21:15.087Z"
+generated_at: "2026-12-27T14:22:36.408Z"
 status: "active"
 ---
 

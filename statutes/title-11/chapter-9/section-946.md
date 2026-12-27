@@ -3,9 +3,9 @@ title: "Section 946 - Effect of exchange of securities before the date of the fi
 usc_title: 11
 usc_section: "946"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 946"
-generated_at: "2026-12-27T14:20:37.451Z"
+generated_at: "2026-12-27T14:21:55.730Z"
 status: "active"
 ---
 

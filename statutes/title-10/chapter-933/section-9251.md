@@ -3,9 +3,9 @@ title: "Section 9251 - Presentation of United States flag upon retirement"
 usc_title: 10
 usc_section: "9251"
 chapter: 933
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9251"
-generated_at: "2026-12-27T14:20:35.824Z"
+generated_at: "2026-12-27T14:21:53.820Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 426o - Agreement with Murfreesboro, Tennessee, respecting battle
 usc_title: 16
 usc_section: "426o"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 426o"
-generated_at: "2026-12-27T14:20:45.534Z"
+generated_at: "2026-12-27T14:22:04.724Z"
 status: "active"
 ---
 

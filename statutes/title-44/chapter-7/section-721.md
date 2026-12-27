@@ -3,9 +3,9 @@ title: "Section 721 - Congressional Directory"
 usc_title: 44
 usc_section: "721"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 721"
-generated_at: "2026-12-27T14:21:15.462Z"
+generated_at: "2026-12-27T14:22:29.475Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2531 - Comprehensive policy and procedures on retention and acce
 usc_title: 14
 usc_section: "2531"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2531"
-generated_at: "2026-12-27T14:20:37.741Z"
+generated_at: "2026-12-27T14:21:55.428Z"
 status: "active"
 ---
 

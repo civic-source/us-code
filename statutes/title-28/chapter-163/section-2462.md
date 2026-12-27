@@ -3,9 +3,9 @@ title: "Section 2462 - Time for commencing proceedings"
 usc_title: 28
 usc_section: "2462"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2462"
-generated_at: "2026-12-27T14:20:54.317Z"
+generated_at: "2026-12-27T14:22:12.491Z"
 status: "active"
 ---
 

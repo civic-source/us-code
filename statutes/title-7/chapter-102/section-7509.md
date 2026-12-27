@@ -3,9 +3,9 @@ title: "Section 7509 - Relationship to other programs"
 usc_title: 7
 usc_section: "7509"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7509"
-generated_at: "2026-12-27T14:20:32.083Z"
+generated_at: "2026-12-27T14:21:49.675Z"
 status: "active"
 ---
 

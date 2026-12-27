@@ -3,9 +3,9 @@ title: "Section 1952 - Rules and regulations"
 usc_title: 25
 usc_section: "1952"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1952"
-generated_at: "2026-12-27T14:20:50.508Z"
+generated_at: "2026-12-27T14:22:07.227Z"
 status: "active"
 ---
 

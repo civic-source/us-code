@@ -3,9 +3,9 @@ title: "Section 1642b - Claims against United States; jurisdiction; limitation; 
 usc_title: 22
 usc_section: "1642b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1642b"
-generated_at: "2026-12-27T14:20:52.011Z"
+generated_at: "2026-12-27T14:22:09.876Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3743 - Reports on activities and assistance under Department of 
 usc_title: 50
 usc_section: "3743"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3743"
-generated_at: "2026-12-27T14:21:21.714Z"
+generated_at: "2026-12-27T14:22:38.888Z"
 status: "active"
 ---
 

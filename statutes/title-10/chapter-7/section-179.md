@@ -3,9 +3,9 @@ title: "Section 179 - Nuclear Weapons Council"
 usc_title: 10
 usc_section: "179"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 179"
-generated_at: "2026-12-27T14:20:34.813Z"
+generated_at: "2026-12-27T14:21:52.830Z"
 status: "active"
 ---
 

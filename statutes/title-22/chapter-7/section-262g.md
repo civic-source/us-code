@@ -3,9 +3,9 @@ title: "Section 262g - Human nutrition in developing countries and United States
 usc_title: 22
 usc_section: "262g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262g"
-generated_at: "2026-12-27T14:20:51.898Z"
+generated_at: "2026-12-27T14:22:09.769Z"
 status: "active"
 ---
 

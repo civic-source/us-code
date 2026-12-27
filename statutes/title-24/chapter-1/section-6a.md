@@ -3,9 +3,9 @@ title: "Section 6a - Disposition of amounts deducted from pensions"
 usc_title: 24
 usc_section: "6a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 6a"
-generated_at: "2026-12-27T14:20:48.750Z"
+generated_at: "2026-12-27T14:22:06.641Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 30106 - Exclusive right to names, seals, emblems, and badges"
 usc_title: 36
 usc_section: "30106"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 30106"
-generated_at: "2026-12-27T14:21:03.872Z"
+generated_at: "2026-12-27T14:22:21.707Z"
 status: "active"
 ---
 

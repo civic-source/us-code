@@ -3,9 +3,9 @@ title: "Section 126 - Transferability of Federal-aid highway funds"
 usc_title: 23
 usc_section: "126"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 126"
-generated_at: "2026-12-27T14:20:49.880Z"
+generated_at: "2026-12-27T14:22:07.640Z"
 status: "active"
 ---
 

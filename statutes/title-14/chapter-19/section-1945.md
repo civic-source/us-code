@@ -3,9 +3,9 @@ title: "Section 1945 - Retirement of permanent commissioned teaching staff"
 usc_title: 14
 usc_section: "1945"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1945"
-generated_at: "2026-12-27T14:20:37.726Z"
+generated_at: "2026-12-27T14:21:55.412Z"
 status: "active"
 ---
 

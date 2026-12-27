@@ -3,9 +3,9 @@ title: "Section 702d - Flowage rights; condemnation proceedings; benefits to pro
 usc_title: 33
 usc_section: "702d"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 702d"
-generated_at: "2026-12-27T14:21:00.740Z"
+generated_at: "2026-12-27T14:22:19.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41504 - Tariffs for foreign air transportation"
 usc_title: 49
 usc_section: "41504"
 chapter: 415
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41504"
-generated_at: "2026-12-27T14:21:20.495Z"
+generated_at: "2026-12-27T14:22:41.839Z"
 status: "active"
 ---
 

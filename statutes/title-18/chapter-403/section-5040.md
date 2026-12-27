@@ -3,9 +3,9 @@ title: "Section 5040 - Support"
 usc_title: 18
 usc_section: "5040"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 5040"
-generated_at: "2026-12-27T14:20:43.098Z"
+generated_at: "2026-12-27T14:22:01.880Z"
 status: "active"
 ---
 

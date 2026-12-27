@@ -3,9 +3,9 @@ title: "Section 3984 - Service in United States and abroad"
 usc_title: 22
 usc_section: "3984"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3984"
-generated_at: "2026-12-27T14:20:52.313Z"
+generated_at: "2026-12-27T14:22:10.162Z"
 status: "active"
 ---
 

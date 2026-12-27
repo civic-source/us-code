@@ -3,9 +3,9 @@ title: "Section 634a - Office of Advocacy within Small Business Administration; 
 usc_title: 15
 usc_section: "634a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 634a"
-generated_at: "2026-12-27T14:20:39.133Z"
+generated_at: "2026-12-27T14:21:58.464Z"
 status: "active"
 ---
 

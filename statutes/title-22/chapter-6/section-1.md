@@ -3,9 +3,9 @@ title: "Section 1 - Policy toward certain agents of foreign governments"
 usc_title: 22
 usc_section: "1"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1"
-generated_at: "2026-12-27T14:20:51.894Z"
+generated_at: "2026-12-27T14:22:09.766Z"
 status: "active"
 ---
 

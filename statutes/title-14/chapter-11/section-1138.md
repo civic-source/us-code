@@ -3,9 +3,9 @@ title: "Section 1138 - Service life extension programs"
 usc_title: 14
 usc_section: "1138"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1138"
-generated_at: "2026-12-27T14:20:37.716Z"
+generated_at: "2026-12-27T14:21:55.406Z"
 status: "active"
 ---
 

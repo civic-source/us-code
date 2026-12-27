@@ -3,9 +3,9 @@ title: "Section 9562 - Clothing"
 usc_title: 10
 usc_section: "9562"
 chapter: 965
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9562"
-generated_at: "2026-12-27T14:20:35.851Z"
+generated_at: "2026-12-27T14:21:53.848Z"
 status: "active"
 ---
 

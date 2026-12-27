@@ -3,9 +3,9 @@ title: "Section 436 - High-deployment allowance: lengthy or numerous deployments
 usc_title: 37
 usc_section: "436"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 436"
-generated_at: "2026-12-27T14:21:03.453Z"
+generated_at: "2026-12-27T14:22:22.093Z"
 status: "active"
 ---
 

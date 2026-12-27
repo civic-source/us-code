@@ -3,9 +3,9 @@ title: "Section 7501 - National Nanotechnology Program"
 usc_title: 15
 usc_section: "7501"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7501"
-generated_at: "2026-12-27T14:20:39.513Z"
+generated_at: "2026-12-27T14:21:58.831Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2284 - Explosive Ordnance Disposal Defense Program"
 usc_title: 10
 usc_section: "2284"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2284"
-generated_at: "2026-12-27T14:20:35.312Z"
+generated_at: "2026-12-27T14:21:53.317Z"
 status: "active"
 ---
 

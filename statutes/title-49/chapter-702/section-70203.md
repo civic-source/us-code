@@ -3,9 +3,9 @@ title: "Section 70203 - Transportation investment data and planning tools"
 usc_title: 49
 usc_section: "70203"
 chapter: 702
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 70203"
-generated_at: "2026-12-27T14:21:20.726Z"
+generated_at: "2026-12-27T14:22:42.077Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2036 - Availability of commodities for emergency food assistance
 usc_title: 7
 usc_section: "2036"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2036"
-generated_at: "2026-12-27T14:20:31.824Z"
+generated_at: "2026-12-27T14:21:49.512Z"
 status: "active"
 ---
 

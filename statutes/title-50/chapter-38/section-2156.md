@@ -3,9 +3,9 @@ title: "Section 2156 - Regulations"
 usc_title: 50
 usc_section: "2156"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2156"
-generated_at: "2026-12-27T14:21:21.580Z"
+generated_at: "2026-12-27T14:22:38.746Z"
 status: "active"
 ---
 

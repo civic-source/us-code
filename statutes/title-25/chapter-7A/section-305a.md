@@ -3,9 +3,9 @@ title: "Section 305a - Promotion of economic welfare through development of arts
 usc_title: 25
 usc_section: "305a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 305a"
-generated_at: "2026-12-27T14:20:50.412Z"
+generated_at: "2026-12-27T14:22:07.127Z"
 status: "active"
 ---
 

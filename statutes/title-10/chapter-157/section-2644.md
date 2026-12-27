@@ -3,9 +3,9 @@ title: "Section 2644 - Control of transportation systems in time of war"
 usc_title: 10
 usc_section: "2644"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2644"
-generated_at: "2026-12-27T14:20:35.366Z"
+generated_at: "2026-12-27T14:21:53.368Z"
 status: "active"
 ---
 

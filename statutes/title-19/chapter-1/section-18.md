@@ -3,9 +3,9 @@ title: "Section 18 - Repealed. Aug. 2, 1956, ch. 887, § 4(a)(1)–(7), 70 Stat.
 usc_title: 19
 usc_section: "18"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 18"
-generated_at: "2026-12-27T14:20:43.888Z"
+generated_at: "2026-12-27T14:22:00.794Z"
 status: "repealed"
 ---
 

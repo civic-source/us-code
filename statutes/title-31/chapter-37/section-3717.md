@@ -3,9 +3,9 @@ title: "Section 3717 - Interest and penalty on claims"
 usc_title: 31
 usc_section: "3717"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3717"
-generated_at: "2026-12-27T14:21:01.514Z"
+generated_at: "2026-12-27T14:22:18.761Z"
 status: "active"
 ---
 

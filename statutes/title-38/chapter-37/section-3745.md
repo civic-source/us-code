@@ -3,9 +3,9 @@ title: "Section 3745 - Interest on loans"
 usc_title: 38
 usc_section: "3745"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3745"
-generated_at: "2026-12-27T14:21:04.999Z"
+generated_at: "2026-12-27T14:22:23.278Z"
 status: "active"
 ---
 

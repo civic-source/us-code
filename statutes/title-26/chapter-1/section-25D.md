@@ -3,9 +3,9 @@ title: "Section 25D - Residential clean energy credit"
 usc_title: 26
 usc_section: "25D"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 25D"
-generated_at: "2026-12-27T14:20:57.591Z"
+generated_at: "2026-12-27T14:22:15.687Z"
 status: "active"
 ---
 

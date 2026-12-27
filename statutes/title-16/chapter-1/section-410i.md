@@ -3,9 +3,9 @@ title: "Section 410i - Exterior boundaries; administration"
 usc_title: 16
 usc_section: "410i"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410i"
-generated_at: "2026-12-27T14:20:45.473Z"
+generated_at: "2026-12-27T14:22:04.662Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6247a - Use of underutilized facilities"
 usc_title: 42
 usc_section: "6247a"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6247a"
-generated_at: "2026-12-27T14:21:14.570Z"
+generated_at: "2026-12-27T14:22:35.897Z"
 status: "active"
 ---
 

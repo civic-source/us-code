@@ -3,9 +3,9 @@ title: "Section 2156 - Deferment of retirement or separation for medical reasons
 usc_title: 14
 usc_section: "2156"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2156"
-generated_at: "2026-12-27T14:20:37.734Z"
+generated_at: "2026-12-27T14:21:55.420Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9511 - Congressional review of certain actions relating to sanct
 usc_title: 22
 usc_section: "9511"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9511"
-generated_at: "2026-12-27T14:20:52.512Z"
+generated_at: "2026-12-27T14:22:10.360Z"
 status: "active"
 ---
 

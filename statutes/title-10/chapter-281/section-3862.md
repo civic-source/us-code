@@ -3,9 +3,9 @@ title: "Section 3862 - Requests for equitable adjustment or other relief"
 usc_title: 10
 usc_section: "3862"
 chapter: 281
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3862"
-generated_at: "2026-12-27T14:20:35.516Z"
+generated_at: "2026-12-27T14:21:53.518Z"
 status: "active"
 ---
 

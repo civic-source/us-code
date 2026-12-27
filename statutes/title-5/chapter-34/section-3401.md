@@ -3,9 +3,9 @@ title: "Section 3401 - Definitions"
 usc_title: 5
 usc_section: "3401"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3401"
-generated_at: "2026-12-27T14:20:28.052Z"
+generated_at: "2026-12-27T14:21:46.171Z"
 status: "active"
 ---
 

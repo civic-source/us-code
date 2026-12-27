@@ -3,9 +3,9 @@ title: "Section 1750f - Rules and regulations"
 usc_title: 12
 usc_section: "1750f"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1750f"
-generated_at: "2026-12-27T14:20:40.814Z"
+generated_at: "2026-12-27T14:21:56.917Z"
 status: "active"
 ---
 

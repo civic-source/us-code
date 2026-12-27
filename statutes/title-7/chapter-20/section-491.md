@@ -3,9 +3,9 @@ title: "Section 491 - Destruction or dumping of farm produce received in interst
 usc_title: 7
 usc_section: "491"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 491"
-generated_at: "2026-12-27T14:20:31.564Z"
+generated_at: "2026-12-27T14:21:49.255Z"
 status: "active"
 ---
 

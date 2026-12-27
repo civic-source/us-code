@@ -3,9 +3,9 @@ title: "Section 6202 - Establishment by regulations of mode or time of assessmen
 usc_title: 26
 usc_section: "6202"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6202"
-generated_at: "2026-12-27T14:20:58.564Z"
+generated_at: "2026-12-27T14:22:16.692Z"
 status: "active"
 ---
 

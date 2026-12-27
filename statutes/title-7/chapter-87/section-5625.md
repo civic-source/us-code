@@ -3,9 +3,9 @@ title: "Section 5625 - Combination of programs"
 usc_title: 7
 usc_section: "5625"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5625"
-generated_at: "2026-12-27T14:20:31.921Z"
+generated_at: "2026-12-27T14:21:49.611Z"
 status: "active"
 ---
 

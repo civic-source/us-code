@@ -3,9 +3,9 @@ title: "Section 1929 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 
 usc_title: 22
 usc_section: "1929"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1929"
-generated_at: "2026-12-27T14:20:52.026Z"
+generated_at: "2026-12-27T14:22:09.893Z"
 status: "repealed"
 ---
 

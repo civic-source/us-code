@@ -3,9 +3,9 @@ title: "Section 1216 - Other matters within the jurisdiction of the Office of Sp
 usc_title: 5
 usc_section: "1216"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1216"
-generated_at: "2026-12-27T14:20:27.998Z"
+generated_at: "2026-12-27T14:21:46.121Z"
 status: "active"
 ---
 

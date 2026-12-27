@@ -3,9 +3,9 @@ title: "Section 6621 - Determination of rate of interest"
 usc_title: 26
 usc_section: "6621"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6621"
-generated_at: "2026-12-27T14:20:58.626Z"
+generated_at: "2026-12-27T14:22:16.755Z"
 status: "active"
 ---
 

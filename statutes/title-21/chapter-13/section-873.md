@@ -3,9 +3,9 @@ title: "Section 873 - Cooperative arrangements"
 usc_title: 21
 usc_section: "873"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 873"
-generated_at: "2026-12-27T14:20:49.505Z"
+generated_at: "2026-12-27T14:22:08.417Z"
 status: "active"
 ---
 

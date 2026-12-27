@@ -3,9 +3,9 @@ title: "Section 3206 - Global tsunami warning and mitigation network"
 usc_title: 33
 usc_section: "3206"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3206"
-generated_at: "2026-12-27T14:21:00.928Z"
+generated_at: "2026-12-27T14:22:19.638Z"
 status: "active"
 ---
 

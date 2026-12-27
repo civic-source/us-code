@@ -3,9 +3,9 @@ title: "Section 1611 - Timber"
 usc_title: 16
 usc_section: "1611"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1611"
-generated_at: "2026-12-27T14:20:45.920Z"
+generated_at: "2026-12-27T14:22:05.116Z"
 status: "active"
 ---
 

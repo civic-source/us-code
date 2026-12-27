@@ -3,9 +3,9 @@ title: "Section 583a - Payment of pay and allowances of officers of Corps of Eng
 usc_title: 33
 usc_section: "583a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 583a"
-generated_at: "2026-12-27T14:21:00.722Z"
+generated_at: "2026-12-27T14:22:19.408Z"
 status: "active"
 ---
 

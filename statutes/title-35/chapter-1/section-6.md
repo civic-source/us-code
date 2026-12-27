@@ -3,9 +3,9 @@ title: "Section 6 - Patent Trial and Appeal Board"
 usc_title: 35
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 6"
-generated_at: "2026-12-27T14:21:00.094Z"
+generated_at: "2026-12-27T14:22:18.145Z"
 status: "active"
 ---
 

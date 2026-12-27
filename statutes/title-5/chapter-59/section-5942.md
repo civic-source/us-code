@@ -3,9 +3,9 @@ title: "Section 5942 - Allowance based on duty at remote worksites"
 usc_title: 5
 usc_section: "5942"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5942"
-generated_at: "2026-12-27T14:20:28.174Z"
+generated_at: "2026-12-27T14:21:46.294Z"
 status: "active"
 ---
 

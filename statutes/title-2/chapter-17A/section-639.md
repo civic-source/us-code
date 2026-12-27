@@ -3,9 +3,9 @@ title: "Section 639 - Reports, summaries, and projections of Congressional budge
 usc_title: 2
 usc_section: "639"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 639"
-generated_at: "2026-12-27T14:20:26.990Z"
+generated_at: "2026-12-27T14:21:45.089Z"
 status: "active"
 ---
 

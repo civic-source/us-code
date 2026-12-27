@@ -3,9 +3,9 @@ title: "Section 4707 - Remission of liquidated damages"
 usc_title: 41
 usc_section: "4707"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4707"
-generated_at: "2026-12-27T14:21:07.127Z"
+generated_at: "2026-12-27T14:22:28.313Z"
 status: "active"
 ---
 

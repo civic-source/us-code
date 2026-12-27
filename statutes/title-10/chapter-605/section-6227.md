@@ -3,9 +3,9 @@ title: "Section 6227 - Protection of certain nuclear facilities and assets from 
 usc_title: 10
 usc_section: "6227"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6227"
-generated_at: "2026-12-27T14:20:35.632Z"
+generated_at: "2026-12-27T14:21:53.631Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2086 - Definition"
 usc_title: 2
 usc_section: "2086"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2086"
-generated_at: "2026-12-27T14:20:27.065Z"
+generated_at: "2026-12-27T14:21:45.166Z"
 status: "active"
 ---
 

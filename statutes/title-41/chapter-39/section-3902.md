@@ -3,9 +3,9 @@ title: "Section 3902 - Severable services contracts for periods crossing fiscal 
 usc_title: 41
 usc_section: "3902"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3902"
-generated_at: "2026-12-27T14:21:07.120Z"
+generated_at: "2026-12-27T14:22:28.305Z"
 status: "active"
 ---
 

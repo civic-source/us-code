@@ -3,9 +3,9 @@ title: "Section 5223 - Minimization of long-term costs and maximization of benef
 usc_title: 12
 usc_section: "5223"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5223"
-generated_at: "2026-12-27T14:20:41.060Z"
+generated_at: "2026-12-27T14:21:57.161Z"
 status: "active"
 ---
 

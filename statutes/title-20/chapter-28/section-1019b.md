@@ -3,9 +3,9 @@ title: "Section 1019b - Loan information to be disclosed and model disclosure fo
 usc_title: 20
 usc_section: "1019b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1019b"
-generated_at: "2026-12-27T14:20:47.061Z"
+generated_at: "2026-12-27T14:22:02.963Z"
 status: "active"
 ---
 

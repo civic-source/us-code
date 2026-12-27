@@ -3,9 +3,9 @@ title: "Section 845 - Exceptions; relief from disabilities"
 usc_title: 18
 usc_section: "845"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 845"
-generated_at: "2026-12-27T14:20:42.890Z"
+generated_at: "2026-12-27T14:22:01.679Z"
 status: "active"
 ---
 

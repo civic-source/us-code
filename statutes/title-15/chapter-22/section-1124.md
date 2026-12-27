@@ -3,9 +3,9 @@ title: "Section 1124 - Importation of goods bearing infringing marks or names fo
 usc_title: 15
 usc_section: "1124"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1124"
-generated_at: "2026-12-27T14:20:39.262Z"
+generated_at: "2026-12-27T14:21:58.592Z"
 status: "active"
 ---
 

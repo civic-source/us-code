@@ -3,9 +3,9 @@ title: "Section 41113 - Plans to address needs of families of passengers involve
 usc_title: 49
 usc_section: "41113"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41113"
-generated_at: "2026-12-27T14:21:20.490Z"
+generated_at: "2026-12-27T14:22:41.834Z"
 status: "active"
 ---
 

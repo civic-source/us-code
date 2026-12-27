@@ -3,9 +3,9 @@ title: "Section 3105 - Actions to be taken if no agreement obtained"
 usc_title: 19
 usc_section: "3105"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3105"
-generated_at: "2026-12-27T14:20:44.130Z"
+generated_at: "2026-12-27T14:22:01.004Z"
 status: "active"
 ---
 

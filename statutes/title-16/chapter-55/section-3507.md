@@ -3,9 +3,9 @@ title: "Section 3507 - Priority of laws"
 usc_title: 16
 usc_section: "3507"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3507"
-generated_at: "2026-12-27T14:20:46.006Z"
+generated_at: "2026-12-27T14:22:05.222Z"
 status: "active"
 ---
 

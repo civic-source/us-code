@@ -3,9 +3,9 @@ title: "Section 3306 - Services to United States citizens on Taiwan"
 usc_title: 22
 usc_section: "3306"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3306"
-generated_at: "2026-12-27T14:20:52.283Z"
+generated_at: "2026-12-27T14:22:10.132Z"
 status: "active"
 ---
 

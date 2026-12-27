@@ -3,9 +3,9 @@ title: "Section 101934 - Capital improvements"
 usc_title: 54
 usc_section: "101934"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101934"
-generated_at: "2026-12-27T14:21:23.472Z"
+generated_at: "2026-12-27T14:22:43.576Z"
 status: "active"
 ---
 

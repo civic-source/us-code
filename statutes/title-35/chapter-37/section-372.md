@@ -3,9 +3,9 @@ title: "Section 372 - National stage: Requirements and procedure"
 usc_title: 35
 usc_section: "372"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 372"
-generated_at: "2026-12-27T14:21:00.136Z"
+generated_at: "2026-12-27T14:22:18.186Z"
 status: "active"
 ---
 

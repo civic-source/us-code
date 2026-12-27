@@ -3,9 +3,9 @@ title: "Section 1821 - Per diem and mileage generally; subsistence"
 usc_title: 28
 usc_section: "1821"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1821"
-generated_at: "2026-12-27T14:20:54.280Z"
+generated_at: "2026-12-27T14:22:12.455Z"
 status: "active"
 ---
 

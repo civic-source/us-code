@@ -3,9 +3,9 @@ title: "Section 2456 - Coordination with General Services Administration"
 usc_title: 10
 usc_section: "2456"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2456"
-generated_at: "2026-12-27T14:20:35.334Z"
+generated_at: "2026-12-27T14:21:53.337Z"
 status: "active"
 ---
 

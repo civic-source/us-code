@@ -3,9 +3,9 @@ title: "Section 3423 - Repealed. Pub. L. 101–392, title VI, § 602(a)(1), Sept
 usc_title: 20
 usc_section: "3423"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3423"
-generated_at: "2026-12-27T14:20:47.298Z"
+generated_at: "2026-12-27T14:22:03.227Z"
 status: "repealed"
 ---
 

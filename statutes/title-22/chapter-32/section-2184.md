@@ -3,9 +3,9 @@ title: "Section 2184 - Trade credit insurance program for Central America"
 usc_title: 22
 usc_section: "2184"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2184"
-generated_at: "2026-12-27T14:20:52.079Z"
+generated_at: "2026-12-27T14:22:09.944Z"
 status: "active"
 ---
 

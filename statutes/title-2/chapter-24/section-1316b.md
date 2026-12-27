@@ -3,9 +3,9 @@ title: "Section 1316b - Rights and protections relating to criminal history inqu
 usc_title: 2
 usc_section: "1316b"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1316b"
-generated_at: "2026-12-27T14:20:27.024Z"
+generated_at: "2026-12-27T14:21:45.123Z"
 status: "active"
 ---
 

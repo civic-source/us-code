@@ -3,9 +3,9 @@ title: "Section 2436 - Regulations"
 usc_title: 16
 usc_section: "2436"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2436"
-generated_at: "2026-12-27T14:20:45.977Z"
+generated_at: "2026-12-27T14:22:05.192Z"
 status: "active"
 ---
 

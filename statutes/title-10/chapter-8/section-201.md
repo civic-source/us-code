@@ -3,9 +3,9 @@ title: "Section 201 - Certain intelligence officials: consultation and concurren
 usc_title: 10
 usc_section: "201"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 201"
-generated_at: "2026-12-27T14:20:34.821Z"
+generated_at: "2026-12-27T14:21:52.838Z"
 status: "active"
 ---
 

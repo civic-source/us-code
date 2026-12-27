@@ -3,9 +3,9 @@ title: "Section 6225 - Notice to congressional committees of certain security an
 usc_title: 10
 usc_section: "6225"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6225"
-generated_at: "2026-12-27T14:20:35.632Z"
+generated_at: "2026-12-27T14:21:53.630Z"
 status: "active"
 ---
 

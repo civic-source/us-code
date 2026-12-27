@@ -3,9 +3,9 @@ title: "Section 101 - Commencement of term of office"
 usc_title: 3
 usc_section: "101"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 101"
-generated_at: "2026-12-27T14:20:26.412Z"
+generated_at: "2026-12-27T14:21:44.494Z"
 status: "active"
 ---
 

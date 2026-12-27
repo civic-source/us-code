@@ -3,9 +3,9 @@ title: "Section 2339a - Cooperative agreements with Indian tribes"
 usc_title: 33
 usc_section: "2339a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2339a"
-generated_at: "2026-12-27T14:21:00.900Z"
+generated_at: "2026-12-27T14:22:19.612Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9544 - Performance of duties"
 usc_title: 20
 usc_section: "9544"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9544"
-generated_at: "2026-12-27T14:20:47.434Z"
+generated_at: "2026-12-27T14:22:03.369Z"
 status: "active"
 ---
 

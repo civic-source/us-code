@@ -3,9 +3,9 @@ title: "Section 104 - Units: location; organization; command"
 usc_title: 32
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 104"
-generated_at: "2026-12-27T14:20:59.945Z"
+generated_at: "2026-12-27T14:22:18.265Z"
 status: "active"
 ---
 

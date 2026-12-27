@@ -3,9 +3,9 @@ title: "Section 6402 - Definitions"
 usc_title: 7
 usc_section: "6402"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6402"
-generated_at: "2026-12-27T14:20:32.034Z"
+generated_at: "2026-12-27T14:21:49.633Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2394 - Voluntary selection and participation"
 usc_title: 20
 usc_section: "2394"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2394"
-generated_at: "2026-12-27T14:20:47.280Z"
+generated_at: "2026-12-27T14:22:03.207Z"
 status: "active"
 ---
 

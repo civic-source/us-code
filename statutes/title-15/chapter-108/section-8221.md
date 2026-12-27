@@ -3,9 +3,9 @@ title: "Section 8221 - Regulation of credit for reinsurance and reinsurance agre
 usc_title: 15
 usc_section: "8221"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8221"
-generated_at: "2026-12-27T14:20:39.522Z"
+generated_at: "2026-12-27T14:21:58.841Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1441 - Benefits under certain terminated plans"
 usc_title: 29
 usc_section: "1441"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1441"
-generated_at: "2026-12-27T14:20:55.321Z"
+generated_at: "2026-12-27T14:22:13.385Z"
 status: "active"
 ---
 

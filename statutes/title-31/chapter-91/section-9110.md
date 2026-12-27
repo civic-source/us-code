@@ -3,9 +3,9 @@ title: "Section 9110 - Standards for depository institutions holding securities 
 usc_title: 31
 usc_section: "9110"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9110"
-generated_at: "2026-12-27T14:21:01.598Z"
+generated_at: "2026-12-27T14:22:18.847Z"
 status: "active"
 ---
 

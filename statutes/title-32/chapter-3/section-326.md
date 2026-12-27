@@ -3,9 +3,9 @@ title: "Section 326 - Courts-martial of National Guard not in Federal service: c
 usc_title: 32
 usc_section: "326"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 326"
-generated_at: "2026-12-27T14:20:59.955Z"
+generated_at: "2026-12-27T14:22:18.275Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50 - Other special rules"
 usc_title: 26
 usc_section: "50"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 50"
-generated_at: "2026-12-27T14:20:57.673Z"
+generated_at: "2026-12-27T14:22:15.770Z"
 status: "active"
 ---
 

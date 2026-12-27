@@ -3,9 +3,9 @@ title: "Section 2270 - Subsurface drain systems research and development"
 usc_title: 33
 usc_section: "2270"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2270"
-generated_at: "2026-12-27T14:21:00.880Z"
+generated_at: "2026-12-27T14:22:19.589Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 290b - Authorization of appropriations; payment of salaries and 
 usc_title: 22
 usc_section: "290b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 290b"
-generated_at: "2026-12-27T14:20:51.959Z"
+generated_at: "2026-12-27T14:22:09.828Z"
 status: "active"
 ---
 

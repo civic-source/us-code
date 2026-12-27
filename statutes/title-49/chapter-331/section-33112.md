@@ -3,9 +3,9 @@ title: "Section 33112 - Repealed. Pub. L. 112–141, div. C, title I, § 31313(2
 usc_title: 49
 usc_section: "33112"
 chapter: 331
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 33112"
-generated_at: "2026-12-27T14:21:20.442Z"
+generated_at: "2026-12-27T14:22:41.785Z"
 status: "repealed"
 ---
 

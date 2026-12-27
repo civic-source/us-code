@@ -3,9 +3,9 @@ title: "Section 7251 - Status"
 usc_title: 38
 usc_section: "7251"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7251"
-generated_at: "2026-12-27T14:21:05.056Z"
+generated_at: "2026-12-27T14:22:23.337Z"
 status: "active"
 ---
 

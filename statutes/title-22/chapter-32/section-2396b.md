@@ -3,9 +3,9 @@ title: "Section 2396b - USAID Buying Power Maintenance Account"
 usc_title: 22
 usc_section: "2396b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2396b"
-generated_at: "2026-12-27T14:20:52.150Z"
+generated_at: "2026-12-27T14:22:10.013Z"
 status: "active"
 ---
 

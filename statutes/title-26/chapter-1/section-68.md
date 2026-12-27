@@ -3,9 +3,9 @@ title: "Section 68 - Overall limitation on itemized deductions"
 usc_title: 26
 usc_section: "68"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 68"
-generated_at: "2026-12-27T14:20:57.697Z"
+generated_at: "2026-12-27T14:22:15.796Z"
 status: "active"
 ---
 

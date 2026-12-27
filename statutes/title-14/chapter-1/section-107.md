@@ -3,9 +3,9 @@ title: "Section 107 - Automatic execution of conforming changes"
 usc_title: 14
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 107"
-generated_at: "2026-12-27T14:20:37.681Z"
+generated_at: "2026-12-27T14:21:55.373Z"
 status: "active"
 ---
 

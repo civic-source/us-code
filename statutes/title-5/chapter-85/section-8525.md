@@ -3,9 +3,9 @@ title: "Section 8525 - Effect on other statutes"
 usc_title: 5
 usc_section: "8525"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8525"
-generated_at: "2026-12-27T14:20:28.312Z"
+generated_at: "2026-12-27T14:21:46.429Z"
 status: "active"
 ---
 

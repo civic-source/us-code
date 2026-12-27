@@ -3,9 +3,9 @@ title: "Section 3 - Queens County, New York"
 usc_title: 33
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3"
-generated_at: "2026-12-27T14:21:00.684Z"
+generated_at: "2026-12-27T14:22:19.369Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15109 - Other administrative authorities"
 usc_title: 10
 usc_section: "15109"
 chapter: 1413
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 15109"
-generated_at: "2026-12-27T14:20:35.920Z"
+generated_at: "2026-12-27T14:21:53.915Z"
 status: "active"
 ---
 

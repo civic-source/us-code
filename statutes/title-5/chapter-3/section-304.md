@@ -3,9 +3,9 @@ title: "Section 304 - Subpenas"
 usc_title: 5
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 304"
-generated_at: "2026-12-27T14:20:27.918Z"
+generated_at: "2026-12-27T14:21:46.036Z"
 status: "active"
 ---
 

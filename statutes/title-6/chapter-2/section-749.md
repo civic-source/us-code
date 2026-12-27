@@ -3,9 +3,9 @@ title: "Section 749 - Comprehensive assessment system"
 usc_title: 6
 usc_section: "749"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 749"
-generated_at: "2026-12-27T14:20:29.890Z"
+generated_at: "2026-12-27T14:21:48.017Z"
 status: "active"
 ---
 

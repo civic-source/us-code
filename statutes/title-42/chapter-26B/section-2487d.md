@@ -3,9 +3,9 @@ title: "Section 2487d - Repealed. Pub. L. 105–362, title XI, § 1101(g), Nov. 
 usc_title: 42
 usc_section: "2487d"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2487d"
-generated_at: "2026-12-27T14:21:14.280Z"
+generated_at: "2026-12-27T14:22:35.602Z"
 status: "repealed"
 ---
 

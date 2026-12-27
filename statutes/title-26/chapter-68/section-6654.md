@@ -3,9 +3,9 @@ title: "Section 6654 - Failure by individual to pay estimated income tax"
 usc_title: 26
 usc_section: "6654"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6654"
-generated_at: "2026-12-27T14:20:58.631Z"
+generated_at: "2026-12-27T14:22:16.760Z"
 status: "active"
 ---
 

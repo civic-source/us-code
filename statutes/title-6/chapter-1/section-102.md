@@ -3,9 +3,9 @@ title: "Section 102 - Construction; severability"
 usc_title: 6
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:29.785Z"
+generated_at: "2026-12-27T14:21:47.920Z"
 status: "active"
 ---
 

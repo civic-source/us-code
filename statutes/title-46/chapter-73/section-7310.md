@@ -3,9 +3,9 @@ title: "Section 7310 - Able seamen—offshore supply vessels"
 usc_title: 46
 usc_section: "7310"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 7310"
-generated_at: "2026-12-27T14:21:18.882Z"
+generated_at: "2026-12-27T14:22:40.195Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 187 - Assignment or subletting of leases; relinquishment of righ
 usc_title: 30
 usc_section: "187"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 187"
-generated_at: "2026-12-27T14:20:54.582Z"
+generated_at: "2026-12-27T14:22:11.917Z"
 status: "active"
 ---
 

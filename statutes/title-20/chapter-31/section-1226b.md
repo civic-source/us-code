@@ -3,9 +3,9 @@ title: "Section 1226b - Responsibility of States to furnish information"
 usc_title: 20
 usc_section: "1226b"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1226b"
-generated_at: "2026-12-27T14:20:47.230Z"
+generated_at: "2026-12-27T14:22:03.155Z"
 status: "active"
 ---
 

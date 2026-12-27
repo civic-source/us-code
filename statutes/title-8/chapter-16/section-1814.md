@@ -3,9 +3,9 @@ title: "Section 1814 - Fee for aliens ordered removed in absentia"
 usc_title: 8
 usc_section: "1814"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1814"
-generated_at: "2026-12-27T14:20:30.420Z"
+generated_at: "2026-12-27T14:21:50.483Z"
 status: "active"
 ---
 

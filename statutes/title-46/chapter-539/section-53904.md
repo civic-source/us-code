@@ -3,9 +3,9 @@ title: "Section 53904 - Liability insurance for persons involved in war or defen
 usc_title: 46
 usc_section: "53904"
 chapter: 539
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53904"
-generated_at: "2026-12-27T14:21:19.003Z"
+generated_at: "2026-12-27T14:22:40.317Z"
 status: "active"
 ---
 

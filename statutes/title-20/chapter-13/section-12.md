@@ -3,9 +3,9 @@ title: "Section 12 - Repealed. Pub. L. 93–380, title I, § 101(a)(4)(B), Aug. 
 usc_title: 20
 usc_section: "12"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 12"
-generated_at: "2026-12-27T14:20:47.021Z"
+generated_at: "2026-12-27T14:22:02.921Z"
 status: "repealed"
 ---
 

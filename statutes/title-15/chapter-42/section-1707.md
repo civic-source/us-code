@@ -3,9 +3,9 @@ title: "Section 1707 - Property report"
 usc_title: 15
 usc_section: "1707"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1707"
-generated_at: "2026-12-27T14:20:39.354Z"
+generated_at: "2026-12-27T14:21:58.676Z"
 status: "active"
 ---
 

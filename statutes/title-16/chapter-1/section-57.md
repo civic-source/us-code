@@ -3,9 +3,9 @@ title: "Section 57 - Acquired lands to be made part of Mojave National Preserve"
 usc_title: 16
 usc_section: "57"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 57"
-generated_at: "2026-12-27T14:20:45.500Z"
+generated_at: "2026-12-27T14:22:04.690Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 151709 - Civil action by Attorney General for equitable relief"
 usc_title: 36
 usc_section: "151709"
 chapter: 1517
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 151709"
-generated_at: "2026-12-27T14:21:03.931Z"
+generated_at: "2026-12-27T14:22:21.765Z"
 status: "active"
 ---
 

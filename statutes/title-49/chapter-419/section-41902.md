@@ -3,9 +3,9 @@ title: "Section 41902 - Schedules for certain transportation of mail"
 usc_title: 49
 usc_section: "41902"
 chapter: 419
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41902"
-generated_at: "2026-12-27T14:21:20.516Z"
+generated_at: "2026-12-27T14:22:41.861Z"
 status: "active"
 ---
 

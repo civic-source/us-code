@@ -3,9 +3,9 @@ title: "Section 505 - State planning and research"
 usc_title: 23
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 505"
-generated_at: "2026-12-27T14:20:49.967Z"
+generated_at: "2026-12-27T14:22:07.728Z"
 status: "active"
 ---
 

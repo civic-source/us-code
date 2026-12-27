@@ -3,9 +3,9 @@ title: "Section 50902 - Best practices and support"
 usc_title: 34
 usc_section: "50902"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 50902"
-generated_at: "2026-12-27T14:21:02.096Z"
+generated_at: "2026-12-27T14:22:20.183Z"
 status: "active"
 ---
 

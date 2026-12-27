@@ -3,9 +3,9 @@ title: "Section 15095 - Designation of the lead entity"
 usc_title: 42
 usc_section: "15095"
 chapter: 144
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15095"
-generated_at: "2026-12-27T14:21:15.056Z"
+generated_at: "2026-12-27T14:22:36.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3746 - Promotion; acceptance; oath of office"
 usc_title: 14
 usc_section: "3746"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3746"
-generated_at: "2026-12-27T14:20:37.758Z"
+generated_at: "2026-12-27T14:21:55.445Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2242 - Identification of countries that deny adequate protection
 usc_title: 19
 usc_section: "2242"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2242"
-generated_at: "2026-12-27T14:20:44.052Z"
+generated_at: "2026-12-27T14:22:00.932Z"
 status: "active"
 ---
 

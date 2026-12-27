@@ -3,9 +3,9 @@ title: "Section 321 - Post-grant review"
 usc_title: 35
 usc_section: "321"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 321"
-generated_at: "2026-12-27T14:21:00.132Z"
+generated_at: "2026-12-27T14:22:18.182Z"
 status: "active"
 ---
 

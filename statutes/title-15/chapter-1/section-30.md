@@ -3,9 +3,9 @@ title: "Section 30 - Repealed. Pub. L. 107–273, div. C, title IV, § 14102(f),
 usc_title: 15
 usc_section: "30"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 30"
-generated_at: "2026-12-27T14:20:38.956Z"
+generated_at: "2026-12-27T14:21:58.290Z"
 status: "repealed"
 ---
 

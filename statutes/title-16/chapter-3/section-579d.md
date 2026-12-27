@@ -3,9 +3,9 @@ title: "Section 579d - Indirect expenditures; future budget justifications"
 usc_title: 16
 usc_section: "579d"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 579d"
-generated_at: "2026-12-27T14:20:45.684Z"
+generated_at: "2026-12-27T14:22:04.875Z"
 status: "active"
 ---
 

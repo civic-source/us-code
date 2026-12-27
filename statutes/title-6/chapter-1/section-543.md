@@ -3,9 +3,9 @@ title: "Section 543 - Review of congressional committee structures"
 usc_title: 6
 usc_section: "543"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 543"
-generated_at: "2026-12-27T14:20:29.859Z"
+generated_at: "2026-12-27T14:21:47.988Z"
 status: "active"
 ---
 

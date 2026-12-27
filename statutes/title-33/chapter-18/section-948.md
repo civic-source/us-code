@@ -3,9 +3,9 @@ title: "Section 948 - Laws inapplicable"
 usc_title: 33
 usc_section: "948"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 948"
-generated_at: "2026-12-27T14:21:00.769Z"
+generated_at: "2026-12-27T14:22:19.459Z"
 status: "active"
 ---
 

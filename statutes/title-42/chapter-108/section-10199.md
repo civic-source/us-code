@@ -3,9 +3,9 @@ title: "Section 10199 - Payments to States and Indian tribes"
 usc_title: 42
 usc_section: "10199"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10199"
-generated_at: "2026-12-27T14:21:14.891Z"
+generated_at: "2026-12-27T14:22:36.209Z"
 status: "active"
 ---
 

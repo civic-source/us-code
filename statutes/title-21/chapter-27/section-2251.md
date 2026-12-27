@@ -3,9 +3,9 @@ title: "Section 2251 - Jurisdiction; authorities"
 usc_title: 21
 usc_section: "2251"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2251"
-generated_at: "2026-12-27T14:20:49.540Z"
+generated_at: "2026-12-27T14:22:08.452Z"
 status: "active"
 ---
 

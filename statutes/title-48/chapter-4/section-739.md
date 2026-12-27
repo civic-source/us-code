@@ -3,9 +3,9 @@ title: "Section 739 - Duties on foreign imports; books and pamphlets in English 
 usc_title: 48
 usc_section: "739"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 739"
-generated_at: "2026-12-27T14:21:18.267Z"
+generated_at: "2026-12-27T14:22:39.635Z"
 status: "active"
 ---
 

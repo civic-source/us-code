@@ -3,9 +3,9 @@ title: "Section 422 - Retention for United States of defense articles procured f
 usc_title: 22
 usc_section: "422"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 422"
-generated_at: "2026-12-27T14:20:51.974Z"
+generated_at: "2026-12-27T14:22:09.840Z"
 status: "active"
 ---
 

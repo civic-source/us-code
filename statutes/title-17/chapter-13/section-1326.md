@@ -3,9 +3,9 @@ title: "Section 1326 - Penalty for false marking"
 usc_title: 17
 usc_section: "1326"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1326"
-generated_at: "2026-12-27T14:20:43.282Z"
+generated_at: "2026-12-27T14:22:00.211Z"
 status: "active"
 ---
 

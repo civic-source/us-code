@@ -3,9 +3,9 @@ title: "Section 2172 - Renumbered § 16302]"
 usc_title: 10
 usc_section: "2172"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2172"
-generated_at: "2026-12-27T14:20:35.265Z"
+generated_at: "2026-12-27T14:21:53.269Z"
 status: "renumbered"
 ---
 

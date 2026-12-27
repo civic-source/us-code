@@ -3,9 +3,9 @@ title: "Section 8704 - Group insurance; amounts"
 usc_title: 5
 usc_section: "8704"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8704"
-generated_at: "2026-12-27T14:20:28.315Z"
+generated_at: "2026-12-27T14:21:46.431Z"
 status: "active"
 ---
 

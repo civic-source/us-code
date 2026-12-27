@@ -3,9 +3,9 @@ title: "Section 8 - Performance measures"
 usc_title: 22
 usc_section: "8"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8"
-generated_at: "2026-12-27T14:20:51.969Z"
+generated_at: "2026-12-27T14:22:09.835Z"
 status: "active"
 ---
 

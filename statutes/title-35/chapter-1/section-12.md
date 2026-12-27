@@ -3,9 +3,9 @@ title: "Section 12 - Copies of patents and applications for public libraries"
 usc_title: 35
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 12"
-generated_at: "2026-12-27T14:21:00.095Z"
+generated_at: "2026-12-27T14:22:18.147Z"
 status: "active"
 ---
 

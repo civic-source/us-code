@@ -3,9 +3,9 @@ title: "Section 5335 - National transit database"
 usc_title: 49
 usc_section: "5335"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5335"
-generated_at: "2026-12-27T14:21:20.228Z"
+generated_at: "2026-12-27T14:22:41.571Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2715 - Subpoena and deposition authority"
 usc_title: 25
 usc_section: "2715"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2715"
-generated_at: "2026-12-27T14:20:50.535Z"
+generated_at: "2026-12-27T14:22:07.252Z"
 status: "active"
 ---
 

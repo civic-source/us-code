@@ -3,9 +3,9 @@ title: "Section 2203 - Report on previous transfers"
 usc_title: 50
 usc_section: "2203"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2203"
-generated_at: "2026-12-27T14:21:21.580Z"
+generated_at: "2026-12-27T14:22:38.746Z"
 status: "active"
 ---
 

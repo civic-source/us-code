@@ -3,9 +3,9 @@ title: "Section 1251 - Definitions"
 usc_title: 16
 usc_section: "1251"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1251"
-generated_at: "2026-12-27T14:20:45.853Z"
+generated_at: "2026-12-27T14:22:05.048Z"
 status: "active"
 ---
 

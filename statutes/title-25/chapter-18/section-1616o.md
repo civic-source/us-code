@@ -3,9 +3,9 @@ title: "Section 1616o - University of South Dakota pilot program"
 usc_title: 25
 usc_section: "1616o"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1616o"
-generated_at: "2026-12-27T14:20:50.473Z"
+generated_at: "2026-12-27T14:22:07.191Z"
 status: "active"
 ---
 

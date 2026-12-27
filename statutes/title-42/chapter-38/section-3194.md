@@ -3,9 +3,9 @@ title: "Section 3194 - Administration, operation, and maintenance"
 usc_title: 42
 usc_section: "3194"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3194"
-generated_at: "2026-12-27T14:21:14.356Z"
+generated_at: "2026-12-27T14:22:35.680Z"
 status: "active"
 ---
 

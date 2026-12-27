@@ -3,9 +3,9 @@ title: "Section 6264 - Repealed. Pub. L. 106–469, title I, § 104(1), Nov. 9, 
 usc_title: 42
 usc_section: "6264"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6264"
-generated_at: "2026-12-27T14:21:14.571Z"
+generated_at: "2026-12-27T14:22:35.899Z"
 status: "repealed"
 ---
 

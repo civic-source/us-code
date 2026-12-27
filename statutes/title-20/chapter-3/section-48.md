@@ -3,9 +3,9 @@ title: "Section 48 - Salary and removal of Secretary and assistants"
 usc_title: 20
 usc_section: "48"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 48"
-generated_at: "2026-12-27T14:20:46.993Z"
+generated_at: "2026-12-27T14:22:02.888Z"
 status: "active"
 ---
 

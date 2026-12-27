@@ -3,9 +3,9 @@ title: "Section 359 - Rules and regulations"
 usc_title: 30
 usc_section: "359"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 359"
-generated_at: "2026-12-27T14:20:54.594Z"
+generated_at: "2026-12-27T14:22:11.929Z"
 status: "active"
 ---
 

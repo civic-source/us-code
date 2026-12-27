@@ -3,9 +3,9 @@ title: "Section 239 - National security space programs: major force program and 
 usc_title: 10
 usc_section: "239"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 239"
-generated_at: "2026-12-27T14:20:34.829Z"
+generated_at: "2026-12-27T14:21:52.859Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 321 - Repealed. Oct. 25, 1951, ch. 562, § 1(15), 65 Stat. 638"
 usc_title: 15
 usc_section: "321"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 321"
-generated_at: "2026-12-27T14:20:39.111Z"
+generated_at: "2026-12-27T14:21:58.444Z"
 status: "repealed"
 ---
 

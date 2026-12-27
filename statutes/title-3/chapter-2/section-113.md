@@ -3,9 +3,9 @@ title: "Section 113 - Personnel report"
 usc_title: 3
 usc_section: "113"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 113"
-generated_at: "2026-12-27T14:20:26.424Z"
+generated_at: "2026-12-27T14:21:44.500Z"
 status: "active"
 ---
 

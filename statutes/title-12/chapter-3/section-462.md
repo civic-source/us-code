@@ -3,9 +3,9 @@ title: "Section 462 - Omitted"
 usc_title: 12
 usc_section: "462"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 462"
-generated_at: "2026-12-27T14:20:40.645Z"
+generated_at: "2026-12-27T14:21:56.749Z"
 status: "omitted"
 ---
 

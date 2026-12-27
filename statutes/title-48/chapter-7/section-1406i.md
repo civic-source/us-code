@@ -3,9 +3,9 @@ title: "Section 1406i - Taxes and fees; power to assess and collect; ports of en
 usc_title: 48
 usc_section: "1406i"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1406i"
-generated_at: "2026-12-27T14:21:18.278Z"
+generated_at: "2026-12-27T14:22:39.651Z"
 status: "active"
 ---
 

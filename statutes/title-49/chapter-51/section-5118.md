@@ -3,9 +3,9 @@ title: "Section 5118 - Hazardous material technical assessment, research and dev
 usc_title: 49
 usc_section: "5118"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5118"
-generated_at: "2026-12-27T14:21:20.185Z"
+generated_at: "2026-12-27T14:22:41.525Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 122 - Confidential status of applications; publication of patent
 usc_title: 35
 usc_section: "122"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 122"
-generated_at: "2026-12-27T14:21:00.113Z"
+generated_at: "2026-12-27T14:22:18.163Z"
 status: "active"
 ---
 

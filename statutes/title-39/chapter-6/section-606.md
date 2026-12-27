@@ -3,9 +3,9 @@ title: "Section 606 - Disposition of seized mail"
 usc_title: 39
 usc_section: "606"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 606"
-generated_at: "2026-12-27T14:21:05.294Z"
+generated_at: "2026-12-27T14:22:24.262Z"
 status: "active"
 ---
 

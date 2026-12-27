@@ -3,9 +3,9 @@ title: "Section 3329 - Intelligence community contracting"
 usc_title: 50
 usc_section: "3329"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3329"
-generated_at: "2026-12-27T14:21:21.675Z"
+generated_at: "2026-12-27T14:22:38.847Z"
 status: "active"
 ---
 

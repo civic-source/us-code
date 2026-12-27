@@ -3,9 +3,9 @@ title: "Section 725 - Interim agreements"
 usc_title: 45
 usc_section: "725"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 725"
-generated_at: "2026-12-27T14:21:16.367Z"
+generated_at: "2026-12-27T14:22:29.257Z"
 status: "active"
 ---
 

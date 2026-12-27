@@ -3,9 +3,9 @@ title: "Section 1645l - Authorization of appropriations"
 usc_title: 22
 usc_section: "1645l"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1645l"
-generated_at: "2026-12-27T14:20:52.014Z"
+generated_at: "2026-12-27T14:22:09.879Z"
 status: "active"
 ---
 

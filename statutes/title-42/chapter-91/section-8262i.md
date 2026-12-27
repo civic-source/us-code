@@ -3,9 +3,9 @@ title: "Section 8262i - United States Postal Service energy management report"
 usc_title: 42
 usc_section: "8262i"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8262i"
-generated_at: "2026-12-27T14:21:14.793Z"
+generated_at: "2026-12-27T14:22:36.110Z"
 status: "active"
 ---
 

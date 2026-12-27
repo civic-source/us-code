@@ -3,9 +3,9 @@ title: "Section 351 - Adulterated drugs and devices"
 usc_title: 21
 usc_section: "351"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 351"
-generated_at: "2026-12-27T14:20:49.339Z"
+generated_at: "2026-12-27T14:22:08.249Z"
 status: "active"
 ---
 

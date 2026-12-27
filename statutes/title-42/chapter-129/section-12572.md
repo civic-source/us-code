@@ -3,9 +3,9 @@ title: "Section 12572 - National service programs eligible for program assistanc
 usc_title: 42
 usc_section: "12572"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12572"
-generated_at: "2026-12-27T14:21:14.965Z"
+generated_at: "2026-12-27T14:22:36.284Z"
 status: "active"
 ---
 

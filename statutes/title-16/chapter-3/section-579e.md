@@ -3,9 +3,9 @@ title: "Section 579e - Forest service budget restructure"
 usc_title: 16
 usc_section: "579e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 579e"
-generated_at: "2026-12-27T14:20:45.684Z"
+generated_at: "2026-12-27T14:22:04.875Z"
 status: "active"
 ---
 

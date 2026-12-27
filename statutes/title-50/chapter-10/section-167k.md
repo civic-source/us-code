@@ -3,9 +3,9 @@ title: "Section 167k - Violations; penalties"
 usc_title: 50
 usc_section: "167k"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 167k"
-generated_at: "2026-12-27T14:21:21.480Z"
+generated_at: "2026-12-27T14:22:38.640Z"
 status: "active"
 ---
 

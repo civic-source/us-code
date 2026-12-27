@@ -3,9 +3,9 @@ title: "Section 20124 - Enhancing culturally specific services for victims of do
 usc_title: 34
 usc_section: "20124"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20124"
-generated_at: "2026-12-27T14:21:02.042Z"
+generated_at: "2026-12-27T14:22:20.131Z"
 status: "active"
 ---
 

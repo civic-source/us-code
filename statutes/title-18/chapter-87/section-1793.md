@@ -3,9 +3,9 @@ title: "Section 1793 - Trespass on Bureau of Prisons reservations and land"
 usc_title: 18
 usc_section: "1793"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1793"
-generated_at: "2026-12-27T14:20:42.957Z"
+generated_at: "2026-12-27T14:22:01.743Z"
 status: "active"
 ---
 

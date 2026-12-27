@@ -3,9 +3,9 @@ title: "Section 629 - Omitted"
 usc_title: 6
 usc_section: "629"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 629"
-generated_at: "2026-12-27T14:20:29.870Z"
+generated_at: "2026-12-27T14:21:47.998Z"
 status: "omitted"
 ---
 

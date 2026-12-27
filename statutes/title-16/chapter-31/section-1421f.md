@@ -3,9 +3,9 @@ title: "Section 1421f - National Marine Mammal Tissue Bank and tissue analysis"
 usc_title: 16
 usc_section: "1421f"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1421f"
-generated_at: "2026-12-27T14:20:45.888Z"
+generated_at: "2026-12-27T14:22:05.084Z"
 status: "active"
 ---
 

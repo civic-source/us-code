@@ -3,9 +3,9 @@ title: "Section 2426 - Title to newly constructed facilities"
 usc_title: 43
 usc_section: "2426"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2426"
-generated_at: "2026-12-27T14:21:16.026Z"
+generated_at: "2026-12-27T14:22:29.085Z"
 status: "active"
 ---
 

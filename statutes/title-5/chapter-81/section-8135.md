@@ -3,9 +3,9 @@ title: "Section 8135 - Lump-sum payment"
 usc_title: 5
 usc_section: "8135"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8135"
-generated_at: "2026-12-27T14:20:28.226Z"
+generated_at: "2026-12-27T14:21:46.348Z"
 status: "active"
 ---
 

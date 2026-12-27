@@ -3,9 +3,9 @@ title: "Section 3610 - Relationship of statutory provisions to State and local l
 usc_title: 15
 usc_section: "3610"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3610"
-generated_at: "2026-12-27T14:20:39.433Z"
+generated_at: "2026-12-27T14:21:58.752Z"
 status: "active"
 ---
 

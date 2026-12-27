@@ -3,9 +3,9 @@ title: "Section 1901 - Establishment; officer appointments"
 usc_title: 2
 usc_section: "1901"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1901"
-generated_at: "2026-12-27T14:20:27.047Z"
+generated_at: "2026-12-27T14:21:45.149Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1302f - Stormwater infrastructure technology"
 usc_title: 33
 usc_section: "1302f"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1302f"
-generated_at: "2026-12-27T14:21:00.804Z"
+generated_at: "2026-12-27T14:22:19.495Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 139K - Scholarships for qualified elementary or secondary educat
 usc_title: 26
 usc_section: "139K"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 139K"
-generated_at: "2026-12-27T14:20:57.746Z"
+generated_at: "2026-12-27T14:22:15.846Z"
 status: "active"
 ---
 

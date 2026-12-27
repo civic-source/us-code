@@ -3,9 +3,9 @@ title: "Section 1622 - National emergencies"
 usc_title: 50
 usc_section: "1622"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1622"
-generated_at: "2026-12-27T14:21:21.514Z"
+generated_at: "2026-12-27T14:22:38.670Z"
 status: "active"
 ---
 

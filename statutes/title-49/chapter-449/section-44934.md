@@ -3,9 +3,9 @@ title: "Section 44934 - Foreign Security Liaison Officers"
 usc_title: 49
 usc_section: "44934"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44934"
-generated_at: "2026-12-27T14:21:20.618Z"
+generated_at: "2026-12-27T14:22:41.967Z"
 status: "active"
 ---
 

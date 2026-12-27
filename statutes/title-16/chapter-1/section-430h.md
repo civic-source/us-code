@@ -3,9 +3,9 @@ title: "Section 430h - Vicksburg National Military Park"
 usc_title: 16
 usc_section: "430h"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430h"
-generated_at: "2026-12-27T14:20:45.539Z"
+generated_at: "2026-12-27T14:22:04.729Z"
 status: "active"
 ---
 

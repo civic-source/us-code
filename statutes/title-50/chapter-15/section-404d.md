@@ -3,9 +3,9 @@ title: "Section 404d - Transferred"
 usc_title: 50
 usc_section: "404d"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 404d"
-generated_at: "2026-12-27T14:21:21.486Z"
+generated_at: "2026-12-27T14:22:38.646Z"
 status: "transferred"
 ---
 

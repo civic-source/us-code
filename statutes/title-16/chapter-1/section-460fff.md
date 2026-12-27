@@ -3,9 +3,9 @@ title: "Section 460fff - Establishment"
 usc_title: 16
 usc_section: "460fff"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460fff"
-generated_at: "2026-12-27T14:20:45.616Z"
+generated_at: "2026-12-27T14:22:04.804Z"
 status: "active"
 ---
 

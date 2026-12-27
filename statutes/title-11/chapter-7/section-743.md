@@ -3,9 +3,9 @@ title: "Section 743 - Notice"
 usc_title: 11
 usc_section: "743"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 743"
-generated_at: "2026-12-27T14:20:37.441Z"
+generated_at: "2026-12-27T14:21:55.724Z"
 status: "active"
 ---
 

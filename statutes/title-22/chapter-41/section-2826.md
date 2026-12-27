@@ -3,9 +3,9 @@ title: "Section 2826 - Omitted"
 usc_title: 22
 usc_section: "2826"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2826"
-generated_at: "2026-12-27T14:20:52.271Z"
+generated_at: "2026-12-27T14:22:10.122Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2665b - Veterans Innovation Partnership Fellowship Program"
 usc_title: 22
 usc_section: "2665b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2665b"
-generated_at: "2026-12-27T14:20:52.219Z"
+generated_at: "2026-12-27T14:22:10.068Z"
 status: "active"
 ---
 

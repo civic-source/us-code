@@ -3,9 +3,9 @@ title: "Section 3797ee - Transferred"
 usc_title: 42
 usc_section: "3797ee"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3797ee"
-generated_at: "2026-12-27T14:21:14.393Z"
+generated_at: "2026-12-27T14:22:35.714Z"
 status: "transferred"
 ---
 

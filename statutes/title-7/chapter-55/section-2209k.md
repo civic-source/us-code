@@ -3,9 +3,9 @@ title: "Section 2209k - Prohibition on payments to fossil fuel refiners and impo
 usc_title: 7
 usc_section: "2209k"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2209k"
-generated_at: "2026-12-27T14:20:31.841Z"
+generated_at: "2026-12-27T14:21:49.529Z"
 status: "active"
 ---
 

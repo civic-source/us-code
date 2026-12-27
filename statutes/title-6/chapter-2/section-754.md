@@ -3,9 +3,9 @@ title: "Section 754 - Use of existing resources"
 usc_title: 6
 usc_section: "754"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 754"
-generated_at: "2026-12-27T14:20:29.890Z"
+generated_at: "2026-12-27T14:21:48.018Z"
 status: "active"
 ---
 

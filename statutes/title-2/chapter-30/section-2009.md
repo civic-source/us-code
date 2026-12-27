@@ -3,9 +3,9 @@ title: "Section 2009 - Assignment of rooms to Commissioner from Puerto Rico"
 usc_title: 2
 usc_section: "2009"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2009"
-generated_at: "2026-12-27T14:20:27.059Z"
+generated_at: "2026-12-27T14:21:45.160Z"
 status: "active"
 ---
 

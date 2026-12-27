@@ -3,9 +3,9 @@ title: "Section 653 - Disbursing officer misusing public funds"
 usc_title: 18
 usc_section: "653"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 653"
-generated_at: "2026-12-27T14:20:42.876Z"
+generated_at: "2026-12-27T14:22:01.663Z"
 status: "active"
 ---
 

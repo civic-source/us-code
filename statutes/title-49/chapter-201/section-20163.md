@@ -3,9 +3,9 @@ title: "Section 20163 - Certification of train conductors"
 usc_title: 49
 usc_section: "20163"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20163"
-generated_at: "2026-12-27T14:21:20.305Z"
+generated_at: "2026-12-27T14:22:41.646Z"
 status: "active"
 ---
 

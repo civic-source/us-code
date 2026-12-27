@@ -3,9 +3,9 @@ title: "Section 1706 - High Intensity Drug Trafficking Areas Program"
 usc_title: 21
 usc_section: "1706"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1706"
-generated_at: "2026-12-27T14:20:49.531Z"
+generated_at: "2026-12-27T14:22:08.443Z"
 status: "active"
 ---
 

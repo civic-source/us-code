@@ -3,9 +3,9 @@ title: "Section 153508 - Principal office and location of activities and gardens
 usc_title: 36
 usc_section: "153508"
 chapter: 1535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153508"
-generated_at: "2026-12-27T14:21:03.942Z"
+generated_at: "2026-12-27T14:22:21.775Z"
 status: "active"
 ---
 

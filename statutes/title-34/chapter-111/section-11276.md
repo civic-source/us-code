@@ -3,9 +3,9 @@ title: "Section 11276 - Consolidated review of applications"
 usc_title: 34
 usc_section: "11276"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11276"
-generated_at: "2026-12-27T14:21:02.002Z"
+generated_at: "2026-12-27T14:22:20.091Z"
 status: "active"
 ---
 

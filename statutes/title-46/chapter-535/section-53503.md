@@ -3,9 +3,9 @@ title: "Section 53503 - Establishing a capital construction fund"
 usc_title: 46
 usc_section: "53503"
 chapter: 535
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53503"
-generated_at: "2026-12-27T14:21:18.988Z"
+generated_at: "2026-12-27T14:22:40.303Z"
 status: "active"
 ---
 

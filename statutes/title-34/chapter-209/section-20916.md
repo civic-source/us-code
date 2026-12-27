@@ -3,9 +3,9 @@ title: "Section 20916 - Direction to the Attorney General"
 usc_title: 34
 usc_section: "20916"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20916"
-generated_at: "2026-12-27T14:21:02.059Z"
+generated_at: "2026-12-27T14:22:20.146Z"
 status: "active"
 ---
 

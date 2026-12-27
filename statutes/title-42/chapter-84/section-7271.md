@@ -3,9 +3,9 @@ title: "Section 7271 - Transferred"
 usc_title: 42
 usc_section: "7271"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7271"
-generated_at: "2026-12-27T14:21:14.669Z"
+generated_at: "2026-12-27T14:22:35.999Z"
 status: "transferred"
 ---
 

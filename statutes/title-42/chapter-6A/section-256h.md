@@ -3,9 +3,9 @@ title: "Section 256h - Program of payments to teaching health centers that opera
 usc_title: 42
 usc_section: "256h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 256h"
-generated_at: "2026-12-27T14:21:12.943Z"
+generated_at: "2026-12-27T14:22:34.117Z"
 status: "active"
 ---
 

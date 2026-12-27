@@ -3,9 +3,9 @@ title: "Section 893a - Art. 93a. Prohibited activities with military recruit or 
 usc_title: 10
 usc_section: "893a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 893a"
-generated_at: "2026-12-27T14:20:34.984Z"
+generated_at: "2026-12-27T14:21:53.004Z"
 status: "active"
 ---
 

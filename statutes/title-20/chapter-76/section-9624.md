@@ -3,9 +3,9 @@ title: "Section 9624 - Authorization of appropriations"
 usc_title: 20
 usc_section: "9624"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9624"
-generated_at: "2026-12-27T14:20:47.441Z"
+generated_at: "2026-12-27T14:22:03.374Z"
 status: "active"
 ---
 

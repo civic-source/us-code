@@ -3,9 +3,9 @@ title: "Section 5404 - Good Neighbor Environmental Board"
 usc_title: 7
 usc_section: "5404"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5404"
-generated_at: "2026-12-27T14:20:31.918Z"
+generated_at: "2026-12-27T14:21:49.607Z"
 status: "active"
 ---
 

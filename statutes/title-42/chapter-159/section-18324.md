@@ -3,9 +3,9 @@ title: "Section 18324 - Utilization of existing workforce and assets in developm
 usc_title: 42
 usc_section: "18324"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18324"
-generated_at: "2026-12-27T14:21:15.165Z"
+generated_at: "2026-12-27T14:22:36.487Z"
 status: "active"
 ---
 

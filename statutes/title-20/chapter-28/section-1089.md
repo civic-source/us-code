@@ -3,9 +3,9 @@ title: "Section 1089 - Master calendar"
 usc_title: 20
 usc_section: "1089"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1089"
-generated_at: "2026-12-27T14:20:47.168Z"
+generated_at: "2026-12-27T14:22:03.071Z"
 status: "active"
 ---
 

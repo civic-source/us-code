@@ -3,9 +3,9 @@ title: "Section 1392 - Monitoring ocean soundscapes"
 usc_title: 16
 usc_section: "1392"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1392"
-generated_at: "2026-12-27T14:20:45.884Z"
+generated_at: "2026-12-27T14:22:05.080Z"
 status: "active"
 ---
 

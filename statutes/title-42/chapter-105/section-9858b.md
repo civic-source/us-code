@@ -3,9 +3,9 @@ title: "Section 9858b - Lead agency"
 usc_title: 42
 usc_section: "9858b"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9858b"
-generated_at: "2026-12-27T14:21:14.867Z"
+generated_at: "2026-12-27T14:22:36.185Z"
 status: "active"
 ---
 

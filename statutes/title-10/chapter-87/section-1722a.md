@@ -3,9 +3,9 @@ title: "Section 1722a - Special requirements for military personnel in the acqui
 usc_title: 10
 usc_section: "1722a"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1722a"
-generated_at: "2026-12-27T14:20:35.218Z"
+generated_at: "2026-12-27T14:21:53.225Z"
 status: "active"
 ---
 

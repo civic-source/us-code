@@ -3,9 +3,9 @@ title: "Section 1812 - Management"
 usc_title: 12
 usc_section: "1812"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1812"
-generated_at: "2026-12-27T14:20:40.843Z"
+generated_at: "2026-12-27T14:21:56.962Z"
 status: "active"
 ---
 

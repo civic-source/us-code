@@ -3,9 +3,9 @@ title: "Section 6881 - Energy resource and renewable-resource obligation guarant
 usc_title: 42
 usc_section: "6881"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6881"
-generated_at: "2026-12-27T14:21:14.629Z"
+generated_at: "2026-12-27T14:22:35.958Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6163 - Extension of time for payment of estate tax on value of r
 usc_title: 26
 usc_section: "6163"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6163"
-generated_at: "2026-12-27T14:20:58.561Z"
+generated_at: "2026-12-27T14:22:16.689Z"
 status: "active"
 ---
 

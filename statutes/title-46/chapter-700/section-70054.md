@@ -3,9 +3,9 @@ title: "Section 70054 - Definitions"
 usc_title: 46
 usc_section: "70054"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70054"
-generated_at: "2026-12-27T14:21:19.037Z"
+generated_at: "2026-12-27T14:22:40.353Z"
 status: "active"
 ---
 

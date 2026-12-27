@@ -3,9 +3,9 @@ title: "Section 170107 - Headquarters and principal place of business"
 usc_title: 36
 usc_section: "170107"
 chapter: 1701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 170107"
-generated_at: "2026-12-27T14:21:03.951Z"
+generated_at: "2026-12-27T14:22:21.782Z"
 status: "active"
 ---
 

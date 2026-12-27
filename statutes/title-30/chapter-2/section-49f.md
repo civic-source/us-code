@@ -3,9 +3,9 @@ title: "Section 49f - Fees of recorders in Alaska for filing proofs of work and 
 usc_title: 30
 usc_section: "49f"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 49f"
-generated_at: "2026-12-27T14:20:54.571Z"
+generated_at: "2026-12-27T14:22:11.912Z"
 status: "active"
 ---
 

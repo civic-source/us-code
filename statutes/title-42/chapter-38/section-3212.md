@@ -3,9 +3,9 @@ title: "Section 3212 - Maintenance of standards"
 usc_title: 42
 usc_section: "3212"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3212"
-generated_at: "2026-12-27T14:21:14.357Z"
+generated_at: "2026-12-27T14:22:35.682Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2832 - Repealed. Pub. L. 95–568, § 7(a), Nov. 2, 1978, 92 Sta
 usc_title: 42
 usc_section: "2832"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2832"
-generated_at: "2026-12-27T14:21:14.291Z"
+generated_at: "2026-12-27T14:22:35.613Z"
 status: "repealed"
 ---
 

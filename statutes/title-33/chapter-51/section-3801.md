@@ -3,9 +3,9 @@ title: "Section 3801 - Definitions"
 usc_title: 33
 usc_section: "3801"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3801"
-generated_at: "2026-12-27T14:21:00.938Z"
+generated_at: "2026-12-27T14:22:19.651Z"
 status: "active"
 ---
 

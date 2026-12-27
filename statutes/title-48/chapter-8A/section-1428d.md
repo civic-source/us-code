@@ -3,9 +3,9 @@ title: "Section 1428d - Report for inclusion in annual report by Governor"
 usc_title: 48
 usc_section: "1428d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1428d"
-generated_at: "2026-12-27T14:21:18.286Z"
+generated_at: "2026-12-27T14:22:39.659Z"
 status: "active"
 ---
 

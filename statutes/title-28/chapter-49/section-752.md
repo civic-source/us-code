@@ -3,9 +3,9 @@ title: "Section 752 - Law clerks and secretaries"
 usc_title: 28
 usc_section: "752"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 752"
-generated_at: "2026-12-27T14:20:54.239Z"
+generated_at: "2026-12-27T14:22:12.416Z"
 status: "active"
 ---
 

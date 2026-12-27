@@ -3,9 +3,9 @@ title: "Section 79 - Barro Colorado Island in Gatun Lake to be set aside"
 usc_title: 20
 usc_section: "79"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 79"
-generated_at: "2026-12-27T14:20:47.002Z"
+generated_at: "2026-12-27T14:22:02.904Z"
 status: "active"
 ---
 

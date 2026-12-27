@@ -3,9 +3,9 @@ title: "Section 3005 - Counsel and witnesses in capital cases"
 usc_title: 18
 usc_section: "3005"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3005"
-generated_at: "2026-12-27T14:20:43.018Z"
+generated_at: "2026-12-27T14:22:01.802Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6422 - Payments for programs under this part"
 usc_title: 20
 usc_section: "6422"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6422"
-generated_at: "2026-12-27T14:20:47.357Z"
+generated_at: "2026-12-27T14:22:03.286Z"
 status: "active"
 ---
 

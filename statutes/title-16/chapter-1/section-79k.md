@@ -3,9 +3,9 @@ title: "Section 79k - Mitigation of adverse economic impacts to local economy re
 usc_title: 16
 usc_section: "79k"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79k"
-generated_at: "2026-12-27T14:20:45.423Z"
+generated_at: "2026-12-27T14:22:04.612Z"
 status: "active"
 ---
 

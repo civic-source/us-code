@@ -3,9 +3,9 @@ title: "Section 1160 - Property damaged in committing offense"
 usc_title: 18
 usc_section: "1160"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1160"
-generated_at: "2026-12-27T14:20:42.928Z"
+generated_at: "2026-12-27T14:22:01.717Z"
 status: "active"
 ---
 

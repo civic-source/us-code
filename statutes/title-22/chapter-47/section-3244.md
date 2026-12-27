@@ -3,9 +3,9 @@ title: "Section 3244 - Actions to combat international nuclear terrorism"
 usc_title: 22
 usc_section: "3244"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3244"
-generated_at: "2026-12-27T14:20:52.279Z"
+generated_at: "2026-12-27T14:22:10.128Z"
 status: "active"
 ---
 

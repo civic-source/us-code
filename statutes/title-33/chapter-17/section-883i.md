@@ -3,9 +3,9 @@ title: "Section 883i - Authorization of appropriations"
 usc_title: 33
 usc_section: "883i"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 883i"
-generated_at: "2026-12-27T14:21:00.756Z"
+generated_at: "2026-12-27T14:22:19.444Z"
 status: "active"
 ---
 

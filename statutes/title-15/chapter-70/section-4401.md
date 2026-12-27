@@ -3,9 +3,9 @@ title: "Section 4401 - Public education"
 usc_title: 15
 usc_section: "4401"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4401"
-generated_at: "2026-12-27T14:20:39.454Z"
+generated_at: "2026-12-27T14:21:58.775Z"
 status: "active"
 ---
 

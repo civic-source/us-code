@@ -3,9 +3,9 @@ title: "Section 5116c - Repealed. Pub. L. 108–36, title I, § 124, June 25, 20
 usc_title: 42
 usc_section: "5116c"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5116c"
-generated_at: "2026-12-27T14:21:14.479Z"
+generated_at: "2026-12-27T14:22:35.805Z"
 status: "repealed"
 ---
 

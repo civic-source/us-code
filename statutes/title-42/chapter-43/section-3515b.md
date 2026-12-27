@@ -3,9 +3,9 @@ title: "Section 3515b - Prohibition on funding certain experiments involving hum
 usc_title: 42
 usc_section: "3515b"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3515b"
-generated_at: "2026-12-27T14:21:14.369Z"
+generated_at: "2026-12-27T14:22:35.692Z"
 status: "active"
 ---
 

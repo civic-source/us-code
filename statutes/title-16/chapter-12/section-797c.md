@@ -3,9 +3,9 @@ title: "Section 797c - Dams in National Park System units"
 usc_title: 16
 usc_section: "797c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 797c"
-generated_at: "2026-12-27T14:20:45.768Z"
+generated_at: "2026-12-27T14:22:04.960Z"
 status: "active"
 ---
 

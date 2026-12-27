@@ -3,9 +3,9 @@ title: "Section 102 - Primary duties"
 usc_title: 14
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:37.679Z"
+generated_at: "2026-12-27T14:21:55.371Z"
 status: "active"
 ---
 

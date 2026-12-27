@@ -3,9 +3,9 @@ title: "Section 2593d - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XI
 usc_title: 22
 usc_section: "2593d"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2593d"
-generated_at: "2026-12-27T14:20:52.183Z"
+generated_at: "2026-12-27T14:22:10.046Z"
 status: "repealed"
 ---
 

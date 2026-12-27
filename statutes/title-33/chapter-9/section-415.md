@@ -3,9 +3,9 @@ title: "Section 415 - Summary removal of water craft obstructing navigation; lia
 usc_title: 33
 usc_section: "415"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 415"
-generated_at: "2026-12-27T14:21:00.695Z"
+generated_at: "2026-12-27T14:22:19.380Z"
 status: "active"
 ---
 

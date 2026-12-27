@@ -3,9 +3,9 @@ title: "Section 127b - Department of Defense rewards program"
 usc_title: 10
 usc_section: "127b"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 127b"
-generated_at: "2026-12-27T14:20:34.774Z"
+generated_at: "2026-12-27T14:21:52.793Z"
 status: "active"
 ---
 

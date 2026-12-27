@@ -3,9 +3,9 @@ title: "Section 504 - Prohibition against certain persons holding office"
 usc_title: 29
 usc_section: "504"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 504"
-generated_at: "2026-12-27T14:20:55.165Z"
+generated_at: "2026-12-27T14:22:13.215Z"
 status: "active"
 ---
 

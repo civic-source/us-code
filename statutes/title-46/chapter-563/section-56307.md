@@ -3,9 +3,9 @@ title: "Section 56307 - Return of vessels"
 usc_title: 46
 usc_section: "56307"
 chapter: 563
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 56307"
-generated_at: "2026-12-27T14:21:19.019Z"
+generated_at: "2026-12-27T14:22:40.331Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1320 - Approval of certain projects"
 usc_title: 42
 usc_section: "1320"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1320"
-generated_at: "2026-12-27T14:21:13.491Z"
+generated_at: "2026-12-27T14:22:34.782Z"
 status: "active"
 ---
 

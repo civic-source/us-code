@@ -3,9 +3,9 @@ title: "Section 2016a - EBT benefit fraud prevention"
 usc_title: 7
 usc_section: "2016a"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2016a"
-generated_at: "2026-12-27T14:20:31.802Z"
+generated_at: "2026-12-27T14:21:49.489Z"
 status: "active"
 ---
 

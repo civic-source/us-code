@@ -3,9 +3,9 @@ title: "Section 1150b - Authorization of appropriations"
 usc_title: 12
 usc_section: "1150b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1150b"
-generated_at: "2026-12-27T14:20:40.672Z"
+generated_at: "2026-12-27T14:21:56.775Z"
 status: "active"
 ---
 

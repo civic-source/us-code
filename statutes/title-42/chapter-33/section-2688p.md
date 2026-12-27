@@ -3,9 +3,9 @@ title: "Section 2688p - Repealed. Pub. L. 91–296, title IV, § 401(b)(2), June
 usc_title: 42
 usc_section: "2688p"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2688p"
-generated_at: "2026-12-27T14:21:14.286Z"
+generated_at: "2026-12-27T14:22:35.608Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2326 - Deductions from sales price"
 usc_title: 42
 usc_section: "2326"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2326"
-generated_at: "2026-12-27T14:21:14.275Z"
+generated_at: "2026-12-27T14:22:35.597Z"
 status: "active"
 ---
 

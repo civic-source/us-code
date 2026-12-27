@@ -3,9 +3,9 @@ title: "Section 902 - Homeland defense activities: funds"
 usc_title: 32
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 902"
-generated_at: "2026-12-27T14:20:59.972Z"
+generated_at: "2026-12-27T14:22:18.290Z"
 status: "active"
 ---
 

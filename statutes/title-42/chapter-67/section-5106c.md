@@ -3,9 +3,9 @@ title: "Section 5106c - Grants to States for programs relating to investigation 
 usc_title: 42
 usc_section: "5106c"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5106c"
-generated_at: "2026-12-27T14:21:14.474Z"
+generated_at: "2026-12-27T14:22:35.800Z"
 status: "active"
 ---
 

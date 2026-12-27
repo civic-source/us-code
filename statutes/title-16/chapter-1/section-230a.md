@@ -3,9 +3,9 @@ title: "Section 230a - Acquisition of property"
 usc_title: 16
 usc_section: "230a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 230a"
-generated_at: "2026-12-27T14:20:45.440Z"
+generated_at: "2026-12-27T14:22:04.629Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7003 - Strategy to respond to global bases of the People’s Rep
 usc_title: 22
 usc_section: "7003"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7003"
-generated_at: "2026-12-27T14:20:52.424Z"
+generated_at: "2026-12-27T14:22:10.277Z"
 status: "active"
 ---
 

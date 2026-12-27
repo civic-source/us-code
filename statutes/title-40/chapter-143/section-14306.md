@@ -3,9 +3,9 @@ title: "Section 14306 - Administrative powers and expenses"
 usc_title: 40
 usc_section: "14306"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14306"
-generated_at: "2026-12-27T14:21:05.644Z"
+generated_at: "2026-12-27T14:22:24.632Z"
 status: "active"
 ---
 

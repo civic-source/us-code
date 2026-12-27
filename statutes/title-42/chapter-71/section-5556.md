@@ -3,9 +3,9 @@ title: "Section 5556 - Repealed. Pub. L. 116–260, div. Z, title III, § 3006(e
 usc_title: 42
 usc_section: "5556"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5556"
-generated_at: "2026-12-27T14:21:14.541Z"
+generated_at: "2026-12-27T14:22:35.868Z"
 status: "repealed"
 ---
 

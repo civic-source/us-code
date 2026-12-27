@@ -3,9 +3,9 @@ title: "Section 142 - Repealed. Oct. 11, 1951, ch. 495, § 5, 65 Stat. 407"
 usc_title: 33
 usc_section: "142"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 142"
-generated_at: "2026-12-27T14:21:00.688Z"
+generated_at: "2026-12-27T14:22:19.374Z"
 status: "repealed"
 ---
 

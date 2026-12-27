@@ -3,9 +3,9 @@ title: "Section 1982 - Acceptance of surplus or obsolete property"
 usc_title: 2
 usc_section: "1982"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1982"
-generated_at: "2026-12-27T14:20:27.058Z"
+generated_at: "2026-12-27T14:21:45.159Z"
 status: "active"
 ---
 

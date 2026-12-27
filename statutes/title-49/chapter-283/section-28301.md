@@ -3,9 +3,9 @@ title: "Section 28301 - General"
 usc_title: 49
 usc_section: "28301"
 chapter: 283
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 28301"
-generated_at: "2026-12-27T14:21:20.354Z"
+generated_at: "2026-12-27T14:22:41.696Z"
 status: "active"
 ---
 

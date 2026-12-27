@@ -3,9 +3,9 @@ title: "Section 3381 - Coordination of counterintelligence activities"
 usc_title: 50
 usc_section: "3381"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3381"
-generated_at: "2026-12-27T14:21:21.693Z"
+generated_at: "2026-12-27T14:22:38.869Z"
 status: "active"
 ---
 

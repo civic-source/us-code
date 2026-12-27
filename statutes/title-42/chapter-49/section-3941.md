@@ -3,9 +3,9 @@ title: "Section 3941 - State or local taxation or regulation; access to judicial
 usc_title: 42
 usc_section: "3941"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3941"
-generated_at: "2026-12-27T14:21:14.395Z"
+generated_at: "2026-12-27T14:22:35.716Z"
 status: "active"
 ---
 

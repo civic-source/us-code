@@ -3,9 +3,9 @@ title: "Section 824p - Siting of interstate electric transmission facilities"
 usc_title: 16
 usc_section: "824p"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824p"
-generated_at: "2026-12-27T14:20:45.779Z"
+generated_at: "2026-12-27T14:22:04.971Z"
 status: "active"
 ---
 

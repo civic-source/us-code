@@ -3,9 +3,9 @@ title: "Section 9810 - Distinguished scholar appointment authority"
 usc_title: 5
 usc_section: "9810"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9810"
-generated_at: "2026-12-27T14:20:28.345Z"
+generated_at: "2026-12-27T14:21:46.458Z"
 status: "active"
 ---
 

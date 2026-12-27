@@ -3,9 +3,9 @@ title: "Section 1072a - Federal Student Loan Reserve Fund"
 usc_title: 20
 usc_section: "1072a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1072a"
-generated_at: "2026-12-27T14:20:47.106Z"
+generated_at: "2026-12-27T14:22:03.006Z"
 status: "active"
 ---
 

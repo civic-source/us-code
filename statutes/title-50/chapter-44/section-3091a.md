@@ -3,9 +3,9 @@ title: "Section 3091a - Congressional oversight of controlled access programs"
 usc_title: 50
 usc_section: "3091a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3091a"
-generated_at: "2026-12-27T14:21:21.641Z"
+generated_at: "2026-12-27T14:22:38.811Z"
 status: "active"
 ---
 

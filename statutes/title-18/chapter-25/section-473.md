@@ -3,9 +3,9 @@ title: "Section 473 - Dealing in counterfeit obligations or securities"
 usc_title: 18
 usc_section: "473"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 473"
-generated_at: "2026-12-27T14:20:42.863Z"
+generated_at: "2026-12-27T14:22:01.652Z"
 status: "active"
 ---
 

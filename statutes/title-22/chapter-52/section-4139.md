@@ -3,9 +3,9 @@ title: "Section 4139 - Relationship to other remedies"
 usc_title: 22
 usc_section: "4139"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4139"
-generated_at: "2026-12-27T14:20:52.336Z"
+generated_at: "2026-12-27T14:22:10.186Z"
 status: "active"
 ---
 

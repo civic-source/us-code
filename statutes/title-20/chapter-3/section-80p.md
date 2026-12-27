@@ -3,9 +3,9 @@ title: "Section 80p - Funding"
 usc_title: 20
 usc_section: "80p"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80p"
-generated_at: "2026-12-27T14:20:47.004Z"
+generated_at: "2026-12-27T14:22:02.906Z"
 status: "active"
 ---
 

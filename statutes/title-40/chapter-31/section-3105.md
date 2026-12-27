@@ -3,9 +3,9 @@ title: "Section 3105 - Buildings not to be draped in mourning"
 usc_title: 40
 usc_section: "3105"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3105"
-generated_at: "2026-12-27T14:21:05.590Z"
+generated_at: "2026-12-27T14:22:24.570Z"
 status: "active"
 ---
 

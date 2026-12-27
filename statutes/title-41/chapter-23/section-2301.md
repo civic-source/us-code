@@ -3,9 +3,9 @@ title: "Section 2301 - Use of electronic commerce in Federal procurement"
 usc_title: 41
 usc_section: "2301"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2301"
-generated_at: "2026-12-27T14:21:07.107Z"
+generated_at: "2026-12-27T14:22:28.292Z"
 status: "active"
 ---
 

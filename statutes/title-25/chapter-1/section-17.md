@@ -3,9 +3,9 @@ title: "Section 17 - Use of Bureau facilities"
 usc_title: 25
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 17"
-generated_at: "2026-12-27T14:20:50.399Z"
+generated_at: "2026-12-27T14:22:07.108Z"
 status: "active"
 ---
 

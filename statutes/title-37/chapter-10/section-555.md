@@ -3,9 +3,9 @@ title: "Section 555 - Secretarial review"
 usc_title: 37
 usc_section: "555"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 555"
-generated_at: "2026-12-27T14:21:03.462Z"
+generated_at: "2026-12-27T14:22:22.104Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2306 - Voluntary retirement after twenty years’ service"
 usc_title: 14
 usc_section: "2306"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2306"
-generated_at: "2026-12-27T14:20:37.736Z"
+generated_at: "2026-12-27T14:21:55.422Z"
 status: "active"
 ---
 

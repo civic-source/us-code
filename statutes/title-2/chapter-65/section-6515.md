@@ -3,9 +3,9 @@ title: "Section 6515 - Payment of fees for services of Attending Physician and f
 usc_title: 2
 usc_section: "6515"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6515"
-generated_at: "2026-12-27T14:20:27.115Z"
+generated_at: "2026-12-27T14:21:45.221Z"
 status: "active"
 ---
 

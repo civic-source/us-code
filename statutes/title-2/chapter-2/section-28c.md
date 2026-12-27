@@ -3,9 +3,9 @@ title: "Section 28c - Distribution of Precedents by Director of the Government P
 usc_title: 2
 usc_section: "28c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 28c"
-generated_at: "2026-12-27T14:20:26.921Z"
+generated_at: "2026-12-27T14:21:45.026Z"
 status: "active"
 ---
 

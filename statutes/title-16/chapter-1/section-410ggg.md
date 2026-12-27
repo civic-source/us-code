@@ -3,9 +3,9 @@ title: "Section 410ggg - Rosie the Riveter/World War II Home Front National Hist
 usc_title: 16
 usc_section: "410ggg"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410ggg"
-generated_at: "2026-12-27T14:20:45.507Z"
+generated_at: "2026-12-27T14:22:04.697Z"
 status: "active"
 ---
 

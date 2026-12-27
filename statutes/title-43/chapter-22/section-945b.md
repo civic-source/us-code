@@ -3,9 +3,9 @@ title: "Section 945b - Jurisdiction; procedure"
 usc_title: 43
 usc_section: "945b"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 945b"
-generated_at: "2026-12-27T14:21:15.940Z"
+generated_at: "2026-12-27T14:22:28.994Z"
 status: "active"
 ---
 

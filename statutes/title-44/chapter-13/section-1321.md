@@ -3,9 +3,9 @@ title: "Section 1321 - Hydrographic Surveys; foreign surveys"
 usc_title: 44
 usc_section: "1321"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1321"
-generated_at: "2026-12-27T14:21:15.472Z"
+generated_at: "2026-12-27T14:22:29.482Z"
 status: "active"
 ---
 

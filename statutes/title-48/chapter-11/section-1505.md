@@ -3,9 +3,9 @@ title: "Section 1505 - Proceedings for escheat of improperly held lands"
 usc_title: 48
 usc_section: "1505"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1505"
-generated_at: "2026-12-27T14:21:18.290Z"
+generated_at: "2026-12-27T14:22:39.663Z"
 status: "active"
 ---
 

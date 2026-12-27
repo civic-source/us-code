@@ -3,9 +3,9 @@ title: "Section 669a - Expanded research on worker health and safety"
 usc_title: 29
 usc_section: "669a"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 669a"
-generated_at: "2026-12-27T14:20:55.181Z"
+generated_at: "2026-12-27T14:22:13.233Z"
 status: "active"
 ---
 

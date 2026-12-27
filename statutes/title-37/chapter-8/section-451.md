@@ -3,9 +3,9 @@ title: "Section 451 - Definitions"
 usc_title: 37
 usc_section: "451"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 451"
-generated_at: "2026-12-27T14:21:03.454Z"
+generated_at: "2026-12-27T14:22:22.094Z"
 status: "active"
 ---
 

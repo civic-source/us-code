@@ -3,9 +3,9 @@ title: "Section 43b - Omitted"
 usc_title: 27
 usc_section: "43b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 43b"
-generated_at: "2026-12-27T14:20:54.372Z"
+generated_at: "2026-12-27T14:22:11.557Z"
 status: "omitted"
 ---
 

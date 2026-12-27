@@ -3,9 +3,9 @@ title: "Section 1591 - Repealed. Pub. L. 102–367, title VII, § 702(a)(10), Se
 usc_title: 29
 usc_section: "1591"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1591"
-generated_at: "2026-12-27T14:20:55.325Z"
+generated_at: "2026-12-27T14:22:13.387Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2772 - Education loan repayment program for members on active du
 usc_title: 14
 usc_section: "2772"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2772"
-generated_at: "2026-12-27T14:20:37.747Z"
+generated_at: "2026-12-27T14:21:55.436Z"
 status: "active"
 ---
 

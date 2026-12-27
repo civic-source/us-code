@@ -3,9 +3,9 @@ title: "Section 662 - Impounding, diverting, or controlling of waters"
 usc_title: 16
 usc_section: "662"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 662"
-generated_at: "2026-12-27T14:20:45.706Z"
+generated_at: "2026-12-27T14:22:04.897Z"
 status: "active"
 ---
 

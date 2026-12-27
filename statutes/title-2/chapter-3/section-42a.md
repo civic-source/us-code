@@ -3,9 +3,9 @@ title: "Section 42a - Transferred"
 usc_title: 2
 usc_section: "42a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 42a"
-generated_at: "2026-12-27T14:20:26.924Z"
+generated_at: "2026-12-27T14:21:45.028Z"
 status: "transferred"
 ---
 

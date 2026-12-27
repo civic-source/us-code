@@ -3,9 +3,9 @@ title: "Section 403o - Transferred"
 usc_title: 50
 usc_section: "403o"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 403o"
-generated_at: "2026-12-27T14:21:21.485Z"
+generated_at: "2026-12-27T14:22:38.645Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410llll - Designation of Chiricahua National Park, Arizona"
 usc_title: 16
 usc_section: "410llll"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410llll"
-generated_at: "2026-12-27T14:20:45.528Z"
+generated_at: "2026-12-27T14:22:04.718Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1107 - Executive Director of Center"
 usc_title: 2
 usc_section: "1107"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1107"
-generated_at: "2026-12-27T14:20:27.019Z"
+generated_at: "2026-12-27T14:21:45.118Z"
 status: "active"
 ---
 

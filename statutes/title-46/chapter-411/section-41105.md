@@ -3,9 +3,9 @@ title: "Section 41105 - Concerted action"
 usc_title: 46
 usc_section: "41105"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 41105"
-generated_at: "2026-12-27T14:21:18.946Z"
+generated_at: "2026-12-27T14:22:40.255Z"
 status: "active"
 ---
 

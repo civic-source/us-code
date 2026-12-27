@@ -3,9 +3,9 @@ title: "Section 1710E - Traumatic brain injury: use of non-Department facilities
 usc_title: 38
 usc_section: "1710E"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1710E"
-generated_at: "2026-12-27T14:21:04.828Z"
+generated_at: "2026-12-27T14:22:23.102Z"
 status: "active"
 ---
 

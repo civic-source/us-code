@@ -3,9 +3,9 @@ title: "Section 262 - Personal, living, and family expenses"
 usc_title: 26
 usc_section: "262"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 262"
-generated_at: "2026-12-27T14:20:57.857Z"
+generated_at: "2026-12-27T14:22:15.964Z"
 status: "active"
 ---
 

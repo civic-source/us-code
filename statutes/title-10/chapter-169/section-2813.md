@@ -3,9 +3,9 @@ title: "Section 2813 - Acquisition of existing facilities in lieu of authorized 
 usc_title: 10
 usc_section: "2813"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2813"
-generated_at: "2026-12-27T14:20:35.431Z"
+generated_at: "2026-12-27T14:21:53.432Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2702b - Omitted"
 usc_title: 42
 usc_section: "2702b"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2702b"
-generated_at: "2026-12-27T14:21:14.288Z"
+generated_at: "2026-12-27T14:22:35.610Z"
 status: "omitted"
 ---
 

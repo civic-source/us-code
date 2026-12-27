@@ -3,9 +3,9 @@ title: "Section 5473 - Report on environmental problems in Poland and Hungary"
 usc_title: 22
 usc_section: "5473"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5473"
-generated_at: "2026-12-27T14:20:52.366Z"
+generated_at: "2026-12-27T14:22:10.216Z"
 status: "active"
 ---
 

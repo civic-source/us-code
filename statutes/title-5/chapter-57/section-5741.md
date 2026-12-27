@@ -3,9 +3,9 @@ title: "Section 5741 - General prohibition"
 usc_title: 5
 usc_section: "5741"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5741"
-generated_at: "2026-12-27T14:20:28.167Z"
+generated_at: "2026-12-27T14:21:46.286Z"
 status: "active"
 ---
 

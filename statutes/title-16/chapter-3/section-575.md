@@ -3,9 +3,9 @@ title: "Section 575 - Search for lost persons, and transportation of sick, injur
 usc_title: 16
 usc_section: "575"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 575"
-generated_at: "2026-12-27T14:20:45.683Z"
+generated_at: "2026-12-27T14:22:04.873Z"
 status: "active"
 ---
 

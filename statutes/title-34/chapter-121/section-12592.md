@@ -3,9 +3,9 @@ title: "Section 12592 - Index to facilitate law enforcement exchange of DNA iden
 usc_title: 34
 usc_section: "12592"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12592"
-generated_at: "2026-12-27T14:21:02.033Z"
+generated_at: "2026-12-27T14:22:20.123Z"
 status: "active"
 ---
 

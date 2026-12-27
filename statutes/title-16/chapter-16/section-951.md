@@ -3,9 +3,9 @@ title: "Section 951 - Definitions"
 usc_title: 16
 usc_section: "951"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 951"
-generated_at: "2026-12-27T14:20:45.809Z"
+generated_at: "2026-12-27T14:22:05.002Z"
 status: "active"
 ---
 

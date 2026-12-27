@@ -3,9 +3,9 @@ title: "Section 510 - Remedies for alteration of programming by cable systems"
 usc_title: 17
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 510"
-generated_at: "2026-12-27T14:20:43.270Z"
+generated_at: "2026-12-27T14:22:00.197Z"
 status: "active"
 ---
 

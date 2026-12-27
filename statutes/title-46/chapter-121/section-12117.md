@@ -3,9 +3,9 @@ title: "Section 12117 - Oil spill response vessels"
 usc_title: 46
 usc_section: "12117"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12117"
-generated_at: "2026-12-27T14:21:18.911Z"
+generated_at: "2026-12-27T14:22:40.221Z"
 status: "active"
 ---
 

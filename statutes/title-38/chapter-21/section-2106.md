@@ -3,9 +3,9 @@ title: "Section 2106 - Veterans’ mortgage life insurance"
 usc_title: 38
 usc_section: "2106"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2106"
-generated_at: "2026-12-27T14:21:04.899Z"
+generated_at: "2026-12-27T14:22:23.177Z"
 status: "active"
 ---
 

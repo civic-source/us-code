@@ -3,9 +3,9 @@ title: "Section 5 - Southeastern Power Administration; deposit and availability 
 usc_title: 16
 usc_section: "5"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5"
-generated_at: "2026-12-27T14:20:45.783Z"
+generated_at: "2026-12-27T14:22:04.975Z"
 status: "active"
 ---
 

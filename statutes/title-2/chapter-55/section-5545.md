@@ -3,9 +3,9 @@ title: "Section 5545 - House Services Revolving Fund"
 usc_title: 2
 usc_section: "5545"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5545"
-generated_at: "2026-12-27T14:20:27.104Z"
+generated_at: "2026-12-27T14:21:45.208Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1443 - Administration"
 usc_title: 8
 usc_section: "1443"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1443"
-generated_at: "2026-12-27T14:20:30.391Z"
+generated_at: "2026-12-27T14:21:50.454Z"
 status: "active"
 ---
 

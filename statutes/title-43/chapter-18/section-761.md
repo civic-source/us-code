@@ -3,9 +3,9 @@ title: "Section 761 - Repayment of excess of deposits to cover cost of surveys o
 usc_title: 43
 usc_section: "761"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 761"
-generated_at: "2026-12-27T14:21:15.932Z"
+generated_at: "2026-12-27T14:22:28.981Z"
 status: "active"
 ---
 

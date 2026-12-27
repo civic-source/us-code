@@ -3,9 +3,9 @@ title: "Section 1446h - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(H), A
 usc_title: 7
 usc_section: "1446h"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1446h"
-generated_at: "2026-12-27T14:20:31.666Z"
+generated_at: "2026-12-27T14:21:49.353Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1043 - Service credit: service in the National Oceanic and Atmos
 usc_title: 10
 usc_section: "1043"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1043"
-generated_at: "2026-12-27T14:20:35.022Z"
+generated_at: "2026-12-27T14:21:53.039Z"
 status: "active"
 ---
 

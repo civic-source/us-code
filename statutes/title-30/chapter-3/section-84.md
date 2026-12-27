@@ -3,9 +3,9 @@ title: "Section 84 - Applications for entry"
 usc_title: 30
 usc_section: "84"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 84"
-generated_at: "2026-12-27T14:20:54.573Z"
+generated_at: "2026-12-27T14:22:11.913Z"
 status: "active"
 ---
 

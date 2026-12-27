@@ -3,9 +3,9 @@ title: "Section 87 - Statements in application; patents"
 usc_title: 30
 usc_section: "87"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 87"
-generated_at: "2026-12-27T14:20:54.573Z"
+generated_at: "2026-12-27T14:22:11.913Z"
 status: "active"
 ---
 

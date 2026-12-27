@@ -3,9 +3,9 @@ title: "Section 3513 - Omitted or Repealed."
 usc_title: 22
 usc_section: "3513"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3513"
-generated_at: "2026-12-27T14:20:52.289Z"
+generated_at: "2026-12-27T14:22:10.138Z"
 status: "repealed"
 ---
 

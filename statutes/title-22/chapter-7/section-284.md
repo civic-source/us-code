@@ -3,9 +3,9 @@ title: "Section 284 - Acceptance of membership by United States in International
 usc_title: 22
 usc_section: "284"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 284"
-generated_at: "2026-12-27T14:20:51.934Z"
+generated_at: "2026-12-27T14:22:09.800Z"
 status: "active"
 ---
 

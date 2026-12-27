@@ -3,9 +3,9 @@ title: "Section 3677 - Contracts for lease or use of vessels for a term of great
 usc_title: 10
 usc_section: "3677"
 chapter: 257
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3677"
-generated_at: "2026-12-27T14:20:35.502Z"
+generated_at: "2026-12-27T14:21:53.502Z"
 status: "active"
 ---
 

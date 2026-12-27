@@ -3,9 +3,9 @@ title: "Section 1118 - Presumptions of service connection for illnesses associat
 usc_title: 38
 usc_section: "1118"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1118"
-generated_at: "2026-12-27T14:21:04.773Z"
+generated_at: "2026-12-27T14:22:23.039Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17202 - Authorization of appropriations"
 usc_title: 42
 usc_section: "17202"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17202"
-generated_at: "2026-12-27T14:21:15.133Z"
+generated_at: "2026-12-27T14:22:36.455Z"
 status: "active"
 ---
 

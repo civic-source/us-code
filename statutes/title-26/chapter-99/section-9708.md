@@ -3,9 +3,9 @@ title: "Section 9708 - Effect on pending claims or obligations"
 usc_title: 26
 usc_section: "9708"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9708"
-generated_at: "2026-12-27T14:20:58.750Z"
+generated_at: "2026-12-27T14:22:16.880Z"
 status: "active"
 ---
 

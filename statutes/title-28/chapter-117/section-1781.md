@@ -3,9 +3,9 @@ title: "Section 1781 - Transmittal of letter rogatory or request"
 usc_title: 28
 usc_section: "1781"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1781"
-generated_at: "2026-12-27T14:20:54.279Z"
+generated_at: "2026-12-27T14:22:12.455Z"
 status: "active"
 ---
 

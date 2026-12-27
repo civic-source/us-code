@@ -3,9 +3,9 @@ title: "Section 78jjj - Prohibited acts"
 usc_title: 15
 usc_section: "78jjj"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 78jjj"
-generated_at: "2026-12-27T14:20:39.056Z"
+generated_at: "2026-12-27T14:21:58.389Z"
 status: "active"
 ---
 

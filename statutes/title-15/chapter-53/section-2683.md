@@ -3,9 +3,9 @@ title: "Section 2683 - Identification of dangerous levels of lead"
 usc_title: 15
 usc_section: "2683"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2683"
-generated_at: "2026-12-27T14:20:39.413Z"
+generated_at: "2026-12-27T14:21:58.732Z"
 status: "active"
 ---
 

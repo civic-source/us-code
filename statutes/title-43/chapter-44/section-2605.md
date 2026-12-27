@@ -3,9 +3,9 @@ title: "Section 2605 - Oregon and California land-grant fund; annual distributio
 usc_title: 43
 usc_section: "2605"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2605"
-generated_at: "2026-12-27T14:21:16.027Z"
+generated_at: "2026-12-27T14:22:29.086Z"
 status: "active"
 ---
 

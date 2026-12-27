@@ -3,9 +3,9 @@ title: "Section 2243 - Authority to use appropriated funds to support student me
 usc_title: 10
 usc_section: "2243"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2243"
-generated_at: "2026-12-27T14:20:35.301Z"
+generated_at: "2026-12-27T14:21:53.304Z"
 status: "active"
 ---
 

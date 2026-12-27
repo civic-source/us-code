@@ -3,9 +3,9 @@ title: "Section 2002 - Capital of the Postal Service"
 usc_title: 39
 usc_section: "2002"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2002"
-generated_at: "2026-12-27T14:21:05.297Z"
+generated_at: "2026-12-27T14:22:24.265Z"
 status: "active"
 ---
 

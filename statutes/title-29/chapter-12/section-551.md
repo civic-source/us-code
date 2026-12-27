@@ -3,9 +3,9 @@ title: "Section 551 - Establishment of Department; Secretary; seal"
 usc_title: 29
 usc_section: "551"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 551"
-generated_at: "2026-12-27T14:20:55.166Z"
+generated_at: "2026-12-27T14:22:13.216Z"
 status: "active"
 ---
 

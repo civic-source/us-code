@@ -3,9 +3,9 @@ title: "Section 354 - Lease of partial or future interests in deposits"
 usc_title: 30
 usc_section: "354"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 354"
-generated_at: "2026-12-27T14:20:54.594Z"
+generated_at: "2026-12-27T14:22:11.929Z"
 status: "active"
 ---
 

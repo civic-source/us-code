@@ -3,9 +3,9 @@ title: "Section 1201 - Issuance of visas"
 usc_title: 8
 usc_section: "1201"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1201"
-generated_at: "2026-12-27T14:20:30.331Z"
+generated_at: "2026-12-27T14:21:50.391Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 508 - Assistance for certain youth and charitable organizations"
 usc_title: 32
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 508"
-generated_at: "2026-12-27T14:20:59.965Z"
+generated_at: "2026-12-27T14:22:18.283Z"
 status: "active"
 ---
 

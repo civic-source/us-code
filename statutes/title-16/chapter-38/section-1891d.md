@@ -3,9 +3,9 @@ title: "Section 1891d - Secretarial representative for international fisheries"
 usc_title: 16
 usc_section: "1891d"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1891d"
-generated_at: "2026-12-27T14:20:45.962Z"
+generated_at: "2026-12-27T14:22:05.178Z"
 status: "active"
 ---
 

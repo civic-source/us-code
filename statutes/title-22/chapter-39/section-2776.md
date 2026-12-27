@@ -3,9 +3,9 @@ title: "Section 2776 - Reports and certifications to Congress on military export
 usc_title: 22
 usc_section: "2776"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2776"
-generated_at: "2026-12-27T14:20:52.254Z"
+generated_at: "2026-12-27T14:22:10.104Z"
 status: "active"
 ---
 

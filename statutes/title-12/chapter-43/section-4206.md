@@ -3,9 +3,9 @@ title: "Section 4206 - Rights of declarants; notifications; Government accountab
 usc_title: 12
 usc_section: "4206"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4206"
-generated_at: "2026-12-27T14:20:41.018Z"
+generated_at: "2026-12-27T14:21:57.119Z"
 status: "active"
 ---
 

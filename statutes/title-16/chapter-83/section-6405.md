@@ -3,9 +3,9 @@ title: "Section 6405 - Coral reef stewardship partnerships"
 usc_title: 16
 usc_section: "6405"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6405"
-generated_at: "2026-12-27T14:20:46.077Z"
+generated_at: "2026-12-27T14:22:05.294Z"
 status: "active"
 ---
 

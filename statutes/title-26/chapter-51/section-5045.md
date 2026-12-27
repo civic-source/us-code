@@ -3,9 +3,9 @@ title: "Section 5045 - Cross references"
 usc_title: 26
 usc_section: "5045"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5045"
-generated_at: "2026-12-27T14:20:58.463Z"
+generated_at: "2026-12-27T14:22:16.588Z"
 status: "active"
 ---
 

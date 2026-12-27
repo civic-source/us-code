@@ -3,9 +3,9 @@ title: "Section 8163 - Naval shipyards"
 usc_title: 10
 usc_section: "8163"
 chapter: 821
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8163"
-generated_at: "2026-12-27T14:20:35.723Z"
+generated_at: "2026-12-27T14:21:53.719Z"
 status: "active"
 ---
 

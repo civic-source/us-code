@@ -3,9 +3,9 @@ title: "Section 30126 - Used motor vehicles"
 usc_title: 49
 usc_section: "30126"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30126"
-generated_at: "2026-12-27T14:21:20.367Z"
+generated_at: "2026-12-27T14:22:41.711Z"
 status: "active"
 ---
 

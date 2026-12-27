@@ -3,9 +3,9 @@ title: "Section 10106 - Quarterly report on vacancy rate in employee positions"
 usc_title: 5
 usc_section: "10106"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 10106"
-generated_at: "2026-12-27T14:20:28.348Z"
+generated_at: "2026-12-27T14:21:46.461Z"
 status: "active"
 ---
 

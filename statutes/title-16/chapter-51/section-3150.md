@@ -3,9 +3,9 @@ title: "Section 3150 - Alaska mineral resource assessment program"
 usc_title: 16
 usc_section: "3150"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3150"
-generated_at: "2026-12-27T14:20:45.990Z"
+generated_at: "2026-12-27T14:22:05.205Z"
 status: "active"
 ---
 

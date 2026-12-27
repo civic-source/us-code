@@ -3,9 +3,9 @@ title: "Section 32 - Repealed. Pub. L. 102–325, title IV, § 406(a), July 23, 
 usc_title: 20
 usc_section: "32"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 32"
-generated_at: "2026-12-27T14:20:47.102Z"
+generated_at: "2026-12-27T14:22:03.002Z"
 status: "repealed"
 ---
 

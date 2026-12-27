@@ -3,9 +3,9 @@ title: "Section 332b - Omitted"
 usc_title: 20
 usc_section: "332b"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 332b"
-generated_at: "2026-12-27T14:20:47.022Z"
+generated_at: "2026-12-27T14:22:02.922Z"
 status: "omitted"
 ---
 

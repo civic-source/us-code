@@ -3,9 +3,9 @@ title: "Section 2312 - Authorization of appropriations"
 usc_title: 42
 usc_section: "2312"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2312"
-generated_at: "2026-12-27T14:21:14.274Z"
+generated_at: "2026-12-27T14:22:35.596Z"
 status: "active"
 ---
 

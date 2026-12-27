@@ -3,9 +3,9 @@ title: "Section 2083 - Annual national trade and customs law violation estimates
 usc_title: 19
 usc_section: "2083"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2083"
-generated_at: "2026-12-27T14:20:44.012Z"
+generated_at: "2026-12-27T14:22:00.907Z"
 status: "active"
 ---
 

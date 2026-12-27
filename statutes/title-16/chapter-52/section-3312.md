@@ -3,9 +3,9 @@ title: "Section 3312 - Eligibility for financial assistance under approved enhan
 usc_title: 16
 usc_section: "3312"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3312"
-generated_at: "2026-12-27T14:20:45.998Z"
+generated_at: "2026-12-27T14:22:05.214Z"
 status: "active"
 ---
 

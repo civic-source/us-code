@@ -3,9 +3,9 @@ title: "Section 880a - Repealed. Pub. L. 91–230, title VI, § 662(3), Apr. 13,
 usc_title: 20
 usc_section: "880a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 880a"
-generated_at: "2026-12-27T14:20:47.030Z"
+generated_at: "2026-12-27T14:22:02.933Z"
 status: "repealed"
 ---
 

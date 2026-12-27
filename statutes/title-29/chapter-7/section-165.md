@@ -3,9 +3,9 @@ title: "Section 165 - Conflict of laws"
 usc_title: 29
 usc_section: "165"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 165"
-generated_at: "2026-12-27T14:20:55.146Z"
+generated_at: "2026-12-27T14:22:13.196Z"
 status: "active"
 ---
 

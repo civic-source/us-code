@@ -3,9 +3,9 @@ title: "Section 14712 - Repealed or Transferred"
 usc_title: 42
 usc_section: "14712"
 chapter: 141
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14712"
-generated_at: "2026-12-27T14:21:15.047Z"
+generated_at: "2026-12-27T14:22:36.368Z"
 status: "repealed"
 ---
 

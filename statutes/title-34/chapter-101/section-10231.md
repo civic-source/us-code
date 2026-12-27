@@ -3,9 +3,9 @@ title: "Section 10231 - Confidentiality of information"
 usc_title: 34
 usc_section: "10231"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10231"
-generated_at: "2026-12-27T14:21:01.941Z"
+generated_at: "2026-12-27T14:22:20.032Z"
 status: "active"
 ---
 

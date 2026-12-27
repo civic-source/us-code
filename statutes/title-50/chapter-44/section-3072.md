@@ -3,9 +3,9 @@ title: "Section 3072 - Authority of Federal Bureau of Investigation to award per
 usc_title: 50
 usc_section: "3072"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3072"
-generated_at: "2026-12-27T14:21:21.639Z"
+generated_at: "2026-12-27T14:22:38.809Z"
 status: "active"
 ---
 

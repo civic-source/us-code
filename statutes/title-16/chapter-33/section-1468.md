@@ -3,9 +3,9 @@ title: "Section 1468 - Regional Ocean Partnerships"
 usc_title: 16
 usc_section: "1468"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1468"
-generated_at: "2026-12-27T14:20:45.907Z"
+generated_at: "2026-12-27T14:22:05.103Z"
 status: "active"
 ---
 

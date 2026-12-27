@@ -3,9 +3,9 @@ title: "Section 2107a - Financial assistance program for specially selected memb
 usc_title: 10
 usc_section: "2107a"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2107a"
-generated_at: "2026-12-27T14:20:35.249Z"
+generated_at: "2026-12-27T14:21:53.255Z"
 status: "active"
 ---
 

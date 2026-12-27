@@ -3,9 +3,9 @@ title: "Section 262 - President’s participation in international congresses re
 usc_title: 22
 usc_section: "262"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262"
-generated_at: "2026-12-27T14:20:51.896Z"
+generated_at: "2026-12-27T14:22:09.767Z"
 status: "active"
 ---
 

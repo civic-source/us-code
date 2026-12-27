@@ -3,9 +3,9 @@ title: "Section 3513 - Director review of agency activities; reporting; agency r
 usc_title: 44
 usc_section: "3513"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3513"
-generated_at: "2026-12-27T14:21:15.510Z"
+generated_at: "2026-12-27T14:22:29.523Z"
 status: "active"
 ---
 

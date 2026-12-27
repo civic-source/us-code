@@ -3,9 +3,9 @@ title: "Section 6504 - Use of existing State or multimember agency to administer
 usc_title: 31
 usc_section: "6504"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6504"
-generated_at: "2026-12-27T14:21:01.583Z"
+generated_at: "2026-12-27T14:22:18.829Z"
 status: "active"
 ---
 

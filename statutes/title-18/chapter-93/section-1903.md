@@ -3,9 +3,9 @@ title: "Section 1903 - Speculation in stocks or commodities affecting crop insur
 usc_title: 18
 usc_section: "1903"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1903"
-generated_at: "2026-12-27T14:20:42.961Z"
+generated_at: "2026-12-27T14:22:01.748Z"
 status: "active"
 ---
 

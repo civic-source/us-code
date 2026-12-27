@@ -3,9 +3,9 @@ title: "Section 510a - Guidelines and inspection of project facilities and techn
 usc_title: 43
 usc_section: "510a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 510a"
-generated_at: "2026-12-27T14:21:15.910Z"
+generated_at: "2026-12-27T14:22:28.960Z"
 status: "active"
 ---
 

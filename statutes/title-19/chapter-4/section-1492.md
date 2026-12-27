@@ -3,9 +3,9 @@ title: "Section 1492 - Destruction of abandoned or forfeited merchandise"
 usc_title: 19
 usc_section: "1492"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1492"
-generated_at: "2026-12-27T14:20:43.940Z"
+generated_at: "2026-12-27T14:22:00.839Z"
 status: "active"
 ---
 

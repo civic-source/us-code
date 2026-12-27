@@ -3,9 +3,9 @@ title: "Section 16461 - Transfer of resources"
 usc_title: 42
 usc_section: "16461"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16461"
-generated_at: "2026-12-27T14:21:15.109Z"
+generated_at: "2026-12-27T14:22:36.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1908 - American Antiquarian Society to receive certain publicati
 usc_title: 44
 usc_section: "1908"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1908"
-generated_at: "2026-12-27T14:21:15.477Z"
+generated_at: "2026-12-27T14:22:29.487Z"
 status: "active"
 ---
 

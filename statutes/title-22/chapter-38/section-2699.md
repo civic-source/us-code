@@ -3,9 +3,9 @@ title: "Section 2699 - Employment opportunities for family members"
 usc_title: 22
 usc_section: "2699"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2699"
-generated_at: "2026-12-27T14:20:52.226Z"
+generated_at: "2026-12-27T14:22:10.076Z"
 status: "active"
 ---
 

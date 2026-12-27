@@ -3,9 +3,9 @@ title: "Section 122 - Payments to States for bond and other debt instrument fina
 usc_title: 23
 usc_section: "122"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 122"
-generated_at: "2026-12-27T14:20:49.877Z"
+generated_at: "2026-12-27T14:22:07.637Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7252 - Service credit: regular enlisted members; service as an o
 usc_title: 10
 usc_section: "7252"
 chapter: 733
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7252"
-generated_at: "2026-12-27T14:20:35.659Z"
+generated_at: "2026-12-27T14:21:53.657Z"
 status: "active"
 ---
 

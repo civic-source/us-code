@@ -3,9 +3,9 @@ title: "Section 70119 - Civil penalty"
 usc_title: 46
 usc_section: "70119"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70119"
-generated_at: "2026-12-27T14:21:19.048Z"
+generated_at: "2026-12-27T14:22:40.361Z"
 status: "active"
 ---
 

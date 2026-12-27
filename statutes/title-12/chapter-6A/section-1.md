@@ -3,9 +3,9 @@ title: "Section 1 - Annual competitiveness report"
 usc_title: 12
 usc_section: "1"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1"
-generated_at: "2026-12-27T14:20:40.666Z"
+generated_at: "2026-12-27T14:21:56.769Z"
 status: "active"
 ---
 

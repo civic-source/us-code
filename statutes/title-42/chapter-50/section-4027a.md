@@ -3,9 +3,9 @@ title: "Section 4027a - Report of the Administrator on activities under the Nati
 usc_title: 42
 usc_section: "4027a"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4027a"
-generated_at: "2026-12-27T14:21:14.406Z"
+generated_at: "2026-12-27T14:22:35.728Z"
 status: "active"
 ---
 

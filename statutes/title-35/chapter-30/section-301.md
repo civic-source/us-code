@@ -3,9 +3,9 @@ title: "Section 301 - Citation of prior art and written statements"
 usc_title: 35
 usc_section: "301"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 301"
-generated_at: "2026-12-27T14:21:00.130Z"
+generated_at: "2026-12-27T14:22:18.180Z"
 status: "active"
 ---
 

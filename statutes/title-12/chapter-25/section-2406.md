@@ -3,9 +3,9 @@ title: "Section 2406 - Compensation of members of Commission"
 usc_title: 12
 usc_section: "2406"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2406"
-generated_at: "2026-12-27T14:20:40.955Z"
+generated_at: "2026-12-27T14:21:57.075Z"
 status: "active"
 ---
 

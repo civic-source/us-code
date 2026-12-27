@@ -3,9 +3,9 @@ title: "Section 1390 - Scope"
 usc_title: 28
 usc_section: "1390"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1390"
-generated_at: "2026-12-27T14:20:54.258Z"
+generated_at: "2026-12-27T14:22:12.433Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1415 - Penalties"
 usc_title: 33
 usc_section: "1415"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1415"
-generated_at: "2026-12-27T14:21:00.839Z"
+generated_at: "2026-12-27T14:22:19.549Z"
 status: "active"
 ---
 

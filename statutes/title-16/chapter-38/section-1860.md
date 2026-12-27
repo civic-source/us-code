@@ -3,9 +3,9 @@ title: "Section 1860 - Civil forfeitures"
 usc_title: 16
 usc_section: "1860"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1860"
-generated_at: "2026-12-27T14:20:45.955Z"
+generated_at: "2026-12-27T14:22:05.169Z"
 status: "active"
 ---
 

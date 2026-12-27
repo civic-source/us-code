@@ -3,9 +3,9 @@ title: "Section 4503 - Agency awards"
 usc_title: 5
 usc_section: "4503"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4503"
-generated_at: "2026-12-27T14:20:28.069Z"
+generated_at: "2026-12-27T14:21:46.189Z"
 status: "active"
 ---
 

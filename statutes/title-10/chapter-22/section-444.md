@@ -3,9 +3,9 @@ title: "Section 444 - Support from Central Intelligence Agency"
 usc_title: 10
 usc_section: "444"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 444"
-generated_at: "2026-12-27T14:20:34.876Z"
+generated_at: "2026-12-27T14:21:52.902Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 904 - Loans for electrical plants and transmission lines"
 usc_title: 7
 usc_section: "904"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 904"
-generated_at: "2026-12-27T14:20:31.590Z"
+generated_at: "2026-12-27T14:21:49.282Z"
 status: "active"
 ---
 

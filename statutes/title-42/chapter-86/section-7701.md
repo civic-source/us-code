@@ -3,9 +3,9 @@ title: "Section 7701 - Congressional findings"
 usc_title: 42
 usc_section: "7701"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7701"
-generated_at: "2026-12-27T14:21:14.751Z"
+generated_at: "2026-12-27T14:22:36.087Z"
 status: "active"
 ---
 

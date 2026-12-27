@@ -3,9 +3,9 @@ title: "Section 344 - Repealed. Pub. L. 117–58, div. F, title VI, § 60602(b),
 usc_title: 47
 usc_section: "344"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 344"
-generated_at: "2026-12-27T14:21:18.010Z"
+generated_at: "2026-12-27T14:22:39.370Z"
 status: "repealed"
 ---
 

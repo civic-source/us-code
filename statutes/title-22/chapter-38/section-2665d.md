@@ -3,9 +3,9 @@ title: "Section 2665d - Charles B. Rangel International Affairs Fellowship Progr
 usc_title: 22
 usc_section: "2665d"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2665d"
-generated_at: "2026-12-27T14:20:52.219Z"
+generated_at: "2026-12-27T14:22:10.068Z"
 status: "active"
 ---
 

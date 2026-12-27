@@ -3,9 +3,9 @@ title: "Section 7113 - Transition payments to States"
 usc_title: 16
 usc_section: "7113"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7113"
-generated_at: "2026-12-27T14:20:46.105Z"
+generated_at: "2026-12-27T14:22:05.318Z"
 status: "active"
 ---
 

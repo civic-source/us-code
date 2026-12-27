@@ -3,9 +3,9 @@ title: "Section 3 - Registration of investment advisers"
 usc_title: 15
 usc_section: "3"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3"
-generated_at: "2026-12-27T14:20:39.075Z"
+generated_at: "2026-12-27T14:21:58.410Z"
 status: "active"
 ---
 

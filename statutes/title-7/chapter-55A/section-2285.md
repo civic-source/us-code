@@ -3,9 +3,9 @@ title: "Section 2285 - Budget prohibitions"
 usc_title: 7
 usc_section: "2285"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2285"
-generated_at: "2026-12-27T14:20:31.853Z"
+generated_at: "2026-12-27T14:21:49.541Z"
 status: "active"
 ---
 

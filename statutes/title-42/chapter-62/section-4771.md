@@ -3,9 +3,9 @@ title: "Section 4771 - Method of payment; installments; advances or reimbursemen
 usc_title: 42
 usc_section: "4771"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4771"
-generated_at: "2026-12-27T14:21:14.448Z"
+generated_at: "2026-12-27T14:22:35.772Z"
 status: "active"
 ---
 

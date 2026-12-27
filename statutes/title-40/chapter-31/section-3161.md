@@ -3,9 +3,9 @@ title: "Section 3161 - Purpose"
 usc_title: 40
 usc_section: "3161"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3161"
-generated_at: "2026-12-27T14:21:05.593Z"
+generated_at: "2026-12-27T14:22:24.577Z"
 status: "active"
 ---
 

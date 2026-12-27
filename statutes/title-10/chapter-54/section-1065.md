@@ -3,9 +3,9 @@ title: "Section 1065 - Use of commissary stores and MWR facilities: certain vete
 usc_title: 10
 usc_section: "1065"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1065"
-generated_at: "2026-12-27T14:20:35.030Z"
+generated_at: "2026-12-27T14:21:53.047Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6908 - Small town environmental planning"
 usc_title: 42
 usc_section: "6908"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6908"
-generated_at: "2026-12-27T14:21:14.632Z"
+generated_at: "2026-12-27T14:22:35.961Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13108 - Savings provisions"
 usc_title: 42
 usc_section: "13108"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13108"
-generated_at: "2026-12-27T14:21:15.016Z"
+generated_at: "2026-12-27T14:22:36.336Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1375b - Protections for domestic workers and other nonimmigrants
 usc_title: 8
 usc_section: "1375b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1375b"
-generated_at: "2026-12-27T14:20:30.381Z"
+generated_at: "2026-12-27T14:21:50.444Z"
 status: "active"
 ---
 

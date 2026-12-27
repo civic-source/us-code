@@ -3,9 +3,9 @@ title: "Section 8129 - Preference for offerors employing veterans"
 usc_title: 38
 usc_section: "8129"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8129"
-generated_at: "2026-12-27T14:21:05.117Z"
+generated_at: "2026-12-27T14:22:23.401Z"
 status: "active"
 ---
 

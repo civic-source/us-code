@@ -3,9 +3,9 @@ title: "Section 102 - Subject matter of copyright: In general"
 usc_title: 17
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:43.232Z"
+generated_at: "2026-12-27T14:22:00.159Z"
 status: "active"
 ---
 

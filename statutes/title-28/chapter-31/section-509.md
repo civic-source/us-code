@@ -3,9 +3,9 @@ title: "Section 509 - Functions of the Attorney General"
 usc_title: 28
 usc_section: "509"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 509"
-generated_at: "2026-12-27T14:20:54.191Z"
+generated_at: "2026-12-27T14:22:12.370Z"
 status: "active"
 ---
 

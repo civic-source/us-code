@@ -3,9 +3,9 @@ title: "Section 30911 - Costs and interest"
 usc_title: 46
 usc_section: "30911"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30911"
-generated_at: "2026-12-27T14:21:18.930Z"
+generated_at: "2026-12-27T14:22:40.242Z"
 status: "active"
 ---
 

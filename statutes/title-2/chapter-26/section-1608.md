@@ -3,9 +3,9 @@ title: "Section 1608 - Severability"
 usc_title: 2
 usc_section: "1608"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1608"
-generated_at: "2026-12-27T14:20:27.037Z"
+generated_at: "2026-12-27T14:21:45.136Z"
 status: "active"
 ---
 

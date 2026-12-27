@@ -3,9 +3,9 @@ title: "Section 3102 - Bonds"
 usc_title: 31
 usc_section: "3102"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3102"
-generated_at: "2026-12-27T14:21:01.478Z"
+generated_at: "2026-12-27T14:22:18.725Z"
 status: "active"
 ---
 

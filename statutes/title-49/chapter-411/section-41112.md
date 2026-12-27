@@ -3,9 +3,9 @@ title: "Section 41112 - Liability insurance and financial responsibility"
 usc_title: 49
 usc_section: "41112"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41112"
-generated_at: "2026-12-27T14:21:20.490Z"
+generated_at: "2026-12-27T14:22:41.834Z"
 status: "active"
 ---
 

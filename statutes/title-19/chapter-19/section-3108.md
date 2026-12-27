@@ -3,9 +3,9 @@ title: "Section 3108 - Consultations"
 usc_title: 19
 usc_section: "3108"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3108"
-generated_at: "2026-12-27T14:20:44.130Z"
+generated_at: "2026-12-27T14:22:01.005Z"
 status: "active"
 ---
 

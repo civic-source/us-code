@@ -3,9 +3,9 @@ title: "Section 9702 - National Integrated Flood Information System"
 usc_title: 15
 usc_section: "9702"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9702"
-generated_at: "2026-12-27T14:20:39.565Z"
+generated_at: "2026-12-27T14:21:58.882Z"
 status: "active"
 ---
 

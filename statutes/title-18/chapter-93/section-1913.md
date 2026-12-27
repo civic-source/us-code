@@ -3,9 +3,9 @@ title: "Section 1913 - Lobbying with appropriated moneys"
 usc_title: 18
 usc_section: "1913"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1913"
-generated_at: "2026-12-27T14:20:42.962Z"
+generated_at: "2026-12-27T14:22:01.749Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4124 - Applicability of fiscal controls"
 usc_title: 42
 usc_section: "4124"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4124"
-generated_at: "2026-12-27T14:21:14.416Z"
+generated_at: "2026-12-27T14:22:35.737Z"
 status: "active"
 ---
 

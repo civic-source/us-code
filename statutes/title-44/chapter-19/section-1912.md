@@ -3,9 +3,9 @@ title: "Section 1912 - Regional depositories; designation; functions; disposal o
 usc_title: 44
 usc_section: "1912"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 1912"
-generated_at: "2026-12-27T14:21:15.478Z"
+generated_at: "2026-12-27T14:22:29.487Z"
 status: "active"
 ---
 

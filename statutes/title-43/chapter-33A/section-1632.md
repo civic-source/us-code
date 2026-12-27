@@ -3,9 +3,9 @@ title: "Section 1632 - Statute of limitations on decisions of Secretary and reco
 usc_title: 43
 usc_section: "1632"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1632"
-generated_at: "2026-12-27T14:21:15.995Z"
+generated_at: "2026-12-27T14:22:29.051Z"
 status: "active"
 ---
 

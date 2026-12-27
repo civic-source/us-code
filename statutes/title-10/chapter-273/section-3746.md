@@ -3,9 +3,9 @@ title: "Section 3746 - Applicability of regulations to subcontractors"
 usc_title: 10
 usc_section: "3746"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3746"
-generated_at: "2026-12-27T14:20:35.507Z"
+generated_at: "2026-12-27T14:21:53.507Z"
 status: "active"
 ---
 

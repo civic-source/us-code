@@ -3,9 +3,9 @@ title: "Section 10309 - Engaging seamen to replace those lost by desertion or ca
 usc_title: 46
 usc_section: "10309"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10309"
-generated_at: "2026-12-27T14:21:18.897Z"
+generated_at: "2026-12-27T14:22:40.209Z"
 status: "active"
 ---
 

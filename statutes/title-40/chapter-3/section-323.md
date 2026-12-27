@@ -3,9 +3,9 @@ title: "Section 323 - Consumer Information Center Fund 1 1 So in original. Proba
 usc_title: 40
 usc_section: "323"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 323"
-generated_at: "2026-12-27T14:21:05.558Z"
+generated_at: "2026-12-27T14:22:24.541Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 47532 - Judicial review"
 usc_title: 49
 usc_section: "47532"
 chapter: 475
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47532"
-generated_at: "2026-12-27T14:21:20.686Z"
+generated_at: "2026-12-27T14:22:42.036Z"
 status: "active"
 ---
 

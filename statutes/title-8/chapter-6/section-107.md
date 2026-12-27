@@ -3,9 +3,9 @@ title: "Section 107 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 8
 usc_section: "107"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 107"
-generated_at: "2026-12-27T14:20:30.255Z"
+generated_at: "2026-12-27T14:21:50.303Z"
 status: "repealed"
 ---
 

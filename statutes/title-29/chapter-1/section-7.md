@@ -3,9 +3,9 @@ title: "Section 7 - Repealed. Pub. L. 86–3, §§ 15, 23, Mar. 18, 1959, 73 Sta
 usc_title: 29
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 7"
-generated_at: "2026-12-27T14:20:55.128Z"
+generated_at: "2026-12-27T14:22:13.174Z"
 status: "repealed"
 ---
 

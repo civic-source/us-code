@@ -3,9 +3,9 @@ title: "Section 181 - Joint Requirements Oversight Council"
 usc_title: 10
 usc_section: "181"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 181"
-generated_at: "2026-12-27T14:20:34.814Z"
+generated_at: "2026-12-27T14:21:52.831Z"
 status: "active"
 ---
 

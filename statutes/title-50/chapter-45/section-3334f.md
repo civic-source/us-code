@@ -3,9 +3,9 @@ title: "Section 3334f - Congressional notification of designation of covered int
 usc_title: 50
 usc_section: "3334f"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334f"
-generated_at: "2026-12-27T14:21:21.678Z"
+generated_at: "2026-12-27T14:22:38.850Z"
 status: "active"
 ---
 

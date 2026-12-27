@@ -3,9 +3,9 @@ title: "Section 12530 - Payment of benefits"
 usc_title: 10
 usc_section: "12530"
 chapter: 1214
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12530"
-generated_at: "2026-12-27T14:20:35.900Z"
+generated_at: "2026-12-27T14:21:53.893Z"
 status: "active"
 ---
 

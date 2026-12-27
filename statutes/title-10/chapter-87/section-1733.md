@@ -3,9 +3,9 @@ title: "Section 1733 - Product support manager"
 usc_title: 10
 usc_section: "1733"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1733"
-generated_at: "2026-12-27T14:20:35.221Z"
+generated_at: "2026-12-27T14:21:53.228Z"
 status: "active"
 ---
 

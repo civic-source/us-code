@@ -3,9 +3,9 @@ title: "Section 578 - Disposal of surplus property for development of public por
 usc_title: 33
 usc_section: "578"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 578"
-generated_at: "2026-12-27T14:21:00.720Z"
+generated_at: "2026-12-27T14:22:19.407Z"
 status: "active"
 ---
 

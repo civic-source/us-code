@@ -3,9 +3,9 @@ title: "Section 30102 - Working capital fund"
 usc_title: 51
 usc_section: "30102"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30102"
-generated_at: "2026-12-27T14:21:23.139Z"
+generated_at: "2026-12-27T14:22:43.755Z"
 status: "active"
 ---
 

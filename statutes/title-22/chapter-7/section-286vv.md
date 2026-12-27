@@ -3,9 +3,9 @@ title: "Section 286vv - Capital stock increases"
 usc_title: 22
 usc_section: "286vv"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286vv"
-generated_at: "2026-12-27T14:20:51.946Z"
+generated_at: "2026-12-27T14:22:09.812Z"
 status: "active"
 ---
 

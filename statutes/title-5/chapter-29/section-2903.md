@@ -3,9 +3,9 @@ title: "Section 2903 - Oath; authority to administer"
 usc_title: 5
 usc_section: "2903"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 2903"
-generated_at: "2026-12-27T14:20:28.016Z"
+generated_at: "2026-12-27T14:21:46.135Z"
 status: "active"
 ---
 

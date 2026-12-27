@@ -3,9 +3,9 @@ title: "Section 1502 - Copyright Claims Board"
 usc_title: 17
 usc_section: "1502"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1502"
-generated_at: "2026-12-27T14:20:43.284Z"
+generated_at: "2026-12-27T14:22:00.212Z"
 status: "active"
 ---
 

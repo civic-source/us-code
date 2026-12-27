@@ -3,9 +3,9 @@ title: "Section 2352 - Use of national emergency authorities; reporting"
 usc_title: 21
 usc_section: "2352"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 2352"
-generated_at: "2026-12-27T14:20:49.543Z"
+generated_at: "2026-12-27T14:22:08.455Z"
 status: "active"
 ---
 

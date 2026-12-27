@@ -3,9 +3,9 @@ title: "Section 441l - Exchange of lands; transfer from Federal agency to admini
 usc_title: 16
 usc_section: "441l"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 441l"
-generated_at: "2026-12-27T14:20:45.548Z"
+generated_at: "2026-12-27T14:22:04.738Z"
 status: "active"
 ---
 

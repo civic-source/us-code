@@ -3,9 +3,9 @@ title: "Section 4608 - Authorization of appropriations"
 usc_title: 16
 usc_section: "4608"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4608"
-generated_at: "2026-12-27T14:20:46.052Z"
+generated_at: "2026-12-27T14:22:05.269Z"
 status: "active"
 ---
 

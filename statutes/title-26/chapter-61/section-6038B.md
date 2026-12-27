@@ -3,9 +3,9 @@ title: "Section 6038B - Notice of certain transfers to foreign persons"
 usc_title: 26
 usc_section: "6038B"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6038B"
-generated_at: "2026-12-27T14:20:58.516Z"
+generated_at: "2026-12-27T14:22:16.640Z"
 status: "active"
 ---
 

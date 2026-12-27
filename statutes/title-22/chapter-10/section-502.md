@@ -3,9 +3,9 @@ title: "Section 502 - Creation of advisory committees"
 usc_title: 22
 usc_section: "502"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 502"
-generated_at: "2026-12-27T14:20:51.975Z"
+generated_at: "2026-12-27T14:22:09.842Z"
 status: "active"
 ---
 

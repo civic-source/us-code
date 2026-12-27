@@ -3,9 +3,9 @@ title: "Section 14 - Broader Impacts Review Criterion"
 usc_title: 42
 usc_section: "14"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14"
-generated_at: "2026-12-27T14:21:14.163Z"
+generated_at: "2026-12-27T14:22:35.482Z"
 status: "active"
 ---
 

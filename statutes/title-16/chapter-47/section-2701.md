@@ -3,9 +3,9 @@ title: "Section 2701 - Establishment of program"
 usc_title: 16
 usc_section: "2701"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2701"
-generated_at: "2026-12-27T14:20:45.982Z"
+generated_at: "2026-12-27T14:22:05.197Z"
 status: "active"
 ---
 

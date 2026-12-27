@@ -3,9 +3,9 @@ title: "Section 1475e - Use of English-teaching program fees"
 usc_title: 22
 usc_section: "1475e"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1475e"
-generated_at: "2026-12-27T14:20:52.001Z"
+generated_at: "2026-12-27T14:22:09.866Z"
 status: "active"
 ---
 

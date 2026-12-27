@@ -3,9 +3,9 @@ title: "Section 1816 - Repealed. Pub. L. 99–603, title I, § 101(b)(1)(C), Nov
 usc_title: 29
 usc_section: "1816"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1816"
-generated_at: "2026-12-27T14:20:55.328Z"
+generated_at: "2026-12-27T14:22:13.391Z"
 status: "repealed"
 ---
 

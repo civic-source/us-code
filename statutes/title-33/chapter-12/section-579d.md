@@ -3,9 +3,9 @@ title: "Section 579d - Repealed. Pub. L. 116–260, div. AA, title III, § 360(e
 usc_title: 33
 usc_section: "579d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 579d"
-generated_at: "2026-12-27T14:21:00.721Z"
+generated_at: "2026-12-27T14:22:19.408Z"
 status: "repealed"
 ---
 

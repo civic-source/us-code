@@ -3,9 +3,9 @@ title: "Section 802 - Forfeiture of pay during absence from duty due to disease 
 usc_title: 37
 usc_section: "802"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 802"
-generated_at: "2026-12-27T14:21:03.465Z"
+generated_at: "2026-12-27T14:22:22.108Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5108 - Authorization of appropriations"
 usc_title: 16
 usc_section: "5108"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5108"
-generated_at: "2026-12-27T14:20:46.060Z"
+generated_at: "2026-12-27T14:22:05.280Z"
 status: "active"
 ---
 

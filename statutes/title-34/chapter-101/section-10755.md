@@ -3,9 +3,9 @@ title: "Section 10755 - Authorization of funding"
 usc_title: 34
 usc_section: "10755"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10755"
-generated_at: "2026-12-27T14:21:01.983Z"
+generated_at: "2026-12-27T14:22:20.073Z"
 status: "active"
 ---
 

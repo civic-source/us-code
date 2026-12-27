@@ -3,9 +3,9 @@ title: "Section 51c - “Common stock”, “capital”, and “capital stock”
 usc_title: 12
 usc_section: "51c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 51c"
-generated_at: "2026-12-27T14:20:40.607Z"
+generated_at: "2026-12-27T14:21:56.710Z"
 status: "active"
 ---
 

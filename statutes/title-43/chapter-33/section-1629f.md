@@ -3,9 +3,9 @@ title: "Section 1629f - Claims arising from contamination of transferred lands"
 usc_title: 43
 usc_section: "1629f"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1629f"
-generated_at: "2026-12-27T14:21:15.993Z"
+generated_at: "2026-12-27T14:22:29.049Z"
 status: "active"
 ---
 

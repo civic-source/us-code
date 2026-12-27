@@ -3,9 +3,9 @@ title: "Section 2482 - Exercise of functions of International Trade Commission"
 usc_title: 19
 usc_section: "2482"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2482"
-generated_at: "2026-12-27T14:20:44.098Z"
+generated_at: "2026-12-27T14:22:00.974Z"
 status: "active"
 ---
 

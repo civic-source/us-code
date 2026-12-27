@@ -3,9 +3,9 @@ title: "Section 644 - Awards or contracts"
 usc_title: 15
 usc_section: "644"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 644"
-generated_at: "2026-12-27T14:20:39.176Z"
+generated_at: "2026-12-27T14:21:58.507Z"
 status: "active"
 ---
 

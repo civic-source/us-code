@@ -3,9 +3,9 @@ title: "Section 302 - Special pay: medical officers of the armed forces"
 usc_title: 37
 usc_section: "302"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 302"
-generated_at: "2026-12-27T14:21:03.397Z"
+generated_at: "2026-12-27T14:22:22.042Z"
 status: "active"
 ---
 

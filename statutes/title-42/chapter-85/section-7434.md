@@ -3,9 +3,9 @@ title: "Section 7434 - Repealed. Pub. L. 119–21, title VI, § 60002, July 4, 2
 usc_title: 42
 usc_section: "7434"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7434"
-generated_at: "2026-12-27T14:21:14.705Z"
+generated_at: "2026-12-27T14:22:36.037Z"
 status: "repealed"
 ---
 

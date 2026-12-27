@@ -3,9 +3,9 @@ title: "Section 41103 - Disclosure of information"
 usc_title: 46
 usc_section: "41103"
 chapter: 411
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 41103"
-generated_at: "2026-12-27T14:21:18.945Z"
+generated_at: "2026-12-27T14:22:40.255Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4262 - Prioritization of efforts and assistance to combat marine
 usc_title: 33
 usc_section: "4262"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4262"
-generated_at: "2026-12-27T14:21:00.948Z"
+generated_at: "2026-12-27T14:22:19.659Z"
 status: "active"
 ---
 

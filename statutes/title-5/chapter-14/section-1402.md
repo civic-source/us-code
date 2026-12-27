@@ -3,9 +3,9 @@ title: "Section 1402 - Authority and functions of agency Chief Human Capital Off
 usc_title: 5
 usc_section: "1402"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1402"
-generated_at: "2026-12-27T14:20:28.003Z"
+generated_at: "2026-12-27T14:21:46.124Z"
 status: "active"
 ---
 

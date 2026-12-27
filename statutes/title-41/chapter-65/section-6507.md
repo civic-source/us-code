@@ -3,9 +3,9 @@ title: "Section 6507 - Hearing authority and procedures"
 usc_title: 41
 usc_section: "6507"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 6507"
-generated_at: "2026-12-27T14:21:07.134Z"
+generated_at: "2026-12-27T14:22:28.323Z"
 status: "active"
 ---
 

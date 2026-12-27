@@ -3,9 +3,9 @@ title: "Section 5928 - Danger pay allowance"
 usc_title: 5
 usc_section: "5928"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5928"
-generated_at: "2026-12-27T14:20:28.173Z"
+generated_at: "2026-12-27T14:21:46.293Z"
 status: "active"
 ---
 

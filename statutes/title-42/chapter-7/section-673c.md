@@ -3,9 +3,9 @@ title: "Section 673c - Repealed. Pub. L. 109–239, § 4(c), July 3, 2006, 120 S
 usc_title: 42
 usc_section: "673c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 673c"
-generated_at: "2026-12-27T14:21:13.436Z"
+generated_at: "2026-12-27T14:22:34.725Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5156 - Standards and reviews"
 usc_title: 42
 usc_section: "5156"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5156"
-generated_at: "2026-12-27T14:21:14.488Z"
+generated_at: "2026-12-27T14:22:35.815Z"
 status: "active"
 ---
 

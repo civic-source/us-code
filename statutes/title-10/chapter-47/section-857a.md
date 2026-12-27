@@ -3,9 +3,9 @@ title: "Section 857a - Repealed. Pub. L. 114–328, div. E, title LVIII, § 5302
 usc_title: 10
 usc_section: "857a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 857a"
-generated_at: "2026-12-27T14:20:34.972Z"
+generated_at: "2026-12-27T14:21:52.994Z"
 status: "repealed"
 ---
 

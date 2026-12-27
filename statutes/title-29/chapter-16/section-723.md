@@ -3,9 +3,9 @@ title: "Section 723 - Vocational rehabilitation services"
 usc_title: 29
 usc_section: "723"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 723"
-generated_at: "2026-12-27T14:20:55.187Z"
+generated_at: "2026-12-27T14:22:13.239Z"
 status: "active"
 ---
 

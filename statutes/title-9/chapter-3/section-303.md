@@ -3,9 +3,9 @@ title: "Section 303 - Order to compel arbitration; appointment of arbitrators; l
 usc_title: 9
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 303"
-generated_at: "2026-12-27T14:20:32.288Z"
+generated_at: "2026-12-27T14:21:47.610Z"
 status: "active"
 ---
 

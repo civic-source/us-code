@@ -3,9 +3,9 @@ title: "Section 6714 - Expedited and equalized dispute resolution for Federal re
 usc_title: 15
 usc_section: "6714"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6714"
-generated_at: "2026-12-27T14:20:39.492Z"
+generated_at: "2026-12-27T14:21:58.811Z"
 status: "active"
 ---
 

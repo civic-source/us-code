@@ -3,9 +3,9 @@ title: "Section 2992d - Authorization of appropriations"
 usc_title: 42
 usc_section: "2992d"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2992d"
-generated_at: "2026-12-27T14:21:14.298Z"
+generated_at: "2026-12-27T14:22:35.620Z"
 status: "active"
 ---
 

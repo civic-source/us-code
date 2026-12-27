@@ -3,9 +3,9 @@ title: "Section 717i - Periodic and special reports"
 usc_title: 15
 usc_section: "717i"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 717i"
-generated_at: "2026-12-27T14:20:39.230Z"
+generated_at: "2026-12-27T14:21:58.561Z"
 status: "active"
 ---
 

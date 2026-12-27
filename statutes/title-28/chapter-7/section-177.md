@@ -3,9 +3,9 @@ title: "Section 177 - Disbarment of removed judges"
 usc_title: 28
 usc_section: "177"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 177"
-generated_at: "2026-12-27T14:20:54.167Z"
+generated_at: "2026-12-27T14:22:12.347Z"
 status: "active"
 ---
 

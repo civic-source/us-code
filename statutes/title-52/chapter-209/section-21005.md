@@ -3,9 +3,9 @@ title: "Section 21005 - Process for development and filing of plan; publication 
 usc_title: 52
 usc_section: "21005"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21005"
-generated_at: "2026-12-27T14:21:23.301Z"
+generated_at: "2026-12-27T14:22:43.886Z"
 status: "active"
 ---
 

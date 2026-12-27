@@ -3,9 +3,9 @@ title: "Section 1097a - TRICARE Prime: automatic enrollments"
 usc_title: 10
 usc_section: "1097a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1097a"
-generated_at: "2026-12-27T14:20:35.095Z"
+generated_at: "2026-12-27T14:21:53.109Z"
 status: "active"
 ---
 

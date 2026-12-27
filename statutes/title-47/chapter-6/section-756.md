@@ -3,9 +3,9 @@ title: "Section 756 - Repealed. Pub. L. 103–414, title III, § 304(b)(5), Oct.
 usc_title: 47
 usc_section: "756"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 756"
-generated_at: "2026-12-27T14:21:18.045Z"
+generated_at: "2026-12-27T14:22:39.407Z"
 status: "repealed"
 ---
 

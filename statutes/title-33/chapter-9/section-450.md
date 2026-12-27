@@ -3,9 +3,9 @@ title: "Section 450 - Liability of vessel"
 usc_title: 33
 usc_section: "450"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 450"
-generated_at: "2026-12-27T14:21:00.701Z"
+generated_at: "2026-12-27T14:22:19.391Z"
 status: "active"
 ---
 

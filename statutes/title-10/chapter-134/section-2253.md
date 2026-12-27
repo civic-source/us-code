@@ -3,9 +3,9 @@ title: "Section 2253 - Motor vehicles"
 usc_title: 10
 usc_section: "2253"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2253"
-generated_at: "2026-12-27T14:20:35.302Z"
+generated_at: "2026-12-27T14:21:53.305Z"
 status: "active"
 ---
 

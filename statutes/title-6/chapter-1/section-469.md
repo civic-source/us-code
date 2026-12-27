@@ -3,9 +3,9 @@ title: "Section 469 - Fees for credentialing and background investigations in tr
 usc_title: 6
 usc_section: "469"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 469"
-generated_at: "2026-12-27T14:20:29.852Z"
+generated_at: "2026-12-27T14:21:47.980Z"
 status: "active"
 ---
 

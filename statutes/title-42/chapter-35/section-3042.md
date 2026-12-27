@@ -3,9 +3,9 @@ title: "Section 3042 - Repealed. Pub. L. 95–478, title V, § 501(a), Oct. 18, 
 usc_title: 42
 usc_section: "3042"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3042"
-generated_at: "2026-12-27T14:21:14.333Z"
+generated_at: "2026-12-27T14:22:35.656Z"
 status: "repealed"
 ---
 

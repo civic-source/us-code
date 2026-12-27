@@ -3,9 +3,9 @@ title: "Section 80102 - Application"
 usc_title: 49
 usc_section: "80102"
 chapter: 801
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 80102"
-generated_at: "2026-12-27T14:21:20.727Z"
+generated_at: "2026-12-27T14:22:42.078Z"
 status: "active"
 ---
 

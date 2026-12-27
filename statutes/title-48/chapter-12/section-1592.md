@@ -3,9 +3,9 @@ title: "Section 1592 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 48
 usc_section: "1592"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1592"
-generated_at: "2026-12-27T14:21:18.298Z"
+generated_at: "2026-12-27T14:22:39.667Z"
 status: "repealed"
 ---
 

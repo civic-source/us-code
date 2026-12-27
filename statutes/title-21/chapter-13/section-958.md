@@ -3,9 +3,9 @@ title: "Section 958 - Registration requirements"
 usc_title: 21
 usc_section: "958"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 958"
-generated_at: "2026-12-27T14:20:49.510Z"
+generated_at: "2026-12-27T14:22:08.422Z"
 status: "active"
 ---
 

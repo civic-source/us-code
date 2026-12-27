@@ -3,9 +3,9 @@ title: "Section 8082a - Deputy Chief of Chaplains"
 usc_title: 10
 usc_section: "8082a"
 chapter: 809
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8082a"
-generated_at: "2026-12-27T14:20:35.714Z"
+generated_at: "2026-12-27T14:21:53.713Z"
 status: "active"
 ---
 

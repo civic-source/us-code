@@ -3,9 +3,9 @@ title: "Section 1737 - Copy of officer’s bond"
 usc_title: 28
 usc_section: "1737"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1737"
-generated_at: "2026-12-27T14:20:54.277Z"
+generated_at: "2026-12-27T14:22:12.452Z"
 status: "active"
 ---
 

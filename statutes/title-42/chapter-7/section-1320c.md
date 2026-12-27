@@ -3,9 +3,9 @@ title: "Section 1320c - Purpose"
 usc_title: 42
 usc_section: "1320c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1320c"
-generated_at: "2026-12-27T14:21:13.519Z"
+generated_at: "2026-12-27T14:22:34.811Z"
 status: "active"
 ---
 

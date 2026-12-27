@@ -3,9 +3,9 @@ title: "Section 985a - Cancellation of bonds issued under section 985"
 usc_title: 33
 usc_section: "985a"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 985a"
-generated_at: "2026-12-27T14:21:00.770Z"
+generated_at: "2026-12-27T14:22:19.460Z"
 status: "active"
 ---
 

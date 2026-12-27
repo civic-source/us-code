@@ -3,9 +3,9 @@ title: "Section 6482 - Voluntary codes of conduct for United States institutions
 usc_title: 22
 usc_section: "6482"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6482"
-generated_at: "2026-12-27T14:20:52.407Z"
+generated_at: "2026-12-27T14:22:10.262Z"
 status: "active"
 ---
 

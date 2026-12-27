@@ -3,9 +3,9 @@ title: "Section 9515 - Charter air transportation services: minimum annual purch
 usc_title: 10
 usc_section: "9515"
 chapter: 961
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9515"
-generated_at: "2026-12-27T14:20:35.849Z"
+generated_at: "2026-12-27T14:21:53.847Z"
 status: "active"
 ---
 

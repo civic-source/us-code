@@ -3,9 +3,9 @@ title: "Section 120 - Reporting on pharmacy benefits and drug costs"
 usc_title: 42
 usc_section: "120"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 120"
-generated_at: "2026-12-27T14:21:13.251Z"
+generated_at: "2026-12-27T14:22:34.538Z"
 status: "active"
 ---
 

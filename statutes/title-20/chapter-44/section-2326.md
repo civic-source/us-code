@@ -3,9 +3,9 @@ title: "Section 2326 - Native American programs"
 usc_title: 20
 usc_section: "2326"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2326"
-generated_at: "2026-12-27T14:20:47.273Z"
+generated_at: "2026-12-27T14:22:03.201Z"
 status: "active"
 ---
 

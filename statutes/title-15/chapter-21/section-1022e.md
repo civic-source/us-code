@@ -3,9 +3,9 @@ title: "Section 1022e - Inflation"
 usc_title: 15
 usc_section: "1022e"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1022e"
-generated_at: "2026-12-27T14:20:39.246Z"
+generated_at: "2026-12-27T14:21:58.579Z"
 status: "active"
 ---
 

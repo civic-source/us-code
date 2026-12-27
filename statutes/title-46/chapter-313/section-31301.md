@@ -3,9 +3,9 @@ title: "Section 31301 - Definitions"
 usc_title: 46
 usc_section: "31301"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31301"
-generated_at: "2026-12-27T14:21:18.932Z"
+generated_at: "2026-12-27T14:22:40.244Z"
 status: "active"
 ---
 

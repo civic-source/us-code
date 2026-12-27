@@ -3,9 +3,9 @@ title: "Section 233a - Permits or leases of certain lands in Okla­homa; retenti
 usc_title: 30
 usc_section: "233a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 233a"
-generated_at: "2026-12-27T14:20:54.591Z"
+generated_at: "2026-12-27T14:22:11.926Z"
 status: "active"
 ---
 

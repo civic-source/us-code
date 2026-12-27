@@ -3,9 +3,9 @@ title: "Section 765b - Elimination of procurement preferences"
 usc_title: 47
 usc_section: "765b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 765b"
-generated_at: "2026-12-27T14:21:18.046Z"
+generated_at: "2026-12-27T14:22:39.411Z"
 status: "active"
 ---
 

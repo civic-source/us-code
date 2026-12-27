@@ -3,9 +3,9 @@ title: "Section 376 - Fees"
 usc_title: 35
 usc_section: "376"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 376"
-generated_at: "2026-12-27T14:21:00.136Z"
+generated_at: "2026-12-27T14:22:18.186Z"
 status: "active"
 ---
 

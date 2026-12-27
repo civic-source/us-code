@@ -3,9 +3,9 @@ title: "Section 2431i - Board"
 usc_title: 22
 usc_section: "2431i"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2431i"
-generated_at: "2026-12-27T14:20:52.160Z"
+generated_at: "2026-12-27T14:22:10.025Z"
 status: "active"
 ---
 

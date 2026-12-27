@@ -3,9 +3,9 @@ title: "Section 1503b - Under Secretary of Commerce for Oceans and Atmosphere; d
 usc_title: 15
 usc_section: "1503b"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1503b"
-generated_at: "2026-12-27T14:20:39.289Z"
+generated_at: "2026-12-27T14:21:58.617Z"
 status: "active"
 ---
 

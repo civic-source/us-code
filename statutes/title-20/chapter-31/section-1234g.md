@@ -3,9 +3,9 @@ title: "Section 1234g - Judicial review"
 usc_title: 20
 usc_section: "1234g"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1234g"
-generated_at: "2026-12-27T14:20:47.238Z"
+generated_at: "2026-12-27T14:22:03.165Z"
 status: "active"
 ---
 

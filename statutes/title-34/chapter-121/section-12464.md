@@ -3,9 +3,9 @@ title: "Section 12464 - Grants to support families in the justice system"
 usc_title: 34
 usc_section: "12464"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12464"
-generated_at: "2026-12-27T14:21:02.026Z"
+generated_at: "2026-12-27T14:22:20.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7513 - Finality of determinations"
 usc_title: 7
 usc_section: "7513"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7513"
-generated_at: "2026-12-27T14:20:32.084Z"
+generated_at: "2026-12-27T14:21:49.676Z"
 status: "active"
 ---
 

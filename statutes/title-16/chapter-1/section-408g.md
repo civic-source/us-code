@@ -3,9 +3,9 @@ title: "Section 408g - Submerged lands surrounding islands"
 usc_title: 16
 usc_section: "408g"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 408g"
-generated_at: "2026-12-27T14:20:45.470Z"
+generated_at: "2026-12-27T14:22:04.659Z"
 status: "active"
 ---
 

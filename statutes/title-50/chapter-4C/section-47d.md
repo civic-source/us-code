@@ -3,9 +3,9 @@ title: "Section 47d - Hearings; rules and regulations; conclusiveness of determi
 usc_title: 50
 usc_section: "47d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 47d"
-generated_at: "2026-12-27T14:21:21.467Z"
+generated_at: "2026-12-27T14:22:38.615Z"
 status: "active"
 ---
 

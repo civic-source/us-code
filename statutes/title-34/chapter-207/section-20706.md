@@ -3,9 +3,9 @@ title: "Section 20706 - Senior Policy Operating Group"
 usc_title: 34
 usc_section: "20706"
 chapter: 207
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20706"
-generated_at: "2026-12-27T14:21:02.057Z"
+generated_at: "2026-12-27T14:22:20.144Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6083 - Nonsmoking policy for children’s services"
 usc_title: 20
 usc_section: "6083"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6083"
-generated_at: "2026-12-27T14:20:47.338Z"
+generated_at: "2026-12-27T14:22:03.269Z"
 status: "active"
 ---
 

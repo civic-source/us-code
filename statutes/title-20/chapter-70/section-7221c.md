@@ -3,9 +3,9 @@ title: "Section 7221c - Facilities financing assistance"
 usc_title: 20
 usc_section: "7221c"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7221c"
-generated_at: "2026-12-27T14:20:47.380Z"
+generated_at: "2026-12-27T14:22:03.310Z"
 status: "active"
 ---
 

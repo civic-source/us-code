@@ -3,9 +3,9 @@ title: "Section 942 - Coordination of 9–1–1, E9–1–1, and Next Generation
 usc_title: 47
 usc_section: "942"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 942"
-generated_at: "2026-12-27T14:21:18.056Z"
+generated_at: "2026-12-27T14:22:39.420Z"
 status: "active"
 ---
 

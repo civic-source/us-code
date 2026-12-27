@@ -3,9 +3,9 @@ title: "Section 1645j - Settlement period"
 usc_title: 22
 usc_section: "1645j"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1645j"
-generated_at: "2026-12-27T14:20:52.014Z"
+generated_at: "2026-12-27T14:22:09.879Z"
 status: "active"
 ---
 

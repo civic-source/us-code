@@ -3,9 +3,9 @@ title: "Section 220524 - General duties of national governing bodies"
 usc_title: 36
 usc_section: "220524"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220524"
-generated_at: "2026-12-27T14:21:03.972Z"
+generated_at: "2026-12-27T14:22:21.803Z"
 status: "active"
 ---
 

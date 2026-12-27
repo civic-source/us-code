@@ -3,9 +3,9 @@ title: "Section 8202 - Statement of policy"
 usc_title: 22
 usc_section: "8202"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8202"
-generated_at: "2026-12-27T14:20:52.465Z"
+generated_at: "2026-12-27T14:22:10.313Z"
 status: "active"
 ---
 

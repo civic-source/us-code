@@ -3,9 +3,9 @@ title: "Section 715d - Purchase or rental of approved areas or interests therein
 usc_title: 16
 usc_section: "715d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 715d"
-generated_at: "2026-12-27T14:20:45.738Z"
+generated_at: "2026-12-27T14:22:04.930Z"
 status: "active"
 ---
 

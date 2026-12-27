@@ -3,9 +3,9 @@ title: "Section 201 - Pay grades: assignment to; general rules"
 usc_title: 37
 usc_section: "201"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 201"
-generated_at: "2026-12-27T14:21:03.378Z"
+generated_at: "2026-12-27T14:22:22.020Z"
 status: "active"
 ---
 

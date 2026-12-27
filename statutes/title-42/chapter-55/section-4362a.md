@@ -3,9 +3,9 @@ title: "Section 4362a - Membership of Task Force on Environmental Cancer and Hea
 usc_title: 42
 usc_section: "4362a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4362a"
-generated_at: "2026-12-27T14:21:14.430Z"
+generated_at: "2026-12-27T14:22:35.753Z"
 status: "active"
 ---
 

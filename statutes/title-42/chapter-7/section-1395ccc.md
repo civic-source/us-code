@@ -3,9 +3,9 @@ title: "Section 1395ccc - Offset of payments to individuals to collect past-due 
 usc_title: 42
 usc_section: "1395ccc"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395ccc"
-generated_at: "2026-12-27T14:21:13.855Z"
+generated_at: "2026-12-27T14:22:35.166Z"
 status: "active"
 ---
 

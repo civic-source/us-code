@@ -3,9 +3,9 @@ title: "Section 503 - Use of reservations, grounds, and public spaces"
 usc_title: 36
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 503"
-generated_at: "2026-12-27T14:21:03.836Z"
+generated_at: "2026-12-27T14:22:21.671Z"
 status: "active"
 ---
 

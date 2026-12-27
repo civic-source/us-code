@@ -3,9 +3,9 @@ title: "Section 107b - Application for designation as State licensing agency; co
 usc_title: 20
 usc_section: "107b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 107b"
-generated_at: "2026-12-27T14:20:47.015Z"
+generated_at: "2026-12-27T14:22:02.915Z"
 status: "active"
 ---
 

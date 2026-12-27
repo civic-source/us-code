@@ -3,9 +3,9 @@ title: "Section 5757 - Extended assignment incentive"
 usc_title: 5
 usc_section: "5757"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5757"
-generated_at: "2026-12-27T14:20:28.168Z"
+generated_at: "2026-12-27T14:21:46.288Z"
 status: "active"
 ---
 

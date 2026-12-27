@@ -3,9 +3,9 @@ title: "Section 3123 - Local plan"
 usc_title: 29
 usc_section: "3123"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3123"
-generated_at: "2026-12-27T14:20:55.351Z"
+generated_at: "2026-12-27T14:22:13.414Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1024 - Filing with Secretary and furnishing information to parti
 usc_title: 29
 usc_section: "1024"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1024"
-generated_at: "2026-12-27T14:20:55.227Z"
+generated_at: "2026-12-27T14:22:13.283Z"
 status: "active"
 ---
 

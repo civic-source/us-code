@@ -3,9 +3,9 @@ title: "Section 8441 - Gateway communities"
 usc_title: 16
 usc_section: "8441"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8441"
-generated_at: "2026-12-27T14:20:46.121Z"
+generated_at: "2026-12-27T14:22:05.337Z"
 status: "active"
 ---
 

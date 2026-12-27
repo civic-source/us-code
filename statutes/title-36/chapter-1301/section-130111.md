@@ -3,9 +3,9 @@ title: "Section 130111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "130111"
 chapter: 1301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 130111"
-generated_at: "2026-12-27T14:21:03.908Z"
+generated_at: "2026-12-27T14:22:21.743Z"
 status: "active"
 ---
 

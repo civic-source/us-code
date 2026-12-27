@@ -3,9 +3,9 @@ title: "Section 1121 - General authority"
 usc_title: 41
 usc_section: "1121"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1121"
-generated_at: "2026-12-27T14:21:07.085Z"
+generated_at: "2026-12-27T14:22:28.268Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7128 - Termination of authority"
 usc_title: 16
 usc_section: "7128"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7128"
-generated_at: "2026-12-27T14:20:46.107Z"
+generated_at: "2026-12-27T14:22:05.320Z"
 status: "active"
 ---
 

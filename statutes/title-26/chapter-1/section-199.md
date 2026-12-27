@@ -3,9 +3,9 @@ title: "Section 199 - Repealed. Pub. L. 115–97, title I, § 13305(a), Dec. 22,
 usc_title: 26
 usc_section: "199"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 199"
-generated_at: "2026-12-27T14:20:57.837Z"
+generated_at: "2026-12-27T14:22:15.945Z"
 status: "repealed"
 ---
 

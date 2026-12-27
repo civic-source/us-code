@@ -3,9 +3,9 @@ title: "Section 20003 - Members: minimum service requirement as applied to Space
 usc_title: 10
 usc_section: "20003"
 chapter: 2001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20003"
-generated_at: "2026-12-27T14:20:35.935Z"
+generated_at: "2026-12-27T14:21:53.927Z"
 status: "active"
 ---
 

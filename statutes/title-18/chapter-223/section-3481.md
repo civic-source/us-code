@@ -3,9 +3,9 @@ title: "Section 3481 - Competency of accused"
 usc_title: 18
 usc_section: "3481"
 chapter: 223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3481"
-generated_at: "2026-12-27T14:20:43.049Z"
+generated_at: "2026-12-27T14:22:01.831Z"
 status: "active"
 ---
 

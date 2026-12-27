@@ -3,9 +3,9 @@ title: "Section 2459 - Immunity from seizure under judicial process of cultural 
 usc_title: 22
 usc_section: "2459"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2459"
-generated_at: "2026-12-27T14:20:52.167Z"
+generated_at: "2026-12-27T14:22:10.030Z"
 status: "active"
 ---
 

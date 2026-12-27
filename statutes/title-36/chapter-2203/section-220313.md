@@ -3,9 +3,9 @@ title: "Section 220313 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "220313"
 chapter: 2203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220313"
-generated_at: "2026-12-27T14:21:03.964Z"
+generated_at: "2026-12-27T14:22:21.798Z"
 status: "active"
 ---
 

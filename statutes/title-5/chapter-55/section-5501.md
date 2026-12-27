@@ -3,9 +3,9 @@ title: "Section 5501 - Disposition of money accruing from lapsed salaries or unu
 usc_title: 5
 usc_section: "5501"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5501"
-generated_at: "2026-12-27T14:20:28.124Z"
+generated_at: "2026-12-27T14:21:46.246Z"
 status: "active"
 ---
 

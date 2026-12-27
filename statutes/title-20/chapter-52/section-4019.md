@@ -3,9 +3,9 @@ title: "Section 4019 - Affect on rights under other laws"
 usc_title: 20
 usc_section: "4019"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4019"
-generated_at: "2026-12-27T14:20:47.313Z"
+generated_at: "2026-12-27T14:22:03.241Z"
 status: "active"
 ---
 

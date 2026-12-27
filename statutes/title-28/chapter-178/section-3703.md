@@ -3,9 +3,9 @@ title: "Section 3703 - Injunctions"
 usc_title: 28
 usc_section: "3703"
 chapter: 178
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3703"
-generated_at: "2026-12-27T14:20:54.334Z"
+generated_at: "2026-12-27T14:22:12.507Z"
 status: "active"
 ---
 

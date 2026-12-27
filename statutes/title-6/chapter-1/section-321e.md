@@ -3,9 +3,9 @@ title: "Section 321e - Repealed. Pub. L. 115–387, § 2(c)(1), Dec. 21, 2018, 1
 usc_title: 6
 usc_section: "321e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 321e"
-generated_at: "2026-12-27T14:20:29.836Z"
+generated_at: "2026-12-27T14:21:47.965Z"
 status: "repealed"
 ---
 

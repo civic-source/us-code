@@ -3,9 +3,9 @@ title: "Section 4310 - Proceeding costs not allowable"
 usc_title: 41
 usc_section: "4310"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4310"
-generated_at: "2026-12-27T14:21:07.124Z"
+generated_at: "2026-12-27T14:22:28.310Z"
 status: "active"
 ---
 

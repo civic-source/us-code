@@ -3,9 +3,9 @@ title: "Section 8141 - Contract to rent buildings in the District of Columbia no
 usc_title: 40
 usc_section: "8141"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8141"
-generated_at: "2026-12-27T14:21:05.621Z"
+generated_at: "2026-12-27T14:22:24.606Z"
 status: "active"
 ---
 

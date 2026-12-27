@@ -3,9 +3,9 @@ title: "Section 3333 - Employee affidavit; loyalty and striking against the Gove
 usc_title: 5
 usc_section: "3333"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3333"
-generated_at: "2026-12-27T14:20:28.045Z"
+generated_at: "2026-12-27T14:21:46.164Z"
 status: "active"
 ---
 

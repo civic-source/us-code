@@ -3,9 +3,9 @@ title: "Section 4196 - Demonstration program for guaranteed loans to finance tri
 usc_title: 25
 usc_section: "4196"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 4196"
-generated_at: "2026-12-27T14:20:50.572Z"
+generated_at: "2026-12-27T14:22:07.293Z"
 status: "active"
 ---
 

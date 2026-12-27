@@ -3,9 +3,9 @@ title: "Section 1183 - Repealed. Pub. L. 105–261, div. A, title V, § 503(a), 
 usc_title: 10
 usc_section: "1183"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1183"
-generated_at: "2026-12-27T14:20:35.127Z"
+generated_at: "2026-12-27T14:21:53.136Z"
 status: "repealed"
 ---
 

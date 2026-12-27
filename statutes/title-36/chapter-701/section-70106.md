@@ -3,9 +3,9 @@ title: "Section 70106 - Powers"
 usc_title: 36
 usc_section: "70106"
 chapter: 701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70106"
-generated_at: "2026-12-27T14:21:03.893Z"
+generated_at: "2026-12-27T14:22:21.728Z"
 status: "active"
 ---
 

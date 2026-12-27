@@ -3,9 +3,9 @@ title: "Section 2145 - Regular lieutenant commanders and commanders; retirement 
 usc_title: 14
 usc_section: "2145"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2145"
-generated_at: "2026-12-27T14:20:37.732Z"
+generated_at: "2026-12-27T14:21:55.418Z"
 status: "active"
 ---
 

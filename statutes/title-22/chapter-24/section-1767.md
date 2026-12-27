@@ -3,9 +3,9 @@ title: "Section 1767 - Repealed. Pub. L. 85–141, § 11(d), Aug. 14, 1957, 71 S
 usc_title: 22
 usc_section: "1767"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1767"
-generated_at: "2026-12-27T14:20:52.018Z"
+generated_at: "2026-12-27T14:22:09.885Z"
 status: "repealed"
 ---
 

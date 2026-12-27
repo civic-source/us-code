@@ -3,9 +3,9 @@ title: "Section 5347 - Delivery of bills and resolutions"
 usc_title: 2
 usc_section: "5347"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5347"
-generated_at: "2026-12-27T14:20:27.101Z"
+generated_at: "2026-12-27T14:21:45.205Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1753 - Omitted"
 usc_title: 43
 usc_section: "1753"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1753"
-generated_at: "2026-12-27T14:21:16.009Z"
+generated_at: "2026-12-27T14:22:29.068Z"
 status: "omitted"
 ---
 

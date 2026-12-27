@@ -3,9 +3,9 @@ title: "Section 658f - Requests to Congressional Budget Office from Senators"
 usc_title: 2
 usc_section: "658f"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 658f"
-generated_at: "2026-12-27T14:20:26.997Z"
+generated_at: "2026-12-27T14:21:45.094Z"
 status: "active"
 ---
 

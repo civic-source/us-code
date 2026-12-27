@@ -3,9 +3,9 @@ title: "Section 7441a - Cadets: appointment by the President"
 usc_title: 10
 usc_section: "7441a"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7441a"
-generated_at: "2026-12-27T14:20:35.677Z"
+generated_at: "2026-12-27T14:21:53.676Z"
 status: "active"
 ---
 

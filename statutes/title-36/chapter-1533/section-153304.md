@@ -3,9 +3,9 @@ title: "Section 153304 - Trustees"
 usc_title: 36
 usc_section: "153304"
 chapter: 1533
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153304"
-generated_at: "2026-12-27T14:21:03.941Z"
+generated_at: "2026-12-27T14:22:21.774Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13 - Grants by Secretary of the Interior to assist Indian organi
 usc_title: 20
 usc_section: "13"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 13"
-generated_at: "2026-12-27T14:20:47.009Z"
+generated_at: "2026-12-27T14:22:02.908Z"
 status: "active"
 ---
 

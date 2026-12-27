@@ -3,9 +3,9 @@ title: "Section 11231 - Transferred"
 usc_title: 42
 usc_section: "11231"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11231"
-generated_at: "2026-12-27T14:21:14.917Z"
+generated_at: "2026-12-27T14:22:36.236Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 464 - Civil action for enforcement"
 usc_title: 29
 usc_section: "464"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 464"
-generated_at: "2026-12-27T14:20:55.165Z"
+generated_at: "2026-12-27T14:22:13.215Z"
 status: "active"
 ---
 

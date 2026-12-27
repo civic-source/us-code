@@ -3,9 +3,9 @@ title: "Section 3356 - Fast-tracking sales to Taiwan under foreign military sale
 usc_title: 22
 usc_section: "3356"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3356"
-generated_at: "2026-12-27T14:20:52.285Z"
+generated_at: "2026-12-27T14:22:10.134Z"
 status: "active"
 ---
 

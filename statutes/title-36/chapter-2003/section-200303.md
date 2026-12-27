@@ -3,9 +3,9 @@ title: "Section 200303 - Membership"
 usc_title: 36
 usc_section: "200303"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 200303"
-generated_at: "2026-12-27T14:21:03.957Z"
+generated_at: "2026-12-27T14:22:21.788Z"
 status: "active"
 ---
 

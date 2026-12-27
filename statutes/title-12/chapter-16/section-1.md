@@ -3,9 +3,9 @@ title: "Section 1 - Notice of branch closure"
 usc_title: 12
 usc_section: "1"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1"
-generated_at: "2026-12-27T14:20:40.893Z"
+generated_at: "2026-12-27T14:21:57.014Z"
 status: "active"
 ---
 

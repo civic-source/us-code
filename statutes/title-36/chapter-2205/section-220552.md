@@ -3,9 +3,9 @@ title: "Section 220552 - Dissolution of board of directors of corporation and te
 usc_title: 36
 usc_section: "220552"
 chapter: 2205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 220552"
-generated_at: "2026-12-27T14:21:03.976Z"
+generated_at: "2026-12-27T14:22:21.806Z"
 status: "active"
 ---
 

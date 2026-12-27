@@ -3,9 +3,9 @@ title: "Section 311 - Office of Intelligence and Analysis"
 usc_title: 31
 usc_section: "311"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 311"
-generated_at: "2026-12-27T14:21:01.392Z"
+generated_at: "2026-12-27T14:22:18.651Z"
 status: "active"
 ---
 

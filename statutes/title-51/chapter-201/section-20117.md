@@ -3,9 +3,9 @@ title: "Section 20117 - Disposal of excess land"
 usc_title: 51
 usc_section: "20117"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20117"
-generated_at: "2026-12-27T14:21:23.124Z"
+generated_at: "2026-12-27T14:22:43.745Z"
 status: "active"
 ---
 

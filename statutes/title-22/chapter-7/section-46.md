@@ -3,9 +3,9 @@ title: "Section 46 - Authorization of appropriations"
 usc_title: 22
 usc_section: "46"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 46"
-generated_at: "2026-12-27T14:20:51.928Z"
+generated_at: "2026-12-27T14:22:09.794Z"
 status: "active"
 ---
 

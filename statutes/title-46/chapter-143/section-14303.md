@@ -3,9 +3,9 @@ title: "Section 14303 - Tonnage Certificate"
 usc_title: 46
 usc_section: "14303"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 14303"
-generated_at: "2026-12-27T14:21:18.920Z"
+generated_at: "2026-12-27T14:22:40.233Z"
 status: "active"
 ---
 

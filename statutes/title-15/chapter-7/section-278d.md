@@ -3,9 +3,9 @@ title: "Section 278d - Construction and improvement of buildings and facilities"
 usc_title: 15
 usc_section: "278d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278d"
-generated_at: "2026-12-27T14:20:39.097Z"
+generated_at: "2026-12-27T14:21:58.429Z"
 status: "active"
 ---
 

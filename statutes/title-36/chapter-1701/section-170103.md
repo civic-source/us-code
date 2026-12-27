@@ -3,9 +3,9 @@ title: "Section 170103 - Membership"
 usc_title: 36
 usc_section: "170103"
 chapter: 1701
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 170103"
-generated_at: "2026-12-27T14:21:03.950Z"
+generated_at: "2026-12-27T14:22:21.782Z"
 status: "active"
 ---
 

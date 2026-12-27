@@ -3,9 +3,9 @@ title: "Section 8138 - Minimum limit modification for noncitizens and aliens"
 usc_title: 5
 usc_section: "8138"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8138"
-generated_at: "2026-12-27T14:20:28.226Z"
+generated_at: "2026-12-27T14:21:46.349Z"
 status: "active"
 ---
 

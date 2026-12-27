@@ -3,9 +3,9 @@ title: "Section 3459 - Limitation on required flowdown of contract clauses to su
 usc_title: 10
 usc_section: "3459"
 chapter: 247
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3459"
-generated_at: "2026-12-27T14:20:35.495Z"
+generated_at: "2026-12-27T14:21:53.496Z"
 status: "active"
 ---
 

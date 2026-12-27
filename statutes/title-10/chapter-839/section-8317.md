@@ -3,9 +3,9 @@ title: "Section 8317 - Minors enlisted upon false statement of age"
 usc_title: 10
 usc_section: "8317"
 chapter: 839
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8317"
-generated_at: "2026-12-27T14:20:35.735Z"
+generated_at: "2026-12-27T14:21:53.732Z"
 status: "active"
 ---
 

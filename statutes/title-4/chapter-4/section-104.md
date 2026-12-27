@@ -3,9 +3,9 @@ title: "Section 104 - Tax on motor fuel sold on military or other reservation 1 
 usc_title: 4
 usc_section: "104"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 104"
-generated_at: "2026-12-27T14:20:26.507Z"
+generated_at: "2026-12-27T14:21:44.455Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 59dd - Declaration of nonnavigability of portions of Cleveland H
 usc_title: 33
 usc_section: "59dd"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 59dd"
-generated_at: "2026-12-27T14:21:00.686Z"
+generated_at: "2026-12-27T14:22:19.372Z"
 status: "active"
 ---
 

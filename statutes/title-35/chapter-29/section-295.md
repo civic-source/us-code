@@ -3,9 +3,9 @@ title: "Section 295 - Presumption: Product made by patented process"
 usc_title: 35
 usc_section: "295"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 295"
-generated_at: "2026-12-27T14:21:00.129Z"
+generated_at: "2026-12-27T14:22:18.179Z"
 status: "active"
 ---
 

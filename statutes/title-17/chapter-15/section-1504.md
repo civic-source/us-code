@@ -3,9 +3,9 @@ title: "Section 1504 - Nature of proceedings"
 usc_title: 17
 usc_section: "1504"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1504"
-generated_at: "2026-12-27T14:20:43.284Z"
+generated_at: "2026-12-27T14:22:00.212Z"
 status: "active"
 ---
 

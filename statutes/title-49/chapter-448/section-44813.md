@@ -3,9 +3,9 @@ title: "Section 44813 - Center of Excellence for Unmanned Aircraft Systems"
 usc_title: 49
 usc_section: "44813"
 chapter: 448
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44813"
-generated_at: "2026-12-27T14:21:20.593Z"
+generated_at: "2026-12-27T14:22:41.940Z"
 status: "active"
 ---
 

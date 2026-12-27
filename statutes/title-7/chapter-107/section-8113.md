@@ -3,9 +3,9 @@ title: "Section 8113 - Community Wood Energy and Wood Innovation Program"
 usc_title: 7
 usc_section: "8113"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8113"
-generated_at: "2026-12-27T14:20:32.115Z"
+generated_at: "2026-12-27T14:21:49.707Z"
 status: "active"
 ---
 

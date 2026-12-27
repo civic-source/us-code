@@ -3,9 +3,9 @@ title: "Section 1477 - Preferences for veterans and families of deceased service
 usc_title: 42
 usc_section: "1477"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1477"
-generated_at: "2026-12-27T14:21:14.061Z"
+generated_at: "2026-12-27T14:22:35.378Z"
 status: "active"
 ---
 

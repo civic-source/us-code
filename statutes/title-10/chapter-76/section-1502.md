@@ -3,9 +3,9 @@ title: "Section 1502 - Missing persons: initial report"
 usc_title: 10
 usc_section: "1502"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1502"
-generated_at: "2026-12-27T14:20:35.180Z"
+generated_at: "2026-12-27T14:21:53.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12713 - Eligibility under first-time homebuyer programs"
 usc_title: 42
 usc_section: "12713"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12713"
-generated_at: "2026-12-27T14:21:14.998Z"
+generated_at: "2026-12-27T14:22:36.320Z"
 status: "active"
 ---
 

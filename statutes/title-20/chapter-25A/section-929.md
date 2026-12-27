@@ -3,9 +3,9 @@ title: "Section 929 - Repealed. Pub. L. 114–328, div. A, title V, § 576, Dec.
 usc_title: 20
 usc_section: "929"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 929"
-generated_at: "2026-12-27T14:20:47.035Z"
+generated_at: "2026-12-27T14:22:02.939Z"
 status: "repealed"
 ---
 

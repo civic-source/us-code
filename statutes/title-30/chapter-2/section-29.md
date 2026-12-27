@@ -3,9 +3,9 @@ title: "Section 29 - Patents; procurement procedure; filing: application under o
 usc_title: 30
 usc_section: "29"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 29"
-generated_at: "2026-12-27T14:20:54.569Z"
+generated_at: "2026-12-27T14:22:11.910Z"
 status: "active"
 ---
 

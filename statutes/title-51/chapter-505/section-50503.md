@@ -3,9 +3,9 @@ title: "Section 50503 - Anchor tenancy and termination liability"
 usc_title: 51
 usc_section: "50503"
 chapter: 505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50503"
-generated_at: "2026-12-27T14:21:23.155Z"
+generated_at: "2026-12-27T14:22:43.776Z"
 status: "active"
 ---
 

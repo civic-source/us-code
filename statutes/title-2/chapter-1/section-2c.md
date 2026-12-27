@@ -3,9 +3,9 @@ title: "Section 2c - Number of Congressional Districts; number of Representative
 usc_title: 2
 usc_section: "2c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2c"
-generated_at: "2026-12-27T14:20:26.919Z"
+generated_at: "2026-12-27T14:21:45.024Z"
 status: "active"
 ---
 

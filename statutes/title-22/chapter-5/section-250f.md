@@ -3,9 +3,9 @@ title: "Section 250f - Transferred"
 usc_title: 22
 usc_section: "250f"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 250f"
-generated_at: "2026-12-27T14:20:51.893Z"
+generated_at: "2026-12-27T14:22:09.766Z"
 status: "transferred"
 ---
 

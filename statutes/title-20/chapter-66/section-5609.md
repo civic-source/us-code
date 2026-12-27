@@ -3,9 +3,9 @@ title: "Section 5609 - Authorization of appropriations"
 usc_title: 20
 usc_section: "5609"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5609"
-generated_at: "2026-12-27T14:20:47.332Z"
+generated_at: "2026-12-27T14:22:03.262Z"
 status: "active"
 ---
 

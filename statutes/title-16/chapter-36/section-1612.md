@@ -3,9 +3,9 @@ title: "Section 1612 - Public participation"
 usc_title: 16
 usc_section: "1612"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1612"
-generated_at: "2026-12-27T14:20:45.920Z"
+generated_at: "2026-12-27T14:22:05.117Z"
 status: "active"
 ---
 

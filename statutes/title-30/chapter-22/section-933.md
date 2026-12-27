@@ -3,9 +3,9 @@ title: "Section 933 - Duties of operators in States not qualifying under workmen
 usc_title: 30
 usc_section: "933"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 933"
-generated_at: "2026-12-27T14:20:54.617Z"
+generated_at: "2026-12-27T14:22:11.951Z"
 status: "active"
 ---
 

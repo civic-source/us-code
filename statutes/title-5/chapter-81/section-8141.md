@@ -3,9 +3,9 @@ title: "Section 8141 - Civil Air Patrol volunteers"
 usc_title: 5
 usc_section: "8141"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8141"
-generated_at: "2026-12-27T14:20:28.227Z"
+generated_at: "2026-12-27T14:21:46.350Z"
 status: "active"
 ---
 

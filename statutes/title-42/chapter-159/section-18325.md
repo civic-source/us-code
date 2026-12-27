@@ -3,9 +3,9 @@ title: "Section 18325 - NASA launch support and infrastructure modernization pro
 usc_title: 42
 usc_section: "18325"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18325"
-generated_at: "2026-12-27T14:21:15.165Z"
+generated_at: "2026-12-27T14:22:36.487Z"
 status: "active"
 ---
 

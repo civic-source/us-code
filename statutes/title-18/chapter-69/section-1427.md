@@ -3,9 +3,9 @@ title: "Section 1427 - Sale of naturalization or citizenship papers"
 usc_title: 18
 usc_section: "1427"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1427"
-generated_at: "2026-12-27T14:20:42.937Z"
+generated_at: "2026-12-27T14:22:01.725Z"
 status: "active"
 ---
 

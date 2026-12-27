@@ -3,9 +3,9 @@ title: "Section 8431 - Recruit basic training: separate housing for male and fem
 usc_title: 10
 usc_section: "8431"
 chapter: 852
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8431"
-generated_at: "2026-12-27T14:20:35.746Z"
+generated_at: "2026-12-27T14:21:53.745Z"
 status: "active"
 ---
 

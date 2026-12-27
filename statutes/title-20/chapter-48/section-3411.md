@@ -3,9 +3,9 @@ title: "Section 3411 - Establishment of Department; appointment of Secretary"
 usc_title: 20
 usc_section: "3411"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3411"
-generated_at: "2026-12-27T14:20:47.296Z"
+generated_at: "2026-12-27T14:22:03.223Z"
 status: "active"
 ---
 

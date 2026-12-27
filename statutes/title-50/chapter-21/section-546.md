@@ -3,9 +3,9 @@ title: "Section 546 - Omitted"
 usc_title: 50
 usc_section: "546"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 546"
-generated_at: "2026-12-27T14:21:21.490Z"
+generated_at: "2026-12-27T14:22:38.650Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1574 - Repealed. Oct. 31, 1951, ch. 654, § 1(113), 65 Stat. 706
 usc_title: 42
 usc_section: "1574"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1574"
-generated_at: "2026-12-27T14:21:14.081Z"
+generated_at: "2026-12-27T14:22:35.399Z"
 status: "repealed"
 ---
 

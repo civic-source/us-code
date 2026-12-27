@@ -3,9 +3,9 @@ title: "Section 4814 - Administration of export controls"
 usc_title: 50
 usc_section: "4814"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4814"
-generated_at: "2026-12-27T14:21:21.784Z"
+generated_at: "2026-12-27T14:22:38.961Z"
 status: "active"
 ---
 

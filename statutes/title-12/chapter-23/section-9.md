@@ -3,9 +3,9 @@ title: "Section 9 - Exemption from restructuring and borrowers rights provisions
 usc_title: 12
 usc_section: "9"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 9"
-generated_at: "2026-12-27T14:20:40.951Z"
+generated_at: "2026-12-27T14:21:57.071Z"
 status: "active"
 ---
 

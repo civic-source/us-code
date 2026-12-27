@@ -3,9 +3,9 @@ title: "Section 6343 - Authority to release levy and return property"
 usc_title: 26
 usc_section: "6343"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6343"
-generated_at: "2026-12-27T14:20:58.586Z"
+generated_at: "2026-12-27T14:22:16.712Z"
 status: "active"
 ---
 

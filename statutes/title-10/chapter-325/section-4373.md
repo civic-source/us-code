@@ -3,9 +3,9 @@ title: "Section 4373 - Unit cost reports: immediate report from program manager 
 usc_title: 10
 usc_section: "4373"
 chapter: 325
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4373"
-generated_at: "2026-12-27T14:20:35.566Z"
+generated_at: "2026-12-27T14:21:53.565Z"
 status: "active"
 ---
 

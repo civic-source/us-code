@@ -3,9 +3,9 @@ title: "Section 300e - Requirements of health maintenance organizations"
 usc_title: 42
 usc_section: "300e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300e"
-generated_at: "2026-12-27T14:21:13.134Z"
+generated_at: "2026-12-27T14:22:34.419Z"
 status: "active"
 ---
 

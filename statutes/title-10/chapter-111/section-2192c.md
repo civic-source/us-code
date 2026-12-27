@@ -3,9 +3,9 @@ title: "Section 2192c - Office for academic engagement relating to cyber activit
 usc_title: 10
 usc_section: "2192c"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2192c"
-generated_at: "2026-12-27T14:20:35.266Z"
+generated_at: "2026-12-27T14:21:53.270Z"
 status: "active"
 ---
 

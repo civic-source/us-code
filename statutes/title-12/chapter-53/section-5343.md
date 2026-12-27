@@ -3,9 +3,9 @@ title: "Section 5343 - Purpose and duties of the Office"
 usc_title: 12
 usc_section: "5343"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5343"
-generated_at: "2026-12-27T14:20:41.067Z"
+generated_at: "2026-12-27T14:21:57.168Z"
 status: "active"
 ---
 

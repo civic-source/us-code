@@ -3,9 +3,9 @@ title: "Section 114 - Sensitive Security Information"
 usc_title: 6
 usc_section: "114"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 114"
-generated_at: "2026-12-27T14:20:29.789Z"
+generated_at: "2026-12-27T14:21:47.927Z"
 status: "active"
 ---
 

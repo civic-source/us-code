@@ -3,9 +3,9 @@ title: "Section 2350c - Cooperative military airlift agreements: allied countrie
 usc_title: 10
 usc_section: "2350c"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2350c"
-generated_at: "2026-12-27T14:20:35.320Z"
+generated_at: "2026-12-27T14:21:53.324Z"
 status: "active"
 ---
 

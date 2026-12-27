@@ -3,9 +3,9 @@ title: "Section 1402 - Definitions"
 usc_title: 26
 usc_section: "1402"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1402"
-generated_at: "2026-12-27T14:20:58.261Z"
+generated_at: "2026-12-27T14:22:16.389Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 721 - Repealed. Pub. L. 111–84, div. A, title V, § 502(i)(1),
 usc_title: 10
 usc_section: "721"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 721"
-generated_at: "2026-12-27T14:20:34.941Z"
+generated_at: "2026-12-27T14:21:52.964Z"
 status: "repealed"
 ---
 

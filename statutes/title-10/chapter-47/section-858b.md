@@ -3,9 +3,9 @@ title: "Section 858b - Art. 58b. Sentences: forfeiture of pay and allowances dur
 usc_title: 10
 usc_section: "858b"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 858b"
-generated_at: "2026-12-27T14:20:34.973Z"
+generated_at: "2026-12-27T14:21:52.995Z"
 status: "active"
 ---
 

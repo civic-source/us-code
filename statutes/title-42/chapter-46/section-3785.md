@@ -3,9 +3,9 @@ title: "Section 3785 - Repealed. Pub. L. 109–162, title XI, § 1155(3), Jan. 5
 usc_title: 42
 usc_section: "3785"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3785"
-generated_at: "2026-12-27T14:21:14.386Z"
+generated_at: "2026-12-27T14:22:35.710Z"
 status: "repealed"
 ---
 

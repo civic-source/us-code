@@ -3,9 +3,9 @@ title: "Section 8903 - Congressional authorization of commemorative works"
 usc_title: 40
 usc_section: "8903"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8903"
-generated_at: "2026-12-27T14:21:05.627Z"
+generated_at: "2026-12-27T14:22:24.613Z"
 status: "active"
 ---
 

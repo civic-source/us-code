@@ -3,9 +3,9 @@ title: "Section 2 - Authorization for State housing finance agencies and nonprof
 usc_title: 12
 usc_section: "2"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2"
-generated_at: "2026-12-27T14:20:40.684Z"
+generated_at: "2026-12-27T14:21:56.787Z"
 status: "active"
 ---
 

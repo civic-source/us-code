@@ -3,9 +3,9 @@ title: "Section 15 - Presidential conferences; acquaintance of leadership with p
 usc_title: 42
 usc_section: "15"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-12-27T14:21:14.204Z"
+generated_at: "2026-12-27T14:22:35.523Z"
 status: "active"
 ---
 

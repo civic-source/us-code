@@ -3,9 +3,9 @@ title: "Section 1712B - Counseling for former prisoners of war"
 usc_title: 38
 usc_section: "1712B"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1712B"
-generated_at: "2026-12-27T14:21:04.838Z"
+generated_at: "2026-12-27T14:22:23.115Z"
 status: "active"
 ---
 

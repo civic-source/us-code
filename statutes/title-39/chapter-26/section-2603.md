@@ -3,9 +3,9 @@ title: "Section 2603 - Settlement of claims for damages caused by the Postal Ser
 usc_title: 39
 usc_section: "2603"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2603"
-generated_at: "2026-12-27T14:21:05.300Z"
+generated_at: "2026-12-27T14:22:24.268Z"
 status: "active"
 ---
 

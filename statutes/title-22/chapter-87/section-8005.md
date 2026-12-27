@@ -3,9 +3,9 @@ title: "Section 8005 - Inoperability of determination and waivers"
 usc_title: 22
 usc_section: "8005"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8005"
-generated_at: "2026-12-27T14:20:52.462Z"
+generated_at: "2026-12-27T14:22:10.311Z"
 status: "active"
 ---
 

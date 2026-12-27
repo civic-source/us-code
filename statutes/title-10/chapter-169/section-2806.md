@@ -3,9 +3,9 @@ title: "Section 2806 - Contributions for North Atlantic Treaty Organizations Sec
 usc_title: 10
 usc_section: "2806"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2806"
-generated_at: "2026-12-27T14:20:35.428Z"
+generated_at: "2026-12-27T14:21:53.430Z"
 status: "active"
 ---
 

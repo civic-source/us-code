@@ -3,9 +3,9 @@ title: "Section 1103 - Repealed. Pub. L. 100–690, title I, § 1007(c)(1), Nov.
 usc_title: 21
 usc_section: "1103"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1103"
-generated_at: "2026-12-27T14:20:49.517Z"
+generated_at: "2026-12-27T14:22:08.429Z"
 status: "repealed"
 ---
 

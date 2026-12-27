@@ -3,9 +3,9 @@ title: "Section 6038C - Information with respect to foreign corporations engaged
 usc_title: 26
 usc_section: "6038C"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6038C"
-generated_at: "2026-12-27T14:20:58.516Z"
+generated_at: "2026-12-27T14:22:16.641Z"
 status: "active"
 ---
 

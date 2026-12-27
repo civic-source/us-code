@@ -3,9 +3,9 @@ title: "Section 6663 - Imposition of fraud penalty"
 usc_title: 26
 usc_section: "6663"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6663"
-generated_at: "2026-12-27T14:20:58.641Z"
+generated_at: "2026-12-27T14:22:16.769Z"
 status: "active"
 ---
 

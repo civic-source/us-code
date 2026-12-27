@@ -3,9 +3,9 @@ title: "Section 70003 - Port access routes"
 usc_title: 46
 usc_section: "70003"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70003"
-generated_at: "2026-12-27T14:21:19.033Z"
+generated_at: "2026-12-27T14:22:40.349Z"
 status: "active"
 ---
 

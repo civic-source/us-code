@@ -3,9 +3,9 @@ title: "Section 2673 - Repealed. Pub. L. 108–375, div. B, title XXVIII, § 282
 usc_title: 10
 usc_section: "2673"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2673"
-generated_at: "2026-12-27T14:20:35.377Z"
+generated_at: "2026-12-27T14:21:53.381Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 84 - California"
 usc_title: 28
 usc_section: "84"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 84"
-generated_at: "2026-12-27T14:20:54.135Z"
+generated_at: "2026-12-27T14:22:12.317Z"
 status: "active"
 ---
 

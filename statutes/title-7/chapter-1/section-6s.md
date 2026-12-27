@@ -3,9 +3,9 @@ title: "Section 6s - Registration and regulation of swap dealers and major swap 
 usc_title: 7
 usc_section: "6s"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6s"
-generated_at: "2026-12-27T14:20:31.476Z"
+generated_at: "2026-12-27T14:21:49.169Z"
 status: "active"
 ---
 

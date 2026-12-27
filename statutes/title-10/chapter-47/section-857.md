@@ -3,9 +3,9 @@ title: "Section 857 - Art. 57. Effective date of sentences"
 usc_title: 10
 usc_section: "857"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 857"
-generated_at: "2026-12-27T14:20:34.972Z"
+generated_at: "2026-12-27T14:21:52.994Z"
 status: "active"
 ---
 

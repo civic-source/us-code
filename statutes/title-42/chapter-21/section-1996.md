@@ -3,9 +3,9 @@ title: "Section 1996 - Protection and preservation of traditional religions of N
 usc_title: 42
 usc_section: "1996"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1996"
-generated_at: "2026-12-27T14:21:14.192Z"
+generated_at: "2026-12-27T14:22:35.512Z"
 status: "active"
 ---
 

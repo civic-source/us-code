@@ -3,9 +3,9 @@ title: "Section 154104 - Governing body"
 usc_title: 36
 usc_section: "154104"
 chapter: 1541
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154104"
-generated_at: "2026-12-27T14:21:03.946Z"
+generated_at: "2026-12-27T14:22:21.778Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 730 - State allotments"
 usc_title: 29
 usc_section: "730"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 730"
-generated_at: "2026-12-27T14:20:55.189Z"
+generated_at: "2026-12-27T14:22:13.242Z"
 status: "active"
 ---
 

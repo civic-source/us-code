@@ -3,9 +3,9 @@ title: "Section 15503 - Approval of applications for assistance"
 usc_title: 40
 usc_section: "15503"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 15503"
-generated_at: "2026-12-27T14:21:05.653Z"
+generated_at: "2026-12-27T14:22:24.641Z"
 status: "active"
 ---
 

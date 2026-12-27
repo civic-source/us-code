@@ -3,9 +3,9 @@ title: "Section 8617A - United States Navy Museum System"
 usc_title: 10
 usc_section: "8617A"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8617A"
-generated_at: "2026-12-27T14:20:35.765Z"
+generated_at: "2026-12-27T14:21:53.761Z"
 status: "active"
 ---
 

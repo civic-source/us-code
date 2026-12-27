@@ -3,9 +3,9 @@ title: "Section 49b - Mining laws relating to placer claims extended to Alaska"
 usc_title: 30
 usc_section: "49b"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 49b"
-generated_at: "2026-12-27T14:20:54.571Z"
+generated_at: "2026-12-27T14:22:11.911Z"
 status: "active"
 ---
 

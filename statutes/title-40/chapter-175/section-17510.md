@@ -3,9 +3,9 @@ title: "Section 17510 - Cooperation"
 usc_title: 40
 usc_section: "17510"
 chapter: 175
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 17510"
-generated_at: "2026-12-27T14:21:05.658Z"
+generated_at: "2026-12-27T14:22:24.646Z"
 status: "active"
 ---
 

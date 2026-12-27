@@ -3,9 +3,9 @@ title: "Section 1268 - Proceedings in name of United States; subpenas"
 usc_title: 15
 usc_section: "1268"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1268"
-generated_at: "2026-12-27T14:20:39.276Z"
+generated_at: "2026-12-27T14:21:58.604Z"
 status: "active"
 ---
 

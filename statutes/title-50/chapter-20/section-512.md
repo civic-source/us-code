@@ -3,9 +3,9 @@ title: "Section 512 - Limitation on cost of construction and equipment; vesting 
 usc_title: 50
 usc_section: "512"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 512"
-generated_at: "2026-12-27T14:21:21.489Z"
+generated_at: "2026-12-27T14:22:38.649Z"
 status: "active"
 ---
 

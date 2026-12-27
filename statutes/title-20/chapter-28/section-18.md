@@ -3,9 +3,9 @@ title: "Section 18 - Reports, evaluations, and grants for project improvement an
 usc_title: 20
 usc_section: "18"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 18"
-generated_at: "2026-12-27T14:20:47.095Z"
+generated_at: "2026-12-27T14:22:02.993Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1354 - Alternative tax election; revocation; termination"
 usc_title: 26
 usc_section: "1354"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1354"
-generated_at: "2026-12-27T14:20:58.238Z"
+generated_at: "2026-12-27T14:22:16.368Z"
 status: "active"
 ---
 

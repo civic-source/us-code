@@ -3,9 +3,9 @@ title: "Section 629l - Public access to State plans"
 usc_title: 42
 usc_section: "629l"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 629l"
-generated_at: "2026-12-27T14:21:13.402Z"
+generated_at: "2026-12-27T14:22:34.690Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 695l - Dedication of lands within boundaries of refuges to wildl
 usc_title: 16
 usc_section: "695l"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 695l"
-generated_at: "2026-12-27T14:20:45.729Z"
+generated_at: "2026-12-27T14:22:04.921Z"
 status: "active"
 ---
 

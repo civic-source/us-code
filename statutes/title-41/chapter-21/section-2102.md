@@ -3,9 +3,9 @@ title: "Section 2102 - Prohibitions on disclosing and obtaining procurement info
 usc_title: 41
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 2102"
-generated_at: "2026-12-27T14:21:07.106Z"
+generated_at: "2026-12-27T14:22:28.291Z"
 status: "active"
 ---
 

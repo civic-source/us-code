@@ -3,9 +3,9 @@ title: "Section 9431 - National Artificial Intelligence Research Institutes"
 usc_title: 15
 usc_section: "9431"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9431"
-generated_at: "2026-12-27T14:20:39.558Z"
+generated_at: "2026-12-27T14:21:58.878Z"
 status: "active"
 ---
 

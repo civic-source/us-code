@@ -3,9 +3,9 @@ title: "Section 3115 - Submission of legislative proposals"
 usc_title: 50
 usc_section: "3115"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3115"
-generated_at: "2026-12-27T14:21:21.647Z"
+generated_at: "2026-12-27T14:22:38.818Z"
 status: "active"
 ---
 

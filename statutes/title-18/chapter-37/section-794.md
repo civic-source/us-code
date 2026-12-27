@@ -3,9 +3,9 @@ title: "Section 794 - Gathering or delivering defense information to aid foreign
 usc_title: 18
 usc_section: "794"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 794"
-generated_at: "2026-12-27T14:20:42.885Z"
+generated_at: "2026-12-27T14:22:01.671Z"
 status: "active"
 ---
 

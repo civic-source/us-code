@@ -3,9 +3,9 @@ title: "Section 1736d - Repealed. Pub. L. 104–127, title II, §§ 218, 219, Ap
 usc_title: 7
 usc_section: "1736d"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1736d"
-generated_at: "2026-12-27T14:20:31.721Z"
+generated_at: "2026-12-27T14:21:49.410Z"
 status: "repealed"
 ---
 

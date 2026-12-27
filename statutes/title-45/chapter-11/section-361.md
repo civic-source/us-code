@@ -3,9 +3,9 @@ title: "Section 361 - Railroad unemployment insurance administration fund"
 usc_title: 45
 usc_section: "361"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 361"
-generated_at: "2026-12-27T14:21:16.355Z"
+generated_at: "2026-12-27T14:22:29.245Z"
 status: "active"
 ---
 

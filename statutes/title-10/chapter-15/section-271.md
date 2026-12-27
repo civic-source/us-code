@@ -3,9 +3,9 @@ title: "Section 271 - Use of information collected during military operations"
 usc_title: 10
 usc_section: "271"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 271"
-generated_at: "2026-12-27T14:20:34.834Z"
+generated_at: "2026-12-27T14:21:52.864Z"
 status: "active"
 ---
 

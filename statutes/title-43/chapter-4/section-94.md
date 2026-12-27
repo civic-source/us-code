@@ -3,9 +3,9 @@ title: "Section 94 - Reimbursement of sums disbursed as special disbursing agent
 usc_title: 43
 usc_section: "94"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 94"
-generated_at: "2026-12-27T14:21:15.868Z"
+generated_at: "2026-12-27T14:22:28.910Z"
 status: "active"
 ---
 

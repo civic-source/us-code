@@ -3,9 +3,9 @@ title: "Section 254 - Certificate of correction of Patent and Trademark Office m
 usc_title: 35
 usc_section: "254"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 254"
-generated_at: "2026-12-27T14:21:00.125Z"
+generated_at: "2026-12-27T14:22:18.175Z"
 status: "active"
 ---
 

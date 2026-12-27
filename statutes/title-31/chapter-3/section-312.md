@@ -3,9 +3,9 @@ title: "Section 312 - Terrorism and financial intelligence"
 usc_title: 31
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 312"
-generated_at: "2026-12-27T14:21:01.393Z"
+generated_at: "2026-12-27T14:22:18.652Z"
 status: "active"
 ---
 

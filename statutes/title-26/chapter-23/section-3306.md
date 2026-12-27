@@ -3,9 +3,9 @@ title: "Section 3306 - Definitions"
 usc_title: 26
 usc_section: "3306"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3306"
-generated_at: "2026-12-27T14:20:58.365Z"
+generated_at: "2026-12-27T14:22:16.485Z"
 status: "active"
 ---
 

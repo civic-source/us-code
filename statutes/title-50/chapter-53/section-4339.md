@@ -3,9 +3,9 @@ title: "Section 4339 - Claims for proceeds from sale of certain certificates: ju
 usc_title: 50
 usc_section: "4339"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4339"
-generated_at: "2026-12-27T14:21:21.752Z"
+generated_at: "2026-12-27T14:22:38.928Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3749 - Burden of proof on contractor"
 usc_title: 10
 usc_section: "3749"
 chapter: 273
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3749"
-generated_at: "2026-12-27T14:20:35.507Z"
+generated_at: "2026-12-27T14:21:53.507Z"
 status: "active"
 ---
 

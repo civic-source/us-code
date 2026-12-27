@@ -3,9 +3,9 @@ title: "Section 410hh - Establishment of new areas"
 usc_title: 16
 usc_section: "410hh"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 410hh"
-generated_at: "2026-12-27T14:20:45.482Z"
+generated_at: "2026-12-27T14:22:04.674Z"
 status: "active"
 ---
 

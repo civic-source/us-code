@@ -3,9 +3,9 @@ title: "Section 1224 - Designation of ports of entry for aliens arriving by airc
 usc_title: 8
 usc_section: "1224"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1224"
-generated_at: "2026-12-27T14:20:30.334Z"
+generated_at: "2026-12-27T14:21:50.395Z"
 status: "active"
 ---
 

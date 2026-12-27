@@ -3,9 +3,9 @@ title: "Section 3584 - Multiple sentences of imprisonment"
 usc_title: 18
 usc_section: "3584"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3584"
-generated_at: "2026-12-27T14:20:43.062Z"
+generated_at: "2026-12-27T14:22:01.843Z"
 status: "active"
 ---
 

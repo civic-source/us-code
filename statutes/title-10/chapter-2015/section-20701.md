@@ -3,9 +3,9 @@ title: "Section 20701 - Promotion rates"
 usc_title: 10
 usc_section: "20701"
 chapter: 2015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20701"
-generated_at: "2026-12-27T14:20:35.940Z"
+generated_at: "2026-12-27T14:21:53.932Z"
 status: "active"
 ---
 

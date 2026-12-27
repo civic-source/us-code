@@ -3,9 +3,9 @@ title: "Section 79q - Pledge of full faith and credit of United States for payme
 usc_title: 16
 usc_section: "79q"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 79q"
-generated_at: "2026-12-27T14:20:45.424Z"
+generated_at: "2026-12-27T14:22:04.613Z"
 status: "active"
 ---
 

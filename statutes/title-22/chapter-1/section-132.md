@@ -3,9 +3,9 @@ title: "Section 132 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(18), 6
 usc_title: 22
 usc_section: "132"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 132"
-generated_at: "2026-12-27T14:20:51.886Z"
+generated_at: "2026-12-27T14:22:09.761Z"
 status: "repealed"
 ---
 

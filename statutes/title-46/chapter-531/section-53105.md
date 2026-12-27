@@ -3,9 +3,9 @@ title: "Section 53105 - Obligations and rights under operating agreements"
 usc_title: 46
 usc_section: "53105"
 chapter: 531
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53105"
-generated_at: "2026-12-27T14:21:18.982Z"
+generated_at: "2026-12-27T14:22:40.293Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 477 - Possessing or selling impressions of tools used for obliga
 usc_title: 18
 usc_section: "477"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 477"
-generated_at: "2026-12-27T14:20:42.863Z"
+generated_at: "2026-12-27T14:22:01.653Z"
 status: "active"
 ---
 

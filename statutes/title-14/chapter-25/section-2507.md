@@ -3,9 +3,9 @@ title: "Section 2507 - Board for Correction of Military Records deadline"
 usc_title: 14
 usc_section: "2507"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2507"
-generated_at: "2026-12-27T14:20:37.739Z"
+generated_at: "2026-12-27T14:21:55.425Z"
 status: "active"
 ---
 

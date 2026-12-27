@@ -3,9 +3,9 @@ title: "Section 631 - Gain or loss in the case of timber, coal, or domestic iron
 usc_title: 26
 usc_section: "631"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 631"
-generated_at: "2026-12-27T14:20:58.071Z"
+generated_at: "2026-12-27T14:22:16.194Z"
 status: "active"
 ---
 

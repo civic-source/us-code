@@ -3,9 +3,9 @@ title: "Section 2231 - Study of water resources development projects by non-Fede
 usc_title: 33
 usc_section: "2231"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2231"
-generated_at: "2026-12-27T14:21:00.869Z"
+generated_at: "2026-12-27T14:22:19.579Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2254a - Availability of funds appropriated for Agricultural Rese
 usc_title: 7
 usc_section: "2254a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2254a"
-generated_at: "2026-12-27T14:20:31.846Z"
+generated_at: "2026-12-27T14:21:49.534Z"
 status: "active"
 ---
 

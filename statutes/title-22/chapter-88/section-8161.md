@@ -3,9 +3,9 @@ title: "Section 8161 - Protection of certain information"
 usc_title: 22
 usc_section: "8161"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8161"
-generated_at: "2026-12-27T14:20:52.464Z"
+generated_at: "2026-12-27T14:22:10.312Z"
 status: "active"
 ---
 

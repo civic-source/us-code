@@ -3,9 +3,9 @@ title: "Section 3001 - Commissioned officer corps"
 usc_title: 33
 usc_section: "3001"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3001"
-generated_at: "2026-12-27T14:21:00.921Z"
+generated_at: "2026-12-27T14:22:19.631Z"
 status: "active"
 ---
 

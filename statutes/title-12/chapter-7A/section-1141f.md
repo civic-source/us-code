@@ -3,9 +3,9 @@ title: "Section 1141f - Repealed. Pub. L. 115–334, title V, § 5411(52)–(56)
 usc_title: 12
 usc_section: "1141f"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1141f"
-generated_at: "2026-12-27T14:20:40.671Z"
+generated_at: "2026-12-27T14:21:56.774Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3050 - Bureau of Prisons employees’ powers"
 usc_title: 18
 usc_section: "3050"
 chapter: 203
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3050"
-generated_at: "2026-12-27T14:20:43.023Z"
+generated_at: "2026-12-27T14:22:01.806Z"
 status: "active"
 ---
 

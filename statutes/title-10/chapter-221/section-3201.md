@@ -3,9 +3,9 @@ title: "Section 3201 - Full and open competition"
 usc_title: 10
 usc_section: "3201"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3201"
-generated_at: "2026-12-27T14:20:35.476Z"
+generated_at: "2026-12-27T14:21:53.477Z"
 status: "active"
 ---
 

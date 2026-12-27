@@ -3,9 +3,9 @@ title: "Section 9450 - Cadets: clothing and equipment"
 usc_title: 10
 usc_section: "9450"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9450"
-generated_at: "2026-12-27T14:20:35.843Z"
+generated_at: "2026-12-27T14:21:53.841Z"
 status: "active"
 ---
 

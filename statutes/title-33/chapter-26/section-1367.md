@@ -3,9 +3,9 @@ title: "Section 1367 - Employee protection"
 usc_title: 33
 usc_section: "1367"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1367"
-generated_at: "2026-12-27T14:21:00.833Z"
+generated_at: "2026-12-27T14:22:19.540Z"
 status: "active"
 ---
 

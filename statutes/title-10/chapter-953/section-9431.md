@@ -3,9 +3,9 @@ title: "Section 9431 - Establishment; Superintendent; faculty"
 usc_title: 10
 usc_section: "9431"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9431"
-generated_at: "2026-12-27T14:20:35.838Z"
+generated_at: "2026-12-27T14:21:53.833Z"
 status: "active"
 ---
 

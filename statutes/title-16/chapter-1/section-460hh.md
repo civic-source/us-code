@@ -3,9 +3,9 @@ title: "Section 460hh - Establishment; boundaries; publication in Federal Regist
 usc_title: 16
 usc_section: "460hh"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460hh"
-generated_at: "2026-12-27T14:20:45.600Z"
+generated_at: "2026-12-27T14:22:04.788Z"
 status: "active"
 ---
 

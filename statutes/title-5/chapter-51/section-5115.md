@@ -3,9 +3,9 @@ title: "Section 5115 - Regulations"
 usc_title: 5
 usc_section: "5115"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5115"
-generated_at: "2026-12-27T14:20:28.079Z"
+generated_at: "2026-12-27T14:21:46.198Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5756 - Home marketing incentive payment"
 usc_title: 5
 usc_section: "5756"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5756"
-generated_at: "2026-12-27T14:20:28.168Z"
+generated_at: "2026-12-27T14:21:46.288Z"
 status: "active"
 ---
 

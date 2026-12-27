@@ -3,9 +3,9 @@ title: "Section 5568 - Income tax deferment"
 usc_title: 5
 usc_section: "5568"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5568"
-generated_at: "2026-12-27T14:20:28.148Z"
+generated_at: "2026-12-27T14:21:46.268Z"
 status: "active"
 ---
 

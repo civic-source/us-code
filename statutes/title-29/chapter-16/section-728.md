@@ -3,9 +3,9 @@ title: "Section 728 - Expenditure of certain amounts"
 usc_title: 29
 usc_section: "728"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 728"
-generated_at: "2026-12-27T14:20:55.188Z"
+generated_at: "2026-12-27T14:22:13.241Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 734 - Stationery and blank books for Congress"
 usc_title: 44
 usc_section: "734"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 734"
-generated_at: "2026-12-27T14:21:15.463Z"
+generated_at: "2026-12-27T14:22:29.476Z"
 status: "active"
 ---
 

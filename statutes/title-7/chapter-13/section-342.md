@@ -3,9 +3,9 @@ title: "Section 342 - Cooperative agricultural extension work; cooperation with 
 usc_title: 7
 usc_section: "342"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 342"
-generated_at: "2026-12-27T14:20:31.551Z"
+generated_at: "2026-12-27T14:21:49.243Z"
 status: "active"
 ---
 

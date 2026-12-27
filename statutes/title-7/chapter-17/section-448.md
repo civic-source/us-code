@@ -3,9 +3,9 @@ title: "Section 448 - Transferred"
 usc_title: 7
 usc_section: "448"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 448"
-generated_at: "2026-12-27T14:20:31.562Z"
+generated_at: "2026-12-27T14:21:49.253Z"
 status: "transferred"
 ---
 

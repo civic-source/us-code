@@ -3,9 +3,9 @@ title: "Section 3520A - Chief Data Officer Council"
 usc_title: 44
 usc_section: "3520A"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3520A"
-generated_at: "2026-12-27T14:21:15.511Z"
+generated_at: "2026-12-27T14:22:29.524Z"
 status: "active"
 ---
 

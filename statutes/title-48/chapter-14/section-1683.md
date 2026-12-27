@@ -3,9 +3,9 @@ title: "Section 1683 - Auditing of transactions of Trust Territory of the Pacifi
 usc_title: 48
 usc_section: "1683"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1683"
-generated_at: "2026-12-27T14:21:18.303Z"
+generated_at: "2026-12-27T14:22:39.672Z"
 status: "active"
 ---
 

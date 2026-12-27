@@ -3,9 +3,9 @@ title: "Section 506 - Regular components: extension of enlistments during war"
 usc_title: 10
 usc_section: "506"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 506"
-generated_at: "2026-12-27T14:20:34.892Z"
+generated_at: "2026-12-27T14:21:52.916Z"
 status: "active"
 ---
 

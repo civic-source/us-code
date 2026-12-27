@@ -3,9 +3,9 @@ title: "Section 2078 - Cooperation with States and other Federal agencies"
 usc_title: 15
 usc_section: "2078"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2078"
-generated_at: "2026-12-27T14:20:39.376Z"
+generated_at: "2026-12-27T14:21:58.696Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 87e - General authorities"
 usc_title: 7
 usc_section: "87e"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 87e"
-generated_at: "2026-12-27T14:20:31.504Z"
+generated_at: "2026-12-27T14:21:49.197Z"
 status: "active"
 ---
 

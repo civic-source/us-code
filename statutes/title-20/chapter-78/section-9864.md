@@ -3,9 +3,9 @@ title: "Section 9864 - Repealed. Pub. L. 111–358, title X, § 1002(a)(4), Jan.
 usc_title: 20
 usc_section: "9864"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9864"
-generated_at: "2026-12-27T14:20:47.444Z"
+generated_at: "2026-12-27T14:22:03.378Z"
 status: "repealed"
 ---
 

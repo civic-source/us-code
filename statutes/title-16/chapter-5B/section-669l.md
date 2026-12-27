@@ -3,9 +3,9 @@ title: "Section 669l - Value of land"
 usc_title: 16
 usc_section: "669l"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 669l"
-generated_at: "2026-12-27T14:20:45.720Z"
+generated_at: "2026-12-27T14:22:04.910Z"
 status: "active"
 ---
 

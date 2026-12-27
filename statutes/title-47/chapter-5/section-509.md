@@ -3,9 +3,9 @@ title: "Section 509 - Prohibited practices in contests of knowledge, skill, or c
 usc_title: 47
 usc_section: "509"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 509"
-generated_at: "2026-12-27T14:21:18.024Z"
+generated_at: "2026-12-27T14:22:39.387Z"
 status: "active"
 ---
 

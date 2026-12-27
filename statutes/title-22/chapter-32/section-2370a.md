@@ -3,9 +3,9 @@ title: "Section 2370a - Expropriation of United States property"
 usc_title: 22
 usc_section: "2370a"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2370a"
-generated_at: "2026-12-27T14:20:52.133Z"
+generated_at: "2026-12-27T14:22:09.997Z"
 status: "active"
 ---
 

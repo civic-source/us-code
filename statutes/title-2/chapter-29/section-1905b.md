@@ -3,9 +3,9 @@ title: "Section 1905b - Notification of obligation"
 usc_title: 2
 usc_section: "1905b"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1905b"
-generated_at: "2026-12-27T14:20:27.049Z"
+generated_at: "2026-12-27T14:21:45.151Z"
 status: "active"
 ---
 

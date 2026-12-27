@@ -3,9 +3,9 @@ title: "Section 3308 - Planning for future competition in contracts for major sy
 usc_title: 41
 usc_section: "3308"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3308"
-generated_at: "2026-12-27T14:21:07.116Z"
+generated_at: "2026-12-27T14:22:28.301Z"
 status: "active"
 ---
 

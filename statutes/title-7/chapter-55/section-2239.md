@@ -3,9 +3,9 @@ title: "Section 2239 - Funds for printing, binding, and scientific and technical
 usc_title: 7
 usc_section: "2239"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2239"
-generated_at: "2026-12-27T14:20:31.844Z"
+generated_at: "2026-12-27T14:21:49.532Z"
 status: "active"
 ---
 

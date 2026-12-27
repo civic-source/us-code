@@ -3,9 +3,9 @@ title: "Section 520a - Repealed. Pub. L. 106–398, § 1 [[div. A], title X, § 
 usc_title: 10
 usc_section: "520a"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 520a"
-generated_at: "2026-12-27T14:20:34.895Z"
+generated_at: "2026-12-27T14:21:52.920Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 27 - Change of place of meeting"
 usc_title: 2
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 27"
-generated_at: "2026-12-27T14:20:26.921Z"
+generated_at: "2026-12-27T14:21:45.026Z"
 status: "active"
 ---
 

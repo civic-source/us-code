@@ -3,9 +3,9 @@ title: "Section 465 - Authority to dredge; riparian rights of United States"
 usc_title: 33
 usc_section: "465"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 465"
-generated_at: "2026-12-27T14:21:00.701Z"
+generated_at: "2026-12-27T14:22:19.392Z"
 status: "active"
 ---
 

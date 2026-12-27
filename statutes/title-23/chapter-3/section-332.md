@@ -3,9 +3,9 @@ title: "Section 332 - Pollinator-friendly practices on roadsides and highway rig
 usc_title: 23
 usc_section: "332"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 332"
-generated_at: "2026-12-27T14:20:49.943Z"
+generated_at: "2026-12-27T14:22:07.705Z"
 status: "active"
 ---
 

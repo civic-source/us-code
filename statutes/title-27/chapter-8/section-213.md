@@ -3,9 +3,9 @@ title: "Section 213 - Declaration of policy and purpose"
 usc_title: 27
 usc_section: "213"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 213"
-generated_at: "2026-12-27T14:20:54.376Z"
+generated_at: "2026-12-27T14:22:11.561Z"
 status: "active"
 ---
 

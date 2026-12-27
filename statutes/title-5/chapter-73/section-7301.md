@@ -3,9 +3,9 @@ title: "Section 7301 - Presidential regulations"
 usc_title: 5
 usc_section: "7301"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7301"
-generated_at: "2026-12-27T14:20:28.204Z"
+generated_at: "2026-12-27T14:21:46.324Z"
 status: "active"
 ---
 

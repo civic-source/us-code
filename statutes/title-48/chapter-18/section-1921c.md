@@ -3,9 +3,9 @@ title: "Section 1921c - Interpretation of and United States policy regarding U.S
 usc_title: 48
 usc_section: "1921c"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1921c"
-generated_at: "2026-12-27T14:21:18.347Z"
+generated_at: "2026-12-27T14:22:39.722Z"
 status: "active"
 ---
 

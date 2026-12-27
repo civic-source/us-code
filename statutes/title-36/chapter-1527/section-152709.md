@@ -3,9 +3,9 @@ title: "Section 152709 - Records and inspection"
 usc_title: 36
 usc_section: "152709"
 chapter: 1527
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152709"
-generated_at: "2026-12-27T14:21:03.938Z"
+generated_at: "2026-12-27T14:22:21.772Z"
 status: "active"
 ---
 

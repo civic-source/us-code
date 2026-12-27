@@ -3,9 +3,9 @@ title: "Section 1755 - Fees"
 usc_title: 12
 usc_section: "1755"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1755"
-generated_at: "2026-12-27T14:20:40.816Z"
+generated_at: "2026-12-27T14:21:56.919Z"
 status: "active"
 ---
 

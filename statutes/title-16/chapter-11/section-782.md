@@ -3,9 +3,9 @@ title: "Section 782 - Sponges of less than prescribed size; possession prima fac
 usc_title: 16
 usc_section: "782"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 782"
-generated_at: "2026-12-27T14:20:45.766Z"
+generated_at: "2026-12-27T14:22:04.957Z"
 status: "active"
 ---
 

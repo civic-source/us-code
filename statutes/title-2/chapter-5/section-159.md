@@ -3,9 +3,9 @@ title: "Section 159 - Perpetual succession and suits by or against Library of Co
 usc_title: 2
 usc_section: "159"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 159"
-generated_at: "2026-12-27T14:20:26.951Z"
+generated_at: "2026-12-27T14:21:45.054Z"
 status: "active"
 ---
 

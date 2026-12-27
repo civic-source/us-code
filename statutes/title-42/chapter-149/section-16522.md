@@ -3,9 +3,9 @@ title: "Section 16522 - Low-volume gas reservoir study"
 usc_title: 42
 usc_section: "16522"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16522"
-generated_at: "2026-12-27T14:21:15.112Z"
+generated_at: "2026-12-27T14:22:36.433Z"
 status: "active"
 ---
 

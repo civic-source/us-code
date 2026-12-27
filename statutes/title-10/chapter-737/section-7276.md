@@ -3,9 +3,9 @@ title: "Section 7276 - Silver star: award"
 usc_title: 10
 usc_section: "7276"
 chapter: 737
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7276"
-generated_at: "2026-12-27T14:20:35.661Z"
+generated_at: "2026-12-27T14:21:53.659Z"
 status: "active"
 ---
 

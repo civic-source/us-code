@@ -3,9 +3,9 @@ title: "Section 2314 - Innovative technology"
 usc_title: 33
 usc_section: "2314"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2314"
-generated_at: "2026-12-27T14:21:00.890Z"
+generated_at: "2026-12-27T14:22:19.599Z"
 status: "active"
 ---
 

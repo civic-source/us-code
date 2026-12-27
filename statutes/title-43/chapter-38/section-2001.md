@@ -3,9 +3,9 @@ title: "Section 2001 - Findings"
 usc_title: 43
 usc_section: "2001"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2001"
-generated_at: "2026-12-27T14:21:16.017Z"
+generated_at: "2026-12-27T14:22:29.078Z"
 status: "active"
 ---
 

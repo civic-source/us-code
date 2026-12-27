@@ -3,9 +3,9 @@ title: "Section 11701 - Findings"
 usc_title: 42
 usc_section: "11701"
 chapter: 122
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11701"
-generated_at: "2026-12-27T14:21:14.939Z"
+generated_at: "2026-12-27T14:22:36.258Z"
 status: "active"
 ---
 

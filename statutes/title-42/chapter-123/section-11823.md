@@ -3,9 +3,9 @@ title: "Section 11823 - Authorization of appropriations"
 usc_title: 42
 usc_section: "11823"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11823"
-generated_at: "2026-12-27T14:21:14.942Z"
+generated_at: "2026-12-27T14:22:36.261Z"
 status: "active"
 ---
 

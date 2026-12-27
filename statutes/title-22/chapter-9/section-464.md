@@ -3,9 +3,9 @@ title: "Section 464 - Detention by collectors of customs"
 usc_title: 22
 usc_section: "464"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 464"
-generated_at: "2026-12-27T14:20:51.975Z"
+generated_at: "2026-12-27T14:22:09.841Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5507 - Officer affidavit; condition to pay"
 usc_title: 5
 usc_section: "5507"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5507"
-generated_at: "2026-12-27T14:20:28.127Z"
+generated_at: "2026-12-27T14:21:46.247Z"
 status: "active"
 ---
 

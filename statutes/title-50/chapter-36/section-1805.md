@@ -3,9 +3,9 @@ title: "Section 1805 - Issuance of order"
 usc_title: 50
 usc_section: "1805"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1805"
-generated_at: "2026-12-27T14:21:21.549Z"
+generated_at: "2026-12-27T14:22:38.712Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 152902 - Organization"
 usc_title: 36
 usc_section: "152902"
 chapter: 1529
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152902"
-generated_at: "2026-12-27T14:21:03.938Z"
+generated_at: "2026-12-27T14:22:21.772Z"
 status: "active"
 ---
 

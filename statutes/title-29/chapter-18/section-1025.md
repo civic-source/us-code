@@ -3,9 +3,9 @@ title: "Section 1025 - Reporting of participant’s benefit rights"
 usc_title: 29
 usc_section: "1025"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1025"
-generated_at: "2026-12-27T14:20:55.228Z"
+generated_at: "2026-12-27T14:22:13.284Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9782 - Maintenance and repair of real property"
 usc_title: 10
 usc_section: "9782"
 chapter: 979
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9782"
-generated_at: "2026-12-27T14:20:35.860Z"
+generated_at: "2026-12-27T14:21:53.855Z"
 status: "active"
 ---
 

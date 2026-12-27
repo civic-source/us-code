@@ -3,9 +3,9 @@ title: "Section 3521 - Authorization of appropriations"
 usc_title: 44
 usc_section: "3521"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3521"
-generated_at: "2026-12-27T14:21:15.511Z"
+generated_at: "2026-12-27T14:22:29.525Z"
 status: "active"
 ---
 

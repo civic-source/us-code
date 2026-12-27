@@ -3,9 +3,9 @@ title: "Section 1181 - Admission of immigrants into the United States"
 usc_title: 8
 usc_section: "1181"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1181"
-generated_at: "2026-12-27T14:20:30.299Z"
+generated_at: "2026-12-27T14:21:50.357Z"
 status: "active"
 ---
 

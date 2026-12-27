@@ -3,9 +3,9 @@ title: "Section 405 - Repealed. Aug. 13, 1953, ch. 434, § 2, 67 Stat. 577"
 usc_title: 22
 usc_section: "405"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 405"
-generated_at: "2026-12-27T14:20:51.973Z"
+generated_at: "2026-12-27T14:22:09.839Z"
 status: "repealed"
 ---
 

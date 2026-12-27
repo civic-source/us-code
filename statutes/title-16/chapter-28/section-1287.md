@@ -3,9 +3,9 @@ title: "Section 1287 - Authorization of appropriations"
 usc_title: 16
 usc_section: "1287"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1287"
-generated_at: "2026-12-27T14:20:45.871Z"
+generated_at: "2026-12-27T14:22:05.066Z"
 status: "active"
 ---
 

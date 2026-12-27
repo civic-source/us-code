@@ -3,9 +3,9 @@ title: "Section 7546 - Definitions"
 usc_title: 20
 usc_section: "7546"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7546"
-generated_at: "2026-12-27T14:20:47.398Z"
+generated_at: "2026-12-27T14:22:03.331Z"
 status: "active"
 ---
 

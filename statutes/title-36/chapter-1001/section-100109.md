@@ -3,9 +3,9 @@ title: "Section 100109 - Records and inspection"
 usc_title: 36
 usc_section: "100109"
 chapter: 1001
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 100109"
-generated_at: "2026-12-27T14:21:03.904Z"
+generated_at: "2026-12-27T14:22:21.739Z"
 status: "active"
 ---
 

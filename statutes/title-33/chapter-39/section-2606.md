@@ -3,9 +3,9 @@ title: "Section 2606 - Subpena authority"
 usc_title: 33
 usc_section: "2606"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2606"
-generated_at: "2026-12-27T14:21:00.907Z"
+generated_at: "2026-12-27T14:22:19.619Z"
 status: "active"
 ---
 

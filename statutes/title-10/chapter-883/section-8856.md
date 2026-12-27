@@ -3,9 +3,9 @@ title: "Section 8856 - Duties of United States attorney"
 usc_title: 10
 usc_section: "8856"
 chapter: 883
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8856"
-generated_at: "2026-12-27T14:20:35.797Z"
+generated_at: "2026-12-27T14:21:53.793Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2702 - Definitions"
 usc_title: 7
 usc_section: "2702"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2702"
-generated_at: "2026-12-27T14:20:31.864Z"
+generated_at: "2026-12-27T14:21:49.551Z"
 status: "active"
 ---
 

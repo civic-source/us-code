@@ -3,9 +3,9 @@ title: "Section 1302 - Establishment and membership"
 usc_title: 41
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1302"
-generated_at: "2026-12-27T14:21:07.088Z"
+generated_at: "2026-12-27T14:22:28.272Z"
 status: "active"
 ---
 

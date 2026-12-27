@@ -3,9 +3,9 @@ title: "Section 18741 - Battery processing and manufacturing"
 usc_title: 42
 usc_section: "18741"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18741"
-generated_at: "2026-12-27T14:21:15.177Z"
+generated_at: "2026-12-27T14:22:36.500Z"
 status: "active"
 ---
 

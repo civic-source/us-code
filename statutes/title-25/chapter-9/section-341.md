@@ -3,9 +3,9 @@ title: "Section 341 - Power to grant rights-of-way not affected"
 usc_title: 25
 usc_section: "341"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 341"
-generated_at: "2026-12-27T14:20:50.420Z"
+generated_at: "2026-12-27T14:22:07.135Z"
 status: "active"
 ---
 

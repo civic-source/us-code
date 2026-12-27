@@ -3,9 +3,9 @@ title: "Section 3661 - Tribal justice training and technical assistance grants"
 usc_title: 25
 usc_section: "3661"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3661"
-generated_at: "2026-12-27T14:20:50.556Z"
+generated_at: "2026-12-27T14:22:07.276Z"
 status: "active"
 ---
 

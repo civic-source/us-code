@@ -3,9 +3,9 @@ title: "Section 2348 - Representation in proceeding; intervention"
 usc_title: 28
 usc_section: "2348"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2348"
-generated_at: "2026-12-27T14:20:54.311Z"
+generated_at: "2026-12-27T14:22:12.486Z"
 status: "active"
 ---
 

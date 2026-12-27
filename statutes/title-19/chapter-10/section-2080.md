@@ -3,9 +3,9 @@ title: "Section 2080 - Advances from available appropriations; rules and regulat
 usc_title: 19
 usc_section: "2080"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2080"
-generated_at: "2026-12-27T14:20:44.011Z"
+generated_at: "2026-12-27T14:22:00.906Z"
 status: "active"
 ---
 

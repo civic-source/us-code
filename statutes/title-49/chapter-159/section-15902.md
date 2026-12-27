@@ -3,9 +3,9 @@ title: "Section 15902 - Enforcement by the Board"
 usc_title: 49
 usc_section: "15902"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 15902"
-generated_at: "2026-12-27T14:21:20.286Z"
+generated_at: "2026-12-27T14:22:41.627Z"
 status: "active"
 ---
 

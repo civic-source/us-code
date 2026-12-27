@@ -3,9 +3,9 @@ title: "Section 5044 - Special limitations"
 usc_title: 42
 usc_section: "5044"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5044"
-generated_at: "2026-12-27T14:21:14.463Z"
+generated_at: "2026-12-27T14:22:35.787Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5386 - General provisions"
 usc_title: 25
 usc_section: "5386"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5386"
-generated_at: "2026-12-27T14:20:50.600Z"
+generated_at: "2026-12-27T14:22:07.320Z"
 status: "active"
 ---
 

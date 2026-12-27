@@ -3,9 +3,9 @@ title: "Section 3212 - Congressional Record under frank of Members of Congress"
 usc_title: 39
 usc_section: "3212"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3212"
-generated_at: "2026-12-27T14:21:05.308Z"
+generated_at: "2026-12-27T14:22:24.276Z"
 status: "active"
 ---
 

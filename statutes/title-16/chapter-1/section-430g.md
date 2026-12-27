@@ -3,9 +3,9 @@ title: "Section 430g - Gettysburg National Military Park"
 usc_title: 16
 usc_section: "430g"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 430g"
-generated_at: "2026-12-27T14:20:45.538Z"
+generated_at: "2026-12-27T14:22:04.728Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 577g - Payment for additional lands acquired in northern Minneso
 usc_title: 16
 usc_section: "577g"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 577g"
-generated_at: "2026-12-27T14:20:45.684Z"
+generated_at: "2026-12-27T14:22:04.874Z"
 status: "active"
 ---
 

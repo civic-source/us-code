@@ -3,9 +3,9 @@ title: "Section 20504 - Cooperation with the military"
 usc_title: 36
 usc_section: "20504"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20504"
-generated_at: "2026-12-27T14:21:03.849Z"
+generated_at: "2026-12-27T14:22:21.690Z"
 status: "active"
 ---
 

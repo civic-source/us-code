@@ -3,9 +3,9 @@ title: "Section 3708 - Right to examine contractor records"
 usc_title: 10
 usc_section: "3708"
 chapter: 271
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3708"
-generated_at: "2026-12-27T14:20:35.505Z"
+generated_at: "2026-12-27T14:21:53.505Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46102 - Proceedings"
 usc_title: 49
 usc_section: "46102"
 chapter: 461
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46102"
-generated_at: "2026-12-27T14:21:20.627Z"
+generated_at: "2026-12-27T14:22:41.976Z"
 status: "active"
 ---
 

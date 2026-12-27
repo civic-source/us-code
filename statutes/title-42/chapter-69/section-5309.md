@@ -3,9 +3,9 @@ title: "Section 5309 - Nondiscrimination in programs and activities"
 usc_title: 42
 usc_section: "5309"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5309"
-generated_at: "2026-12-27T14:21:14.527Z"
+generated_at: "2026-12-27T14:22:35.854Z"
 status: "active"
 ---
 

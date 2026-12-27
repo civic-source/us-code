@@ -3,9 +3,9 @@ title: "Section 6911 - Establishment of Congressional-Executive Commission on th
 usc_title: 22
 usc_section: "6911"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6911"
-generated_at: "2026-12-27T14:20:52.421Z"
+generated_at: "2026-12-27T14:22:10.274Z"
 status: "active"
 ---
 

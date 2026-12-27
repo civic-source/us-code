@@ -3,9 +3,9 @@ title: "Section 2141 - Supervision of Botanic Garden"
 usc_title: 2
 usc_section: "2141"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2141"
-generated_at: "2026-12-27T14:20:27.067Z"
+generated_at: "2026-12-27T14:21:45.168Z"
 status: "active"
 ---
 

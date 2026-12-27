@@ -3,9 +3,9 @@ title: "Section 65 - Requirement of submission of application containing certain
 usc_title: 42
 usc_section: "65"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 65"
-generated_at: "2026-12-27T14:21:13.227Z"
+generated_at: "2026-12-27T14:22:34.514Z"
 status: "active"
 ---
 

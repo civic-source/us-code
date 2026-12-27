@@ -3,9 +3,9 @@ title: "Section 6592d - Joint Chiefs Landscape Restoration Partnership program"
 usc_title: 16
 usc_section: "6592d"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6592d"
-generated_at: "2026-12-27T14:20:46.088Z"
+generated_at: "2026-12-27T14:22:05.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 134 - Simplified acquisition threshold"
 usc_title: 41
 usc_section: "134"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 134"
-generated_at: "2026-12-27T14:21:07.084Z"
+generated_at: "2026-12-27T14:22:28.267Z"
 status: "active"
 ---
 

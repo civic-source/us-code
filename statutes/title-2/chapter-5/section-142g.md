@@ -3,9 +3,9 @@ title: "Section 142g - Copyright Royalty Tribunal; computation and disbursement 
 usc_title: 2
 usc_section: "142g"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 142g"
-generated_at: "2026-12-27T14:20:26.949Z"
+generated_at: "2026-12-27T14:21:45.052Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 225d - Transition provisions for employees of Hospital"
 usc_title: 24
 usc_section: "225d"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 225d"
-generated_at: "2026-12-27T14:20:48.765Z"
+generated_at: "2026-12-27T14:22:06.649Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7629 - Proceeds: disposition"
 usc_title: 10
 usc_section: "7629"
 chapter: 769
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7629"
-generated_at: "2026-12-27T14:20:35.695Z"
+generated_at: "2026-12-27T14:21:53.691Z"
 status: "active"
 ---
 

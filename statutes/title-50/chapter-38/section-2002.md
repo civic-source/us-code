@@ -3,9 +3,9 @@ title: "Section 2002 - Definitions relating to participants and annuitants"
 usc_title: 50
 usc_section: "2002"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2002"
-generated_at: "2026-12-27T14:21:21.570Z"
+generated_at: "2026-12-27T14:22:38.735Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1d - Use of Council staff and facilities"
 usc_title: 20
 usc_section: "1d"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1d"
-generated_at: "2026-12-27T14:20:47.228Z"
+generated_at: "2026-12-27T14:22:03.153Z"
 status: "active"
 ---
 

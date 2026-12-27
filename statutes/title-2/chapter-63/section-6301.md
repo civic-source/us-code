@@ -3,9 +3,9 @@ title: "Section 6301 - Senators’ salaries"
 usc_title: 2
 usc_section: "6301"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6301"
-generated_at: "2026-12-27T14:20:27.110Z"
+generated_at: "2026-12-27T14:21:45.216Z"
 status: "active"
 ---
 

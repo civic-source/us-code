@@ -3,9 +3,9 @@ title: "Section 5106 - Allowance for compensation of interns in House leadership
 usc_title: 2
 usc_section: "5106"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5106"
-generated_at: "2026-12-27T14:20:27.097Z"
+generated_at: "2026-12-27T14:21:45.201Z"
 status: "active"
 ---
 

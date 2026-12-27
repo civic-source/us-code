@@ -3,9 +3,9 @@ title: "Section 3905 - Cost contracts"
 usc_title: 41
 usc_section: "3905"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3905"
-generated_at: "2026-12-27T14:21:07.121Z"
+generated_at: "2026-12-27T14:22:28.306Z"
 status: "active"
 ---
 

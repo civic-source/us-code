@@ -3,9 +3,9 @@ title: "Section 5452 - Office of Minority and Women Inclusion"
 usc_title: 12
 usc_section: "5452"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5452"
-generated_at: "2026-12-27T14:20:41.082Z"
+generated_at: "2026-12-27T14:21:57.184Z"
 status: "active"
 ---
 

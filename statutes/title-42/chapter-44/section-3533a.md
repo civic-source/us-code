@@ -3,9 +3,9 @@ title: "Section 3533a - Transferred"
 usc_title: 42
 usc_section: "3533a"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3533a"
-generated_at: "2026-12-27T14:21:14.372Z"
+generated_at: "2026-12-27T14:22:35.694Z"
 status: "transferred"
 ---
 

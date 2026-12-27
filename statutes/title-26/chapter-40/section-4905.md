@@ -3,9 +3,9 @@ title: "Section 4905 - Liability in case of death or change of location"
 usc_title: 26
 usc_section: "4905"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4905"
-generated_at: "2026-12-27T14:20:58.426Z"
+generated_at: "2026-12-27T14:22:16.549Z"
 status: "active"
 ---
 

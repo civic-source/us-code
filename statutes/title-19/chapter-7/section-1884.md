@@ -3,9 +3,9 @@ title: "Section 1884 - Repealed. Pub. L. 93–618, title VI, § 602(d), Jan. 3, 
 usc_title: 19
 usc_section: "1884"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1884"
-generated_at: "2026-12-27T14:20:44.003Z"
+generated_at: "2026-12-27T14:22:00.901Z"
 status: "repealed"
 ---
 

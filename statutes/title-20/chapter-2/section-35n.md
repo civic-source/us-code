@@ -3,9 +3,9 @@ title: "Section 35n - Omitted"
 usc_title: 20
 usc_section: "35n"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 35n"
-generated_at: "2026-12-27T14:20:46.993Z"
+generated_at: "2026-12-27T14:22:02.887Z"
 status: "omitted"
 ---
 

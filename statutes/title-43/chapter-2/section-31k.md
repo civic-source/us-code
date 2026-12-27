@@ -3,9 +3,9 @@ title: "Section 31k - National Volcano Early Warning and Monitoring System"
 usc_title: 43
 usc_section: "31k"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 31k"
-generated_at: "2026-12-27T14:21:15.863Z"
+generated_at: "2026-12-27T14:22:28.893Z"
 status: "active"
 ---
 

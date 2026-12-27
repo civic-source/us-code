@@ -3,9 +3,9 @@ title: "Section 924a - Repealed. Pub. L. 107–275, § 2(c)(2), Nov. 2, 2002, 11
 usc_title: 30
 usc_section: "924a"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 924a"
-generated_at: "2026-12-27T14:20:54.613Z"
+generated_at: "2026-12-27T14:22:11.950Z"
 status: "repealed"
 ---
 

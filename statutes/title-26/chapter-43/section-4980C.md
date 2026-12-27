@@ -3,9 +3,9 @@ title: "Section 4980C - Requirements for issuers of qualified long-term care ins
 usc_title: 26
 usc_section: "4980C"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4980C"
-generated_at: "2026-12-27T14:20:58.451Z"
+generated_at: "2026-12-27T14:22:16.573Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5312 - Positions at level I"
 usc_title: 5
 usc_section: "5312"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5312"
-generated_at: "2026-12-27T14:20:28.088Z"
+generated_at: "2026-12-27T14:21:46.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1622 - Foreign landing certificates"
 usc_title: 19
 usc_section: "1622"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1622"
-generated_at: "2026-12-27T14:20:43.970Z"
+generated_at: "2026-12-27T14:22:00.869Z"
 status: "active"
 ---
 

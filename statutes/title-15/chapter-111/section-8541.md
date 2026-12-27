@@ -3,9 +3,9 @@ title: "Section 8541 - Environmental Information Services Working Group"
 usc_title: 15
 usc_section: "8541"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8541"
-generated_at: "2026-12-27T14:20:39.528Z"
+generated_at: "2026-12-27T14:21:58.847Z"
 status: "active"
 ---
 

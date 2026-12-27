@@ -3,9 +3,9 @@ title: "Section 113a - Transmission of annual defense authorization request"
 usc_title: 10
 usc_section: "113a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 113a"
-generated_at: "2026-12-27T14:20:34.761Z"
+generated_at: "2026-12-27T14:21:52.780Z"
 status: "active"
 ---
 

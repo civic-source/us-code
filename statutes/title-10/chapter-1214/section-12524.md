@@ -3,9 +3,9 @@ title: "Section 12524 - Enrollment and election of benefits"
 usc_title: 10
 usc_section: "12524"
 chapter: 1214
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12524"
-generated_at: "2026-12-27T14:20:35.899Z"
+generated_at: "2026-12-27T14:21:53.892Z"
 status: "active"
 ---
 

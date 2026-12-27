@@ -3,9 +3,9 @@ title: "Section 4201 - Filing of confidential declarations by private persons"
 usc_title: 12
 usc_section: "4201"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4201"
-generated_at: "2026-12-27T14:20:41.017Z"
+generated_at: "2026-12-27T14:21:57.118Z"
 status: "active"
 ---
 

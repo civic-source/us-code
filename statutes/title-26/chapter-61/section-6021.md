@@ -3,9 +3,9 @@ title: "Section 6021 - Listing by Secretary of taxable objects owned by nonresid
 usc_title: 26
 usc_section: "6021"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6021"
-generated_at: "2026-12-27T14:20:58.511Z"
+generated_at: "2026-12-27T14:22:16.635Z"
 status: "active"
 ---
 

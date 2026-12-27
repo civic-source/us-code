@@ -3,9 +3,9 @@ title: "Section 2345 - Repealed. Pub. L. 90–629, ch. 4, § 45(a), Oct. 22, 196
 usc_title: 22
 usc_section: "2345"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2345"
-generated_at: "2026-12-27T14:20:52.116Z"
+generated_at: "2026-12-27T14:22:09.980Z"
 status: "repealed"
 ---
 

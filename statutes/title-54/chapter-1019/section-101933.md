@@ -3,9 +3,9 @@ title: "Section 101933 - Term of commercial services contracts"
 usc_title: 54
 usc_section: "101933"
 chapter: 1019
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101933"
-generated_at: "2026-12-27T14:21:23.472Z"
+generated_at: "2026-12-27T14:22:43.576Z"
 status: "active"
 ---
 

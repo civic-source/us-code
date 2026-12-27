@@ -3,9 +3,9 @@ title: "Section 8789 - Storage facility loans"
 usc_title: 7
 usc_section: "8789"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8789"
-generated_at: "2026-12-27T14:20:32.132Z"
+generated_at: "2026-12-27T14:21:49.725Z"
 status: "active"
 ---
 

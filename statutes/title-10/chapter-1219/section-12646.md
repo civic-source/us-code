@@ -3,9 +3,9 @@ title: "Section 12646 - Commissioned officers: retention of after completing 18 
 usc_title: 10
 usc_section: "12646"
 chapter: 1219
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12646"
-generated_at: "2026-12-27T14:20:35.902Z"
+generated_at: "2026-12-27T14:21:53.894Z"
 status: "active"
 ---
 

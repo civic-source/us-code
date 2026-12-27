@@ -3,9 +3,9 @@ title: "Section 7274 - Environmental impact statements relating to defense facil
 usc_title: 42
 usc_section: "7274"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7274"
-generated_at: "2026-12-27T14:21:14.669Z"
+generated_at: "2026-12-27T14:22:36.000Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1468b - Powers of examiners"
 usc_title: 12
 usc_section: "1468b"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1468b"
-generated_at: "2026-12-27T14:20:40.707Z"
+generated_at: "2026-12-27T14:21:56.810Z"
 status: "active"
 ---
 

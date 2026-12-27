@@ -3,9 +3,9 @@ title: "Section 385 - Inspections"
 usc_title: 47
 usc_section: "385"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 385"
-generated_at: "2026-12-27T14:21:18.014Z"
+generated_at: "2026-12-27T14:22:39.377Z"
 status: "active"
 ---
 

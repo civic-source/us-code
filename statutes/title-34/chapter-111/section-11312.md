@@ -3,9 +3,9 @@ title: "Section 11312 - Duties and functions of the Administrator"
 usc_title: 34
 usc_section: "11312"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11312"
-generated_at: "2026-12-27T14:21:02.006Z"
+generated_at: "2026-12-27T14:22:20.095Z"
 status: "active"
 ---
 

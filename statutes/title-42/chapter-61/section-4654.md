@@ -3,9 +3,9 @@ title: "Section 4654 - Litigation expenses"
 usc_title: 42
 usc_section: "4654"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4654"
-generated_at: "2026-12-27T14:21:14.445Z"
+generated_at: "2026-12-27T14:22:35.768Z"
 status: "active"
 ---
 

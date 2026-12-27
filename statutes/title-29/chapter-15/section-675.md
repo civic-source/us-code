@@ -3,9 +3,9 @@ title: "Section 675 - Annual reports by Secretary of Labor and Secretary of Heal
 usc_title: 29
 usc_section: "675"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 675"
-generated_at: "2026-12-27T14:20:55.182Z"
+generated_at: "2026-12-27T14:22:13.234Z"
 status: "active"
 ---
 

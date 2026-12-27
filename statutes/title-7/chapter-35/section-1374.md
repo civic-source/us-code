@@ -3,9 +3,9 @@ title: "Section 1374 - Measurement of farms and report of plantings; remeasureme
 usc_title: 7
 usc_section: "1374"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1374"
-generated_at: "2026-12-27T14:20:31.635Z"
+generated_at: "2026-12-27T14:21:49.323Z"
 status: "active"
 ---
 

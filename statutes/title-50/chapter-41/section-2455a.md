@@ -3,9 +3,9 @@ title: "Section 2455a - National Nuclear Security Administration authority for u
 usc_title: 50
 usc_section: "2455a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2455a"
-generated_at: "2026-12-27T14:21:21.592Z"
+generated_at: "2026-12-27T14:22:38.762Z"
 status: "active"
 ---
 

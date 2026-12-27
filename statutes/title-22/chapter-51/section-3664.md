@@ -3,9 +3,9 @@ title: "Section 3664 - Applicability of title 5"
 usc_title: 22
 usc_section: "3664"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3664"
-generated_at: "2026-12-27T14:20:52.295Z"
+generated_at: "2026-12-27T14:22:10.143Z"
 status: "active"
 ---
 

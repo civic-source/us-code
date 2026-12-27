@@ -3,9 +3,9 @@ title: "Section 499 - Military, naval, or official passes"
 usc_title: 18
 usc_section: "499"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 499"
-generated_at: "2026-12-27T14:20:42.865Z"
+generated_at: "2026-12-27T14:22:01.655Z"
 status: "active"
 ---
 

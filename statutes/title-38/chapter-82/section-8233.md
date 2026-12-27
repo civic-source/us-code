@@ -3,9 +3,9 @@ title: "Section 8233 - Grants"
 usc_title: 38
 usc_section: "8233"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8233"
-generated_at: "2026-12-27T14:21:05.126Z"
+generated_at: "2026-12-27T14:22:23.410Z"
 status: "active"
 ---
 

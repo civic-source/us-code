@@ -3,9 +3,9 @@ title: "Section 6201 - Congressional findings and declaration of purposes"
 usc_title: 22
 usc_section: "6201"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6201"
-generated_at: "2026-12-27T14:20:52.393Z"
+generated_at: "2026-12-27T14:22:10.241Z"
 status: "active"
 ---
 

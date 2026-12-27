@@ -3,9 +3,9 @@ title: "Section 207a - Application of Federal Power Act to lands acquired under 
 usc_title: 16
 usc_section: "207a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 207a"
-generated_at: "2026-12-27T14:20:45.437Z"
+generated_at: "2026-12-27T14:22:04.626Z"
 status: "active"
 ---
 

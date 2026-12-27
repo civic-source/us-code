@@ -3,9 +3,9 @@ title: "Section 1276 - Rivers constituting potential additions to national wild 
 usc_title: 16
 usc_section: "1276"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1276"
-generated_at: "2026-12-27T14:20:45.867Z"
+generated_at: "2026-12-27T14:22:05.062Z"
 status: "active"
 ---
 

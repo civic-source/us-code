@@ -3,9 +3,9 @@ title: "Section 8472 - Effect of orders under section 792 of title 15"
 usc_title: 42
 usc_section: "8472"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8472"
-generated_at: "2026-12-27T14:21:14.802Z"
+generated_at: "2026-12-27T14:22:36.122Z"
 status: "active"
 ---
 

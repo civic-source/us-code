@@ -3,9 +3,9 @@ title: "Section 5107a - State permits valid in certain waters"
 usc_title: 16
 usc_section: "5107a"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5107a"
-generated_at: "2026-12-27T14:20:46.060Z"
+generated_at: "2026-12-27T14:22:05.280Z"
 status: "active"
 ---
 

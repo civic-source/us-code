@@ -3,9 +3,9 @@ title: "Section 1565 - Cartage"
 usc_title: 19
 usc_section: "1565"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1565"
-generated_at: "2026-12-27T14:20:43.959Z"
+generated_at: "2026-12-27T14:22:00.859Z"
 status: "active"
 ---
 

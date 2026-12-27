@@ -3,9 +3,9 @@ title: "Section 7017 - Secretary of the Army: successors to duties"
 usc_title: 10
 usc_section: "7017"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7017"
-generated_at: "2026-12-27T14:20:35.644Z"
+generated_at: "2026-12-27T14:21:53.644Z"
 status: "active"
 ---
 

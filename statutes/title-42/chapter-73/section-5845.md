@@ -3,9 +3,9 @@ title: "Section 5845 - Office of Nuclear Regulatory Research"
 usc_title: 42
 usc_section: "5845"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5845"
-generated_at: "2026-12-27T14:21:14.550Z"
+generated_at: "2026-12-27T14:22:35.877Z"
 status: "active"
 ---
 

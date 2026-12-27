@@ -3,9 +3,9 @@ title: "Section 1053 - Inspection and administration costs"
 usc_title: 21
 usc_section: "1053"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1053"
-generated_at: "2026-12-27T14:20:49.516Z"
+generated_at: "2026-12-27T14:22:08.428Z"
 status: "active"
 ---
 

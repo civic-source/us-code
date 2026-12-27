@@ -3,9 +3,9 @@ title: "Section 6671 - Funding allotment"
 usc_title: 20
 usc_section: "6671"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6671"
-generated_at: "2026-12-27T14:20:47.366Z"
+generated_at: "2026-12-27T14:22:03.297Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 791 - Center for Audit Excellence"
 usc_title: 31
 usc_section: "791"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 791"
-generated_at: "2026-12-27T14:21:01.440Z"
+generated_at: "2026-12-27T14:22:18.687Z"
 status: "active"
 ---
 

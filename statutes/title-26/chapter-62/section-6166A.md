@@ -3,9 +3,9 @@ title: "Section 6166A - Repealed. Pub. L. 97–34, title IV, § 422(d), Aug. 13,
 usc_title: 26
 usc_section: "6166A"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6166A"
-generated_at: "2026-12-27T14:20:58.563Z"
+generated_at: "2026-12-27T14:22:16.691Z"
 status: "repealed"
 ---
 

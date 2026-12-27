@@ -3,9 +3,9 @@ title: "Section 4802 - Securities and Exchange Commission"
 usc_title: 5
 usc_section: "4802"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4802"
-generated_at: "2026-12-27T14:20:28.072Z"
+generated_at: "2026-12-27T14:21:46.192Z"
 status: "active"
 ---
 

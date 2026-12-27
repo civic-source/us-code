@@ -3,9 +3,9 @@ title: "Section 2357g - Reporting and consultation"
 usc_title: 50
 usc_section: "2357g"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2357g"
-generated_at: "2026-12-27T14:21:21.585Z"
+generated_at: "2026-12-27T14:22:38.754Z"
 status: "active"
 ---
 

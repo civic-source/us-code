@@ -3,9 +3,9 @@ title: "Section 2708 - Clothing for officers and enlisted personnel"
 usc_title: 14
 usc_section: "2708"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2708"
-generated_at: "2026-12-27T14:20:37.744Z"
+generated_at: "2026-12-27T14:21:55.430Z"
 status: "active"
 ---
 

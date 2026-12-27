@@ -3,9 +3,9 @@ title: "Section 197 - Shareholders’ meeting; continuance of receivership; appo
 usc_title: 12
 usc_section: "197"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 197"
-generated_at: "2026-12-27T14:20:40.616Z"
+generated_at: "2026-12-27T14:21:56.719Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6398 - Coordination of migrant education activities"
 usc_title: 20
 usc_section: "6398"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6398"
-generated_at: "2026-12-27T14:20:47.356Z"
+generated_at: "2026-12-27T14:22:03.286Z"
 status: "active"
 ---
 

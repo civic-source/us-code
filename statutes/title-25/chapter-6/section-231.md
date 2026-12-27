@@ -3,9 +3,9 @@ title: "Section 231 - Enforcement of State laws affecting health and education; 
 usc_title: 25
 usc_section: "231"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 231"
-generated_at: "2026-12-27T14:20:50.409Z"
+generated_at: "2026-12-27T14:22:07.124Z"
 status: "active"
 ---
 

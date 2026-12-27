@@ -3,9 +3,9 @@ title: "Section 60o - Transferred"
 usc_title: 2
 usc_section: "60o"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 60o"
-generated_at: "2026-12-27T14:20:26.929Z"
+generated_at: "2026-12-27T14:21:45.038Z"
 status: "transferred"
 ---
 

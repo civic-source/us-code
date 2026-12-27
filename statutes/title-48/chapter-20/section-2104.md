@@ -3,9 +3,9 @@ title: "Section 2104 - Definitions"
 usc_title: 48
 usc_section: "2104"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 2104"
-generated_at: "2026-12-27T14:21:18.361Z"
+generated_at: "2026-12-27T14:22:39.736Z"
 status: "active"
 ---
 

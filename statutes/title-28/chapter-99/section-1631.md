@@ -3,9 +3,9 @@ title: "Section 1631 - Transfer to cure want of jurisdiction"
 usc_title: 28
 usc_section: "1631"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1631"
-generated_at: "2026-12-27T14:20:54.274Z"
+generated_at: "2026-12-27T14:22:12.450Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9459 - Mixed-funded athletic and recreational extracurricular pr
 usc_title: 10
 usc_section: "9459"
 chapter: 953
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9459"
-generated_at: "2026-12-27T14:20:35.845Z"
+generated_at: "2026-12-27T14:21:53.843Z"
 status: "active"
 ---
 

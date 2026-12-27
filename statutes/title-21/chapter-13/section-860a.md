@@ -3,9 +3,9 @@ title: "Section 860a - Consecutive sentence for manufacturing or distributing, o
 usc_title: 21
 usc_section: "860a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 860a"
-generated_at: "2026-12-27T14:20:49.503Z"
+generated_at: "2026-12-27T14:22:08.414Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3011 - Creation and charter; principal office; venue; purposes"
 usc_title: 12
 usc_section: "3011"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3011"
-generated_at: "2026-12-27T14:20:40.984Z"
+generated_at: "2026-12-27T14:21:57.085Z"
 status: "active"
 ---
 

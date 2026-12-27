@@ -3,9 +3,9 @@ title: "Section 5403 - Construction and safety standards"
 usc_title: 42
 usc_section: "5403"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5403"
-generated_at: "2026-12-27T14:21:14.535Z"
+generated_at: "2026-12-27T14:22:35.862Z"
 status: "active"
 ---
 

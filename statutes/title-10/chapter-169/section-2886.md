@@ -3,9 +3,9 @@ title: "Section 2886 - Repealed. Pub. L. 116–92, div. B, title XXX, § 3014(d)
 usc_title: 10
 usc_section: "2886"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2886"
-generated_at: "2026-12-27T14:20:35.450Z"
+generated_at: "2026-12-27T14:21:53.453Z"
 status: "repealed"
 ---
 

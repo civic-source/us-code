@@ -3,9 +3,9 @@ title: "Section 3319 - Interagency space coordination"
 usc_title: 40
 usc_section: "3319"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3319"
-generated_at: "2026-12-27T14:21:05.603Z"
+generated_at: "2026-12-27T14:22:24.584Z"
 status: "active"
 ---
 

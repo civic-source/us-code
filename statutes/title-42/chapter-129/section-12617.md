@@ -3,9 +3,9 @@ title: "Section 12617 - Service projects"
 usc_title: 42
 usc_section: "12617"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12617"
-generated_at: "2026-12-27T14:21:14.975Z"
+generated_at: "2026-12-27T14:22:36.295Z"
 status: "active"
 ---
 

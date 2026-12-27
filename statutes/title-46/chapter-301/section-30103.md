@@ -3,9 +3,9 @@ title: "Section 30103 - Liability of master, mate, engineer, and pilot"
 usc_title: 46
 usc_section: "30103"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30103"
-generated_at: "2026-12-27T14:21:18.924Z"
+generated_at: "2026-12-27T14:22:40.236Z"
 status: "active"
 ---
 

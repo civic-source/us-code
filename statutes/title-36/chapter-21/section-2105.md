@@ -3,9 +3,9 @@ title: "Section 2105 - Monuments built by the United States Government"
 usc_title: 36
 usc_section: "2105"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 2105"
-generated_at: "2026-12-27T14:21:03.840Z"
+generated_at: "2026-12-27T14:22:21.675Z"
 status: "active"
 ---
 

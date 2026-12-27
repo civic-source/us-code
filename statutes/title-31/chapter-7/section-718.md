@@ -3,9 +3,9 @@ title: "Section 718 - Availability of draft reports"
 usc_title: 31
 usc_section: "718"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 718"
-generated_at: "2026-12-27T14:21:01.430Z"
+generated_at: "2026-12-27T14:22:18.677Z"
 status: "active"
 ---
 

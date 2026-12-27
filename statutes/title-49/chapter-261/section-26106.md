@@ -3,9 +3,9 @@ title: "Section 26106 - High-speed rail corridor development"
 usc_title: 49
 usc_section: "26106"
 chapter: 261
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 26106"
-generated_at: "2026-12-27T14:21:20.352Z"
+generated_at: "2026-12-27T14:22:41.694Z"
 status: "active"
 ---
 

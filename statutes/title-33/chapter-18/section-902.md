@@ -3,9 +3,9 @@ title: "Section 902 - Definitions"
 usc_title: 33
 usc_section: "902"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 902"
-generated_at: "2026-12-27T14:21:00.761Z"
+generated_at: "2026-12-27T14:22:19.448Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3901 - Civil actions"
 usc_title: 28
 usc_section: "3901"
 chapter: 179
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3901"
-generated_at: "2026-12-27T14:20:54.334Z"
+generated_at: "2026-12-27T14:22:12.507Z"
 status: "active"
 ---
 

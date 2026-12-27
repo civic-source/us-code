@@ -3,9 +3,9 @@ title: "Section 12641 - Contingent extension"
 usc_title: 42
 usc_section: "12641"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12641"
-generated_at: "2026-12-27T14:21:14.981Z"
+generated_at: "2026-12-27T14:22:36.301Z"
 status: "active"
 ---
 

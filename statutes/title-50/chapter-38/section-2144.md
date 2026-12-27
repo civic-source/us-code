@@ -3,9 +3,9 @@ title: "Section 2144 - Payments from CIARDS fund for portions of certain Civil S
 usc_title: 50
 usc_section: "2144"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2144"
-generated_at: "2026-12-27T14:21:21.579Z"
+generated_at: "2026-12-27T14:22:38.745Z"
 status: "active"
 ---
 

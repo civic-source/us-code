@@ -3,9 +3,9 @@ title: "Section 504 - Training and education"
 usc_title: 23
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 504"
-generated_at: "2026-12-27T14:20:49.966Z"
+generated_at: "2026-12-27T14:22:07.727Z"
 status: "active"
 ---
 

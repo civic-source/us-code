@@ -3,9 +3,9 @@ title: "Section 2154 - Production of defective war material, war premises, or wa
 usc_title: 18
 usc_section: "2154"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2154"
-generated_at: "2026-12-27T14:20:42.973Z"
+generated_at: "2026-12-27T14:22:01.760Z"
 status: "active"
 ---
 

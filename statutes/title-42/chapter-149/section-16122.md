@@ -3,9 +3,9 @@ title: "Section 16122 - Federal and State procurement of fuel cell vehicles and 
 usc_title: 42
 usc_section: "16122"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16122"
-generated_at: "2026-12-27T14:21:15.077Z"
+generated_at: "2026-12-27T14:22:36.398Z"
 status: "active"
 ---
 

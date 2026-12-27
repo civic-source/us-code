@@ -3,9 +3,9 @@ title: "Section 210102 - Purposes"
 usc_title: 36
 usc_section: "210102"
 chapter: 2101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 210102"
-generated_at: "2026-12-27T14:21:03.959Z"
+generated_at: "2026-12-27T14:22:21.793Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2856a - Covered military unaccompanied housing: waivers of cover
 usc_title: 10
 usc_section: "2856a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2856a"
-generated_at: "2026-12-27T14:20:35.441Z"
+generated_at: "2026-12-27T14:21:53.443Z"
 status: "active"
 ---
 

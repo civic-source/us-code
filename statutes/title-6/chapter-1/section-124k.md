@@ -3,9 +3,9 @@ title: "Section 124k - Interagency Threat Assessment and Coordination Group"
 usc_title: 6
 usc_section: "124k"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 124k"
-generated_at: "2026-12-27T14:20:29.804Z"
+generated_at: "2026-12-27T14:21:47.934Z"
 status: "active"
 ---
 

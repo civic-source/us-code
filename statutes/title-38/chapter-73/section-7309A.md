@@ -3,9 +3,9 @@ title: "Section 7309A - Office of Patient Advocacy"
 usc_title: 38
 usc_section: "7309A"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7309A"
-generated_at: "2026-12-27T14:21:05.066Z"
+generated_at: "2026-12-27T14:22:23.347Z"
 status: "active"
 ---
 

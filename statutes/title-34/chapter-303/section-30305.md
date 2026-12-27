@@ -3,9 +3,9 @@ title: "Section 30305 - Grants to protect inmates and safeguard communities"
 usc_title: 34
 usc_section: "30305"
 chapter: 303
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30305"
-generated_at: "2026-12-27T14:21:02.072Z"
+generated_at: "2026-12-27T14:22:20.162Z"
 status: "active"
 ---
 

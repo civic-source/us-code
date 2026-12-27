@@ -3,9 +3,9 @@ title: "Section 1452 - Removal of claims related to bankruptcy cases"
 usc_title: 28
 usc_section: "1452"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1452"
-generated_at: "2026-12-27T14:20:54.264Z"
+generated_at: "2026-12-27T14:22:12.441Z"
 status: "active"
 ---
 

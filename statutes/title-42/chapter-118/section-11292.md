@@ -3,9 +3,9 @@ title: "Section 11292 - Education of public, individuals with Alzheimer’s dise
 usc_title: 42
 usc_section: "11292"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11292"
-generated_at: "2026-12-27T14:21:14.918Z"
+generated_at: "2026-12-27T14:22:36.237Z"
 status: "active"
 ---
 

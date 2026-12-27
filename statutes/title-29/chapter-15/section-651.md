@@ -3,9 +3,9 @@ title: "Section 651 - Congressional statement of findings and declaration of pur
 usc_title: 29
 usc_section: "651"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 651"
-generated_at: "2026-12-27T14:20:55.177Z"
+generated_at: "2026-12-27T14:22:13.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4251 - Incentive for fishermen to collect and dispose of plastic
 usc_title: 33
 usc_section: "4251"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 4251"
-generated_at: "2026-12-27T14:21:00.948Z"
+generated_at: "2026-12-27T14:22:19.658Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1785 - Fossil Forest Research Natural Area"
 usc_title: 43
 usc_section: "1785"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1785"
-generated_at: "2026-12-27T14:21:16.013Z"
+generated_at: "2026-12-27T14:22:29.073Z"
 status: "active"
 ---
 

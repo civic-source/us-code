@@ -3,9 +3,9 @@ title: "Section 14701 - General authority"
 usc_title: 49
 usc_section: "14701"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14701"
-generated_at: "2026-12-27T14:21:20.281Z"
+generated_at: "2026-12-27T14:22:41.622Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8903b - Authority to readmit an employee organization plan"
 usc_title: 5
 usc_section: "8903b"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8903b"
-generated_at: "2026-12-27T14:20:28.326Z"
+generated_at: "2026-12-27T14:21:46.441Z"
 status: "active"
 ---
 

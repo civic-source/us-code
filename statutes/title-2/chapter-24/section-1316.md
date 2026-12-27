@@ -3,9 +3,9 @@ title: "Section 1316 - Rights and protections relating to veterans’ employment
 usc_title: 2
 usc_section: "1316"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1316"
-generated_at: "2026-12-27T14:20:27.024Z"
+generated_at: "2026-12-27T14:21:45.123Z"
 status: "active"
 ---
 

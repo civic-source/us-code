@@ -3,9 +3,9 @@ title: "Section 1131 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 12
 usc_section: "1131"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1131"
-generated_at: "2026-12-27T14:20:40.670Z"
+generated_at: "2026-12-27T14:21:56.773Z"
 status: "repealed"
 ---
 

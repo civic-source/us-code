@@ -3,9 +3,9 @@ title: "Section 1847 - Authorization to fix basic rate of compensation for certa
 usc_title: 2
 usc_section: "1847"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1847"
-generated_at: "2026-12-27T14:20:27.044Z"
+generated_at: "2026-12-27T14:21:45.146Z"
 status: "active"
 ---
 

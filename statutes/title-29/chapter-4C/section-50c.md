@@ -3,9 +3,9 @@ title: "Section 50c - Improved apprenticeship program coordination between the D
 usc_title: 29
 usc_section: "50c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 50c"
-generated_at: "2026-12-27T14:20:55.141Z"
+generated_at: "2026-12-27T14:22:13.190Z"
 status: "active"
 ---
 

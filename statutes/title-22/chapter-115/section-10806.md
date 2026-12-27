@@ -3,9 +3,9 @@ title: "Section 10806 - Prohibition on listing or trading of Russian entities on
 usc_title: 22
 usc_section: "10806"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10806"
-generated_at: "2026-12-27T14:20:52.546Z"
+generated_at: "2026-12-27T14:22:10.391Z"
 status: "active"
 ---
 

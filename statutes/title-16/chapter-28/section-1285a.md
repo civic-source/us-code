@@ -3,9 +3,9 @@ title: "Section 1285a - Lease of Federal lands"
 usc_title: 16
 usc_section: "1285a"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1285a"
-generated_at: "2026-12-27T14:20:45.871Z"
+generated_at: "2026-12-27T14:22:05.066Z"
 status: "active"
 ---
 

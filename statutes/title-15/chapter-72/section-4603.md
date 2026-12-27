@@ -3,9 +3,9 @@ title: "Section 4603 - Semiconductor Technology Council"
 usc_title: 15
 usc_section: "4603"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4603"
-generated_at: "2026-12-27T14:20:39.457Z"
+generated_at: "2026-12-27T14:21:58.777Z"
 status: "active"
 ---
 

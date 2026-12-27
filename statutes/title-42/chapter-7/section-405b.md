@@ -3,9 +3,9 @@ title: "Section 405b - Reducing identity fraud"
 usc_title: 42
 usc_section: "405b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 405b"
-generated_at: "2026-12-27T14:21:13.315Z"
+generated_at: "2026-12-27T14:22:34.602Z"
 status: "active"
 ---
 

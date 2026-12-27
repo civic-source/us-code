@@ -3,9 +3,9 @@ title: "Section 1549 - Laborers and mechanics; wages; preference in employment"
 usc_title: 42
 usc_section: "1549"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1549"
-generated_at: "2026-12-27T14:21:14.081Z"
+generated_at: "2026-12-27T14:22:35.398Z"
 status: "active"
 ---
 

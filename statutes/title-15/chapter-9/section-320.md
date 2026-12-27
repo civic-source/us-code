@@ -3,9 +3,9 @@ title: "Section 320 - Repealed. Oct. 31, 1951, ch. 654, § 1(34), 65 Stat. 702"
 usc_title: 15
 usc_section: "320"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 320"
-generated_at: "2026-12-27T14:20:39.111Z"
+generated_at: "2026-12-27T14:21:58.444Z"
 status: "repealed"
 ---
 

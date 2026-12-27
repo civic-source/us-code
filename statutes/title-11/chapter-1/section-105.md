@@ -3,9 +3,9 @@ title: "Section 105 - Power of court"
 usc_title: 11
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 105"
-generated_at: "2026-12-27T14:20:37.393Z"
+generated_at: "2026-12-27T14:21:55.677Z"
 status: "active"
 ---
 

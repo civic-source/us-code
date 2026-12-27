@@ -3,9 +3,9 @@ title: "Section 300t - Development grants for health systems agencies"
 usc_title: 42
 usc_section: "300t"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300t"
-generated_at: "2026-12-27T14:21:13.170Z"
+generated_at: "2026-12-27T14:22:34.455Z"
 status: "active"
 ---
 

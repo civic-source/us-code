@@ -3,9 +3,9 @@ title: "Section 10506 - Trusts"
 usc_title: 46
 usc_section: "10506"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 10506"
-generated_at: "2026-12-27T14:21:18.899Z"
+generated_at: "2026-12-27T14:22:40.211Z"
 status: "active"
 ---
 

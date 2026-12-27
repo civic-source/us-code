@@ -3,9 +3,9 @@ title: "Section 6343 - Waste energy recovery incentive grant program"
 usc_title: 42
 usc_section: "6343"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6343"
-generated_at: "2026-12-27T14:21:14.598Z"
+generated_at: "2026-12-27T14:22:35.926Z"
 status: "active"
 ---
 

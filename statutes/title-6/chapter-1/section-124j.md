@@ -3,9 +3,9 @@ title: "Section 124j - Rural Policing Institute"
 usc_title: 6
 usc_section: "124j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 124j"
-generated_at: "2026-12-27T14:20:29.804Z"
+generated_at: "2026-12-27T14:21:47.934Z"
 status: "active"
 ---
 

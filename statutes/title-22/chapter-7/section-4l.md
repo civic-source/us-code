@@ -3,9 +3,9 @@ title: "Section 4l - Improvement of interaction between International Bank for R
 usc_title: 22
 usc_section: "4l"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4l"
-generated_at: "2026-12-27T14:20:51.909Z"
+generated_at: "2026-12-27T14:22:09.776Z"
 status: "active"
 ---
 

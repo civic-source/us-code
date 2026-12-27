@@ -3,9 +3,9 @@ title: "Section 11 - Provisions relating to contributions and land exchange"
 usc_title: 16
 usc_section: "11"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 11"
-generated_at: "2026-12-27T14:20:45.665Z"
+generated_at: "2026-12-27T14:22:04.855Z"
 status: "active"
 ---
 

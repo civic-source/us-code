@@ -3,9 +3,9 @@ title: "Section 286aaa - Congressional notification with respect to exceptional 
 usc_title: 22
 usc_section: "286aaa"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286aaa"
-generated_at: "2026-12-27T14:20:51.947Z"
+generated_at: "2026-12-27T14:22:09.812Z"
 status: "active"
 ---
 

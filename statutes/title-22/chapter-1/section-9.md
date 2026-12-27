@@ -3,9 +3,9 @@ title: "Section 9 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(25), 60 
 usc_title: 22
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9"
-generated_at: "2026-12-27T14:20:51.883Z"
+generated_at: "2026-12-27T14:22:09.760Z"
 status: "repealed"
 ---
 

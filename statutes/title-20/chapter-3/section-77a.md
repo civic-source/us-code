@@ -3,9 +3,9 @@ title: "Section 77a - Functions of museum"
 usc_title: 20
 usc_section: "77a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 77a"
-generated_at: "2026-12-27T14:20:47.001Z"
+generated_at: "2026-12-27T14:22:02.903Z"
 status: "active"
 ---
 

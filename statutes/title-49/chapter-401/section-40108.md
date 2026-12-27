@@ -3,9 +3,9 @@ title: "Section 40108 - Training schools"
 usc_title: 49
 usc_section: "40108"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40108"
-generated_at: "2026-12-27T14:21:20.468Z"
+generated_at: "2026-12-27T14:22:41.814Z"
 status: "active"
 ---
 

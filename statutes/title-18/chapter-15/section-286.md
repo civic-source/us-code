@@ -3,9 +3,9 @@ title: "Section 286 - Conspiracy to defraud the Government with respect to claim
 usc_title: 18
 usc_section: "286"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 286"
-generated_at: "2026-12-27T14:20:42.858Z"
+generated_at: "2026-12-27T14:22:01.648Z"
 status: "active"
 ---
 

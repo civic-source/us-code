@@ -3,9 +3,9 @@ title: "Section 2040 - Joint interests"
 usc_title: 26
 usc_section: "2040"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2040"
-generated_at: "2026-12-27T14:20:58.284Z"
+generated_at: "2026-12-27T14:22:16.414Z"
 status: "active"
 ---
 

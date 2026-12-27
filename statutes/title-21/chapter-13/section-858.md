@@ -3,9 +3,9 @@ title: "Section 858 - Endangering human life while illegally manufacturing contr
 usc_title: 21
 usc_section: "858"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 858"
-generated_at: "2026-12-27T14:20:49.502Z"
+generated_at: "2026-12-27T14:22:08.414Z"
 status: "active"
 ---
 

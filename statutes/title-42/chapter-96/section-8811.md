@@ -3,9 +3,9 @@ title: "Section 8811 - Biomass energy development plans"
 usc_title: 42
 usc_section: "8811"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8811"
-generated_at: "2026-12-27T14:21:14.813Z"
+generated_at: "2026-12-27T14:22:36.130Z"
 status: "active"
 ---
 

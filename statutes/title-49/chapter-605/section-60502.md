@@ -3,9 +3,9 @@ title: "Section 60502 - Federal Energy Regulatory Commission"
 usc_title: 49
 usc_section: "60502"
 chapter: 605
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 60502"
-generated_at: "2026-12-27T14:21:20.725Z"
+generated_at: "2026-12-27T14:22:42.076Z"
 status: "active"
 ---
 

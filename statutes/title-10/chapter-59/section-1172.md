@@ -3,9 +3,9 @@ title: "Section 1172 - Enlisted members: during war or emergency; discharge"
 usc_title: 10
 usc_section: "1172"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1172"
-generated_at: "2026-12-27T14:20:35.122Z"
+generated_at: "2026-12-27T14:21:53.132Z"
 status: "active"
 ---
 

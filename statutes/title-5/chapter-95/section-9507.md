@@ -3,9 +3,9 @@ title: "Section 9507 - Streamlined demonstration project authority"
 usc_title: 5
 usc_section: "9507"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9507"
-generated_at: "2026-12-27T14:20:28.343Z"
+generated_at: "2026-12-27T14:21:46.455Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7361 - Drug abuse"
 usc_title: 5
 usc_section: "7361"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7361"
-generated_at: "2026-12-27T14:20:28.210Z"
+generated_at: "2026-12-27T14:21:46.330Z"
 status: "active"
 ---
 

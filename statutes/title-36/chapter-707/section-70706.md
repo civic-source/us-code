@@ -3,9 +3,9 @@ title: "Section 70706 - Property exempt from taxation"
 usc_title: 36
 usc_section: "70706"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70706"
-generated_at: "2026-12-27T14:21:03.897Z"
+generated_at: "2026-12-27T14:22:21.732Z"
 status: "active"
 ---
 

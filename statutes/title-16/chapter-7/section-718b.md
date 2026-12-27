@@ -3,9 +3,9 @@ title: "Section 718b - Sales; fund disposition; unsold stamps"
 usc_title: 16
 usc_section: "718b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 718b"
-generated_at: "2026-12-27T14:20:45.741Z"
+generated_at: "2026-12-27T14:22:04.932Z"
 status: "active"
 ---
 

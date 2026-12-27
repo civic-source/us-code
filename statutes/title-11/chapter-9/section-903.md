@@ -3,9 +3,9 @@ title: "Section 903 - Reservation of State power to control municipalities"
 usc_title: 11
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 903"
-generated_at: "2026-12-27T14:20:37.449Z"
+generated_at: "2026-12-27T14:21:55.728Z"
 status: "active"
 ---
 

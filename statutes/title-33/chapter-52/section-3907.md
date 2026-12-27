@@ -3,9 +3,9 @@ title: "Section 3907 - Determination of eligibility and project selection"
 usc_title: 33
 usc_section: "3907"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3907"
-generated_at: "2026-12-27T14:21:00.941Z"
+generated_at: "2026-12-27T14:22:19.653Z"
 status: "active"
 ---
 

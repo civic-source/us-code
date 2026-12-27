@@ -3,9 +3,9 @@ title: "Section 853 - Selections in Utah to supply deficiencies of school lands"
 usc_title: 43
 usc_section: "853"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 853"
-generated_at: "2026-12-27T14:21:15.934Z"
+generated_at: "2026-12-27T14:22:28.984Z"
 status: "active"
 ---
 

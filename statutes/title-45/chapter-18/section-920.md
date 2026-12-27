@@ -3,9 +3,9 @@ title: "Section 920 - Continuation of service"
 usc_title: 45
 usc_section: "920"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 920"
-generated_at: "2026-12-27T14:21:16.384Z"
+generated_at: "2026-12-27T14:22:29.269Z"
 status: "active"
 ---
 

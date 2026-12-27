@@ -3,9 +3,9 @@ title: "Section 2639 - Transportation to and from school for certain minor depen
 usc_title: 10
 usc_section: "2639"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2639"
-generated_at: "2026-12-27T14:20:35.364Z"
+generated_at: "2026-12-27T14:21:53.366Z"
 status: "active"
 ---
 

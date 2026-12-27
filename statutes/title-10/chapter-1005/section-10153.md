@@ -3,9 +3,9 @@ title: "Section 10153 - Standby Reserve: status of members"
 usc_title: 10
 usc_section: "10153"
 chapter: 1005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10153"
-generated_at: "2026-12-27T14:20:35.867Z"
+generated_at: "2026-12-27T14:21:53.862Z"
 status: "active"
 ---
 

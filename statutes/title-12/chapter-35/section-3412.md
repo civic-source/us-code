@@ -3,9 +3,9 @@ title: "Section 3412 - Use of information"
 usc_title: 12
 usc_section: "3412"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3412"
-generated_at: "2026-12-27T14:20:40.998Z"
+generated_at: "2026-12-27T14:21:57.100Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 848 - Art. 48. Contempt"
 usc_title: 10
 usc_section: "848"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 848"
-generated_at: "2026-12-27T14:20:34.968Z"
+generated_at: "2026-12-27T14:21:52.989Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 32309 - Civil penalty for labeling violations"
 usc_title: 49
 usc_section: "32309"
 chapter: 323
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32309"
-generated_at: "2026-12-27T14:21:20.421Z"
+generated_at: "2026-12-27T14:22:41.763Z"
 status: "active"
 ---
 

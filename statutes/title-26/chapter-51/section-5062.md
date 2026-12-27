@@ -3,9 +3,9 @@ title: "Section 5062 - Refund and drawback in case of exportation"
 usc_title: 26
 usc_section: "5062"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5062"
-generated_at: "2026-12-27T14:20:58.466Z"
+generated_at: "2026-12-27T14:22:16.590Z"
 status: "active"
 ---
 

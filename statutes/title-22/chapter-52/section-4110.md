@@ -3,9 +3,9 @@ title: "Section 4110 - Foreign Service Impasse Disputes Panel"
 usc_title: 22
 usc_section: "4110"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4110"
-generated_at: "2026-12-27T14:20:52.334Z"
+generated_at: "2026-12-27T14:22:10.184Z"
 status: "active"
 ---
 

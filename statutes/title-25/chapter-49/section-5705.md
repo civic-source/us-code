@@ -3,9 +3,9 @@ title: "Section 5705 - Annual reporting requirements"
 usc_title: 25
 usc_section: "5705"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5705"
-generated_at: "2026-12-27T14:20:50.606Z"
+generated_at: "2026-12-27T14:22:07.328Z"
 status: "active"
 ---
 

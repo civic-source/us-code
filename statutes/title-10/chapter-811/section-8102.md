@@ -3,9 +3,9 @@ title: "Section 8102 - Regular Navy: retired flag officers on active duty"
 usc_title: 10
 usc_section: "8102"
 chapter: 811
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8102"
-generated_at: "2026-12-27T14:20:35.719Z"
+generated_at: "2026-12-27T14:21:53.715Z"
 status: "active"
 ---
 

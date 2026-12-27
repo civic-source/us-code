@@ -3,9 +3,9 @@ title: "Section 3311 - Preference eligibles; examinations; crediting experience"
 usc_title: 5
 usc_section: "3311"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3311"
-generated_at: "2026-12-27T14:20:28.038Z"
+generated_at: "2026-12-27T14:21:46.156Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9525 - Minimizing disruptions to existing MBDA Business Center p
 usc_title: 15
 usc_section: "9525"
 chapter: 120
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9525"
-generated_at: "2026-12-27T14:20:39.563Z"
+generated_at: "2026-12-27T14:21:58.881Z"
 status: "active"
 ---
 

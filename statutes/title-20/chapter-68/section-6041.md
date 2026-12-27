@@ -3,9 +3,9 @@ title: "Section 6041 - Repealed. Pub. L. 107–279, title IV, § 403(2), Nov. 5,
 usc_title: 20
 usc_section: "6041"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6041"
-generated_at: "2026-12-27T14:20:47.337Z"
+generated_at: "2026-12-27T14:22:03.267Z"
 status: "repealed"
 ---
 

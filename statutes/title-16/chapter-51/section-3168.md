@@ -3,9 +3,9 @@ title: "Section 3168 - Injunctive relief"
 usc_title: 16
 usc_section: "3168"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3168"
-generated_at: "2026-12-27T14:20:45.991Z"
+generated_at: "2026-12-27T14:22:05.206Z"
 status: "active"
 ---
 

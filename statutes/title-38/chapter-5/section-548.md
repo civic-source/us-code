@@ -3,9 +3,9 @@ title: "Section 548 - Advisory Committee on United States Outlying Areas and Fre
 usc_title: 38
 usc_section: "548"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 548"
-generated_at: "2026-12-27T14:21:04.750Z"
+generated_at: "2026-12-27T14:22:23.013Z"
 status: "active"
 ---
 

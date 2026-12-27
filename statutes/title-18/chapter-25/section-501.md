@@ -3,9 +3,9 @@ title: "Section 501 - Postage stamps, postage meter stamps, and postal cards"
 usc_title: 18
 usc_section: "501"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 501"
-generated_at: "2026-12-27T14:20:42.866Z"
+generated_at: "2026-12-27T14:22:01.655Z"
 status: "active"
 ---
 

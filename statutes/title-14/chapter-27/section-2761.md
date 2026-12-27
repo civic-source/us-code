@@ -3,9 +3,9 @@ title: "Section 2761 - Individuals discharged as result of court-martial; allowa
 usc_title: 14
 usc_section: "2761"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2761"
-generated_at: "2026-12-27T14:20:37.746Z"
+generated_at: "2026-12-27T14:21:55.433Z"
 status: "active"
 ---
 

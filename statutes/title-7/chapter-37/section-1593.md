@@ -3,9 +3,9 @@ title: "Section 1593 - Standards, tests, tolerances"
 usc_title: 7
 usc_section: "1593"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1593"
-generated_at: "2026-12-27T14:20:31.690Z"
+generated_at: "2026-12-27T14:21:49.379Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1335 - Interpleader"
 usc_title: 28
 usc_section: "1335"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1335"
-generated_at: "2026-12-27T14:20:54.252Z"
+generated_at: "2026-12-27T14:22:12.428Z"
 status: "active"
 ---
 

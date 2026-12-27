@@ -3,9 +3,9 @@ title: "Section 11388 - Reports to Congress"
 usc_title: 42
 usc_section: "11388"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11388"
-generated_at: "2026-12-27T14:21:14.929Z"
+generated_at: "2026-12-27T14:22:36.248Z"
 status: "active"
 ---
 

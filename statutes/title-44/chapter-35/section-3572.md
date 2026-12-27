@@ -3,9 +3,9 @@ title: "Section 3572 - Confidential information protection"
 usc_title: 44
 usc_section: "3572"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3572"
-generated_at: "2026-12-27T14:21:15.516Z"
+generated_at: "2026-12-27T14:22:29.533Z"
 status: "active"
 ---
 

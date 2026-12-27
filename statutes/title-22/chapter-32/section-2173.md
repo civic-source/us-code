@@ -3,9 +3,9 @@ title: "Section 2173 - Repealed. Pub. L. 87–565, pt. I, § 103(c), Aug. 1, 196
 usc_title: 22
 usc_section: "2173"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2173"
-generated_at: "2026-12-27T14:20:52.077Z"
+generated_at: "2026-12-27T14:22:09.942Z"
 status: "repealed"
 ---
 

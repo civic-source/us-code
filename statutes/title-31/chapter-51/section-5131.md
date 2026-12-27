@@ -3,9 +3,9 @@ title: "Section 5131 - Organization"
 usc_title: 31
 usc_section: "5131"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5131"
-generated_at: "2026-12-27T14:21:01.545Z"
+generated_at: "2026-12-27T14:22:18.791Z"
 status: "active"
 ---
 

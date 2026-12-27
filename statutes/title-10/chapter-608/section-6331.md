@@ -3,9 +3,9 @@ title: "Section 6331 - Laboratory-directed research and development programs"
 usc_title: 10
 usc_section: "6331"
 chapter: 608
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6331"
-generated_at: "2026-12-27T14:20:35.638Z"
+generated_at: "2026-12-27T14:21:53.638Z"
 status: "active"
 ---
 

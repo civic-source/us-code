@@ -3,9 +3,9 @@ title: "Section 1863 - National Science Board"
 usc_title: 42
 usc_section: "1863"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1863"
-generated_at: "2026-12-27T14:21:14.167Z"
+generated_at: "2026-12-27T14:22:35.485Z"
 status: "active"
 ---
 

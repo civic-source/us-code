@@ -3,9 +3,9 @@ title: "Section 7406 - Interstate air quality agencies; program cost limitations
 usc_title: 42
 usc_section: "7406"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7406"
-generated_at: "2026-12-27T14:21:14.689Z"
+generated_at: "2026-12-27T14:22:36.021Z"
 status: "active"
 ---
 

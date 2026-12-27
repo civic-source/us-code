@@ -3,9 +3,9 @@ title: "Section 1804 - Vocational training and rehabilitation"
 usc_title: 38
 usc_section: "1804"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1804"
-generated_at: "2026-12-27T14:21:04.866Z"
+generated_at: "2026-12-27T14:22:23.143Z"
 status: "active"
 ---
 

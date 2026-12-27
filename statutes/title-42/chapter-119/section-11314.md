@@ -3,9 +3,9 @@ title: "Section 11314 - Director and staff"
 usc_title: 42
 usc_section: "11314"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11314"
-generated_at: "2026-12-27T14:21:14.921Z"
+generated_at: "2026-12-27T14:22:36.240Z"
 status: "active"
 ---
 

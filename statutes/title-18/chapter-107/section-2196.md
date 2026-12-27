@@ -3,9 +3,9 @@ title: "Section 2196 - Drunkenness or neglect of duty by seamen"
 usc_title: 18
 usc_section: "2196"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2196"
-generated_at: "2026-12-27T14:20:42.973Z"
+generated_at: "2026-12-27T14:22:01.760Z"
 status: "active"
 ---
 

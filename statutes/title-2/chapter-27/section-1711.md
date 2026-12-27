@@ -3,9 +3,9 @@ title: "Section 1711 - Establishment of program by Librarian of Congress"
 usc_title: 2
 usc_section: "1711"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1711"
-generated_at: "2026-12-27T14:20:27.038Z"
+generated_at: "2026-12-27T14:21:45.137Z"
 status: "active"
 ---
 

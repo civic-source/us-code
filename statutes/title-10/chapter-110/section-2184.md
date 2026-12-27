@@ -3,9 +3,9 @@ title: "Section 2184 - Termination of assistance"
 usc_title: 10
 usc_section: "2184"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2184"
-generated_at: "2026-12-27T14:20:35.266Z"
+generated_at: "2026-12-27T14:21:53.270Z"
 status: "active"
 ---
 

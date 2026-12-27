@@ -3,9 +3,9 @@ title: "Section 1022 - Purposes"
 usc_title: 20
 usc_section: "1022"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1022"
-generated_at: "2026-12-27T14:20:47.062Z"
+generated_at: "2026-12-27T14:22:02.965Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7031 - The Army Staff: function; composition"
 usc_title: 10
 usc_section: "7031"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7031"
-generated_at: "2026-12-27T14:20:35.645Z"
+generated_at: "2026-12-27T14:21:53.645Z"
 status: "active"
 ---
 

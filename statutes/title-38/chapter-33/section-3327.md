@@ -3,9 +3,9 @@ title: "Section 3327 - Election to receive educational assistance"
 usc_title: 38
 usc_section: "3327"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3327"
-generated_at: "2026-12-27T14:21:04.944Z"
+generated_at: "2026-12-27T14:22:23.221Z"
 status: "active"
 ---
 

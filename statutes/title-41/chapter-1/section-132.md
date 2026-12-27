@@ -3,9 +3,9 @@ title: "Section 132 - Competitive procedures"
 usc_title: 41
 usc_section: "132"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 132"
-generated_at: "2026-12-27T14:21:07.083Z"
+generated_at: "2026-12-27T14:22:28.266Z"
 status: "active"
 ---
 

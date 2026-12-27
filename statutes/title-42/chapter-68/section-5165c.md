@@ -3,9 +3,9 @@ title: "Section 5165c - Public notice, comment, and consultation requirements"
 usc_title: 42
 usc_section: "5165c"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5165c"
-generated_at: "2026-12-27T14:21:14.490Z"
+generated_at: "2026-12-27T14:22:35.816Z"
 status: "active"
 ---
 

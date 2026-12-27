@@ -3,9 +3,9 @@ title: "Section 485k - Short title"
 usc_title: 43
 usc_section: "485k"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 485k"
-generated_at: "2026-12-27T14:21:15.907Z"
+generated_at: "2026-12-27T14:22:28.957Z"
 status: "active"
 ---
 

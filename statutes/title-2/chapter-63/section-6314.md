@@ -3,9 +3,9 @@ title: "Section 6314 - Mail, telegraph, telephone, stationery, office supplies, 
 usc_title: 2
 usc_section: "6314"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6314"
-generated_at: "2026-12-27T14:20:27.110Z"
+generated_at: "2026-12-27T14:21:45.217Z"
 status: "active"
 ---
 

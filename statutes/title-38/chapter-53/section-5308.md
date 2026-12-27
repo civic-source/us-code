@@ -3,9 +3,9 @@ title: "Section 5308 - Withholding benefits of persons in territory of the enemy
 usc_title: 38
 usc_section: "5308"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5308"
-generated_at: "2026-12-27T14:21:05.036Z"
+generated_at: "2026-12-27T14:22:23.316Z"
 status: "active"
 ---
 

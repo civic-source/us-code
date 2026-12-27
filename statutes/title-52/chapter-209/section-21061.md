@@ -3,9 +3,9 @@ title: "Section 21061 - Payments for protection and advocacy systems"
 usc_title: 52
 usc_section: "21061"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21061"
-generated_at: "2026-12-27T14:21:23.302Z"
+generated_at: "2026-12-27T14:22:43.887Z"
 status: "active"
 ---
 

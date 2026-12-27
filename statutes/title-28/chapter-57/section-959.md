@@ -3,9 +3,9 @@ title: "Section 959 - Trustees and receivers suable; management; State laws"
 usc_title: 28
 usc_section: "959"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 959"
-generated_at: "2026-12-27T14:20:54.242Z"
+generated_at: "2026-12-27T14:22:12.419Z"
 status: "active"
 ---
 

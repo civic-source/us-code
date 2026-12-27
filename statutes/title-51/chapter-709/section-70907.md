@@ -3,9 +3,9 @@ title: "Section 70907 - Maintaining use through at least 2030"
 usc_title: 51
 usc_section: "70907"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 70907"
-generated_at: "2026-12-27T14:21:23.180Z"
+generated_at: "2026-12-27T14:22:43.799Z"
 status: "active"
 ---
 

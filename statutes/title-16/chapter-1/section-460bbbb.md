@@ -3,9 +3,9 @@ title: "Section 460bbbb - Ashley Karst National Recreation and Geologic Area"
 usc_title: 16
 usc_section: "460bbbb"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460bbbb"
-generated_at: "2026-12-27T14:20:45.634Z"
+generated_at: "2026-12-27T14:22:04.824Z"
 status: "active"
 ---
 

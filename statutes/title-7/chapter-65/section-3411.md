@@ -3,9 +3,9 @@ title: "Section 3411 - Suspension and termination of orders"
 usc_title: 7
 usc_section: "3411"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3411"
-generated_at: "2026-12-27T14:20:31.897Z"
+generated_at: "2026-12-27T14:21:49.585Z"
 status: "active"
 ---
 

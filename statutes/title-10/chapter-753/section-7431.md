@@ -3,9 +3,9 @@ title: "Section 7431 - Establishment; Superintendent; faculty"
 usc_title: 10
 usc_section: "7431"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7431"
-generated_at: "2026-12-27T14:20:35.673Z"
+generated_at: "2026-12-27T14:21:53.672Z"
 status: "active"
 ---
 

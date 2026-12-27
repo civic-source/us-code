@@ -3,9 +3,9 @@ title: "Section 353d - Process to update labeling for certain generic drugs"
 usc_title: 21
 usc_section: "353d"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 353d"
-generated_at: "2026-12-27T14:20:49.345Z"
+generated_at: "2026-12-27T14:22:08.255Z"
 status: "active"
 ---
 

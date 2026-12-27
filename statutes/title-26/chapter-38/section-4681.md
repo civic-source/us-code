@@ -3,9 +3,9 @@ title: "Section 4681 - Imposition of tax"
 usc_title: 26
 usc_section: "4681"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4681"
-generated_at: "2026-12-27T14:20:58.425Z"
+generated_at: "2026-12-27T14:22:16.547Z"
 status: "active"
 ---
 

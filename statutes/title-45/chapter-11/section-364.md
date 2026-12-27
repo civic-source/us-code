@@ -3,9 +3,9 @@ title: "Section 364 - District of Columbia account, transfer of funds to railroa
 usc_title: 45
 usc_section: "364"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 364"
-generated_at: "2026-12-27T14:21:16.357Z"
+generated_at: "2026-12-27T14:22:29.247Z"
 status: "active"
 ---
 

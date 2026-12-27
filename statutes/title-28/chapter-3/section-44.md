@@ -3,9 +3,9 @@ title: "Section 44 - Appointment, tenure, residence and salary of circuit judges
 usc_title: 28
 usc_section: "44"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 44"
-generated_at: "2026-12-27T14:20:54.131Z"
+generated_at: "2026-12-27T14:22:12.313Z"
 status: "active"
 ---
 

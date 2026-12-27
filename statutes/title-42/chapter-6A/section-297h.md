@@ -3,9 +3,9 @@ title: "Section 297h - Repealed. Pub. L. 99–92, § 9(a)(1), Aug. 16, 1985, 99 
 usc_title: 42
 usc_section: "297h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 297h"
-generated_at: "2026-12-27T14:21:13.110Z"
+generated_at: "2026-12-27T14:22:34.394Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4009 - Administrative enforcement"
 usc_title: 12
 usc_section: "4009"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4009"
-generated_at: "2026-12-27T14:20:41.009Z"
+generated_at: "2026-12-27T14:21:57.110Z"
 status: "active"
 ---
 

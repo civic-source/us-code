@@ -3,9 +3,9 @@ title: "Section 10013 - Definitions"
 usc_title: 20
 usc_section: "10013"
 chapter: 80
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 10013"
-generated_at: "2026-12-27T14:20:47.447Z"
+generated_at: "2026-12-27T14:22:03.381Z"
 status: "active"
 ---
 

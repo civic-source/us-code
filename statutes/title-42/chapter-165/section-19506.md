@@ -3,9 +3,9 @@ title: "Section 19506 - Accelerating Home Building Act"
 usc_title: 42
 usc_section: "19506"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19506"
-generated_at: "2026-12-27T14:21:15.207Z"
+generated_at: "2026-12-27T14:22:36.531Z"
 status: "active"
 ---
 

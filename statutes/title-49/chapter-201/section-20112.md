@@ -3,9 +3,9 @@ title: "Section 20112 - Enforcement by the Attorney General"
 usc_title: 49
 usc_section: "20112"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20112"
-generated_at: "2026-12-27T14:21:20.293Z"
+generated_at: "2026-12-27T14:22:41.637Z"
 status: "active"
 ---
 

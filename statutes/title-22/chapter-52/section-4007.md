@@ -3,9 +3,9 @@ title: "Section 4007 - Retirement for expiration of time in class"
 usc_title: 22
 usc_section: "4007"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4007"
-generated_at: "2026-12-27T14:20:52.314Z"
+generated_at: "2026-12-27T14:22:10.163Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 900 - Statement of budget enforcement through sequestration; def
 usc_title: 2
 usc_section: "900"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 900"
-generated_at: "2026-12-27T14:20:27.002Z"
+generated_at: "2026-12-27T14:21:45.100Z"
 status: "active"
 ---
 

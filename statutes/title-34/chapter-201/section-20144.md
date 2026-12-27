@@ -3,9 +3,9 @@ title: "Section 20144 - Justice for United States victims of state sponsored ter
 usc_title: 34
 usc_section: "20144"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20144"
-generated_at: "2026-12-27T14:21:02.045Z"
+generated_at: "2026-12-27T14:22:20.134Z"
 status: "active"
 ---
 

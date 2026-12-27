@@ -3,9 +3,9 @@ title: "Section 2982c - Repealed. Pub. L. 97–35, title VI, § 683(a), Aug. 13,
 usc_title: 42
 usc_section: "2982c"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2982c"
-generated_at: "2026-12-27T14:21:14.293Z"
+generated_at: "2026-12-27T14:22:35.616Z"
 status: "repealed"
 ---
 

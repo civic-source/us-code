@@ -3,9 +3,9 @@ title: "Section 2473 - Annual five-year plans on improvement of depot infrastruc
 usc_title: 10
 usc_section: "2473"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2473"
-generated_at: "2026-12-27T14:20:35.340Z"
+generated_at: "2026-12-27T14:21:53.343Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7511 - Repealed. Pub. L. 87–456, title III, § 302(d), May 24,
 usc_title: 26
 usc_section: "7511"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7511"
-generated_at: "2026-12-27T14:20:58.688Z"
+generated_at: "2026-12-27T14:22:16.819Z"
 status: "repealed"
 ---
 

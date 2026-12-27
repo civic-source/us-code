@@ -3,9 +3,9 @@ title: "Section 2403 - Intervention by United States or a State; constitutional 
 usc_title: 28
 usc_section: "2403"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2403"
-generated_at: "2026-12-27T14:20:54.312Z"
+generated_at: "2026-12-27T14:22:12.487Z"
 status: "active"
 ---
 

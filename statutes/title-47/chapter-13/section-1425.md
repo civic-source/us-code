@@ -3,9 +3,9 @@ title: "Section 1425 - Advisory committees of the First Responder Network Author
 usc_title: 47
 usc_section: "1425"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1425"
-generated_at: "2026-12-27T14:21:18.064Z"
+generated_at: "2026-12-27T14:22:39.429Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3175b - Expansion of effective food, nutrition, and consumer edu
 usc_title: 7
 usc_section: "3175b"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3175b"
-generated_at: "2026-12-27T14:20:31.880Z"
+generated_at: "2026-12-27T14:21:49.569Z"
 status: "active"
 ---
 

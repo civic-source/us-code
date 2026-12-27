@@ -3,9 +3,9 @@ title: "Section 402 - Highway safety programs"
 usc_title: 23
 usc_section: "402"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 402"
-generated_at: "2026-12-27T14:20:49.945Z"
+generated_at: "2026-12-27T14:22:07.707Z"
 status: "active"
 ---
 

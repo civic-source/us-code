@@ -3,9 +3,9 @@ title: "Section 11701 - General authority"
 usc_title: 49
 usc_section: "11701"
 chapter: 117
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11701"
-generated_at: "2026-12-27T14:21:20.262Z"
+generated_at: "2026-12-27T14:22:41.606Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 156 - Proceeds from the sale or lease of real property"
 usc_title: 23
 usc_section: "156"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 156"
-generated_at: "2026-12-27T14:20:49.916Z"
+generated_at: "2026-12-27T14:22:07.677Z"
 status: "active"
 ---
 

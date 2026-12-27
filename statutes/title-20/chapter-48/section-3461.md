@@ -3,9 +3,9 @@ title: "Section 3461 - Officers and employees"
 usc_title: 20
 usc_section: "3461"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3461"
-generated_at: "2026-12-27T14:20:47.300Z"
+generated_at: "2026-12-27T14:22:03.230Z"
 status: "active"
 ---
 

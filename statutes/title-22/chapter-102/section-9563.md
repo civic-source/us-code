@@ -3,9 +3,9 @@ title: "Section 9563 - Prioritization of efforts and assistance for energy infra
 usc_title: 22
 usc_section: "9563"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9563"
-generated_at: "2026-12-27T14:20:52.522Z"
+generated_at: "2026-12-27T14:22:10.367Z"
 status: "active"
 ---
 

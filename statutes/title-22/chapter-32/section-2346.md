@@ -3,9 +3,9 @@ title: "Section 2346 - Authority"
 usc_title: 22
 usc_section: "2346"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2346"
-generated_at: "2026-12-27T14:20:52.116Z"
+generated_at: "2026-12-27T14:22:09.980Z"
 status: "active"
 ---
 

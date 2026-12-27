@@ -3,9 +3,9 @@ title: "Section 5534 - House revolving fund for stationery allowances; dispositi
 usc_title: 2
 usc_section: "5534"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5534"
-generated_at: "2026-12-27T14:20:27.103Z"
+generated_at: "2026-12-27T14:21:45.207Z"
 status: "active"
 ---
 

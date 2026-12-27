@@ -3,9 +3,9 @@ title: "Section 1385 - Partial withdrawals"
 usc_title: 29
 usc_section: "1385"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1385"
-generated_at: "2026-12-27T14:20:55.314Z"
+generated_at: "2026-12-27T14:22:13.376Z"
 status: "active"
 ---
 

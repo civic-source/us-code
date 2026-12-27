@@ -3,9 +3,9 @@ title: "Section 1432 - Incorporation of banks; corporate powers; housing project
 usc_title: 12
 usc_section: "1432"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1432"
-generated_at: "2026-12-27T14:20:40.679Z"
+generated_at: "2026-12-27T14:21:56.782Z"
 status: "active"
 ---
 

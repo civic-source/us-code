@@ -3,9 +3,9 @@ title: "Section 3735 - Limitation on availability of funds for Cooperative Threa
 usc_title: 50
 usc_section: "3735"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3735"
-generated_at: "2026-12-27T14:21:21.714Z"
+generated_at: "2026-12-27T14:22:38.888Z"
 status: "active"
 ---
 

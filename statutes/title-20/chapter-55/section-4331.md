@@ -3,9 +3,9 @@ title: "Section 4331 - Authority"
 usc_title: 20
 usc_section: "4331"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4331"
-generated_at: "2026-12-27T14:20:47.316Z"
+generated_at: "2026-12-27T14:22:03.244Z"
 status: "active"
 ---
 

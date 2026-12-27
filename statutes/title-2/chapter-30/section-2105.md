@@ -3,9 +3,9 @@ title: "Section 2105 - Authorization of appropriations"
 usc_title: 2
 usc_section: "2105"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2105"
-generated_at: "2026-12-27T14:20:27.065Z"
+generated_at: "2026-12-27T14:21:45.167Z"
 status: "active"
 ---
 

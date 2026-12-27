@@ -3,9 +3,9 @@ title: "Section 3075 - Authority to use appropriated funds for transportation an
 usc_title: 33
 usc_section: "3075"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3075"
-generated_at: "2026-12-27T14:21:00.925Z"
+generated_at: "2026-12-27T14:22:19.635Z"
 status: "active"
 ---
 

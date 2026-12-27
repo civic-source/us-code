@@ -3,9 +3,9 @@ title: "Section 2507 - Contracts"
 usc_title: 15
 usc_section: "2507"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2507"
-generated_at: "2026-12-27T14:20:39.394Z"
+generated_at: "2026-12-27T14:21:58.715Z"
 status: "active"
 ---
 

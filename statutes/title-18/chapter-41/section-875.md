@@ -3,9 +3,9 @@ title: "Section 875 - Interstate communications"
 usc_title: 18
 usc_section: "875"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 875"
-generated_at: "2026-12-27T14:20:42.891Z"
+generated_at: "2026-12-27T14:22:01.680Z"
 status: "active"
 ---
 

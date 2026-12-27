@@ -3,9 +3,9 @@ title: "Section 2656g - Report on terrorist assets in United States"
 usc_title: 22
 usc_section: "2656g"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2656g"
-generated_at: "2026-12-27T14:20:52.217Z"
+generated_at: "2026-12-27T14:22:10.066Z"
 status: "active"
 ---
 

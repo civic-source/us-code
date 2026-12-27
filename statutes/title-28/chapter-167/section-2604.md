@@ -3,9 +3,9 @@ title: "Section 2604 - Repealed. Pub. L. 97–164, title I, § 140, Apr. 2, 1982
 usc_title: 28
 usc_section: "2604"
 chapter: 167
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2604"
-generated_at: "2026-12-27T14:20:54.321Z"
+generated_at: "2026-12-27T14:22:12.495Z"
 status: "repealed"
 ---
 

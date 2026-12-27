@@ -3,9 +3,9 @@ title: "Section 4506 - Action in case of fraud"
 usc_title: 41
 usc_section: "4506"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4506"
-generated_at: "2026-12-27T14:21:07.125Z"
+generated_at: "2026-12-27T14:22:28.311Z"
 status: "active"
 ---
 

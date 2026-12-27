@@ -3,9 +3,9 @@ title: "Section 3361 - Strategy to respond to influence and information operatio
 usc_title: 22
 usc_section: "3361"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3361"
-generated_at: "2026-12-27T14:20:52.286Z"
+generated_at: "2026-12-27T14:22:10.134Z"
 status: "active"
 ---
 

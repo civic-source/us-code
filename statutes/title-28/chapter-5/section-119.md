@@ -3,9 +3,9 @@ title: "Section 119 - Puerto Rico"
 usc_title: 28
 usc_section: "119"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 119"
-generated_at: "2026-12-27T14:20:54.141Z"
+generated_at: "2026-12-27T14:22:12.323Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12009 - Army and Air Force reserve components: temporary increas
 usc_title: 10
 usc_section: "12009"
 chapter: 1201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12009"
-generated_at: "2026-12-27T14:20:35.877Z"
+generated_at: "2026-12-27T14:21:53.874Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5110 - Drug-free workplace"
 usc_title: 15
 usc_section: "5110"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5110"
-generated_at: "2026-12-27T14:20:39.471Z"
+generated_at: "2026-12-27T14:21:58.789Z"
 status: "active"
 ---
 

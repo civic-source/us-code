@@ -3,9 +3,9 @@ title: "Section 1437g - Public housing Capital and Operating Funds"
 usc_title: 42
 usc_section: "1437g"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437g"
-generated_at: "2026-12-27T14:21:14.033Z"
+generated_at: "2026-12-27T14:22:35.350Z"
 status: "active"
 ---
 

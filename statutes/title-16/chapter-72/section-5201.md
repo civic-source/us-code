@@ -3,9 +3,9 @@ title: "Section 5201 - Obstruction of a lawful hunt"
 usc_title: 16
 usc_section: "5201"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5201"
-generated_at: "2026-12-27T14:20:46.064Z"
+generated_at: "2026-12-27T14:22:05.281Z"
 status: "active"
 ---
 

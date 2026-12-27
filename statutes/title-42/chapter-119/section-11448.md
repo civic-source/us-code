@@ -3,9 +3,9 @@ title: "Section 11448 - Repealed. Pub. L. 107–95, § 5(e)(4), Dec. 21, 2001, 1
 usc_title: 42
 usc_section: "11448"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11448"
-generated_at: "2026-12-27T14:21:14.937Z"
+generated_at: "2026-12-27T14:22:36.256Z"
 status: "repealed"
 ---
 

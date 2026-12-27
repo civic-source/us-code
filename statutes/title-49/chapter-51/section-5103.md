@@ -3,9 +3,9 @@ title: "Section 5103 - General regulatory authority"
 usc_title: 49
 usc_section: "5103"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5103"
-generated_at: "2026-12-27T14:21:20.177Z"
+generated_at: "2026-12-27T14:22:41.517Z"
 status: "active"
 ---
 

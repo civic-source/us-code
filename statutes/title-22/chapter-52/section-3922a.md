@@ -3,9 +3,9 @@ title: "Section 3922a - Representation of minorities and women in Foreign Servic
 usc_title: 22
 usc_section: "3922a"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3922a"
-generated_at: "2026-12-27T14:20:52.304Z"
+generated_at: "2026-12-27T14:22:10.154Z"
 status: "active"
 ---
 

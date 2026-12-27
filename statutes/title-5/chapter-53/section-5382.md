@@ -3,9 +3,9 @@ title: "Section 5382 - Establishment of rates of pay for the Senior Executive Se
 usc_title: 5
 usc_section: "5382"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5382"
-generated_at: "2026-12-27T14:20:28.122Z"
+generated_at: "2026-12-27T14:21:46.244Z"
 status: "active"
 ---
 

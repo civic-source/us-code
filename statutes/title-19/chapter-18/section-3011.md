@@ -3,9 +3,9 @@ title: "Section 3011 - Transition to Harmonized Tariff Schedule"
 usc_title: 19
 usc_section: "3011"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3011"
-generated_at: "2026-12-27T14:20:44.129Z"
+generated_at: "2026-12-27T14:22:01.003Z"
 status: "active"
 ---
 

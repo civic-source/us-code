@@ -3,9 +3,9 @@ title: "Section 1828 - Regulations governing insured depository institutions"
 usc_title: 12
 usc_section: "1828"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1828"
-generated_at: "2026-12-27T14:20:40.876Z"
+generated_at: "2026-12-27T14:21:56.996Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9583 - Removal"
 usc_title: 20
 usc_section: "9583"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9583"
-generated_at: "2026-12-27T14:20:47.437Z"
+generated_at: "2026-12-27T14:22:03.371Z"
 status: "active"
 ---
 

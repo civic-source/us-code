@@ -3,9 +3,9 @@ title: "Section 20504 - Simultaneous application for voter registration and appl
 usc_title: 52
 usc_section: "20504"
 chapter: 205
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20504"
-generated_at: "2026-12-27T14:21:23.289Z"
+generated_at: "2026-12-27T14:22:43.880Z"
 status: "active"
 ---
 

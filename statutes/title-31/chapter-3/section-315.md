@@ -3,9 +3,9 @@ title: "Section 315 - Continuing in office"
 usc_title: 31
 usc_section: "315"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 315"
-generated_at: "2026-12-27T14:21:01.395Z"
+generated_at: "2026-12-27T14:22:18.653Z"
 status: "active"
 ---
 

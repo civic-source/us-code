@@ -3,9 +3,9 @@ title: "Section 995 - Taxation of DISC income to shareholders"
 usc_title: 26
 usc_section: "995"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 995"
-generated_at: "2026-12-27T14:20:58.186Z"
+generated_at: "2026-12-27T14:22:16.312Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5132 - Administrative"
 usc_title: 31
 usc_section: "5132"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5132"
-generated_at: "2026-12-27T14:21:01.545Z"
+generated_at: "2026-12-27T14:22:18.792Z"
 status: "active"
 ---
 

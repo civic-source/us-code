@@ -3,9 +3,9 @@ title: "Section 4904 - Authorized levels of military strength and training"
 usc_title: 14
 usc_section: "4904"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 4904"
-generated_at: "2026-12-27T14:20:37.762Z"
+generated_at: "2026-12-27T14:21:55.449Z"
 status: "active"
 ---
 

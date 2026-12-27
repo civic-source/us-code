@@ -3,9 +3,9 @@ title: "Section 136q - Storage, disposal, transportation, and recall"
 usc_title: 7
 usc_section: "136q"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 136q"
-generated_at: "2026-12-27T14:20:31.519Z"
+generated_at: "2026-12-27T14:21:49.212Z"
 status: "active"
 ---
 

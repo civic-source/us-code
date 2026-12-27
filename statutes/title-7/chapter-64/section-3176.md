@@ -3,9 +3,9 @@ title: "Section 3176 - Repealed. Pub. L. 97–98, title XIV, § 1424(a), Dec. 22
 usc_title: 7
 usc_section: "3176"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3176"
-generated_at: "2026-12-27T14:20:31.881Z"
+generated_at: "2026-12-27T14:21:49.570Z"
 status: "repealed"
 ---
 

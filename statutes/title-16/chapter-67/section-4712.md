@@ -3,9 +3,9 @@ title: "Section 4712 - National ballast water management information"
 usc_title: 16
 usc_section: "4712"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4712"
-generated_at: "2026-12-27T14:20:46.053Z"
+generated_at: "2026-12-27T14:22:05.270Z"
 status: "active"
 ---
 

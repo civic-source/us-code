@@ -3,9 +3,9 @@ title: "Section 31703 - Repealed. Pub. L. 105–178, title IV, § 4013, June 9, 
 usc_title: 49
 usc_section: "31703"
 chapter: 317
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31703"
-generated_at: "2026-12-27T14:21:20.417Z"
+generated_at: "2026-12-27T14:22:41.759Z"
 status: "repealed"
 ---
 

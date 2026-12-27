@@ -3,9 +3,9 @@ title: "Section 5453 - Medical supplies, hospital equipment, and medical trainin
 usc_title: 22
 usc_section: "5453"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5453"
-generated_at: "2026-12-27T14:20:52.366Z"
+generated_at: "2026-12-27T14:22:10.216Z"
 status: "active"
 ---
 

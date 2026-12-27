@@ -3,9 +3,9 @@ title: "Section 20149 - Medical monitoring and research relating to human space 
 usc_title: 51
 usc_section: "20149"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 20149"
-generated_at: "2026-12-27T14:21:23.129Z"
+generated_at: "2026-12-27T14:22:43.749Z"
 status: "active"
 ---
 

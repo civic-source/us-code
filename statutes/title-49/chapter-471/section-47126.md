@@ -3,9 +3,9 @@ title: "Section 47126 - Criminal penalties for false statements"
 usc_title: 49
 usc_section: "47126"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47126"
-generated_at: "2026-12-27T14:21:20.669Z"
+generated_at: "2026-12-27T14:22:42.018Z"
 status: "active"
 ---
 

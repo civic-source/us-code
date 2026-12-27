@@ -3,9 +3,9 @@ title: "Section 226c - Reduction of royalties under existing leases"
 usc_title: 30
 usc_section: "226c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 226c"
-generated_at: "2026-12-27T14:20:54.591Z"
+generated_at: "2026-12-27T14:22:11.925Z"
 status: "active"
 ---
 

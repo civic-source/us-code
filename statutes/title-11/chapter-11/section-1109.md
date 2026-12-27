@@ -3,9 +3,9 @@ title: "Section 1109 - Right to be heard"
 usc_title: 11
 usc_section: "1109"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1109"
-generated_at: "2026-12-27T14:20:37.453Z"
+generated_at: "2026-12-27T14:21:55.735Z"
 status: "active"
 ---
 

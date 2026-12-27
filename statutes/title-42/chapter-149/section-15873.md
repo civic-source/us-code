@@ -3,9 +3,9 @@ title: "Section 15873 - Deposit and use of geothermal lease revenues for 5 fisca
 usc_title: 42
 usc_section: "15873"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15873"
-generated_at: "2026-12-27T14:21:15.063Z"
+generated_at: "2026-12-27T14:22:36.386Z"
 status: "active"
 ---
 

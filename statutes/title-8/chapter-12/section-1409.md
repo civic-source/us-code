@@ -3,9 +3,9 @@ title: "Section 1409 - Children born out of wedlock"
 usc_title: 8
 usc_section: "1409"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1409"
-generated_at: "2026-12-27T14:20:30.385Z"
+generated_at: "2026-12-27T14:21:50.448Z"
 status: "active"
 ---
 

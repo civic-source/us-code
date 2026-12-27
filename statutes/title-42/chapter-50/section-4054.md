@@ -3,9 +3,9 @@ title: "Section 4054 - Premium equalization payments; basis; aggregate amount; e
 usc_title: 42
 usc_section: "4054"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4054"
-generated_at: "2026-12-27T14:21:14.407Z"
+generated_at: "2026-12-27T14:22:35.729Z"
 status: "active"
 ---
 

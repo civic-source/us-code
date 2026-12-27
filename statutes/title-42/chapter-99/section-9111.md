@@ -3,9 +3,9 @@ title: "Section 9111 - License for ownership, construction, and operation of oce
 usc_title: 42
 usc_section: "9111"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9111"
-generated_at: "2026-12-27T14:21:14.818Z"
+generated_at: "2026-12-27T14:22:36.135Z"
 status: "active"
 ---
 

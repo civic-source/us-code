@@ -3,9 +3,9 @@ title: "Section 8777 - Quarters: Nurse Corps officers; assignment in hospitals"
 usc_title: 10
 usc_section: "8777"
 chapter: 877
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8777"
-generated_at: "2026-12-27T14:20:35.793Z"
+generated_at: "2026-12-27T14:21:53.788Z"
 status: "active"
 ---
 

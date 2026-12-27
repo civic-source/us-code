@@ -3,9 +3,9 @@ title: "Section 13973 - Repealed. Pub. L. 113–4, title V, § 501(b)(1), Mar. 7
 usc_title: 42
 usc_section: "13973"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13973"
-generated_at: "2026-12-27T14:21:15.040Z"
+generated_at: "2026-12-27T14:22:36.361Z"
 status: "repealed"
 ---
 

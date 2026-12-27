@@ -3,9 +3,9 @@ title: "Section 113 - Teachers’ certificates dependent on passing examination 
 usc_title: 20
 usc_section: "113"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 113"
-generated_at: "2026-12-27T14:20:47.017Z"
+generated_at: "2026-12-27T14:22:02.917Z"
 status: "active"
 ---
 

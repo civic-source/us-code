@@ -3,9 +3,9 @@ title: "Section 2723 - Penalties"
 usc_title: 18
 usc_section: "2723"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2723"
-generated_at: "2026-12-27T14:20:43.018Z"
+generated_at: "2026-12-27T14:22:01.802Z"
 status: "active"
 ---
 

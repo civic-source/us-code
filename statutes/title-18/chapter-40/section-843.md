@@ -3,9 +3,9 @@ title: "Section 843 - Licenses and user permits"
 usc_title: 18
 usc_section: "843"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 843"
-generated_at: "2026-12-27T14:20:42.888Z"
+generated_at: "2026-12-27T14:22:01.674Z"
 status: "active"
 ---
 

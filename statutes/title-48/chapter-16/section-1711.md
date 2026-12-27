@@ -3,9 +3,9 @@ title: "Section 1711 - Delegate to House of Representatives from Guam and Virgin
 usc_title: 48
 usc_section: "1711"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1711"
-generated_at: "2026-12-27T14:21:18.305Z"
+generated_at: "2026-12-27T14:22:39.674Z"
 status: "active"
 ---
 

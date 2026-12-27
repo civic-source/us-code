@@ -3,9 +3,9 @@ title: "Section 3381 - Findings"
 usc_title: 22
 usc_section: "3381"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3381"
-generated_at: "2026-12-27T14:20:52.287Z"
+generated_at: "2026-12-27T14:22:10.136Z"
 status: "active"
 ---
 

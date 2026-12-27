@@ -3,9 +3,9 @@ title: "Section 5871 - Transitional provisions"
 usc_title: 42
 usc_section: "5871"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5871"
-generated_at: "2026-12-27T14:21:14.552Z"
+generated_at: "2026-12-27T14:22:35.881Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 171 - Declaration of purpose and policy"
 usc_title: 29
 usc_section: "171"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 171"
-generated_at: "2026-12-27T14:20:55.146Z"
+generated_at: "2026-12-27T14:22:13.196Z"
 status: "active"
 ---
 

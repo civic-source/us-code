@@ -3,9 +3,9 @@ title: "Section 231f - Railroad Retirement Board"
 usc_title: 45
 usc_section: "231f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231f"
-generated_at: "2026-12-27T14:21:16.337Z"
+generated_at: "2026-12-27T14:22:29.226Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3341 - Security clearances"
 usc_title: 50
 usc_section: "3341"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3341"
-generated_at: "2026-12-27T14:21:21.680Z"
+generated_at: "2026-12-27T14:22:38.853Z"
 status: "active"
 ---
 

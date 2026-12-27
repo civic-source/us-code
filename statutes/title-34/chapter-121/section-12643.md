@@ -3,9 +3,9 @@ title: "Section 12643 - Edward Byrne Memorial Formula Grant Program"
 usc_title: 34
 usc_section: "12643"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12643"
-generated_at: "2026-12-27T14:21:02.036Z"
+generated_at: "2026-12-27T14:22:20.126Z"
 status: "active"
 ---
 

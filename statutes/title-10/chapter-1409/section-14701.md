@@ -3,9 +3,9 @@ title: "Section 14701 - Selection of officers for continuation on the reserve ac
 usc_title: 10
 usc_section: "14701"
 chapter: 1409
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14701"
-generated_at: "2026-12-27T14:20:35.918Z"
+generated_at: "2026-12-27T14:21:53.912Z"
 status: "active"
 ---
 

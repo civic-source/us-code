@@ -3,9 +3,9 @@ title: "Section 981 - Pilot integrated scanning system"
 usc_title: 6
 usc_section: "981"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 981"
-generated_at: "2026-12-27T14:20:29.897Z"
+generated_at: "2026-12-27T14:21:48.026Z"
 status: "active"
 ---
 

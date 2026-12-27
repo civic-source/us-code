@@ -3,9 +3,9 @@ title: "Section 2282A - Devices or dangerous substances in waters of the United 
 usc_title: 18
 usc_section: "2282A"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2282A"
-generated_at: "2026-12-27T14:20:42.989Z"
+generated_at: "2026-12-27T14:22:01.774Z"
 status: "active"
 ---
 

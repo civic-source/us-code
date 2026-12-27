@@ -3,9 +3,9 @@ title: "Section 466g - Transferred"
 usc_title: 33
 usc_section: "466g"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 466g"
-generated_at: "2026-12-27T14:21:00.701Z"
+generated_at: "2026-12-27T14:22:19.392Z"
 status: "transferred"
 ---
 

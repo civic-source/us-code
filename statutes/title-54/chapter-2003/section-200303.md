@@ -3,9 +3,9 @@ title: "Section 200303 - Availability of funds"
 usc_title: 54
 usc_section: "200303"
 chapter: 2003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 200303"
-generated_at: "2026-12-27T14:21:23.484Z"
+generated_at: "2026-12-27T14:22:43.593Z"
 status: "active"
 ---
 

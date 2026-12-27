@@ -3,9 +3,9 @@ title: "Section 281 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(
 usc_title: 18
 usc_section: "281"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 281"
-generated_at: "2026-12-27T14:20:42.858Z"
+generated_at: "2026-12-27T14:22:01.648Z"
 status: "repealed"
 ---
 

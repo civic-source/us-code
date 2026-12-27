@@ -3,9 +3,9 @@ title: "Section 49105 - Capital improvements, construction, and rehabilitation"
 usc_title: 49
 usc_section: "49105"
 chapter: 491
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 49105"
-generated_at: "2026-12-27T14:21:20.693Z"
+generated_at: "2026-12-27T14:22:42.043Z"
 status: "active"
 ---
 

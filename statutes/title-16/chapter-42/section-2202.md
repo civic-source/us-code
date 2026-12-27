@@ -3,9 +3,9 @@ title: "Section 2202 - Payments to agricultural producers for carrying out water
 usc_title: 16
 usc_section: "2202"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2202"
-generated_at: "2026-12-27T14:20:45.974Z"
+generated_at: "2026-12-27T14:22:05.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3416 - Office of Career, Technical, and Adult Education"
 usc_title: 20
 usc_section: "3416"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3416"
-generated_at: "2026-12-27T14:20:47.298Z"
+generated_at: "2026-12-27T14:22:03.227Z"
 status: "active"
 ---
 

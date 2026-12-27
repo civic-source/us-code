@@ -3,9 +3,9 @@ title: "Section 8044 - Assistant Commandant of the Marine Corps"
 usc_title: 10
 usc_section: "8044"
 chapter: 806
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8044"
-generated_at: "2026-12-27T14:20:35.710Z"
+generated_at: "2026-12-27T14:21:53.709Z"
 status: "active"
 ---
 

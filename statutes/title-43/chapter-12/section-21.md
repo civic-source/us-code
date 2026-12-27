@@ -3,9 +3,9 @@ title: "Section 21 - Inland Empire regional water recycling project"
 usc_title: 43
 usc_section: "21"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 21"
-generated_at: "2026-12-27T14:21:15.893Z"
+generated_at: "2026-12-27T14:22:28.937Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8340 - Cost-of-living adjustment of annuities"
 usc_title: 5
 usc_section: "8340"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8340"
-generated_at: "2026-12-27T14:20:28.265Z"
+generated_at: "2026-12-27T14:21:46.386Z"
 status: "active"
 ---
 

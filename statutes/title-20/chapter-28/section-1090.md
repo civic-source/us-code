@@ -3,9 +3,9 @@ title: "Section 1090 - Free Application for Federal Student Aid"
 usc_title: 20
 usc_section: "1090"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1090"
-generated_at: "2026-12-27T14:20:47.169Z"
+generated_at: "2026-12-27T14:22:03.089Z"
 status: "active"
 ---
 

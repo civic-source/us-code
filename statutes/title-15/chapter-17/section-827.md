@@ -3,9 +3,9 @@ title: "Section 827 - Repealed. Apr. 26, 1937, ch. 127, § 20(a), 50 Stat. 90"
 usc_title: 15
 usc_section: "827"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 827"
-generated_at: "2026-12-27T14:20:39.244Z"
+generated_at: "2026-12-27T14:21:58.576Z"
 status: "repealed"
 ---
 

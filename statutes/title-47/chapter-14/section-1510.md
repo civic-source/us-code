@@ -3,9 +3,9 @@ title: "Section 1510 - Wireless telecommunications tax and fee collection fairne
 usc_title: 47
 usc_section: "1510"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1510"
-generated_at: "2026-12-27T14:21:18.070Z"
+generated_at: "2026-12-27T14:22:39.433Z"
 status: "active"
 ---
 

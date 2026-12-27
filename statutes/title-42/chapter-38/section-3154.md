@@ -3,9 +3,9 @@ title: "Section 3154 - Special impact areas"
 usc_title: 42
 usc_section: "3154"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3154"
-generated_at: "2026-12-27T14:21:14.353Z"
+generated_at: "2026-12-27T14:22:35.678Z"
 status: "active"
 ---
 

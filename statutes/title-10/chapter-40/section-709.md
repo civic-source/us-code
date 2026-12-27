@@ -3,9 +3,9 @@ title: "Section 709 - Emergency leave of absence"
 usc_title: 10
 usc_section: "709"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 709"
-generated_at: "2026-12-27T14:20:34.938Z"
+generated_at: "2026-12-27T14:21:52.961Z"
 status: "active"
 ---
 

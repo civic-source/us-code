@@ -3,9 +3,9 @@ title: "Section 3113 - Vocational rehabilitation for hospitalized members of the
 usc_title: 38
 usc_section: "3113"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3113"
-generated_at: "2026-12-27T14:21:04.930Z"
+generated_at: "2026-12-27T14:22:23.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4046 - Computation of annuities"
 usc_title: 22
 usc_section: "4046"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4046"
-generated_at: "2026-12-27T14:20:52.321Z"
+generated_at: "2026-12-27T14:22:10.169Z"
 status: "active"
 ---
 

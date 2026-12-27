@@ -3,9 +3,9 @@ title: "Section 661c - Budgetary treatment"
 usc_title: 2
 usc_section: "661c"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 661c"
-generated_at: "2026-12-27T14:20:26.997Z"
+generated_at: "2026-12-27T14:21:45.095Z"
 status: "active"
 ---
 

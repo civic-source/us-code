@@ -3,9 +3,9 @@ title: "Section 10012 - United States strategy for support to a civilian-led gov
 usc_title: 22
 usc_section: "10012"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10012"
-generated_at: "2026-12-27T14:20:52.535Z"
+generated_at: "2026-12-27T14:22:10.379Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 57308 - Use of vessels at least 25 years old"
 usc_title: 46
 usc_section: "57308"
 chapter: 573
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57308"
-generated_at: "2026-12-27T14:21:19.024Z"
+generated_at: "2026-12-27T14:22:40.339Z"
 status: "active"
 ---
 

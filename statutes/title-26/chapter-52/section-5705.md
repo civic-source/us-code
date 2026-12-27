@@ -3,9 +3,9 @@ title: "Section 5705 - Credit, refund, or allowance of tax"
 usc_title: 26
 usc_section: "5705"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5705"
-generated_at: "2026-12-27T14:20:58.495Z"
+generated_at: "2026-12-27T14:22:16.622Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3102 - Critical cost growth in major systems"
 usc_title: 50
 usc_section: "3102"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3102"
-generated_at: "2026-12-27T14:21:21.644Z"
+generated_at: "2026-12-27T14:22:38.815Z"
 status: "active"
 ---
 

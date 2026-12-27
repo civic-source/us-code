@@ -3,9 +3,9 @@ title: "Section 9161 - Services for Native Americans"
 usc_title: 20
 usc_section: "9161"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9161"
-generated_at: "2026-12-27T14:20:47.428Z"
+generated_at: "2026-12-27T14:22:03.362Z"
 status: "active"
 ---
 

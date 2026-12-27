@@ -3,9 +3,9 @@ title: "Section 1732 - Definitions"
 usc_title: 7
 usc_section: "1732"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1732"
-generated_at: "2026-12-27T14:20:31.718Z"
+generated_at: "2026-12-27T14:21:49.407Z"
 status: "active"
 ---
 

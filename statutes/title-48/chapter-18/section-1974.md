@@ -3,9 +3,9 @@ title: "Section 1974 - Connecting Oceania’s Nations With Vanguard Exercises an
 usc_title: 48
 usc_section: "1974"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1974"
-generated_at: "2026-12-27T14:21:18.357Z"
+generated_at: "2026-12-27T14:22:39.732Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1913 - Courts of appeals"
 usc_title: 28
 usc_section: "1913"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1913"
-generated_at: "2026-12-27T14:20:54.285Z"
+generated_at: "2026-12-27T14:22:12.460Z"
 status: "active"
 ---
 

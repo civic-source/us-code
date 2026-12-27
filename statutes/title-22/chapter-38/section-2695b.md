@@ -3,9 +3,9 @@ title: "Section 2695b - Omitted"
 usc_title: 22
 usc_section: "2695b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2695b"
-generated_at: "2026-12-27T14:20:52.225Z"
+generated_at: "2026-12-27T14:22:10.075Z"
 status: "omitted"
 ---
 

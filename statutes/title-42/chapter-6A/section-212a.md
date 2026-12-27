@@ -3,9 +3,9 @@ title: "Section 212a - Repealed. Pub. L. 93–222, § 7(b), Dec. 29, 1973, 87 St
 usc_title: 42
 usc_section: "212a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 212a"
-generated_at: "2026-12-27T14:21:12.849Z"
+generated_at: "2026-12-27T14:22:33.950Z"
 status: "repealed"
 ---
 

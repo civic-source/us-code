@@ -3,9 +3,9 @@ title: "Section 16361 - Arctic Engineering Research Center"
 usc_title: 42
 usc_section: "16361"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16361"
-generated_at: "2026-12-27T14:21:15.103Z"
+generated_at: "2026-12-27T14:22:36.424Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 112 - Repealed. Pub. L. 107–171, title X, § 10418(a)(7), (8),
 usc_title: 21
 usc_section: "112"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 112"
-generated_at: "2026-12-27T14:20:49.299Z"
+generated_at: "2026-12-27T14:22:08.211Z"
 status: "repealed"
 ---
 

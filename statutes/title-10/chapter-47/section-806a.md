@@ -3,9 +3,9 @@ title: "Section 806a - Art. 6a. Investigation and disposition of matters pertain
 usc_title: 10
 usc_section: "806a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 806a"
-generated_at: "2026-12-27T14:20:34.954Z"
+generated_at: "2026-12-27T14:21:52.976Z"
 status: "active"
 ---
 

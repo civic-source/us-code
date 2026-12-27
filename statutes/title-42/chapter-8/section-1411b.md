@@ -3,9 +3,9 @@ title: "Section 1411b - Repealed. Aug. 7, 1956, ch. 1029, title IV, § 401(b), 7
 usc_title: 42
 usc_section: "1411b"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1411b"
-generated_at: "2026-12-27T14:21:13.995Z"
+generated_at: "2026-12-27T14:22:35.310Z"
 status: "repealed"
 ---
 

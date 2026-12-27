@@ -3,9 +3,9 @@ title: "Section 1086 - Repealed. Pub. L. 109–280, title I, § 101(a), Aug. 17,
 usc_title: 29
 usc_section: "1086"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1086"
-generated_at: "2026-12-27T14:20:55.254Z"
+generated_at: "2026-12-27T14:22:13.312Z"
 status: "repealed"
 ---
 

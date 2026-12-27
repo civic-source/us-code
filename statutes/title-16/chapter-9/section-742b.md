@@ -3,9 +3,9 @@ title: "Section 742b - United States Fish and Wildlife Service"
 usc_title: 16
 usc_section: "742b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 742b"
-generated_at: "2026-12-27T14:20:45.745Z"
+generated_at: "2026-12-27T14:22:04.937Z"
 status: "active"
 ---
 

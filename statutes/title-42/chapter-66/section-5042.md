@@ -3,9 +3,9 @@ title: "Section 5042 - Repealed. Pub. L. 103–82, title II, § 203(b), Sept. 21
 usc_title: 42
 usc_section: "5042"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5042"
-generated_at: "2026-12-27T14:21:14.463Z"
+generated_at: "2026-12-27T14:22:35.787Z"
 status: "repealed"
 ---
 

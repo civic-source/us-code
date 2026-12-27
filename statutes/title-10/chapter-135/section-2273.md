@@ -3,9 +3,9 @@ title: "Section 2273 - Policy regarding assured access to space: national securi
 usc_title: 10
 usc_section: "2273"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2273"
-generated_at: "2026-12-27T14:20:35.306Z"
+generated_at: "2026-12-27T14:21:53.309Z"
 status: "active"
 ---
 

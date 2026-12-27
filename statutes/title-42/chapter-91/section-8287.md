@@ -3,9 +3,9 @@ title: "Section 8287 - Authority to enter into contracts"
 usc_title: 42
 usc_section: "8287"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8287"
-generated_at: "2026-12-27T14:21:14.794Z"
+generated_at: "2026-12-27T14:22:36.111Z"
 status: "active"
 ---
 

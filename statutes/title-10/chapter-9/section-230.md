@@ -3,9 +3,9 @@ title: "Section 230 - Repealed. Pub. L. 107–314, div. A, title X, § 1041(a)(2
 usc_title: 10
 usc_section: "230"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 230"
-generated_at: "2026-12-27T14:20:34.827Z"
+generated_at: "2026-12-27T14:21:52.856Z"
 status: "repealed"
 ---
 

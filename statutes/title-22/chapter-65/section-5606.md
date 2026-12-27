@@ -3,9 +3,9 @@ title: "Section 5606 - Repealed. Pub. L. 107–228, div. B, title XIII, § 1308(
 usc_title: 22
 usc_section: "5606"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5606"
-generated_at: "2026-12-27T14:20:52.369Z"
+generated_at: "2026-12-27T14:22:10.219Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 801 - Coronavirus relief fund"
 usc_title: 42
 usc_section: "801"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 801"
-generated_at: "2026-12-27T14:21:13.457Z"
+generated_at: "2026-12-27T14:22:34.747Z"
 status: "active"
 ---
 

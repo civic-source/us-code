@@ -3,9 +3,9 @@ title: "Section 6711 - Failure by tax-exempt organization to disclose that certa
 usc_title: 26
 usc_section: "6711"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6711"
-generated_at: "2026-12-27T14:20:58.650Z"
+generated_at: "2026-12-27T14:22:16.778Z"
 status: "active"
 ---
 

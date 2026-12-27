@@ -3,9 +3,9 @@ title: "Section 2853 - Authorized cost and scope of work variations"
 usc_title: 10
 usc_section: "2853"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2853"
-generated_at: "2026-12-27T14:20:35.439Z"
+generated_at: "2026-12-27T14:21:53.441Z"
 status: "active"
 ---
 

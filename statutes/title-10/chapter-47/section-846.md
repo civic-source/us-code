@@ -3,9 +3,9 @@ title: "Section 846 - Art. 46. Opportunity to obtain witnesses and other evidenc
 usc_title: 10
 usc_section: "846"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 846"
-generated_at: "2026-12-27T14:20:34.967Z"
+generated_at: "2026-12-27T14:21:52.988Z"
 status: "active"
 ---
 

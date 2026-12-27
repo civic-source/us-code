@@ -3,9 +3,9 @@ title: "Section 355 - Claims for benefits"
 usc_title: 45
 usc_section: "355"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 355"
-generated_at: "2026-12-27T14:21:16.351Z"
+generated_at: "2026-12-27T14:22:29.241Z"
 status: "active"
 ---
 

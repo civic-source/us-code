@@ -3,9 +3,9 @@ title: "Section 2038 - Revocable transfers"
 usc_title: 26
 usc_section: "2038"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2038"
-generated_at: "2026-12-27T14:20:58.283Z"
+generated_at: "2026-12-27T14:22:16.413Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1087vv - Definitions"
 usc_title: 20
 usc_section: "1087vv"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087vv"
-generated_at: "2026-12-27T14:20:47.166Z"
+generated_at: "2026-12-27T14:22:03.068Z"
 status: "active"
 ---
 

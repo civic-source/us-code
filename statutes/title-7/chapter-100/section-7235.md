@@ -3,9 +3,9 @@ title: "Section 7235 - Loan deficiency payments"
 usc_title: 7
 usc_section: "7235"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7235"
-generated_at: "2026-12-27T14:20:32.067Z"
+generated_at: "2026-12-27T14:21:49.660Z"
 status: "active"
 ---
 

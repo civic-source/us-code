@@ -3,9 +3,9 @@ title: "Section 20261 - Selection of officers for continuation on the Space Forc
 usc_title: 10
 usc_section: "20261"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20261"
-generated_at: "2026-12-27T14:20:35.939Z"
+generated_at: "2026-12-27T14:21:53.930Z"
 status: "active"
 ---
 

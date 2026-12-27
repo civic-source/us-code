@@ -3,9 +3,9 @@ title: "Section 1043 - Rules and regulations; administration and enforcement"
 usc_title: 21
 usc_section: "1043"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1043"
-generated_at: "2026-12-27T14:20:49.515Z"
+generated_at: "2026-12-27T14:22:08.427Z"
 status: "active"
 ---
 

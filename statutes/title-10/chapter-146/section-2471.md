@@ -3,9 +3,9 @@ title: "Section 2471 - Repealed. Pub. L. 106–398, § 1 [[div. A], title III, �
 usc_title: 10
 usc_section: "2471"
 chapter: 146
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2471"
-generated_at: "2026-12-27T14:20:35.340Z"
+generated_at: "2026-12-27T14:21:53.343Z"
 status: "repealed"
 ---
 

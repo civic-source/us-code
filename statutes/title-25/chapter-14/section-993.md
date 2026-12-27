@@ -3,9 +3,9 @@ title: "Section 993 - Omitted"
 usc_title: 25
 usc_section: "993"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 993"
-generated_at: "2026-12-27T14:20:50.452Z"
+generated_at: "2026-12-27T14:22:07.168Z"
 status: "omitted"
 ---
 

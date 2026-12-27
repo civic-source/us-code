@@ -3,9 +3,9 @@ title: "Section 177 - Poet Laureate Consultant in Poetry"
 usc_title: 2
 usc_section: "177"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 177"
-generated_at: "2026-12-27T14:20:26.955Z"
+generated_at: "2026-12-27T14:21:45.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 565 - Maintenance validation and oversight"
 usc_title: 6
 usc_section: "565"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 565"
-generated_at: "2026-12-27T14:20:29.861Z"
+generated_at: "2026-12-27T14:21:47.989Z"
 status: "active"
 ---
 

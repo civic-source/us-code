@@ -3,9 +3,9 @@ title: "Section 501 - Mining claims located between July 31, 1939, and January 1
 usc_title: 30
 usc_section: "501"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 501"
-generated_at: "2026-12-27T14:20:54.595Z"
+generated_at: "2026-12-27T14:22:11.930Z"
 status: "active"
 ---
 

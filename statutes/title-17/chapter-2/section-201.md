@@ -3,9 +3,9 @@ title: "Section 201 - Ownership of copyright"
 usc_title: 17
 usc_section: "201"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 201"
-generated_at: "2026-12-27T14:20:43.261Z"
+generated_at: "2026-12-27T14:22:00.188Z"
 status: "active"
 ---
 

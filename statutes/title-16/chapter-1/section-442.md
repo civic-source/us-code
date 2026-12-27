@@ -3,9 +3,9 @@ title: "Section 442 - George Washington Birthplace National Monument"
 usc_title: 16
 usc_section: "442"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 442"
-generated_at: "2026-12-27T14:20:45.548Z"
+generated_at: "2026-12-27T14:22:04.738Z"
 status: "active"
 ---
 

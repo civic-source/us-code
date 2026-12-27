@@ -3,9 +3,9 @@ title: "Section 4 - Training programs for maximum vocational potential for blind
 usc_title: 20
 usc_section: "4"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4"
-generated_at: "2026-12-27T14:20:47.016Z"
+generated_at: "2026-12-27T14:22:02.916Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6712 - Insurance underwriting in national banks"
 usc_title: 15
 usc_section: "6712"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6712"
-generated_at: "2026-12-27T14:20:39.491Z"
+generated_at: "2026-12-27T14:21:58.811Z"
 status: "active"
 ---
 

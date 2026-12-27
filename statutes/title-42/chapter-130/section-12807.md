@@ -3,9 +3,9 @@ title: "Section 12807 - Low-income housing conservation and efficiency grant pro
 usc_title: 42
 usc_section: "12807"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12807"
-generated_at: "2026-12-27T14:21:15.007Z"
+generated_at: "2026-12-27T14:22:36.327Z"
 status: "active"
 ---
 

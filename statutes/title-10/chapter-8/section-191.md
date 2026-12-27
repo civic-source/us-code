@@ -3,9 +3,9 @@ title: "Section 191 - Secretary of Defense: authority to provide for common perf
 usc_title: 10
 usc_section: "191"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 191"
-generated_at: "2026-12-27T14:20:34.818Z"
+generated_at: "2026-12-27T14:21:52.835Z"
 status: "active"
 ---
 

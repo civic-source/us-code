@@ -3,9 +3,9 @@ title: "Section 499r - Repealed. Pub. L. 102–237, title X, § 1011(8), Dec. 13
 usc_title: 7
 usc_section: "499r"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 499r"
-generated_at: "2026-12-27T14:20:31.569Z"
+generated_at: "2026-12-27T14:21:49.259Z"
 status: "repealed"
 ---
 

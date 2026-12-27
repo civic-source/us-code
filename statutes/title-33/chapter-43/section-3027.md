@@ -3,9 +3,9 @@ title: "Section 3027 - General qualification of officers for promotion to higher
 usc_title: 33
 usc_section: "3027"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3027"
-generated_at: "2026-12-27T14:21:00.923Z"
+generated_at: "2026-12-27T14:22:19.632Z"
 status: "active"
 ---
 

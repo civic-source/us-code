@@ -3,9 +3,9 @@ title: "Section 8504 - Assignment of Federal service and wages"
 usc_title: 5
 usc_section: "8504"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8504"
-generated_at: "2026-12-27T14:20:28.309Z"
+generated_at: "2026-12-27T14:21:46.427Z"
 status: "active"
 ---
 

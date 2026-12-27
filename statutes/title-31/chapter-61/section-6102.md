@@ -3,9 +3,9 @@ title: "Section 6102 - Program information requirements"
 usc_title: 31
 usc_section: "6102"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6102"
-generated_at: "2026-12-27T14:21:01.577Z"
+generated_at: "2026-12-27T14:22:18.824Z"
 status: "active"
 ---
 

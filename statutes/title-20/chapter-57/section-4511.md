@@ -3,9 +3,9 @@ title: "Section 4511 - Expenditures and audit"
 usc_title: 20
 usc_section: "4511"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4511"
-generated_at: "2026-12-27T14:20:47.324Z"
+generated_at: "2026-12-27T14:22:03.252Z"
 status: "active"
 ---
 

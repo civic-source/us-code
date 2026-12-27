@@ -3,9 +3,9 @@ title: "Section 2822 - Requirement for authorization of number of family housing
 usc_title: 10
 usc_section: "2822"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2822"
-generated_at: "2026-12-27T14:20:35.434Z"
+generated_at: "2026-12-27T14:21:53.436Z"
 status: "active"
 ---
 

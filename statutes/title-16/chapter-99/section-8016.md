@@ -3,9 +3,9 @@ title: "Section 8016 - Technology programs"
 usc_title: 16
 usc_section: "8016"
 chapter: 99
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8016"
-generated_at: "2026-12-27T14:20:46.116Z"
+generated_at: "2026-12-27T14:22:05.330Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5508 - Assessment of Lockerbie experience"
 usc_title: 22
 usc_section: "5508"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5508"
-generated_at: "2026-12-27T14:20:52.368Z"
+generated_at: "2026-12-27T14:22:10.217Z"
 status: "active"
 ---
 

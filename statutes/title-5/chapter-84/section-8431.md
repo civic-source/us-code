@@ -3,9 +3,9 @@ title: "Section 8431 - Certain transfers to be treated as a separation"
 usc_title: 5
 usc_section: "8431"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8431"
-generated_at: "2026-12-27T14:20:28.289Z"
+generated_at: "2026-12-27T14:21:46.410Z"
 status: "active"
 ---
 

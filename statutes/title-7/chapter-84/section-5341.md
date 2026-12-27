@@ -3,9 +3,9 @@ title: "Section 5341 - Establishment of dietary guidelines"
 usc_title: 7
 usc_section: "5341"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5341"
-generated_at: "2026-12-27T14:20:31.917Z"
+generated_at: "2026-12-27T14:21:49.607Z"
 status: "active"
 ---
 

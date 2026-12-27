@@ -3,9 +3,9 @@ title: "Section 2790 - Recovery of improperly disposed of Department of Defense 
 usc_title: 10
 usc_section: "2790"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2790"
-generated_at: "2026-12-27T14:20:35.419Z"
+generated_at: "2026-12-27T14:21:53.423Z"
 status: "active"
 ---
 

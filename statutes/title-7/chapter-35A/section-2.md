@@ -3,9 +3,9 @@ title: "Section 2 - Domestic casein industry"
 usc_title: 7
 usc_section: "2"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-12-27T14:20:31.666Z"
+generated_at: "2026-12-27T14:21:49.353Z"
 status: "active"
 ---
 

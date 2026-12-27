@@ -3,9 +3,9 @@ title: "Section 1b - Presumptive eligibility for certain breast or cervical canc
 usc_title: 42
 usc_section: "1b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1b"
-generated_at: "2026-12-27T14:21:13.945Z"
+generated_at: "2026-12-27T14:22:35.259Z"
 status: "active"
 ---
 

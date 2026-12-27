@@ -3,9 +3,9 @@ title: "Section 1692f - Unfair practices"
 usc_title: 15
 usc_section: "1692f"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1692f"
-generated_at: "2026-12-27T14:20:39.346Z"
+generated_at: "2026-12-27T14:21:58.667Z"
 status: "active"
 ---
 

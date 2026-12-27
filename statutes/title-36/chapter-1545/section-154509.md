@@ -3,9 +3,9 @@ title: "Section 154509 - Records and inspection"
 usc_title: 36
 usc_section: "154509"
 chapter: 1545
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154509"
-generated_at: "2026-12-27T14:21:03.949Z"
+generated_at: "2026-12-27T14:22:21.780Z"
 status: "active"
 ---
 

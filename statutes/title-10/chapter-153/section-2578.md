@@ -3,9 +3,9 @@ title: "Section 2578 - Vessels: transfer between departments"
 usc_title: 10
 usc_section: "2578"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2578"
-generated_at: "2026-12-27T14:20:35.355Z"
+generated_at: "2026-12-27T14:21:53.360Z"
 status: "active"
 ---
 

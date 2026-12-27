@@ -3,9 +3,9 @@ title: "Section 1254 - Courts of appeals; certiorari; certified questions"
 usc_title: 28
 usc_section: "1254"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1254"
-generated_at: "2026-12-27T14:20:54.246Z"
+generated_at: "2026-12-27T14:22:12.423Z"
 status: "active"
 ---
 

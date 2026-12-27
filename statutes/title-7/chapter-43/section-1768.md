@@ -3,9 +3,9 @@ title: "Section 1768 - Foreign Operations Administration unaffected"
 usc_title: 7
 usc_section: "1768"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1768"
-generated_at: "2026-12-27T14:20:31.733Z"
+generated_at: "2026-12-27T14:21:49.421Z"
 status: "active"
 ---
 

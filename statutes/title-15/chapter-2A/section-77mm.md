@@ -3,9 +3,9 @@ title: "Section 77mm - Short title"
 usc_title: 15
 usc_section: "77mm"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 77mm"
-generated_at: "2026-12-27T14:20:38.989Z"
+generated_at: "2026-12-27T14:21:58.322Z"
 status: "active"
 ---
 

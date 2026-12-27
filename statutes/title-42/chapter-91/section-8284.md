@@ -3,9 +3,9 @@ title: "Section 8284 - Repealed. Pub. L. 99–412, title II, § 201(a), Aug. 28,
 usc_title: 42
 usc_section: "8284"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8284"
-generated_at: "2026-12-27T14:21:14.794Z"
+generated_at: "2026-12-27T14:22:36.111Z"
 status: "repealed"
 ---
 

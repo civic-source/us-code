@@ -3,9 +3,9 @@ title: "Section 501 - Government printing, binding, and blank-book work to be do
 usc_title: 44
 usc_section: "501"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 501"
-generated_at: "2026-12-27T14:21:15.459Z"
+generated_at: "2026-12-27T14:22:29.472Z"
 status: "active"
 ---
 

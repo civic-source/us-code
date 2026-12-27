@@ -3,9 +3,9 @@ title: "Section 580c - Purchases of experimental materials, special devices, tes
 usc_title: 16
 usc_section: "580c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 580c"
-generated_at: "2026-12-27T14:20:45.685Z"
+generated_at: "2026-12-27T14:22:04.875Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18372 - Transitioning experimental research to operations"
 usc_title: 42
 usc_section: "18372"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18372"
-generated_at: "2026-12-27T14:21:15.166Z"
+generated_at: "2026-12-27T14:22:36.489Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7543 - Cause and procedure"
 usc_title: 5
 usc_section: "7543"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 7543"
-generated_at: "2026-12-27T14:20:28.213Z"
+generated_at: "2026-12-27T14:21:46.333Z"
 status: "active"
 ---
 

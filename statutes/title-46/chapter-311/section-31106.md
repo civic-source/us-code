@@ -3,9 +3,9 @@ title: "Section 31106 - Exoneration and limitation"
 usc_title: 46
 usc_section: "31106"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31106"
-generated_at: "2026-12-27T14:21:18.931Z"
+generated_at: "2026-12-27T14:22:40.244Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5346 - Job grading system"
 usc_title: 5
 usc_section: "5346"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5346"
-generated_at: "2026-12-27T14:20:28.116Z"
+generated_at: "2026-12-27T14:21:46.236Z"
 status: "active"
 ---
 

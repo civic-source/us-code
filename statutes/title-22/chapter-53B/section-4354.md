@@ -3,9 +3,9 @@ title: "Section 4354 - Declassification of State Department records"
 usc_title: 22
 usc_section: "4354"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4354"
-generated_at: "2026-12-27T14:20:52.346Z"
+generated_at: "2026-12-27T14:22:10.194Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1205 - Omitted"
 usc_title: 42
 usc_section: "1205"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1205"
-generated_at: "2026-12-27T14:21:13.473Z"
+generated_at: "2026-12-27T14:22:34.763Z"
 status: "omitted"
 ---
 

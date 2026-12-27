@@ -3,9 +3,9 @@ title: "Section 1603 - Registration of lobbyists"
 usc_title: 2
 usc_section: "1603"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1603"
-generated_at: "2026-12-27T14:20:27.035Z"
+generated_at: "2026-12-27T14:21:45.135Z"
 status: "active"
 ---
 

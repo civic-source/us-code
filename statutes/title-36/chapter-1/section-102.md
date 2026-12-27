@@ -3,9 +3,9 @@ title: "Section 102 - Asian/Pacific American Heritage Month"
 usc_title: 36
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 102"
-generated_at: "2026-12-27T14:21:03.828Z"
+generated_at: "2026-12-27T14:22:21.664Z"
 status: "active"
 ---
 

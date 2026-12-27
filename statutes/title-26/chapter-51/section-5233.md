@@ -3,9 +3,9 @@ title: "Section 5233 - Repealed. Pub. L. 96–39, title VIII, § 807(a)(34), Jul
 usc_title: 26
 usc_section: "5233"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5233"
-generated_at: "2026-12-27T14:20:58.478Z"
+generated_at: "2026-12-27T14:22:16.601Z"
 status: "repealed"
 ---
 

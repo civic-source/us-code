@@ -3,9 +3,9 @@ title: "Section 133b - Under Secretary of Defense for Acquisition and Sustainmen
 usc_title: 10
 usc_section: "133b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 133b"
-generated_at: "2026-12-27T14:20:34.788Z"
+generated_at: "2026-12-27T14:21:52.805Z"
 status: "active"
 ---
 

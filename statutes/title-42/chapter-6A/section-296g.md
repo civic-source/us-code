@@ -3,9 +3,9 @@ title: "Section 296g - Prohibition against discrimination by schools on basis of
 usc_title: 42
 usc_section: "296g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 296g"
-generated_at: "2026-12-27T14:21:13.104Z"
+generated_at: "2026-12-27T14:22:34.388Z"
 status: "active"
 ---
 

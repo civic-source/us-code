@@ -3,9 +3,9 @@ title: "Section 3001 - Definitions"
 usc_title: 25
 usc_section: "3001"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3001"
-generated_at: "2026-12-27T14:20:50.540Z"
+generated_at: "2026-12-27T14:22:07.260Z"
 status: "active"
 ---
 

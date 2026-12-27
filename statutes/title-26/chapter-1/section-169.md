@@ -3,9 +3,9 @@ title: "Section 169 - Amortization of pollution control facilities"
 usc_title: 26
 usc_section: "169"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 169"
-generated_at: "2026-12-27T14:20:57.810Z"
+generated_at: "2026-12-27T14:22:15.916Z"
 status: "active"
 ---
 

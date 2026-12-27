@@ -3,9 +3,9 @@ title: "Section 165 - Repealed. Pub. L. 88–448, title IV, § 402(a)(13), Aug. 
 usc_title: 7
 usc_section: "165"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 165"
-generated_at: "2026-12-27T14:20:31.537Z"
+generated_at: "2026-12-27T14:21:49.227Z"
 status: "repealed"
 ---
 

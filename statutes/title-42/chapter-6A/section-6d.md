@@ -3,9 +3,9 @@ title: "Section 6d - Targeted liability protections for pandemic and epidemic pr
 usc_title: 42
 usc_section: "6d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6d"
-generated_at: "2026-12-27T14:21:12.906Z"
+generated_at: "2026-12-27T14:22:34.059Z"
 status: "active"
 ---
 

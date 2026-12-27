@@ -3,9 +3,9 @@ title: "Section 7507 - Department of Energy programs"
 usc_title: 15
 usc_section: "7507"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7507"
-generated_at: "2026-12-27T14:20:39.514Z"
+generated_at: "2026-12-27T14:21:58.832Z"
 status: "active"
 ---
 

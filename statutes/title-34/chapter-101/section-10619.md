@@ -3,9 +3,9 @@ title: "Section 10619 - Technical assistance, training, and evaluation"
 usc_title: 34
 usc_section: "10619"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10619"
-generated_at: "2026-12-27T14:21:01.975Z"
+generated_at: "2026-12-27T14:22:20.065Z"
 status: "active"
 ---
 

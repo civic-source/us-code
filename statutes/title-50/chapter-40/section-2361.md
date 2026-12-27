@@ -3,9 +3,9 @@ title: "Section 2361 - Sense of Congress concerning contracting policy"
 usc_title: 50
 usc_section: "2361"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2361"
-generated_at: "2026-12-27T14:21:21.585Z"
+generated_at: "2026-12-27T14:22:38.754Z"
 status: "active"
 ---
 

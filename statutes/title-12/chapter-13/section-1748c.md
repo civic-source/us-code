@@ -3,9 +3,9 @@ title: "Section 1748c - Repealed. Pub. L. 89–117, title XI, § 1108(aa), Aug. 
 usc_title: 12
 usc_section: "1748c"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1748c"
-generated_at: "2026-12-27T14:20:40.808Z"
+generated_at: "2026-12-27T14:21:56.911Z"
 status: "repealed"
 ---
 

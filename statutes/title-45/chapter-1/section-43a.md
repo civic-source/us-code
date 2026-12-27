@@ -3,9 +3,9 @@ title: "Section 43a - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 St
 usc_title: 45
 usc_section: "43a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 43a"
-generated_at: "2026-12-27T14:21:16.312Z"
+generated_at: "2026-12-27T14:22:29.209Z"
 status: "repealed"
 ---
 

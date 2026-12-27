@@ -3,9 +3,9 @@ title: "Section 1306 - Participation by financial institutions"
 usc_title: 18
 usc_section: "1306"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1306"
-generated_at: "2026-12-27T14:20:42.932Z"
+generated_at: "2026-12-27T14:22:01.720Z"
 status: "active"
 ---
 

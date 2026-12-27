@@ -3,9 +3,9 @@ title: "Section 876 - Alien residents of Puerto Rico, Guam, American Samoa, or t
 usc_title: 26
 usc_section: "876"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 876"
-generated_at: "2026-12-27T14:20:58.139Z"
+generated_at: "2026-12-27T14:22:16.266Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6103 - Management structure for nuclear security enterprise"
 usc_title: 10
 usc_section: "6103"
 chapter: 601
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6103"
-generated_at: "2026-12-27T14:20:35.622Z"
+generated_at: "2026-12-27T14:21:53.620Z"
 status: "active"
 ---
 

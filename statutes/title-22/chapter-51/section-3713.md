@@ -3,9 +3,9 @@ title: "Section 3713 - Panama Canal emergency authority"
 usc_title: 22
 usc_section: "3713"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3713"
-generated_at: "2026-12-27T14:20:52.297Z"
+generated_at: "2026-12-27T14:22:10.145Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1304 - Loyalty investigations; reports; revolving fund"
 usc_title: 5
 usc_section: "1304"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1304"
-generated_at: "2026-12-27T14:20:28.001Z"
+generated_at: "2026-12-27T14:21:46.123Z"
 status: "active"
 ---
 

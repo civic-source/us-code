@@ -3,9 +3,9 @@ title: "Section 41502 - Establishing joint prices for through routes with other 
 usc_title: 49
 usc_section: "41502"
 chapter: 415
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41502"
-generated_at: "2026-12-27T14:21:20.494Z"
+generated_at: "2026-12-27T14:22:41.839Z"
 status: "active"
 ---
 

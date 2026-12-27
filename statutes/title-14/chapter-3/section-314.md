@@ -3,9 +3,9 @@ title: "Section 314 - Captains of the port"
 usc_title: 14
 usc_section: "314"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 314"
-generated_at: "2026-12-27T14:20:37.690Z"
+generated_at: "2026-12-27T14:21:55.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9593 - Quarters: heat and light"
 usc_title: 10
 usc_section: "9593"
 chapter: 967
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 9593"
-generated_at: "2026-12-27T14:20:35.852Z"
+generated_at: "2026-12-27T14:21:53.849Z"
 status: "active"
 ---
 

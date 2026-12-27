@@ -3,9 +3,9 @@ title: "Section 2073 - General corporate powers"
 usc_title: 12
 usc_section: "2073"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2073"
-generated_at: "2026-12-27T14:20:40.921Z"
+generated_at: "2026-12-27T14:21:57.040Z"
 status: "active"
 ---
 

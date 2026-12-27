@@ -3,9 +3,9 @@ title: "Section 176b - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 15
 usc_section: "176b"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 176b"
-generated_at: "2026-12-27T14:20:39.084Z"
+generated_at: "2026-12-27T14:21:58.419Z"
 status: "repealed"
 ---
 

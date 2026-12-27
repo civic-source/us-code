@@ -3,9 +3,9 @@ title: "Section 2502 - Aliens’ privilege to sue"
 usc_title: 28
 usc_section: "2502"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2502"
-generated_at: "2026-12-27T14:20:54.318Z"
+generated_at: "2026-12-27T14:22:12.492Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3002 - Definitions"
 usc_title: 38
 usc_section: "3002"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3002"
-generated_at: "2026-12-27T14:21:04.914Z"
+generated_at: "2026-12-27T14:22:23.191Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 496 - Validity of other statutes dealing with same subject"
 usc_title: 7
 usc_section: "496"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 496"
-generated_at: "2026-12-27T14:20:31.565Z"
+generated_at: "2026-12-27T14:21:49.255Z"
 status: "active"
 ---
 

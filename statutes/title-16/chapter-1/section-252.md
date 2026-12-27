@@ -3,9 +3,9 @@ title: "Section 252 - Disposal of mineral rights"
 usc_title: 16
 usc_section: "252"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 252"
-generated_at: "2026-12-27T14:20:45.444Z"
+generated_at: "2026-12-27T14:22:04.632Z"
 status: "active"
 ---
 

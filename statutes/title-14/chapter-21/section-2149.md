@@ -3,9 +3,9 @@ title: "Section 2149 - Regular captains; retirement"
 usc_title: 14
 usc_section: "2149"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2149"
-generated_at: "2026-12-27T14:20:37.733Z"
+generated_at: "2026-12-27T14:21:55.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 101120 - Promotion of local fundraising support"
 usc_title: 54
 usc_section: "101120"
 chapter: 1011
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101120"
-generated_at: "2026-12-27T14:21:23.464Z"
+generated_at: "2026-12-27T14:22:43.568Z"
 status: "active"
 ---
 

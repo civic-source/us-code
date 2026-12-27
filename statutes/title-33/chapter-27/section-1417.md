@@ -3,9 +3,9 @@ title: "Section 1417 - Enforcement"
 usc_title: 33
 usc_section: "1417"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1417"
-generated_at: "2026-12-27T14:21:00.840Z"
+generated_at: "2026-12-27T14:22:19.550Z"
 status: "active"
 ---
 

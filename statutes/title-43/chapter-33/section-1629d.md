@@ -3,9 +3,9 @@ title: "Section 1629d - Dissenters rights"
 usc_title: 43
 usc_section: "1629d"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1629d"
-generated_at: "2026-12-27T14:21:15.993Z"
+generated_at: "2026-12-27T14:22:29.048Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1067q - Investment in historically Black colleges and universiti
 usc_title: 20
 usc_section: "1067q"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1067q"
-generated_at: "2026-12-27T14:20:47.080Z"
+generated_at: "2026-12-27T14:22:02.983Z"
 status: "active"
 ---
 

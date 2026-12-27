@@ -3,9 +3,9 @@ title: "Section 5104A - Binding nature of favorable findings"
 usc_title: 38
 usc_section: "5104A"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5104A"
-generated_at: "2026-12-27T14:21:05.028Z"
+generated_at: "2026-12-27T14:22:23.309Z"
 status: "active"
 ---
 

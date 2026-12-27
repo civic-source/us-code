@@ -3,9 +3,9 @@ title: "Section 329 - Eligibility for control of noxious weeds and aquatic noxio
 usc_title: 23
 usc_section: "329"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 329"
-generated_at: "2026-12-27T14:20:49.942Z"
+generated_at: "2026-12-27T14:22:07.704Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1605A - Terrorism exception to the jurisdictional immunity of a 
 usc_title: 28
 usc_section: "1605A"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1605A"
-generated_at: "2026-12-27T14:20:54.271Z"
+generated_at: "2026-12-27T14:22:12.447Z"
 status: "active"
 ---
 

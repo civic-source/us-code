@@ -3,9 +3,9 @@ title: "Section 652 - Notice to Congress of proposed changes in units, assignmen
 usc_title: 10
 usc_section: "652"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 652"
-generated_at: "2026-12-27T14:20:34.928Z"
+generated_at: "2026-12-27T14:21:52.950Z"
 status: "active"
 ---
 

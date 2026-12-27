@@ -3,9 +3,9 @@ title: "Section 4a - “Program or activity” and “program” defined"
 usc_title: 42
 usc_section: "4a"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4a"
-generated_at: "2026-12-27T14:21:14.196Z"
+generated_at: "2026-12-27T14:22:35.516Z"
 status: "active"
 ---
 

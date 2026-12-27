@@ -3,9 +3,9 @@ title: "Section 8287d - Assistance to Federal agencies in achieving energy effic
 usc_title: 42
 usc_section: "8287d"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8287d"
-generated_at: "2026-12-27T14:21:14.796Z"
+generated_at: "2026-12-27T14:22:36.112Z"
 status: "active"
 ---
 

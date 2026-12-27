@@ -3,9 +3,9 @@ title: "Section 8951 - Safety and effectiveness information; hydrographic inform
 usc_title: 10
 usc_section: "8951"
 chapter: 897
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8951"
-generated_at: "2026-12-27T14:20:35.805Z"
+generated_at: "2026-12-27T14:21:53.803Z"
 status: "active"
 ---
 

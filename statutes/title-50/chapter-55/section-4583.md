@@ -3,9 +3,9 @@ title: "Section 4583 - Report"
 usc_title: 50
 usc_section: "4583"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 4583"
-generated_at: "2026-12-27T14:21:21.775Z"
+generated_at: "2026-12-27T14:22:38.952Z"
 status: "active"
 ---
 

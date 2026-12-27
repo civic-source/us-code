@@ -3,9 +3,9 @@ title: "Section 15605 - Transferred"
 usc_title: 42
 usc_section: "15605"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15605"
-generated_at: "2026-12-27T14:21:15.060Z"
+generated_at: "2026-12-27T14:22:36.380Z"
 status: "transferred"
 ---
 

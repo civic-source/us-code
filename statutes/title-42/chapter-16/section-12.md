@@ -3,9 +3,9 @@ title: "Section 12 - Cloud computing research enhancement"
 usc_title: 42
 usc_section: "12"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12"
-generated_at: "2026-12-27T14:21:14.163Z"
+generated_at: "2026-12-27T14:22:35.481Z"
 status: "active"
 ---
 

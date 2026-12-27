@@ -3,9 +3,9 @@ title: "Section 102 - Michigan"
 usc_title: 28
 usc_section: "102"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:54.139Z"
+generated_at: "2026-12-27T14:22:12.320Z"
 status: "active"
 ---
 

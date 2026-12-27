@@ -3,9 +3,9 @@ title: "Section 2354 - Termination"
 usc_title: 50
 usc_section: "2354"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2354"
-generated_at: "2026-12-27T14:21:21.584Z"
+generated_at: "2026-12-27T14:22:38.750Z"
 status: "active"
 ---
 

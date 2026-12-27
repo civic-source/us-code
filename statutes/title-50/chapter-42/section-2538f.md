@@ -3,9 +3,9 @@ title: "Section 2538f - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(
 usc_title: 50
 usc_section: "2538f"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2538f"
-generated_at: "2026-12-27T14:21:21.595Z"
+generated_at: "2026-12-27T14:22:38.764Z"
 status: "repealed"
 ---
 

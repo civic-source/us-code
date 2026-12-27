@@ -3,9 +3,9 @@ title: "Section 51105 - Authorization of appropriations"
 usc_title: 51
 usc_section: "51105"
 chapter: 511
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 51105"
-generated_at: "2026-12-27T14:21:23.165Z"
+generated_at: "2026-12-27T14:22:43.787Z"
 status: "active"
 ---
 

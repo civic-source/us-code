@@ -3,9 +3,9 @@ title: "Section 44944 - Voluntary provision of emergency services"
 usc_title: 49
 usc_section: "44944"
 chapter: 449
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44944"
-generated_at: "2026-12-27T14:21:20.623Z"
+generated_at: "2026-12-27T14:22:41.971Z"
 status: "active"
 ---
 

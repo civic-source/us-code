@@ -3,9 +3,9 @@ title: "Section 1106 - Employees"
 usc_title: 16
 usc_section: "1106"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1106"
-generated_at: "2026-12-27T14:20:45.822Z"
+generated_at: "2026-12-27T14:22:05.017Z"
 status: "active"
 ---
 

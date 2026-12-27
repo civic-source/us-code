@@ -3,9 +3,9 @@ title: "Section 4852 - Diplomatic construction program"
 usc_title: 22
 usc_section: "4852"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4852"
-generated_at: "2026-12-27T14:20:52.355Z"
+generated_at: "2026-12-27T14:22:10.203Z"
 status: "active"
 ---
 

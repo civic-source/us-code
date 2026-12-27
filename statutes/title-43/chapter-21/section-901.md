@@ -3,9 +3,9 @@ title: "Section 901 - Claims of bona fide purchasers; establishment of rights"
 usc_title: 43
 usc_section: "901"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 901"
-generated_at: "2026-12-27T14:21:15.938Z"
+generated_at: "2026-12-27T14:22:28.991Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 203 - Unlawful businesses without permit; application to State a
 usc_title: 27
 usc_section: "203"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 203"
-generated_at: "2026-12-27T14:20:54.374Z"
+generated_at: "2026-12-27T14:22:11.559Z"
 status: "active"
 ---
 

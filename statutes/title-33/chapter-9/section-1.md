@@ -3,9 +3,9 @@ title: "Section 1 - Dam safety training"
 usc_title: 33
 usc_section: "1"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1"
-generated_at: "2026-12-27T14:21:00.705Z"
+generated_at: "2026-12-27T14:22:19.395Z"
 status: "active"
 ---
 

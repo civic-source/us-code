@@ -3,9 +3,9 @@ title: "Section 1379 - Reconstitution of farms"
 usc_title: 7
 usc_section: "1379"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1379"
-generated_at: "2026-12-27T14:20:31.636Z"
+generated_at: "2026-12-27T14:21:49.324Z"
 status: "active"
 ---
 

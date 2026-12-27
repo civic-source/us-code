@@ -3,9 +3,9 @@ title: "Section 450e - Repealed. Pub. L. 94–578, title III, § 308(e), Oct. 21
 usc_title: 16
 usc_section: "450e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450e"
-generated_at: "2026-12-27T14:20:45.549Z"
+generated_at: "2026-12-27T14:22:04.741Z"
 status: "repealed"
 ---
 

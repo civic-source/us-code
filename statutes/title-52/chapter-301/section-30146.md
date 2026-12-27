@@ -3,9 +3,9 @@ title: "Section 30146 - Collection and use of conference fees"
 usc_title: 52
 usc_section: "30146"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30146"
-generated_at: "2026-12-27T14:21:23.317Z"
+generated_at: "2026-12-27T14:22:43.906Z"
 status: "active"
 ---
 

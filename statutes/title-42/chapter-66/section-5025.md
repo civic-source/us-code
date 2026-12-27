@@ -3,9 +3,9 @@ title: "Section 5025 - Programs of national significance"
 usc_title: 42
 usc_section: "5025"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5025"
-generated_at: "2026-12-27T14:21:14.462Z"
+generated_at: "2026-12-27T14:22:35.786Z"
 status: "active"
 ---
 

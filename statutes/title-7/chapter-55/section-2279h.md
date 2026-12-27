@@ -3,9 +3,9 @@ title: "Section 2279h - Cross-servicing activities of National Finance Center"
 usc_title: 7
 usc_section: "2279h"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2279h"
-generated_at: "2026-12-27T14:20:31.852Z"
+generated_at: "2026-12-27T14:21:49.540Z"
 status: "active"
 ---
 

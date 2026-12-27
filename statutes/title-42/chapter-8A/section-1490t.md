@@ -3,9 +3,9 @@ title: "Section 1490t - Indian tribes"
 usc_title: 42
 usc_section: "1490t"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1490t"
-generated_at: "2026-12-27T14:21:14.075Z"
+generated_at: "2026-12-27T14:22:35.392Z"
 status: "active"
 ---
 

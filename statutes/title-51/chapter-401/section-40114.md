@@ -3,9 +3,9 @@ title: "Section 40114 - Aviation safety and security research"
 usc_title: 51
 usc_section: "40114"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40114"
-generated_at: "2026-12-27T14:21:23.147Z"
+generated_at: "2026-12-27T14:22:43.763Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6122 - Designation of members of the Supreme Court Police"
 usc_title: 40
 usc_section: "6122"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6122"
-generated_at: "2026-12-27T14:21:05.612Z"
+generated_at: "2026-12-27T14:22:24.593Z"
 status: "active"
 ---
 

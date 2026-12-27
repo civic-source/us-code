@@ -3,9 +3,9 @@ title: "Section 18831 - Grants for energy efficiency improvements and renewable 
 usc_title: 42
 usc_section: "18831"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18831"
-generated_at: "2026-12-27T14:21:15.183Z"
+generated_at: "2026-12-27T14:22:36.506Z"
 status: "active"
 ---
 

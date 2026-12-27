@@ -3,9 +3,9 @@ title: "Section 3334g - Reports on intelligence community loan repayment and rel
 usc_title: 50
 usc_section: "3334g"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3334g"
-generated_at: "2026-12-27T14:21:21.678Z"
+generated_at: "2026-12-27T14:22:38.850Z"
 status: "active"
 ---
 

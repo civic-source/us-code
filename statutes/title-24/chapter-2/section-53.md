@@ -3,9 +3,9 @@ title: "Section 53 - Repealed. Pub. L. 101–189, div. A, title III, § 347(1), 
 usc_title: 24
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 53"
-generated_at: "2026-12-27T14:20:48.760Z"
+generated_at: "2026-12-27T14:22:06.643Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2327a - Rehabilitation of Corps of Engineers constructed pump st
 usc_title: 33
 usc_section: "2327a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2327a"
-generated_at: "2026-12-27T14:21:00.897Z"
+generated_at: "2026-12-27T14:22:19.606Z"
 status: "active"
 ---
 

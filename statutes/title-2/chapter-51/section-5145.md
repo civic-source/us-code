@@ -3,9 +3,9 @@ title: "Section 5145 - Lump-sum allowances for House Majority Floor Leader, Mino
 usc_title: 2
 usc_section: "5145"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5145"
-generated_at: "2026-12-27T14:20:27.098Z"
+generated_at: "2026-12-27T14:21:45.202Z"
 status: "active"
 ---
 

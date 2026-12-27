@@ -3,9 +3,9 @@ title: "Section 2910 - Preemption of other Federal and State programs; applicabi
 usc_title: 7
 usc_section: "2910"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2910"
-generated_at: "2026-12-27T14:20:31.867Z"
+generated_at: "2026-12-27T14:21:49.554Z"
 status: "active"
 ---
 

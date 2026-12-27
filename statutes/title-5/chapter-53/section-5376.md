@@ -3,9 +3,9 @@ title: "Section 5376 - Pay for certain senior-level positions"
 usc_title: 5
 usc_section: "5376"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5376"
-generated_at: "2026-12-27T14:20:28.121Z"
+generated_at: "2026-12-27T14:21:46.240Z"
 status: "active"
 ---
 

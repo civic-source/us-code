@@ -3,9 +3,9 @@ title: "Section 655 - Standards"
 usc_title: 29
 usc_section: "655"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 655"
-generated_at: "2026-12-27T14:20:55.178Z"
+generated_at: "2026-12-27T14:22:13.230Z"
 status: "active"
 ---
 

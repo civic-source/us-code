@@ -3,9 +3,9 @@ title: "Section 1408 - Paperwork reduction"
 usc_title: 20
 usc_section: "1408"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1408"
-generated_at: "2026-12-27T14:20:47.242Z"
+generated_at: "2026-12-27T14:22:03.168Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1980 - Mounted horse unit"
 usc_title: 2
 usc_section: "1980"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1980"
-generated_at: "2026-12-27T14:20:27.057Z"
+generated_at: "2026-12-27T14:21:45.158Z"
 status: "active"
 ---
 

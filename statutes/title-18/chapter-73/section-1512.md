@@ -3,9 +3,9 @@ title: "Section 1512 - Tampering with a witness, victim, or an informant"
 usc_title: 18
 usc_section: "1512"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1512"
-generated_at: "2026-12-27T14:20:42.940Z"
+generated_at: "2026-12-27T14:22:01.728Z"
 status: "active"
 ---
 

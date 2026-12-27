@@ -3,9 +3,9 @@ title: "Section 7508 - Guidance documents"
 usc_title: 42
 usc_section: "7508"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7508"
-generated_at: "2026-12-27T14:21:14.710Z"
+generated_at: "2026-12-27T14:22:36.042Z"
 status: "active"
 ---
 

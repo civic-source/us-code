@@ -3,9 +3,9 @@ title: "Section 1643 - Congressional declaration of purpose"
 usc_title: 22
 usc_section: "1643"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1643"
-generated_at: "2026-12-27T14:20:52.012Z"
+generated_at: "2026-12-27T14:22:09.877Z"
 status: "active"
 ---
 

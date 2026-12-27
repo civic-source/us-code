@@ -3,9 +3,9 @@ title: "Section 3114 - Postgraduation recruitment, education and training progra
 usc_title: 25
 usc_section: "3114"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3114"
-generated_at: "2026-12-27T14:20:50.545Z"
+generated_at: "2026-12-27T14:22:07.266Z"
 status: "active"
 ---
 

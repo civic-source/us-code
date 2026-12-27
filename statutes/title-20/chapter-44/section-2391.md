@@ -3,9 +3,9 @@ title: "Section 2391 - Fiscal requirements"
 usc_title: 20
 usc_section: "2391"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 2391"
-generated_at: "2026-12-27T14:20:47.279Z"
+generated_at: "2026-12-27T14:22:03.206Z"
 status: "active"
 ---
 

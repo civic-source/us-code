@@ -3,9 +3,9 @@ title: "Section 8454a - Midshipmen: nomination in event of death, resignation, o
 usc_title: 10
 usc_section: "8454a"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8454a"
-generated_at: "2026-12-27T14:20:35.749Z"
+generated_at: "2026-12-27T14:21:53.747Z"
 status: "active"
 ---
 

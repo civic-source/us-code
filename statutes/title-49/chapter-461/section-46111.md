@@ -3,9 +3,9 @@ title: "Section 46111 - Certificate actions in response to a security threat"
 usc_title: 49
 usc_section: "46111"
 chapter: 461
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46111"
-generated_at: "2026-12-27T14:21:20.630Z"
+generated_at: "2026-12-27T14:22:41.979Z"
 status: "active"
 ---
 

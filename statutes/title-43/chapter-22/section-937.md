@@ -3,9 +3,9 @@ title: "Section 937 - Filing profile of road; forfeiture of rights"
 usc_title: 43
 usc_section: "937"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 937"
-generated_at: "2026-12-27T14:21:15.939Z"
+generated_at: "2026-12-27T14:22:28.992Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6707 - Failure to furnish information regarding reportable trans
 usc_title: 26
 usc_section: "6707"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6707"
-generated_at: "2026-12-27T14:20:58.649Z"
+generated_at: "2026-12-27T14:22:16.777Z"
 status: "active"
 ---
 

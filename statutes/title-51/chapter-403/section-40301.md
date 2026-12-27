@@ -3,9 +3,9 @@ title: "Section 40301 - Purposes"
 usc_title: 51
 usc_section: "40301"
 chapter: 403
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40301"
-generated_at: "2026-12-27T14:21:23.147Z"
+generated_at: "2026-12-27T14:22:43.763Z"
 status: "active"
 ---
 

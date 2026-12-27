@@ -3,9 +3,9 @@ title: "Section 3741 - Sense of the Congress regarding efforts to combat deserti
 usc_title: 19
 usc_section: "3741"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3741"
-generated_at: "2026-12-27T14:20:44.150Z"
+generated_at: "2026-12-27T14:22:01.028Z"
 status: "active"
 ---
 

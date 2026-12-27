@@ -3,9 +3,9 @@ title: "Section 3044 - Software licensing"
 usc_title: 50
 usc_section: "3044"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3044"
-generated_at: "2026-12-27T14:21:21.631Z"
+generated_at: "2026-12-27T14:22:38.803Z"
 status: "active"
 ---
 

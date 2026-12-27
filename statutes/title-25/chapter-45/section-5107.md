@@ -3,9 +3,9 @@ title: "Section 5107 - Transfer and exchange of restricted Indian lands and shar
 usc_title: 25
 usc_section: "5107"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5107"
-generated_at: "2026-12-27T14:20:50.579Z"
+generated_at: "2026-12-27T14:22:07.301Z"
 status: "active"
 ---
 

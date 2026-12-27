@@ -3,9 +3,9 @@ title: "Section 618p - Omitted"
 usc_title: 43
 usc_section: "618p"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 618p"
-generated_at: "2026-12-27T14:21:15.923Z"
+generated_at: "2026-12-27T14:22:28.971Z"
 status: "omitted"
 ---
 

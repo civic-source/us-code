@@ -3,9 +3,9 @@ title: "Section 31100 - Purpose"
 usc_title: 49
 usc_section: "31100"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31100"
-generated_at: "2026-12-27T14:21:20.382Z"
+generated_at: "2026-12-27T14:22:41.724Z"
 status: "active"
 ---
 

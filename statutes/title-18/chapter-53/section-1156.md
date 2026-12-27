@@ -3,9 +3,9 @@ title: "Section 1156 - Intoxicants possessed unlawfully"
 usc_title: 18
 usc_section: "1156"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1156"
-generated_at: "2026-12-27T14:20:42.927Z"
+generated_at: "2026-12-27T14:22:01.716Z"
 status: "active"
 ---
 

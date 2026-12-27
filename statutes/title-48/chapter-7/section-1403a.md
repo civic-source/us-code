@@ -3,9 +3,9 @@ title: "Section 1403a - Expenditure of bond proceeds for public improvements"
 usc_title: 48
 usc_section: "1403a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1403a"
-generated_at: "2026-12-27T14:21:18.277Z"
+generated_at: "2026-12-27T14:22:39.650Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 835d - Acquisition of Indian lands, Spokane and Colville Reserva
 usc_title: 16
 usc_section: "835d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 835d"
-generated_at: "2026-12-27T14:20:45.797Z"
+generated_at: "2026-12-27T14:22:04.989Z"
 status: "active"
 ---
 

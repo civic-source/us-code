@@ -3,9 +3,9 @@ title: "Section 1610 - Exceptions to the immunity from attachment or execution"
 usc_title: 28
 usc_section: "1610"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1610"
-generated_at: "2026-12-27T14:20:54.273Z"
+generated_at: "2026-12-27T14:22:12.449Z"
 status: "active"
 ---
 

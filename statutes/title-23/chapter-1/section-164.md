@@ -3,9 +3,9 @@ title: "Section 164 - Minimum penalties for repeat offenders for driving while i
 usc_title: 23
 usc_section: "164"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 164"
-generated_at: "2026-12-27T14:20:49.918Z"
+generated_at: "2026-12-27T14:22:07.680Z"
 status: "active"
 ---
 

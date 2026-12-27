@@ -3,9 +3,9 @@ title: "Section 5418 - Beer imported in bulk"
 usc_title: 26
 usc_section: "5418"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5418"
-generated_at: "2026-12-27T14:20:58.485Z"
+generated_at: "2026-12-27T14:22:16.609Z"
 status: "active"
 ---
 

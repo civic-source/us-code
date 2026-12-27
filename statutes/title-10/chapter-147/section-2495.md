@@ -3,9 +3,9 @@ title: "Section 2495 - Nonappropriated fund instrumentalities: purchase of alcoh
 usc_title: 10
 usc_section: "2495"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2495"
-generated_at: "2026-12-27T14:20:35.346Z"
+generated_at: "2026-12-27T14:21:53.351Z"
 status: "active"
 ---
 

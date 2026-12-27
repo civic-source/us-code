@@ -3,9 +3,9 @@ title: "Section 7838 - Settlement of accounts: affidavit of company commander"
 usc_title: 10
 usc_section: "7838"
 chapter: 783
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7838"
-generated_at: "2026-12-27T14:20:35.702Z"
+generated_at: "2026-12-27T14:21:53.699Z"
 status: "active"
 ---
 

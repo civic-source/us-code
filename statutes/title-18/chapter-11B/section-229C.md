@@ -3,9 +3,9 @@ title: "Section 229C - Individual self-defense devices"
 usc_title: 18
 usc_section: "229C"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 229C"
-generated_at: "2026-12-27T14:20:42.855Z"
+generated_at: "2026-12-27T14:22:01.645Z"
 status: "active"
 ---
 

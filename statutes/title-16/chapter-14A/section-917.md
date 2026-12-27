@@ -3,9 +3,9 @@ title: "Section 917 - Congressional findings"
 usc_title: 16
 usc_section: "917"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 917"
-generated_at: "2026-12-27T14:20:45.806Z"
+generated_at: "2026-12-27T14:22:04.998Z"
 status: "active"
 ---
 

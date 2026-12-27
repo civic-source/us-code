@@ -3,9 +3,9 @@ title: "Section 11244 - Demonstration projects to provide services to youth in r
 usc_title: 34
 usc_section: "11244"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11244"
-generated_at: "2026-12-27T14:21:02.000Z"
+generated_at: "2026-12-27T14:22:20.090Z"
 status: "active"
 ---
 

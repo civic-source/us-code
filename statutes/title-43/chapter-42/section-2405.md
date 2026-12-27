@@ -3,9 +3,9 @@ title: "Section 2405 - Feasibility studies"
 usc_title: 43
 usc_section: "2405"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2405"
-generated_at: "2026-12-27T14:21:16.025Z"
+generated_at: "2026-12-27T14:22:29.083Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31304 - Liability for noncompliance"
 usc_title: 46
 usc_section: "31304"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31304"
-generated_at: "2026-12-27T14:21:18.933Z"
+generated_at: "2026-12-27T14:22:40.245Z"
 status: "active"
 ---
 

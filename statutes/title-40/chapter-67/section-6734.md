@@ -3,9 +3,9 @@ title: "Section 6734 - Ronald Reagan Building and International Trade Center"
 usc_title: 40
 usc_section: "6734"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6734"
-generated_at: "2026-12-27T14:21:05.617Z"
+generated_at: "2026-12-27T14:22:24.601Z"
 status: "active"
 ---
 

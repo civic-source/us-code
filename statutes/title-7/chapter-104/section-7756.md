@@ -3,9 +3,9 @@ title: "Section 7756 - Preemption"
 usc_title: 7
 usc_section: "7756"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7756"
-generated_at: "2026-12-27T14:20:32.096Z"
+generated_at: "2026-12-27T14:21:49.688Z"
 status: "active"
 ---
 

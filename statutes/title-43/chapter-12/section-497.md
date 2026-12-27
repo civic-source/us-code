@@ -3,9 +3,9 @@ title: "Section 497 - Action to recover operation charge and penalty"
 usc_title: 43
 usc_section: "497"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 497"
-generated_at: "2026-12-27T14:21:15.907Z"
+generated_at: "2026-12-27T14:22:28.957Z"
 status: "active"
 ---
 

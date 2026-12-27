@@ -3,9 +3,9 @@ title: "Section 178 - Repealed. Pub. L. 103–325, title VI, § 602(f)(5)(B), Se
 usc_title: 12
 usc_section: "178"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 178"
-generated_at: "2026-12-27T14:20:40.615Z"
+generated_at: "2026-12-27T14:21:56.718Z"
 status: "repealed"
 ---
 

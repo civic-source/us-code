@@ -3,9 +3,9 @@ title: "Section 350 - Inter-European Air Forces Academy"
 usc_title: 10
 usc_section: "350"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 350"
-generated_at: "2026-12-27T14:20:34.855Z"
+generated_at: "2026-12-27T14:21:52.882Z"
 status: "active"
 ---
 

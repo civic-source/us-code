@@ -3,9 +3,9 @@ title: "Section 7520 - Valuation tables"
 usc_title: 26
 usc_section: "7520"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7520"
-generated_at: "2026-12-27T14:20:58.690Z"
+generated_at: "2026-12-27T14:22:16.822Z"
 status: "active"
 ---
 

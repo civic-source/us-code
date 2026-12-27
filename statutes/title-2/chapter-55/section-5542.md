@@ -3,9 +3,9 @@ title: "Section 5542 - Regulations for safe handling of mail matter"
 usc_title: 2
 usc_section: "5542"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5542"
-generated_at: "2026-12-27T14:20:27.104Z"
+generated_at: "2026-12-27T14:21:45.208Z"
 status: "active"
 ---
 

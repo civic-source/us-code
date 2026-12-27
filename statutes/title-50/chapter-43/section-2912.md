@@ -3,9 +3,9 @@ title: "Section 2912 - Authority to provide assistance to cooperative countries"
 usc_title: 50
 usc_section: "2912"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2912"
-generated_at: "2026-12-27T14:21:21.602Z"
+generated_at: "2026-12-27T14:22:38.770Z"
 status: "active"
 ---
 

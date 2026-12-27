@@ -3,9 +3,9 @@ title: "Section 4171 - Model foreign language competence posts"
 usc_title: 22
 usc_section: "4171"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4171"
-generated_at: "2026-12-27T14:20:52.338Z"
+generated_at: "2026-12-27T14:22:10.188Z"
 status: "active"
 ---
 

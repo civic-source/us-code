@@ -3,9 +3,9 @@ title: "Section 10363 - Reclamation climate change and water program"
 usc_title: 42
 usc_section: "10363"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10363"
-generated_at: "2026-12-27T14:21:14.898Z"
+generated_at: "2026-12-27T14:22:36.216Z"
 status: "active"
 ---
 

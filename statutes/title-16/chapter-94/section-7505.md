@@ -3,9 +3,9 @@ title: "Section 7505 - Grants"
 usc_title: 16
 usc_section: "7505"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7505"
-generated_at: "2026-12-27T14:20:46.111Z"
+generated_at: "2026-12-27T14:22:05.324Z"
 status: "active"
 ---
 

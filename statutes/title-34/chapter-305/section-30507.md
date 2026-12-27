@@ -3,9 +3,9 @@ title: "Section 30507 - Jabara-Heyer NO HATE Act"
 usc_title: 34
 usc_section: "30507"
 chapter: 305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30507"
-generated_at: "2026-12-27T14:21:02.075Z"
+generated_at: "2026-12-27T14:22:20.164Z"
 status: "active"
 ---
 

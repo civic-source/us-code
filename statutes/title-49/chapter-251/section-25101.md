@@ -3,9 +3,9 @@ title: "Section 25101 - Corridor Identification and Development Program"
 usc_title: 49
 usc_section: "25101"
 chapter: 251
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 25101"
-generated_at: "2026-12-27T14:21:20.351Z"
+generated_at: "2026-12-27T14:22:41.693Z"
 status: "active"
 ---
 

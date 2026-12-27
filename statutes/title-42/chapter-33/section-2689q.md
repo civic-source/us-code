@@ -3,9 +3,9 @@ title: "Section 2689q - Repealed. Pub. L. 96–398, title VI, § 601(f), Oct. 7,
 usc_title: 42
 usc_section: "2689q"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2689q"
-generated_at: "2026-12-27T14:21:14.287Z"
+generated_at: "2026-12-27T14:22:35.609Z"
 status: "repealed"
 ---
 

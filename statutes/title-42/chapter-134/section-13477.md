@@ -3,9 +3,9 @@ title: "Section 13477 - High-temperature superconductivity program"
 usc_title: 42
 usc_section: "13477"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13477"
-generated_at: "2026-12-27T14:21:15.030Z"
+generated_at: "2026-12-27T14:22:36.353Z"
 status: "active"
 ---
 

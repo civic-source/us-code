@@ -3,9 +3,9 @@ title: "Section 280h - Representation in Caribbean Commission; appointment of co
 usc_title: 22
 usc_section: "280h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 280h"
-generated_at: "2026-12-27T14:20:51.930Z"
+generated_at: "2026-12-27T14:22:09.796Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 114 - North Dakota"
 usc_title: 28
 usc_section: "114"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 114"
-generated_at: "2026-12-27T14:20:54.141Z"
+generated_at: "2026-12-27T14:22:12.322Z"
 status: "active"
 ---
 

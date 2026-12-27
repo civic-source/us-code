@@ -3,9 +3,9 @@ title: "Section 2516 - Repealed. Pub. L. 104–106, div. A, title X, § 1081(g),
 usc_title: 10
 usc_section: "2516"
 chapter: 148
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2516"
-generated_at: "2026-12-27T14:20:35.348Z"
+generated_at: "2026-12-27T14:21:53.352Z"
 status: "repealed"
 ---
 

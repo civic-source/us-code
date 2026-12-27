@@ -3,9 +3,9 @@ title: "Section 6339 - Carryover and waiver"
 usc_title: 20
 usc_section: "6339"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6339"
-generated_at: "2026-12-27T14:20:47.353Z"
+generated_at: "2026-12-27T14:22:03.282Z"
 status: "active"
 ---
 

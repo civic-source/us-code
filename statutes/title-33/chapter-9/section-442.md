@@ -3,9 +3,9 @@ title: "Section 442 - Liability of officers of towing vessel"
 usc_title: 33
 usc_section: "442"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 442"
-generated_at: "2026-12-27T14:21:00.700Z"
+generated_at: "2026-12-27T14:22:19.390Z"
 status: "active"
 ---
 

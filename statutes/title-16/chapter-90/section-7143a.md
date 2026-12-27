@@ -3,9 +3,9 @@ title: "Section 7143a - Amounts obligated but unspent; prohibition on use of fun
 usc_title: 16
 usc_section: "7143a"
 chapter: 90
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7143a"
-generated_at: "2026-12-27T14:20:46.108Z"
+generated_at: "2026-12-27T14:22:05.321Z"
 status: "active"
 ---
 

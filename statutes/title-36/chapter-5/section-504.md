@@ -3,9 +3,9 @@ title: "Section 504 - Installation and removal of electrical facilities"
 usc_title: 36
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 504"
-generated_at: "2026-12-27T14:21:03.836Z"
+generated_at: "2026-12-27T14:22:21.671Z"
 status: "active"
 ---
 

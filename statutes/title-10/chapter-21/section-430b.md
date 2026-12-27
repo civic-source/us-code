@@ -3,9 +3,9 @@ title: "Section 430b - Executive agent for open-source intelligence tools"
 usc_title: 10
 usc_section: "430b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 430b"
-generated_at: "2026-12-27T14:20:34.873Z"
+generated_at: "2026-12-27T14:21:52.899Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4995 - Repealed. Pub. L. 111–13, title II, § 2132, Apr. 21, 2
 usc_title: 42
 usc_section: "4995"
 chapter: 66
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4995"
-generated_at: "2026-12-27T14:21:14.460Z"
+generated_at: "2026-12-27T14:22:35.784Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1408d - Ratification of prior acts"
 usc_title: 48
 usc_section: "1408d"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1408d"
-generated_at: "2026-12-27T14:21:18.279Z"
+generated_at: "2026-12-27T14:22:39.652Z"
 status: "active"
 ---
 

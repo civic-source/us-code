@@ -3,9 +3,9 @@ title: "Section 7483 - Transportation and subsistence during travel"
 usc_title: 10
 usc_section: "7483"
 chapter: 757
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7483"
-generated_at: "2026-12-27T14:20:35.687Z"
+generated_at: "2026-12-27T14:21:53.684Z"
 status: "active"
 ---
 

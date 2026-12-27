@@ -3,9 +3,9 @@ title: "Section 1140k - Definition of student with a print disability"
 usc_title: 20
 usc_section: "1140k"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1140k"
-generated_at: "2026-12-27T14:20:47.214Z"
+generated_at: "2026-12-27T14:22:03.137Z"
 status: "active"
 ---
 

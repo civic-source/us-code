@@ -3,9 +3,9 @@ title: "Section 1610 - Reductions and other adjustments in force"
 usc_title: 10
 usc_section: "1610"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1610"
-generated_at: "2026-12-27T14:20:35.212Z"
+generated_at: "2026-12-27T14:21:53.218Z"
 status: "active"
 ---
 

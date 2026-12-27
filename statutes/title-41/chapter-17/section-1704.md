@@ -3,9 +3,9 @@ title: "Section 1704 - Planning and policy-making for acquisition workforce"
 usc_title: 41
 usc_section: "1704"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1704"
-generated_at: "2026-12-27T14:21:07.095Z"
+generated_at: "2026-12-27T14:22:28.279Z"
 status: "active"
 ---
 

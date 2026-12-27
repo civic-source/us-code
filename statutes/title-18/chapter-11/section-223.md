@@ -3,9 +3,9 @@ title: "Section 223 - Repealed. Pub. L. 87–849, § 1(c), Oct. 23, 1962, 76 Sta
 usc_title: 18
 usc_section: "223"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 223"
-generated_at: "2026-12-27T14:20:42.854Z"
+generated_at: "2026-12-27T14:22:01.644Z"
 status: "repealed"
 ---
 

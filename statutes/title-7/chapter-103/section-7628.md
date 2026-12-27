@@ -3,9 +3,9 @@ title: "Section 7628 - Support for research regarding diseases of wheat, tritica
 usc_title: 7
 usc_section: "7628"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7628"
-generated_at: "2026-12-27T14:20:32.089Z"
+generated_at: "2026-12-27T14:21:49.681Z"
 status: "active"
 ---
 

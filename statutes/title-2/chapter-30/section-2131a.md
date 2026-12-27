@@ -3,9 +3,9 @@ title: "Section 2131a - Eligibility for placement of statues in National Statuar
 usc_title: 2
 usc_section: "2131a"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2131a"
-generated_at: "2026-12-27T14:20:27.066Z"
+generated_at: "2026-12-27T14:21:45.168Z"
 status: "active"
 ---
 

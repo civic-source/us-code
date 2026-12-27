@@ -3,9 +3,9 @@ title: "Section 14323 - Congressional notification"
 usc_title: 40
 usc_section: "14323"
 chapter: 143
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14323"
-generated_at: "2026-12-27T14:21:05.646Z"
+generated_at: "2026-12-27T14:22:24.633Z"
 status: "active"
 ---
 

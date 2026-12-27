@@ -3,9 +3,9 @@ title: "Section 5566 - Referrals for criminal proceedings"
 usc_title: 12
 usc_section: "5566"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5566"
-generated_at: "2026-12-27T14:20:41.094Z"
+generated_at: "2026-12-27T14:21:57.195Z"
 status: "active"
 ---
 

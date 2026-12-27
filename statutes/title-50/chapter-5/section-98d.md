@@ -3,9 +3,9 @@ title: "Section 98d - Authority for stockpile operations"
 usc_title: 50
 usc_section: "98d"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 98d"
-generated_at: "2026-12-27T14:21:21.470Z"
+generated_at: "2026-12-27T14:22:38.620Z"
 status: "active"
 ---
 

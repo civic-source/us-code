@@ -3,9 +3,9 @@ title: "Section 105 - Executive agency"
 usc_title: 5
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 105"
-generated_at: "2026-12-27T14:20:27.915Z"
+generated_at: "2026-12-27T14:21:46.033Z"
 status: "active"
 ---
 

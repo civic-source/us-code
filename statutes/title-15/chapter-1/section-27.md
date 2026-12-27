@@ -3,9 +3,9 @@ title: "Section 27 - Effect of partial invalidity"
 usc_title: 15
 usc_section: "27"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 27"
-generated_at: "2026-12-27T14:20:38.956Z"
+generated_at: "2026-12-27T14:21:58.289Z"
 status: "active"
 ---
 

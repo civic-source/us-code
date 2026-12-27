@@ -3,9 +3,9 @@ title: "Section 2148 - Administration of educational outreach and services"
 usc_title: 2
 usc_section: "2148"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2148"
-generated_at: "2026-12-27T14:20:27.067Z"
+generated_at: "2026-12-27T14:21:45.169Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2814 - Management of undesirable plants on Federal lands"
 usc_title: 7
 usc_section: "2814"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2814"
-generated_at: "2026-12-27T14:20:31.866Z"
+generated_at: "2026-12-27T14:21:49.553Z"
 status: "active"
 ---
 

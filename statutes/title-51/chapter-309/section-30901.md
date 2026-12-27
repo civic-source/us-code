@@ -3,9 +3,9 @@ title: "Section 30901 - Congressional Space Medal of Honor"
 usc_title: 51
 usc_section: "30901"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 30901"
-generated_at: "2026-12-27T14:21:23.143Z"
+generated_at: "2026-12-27T14:22:43.759Z"
 status: "active"
 ---
 

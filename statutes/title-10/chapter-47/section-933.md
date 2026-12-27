@@ -3,9 +3,9 @@ title: "Section 933 - Art. 133. Conduct unbecoming an officer"
 usc_title: 10
 usc_section: "933"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 933"
-generated_at: "2026-12-27T14:20:34.997Z"
+generated_at: "2026-12-27T14:21:53.014Z"
 status: "active"
 ---
 

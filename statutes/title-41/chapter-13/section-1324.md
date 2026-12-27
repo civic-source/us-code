@@ -3,9 +3,9 @@ title: "Section 1324 - Strategic plan"
 usc_title: 41
 usc_section: "1324"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 1324"
-generated_at: "2026-12-27T14:21:07.090Z"
+generated_at: "2026-12-27T14:22:28.274Z"
 status: "active"
 ---
 

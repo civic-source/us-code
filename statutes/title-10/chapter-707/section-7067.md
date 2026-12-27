@@ -3,9 +3,9 @@ title: "Section 7067 - Army Medical Department"
 usc_title: 10
 usc_section: "7067"
 chapter: 707
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7067"
-generated_at: "2026-12-27T14:20:35.652Z"
+generated_at: "2026-12-27T14:21:53.650Z"
 status: "active"
 ---
 

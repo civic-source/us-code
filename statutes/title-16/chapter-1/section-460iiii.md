@@ -3,9 +3,9 @@ title: "Section 460iiii - Pistone-Black Mountain National Conservation Area"
 usc_title: 16
 usc_section: "460iiii"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460iiii"
-generated_at: "2026-12-27T14:20:45.637Z"
+generated_at: "2026-12-27T14:22:04.827Z"
 status: "active"
 ---
 

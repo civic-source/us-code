@@ -3,9 +3,9 @@ title: "Section 6297 - Effect on other law"
 usc_title: 42
 usc_section: "6297"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6297"
-generated_at: "2026-12-27T14:21:14.585Z"
+generated_at: "2026-12-27T14:22:35.915Z"
 status: "active"
 ---
 

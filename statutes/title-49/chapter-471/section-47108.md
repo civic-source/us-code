@@ -3,9 +3,9 @@ title: "Section 47108 - Project grant agreements"
 usc_title: 49
 usc_section: "47108"
 chapter: 471
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 47108"
-generated_at: "2026-12-27T14:21:20.654Z"
+generated_at: "2026-12-27T14:22:42.003Z"
 status: "active"
 ---
 

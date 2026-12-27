@@ -3,9 +3,9 @@ title: "Section 1020c - Repealed. Pub. L. 87–353, § 3(a), Oct. 4, 1961, 75 St
 usc_title: 12
 usc_section: "1020c"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1020c"
-generated_at: "2026-12-27T14:20:40.670Z"
+generated_at: "2026-12-27T14:21:56.773Z"
 status: "repealed"
 ---
 

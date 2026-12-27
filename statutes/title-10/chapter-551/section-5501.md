@@ -3,9 +3,9 @@ title: "Section 5501 - National missile defense policy"
 usc_title: 10
 usc_section: "5501"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 5501"
-generated_at: "2026-12-27T14:20:35.615Z"
+generated_at: "2026-12-27T14:21:53.614Z"
 status: "active"
 ---
 

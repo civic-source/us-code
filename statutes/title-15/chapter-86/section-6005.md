@@ -3,9 +3,9 @@ title: "Section 6005 - Authorization of appropriations"
 usc_title: 15
 usc_section: "6005"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6005"
-generated_at: "2026-12-27T14:20:39.479Z"
+generated_at: "2026-12-27T14:21:58.797Z"
 status: "active"
 ---
 

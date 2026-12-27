@@ -3,9 +3,9 @@ title: "Section 1944 - Wearing uniform on duty"
 usc_title: 2
 usc_section: "1944"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1944"
-generated_at: "2026-12-27T14:20:27.054Z"
+generated_at: "2026-12-27T14:21:45.155Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1373 - Regulations on taking of marine mammals"
 usc_title: 16
 usc_section: "1373"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1373"
-generated_at: "2026-12-27T14:20:45.876Z"
+generated_at: "2026-12-27T14:22:05.072Z"
 status: "active"
 ---
 

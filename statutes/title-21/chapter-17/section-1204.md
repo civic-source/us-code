@@ -3,9 +3,9 @@ title: "Section 1204 - Repealed. Pub. L. 100–690, title I, § 1007(a)(3), Nov.
 usc_title: 21
 usc_section: "1204"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1204"
-generated_at: "2026-12-27T14:20:49.519Z"
+generated_at: "2026-12-27T14:22:08.431Z"
 status: "repealed"
 ---
 

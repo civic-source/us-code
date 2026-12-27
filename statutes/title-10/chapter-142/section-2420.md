@@ -3,9 +3,9 @@ title: "Section 2420 - Repealed. Pub. L. 116–283, div. A, title XVIII, § 1872
 usc_title: 10
 usc_section: "2420"
 chapter: 142
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2420"
-generated_at: "2026-12-27T14:20:35.331Z"
+generated_at: "2026-12-27T14:21:53.334Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 885 - Art. 85. Desertion"
 usc_title: 10
 usc_section: "885"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 885"
-generated_at: "2026-12-27T14:20:34.981Z"
+generated_at: "2026-12-27T14:21:53.003Z"
 status: "active"
 ---
 

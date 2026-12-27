@@ -3,9 +3,9 @@ title: "Section 4081a - Exception for Government-financed air transportation; re
 usc_title: 22
 usc_section: "4081a"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4081a"
-generated_at: "2026-12-27T14:20:52.331Z"
+generated_at: "2026-12-27T14:22:10.182Z"
 status: "active"
 ---
 

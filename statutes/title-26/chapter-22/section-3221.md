@@ -3,9 +3,9 @@ title: "Section 3221 - Rate of tax"
 usc_title: 26
 usc_section: "3221"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3221"
-generated_at: "2026-12-27T14:20:58.346Z"
+generated_at: "2026-12-27T14:22:16.463Z"
 status: "active"
 ---
 

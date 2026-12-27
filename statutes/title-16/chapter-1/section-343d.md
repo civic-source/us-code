@@ -3,9 +3,9 @@ title: "Section 343d - Exclusion of lands; disposal as surplus property"
 usc_title: 16
 usc_section: "343d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 343d"
-generated_at: "2026-12-27T14:20:45.455Z"
+generated_at: "2026-12-27T14:22:04.644Z"
 status: "active"
 ---
 

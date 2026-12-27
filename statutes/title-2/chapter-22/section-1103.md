@@ -3,9 +3,9 @@ title: "Section 1103 - Establishment of John C. Stennis Center for Public Servic
 usc_title: 2
 usc_section: "1103"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1103"
-generated_at: "2026-12-27T14:20:27.018Z"
+generated_at: "2026-12-27T14:21:45.117Z"
 status: "active"
 ---
 

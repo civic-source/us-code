@@ -3,9 +3,9 @@ title: "Section 321j - Procurement of security countermeasures for Strategic Nat
 usc_title: 6
 usc_section: "321j"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 321j"
-generated_at: "2026-12-27T14:20:29.836Z"
+generated_at: "2026-12-27T14:21:47.965Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2282 - Repealed. Pub. L. 114–328, div. A, title XII, § 1241(d
 usc_title: 10
 usc_section: "2282"
 chapter: 136
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2282"
-generated_at: "2026-12-27T14:20:35.312Z"
+generated_at: "2026-12-27T14:21:53.316Z"
 status: "repealed"
 ---
 

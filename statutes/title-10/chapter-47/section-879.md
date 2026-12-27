@@ -3,9 +3,9 @@ title: "Section 879 - Art. 79. Conviction of offense charged, lesser included of
 usc_title: 10
 usc_section: "879"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 879"
-generated_at: "2026-12-27T14:20:34.981Z"
+generated_at: "2026-12-27T14:21:53.002Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5505 - Repealed. Pub. L. 105–185, title III, § 302(c), June 2
 usc_title: 7
 usc_section: "5505"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5505"
-generated_at: "2026-12-27T14:20:31.918Z"
+generated_at: "2026-12-27T14:21:49.607Z"
 status: "repealed"
 ---
 

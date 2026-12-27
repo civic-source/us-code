@@ -3,9 +3,9 @@ title: "Section 4104 - Guidance on use of task and delivery order contracts"
 usc_title: 41
 usc_section: "4104"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4104"
-generated_at: "2026-12-27T14:21:07.122Z"
+generated_at: "2026-12-27T14:22:28.307Z"
 status: "active"
 ---
 

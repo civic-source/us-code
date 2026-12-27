@@ -3,9 +3,9 @@ title: "Section 167 - Unified combatant command for special operations forces"
 usc_title: 10
 usc_section: "167"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 167"
-generated_at: "2026-12-27T14:20:34.804Z"
+generated_at: "2026-12-27T14:21:52.823Z"
 status: "active"
 ---
 

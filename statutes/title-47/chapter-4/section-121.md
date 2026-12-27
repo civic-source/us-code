@@ -3,9 +3,9 @@ title: "Section 121 - Omitted"
 usc_title: 47
 usc_section: "121"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 121"
-generated_at: "2026-12-27T14:21:17.953Z"
+generated_at: "2026-12-27T14:22:39.315Z"
 status: "omitted"
 ---
 

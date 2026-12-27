@@ -3,9 +3,9 @@ title: "Section 3741 - Findings"
 usc_title: 16
 usc_section: "3741"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3741"
-generated_at: "2026-12-27T14:20:46.011Z"
+generated_at: "2026-12-27T14:22:05.227Z"
 status: "active"
 ---
 

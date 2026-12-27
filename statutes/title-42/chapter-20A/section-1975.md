@@ -3,9 +3,9 @@ title: "Section 1975 - Establishment of Commission"
 usc_title: 42
 usc_section: "1975"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1975"
-generated_at: "2026-12-27T14:21:14.189Z"
+generated_at: "2026-12-27T14:22:35.508Z"
 status: "active"
 ---
 

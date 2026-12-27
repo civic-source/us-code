@@ -3,9 +3,9 @@ title: "Section 1790a - Board disapproval of directors, committee members, and s
 usc_title: 12
 usc_section: "1790a"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1790a"
-generated_at: "2026-12-27T14:20:40.836Z"
+generated_at: "2026-12-27T14:21:56.956Z"
 status: "active"
 ---
 

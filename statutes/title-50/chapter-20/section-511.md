@@ -3,9 +3,9 @@ title: "Section 511 - Joint development of unitary plan for construction of faci
 usc_title: 50
 usc_section: "511"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 511"
-generated_at: "2026-12-27T14:21:21.489Z"
+generated_at: "2026-12-27T14:22:38.649Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1361 - Government property or contracts"
 usc_title: 18
 usc_section: "1361"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1361"
-generated_at: "2026-12-27T14:20:42.933Z"
+generated_at: "2026-12-27T14:22:01.722Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1361 - Action to compel an officer of the United States to perfo
 usc_title: 28
 usc_section: "1361"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1361"
-generated_at: "2026-12-27T14:20:54.258Z"
+generated_at: "2026-12-27T14:22:12.432Z"
 status: "active"
 ---
 

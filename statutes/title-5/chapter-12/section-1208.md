@@ -3,9 +3,9 @@ title: "Section 1208 - Repealed. Pub. L. 101–12, § 3(a)(8), Apr. 10, 1989, 10
 usc_title: 5
 usc_section: "1208"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1208"
-generated_at: "2026-12-27T14:20:27.995Z"
+generated_at: "2026-12-27T14:21:46.119Z"
 status: "repealed"
 ---
 

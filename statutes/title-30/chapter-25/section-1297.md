@@ -3,9 +3,9 @@ title: "Section 1297 - Separability"
 usc_title: 30
 usc_section: "1297"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1297"
-generated_at: "2026-12-27T14:20:54.642Z"
+generated_at: "2026-12-27T14:22:11.978Z"
 status: "active"
 ---
 

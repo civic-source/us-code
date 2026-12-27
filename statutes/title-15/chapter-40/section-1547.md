@@ -3,9 +3,9 @@ title: "Section 1547 - Rules and regulations; employees"
 usc_title: 15
 usc_section: "1547"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1547"
-generated_at: "2026-12-27T14:20:39.298Z"
+generated_at: "2026-12-27T14:21:58.624Z"
 status: "active"
 ---
 

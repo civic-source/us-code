@@ -3,9 +3,9 @@ title: "Section 7304 - Regulations"
 usc_title: 38
 usc_section: "7304"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7304"
-generated_at: "2026-12-27T14:21:05.064Z"
+generated_at: "2026-12-27T14:22:23.345Z"
 status: "active"
 ---
 

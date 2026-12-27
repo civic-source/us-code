@@ -3,9 +3,9 @@ title: "Section 29a - East River, Wisconsin"
 usc_title: 33
 usc_section: "29a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 29a"
-generated_at: "2026-12-27T14:21:00.682Z"
+generated_at: "2026-12-27T14:22:19.368Z"
 status: "active"
 ---
 

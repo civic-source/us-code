@@ -3,9 +3,9 @@ title: "Section 664 - Collection of past-due support from Federal tax refunds"
 usc_title: 42
 usc_section: "664"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 664"
-generated_at: "2026-12-27T14:21:13.422Z"
+generated_at: "2026-12-27T14:22:34.711Z"
 status: "active"
 ---
 

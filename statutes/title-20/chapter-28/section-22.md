@@ -3,9 +3,9 @@ title: "Section 22 - Requirements"
 usc_title: 20
 usc_section: "22"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 22"
-generated_at: "2026-12-27T14:20:47.096Z"
+generated_at: "2026-12-27T14:22:02.993Z"
 status: "active"
 ---
 

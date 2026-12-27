@@ -3,9 +3,9 @@ title: "Section 301 - Short title"
 usc_title: 21
 usc_section: "301"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 301"
-generated_at: "2026-12-27T14:20:49.304Z"
+generated_at: "2026-12-27T14:22:08.216Z"
 status: "active"
 ---
 

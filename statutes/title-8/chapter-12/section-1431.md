@@ -3,9 +3,9 @@ title: "Section 1431 - Children born outside the United States and lawfully admi
 usc_title: 8
 usc_section: "1431"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1431"
-generated_at: "2026-12-27T14:20:30.388Z"
+generated_at: "2026-12-27T14:21:50.451Z"
 status: "active"
 ---
 

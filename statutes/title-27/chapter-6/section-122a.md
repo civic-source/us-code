@@ -3,9 +3,9 @@ title: "Section 122a - Injunctive relief in Federal district court"
 usc_title: 27
 usc_section: "122a"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 122a"
-generated_at: "2026-12-27T14:20:54.373Z"
+generated_at: "2026-12-27T14:22:11.558Z"
 status: "active"
 ---
 

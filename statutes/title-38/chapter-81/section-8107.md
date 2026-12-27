@@ -3,9 +3,9 @@ title: "Section 8107 - Repealed. Pub. L. 111–163, title V, § 501(b)(1), May 5
 usc_title: 38
 usc_section: "8107"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8107"
-generated_at: "2026-12-27T14:21:05.103Z"
+generated_at: "2026-12-27T14:22:23.386Z"
 status: "repealed"
 ---
 

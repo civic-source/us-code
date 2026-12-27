@@ -3,9 +3,9 @@ title: "Section 53202 - Establishment of the Cable Security Fleet"
 usc_title: 46
 usc_section: "53202"
 chapter: 532
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 53202"
-generated_at: "2026-12-27T14:21:18.983Z"
+generated_at: "2026-12-27T14:22:40.294Z"
 status: "active"
 ---
 

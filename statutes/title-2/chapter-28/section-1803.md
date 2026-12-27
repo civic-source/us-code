@@ -3,9 +3,9 @@ title: "Section 1803 - Delegation of authority"
 usc_title: 2
 usc_section: "1803"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1803"
-generated_at: "2026-12-27T14:20:27.039Z"
+generated_at: "2026-12-27T14:21:45.139Z"
 status: "active"
 ---
 

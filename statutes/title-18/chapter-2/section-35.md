@@ -3,9 +3,9 @@ title: "Section 35 - Imparting or conveying false information"
 usc_title: 18
 usc_section: "35"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 35"
-generated_at: "2026-12-27T14:20:42.829Z"
+generated_at: "2026-12-27T14:22:01.625Z"
 status: "active"
 ---
 

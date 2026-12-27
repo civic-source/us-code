@@ -3,9 +3,9 @@ title: "Section 2752 - Annual appropriations"
 usc_title: 33
 usc_section: "2752"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2752"
-generated_at: "2026-12-27T14:21:00.917Z"
+generated_at: "2026-12-27T14:22:19.627Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 297g - Modification of agreements; compromise, waiver or release
 usc_title: 42
 usc_section: "297g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 297g"
-generated_at: "2026-12-27T14:21:13.110Z"
+generated_at: "2026-12-27T14:22:34.394Z"
 status: "active"
 ---
 

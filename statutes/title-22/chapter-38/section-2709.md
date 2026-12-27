@@ -3,9 +3,9 @@ title: "Section 2709 - Special agents"
 usc_title: 22
 usc_section: "2709"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2709"
-generated_at: "2026-12-27T14:20:52.230Z"
+generated_at: "2026-12-27T14:22:10.079Z"
 status: "active"
 ---
 

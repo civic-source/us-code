@@ -3,9 +3,9 @@ title: "Section 119 - National highway performance program"
 usc_title: 23
 usc_section: "119"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 119"
-generated_at: "2026-12-27T14:20:49.873Z"
+generated_at: "2026-12-27T14:22:07.633Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 726 - Printing for committees of Congress"
 usc_title: 44
 usc_section: "726"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 726"
-generated_at: "2026-12-27T14:21:15.462Z"
+generated_at: "2026-12-27T14:22:29.476Z"
 status: "active"
 ---
 

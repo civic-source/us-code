@@ -3,9 +3,9 @@ title: "Section 102 - Executive agency"
 usc_title: 31
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 102"
-generated_at: "2026-12-27T14:21:01.387Z"
+generated_at: "2026-12-27T14:22:18.647Z"
 status: "active"
 ---
 

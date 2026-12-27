@@ -3,9 +3,9 @@ title: "Section 2 - Bonds; limitation of issuance under sections 831n and 831nâ€
 usc_title: 16
 usc_section: "2"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. Â§ 2"
-generated_at: "2026-12-27T14:20:45.788Z"
+generated_at: "2026-12-27T14:22:04.982Z"
 status: "active"
 ---
 

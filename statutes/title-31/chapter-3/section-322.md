@@ -3,9 +3,9 @@ title: "Section 322 - Working capital fund"
 usc_title: 31
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 322"
-generated_at: "2026-12-27T14:21:01.397Z"
+generated_at: "2026-12-27T14:22:18.655Z"
 status: "active"
 ---
 

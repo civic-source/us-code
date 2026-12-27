@@ -3,9 +3,9 @@ title: "Section 20946 - Status of Boards and members for purposes of claims agai
 usc_title: 52
 usc_section: "20946"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20946"
-generated_at: "2026-12-27T14:21:23.298Z"
+generated_at: "2026-12-27T14:22:43.884Z"
 status: "active"
 ---
 

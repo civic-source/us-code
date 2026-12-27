@@ -3,9 +3,9 @@ title: "Section 691c - Acquisition of areas for Cheyenne Bottoms Refuge; title; 
 usc_title: 16
 usc_section: "691c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 691c"
-generated_at: "2026-12-27T14:20:45.728Z"
+generated_at: "2026-12-27T14:22:04.920Z"
 status: "active"
 ---
 

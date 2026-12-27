@@ -3,9 +3,9 @@ title: "Section 19016 - Chief Diversity Officer of the NSF"
 usc_title: 42
 usc_section: "19016"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19016"
-generated_at: "2026-12-27T14:21:15.190Z"
+generated_at: "2026-12-27T14:22:36.515Z"
 status: "active"
 ---
 

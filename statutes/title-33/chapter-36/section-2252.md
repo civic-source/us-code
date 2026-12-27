@@ -3,9 +3,9 @@ title: "Section 2252 - Project delivery process reforms"
 usc_title: 33
 usc_section: "2252"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2252"
-generated_at: "2026-12-27T14:21:00.875Z"
+generated_at: "2026-12-27T14:22:19.585Z"
 status: "active"
 ---
 

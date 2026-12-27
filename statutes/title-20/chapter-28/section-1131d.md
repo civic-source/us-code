@@ -3,9 +3,9 @@ title: "Section 1131d - Report"
 usc_title: 20
 usc_section: "1131d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1131d"
-generated_at: "2026-12-27T14:20:47.203Z"
+generated_at: "2026-12-27T14:22:03.129Z"
 status: "active"
 ---
 

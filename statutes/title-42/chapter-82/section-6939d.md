@@ -3,9 +3,9 @@ title: "Section 6939d - Public vessels"
 usc_title: 42
 usc_section: "6939d"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6939d"
-generated_at: "2026-12-27T14:21:14.640Z"
+generated_at: "2026-12-27T14:22:35.969Z"
 status: "active"
 ---
 

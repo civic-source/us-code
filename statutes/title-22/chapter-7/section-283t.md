@@ -3,9 +3,9 @@ title: "Section 283t - Authorization to vote on proposed resolutions"
 usc_title: 22
 usc_section: "283t"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283t"
-generated_at: "2026-12-27T14:20:51.932Z"
+generated_at: "2026-12-27T14:22:09.799Z"
 status: "active"
 ---
 

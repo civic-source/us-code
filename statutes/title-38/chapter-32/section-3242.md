@@ -3,9 +3,9 @@ title: "Section 3242 - Vacant]"
 usc_title: 38
 usc_section: "3242"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3242"
-generated_at: "2026-12-27T14:21:04.935Z"
+generated_at: "2026-12-27T14:22:23.212Z"
 status: "active"
 ---
 

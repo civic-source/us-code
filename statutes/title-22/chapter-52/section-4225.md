@@ -3,9 +3,9 @@ title: "Section 4225 - Fiscal districts; establishment; district accounting and 
 usc_title: 22
 usc_section: "4225"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4225"
-generated_at: "2026-12-27T14:20:52.340Z"
+generated_at: "2026-12-27T14:22:10.190Z"
 status: "active"
 ---
 

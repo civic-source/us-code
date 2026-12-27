@@ -3,9 +3,9 @@ title: "Section 718t - Termination of State participation"
 usc_title: 16
 usc_section: "718t"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 718t"
-generated_at: "2026-12-27T14:20:45.744Z"
+generated_at: "2026-12-27T14:22:04.935Z"
 status: "active"
 ---
 

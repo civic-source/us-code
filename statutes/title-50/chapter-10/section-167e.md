@@ -3,9 +3,9 @@ title: "Section 167e - Intragovernmental cooperation"
 usc_title: 50
 usc_section: "167e"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 167e"
-generated_at: "2026-12-27T14:21:21.479Z"
+generated_at: "2026-12-27T14:22:38.639Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 256b - Limitation on prices of drugs purchased by covered entiti
 usc_title: 42
 usc_section: "256b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 256b"
-generated_at: "2026-12-27T14:21:12.940Z"
+generated_at: "2026-12-27T14:22:34.112Z"
 status: "active"
 ---
 

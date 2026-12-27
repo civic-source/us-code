@@ -3,9 +3,9 @@ title: "Section 624 - Repealed. Pub. L. 91–230, title VI, § 662(5), Apr. 13, 
 usc_title: 20
 usc_section: "624"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 624"
-generated_at: "2026-12-27T14:20:47.026Z"
+generated_at: "2026-12-27T14:22:02.926Z"
 status: "repealed"
 ---
 

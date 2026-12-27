@@ -3,9 +3,9 @@ title: "Section 142k - Library of Congress disbursing office; payroll processing
 usc_title: 2
 usc_section: "142k"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 142k"
-generated_at: "2026-12-27T14:20:26.949Z"
+generated_at: "2026-12-27T14:21:45.053Z"
 status: "active"
 ---
 

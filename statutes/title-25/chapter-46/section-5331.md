@@ -3,9 +3,9 @@ title: "Section 5331 - Contract disputes and claims"
 usc_title: 25
 usc_section: "5331"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5331"
-generated_at: "2026-12-27T14:20:50.594Z"
+generated_at: "2026-12-27T14:22:07.313Z"
 status: "active"
 ---
 

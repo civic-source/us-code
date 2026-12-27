@@ -3,9 +3,9 @@ title: "Section 1012 - Department of Housing and Urban Development transactions"
 usc_title: 18
 usc_section: "1012"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1012"
-generated_at: "2026-12-27T14:20:42.915Z"
+generated_at: "2026-12-27T14:22:01.703Z"
 status: "active"
 ---
 

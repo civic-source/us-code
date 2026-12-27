@@ -3,9 +3,9 @@ title: "Section 5753 - Disposal of forfeited, condemned, and abandoned tobacco p
 usc_title: 26
 usc_section: "5753"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5753"
-generated_at: "2026-12-27T14:20:58.498Z"
+generated_at: "2026-12-27T14:22:16.624Z"
 status: "active"
 ---
 

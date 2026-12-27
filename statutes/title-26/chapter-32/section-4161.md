@@ -3,9 +3,9 @@ title: "Section 4161 - Imposition of tax"
 usc_title: 26
 usc_section: "4161"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4161"
-generated_at: "2026-12-27T14:20:58.399Z"
+generated_at: "2026-12-27T14:22:16.520Z"
 status: "active"
 ---
 

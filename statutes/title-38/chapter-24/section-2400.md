@@ -3,9 +3,9 @@ title: "Section 2400 - Establishment of National Cemetery Administration; compos
 usc_title: 38
 usc_section: "2400"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2400"
-generated_at: "2026-12-27T14:21:04.904Z"
+generated_at: "2026-12-27T14:22:23.182Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6504 - Administration of reserve"
 usc_title: 42
 usc_section: "6504"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6504"
-generated_at: "2026-12-27T14:21:14.607Z"
+generated_at: "2026-12-27T14:22:35.935Z"
 status: "active"
 ---
 

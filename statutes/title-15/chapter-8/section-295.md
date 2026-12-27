@@ -3,9 +3,9 @@ title: "Section 295 - Standard of fineness of gold articles; deviation"
 usc_title: 15
 usc_section: "295"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 295"
-generated_at: "2026-12-27T14:20:39.107Z"
+generated_at: "2026-12-27T14:21:58.441Z"
 status: "active"
 ---
 

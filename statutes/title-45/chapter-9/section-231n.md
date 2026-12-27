@@ -3,9 +3,9 @@ title: "Section 231n - Railroad Retirement Account"
 usc_title: 45
 usc_section: "231n"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231n"
-generated_at: "2026-12-27T14:21:16.339Z"
+generated_at: "2026-12-27T14:22:29.228Z"
 status: "active"
 ---
 

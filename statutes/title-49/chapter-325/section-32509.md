@@ -3,9 +3,9 @@ title: "Section 32509 - Information and assistance from other departments, agenc
 usc_title: 49
 usc_section: "32509"
 chapter: 325
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 32509"
-generated_at: "2026-12-27T14:21:20.423Z"
+generated_at: "2026-12-27T14:22:41.766Z"
 status: "active"
 ---
 

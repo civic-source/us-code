@@ -3,9 +3,9 @@ title: "Section 15926 - Energy right-of-way corridors on Federal land"
 usc_title: 42
 usc_section: "15926"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15926"
-generated_at: "2026-12-27T14:21:15.070Z"
+generated_at: "2026-12-27T14:22:36.391Z"
 status: "active"
 ---
 

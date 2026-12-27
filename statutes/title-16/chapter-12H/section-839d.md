@@ -3,9 +3,9 @@ title: "Section 839d - Conservation and resource acquisition"
 usc_title: 16
 usc_section: "839d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 839d"
-generated_at: "2026-12-27T14:20:45.803Z"
+generated_at: "2026-12-27T14:22:04.995Z"
 status: "active"
 ---
 

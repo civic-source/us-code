@@ -3,9 +3,9 @@ title: "Section 1416 - Denial of certification of applications and of issuance, 
 usc_title: 30
 usc_section: "1416"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1416"
-generated_at: "2026-12-27T14:20:54.647Z"
+generated_at: "2026-12-27T14:22:11.982Z"
 status: "active"
 ---
 

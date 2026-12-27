@@ -3,9 +3,9 @@ title: "Section 2283a - Status report"
 usc_title: 33
 usc_section: "2283a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2283a"
-generated_at: "2026-12-27T14:21:00.886Z"
+generated_at: "2026-12-27T14:22:19.594Z"
 status: "active"
 ---
 

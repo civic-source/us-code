@@ -3,9 +3,9 @@ title: "Section 193 - Claims and rights under land laws not affected; rights-of-
 usc_title: 16
 usc_section: "193"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 193"
-generated_at: "2026-12-27T14:20:45.435Z"
+generated_at: "2026-12-27T14:22:04.624Z"
 status: "active"
 ---
 

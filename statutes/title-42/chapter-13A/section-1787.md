@@ -3,9 +3,9 @@ title: "Section 1787 - Repealed. Pub. L. 104–193, title VII, § 730, Aug. 22, 
 usc_title: 42
 usc_section: "1787"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1787"
-generated_at: "2026-12-27T14:21:14.142Z"
+generated_at: "2026-12-27T14:22:35.460Z"
 status: "repealed"
 ---
 

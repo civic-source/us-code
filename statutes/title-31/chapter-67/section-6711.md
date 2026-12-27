@@ -3,9 +3,9 @@ title: "Section 6711 - Prohibited discrimination"
 usc_title: 31
 usc_section: "6711"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6711"
-generated_at: "2026-12-27T14:21:01.586Z"
+generated_at: "2026-12-27T14:22:18.833Z"
 status: "active"
 ---
 

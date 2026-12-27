@@ -3,9 +3,9 @@ title: "Section 3906 - Cost-reimbursement contracts"
 usc_title: 41
 usc_section: "3906"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3906"
-generated_at: "2026-12-27T14:21:07.121Z"
+generated_at: "2026-12-27T14:22:28.306Z"
 status: "active"
 ---
 

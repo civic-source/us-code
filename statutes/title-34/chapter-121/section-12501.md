@@ -3,9 +3,9 @@ title: "Section 12501 - Grant for national resource center on workplace response
 usc_title: 34
 usc_section: "12501"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12501"
-generated_at: "2026-12-27T14:21:02.029Z"
+generated_at: "2026-12-27T14:22:20.116Z"
 status: "active"
 ---
 

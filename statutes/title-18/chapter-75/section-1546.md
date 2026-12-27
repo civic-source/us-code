@@ -3,9 +3,9 @@ title: "Section 1546 - Fraud and misuse of visas, permits, and other documents"
 usc_title: 18
 usc_section: "1546"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1546"
-generated_at: "2026-12-27T14:20:42.946Z"
+generated_at: "2026-12-27T14:22:01.732Z"
 status: "active"
 ---
 

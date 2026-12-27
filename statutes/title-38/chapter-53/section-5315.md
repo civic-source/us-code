@@ -3,9 +3,9 @@ title: "Section 5315 - Interest and administrative cost charges on delinquent pa
 usc_title: 38
 usc_section: "5315"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5315"
-generated_at: "2026-12-27T14:21:05.038Z"
+generated_at: "2026-12-27T14:22:23.318Z"
 status: "active"
 ---
 

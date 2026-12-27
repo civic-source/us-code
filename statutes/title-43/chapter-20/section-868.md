@@ -3,9 +3,9 @@ title: "Section 868 - Representation of Indian claimants in suits to determine r
 usc_title: 43
 usc_section: "868"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 868"
-generated_at: "2026-12-27T14:21:15.935Z"
+generated_at: "2026-12-27T14:22:28.985Z"
 status: "active"
 ---
 

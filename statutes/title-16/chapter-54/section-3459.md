@@ -3,9 +3,9 @@ title: "Section 3459 - Supplemental authority of the Secretary"
 usc_title: 16
 usc_section: "3459"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3459"
-generated_at: "2026-12-27T14:20:46.003Z"
+generated_at: "2026-12-27T14:22:05.218Z"
 status: "active"
 ---
 

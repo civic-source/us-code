@@ -3,9 +3,9 @@ title: "Section 542 - Definition of personal holding company"
 usc_title: 26
 usc_section: "542"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 542"
-generated_at: "2026-12-27T14:20:58.057Z"
+generated_at: "2026-12-27T14:22:16.176Z"
 status: "active"
 ---
 

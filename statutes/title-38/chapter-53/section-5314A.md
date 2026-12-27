@@ -3,9 +3,9 @@ title: "Section 5314A - Dispute of indebtedness"
 usc_title: 38
 usc_section: "5314A"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5314A"
-generated_at: "2026-12-27T14:21:05.037Z"
+generated_at: "2026-12-27T14:22:23.318Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1853 - Assistance to Yugoslavia"
 usc_title: 22
 usc_section: "1853"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1853"
-generated_at: "2026-12-27T14:20:52.019Z"
+generated_at: "2026-12-27T14:22:09.886Z"
 status: "active"
 ---
 

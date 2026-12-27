@@ -3,9 +3,9 @@ title: "Section 10108 - Navy Reserve: administration"
 usc_title: 10
 usc_section: "10108"
 chapter: 1003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10108"
-generated_at: "2026-12-27T14:20:35.865Z"
+generated_at: "2026-12-27T14:21:53.860Z"
 status: "active"
 ---
 

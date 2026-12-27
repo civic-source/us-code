@@ -3,9 +3,9 @@ title: "Section 683 - Tax on operation of hydraulic mines; “debris fund”; ad
 usc_title: 33
 usc_section: "683"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 683"
-generated_at: "2026-12-27T14:21:00.731Z"
+generated_at: "2026-12-27T14:22:19.418Z"
 status: "active"
 ---
 

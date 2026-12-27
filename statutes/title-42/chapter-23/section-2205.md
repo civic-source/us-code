@@ -3,9 +3,9 @@ title: "Section 2205 - Contract practices"
 usc_title: 42
 usc_section: "2205"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2205"
-generated_at: "2026-12-27T14:21:14.249Z"
+generated_at: "2026-12-27T14:22:35.570Z"
 status: "active"
 ---
 

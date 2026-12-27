@@ -3,9 +3,9 @@ title: "Section 180 - Repealed. Pub. L. 94–579, title VII, § 702, Oct. 21, 19
 usc_title: 43
 usc_section: "180"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 180"
-generated_at: "2026-12-27T14:21:15.871Z"
+generated_at: "2026-12-27T14:22:28.916Z"
 status: "repealed"
 ---
 

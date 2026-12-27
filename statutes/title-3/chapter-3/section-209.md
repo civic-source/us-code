@@ -3,9 +3,9 @@ title: "Section 209 - Repealed. Pub. L. 109–177, title VI, § 605(c), Mar. 9, 
 usc_title: 3
 usc_section: "209"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 209"
-generated_at: "2026-12-27T14:20:26.426Z"
+generated_at: "2026-12-27T14:21:44.501Z"
 status: "repealed"
 ---
 

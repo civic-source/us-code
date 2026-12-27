@@ -3,9 +3,9 @@ title: "Section 8616 - Collection, preservation, and display of captured flags"
 usc_title: 10
 usc_section: "8616"
 chapter: 861
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8616"
-generated_at: "2026-12-27T14:20:35.765Z"
+generated_at: "2026-12-27T14:21:53.761Z"
 status: "active"
 ---
 

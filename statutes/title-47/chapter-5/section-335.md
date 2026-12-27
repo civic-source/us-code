@@ -3,9 +3,9 @@ title: "Section 335 - Direct broadcast satellite service obligations"
 usc_title: 47
 usc_section: "335"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 335"
-generated_at: "2026-12-27T14:21:18.005Z"
+generated_at: "2026-12-27T14:22:39.364Z"
 status: "active"
 ---
 

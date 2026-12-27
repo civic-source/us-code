@@ -3,9 +3,9 @@ title: "Section 5 - Omitted"
 usc_title: 29
 usc_section: "5"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 5"
-generated_at: "2026-12-27T14:20:55.133Z"
+generated_at: "2026-12-27T14:22:13.186Z"
 status: "omitted"
 ---
 

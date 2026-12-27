@@ -3,9 +3,9 @@ title: "Section 6391 - Program purposes"
 usc_title: 20
 usc_section: "6391"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6391"
-generated_at: "2026-12-27T14:20:47.355Z"
+generated_at: "2026-12-27T14:22:03.284Z"
 status: "active"
 ---
 

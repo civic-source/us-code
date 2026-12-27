@@ -3,9 +3,9 @@ title: "Section 2067 - National Center on Homelessness Among Veterans"
 usc_title: 38
 usc_section: "2067"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 2067"
-generated_at: "2026-12-27T14:21:04.896Z"
+generated_at: "2026-12-27T14:22:23.174Z"
 status: "active"
 ---
 

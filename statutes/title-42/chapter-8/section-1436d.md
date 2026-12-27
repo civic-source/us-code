@@ -3,9 +3,9 @@ title: "Section 1436d - Consultation with affected areas in settlement of litiga
 usc_title: 42
 usc_section: "1436d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1436d"
-generated_at: "2026-12-27T14:21:13.998Z"
+generated_at: "2026-12-27T14:22:35.313Z"
 status: "active"
 ---
 

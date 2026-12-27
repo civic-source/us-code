@@ -3,9 +3,9 @@ title: "Section 1723 - State Digital Equity Capacity Grant Program"
 usc_title: 47
 usc_section: "1723"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1723"
-generated_at: "2026-12-27T14:21:18.077Z"
+generated_at: "2026-12-27T14:22:39.440Z"
 status: "active"
 ---
 

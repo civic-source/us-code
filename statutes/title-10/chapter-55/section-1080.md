@@ -3,9 +3,9 @@ title: "Section 1080 - Contracts for medical care for spouses and children: elec
 usc_title: 10
 usc_section: "1080"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1080"
-generated_at: "2026-12-27T14:20:35.081Z"
+generated_at: "2026-12-27T14:21:53.097Z"
 status: "active"
 ---
 

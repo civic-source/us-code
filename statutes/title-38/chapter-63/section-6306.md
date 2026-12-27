@@ -3,9 +3,9 @@ title: "Section 6306 - Use of other agencies"
 usc_title: 38
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 6306"
-generated_at: "2026-12-27T14:21:05.052Z"
+generated_at: "2026-12-27T14:22:23.333Z"
 status: "active"
 ---
 

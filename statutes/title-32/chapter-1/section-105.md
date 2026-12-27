@@ -3,9 +3,9 @@ title: "Section 105 - Inspection"
 usc_title: 32
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 105"
-generated_at: "2026-12-27T14:20:59.946Z"
+generated_at: "2026-12-27T14:22:18.266Z"
 status: "active"
 ---
 

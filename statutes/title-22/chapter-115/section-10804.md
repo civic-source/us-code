@@ -3,9 +3,9 @@ title: "Section 10804 - Imposition of sanctions with respect to other entities o
 usc_title: 22
 usc_section: "10804"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10804"
-generated_at: "2026-12-27T14:20:52.546Z"
+generated_at: "2026-12-27T14:22:10.391Z"
 status: "active"
 ---
 

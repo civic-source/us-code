@@ -3,9 +3,9 @@ title: "Section 1308 - Repealed. Pub. L. 105–362, title XIII, § 1302(b)(1), N
 usc_title: 5
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1308"
-generated_at: "2026-12-27T14:20:28.003Z"
+generated_at: "2026-12-27T14:21:46.124Z"
 status: "repealed"
 ---
 

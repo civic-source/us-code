@@ -3,9 +3,9 @@ title: "Section 801a - Congressional findings and declarations: psychotropic sub
 usc_title: 21
 usc_section: "801a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 801a"
-generated_at: "2026-12-27T14:20:49.480Z"
+generated_at: "2026-12-27T14:22:08.392Z"
 status: "active"
 ---
 

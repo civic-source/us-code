@@ -3,9 +3,9 @@ title: "Section 80c - Liaison between Securities and Exchange Commission and Sma
 usc_title: 15
 usc_section: "80c"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 80c"
-generated_at: "2026-12-27T14:20:39.081Z"
+generated_at: "2026-12-27T14:21:58.416Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21303 - Increased funding for formula grants authorized"
 usc_title: 34
 usc_section: "21303"
 chapter: 213
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21303"
-generated_at: "2026-12-27T14:21:02.066Z"
+generated_at: "2026-12-27T14:22:20.155Z"
 status: "active"
 ---
 

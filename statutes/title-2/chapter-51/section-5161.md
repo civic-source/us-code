@@ -3,9 +3,9 @@ title: "Section 5161 - Training and program development activities of Republican
 usc_title: 2
 usc_section: "5161"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5161"
-generated_at: "2026-12-27T14:20:27.098Z"
+generated_at: "2026-12-27T14:21:45.202Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 210 - Court review of wage orders in Puerto Rico and the Virgin 
 usc_title: 29
 usc_section: "210"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 210"
-generated_at: "2026-12-27T14:20:55.155Z"
+generated_at: "2026-12-27T14:22:13.204Z"
 status: "active"
 ---
 

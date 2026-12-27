@@ -3,9 +3,9 @@ title: "Section 302 - Administrator and Deputy Administrator"
 usc_title: 40
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 302"
-generated_at: "2026-12-27T14:21:05.556Z"
+generated_at: "2026-12-27T14:22:24.533Z"
 status: "active"
 ---
 

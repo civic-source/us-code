@@ -3,9 +3,9 @@ title: "Section 11331 - Responsibilities for Federal information systems standar
 usc_title: 40
 usc_section: "11331"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 11331"
-generated_at: "2026-12-27T14:21:05.641Z"
+generated_at: "2026-12-27T14:22:24.628Z"
 status: "active"
 ---
 

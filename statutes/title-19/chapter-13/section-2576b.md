@@ -3,9 +3,9 @@ title: "Section 2576b - Subpart definitions"
 usc_title: 19
 usc_section: "2576b"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2576b"
-generated_at: "2026-12-27T14:20:44.108Z"
+generated_at: "2026-12-27T14:22:00.986Z"
 status: "active"
 ---
 

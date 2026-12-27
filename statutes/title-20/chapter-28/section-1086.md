@@ -3,9 +3,9 @@ title: "Section 1086 - Delegation of functions"
 usc_title: 20
 usc_section: "1086"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1086"
-generated_at: "2026-12-27T14:20:47.133Z"
+generated_at: "2026-12-27T14:22:03.033Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 778 - Establishment of experiment stations; purpose of research"
 usc_title: 16
 usc_section: "778"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 778"
-generated_at: "2026-12-27T14:20:45.765Z"
+generated_at: "2026-12-27T14:22:04.957Z"
 status: "active"
 ---
 

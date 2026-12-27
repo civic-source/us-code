@@ -3,9 +3,9 @@ title: "Section 10671 - Grant authorization"
 usc_title: 34
 usc_section: "10671"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10671"
-generated_at: "2026-12-27T14:21:01.980Z"
+generated_at: "2026-12-27T14:22:20.070Z"
 status: "active"
 ---
 

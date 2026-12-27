@@ -3,9 +3,9 @@ title: "Section 254c - Extension of more favorable or less favorable treatment t
 usc_title: 22
 usc_section: "254c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 254c"
-generated_at: "2026-12-27T14:20:51.894Z"
+generated_at: "2026-12-27T14:22:09.766Z"
 status: "active"
 ---
 

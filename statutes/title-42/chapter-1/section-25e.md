@@ -3,9 +3,9 @@ title: "Section 25e - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 S
 usc_title: 42
 usc_section: "25e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 25e"
-generated_at: "2026-12-27T14:21:12.817Z"
+generated_at: "2026-12-27T14:22:33.883Z"
 status: "repealed"
 ---
 

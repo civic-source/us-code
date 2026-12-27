@@ -3,9 +3,9 @@ title: "Section 2155 - Retirement for physical disability after selection for pr
 usc_title: 14
 usc_section: "2155"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2155"
-generated_at: "2026-12-27T14:20:37.734Z"
+generated_at: "2026-12-27T14:21:55.420Z"
 status: "active"
 ---
 

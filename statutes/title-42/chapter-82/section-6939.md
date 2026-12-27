@@ -3,9 +3,9 @@ title: "Section 6939 - Domestic sewage"
 usc_title: 42
 usc_section: "6939"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6939"
-generated_at: "2026-12-27T14:21:14.639Z"
+generated_at: "2026-12-27T14:22:35.968Z"
 status: "active"
 ---
 

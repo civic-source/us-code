@@ -3,9 +3,9 @@ title: "Section 50a - Publication of information; national advisory committees"
 usc_title: 29
 usc_section: "50a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 50a"
-generated_at: "2026-12-27T14:20:55.141Z"
+generated_at: "2026-12-27T14:22:13.190Z"
 status: "active"
 ---
 

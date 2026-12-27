@@ -3,9 +3,9 @@ title: "Section 1695 - Stockholder’s derivative action"
 usc_title: 28
 usc_section: "1695"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1695"
-generated_at: "2026-12-27T14:20:54.276Z"
+generated_at: "2026-12-27T14:22:12.451Z"
 status: "active"
 ---
 

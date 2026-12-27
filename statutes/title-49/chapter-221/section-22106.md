@@ -3,9 +3,9 @@ title: "Section 22106 - Limitations on financial assistance"
 usc_title: 49
 usc_section: "22106"
 chapter: 221
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 22106"
-generated_at: "2026-12-27T14:21:20.317Z"
+generated_at: "2026-12-27T14:22:41.658Z"
 status: "active"
 ---
 

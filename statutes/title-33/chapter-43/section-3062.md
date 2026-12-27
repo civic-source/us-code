@@ -3,9 +3,9 @@ title: "Section 3062 - Relative rank of officers when serving with Army, Navy, o
 usc_title: 33
 usc_section: "3062"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3062"
-generated_at: "2026-12-27T14:21:00.925Z"
+generated_at: "2026-12-27T14:22:19.634Z"
 status: "active"
 ---
 

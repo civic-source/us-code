@@ -3,9 +3,9 @@ title: "Section 1009 - Adjustments of monthly basic pay"
 usc_title: 37
 usc_section: "1009"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 1009"
-generated_at: "2026-12-27T14:21:03.474Z"
+generated_at: "2026-12-27T14:22:22.113Z"
 status: "active"
 ---
 

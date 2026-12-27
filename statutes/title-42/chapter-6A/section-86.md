@@ -3,9 +3,9 @@ title: "Section 86 - GAO report"
 usc_title: 42
 usc_section: "86"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 86"
-generated_at: "2026-12-27T14:21:13.229Z"
+generated_at: "2026-12-27T14:22:34.515Z"
 status: "active"
 ---
 

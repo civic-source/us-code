@@ -3,9 +3,9 @@ title: "Section 174 - Repealed. June 30, 1949, ch. 288, title VI, § 602(a)(20),
 usc_title: 24
 usc_section: "174"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 174"
-generated_at: "2026-12-27T14:20:48.762Z"
+generated_at: "2026-12-27T14:22:06.646Z"
 status: "repealed"
 ---
 

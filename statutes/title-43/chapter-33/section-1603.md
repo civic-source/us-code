@@ -3,9 +3,9 @@ title: "Section 1603 - Declaration of settlement"
 usc_title: 43
 usc_section: "1603"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1603"
-generated_at: "2026-12-27T14:21:15.978Z"
+generated_at: "2026-12-27T14:22:29.035Z"
 status: "active"
 ---
 

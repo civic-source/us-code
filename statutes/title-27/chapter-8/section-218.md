@@ -3,9 +3,9 @@ title: "Section 218 - Civil penalties"
 usc_title: 27
 usc_section: "218"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 218"
-generated_at: "2026-12-27T14:20:54.376Z"
+generated_at: "2026-12-27T14:22:11.562Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3441 - Transfers from Department of Health, Education, and Welfa
 usc_title: 20
 usc_section: "3441"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3441"
-generated_at: "2026-12-27T14:20:47.299Z"
+generated_at: "2026-12-27T14:22:03.229Z"
 status: "active"
 ---
 

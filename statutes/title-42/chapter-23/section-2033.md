@@ -3,9 +3,9 @@ title: "Section 2033 - Principal office"
 usc_title: 42
 usc_section: "2033"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2033"
-generated_at: "2026-12-27T14:21:14.225Z"
+generated_at: "2026-12-27T14:22:35.546Z"
 status: "active"
 ---
 

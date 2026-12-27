@@ -3,9 +3,9 @@ title: "Section 330a - Report requirement; form; information; time of submission
 usc_title: 15
 usc_section: "330a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 330a"
-generated_at: "2026-12-27T14:20:39.112Z"
+generated_at: "2026-12-27T14:21:58.446Z"
 status: "active"
 ---
 

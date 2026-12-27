@@ -3,9 +3,9 @@ title: "Section 1644 - Forestry and rangeland competitive research grants"
 usc_title: 16
 usc_section: "1644"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1644"
-generated_at: "2026-12-27T14:20:45.921Z"
+generated_at: "2026-12-27T14:22:05.118Z"
 status: "active"
 ---
 

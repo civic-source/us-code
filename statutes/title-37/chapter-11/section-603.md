@@ -3,9 +3,9 @@ title: "Section 603 - Regulations"
 usc_title: 37
 usc_section: "603"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 603"
-generated_at: "2026-12-27T14:21:03.464Z"
+generated_at: "2026-12-27T14:22:22.106Z"
 status: "active"
 ---
 

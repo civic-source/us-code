@@ -3,9 +3,9 @@ title: "Section 10452 - Grants to Indian tribal governments"
 usc_title: 34
 usc_section: "10452"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10452"
-generated_at: "2026-12-27T14:21:01.965Z"
+generated_at: "2026-12-27T14:22:20.055Z"
 status: "active"
 ---
 

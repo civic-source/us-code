@@ -3,9 +3,9 @@ title: "Section 13526 - Uncosted obligations"
 usc_title: 42
 usc_section: "13526"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13526"
-generated_at: "2026-12-27T14:21:15.035Z"
+generated_at: "2026-12-27T14:22:36.355Z"
 status: "active"
 ---
 

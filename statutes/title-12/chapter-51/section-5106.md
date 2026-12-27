@@ -3,9 +3,9 @@ title: "Section 5106 - System of registration administration by Federal agencies
 usc_title: 12
 usc_section: "5106"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5106"
-generated_at: "2026-12-27T14:20:41.055Z"
+generated_at: "2026-12-27T14:21:57.156Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6104 - Holidays; daily, hourly, and piece-work basis employees"
 usc_title: 5
 usc_section: "6104"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6104"
-generated_at: "2026-12-27T14:20:28.179Z"
+generated_at: "2026-12-27T14:21:46.299Z"
 status: "active"
 ---
 

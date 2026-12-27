@@ -3,9 +3,9 @@ title: "Section 8927 - Expanded broadcasting in countries of the former Soviet U
 usc_title: 22
 usc_section: "8927"
 chapter: 96
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8927"
-generated_at: "2026-12-27T14:20:52.497Z"
+generated_at: "2026-12-27T14:22:10.343Z"
 status: "active"
 ---
 

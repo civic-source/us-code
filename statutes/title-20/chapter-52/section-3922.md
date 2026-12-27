@@ -3,9 +3,9 @@ title: "Section 3922 - Participation of teachers from private schools"
 usc_title: 20
 usc_section: "3922"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3922"
-generated_at: "2026-12-27T14:20:47.310Z"
+generated_at: "2026-12-27T14:22:03.237Z"
 status: "active"
 ---
 

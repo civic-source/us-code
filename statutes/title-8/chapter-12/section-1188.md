@@ -3,9 +3,9 @@ title: "Section 1188 - Admission of temporary H–2A workers"
 usc_title: 8
 usc_section: "1188"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1188"
-generated_at: "2026-12-27T14:20:30.330Z"
+generated_at: "2026-12-27T14:21:50.390Z"
 status: "active"
 ---
 

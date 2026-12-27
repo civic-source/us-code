@@ -3,9 +3,9 @@ title: "Section 3907 - Use of member’s facilities"
 usc_title: 14
 usc_section: "3907"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3907"
-generated_at: "2026-12-27T14:20:37.760Z"
+generated_at: "2026-12-27T14:21:55.447Z"
 status: "active"
 ---
 

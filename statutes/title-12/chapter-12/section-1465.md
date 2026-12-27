@@ -3,9 +3,9 @@ title: "Section 1465 - State law preemption standards for Federal savings associ
 usc_title: 12
 usc_section: "1465"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1465"
-generated_at: "2026-12-27T14:20:40.700Z"
+generated_at: "2026-12-27T14:21:56.804Z"
 status: "active"
 ---
 

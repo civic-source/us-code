@@ -3,9 +3,9 @@ title: "Section 208 - Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A), 
 usc_title: 29
 usc_section: "208"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 208"
-generated_at: "2026-12-27T14:20:55.154Z"
+generated_at: "2026-12-27T14:22:13.204Z"
 status: "repealed"
 ---
 

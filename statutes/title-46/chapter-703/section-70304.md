@@ -3,9 +3,9 @@ title: "Section 70304 - Travel advisories on security at foreign ports"
 usc_title: 46
 usc_section: "70304"
 chapter: 703
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70304"
-generated_at: "2026-12-27T14:21:19.050Z"
+generated_at: "2026-12-27T14:22:40.362Z"
 status: "active"
 ---
 

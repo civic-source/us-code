@@ -3,9 +3,9 @@ title: "Section 0 - Training and technical assistance"
 usc_title: 29
 usc_section: "0"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 0"
-generated_at: "2026-12-27T14:20:55.209Z"
+generated_at: "2026-12-27T14:22:13.264Z"
 status: "active"
 ---
 

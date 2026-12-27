@@ -3,9 +3,9 @@ title: "Section 5305c - Advisory group"
 usc_title: 16
 usc_section: "5305c"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5305c"
-generated_at: "2026-12-27T14:20:46.065Z"
+generated_at: "2026-12-27T14:22:05.283Z"
 status: "active"
 ---
 

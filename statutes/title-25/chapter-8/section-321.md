@@ -3,9 +3,9 @@ title: "Section 321 - Rights-of-way for pipe lines"
 usc_title: 25
 usc_section: "321"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 321"
-generated_at: "2026-12-27T14:20:50.414Z"
+generated_at: "2026-12-27T14:22:07.129Z"
 status: "active"
 ---
 

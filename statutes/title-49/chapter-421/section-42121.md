@@ -3,9 +3,9 @@ title: "Section 42121 - Protection of employees providing air safety information
 usc_title: 49
 usc_section: "42121"
 chapter: 421
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 42121"
-generated_at: "2026-12-27T14:21:20.519Z"
+generated_at: "2026-12-27T14:22:41.864Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 327 - Application for grant by department or agency"
 usc_title: 25
 usc_section: "327"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 327"
-generated_at: "2026-12-27T14:20:50.414Z"
+generated_at: "2026-12-27T14:22:07.130Z"
 status: "active"
 ---
 

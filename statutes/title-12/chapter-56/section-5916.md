@@ -3,9 +3,9 @@ title: "Section 5916 - Exception for foreign payment stablecoin issuers and reci
 usc_title: 12
 usc_section: "5916"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5916"
-generated_at: "2026-12-27T14:20:41.106Z"
+generated_at: "2026-12-27T14:21:57.209Z"
 status: "active"
 ---
 

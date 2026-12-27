@@ -3,9 +3,9 @@ title: "Section 1893 - Repealed. Pub. L. 93–608, § 1(1), Jan. 2, 1975, 88 Sta
 usc_title: 42
 usc_section: "1893"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1893"
-generated_at: "2026-12-27T14:21:14.175Z"
+generated_at: "2026-12-27T14:22:35.493Z"
 status: "repealed"
 ---
 

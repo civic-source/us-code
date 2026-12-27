@@ -3,9 +3,9 @@ title: "Section 8575 - Definitions"
 usc_title: 22
 usc_section: "8575"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 8575"
-generated_at: "2026-12-27T14:20:52.478Z"
+generated_at: "2026-12-27T14:22:10.327Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2032 - Annuities for former spouses"
 usc_title: 50
 usc_section: "2032"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2032"
-generated_at: "2026-12-27T14:21:21.572Z"
+generated_at: "2026-12-27T14:22:38.738Z"
 status: "active"
 ---
 

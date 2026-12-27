@@ -3,9 +3,9 @@ title: "Section 2298 - Relocation allowances"
 usc_title: 19
 usc_section: "2298"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2298"
-generated_at: "2026-12-27T14:20:44.067Z"
+generated_at: "2026-12-27T14:22:00.945Z"
 status: "active"
 ---
 

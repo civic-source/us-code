@@ -3,9 +3,9 @@ title: "Section 673 - Consideration of application for permanent change of stati
 usc_title: 10
 usc_section: "673"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 673"
-generated_at: "2026-12-27T14:20:34.932Z"
+generated_at: "2026-12-27T14:21:52.954Z"
 status: "active"
 ---
 

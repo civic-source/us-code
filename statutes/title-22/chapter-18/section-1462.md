@@ -3,9 +3,9 @@ title: "Section 1462 - Policies governing information activities"
 usc_title: 22
 usc_section: "1462"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1462"
-generated_at: "2026-12-27T14:20:51.993Z"
+generated_at: "2026-12-27T14:22:09.861Z"
 status: "active"
 ---
 

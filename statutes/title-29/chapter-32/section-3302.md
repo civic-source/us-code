@@ -3,9 +3,9 @@ title: "Section 3302 - State distribution of funds; matching requirement"
 usc_title: 29
 usc_section: "3302"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3302"
-generated_at: "2026-12-27T14:20:55.375Z"
+generated_at: "2026-12-27T14:22:13.440Z"
 status: "active"
 ---
 

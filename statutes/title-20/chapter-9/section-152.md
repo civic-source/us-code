@@ -3,9 +3,9 @@ title: "Section 152 - Omitted"
 usc_title: 20
 usc_section: "152"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 152"
-generated_at: "2026-12-27T14:20:47.018Z"
+generated_at: "2026-12-27T14:22:02.918Z"
 status: "omitted"
 ---
 

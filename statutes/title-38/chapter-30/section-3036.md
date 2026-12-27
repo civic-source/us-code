@@ -3,9 +3,9 @@ title: "Section 3036 - Repealed. Pub. L. 112–154, title IV, § 402(b)(1), Aug.
 usc_title: 38
 usc_section: "3036"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3036"
-generated_at: "2026-12-27T14:21:04.925Z"
+generated_at: "2026-12-27T14:22:23.202Z"
 status: "repealed"
 ---
 

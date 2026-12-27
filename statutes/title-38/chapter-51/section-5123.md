@@ -3,9 +3,9 @@ title: "Section 5123 - Rounding down of pension rates"
 usc_title: 38
 usc_section: "5123"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5123"
-generated_at: "2026-12-27T14:21:05.032Z"
+generated_at: "2026-12-27T14:22:23.313Z"
 status: "active"
 ---
 

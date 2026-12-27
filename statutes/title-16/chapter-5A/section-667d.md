@@ -3,9 +3,9 @@ title: "Section 667d - Reports to Congress"
 usc_title: 16
 usc_section: "667d"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 667d"
-generated_at: "2026-12-27T14:20:45.708Z"
+generated_at: "2026-12-27T14:22:04.899Z"
 status: "active"
 ---
 

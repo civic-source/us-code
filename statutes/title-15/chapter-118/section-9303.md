@@ -3,9 +3,9 @@ title: "Section 9303 - Agency activities in support of sustainable chemistry"
 usc_title: 15
 usc_section: "9303"
 chapter: 118
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9303"
-generated_at: "2026-12-27T14:20:39.555Z"
+generated_at: "2026-12-27T14:21:58.875Z"
 status: "active"
 ---
 

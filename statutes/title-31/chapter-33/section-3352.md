@@ -3,9 +3,9 @@ title: "Section 3352 - Estimates of improper payments and reports on actions to 
 usc_title: 31
 usc_section: "3352"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3352"
-generated_at: "2026-12-27T14:21:01.494Z"
+generated_at: "2026-12-27T14:22:18.743Z"
 status: "active"
 ---
 

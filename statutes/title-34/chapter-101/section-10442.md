@@ -3,9 +3,9 @@ title: "Section 10442 - Establishment of Office on Violence Against Women"
 usc_title: 34
 usc_section: "10442"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10442"
-generated_at: "2026-12-27T14:21:01.962Z"
+generated_at: "2026-12-27T14:22:20.052Z"
 status: "active"
 ---
 

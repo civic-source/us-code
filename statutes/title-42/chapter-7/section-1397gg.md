@@ -3,9 +3,9 @@ title: "Section 1397gg - Strategic objectives and performance goals; plan admini
 usc_title: 42
 usc_section: "1397gg"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397gg"
-generated_at: "2026-12-27T14:21:13.989Z"
+generated_at: "2026-12-27T14:22:35.305Z"
 status: "active"
 ---
 

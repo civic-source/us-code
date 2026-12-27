@@ -3,9 +3,9 @@ title: "Section 281d - Establishment; notice in Federal Register; administration
 usc_title: 16
 usc_section: "281d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 281d"
-generated_at: "2026-12-27T14:20:45.447Z"
+generated_at: "2026-12-27T14:22:04.639Z"
 status: "active"
 ---
 

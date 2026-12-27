@@ -3,9 +3,9 @@ title: "Section 794f - Establishment of standards for accessible medical diagnos
 usc_title: 29
 usc_section: "794f"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 794f"
-generated_at: "2026-12-27T14:20:55.203Z"
+generated_at: "2026-12-27T14:22:13.257Z"
 status: "active"
 ---
 

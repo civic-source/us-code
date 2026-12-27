@@ -3,9 +3,9 @@ title: "Section 8478 - Mixed-funded athletic and recreational extracurricular pr
 usc_title: 10
 usc_section: "8478"
 chapter: 853
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8478"
-generated_at: "2026-12-27T14:20:35.757Z"
+generated_at: "2026-12-27T14:21:53.753Z"
 status: "active"
 ---
 

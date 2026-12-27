@@ -3,9 +3,9 @@ title: "Section 207 - Seal"
 usc_title: 39
 usc_section: "207"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 207"
-generated_at: "2026-12-27T14:21:05.288Z"
+generated_at: "2026-12-27T14:22:24.256Z"
 status: "active"
 ---
 

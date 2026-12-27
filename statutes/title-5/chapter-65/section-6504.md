@@ -3,9 +3,9 @@ title: "Section 6504 - Policy and support"
 usc_title: 5
 usc_section: "6504"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6504"
-generated_at: "2026-12-27T14:20:28.193Z"
+generated_at: "2026-12-27T14:21:46.315Z"
 status: "active"
 ---
 

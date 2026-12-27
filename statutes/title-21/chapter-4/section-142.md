@@ -3,9 +3,9 @@ title: "Section 142 - Milk or cream when unfit for importation"
 usc_title: 21
 usc_section: "142"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 142"
-generated_at: "2026-12-27T14:20:49.301Z"
+generated_at: "2026-12-27T14:22:08.213Z"
 status: "active"
 ---
 

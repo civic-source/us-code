@@ -3,9 +3,9 @@ title: "Section 973 - Application for indemnity agreements"
 usc_title: 20
 usc_section: "973"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 973"
-generated_at: "2026-12-27T14:20:47.046Z"
+generated_at: "2026-12-27T14:22:02.947Z"
 status: "active"
 ---
 

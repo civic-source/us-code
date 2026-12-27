@@ -3,9 +3,9 @@ title: "Section 3302 - Requirements for purchase of property and services pursua
 usc_title: 41
 usc_section: "3302"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 3302"
-generated_at: "2026-12-27T14:21:07.113Z"
+generated_at: "2026-12-27T14:22:28.298Z"
 status: "active"
 ---
 

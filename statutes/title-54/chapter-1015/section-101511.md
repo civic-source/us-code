@@ -3,9 +3,9 @@ title: "Section 101511 - Authority of Secretary"
 usc_title: 54
 usc_section: "101511"
 chapter: 1015
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101511"
-generated_at: "2026-12-27T14:21:23.467Z"
+generated_at: "2026-12-27T14:22:43.570Z"
 status: "active"
 ---
 

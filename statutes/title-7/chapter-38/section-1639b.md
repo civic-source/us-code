@@ -3,9 +3,9 @@ title: "Section 1639b - Establishment of national bioengineered food disclosure 
 usc_title: 7
 usc_section: "1639b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1639b"
-generated_at: "2026-12-27T14:20:31.705Z"
+generated_at: "2026-12-27T14:21:49.393Z"
 status: "active"
 ---
 

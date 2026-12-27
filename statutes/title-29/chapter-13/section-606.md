@@ -3,9 +3,9 @@ title: "Section 606 - Repealed. Pub. L. 97–306, title III, § 311, Oct. 14, 19
 usc_title: 29
 usc_section: "606"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 606"
-generated_at: "2026-12-27T14:20:55.169Z"
+generated_at: "2026-12-27T14:22:13.223Z"
 status: "repealed"
 ---
 

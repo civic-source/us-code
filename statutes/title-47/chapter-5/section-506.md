@@ -3,9 +3,9 @@ title: "Section 506 - Repealed. Pub. L. 96–507, § 1, Dec. 8, 1980, 94 Stat. 2
 usc_title: 47
 usc_section: "506"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 506"
-generated_at: "2026-12-27T14:21:18.023Z"
+generated_at: "2026-12-27T14:22:39.387Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 565 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 20
 usc_title: 29
 usc_section: "565"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 565"
-generated_at: "2026-12-27T14:20:55.169Z"
+generated_at: "2026-12-27T14:22:13.219Z"
 status: "repealed"
 ---
 

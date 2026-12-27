@@ -3,9 +3,9 @@ title: "Section 20909 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "20909"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 20909"
-generated_at: "2026-12-27T14:21:03.857Z"
+generated_at: "2026-12-27T14:22:21.692Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1761d - Supervisory committee; powers and duties; suspension of 
 usc_title: 12
 usc_section: "1761d"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1761d"
-generated_at: "2026-12-27T14:20:40.820Z"
+generated_at: "2026-12-27T14:21:56.923Z"
 status: "active"
 ---
 

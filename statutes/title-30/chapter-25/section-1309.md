@@ -3,9 +3,9 @@ title: "Section 1309 - Certification and training of blasters"
 usc_title: 30
 usc_section: "1309"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1309"
-generated_at: "2026-12-27T14:20:54.643Z"
+generated_at: "2026-12-27T14:22:11.979Z"
 status: "active"
 ---
 

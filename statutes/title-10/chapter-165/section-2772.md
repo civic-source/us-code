@@ -3,9 +3,9 @@ title: "Section 2772 - Share of fines and forfeitures to benefit Armed Forces Re
 usc_title: 10
 usc_section: "2772"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2772"
-generated_at: "2026-12-27T14:20:35.416Z"
+generated_at: "2026-12-27T14:21:53.419Z"
 status: "active"
 ---
 

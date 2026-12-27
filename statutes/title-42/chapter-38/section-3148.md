@@ -3,9 +3,9 @@ title: "Section 3148 - Investment priorities"
 usc_title: 42
 usc_section: "3148"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3148"
-generated_at: "2026-12-27T14:21:14.352Z"
+generated_at: "2026-12-27T14:22:35.677Z"
 status: "active"
 ---
 

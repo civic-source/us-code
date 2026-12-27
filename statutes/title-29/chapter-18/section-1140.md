@@ -3,9 +3,9 @@ title: "Section 1140 - Interference with protected rights"
 usc_title: 29
 usc_section: "1140"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1140"
-generated_at: "2026-12-27T14:20:55.276Z"
+generated_at: "2026-12-27T14:22:13.323Z"
 status: "active"
 ---
 

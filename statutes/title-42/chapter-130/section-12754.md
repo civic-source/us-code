@@ -3,9 +3,9 @@ title: "Section 12754 - Limitation on jurisdictions under court order"
 usc_title: 42
 usc_section: "12754"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12754"
-generated_at: "2026-12-27T14:21:15.004Z"
+generated_at: "2026-12-27T14:22:36.324Z"
 status: "active"
 ---
 

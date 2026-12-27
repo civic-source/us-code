@@ -3,9 +3,9 @@ title: "Section 6907 - Cooperation in carrying out convention"
 usc_title: 16
 usc_section: "6907"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6907"
-generated_at: "2026-12-27T14:20:46.103Z"
+generated_at: "2026-12-27T14:22:05.316Z"
 status: "active"
 ---
 

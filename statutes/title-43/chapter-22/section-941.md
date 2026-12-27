@@ -3,9 +3,9 @@ title: "Section 941 - Railroad stations on rights of way granted"
 usc_title: 43
 usc_section: "941"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 941"
-generated_at: "2026-12-27T14:21:15.939Z"
+generated_at: "2026-12-27T14:22:28.993Z"
 status: "active"
 ---
 

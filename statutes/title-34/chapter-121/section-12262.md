@@ -3,9 +3,9 @@ title: "Section 12262 - Requirements"
 usc_title: 34
 usc_section: "12262"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12262"
-generated_at: "2026-12-27T14:21:02.015Z"
+generated_at: "2026-12-27T14:22:20.104Z"
 status: "active"
 ---
 

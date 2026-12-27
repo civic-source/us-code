@@ -3,9 +3,9 @@ title: "Section 21 - Repealed. June 12, 1948, ch. 450, § 4, 62 Stat. 380"
 usc_title: 24
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 21"
-generated_at: "2026-12-27T14:20:48.758Z"
+generated_at: "2026-12-27T14:22:06.642Z"
 status: "repealed"
 ---
 

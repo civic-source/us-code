@@ -3,9 +3,9 @@ title: "Section 2267a - Watershed and river basin assessments"
 usc_title: 33
 usc_section: "2267a"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2267a"
-generated_at: "2026-12-27T14:21:00.879Z"
+generated_at: "2026-12-27T14:22:19.587Z"
 status: "active"
 ---
 

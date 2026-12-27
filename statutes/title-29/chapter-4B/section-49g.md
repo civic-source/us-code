@@ -3,9 +3,9 @@ title: "Section 49g - State plans"
 usc_title: 29
 usc_section: "49g"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 49g"
-generated_at: "2026-12-27T14:20:55.134Z"
+generated_at: "2026-12-27T14:22:13.187Z"
 status: "active"
 ---
 

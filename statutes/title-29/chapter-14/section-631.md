@@ -3,9 +3,9 @@ title: "Section 631 - Age limits"
 usc_title: 29
 usc_section: "631"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 631"
-generated_at: "2026-12-27T14:20:55.176Z"
+generated_at: "2026-12-27T14:22:13.228Z"
 status: "active"
 ---
 

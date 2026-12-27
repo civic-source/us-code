@@ -3,9 +3,9 @@ title: "Section 48 - Animal crushing"
 usc_title: 18
 usc_section: "48"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 48"
-generated_at: "2026-12-27T14:20:42.837Z"
+generated_at: "2026-12-27T14:22:01.627Z"
 status: "active"
 ---
 

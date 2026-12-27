@@ -3,9 +3,9 @@ title: "Section 128 - Authorization of appropriations for partial support of ope
 usc_title: 20
 usc_section: "128"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 128"
-generated_at: "2026-12-27T14:20:47.018Z"
+generated_at: "2026-12-27T14:22:02.918Z"
 status: "active"
 ---
 

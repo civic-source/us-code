@@ -3,9 +3,9 @@ title: "Section 415 - Rights and protections under the Worker Adjustment and Ret
 usc_title: 3
 usc_section: "415"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 415"
-generated_at: "2026-12-27T14:20:26.436Z"
+generated_at: "2026-12-27T14:21:44.509Z"
 status: "active"
 ---
 

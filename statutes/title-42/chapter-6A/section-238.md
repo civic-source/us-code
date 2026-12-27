@@ -3,9 +3,9 @@ title: "Section 238 - Gifts for benefit of Service"
 usc_title: 42
 usc_section: "238"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 238"
-generated_at: "2026-12-27T14:21:12.858Z"
+generated_at: "2026-12-27T14:22:33.966Z"
 status: "active"
 ---
 

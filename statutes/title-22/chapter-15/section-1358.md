@@ -3,9 +3,9 @@ title: "Section 1358 - Rights of third countries"
 usc_title: 22
 usc_section: "1358"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1358"
-generated_at: "2026-12-27T14:20:51.987Z"
+generated_at: "2026-12-27T14:22:09.855Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6205 - Establishment of the International Broadcasting Advisory 
 usc_title: 22
 usc_section: "6205"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6205"
-generated_at: "2026-12-27T14:20:52.395Z"
+generated_at: "2026-12-27T14:22:10.243Z"
 status: "active"
 ---
 

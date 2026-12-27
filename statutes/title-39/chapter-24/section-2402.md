@@ -3,9 +3,9 @@ title: "Section 2402 - Annual report"
 usc_title: 39
 usc_section: "2402"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 2402"
-generated_at: "2026-12-27T14:21:05.300Z"
+generated_at: "2026-12-27T14:22:24.268Z"
 status: "active"
 ---
 

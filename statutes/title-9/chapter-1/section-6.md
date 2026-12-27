@@ -3,9 +3,9 @@ title: "Section 6 - Application heard as motion"
 usc_title: 9
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 6"
-generated_at: "2026-12-27T14:20:32.287Z"
+generated_at: "2026-12-27T14:21:47.608Z"
 status: "active"
 ---
 

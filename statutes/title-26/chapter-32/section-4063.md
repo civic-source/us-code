@@ -3,9 +3,9 @@ title: "Section 4063 - Repealed. Pub. L. 98–369, div. A, title VII, § 735(a)(
 usc_title: 26
 usc_section: "4063"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4063"
-generated_at: "2026-12-27T14:20:58.388Z"
+generated_at: "2026-12-27T14:22:16.509Z"
 status: "repealed"
 ---
 

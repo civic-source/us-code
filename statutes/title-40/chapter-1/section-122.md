@@ -3,9 +3,9 @@ title: "Section 122 - Prohibition on sex discrimination"
 usc_title: 40
 usc_section: "122"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 122"
-generated_at: "2026-12-27T14:21:05.554Z"
+generated_at: "2026-12-27T14:22:24.532Z"
 status: "active"
 ---
 

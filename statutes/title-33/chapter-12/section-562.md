@@ -3,9 +3,9 @@ title: "Section 562 - Channel depths and dimensions defined"
 usc_title: 33
 usc_section: "562"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 562"
-generated_at: "2026-12-27T14:21:00.718Z"
+generated_at: "2026-12-27T14:22:19.404Z"
 status: "active"
 ---
 

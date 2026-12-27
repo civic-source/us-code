@@ -3,9 +3,9 @@ title: "Section 3571 - Subsidies enforcement"
 usc_title: 19
 usc_section: "3571"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3571"
-generated_at: "2026-12-27T14:20:44.143Z"
+generated_at: "2026-12-27T14:22:01.019Z"
 status: "active"
 ---
 

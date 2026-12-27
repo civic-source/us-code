@@ -3,9 +3,9 @@ title: "Section 10465 - Definitions and grant conditions"
 usc_title: 34
 usc_section: "10465"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10465"
-generated_at: "2026-12-27T14:21:01.968Z"
+generated_at: "2026-12-27T14:22:20.058Z"
 status: "active"
 ---
 

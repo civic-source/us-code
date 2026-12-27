@@ -3,9 +3,9 @@ title: "Section 6757 - Report by the Association"
 usc_title: 15
 usc_section: "6757"
 chapter: 93
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6757"
-generated_at: "2026-12-27T14:20:39.494Z"
+generated_at: "2026-12-27T14:21:58.813Z"
 status: "active"
 ---
 

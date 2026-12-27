@@ -3,9 +3,9 @@ title: "Section 1693 - Congressional findings and declaration of purpose"
 usc_title: 15
 usc_section: "1693"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1693"
-generated_at: "2026-12-27T14:20:39.347Z"
+generated_at: "2026-12-27T14:21:58.668Z"
 status: "active"
 ---
 

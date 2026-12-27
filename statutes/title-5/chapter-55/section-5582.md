@@ -3,9 +3,9 @@ title: "Section 5582 - Designation of beneficiary; order of precedence"
 usc_title: 5
 usc_section: "5582"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5582"
-generated_at: "2026-12-27T14:20:28.150Z"
+generated_at: "2026-12-27T14:21:46.269Z"
 status: "active"
 ---
 

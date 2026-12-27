@@ -3,9 +3,9 @@ title: "Section 50134 - Use of excess intercontinental ballistic missiles"
 usc_title: 51
 usc_section: "50134"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50134"
-generated_at: "2026-12-27T14:21:23.154Z"
+generated_at: "2026-12-27T14:22:43.775Z"
 status: "active"
 ---
 

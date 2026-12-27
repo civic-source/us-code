@@ -3,9 +3,9 @@ title: "Section 21105 - Limitations on duty hours of dispatching service employe
 usc_title: 49
 usc_section: "21105"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 21105"
-generated_at: "2026-12-27T14:21:20.312Z"
+generated_at: "2026-12-27T14:22:41.653Z"
 status: "active"
 ---
 

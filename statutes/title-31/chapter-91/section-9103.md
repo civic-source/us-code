@@ -3,9 +3,9 @@ title: "Section 9103 - Budgets of wholly owned Government corporations"
 usc_title: 31
 usc_section: "9103"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9103"
-generated_at: "2026-12-27T14:21:01.596Z"
+generated_at: "2026-12-27T14:22:18.842Z"
 status: "active"
 ---
 

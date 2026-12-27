@@ -3,9 +3,9 @@ title: "Section 26 - Establishment of standards"
 usc_title: 42
 usc_section: "26"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 26"
-generated_at: "2026-12-27T14:21:13.699Z"
+generated_at: "2026-12-27T14:22:35.022Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 136 - Energy conservation subsidies provided by public utilities
 usc_title: 26
 usc_section: "136"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 136"
-generated_at: "2026-12-27T14:20:57.743Z"
+generated_at: "2026-12-27T14:22:15.843Z"
 status: "active"
 ---
 

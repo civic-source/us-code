@@ -3,9 +3,9 @@ title: "Section 467n - Recovery of dam modification costs required for safety pu
 usc_title: 33
 usc_section: "467n"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 467n"
-generated_at: "2026-12-27T14:21:00.710Z"
+generated_at: "2026-12-27T14:22:19.396Z"
 status: "active"
 ---
 

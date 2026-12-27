@@ -3,9 +3,9 @@ title: "Section 16634 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 St
 usc_title: 42
 usc_section: "16634"
 chapter: 150
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16634"
-generated_at: "2026-12-27T14:21:15.115Z"
+generated_at: "2026-12-27T14:22:36.437Z"
 status: "repealed"
 ---
 

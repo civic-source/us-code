@@ -3,9 +3,9 @@ title: "Section 3812 - Nonapplicability of certain laws"
 usc_title: 50
 usc_section: "3812"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3812"
-generated_at: "2026-12-27T14:21:21.723Z"
+generated_at: "2026-12-27T14:22:38.897Z"
 status: "active"
 ---
 

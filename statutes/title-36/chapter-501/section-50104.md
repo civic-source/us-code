@@ -3,9 +3,9 @@ title: "Section 50104 - Membership"
 usc_title: 36
 usc_section: "50104"
 chapter: 501
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 50104"
-generated_at: "2026-12-27T14:21:03.886Z"
+generated_at: "2026-12-27T14:22:21.725Z"
 status: "active"
 ---
 

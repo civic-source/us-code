@@ -3,9 +3,9 @@ title: "Section 20217 - Action on reports of selection boards for promotion to b
 usc_title: 10
 usc_section: "20217"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20217"
-generated_at: "2026-12-27T14:20:35.937Z"
+generated_at: "2026-12-27T14:21:53.928Z"
 status: "active"
 ---
 

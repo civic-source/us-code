@@ -3,9 +3,9 @@ title: "Section 58c - Transferred"
 usc_title: 2
 usc_section: "58c"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 58c"
-generated_at: "2026-12-27T14:20:26.926Z"
+generated_at: "2026-12-27T14:21:45.036Z"
 status: "transferred"
 ---
 

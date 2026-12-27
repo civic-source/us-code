@@ -3,9 +3,9 @@ title: "Section 441 - Establishment"
 usc_title: 10
 usc_section: "441"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 441"
-generated_at: "2026-12-27T14:20:34.875Z"
+generated_at: "2026-12-27T14:21:52.900Z"
 status: "active"
 ---
 

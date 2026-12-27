@@ -3,9 +3,9 @@ title: "Section 269A - Personal service corporations formed or availed of to avo
 usc_title: 26
 usc_section: "269A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 269A"
-generated_at: "2026-12-27T14:20:57.864Z"
+generated_at: "2026-12-27T14:22:15.974Z"
 status: "active"
 ---
 

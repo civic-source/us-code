@@ -3,9 +3,9 @@ title: "Section 8461 - Authority of the Office of Personnel Management"
 usc_title: 5
 usc_section: "8461"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8461"
-generated_at: "2026-12-27T14:20:28.301Z"
+generated_at: "2026-12-27T14:21:46.421Z"
 status: "active"
 ---
 

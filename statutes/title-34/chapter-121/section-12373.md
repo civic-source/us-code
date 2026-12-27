@@ -3,9 +3,9 @@ title: "Section 12373 - Cooperation in developing programs in making grants unde
 usc_title: 34
 usc_section: "12373"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12373"
-generated_at: "2026-12-27T14:21:02.023Z"
+generated_at: "2026-12-27T14:22:20.110Z"
 status: "active"
 ---
 

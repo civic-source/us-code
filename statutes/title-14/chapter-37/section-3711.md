@@ -3,9 +3,9 @@ title: "Section 3711 - Appointment or wartime promotion; retention of grade upon
 usc_title: 14
 usc_section: "3711"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 3711"
-generated_at: "2026-12-27T14:20:37.755Z"
+generated_at: "2026-12-27T14:21:55.442Z"
 status: "active"
 ---
 

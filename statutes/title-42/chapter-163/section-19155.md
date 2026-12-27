@@ -3,9 +3,9 @@ title: "Section 19155 - Cultural and institutional barriers to expanding the aca
 usc_title: 42
 usc_section: "19155"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19155"
-generated_at: "2026-12-27T14:21:15.198Z"
+generated_at: "2026-12-27T14:22:36.522Z"
 status: "active"
 ---
 

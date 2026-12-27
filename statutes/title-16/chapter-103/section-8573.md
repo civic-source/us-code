@@ -3,9 +3,9 @@ title: "Section 8573 - Interagency report on special recreation permits for unde
 usc_title: 16
 usc_section: "8573"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8573"
-generated_at: "2026-12-27T14:20:46.126Z"
+generated_at: "2026-12-27T14:22:05.342Z"
 status: "active"
 ---
 

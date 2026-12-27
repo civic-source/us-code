@@ -3,9 +3,9 @@ title: "Section 58101 - Operating in domestic intercoastal or coastwise service"
 usc_title: 46
 usc_section: "58101"
 chapter: 581
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 58101"
-generated_at: "2026-12-27T14:21:19.027Z"
+generated_at: "2026-12-27T14:22:40.342Z"
 status: "active"
 ---
 

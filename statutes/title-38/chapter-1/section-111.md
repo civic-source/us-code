@@ -3,9 +3,9 @@ title: "Section 111 - Payments or allowances for beneficiary travel"
 usc_title: 38
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 111"
-generated_at: "2026-12-27T14:21:04.726Z"
+generated_at: "2026-12-27T14:22:22.985Z"
 status: "active"
 ---
 

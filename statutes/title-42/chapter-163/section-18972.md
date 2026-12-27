@@ -3,9 +3,9 @@ title: "Section 18972 - Promoting domestic production of technologies developed 
 usc_title: 42
 usc_section: "18972"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18972"
-generated_at: "2026-12-27T14:21:15.187Z"
+generated_at: "2026-12-27T14:22:36.510Z"
 status: "active"
 ---
 

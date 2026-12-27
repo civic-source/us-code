@@ -3,9 +3,9 @@ title: "Section 3545 - Civil action to recover money"
 usc_title: 31
 usc_section: "3545"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3545"
-generated_at: "2026-12-27T14:21:01.507Z"
+generated_at: "2026-12-27T14:22:18.753Z"
 status: "active"
 ---
 

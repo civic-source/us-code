@@ -3,9 +3,9 @@ title: "Section 4723 - Regional coordination"
 usc_title: 16
 usc_section: "4723"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4723"
-generated_at: "2026-12-27T14:20:46.054Z"
+generated_at: "2026-12-27T14:22:05.272Z"
 status: "active"
 ---
 

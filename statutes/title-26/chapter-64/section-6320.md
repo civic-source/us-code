@@ -3,9 +3,9 @@ title: "Section 6320 - Notice and opportunity for hearing upon filing of notice 
 usc_title: 26
 usc_section: "6320"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6320"
-generated_at: "2026-12-27T14:20:58.578Z"
+generated_at: "2026-12-27T14:22:16.704Z"
 status: "active"
 ---
 

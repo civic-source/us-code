@@ -3,9 +3,9 @@ title: "Section 5306 - Allocation and distribution of funds"
 usc_title: 42
 usc_section: "5306"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5306"
-generated_at: "2026-12-27T14:21:14.522Z"
+generated_at: "2026-12-27T14:22:35.849Z"
 status: "active"
 ---
 

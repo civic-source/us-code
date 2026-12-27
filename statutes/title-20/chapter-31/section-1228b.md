@@ -3,9 +3,9 @@ title: "Section 1228b - Coordination"
 usc_title: 20
 usc_section: "1228b"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1228b"
-generated_at: "2026-12-27T14:20:47.231Z"
+generated_at: "2026-12-27T14:22:03.155Z"
 status: "active"
 ---
 

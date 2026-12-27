@@ -3,9 +3,9 @@ title: "Section 883d - Improvement of methods, instruments, and equipments; inve
 usc_title: 33
 usc_section: "883d"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 883d"
-generated_at: "2026-12-27T14:21:00.756Z"
+generated_at: "2026-12-27T14:22:19.443Z"
 status: "active"
 ---
 

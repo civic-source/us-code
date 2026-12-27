@@ -3,9 +3,9 @@ title: "Section 8784 - Assignment of payments"
 usc_title: 7
 usc_section: "8784"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8784"
-generated_at: "2026-12-27T14:20:32.131Z"
+generated_at: "2026-12-27T14:21:49.725Z"
 status: "active"
 ---
 

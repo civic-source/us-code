@@ -3,9 +3,9 @@ title: "Section 3133 - Authorization of positions; authority for appointment"
 usc_title: 5
 usc_section: "3133"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3133"
-generated_at: "2026-12-27T14:20:28.026Z"
+generated_at: "2026-12-27T14:21:46.145Z"
 status: "active"
 ---
 

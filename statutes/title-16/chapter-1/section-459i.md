@@ -3,9 +3,9 @@ title: "Section 459i - Cumberland Island National Seashore; establishment; bound
 usc_title: 16
 usc_section: "459i"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 459i"
-generated_at: "2026-12-27T14:20:45.569Z"
+generated_at: "2026-12-27T14:22:04.757Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2641 - Applicable rate"
 usc_title: 26
 usc_section: "2641"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 2641"
-generated_at: "2026-12-27T14:20:58.303Z"
+generated_at: "2026-12-27T14:22:16.438Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 777n - Repealed. Pub. L. 114–94, div. A, title X, § 10001(g)(
 usc_title: 16
 usc_section: "777n"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 777n"
-generated_at: "2026-12-27T14:20:45.765Z"
+generated_at: "2026-12-27T14:22:04.957Z"
 status: "repealed"
 ---
 

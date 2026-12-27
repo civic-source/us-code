@@ -3,9 +3,9 @@ title: "Section 12339 - Repealed. Pub. L. 103–252, title IV, § 401(b)(1), May
 usc_title: 42
 usc_section: "12339"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12339"
-generated_at: "2026-12-27T14:21:14.956Z"
+generated_at: "2026-12-27T14:22:36.276Z"
 status: "repealed"
 ---
 

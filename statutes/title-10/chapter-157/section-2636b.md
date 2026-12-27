@@ -3,9 +3,9 @@ title: "Section 2636b - Responsibilities for oversight of personal property tran
 usc_title: 10
 usc_section: "2636b"
 chapter: 157
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2636b"
-generated_at: "2026-12-27T14:20:35.363Z"
+generated_at: "2026-12-27T14:21:53.366Z"
 status: "active"
 ---
 

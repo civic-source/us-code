@@ -3,9 +3,9 @@ title: "Section 1362 - Liability for termination of single-employer plans under 
 usc_title: 29
 usc_section: "1362"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1362"
-generated_at: "2026-12-27T14:20:55.311Z"
+generated_at: "2026-12-27T14:22:13.372Z"
 status: "active"
 ---
 

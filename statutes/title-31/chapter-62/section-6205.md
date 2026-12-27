@@ -3,9 +3,9 @@ title: "Section 6205 - Availability of information"
 usc_title: 31
 usc_section: "6205"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6205"
-generated_at: "2026-12-27T14:21:01.579Z"
+generated_at: "2026-12-27T14:22:18.826Z"
 status: "active"
 ---
 

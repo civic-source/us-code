@@ -3,9 +3,9 @@ title: "Section 3161 - Time limits and exclusions"
 usc_title: 18
 usc_section: "3161"
 chapter: 208
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3161"
-generated_at: "2026-12-27T14:20:43.034Z"
+generated_at: "2026-12-27T14:22:01.818Z"
 status: "active"
 ---
 

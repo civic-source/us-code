@@ -3,9 +3,9 @@ title: "Section 2440 - Repealed. Pub. L. 104–295, § 17, Oct. 11, 1996, 110 St
 usc_title: 19
 usc_section: "2440"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2440"
-generated_at: "2026-12-27T14:20:44.094Z"
+generated_at: "2026-12-27T14:22:00.970Z"
 status: "repealed"
 ---
 

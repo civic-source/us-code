@@ -3,9 +3,9 @@ title: "Section 263a - International Criminal Police Organization"
 usc_title: 22
 usc_section: "263a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 263a"
-generated_at: "2026-12-27T14:20:51.914Z"
+generated_at: "2026-12-27T14:22:09.784Z"
 status: "active"
 ---
 

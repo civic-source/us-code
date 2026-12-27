@@ -3,9 +3,9 @@ title: "Section 2655b - Diplomatic presence overseas"
 usc_title: 22
 usc_section: "2655b"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2655b"
-generated_at: "2026-12-27T14:20:52.210Z"
+generated_at: "2026-12-27T14:22:10.059Z"
 status: "active"
 ---
 

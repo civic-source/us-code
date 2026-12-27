@@ -3,9 +3,9 @@ title: "Section 287r - Authorization of appropriations; payment of expenses"
 usc_title: 22
 usc_section: "287r"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 287r"
-generated_at: "2026-12-27T14:20:51.956Z"
+generated_at: "2026-12-27T14:22:09.824Z"
 status: "active"
 ---
 

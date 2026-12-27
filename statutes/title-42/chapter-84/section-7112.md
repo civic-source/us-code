@@ -3,9 +3,9 @@ title: "Section 7112 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "7112"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7112"
-generated_at: "2026-12-27T14:21:14.656Z"
+generated_at: "2026-12-27T14:22:35.986Z"
 status: "active"
 ---
 

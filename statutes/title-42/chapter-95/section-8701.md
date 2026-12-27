@@ -3,9 +3,9 @@ title: "Section 8701 - Omitted"
 usc_title: 42
 usc_section: "8701"
 chapter: 95
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8701"
-generated_at: "2026-12-27T14:21:14.811Z"
+generated_at: "2026-12-27T14:22:36.128Z"
 status: "omitted"
 ---
 

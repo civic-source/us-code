@@ -3,9 +3,9 @@ title: "Section 292b - Limitations on individual insured loans and on loan insur
 usc_title: 42
 usc_section: "292b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292b"
-generated_at: "2026-12-27T14:21:13.080Z"
+generated_at: "2026-12-27T14:22:34.364Z"
 status: "active"
 ---
 

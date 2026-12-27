@@ -3,9 +3,9 @@ title: "Section 25 - Special use permits"
 usc_title: 16
 usc_section: "25"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 25"
-generated_at: "2026-12-27T14:20:45.627Z"
+generated_at: "2026-12-27T14:22:04.816Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 568g - Omitted"
 usc_title: 16
 usc_section: "568g"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 568g"
-generated_at: "2026-12-27T14:20:45.682Z"
+generated_at: "2026-12-27T14:22:04.873Z"
 status: "omitted"
 ---
 

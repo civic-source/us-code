@@ -3,9 +3,9 @@ title: "Section 3232 - Duration; limitations"
 usc_title: 38
 usc_section: "3232"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3232"
-generated_at: "2026-12-27T14:21:04.934Z"
+generated_at: "2026-12-27T14:22:23.211Z"
 status: "active"
 ---
 

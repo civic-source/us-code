@@ -3,9 +3,9 @@ title: "Section 1395a - Free choice by patient guaranteed"
 usc_title: 42
 usc_section: "1395a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395a"
-generated_at: "2026-12-27T14:21:13.565Z"
+generated_at: "2026-12-27T14:22:34.858Z"
 status: "active"
 ---
 

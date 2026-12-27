@@ -3,9 +3,9 @@ title: "Section 6113 - Duties of the Superintendent of the Supreme Court Buildin
 usc_title: 40
 usc_section: "6113"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6113"
-generated_at: "2026-12-27T14:21:05.611Z"
+generated_at: "2026-12-27T14:22:24.593Z"
 status: "active"
 ---
 

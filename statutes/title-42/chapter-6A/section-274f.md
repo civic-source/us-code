@@ -3,9 +3,9 @@ title: "Section 274f - Reimbursement of travel and subsistence expenses incurred
 usc_title: 42
 usc_section: "274f"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 274f"
-generated_at: "2026-12-27T14:21:12.958Z"
+generated_at: "2026-12-27T14:22:34.141Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14515 - Discharge or retirement for age"
 usc_title: 10
 usc_section: "14515"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14515"
-generated_at: "2026-12-27T14:20:35.918Z"
+generated_at: "2026-12-27T14:21:53.912Z"
 status: "active"
 ---
 

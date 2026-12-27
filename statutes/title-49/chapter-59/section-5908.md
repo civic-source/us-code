@@ -3,9 +3,9 @@ title: "Section 5908 - Relationship to other laws"
 usc_title: 49
 usc_section: "5908"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5908"
-generated_at: "2026-12-27T14:21:20.246Z"
+generated_at: "2026-12-27T14:22:41.587Z"
 status: "active"
 ---
 

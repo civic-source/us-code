@@ -3,9 +3,9 @@ title: "Section 65 - Repealed. Pub. L. 86–230, § 8, Sept. 8, 1959, 73 Stat. 4
 usc_title: 12
 usc_section: "65"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 65"
-generated_at: "2026-12-27T14:20:40.609Z"
+generated_at: "2026-12-27T14:21:56.712Z"
 status: "repealed"
 ---
 

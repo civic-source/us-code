@@ -3,9 +3,9 @@ title: "Section 6364 - Operation of battery recharging stations in parking areas
 usc_title: 42
 usc_section: "6364"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6364"
-generated_at: "2026-12-27T14:21:14.600Z"
+generated_at: "2026-12-27T14:22:35.928Z"
 status: "active"
 ---
 

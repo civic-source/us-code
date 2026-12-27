@@ -3,9 +3,9 @@ title: "Section 1659 - Attack to plunder vessel"
 usc_title: 18
 usc_section: "1659"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1659"
-generated_at: "2026-12-27T14:20:42.949Z"
+generated_at: "2026-12-27T14:22:01.735Z"
 status: "active"
 ---
 

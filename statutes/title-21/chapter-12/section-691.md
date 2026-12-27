@@ -3,9 +3,9 @@ title: "Section 691 - Omitted"
 usc_title: 21
 usc_section: "691"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 691"
-generated_at: "2026-12-27T14:20:49.477Z"
+generated_at: "2026-12-27T14:22:08.388Z"
 status: "omitted"
 ---
 

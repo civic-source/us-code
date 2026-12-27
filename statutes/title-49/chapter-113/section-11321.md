@@ -3,9 +3,9 @@ title: "Section 11321 - Scope of authority"
 usc_title: 49
 usc_section: "11321"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11321"
-generated_at: "2026-12-27T14:21:20.261Z"
+generated_at: "2026-12-27T14:22:41.604Z"
 status: "active"
 ---
 

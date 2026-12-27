@@ -3,9 +3,9 @@ title: "Section 2323 - Technical assistance to private entities"
 usc_title: 33
 usc_section: "2323"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2323"
-generated_at: "2026-12-27T14:21:00.893Z"
+generated_at: "2026-12-27T14:22:19.602Z"
 status: "active"
 ---
 

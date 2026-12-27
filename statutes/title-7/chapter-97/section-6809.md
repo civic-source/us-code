@@ -3,9 +3,9 @@ title: "Section 6809 - Investigations and power to subpoena"
 usc_title: 7
 usc_section: "6809"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6809"
-generated_at: "2026-12-27T14:20:32.051Z"
+generated_at: "2026-12-27T14:21:49.644Z"
 status: "active"
 ---
 

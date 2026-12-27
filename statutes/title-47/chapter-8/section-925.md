@@ -3,9 +3,9 @@ title: "Section 925 - Distribution of frequencies by Commission"
 usc_title: 47
 usc_section: "925"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 925"
-generated_at: "2026-12-27T14:21:18.054Z"
+generated_at: "2026-12-27T14:22:39.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3337 - Consultations and certifications"
 usc_title: 42
 usc_section: "3337"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3337"
-generated_at: "2026-12-27T14:21:14.361Z"
+generated_at: "2026-12-27T14:22:35.685Z"
 status: "active"
 ---
 

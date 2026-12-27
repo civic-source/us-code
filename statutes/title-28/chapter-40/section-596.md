@@ -3,9 +3,9 @@ title: "Section 596 - Removal of an independent counsel; termination of office"
 usc_title: 28
 usc_section: "596"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 596"
-generated_at: "2026-12-27T14:20:54.223Z"
+generated_at: "2026-12-27T14:22:12.398Z"
 status: "active"
 ---
 

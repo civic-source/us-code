@@ -3,9 +3,9 @@ title: "Section 6265 - Use of probabilistic risk assessment to ensure nuclear sa
 usc_title: 10
 usc_section: "6265"
 chapter: 606
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6265"
-generated_at: "2026-12-27T14:20:35.635Z"
+generated_at: "2026-12-27T14:21:53.633Z"
 status: "active"
 ---
 

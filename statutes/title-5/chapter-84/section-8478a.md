@@ -3,9 +3,9 @@ title: "Section 8478a - Investigative authority"
 usc_title: 5
 usc_section: "8478a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8478a"
-generated_at: "2026-12-27T14:20:28.307Z"
+generated_at: "2026-12-27T14:21:46.426Z"
 status: "active"
 ---
 

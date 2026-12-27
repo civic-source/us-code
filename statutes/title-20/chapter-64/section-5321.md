@@ -3,9 +3,9 @@ title: "Section 5321 - Repealed. Pub. L. 103–382, title III, § 391(l), Oct. 2
 usc_title: 20
 usc_section: "5321"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5321"
-generated_at: "2026-12-27T14:20:47.328Z"
+generated_at: "2026-12-27T14:22:03.256Z"
 status: "repealed"
 ---
 

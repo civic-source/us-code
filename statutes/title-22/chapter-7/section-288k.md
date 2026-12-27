@@ -3,9 +3,9 @@ title: "Section 288k - Extension of certain privileges, exemptions, and immuniti
 usc_title: 22
 usc_section: "288k"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 288k"
-generated_at: "2026-12-27T14:20:51.958Z"
+generated_at: "2026-12-27T14:22:09.827Z"
 status: "active"
 ---
 

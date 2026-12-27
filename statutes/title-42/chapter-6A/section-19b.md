@@ -3,9 +3,9 @@ title: "Section 19b - Information on prescription drugs"
 usc_title: 42
 usc_section: "19b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19b"
-generated_at: "2026-12-27T14:21:13.237Z"
+generated_at: "2026-12-27T14:22:34.524Z"
 status: "active"
 ---
 

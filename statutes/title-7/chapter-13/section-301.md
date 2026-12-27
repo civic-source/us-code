@@ -3,9 +3,9 @@ title: "Section 301 - Land grant aid of colleges"
 usc_title: 7
 usc_section: "301"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 301"
-generated_at: "2026-12-27T14:20:31.548Z"
+generated_at: "2026-12-27T14:21:49.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1743 - Awards to recognize members of the acquisition workforce"
 usc_title: 10
 usc_section: "1743"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1743"
-generated_at: "2026-12-27T14:20:35.223Z"
+generated_at: "2026-12-27T14:21:53.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1507 - Recommendation of status of death"
 usc_title: 10
 usc_section: "1507"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1507"
-generated_at: "2026-12-27T14:20:35.181Z"
+generated_at: "2026-12-27T14:21:53.190Z"
 status: "active"
 ---
 

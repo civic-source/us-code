@@ -3,9 +3,9 @@ title: "Section 467 - Deposits of gold coin, gold certificates, and Special Draw
 usc_title: 12
 usc_section: "467"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 467"
-generated_at: "2026-12-27T14:20:40.646Z"
+generated_at: "2026-12-27T14:21:56.749Z"
 status: "active"
 ---
 

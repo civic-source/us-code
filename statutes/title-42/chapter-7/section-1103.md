@@ -3,9 +3,9 @@ title: "Section 1103 - Amounts transferred to State accounts"
 usc_title: 42
 usc_section: "1103"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1103"
-generated_at: "2026-12-27T14:21:13.468Z"
+generated_at: "2026-12-27T14:22:34.758Z"
 status: "active"
 ---
 

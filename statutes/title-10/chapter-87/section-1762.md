@@ -3,9 +3,9 @@ title: "Section 1762 - Demonstration project relating to certain acquisition per
 usc_title: 10
 usc_section: "1762"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1762"
-generated_at: "2026-12-27T14:20:35.225Z"
+generated_at: "2026-12-27T14:21:53.231Z"
 status: "active"
 ---
 

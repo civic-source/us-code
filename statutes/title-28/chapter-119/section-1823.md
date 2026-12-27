@@ -3,9 +3,9 @@ title: "Section 1823 - Repealed. Pub. L. 91–563, § 5(a), Dec. 19, 1970, 84 St
 usc_title: 28
 usc_section: "1823"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1823"
-generated_at: "2026-12-27T14:20:54.280Z"
+generated_at: "2026-12-27T14:22:12.456Z"
 status: "repealed"
 ---
 

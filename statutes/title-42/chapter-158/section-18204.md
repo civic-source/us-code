@@ -3,9 +3,9 @@ title: "Section 18204 - Appropriations"
 usc_title: 42
 usc_section: "18204"
 chapter: 158
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18204"
-generated_at: "2026-12-27T14:21:15.164Z"
+generated_at: "2026-12-27T14:22:36.486Z"
 status: "active"
 ---
 

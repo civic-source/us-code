@@ -3,9 +3,9 @@ title: "Section 50502 - Launch voucher demonstration program"
 usc_title: 51
 usc_section: "50502"
 chapter: 505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50502"
-generated_at: "2026-12-27T14:21:23.155Z"
+generated_at: "2026-12-27T14:22:43.776Z"
 status: "active"
 ---
 

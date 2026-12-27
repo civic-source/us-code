@@ -3,9 +3,9 @@ title: "Section 1375c - Protections, remedies, and limitations on issuance for A
 usc_title: 8
 usc_section: "1375c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1375c"
-generated_at: "2026-12-27T14:20:30.382Z"
+generated_at: "2026-12-27T14:21:50.445Z"
 status: "active"
 ---
 

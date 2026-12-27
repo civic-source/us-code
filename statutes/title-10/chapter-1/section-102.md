@@ -3,9 +3,9 @@ title: "Section 102 - Effect of certain amendments on conforming changes to tabl
 usc_title: 10
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:34.728Z"
+generated_at: "2026-12-27T14:21:52.742Z"
 status: "active"
 ---
 

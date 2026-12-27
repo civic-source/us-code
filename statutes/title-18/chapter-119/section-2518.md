@@ -3,9 +3,9 @@ title: "Section 2518 - Procedure for interception of wire, oral, or electronic c
 usc_title: 18
 usc_section: "2518"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2518"
-generated_at: "2026-12-27T14:20:43.010Z"
+generated_at: "2026-12-27T14:22:01.796Z"
 status: "active"
 ---
 

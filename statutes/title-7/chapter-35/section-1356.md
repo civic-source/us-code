@@ -3,9 +3,9 @@ title: "Section 1356 - Repealed. Pub. L. 97–98, title VI, § 601, Dec. 22, 198
 usc_title: 7
 usc_section: "1356"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1356"
-generated_at: "2026-12-27T14:20:31.628Z"
+generated_at: "2026-12-27T14:21:49.318Z"
 status: "repealed"
 ---
 

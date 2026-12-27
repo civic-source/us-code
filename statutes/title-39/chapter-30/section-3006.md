@@ -3,9 +3,9 @@ title: "Section 3006 - Repealed. Pub. L. 106–168, title I, § 105(b)(1), Dec. 
 usc_title: 39
 usc_section: "3006"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3006"
-generated_at: "2026-12-27T14:21:05.303Z"
+generated_at: "2026-12-27T14:22:24.271Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8164 - Authority for disposition of leased property"
 usc_title: 38
 usc_section: "8164"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 8164"
-generated_at: "2026-12-27T14:21:05.123Z"
+generated_at: "2026-12-27T14:22:23.407Z"
 status: "active"
 ---
 

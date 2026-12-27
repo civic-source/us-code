@@ -3,9 +3,9 @@ title: "Section 1165 - Disposal of Federal property on Pribilof Islands"
 usc_title: 16
 usc_section: "1165"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1165"
-generated_at: "2026-12-27T14:20:45.844Z"
+generated_at: "2026-12-27T14:22:05.038Z"
 status: "active"
 ---
 

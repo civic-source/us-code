@@ -3,9 +3,9 @@ title: "Section 390c - Water reservoirs; interests of States and local agencies 
 usc_title: 43
 usc_section: "390c"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390c"
-generated_at: "2026-12-27T14:21:15.889Z"
+generated_at: "2026-12-27T14:22:28.932Z"
 status: "active"
 ---
 

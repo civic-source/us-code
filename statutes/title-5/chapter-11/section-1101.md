@@ -3,9 +3,9 @@ title: "Section 1101 - Office of Personnel Management"
 usc_title: 5
 usc_section: "1101"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1101"
-generated_at: "2026-12-27T14:20:27.989Z"
+generated_at: "2026-12-27T14:21:46.113Z"
 status: "active"
 ---
 

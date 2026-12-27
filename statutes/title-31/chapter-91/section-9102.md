@@ -3,9 +3,9 @@ title: "Section 9102 - Establishing and acquiring corporations"
 usc_title: 31
 usc_section: "9102"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 9102"
-generated_at: "2026-12-27T14:21:01.595Z"
+generated_at: "2026-12-27T14:22:18.842Z"
 status: "active"
 ---
 

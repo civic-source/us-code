@@ -3,9 +3,9 @@ title: "Section 18502 - Reserve components: supplies, services, and facilities"
 usc_title: 10
 usc_section: "18502"
 chapter: 1805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18502"
-generated_at: "2026-12-27T14:20:35.933Z"
+generated_at: "2026-12-27T14:21:53.926Z"
 status: "active"
 ---
 

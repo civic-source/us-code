@@ -3,9 +3,9 @@ title: "Section 2815a - Stormwater management, shoreline erosion control, and wa
 usc_title: 10
 usc_section: "2815a"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2815a"
-generated_at: "2026-12-27T14:20:35.431Z"
+generated_at: "2026-12-27T14:21:53.433Z"
 status: "active"
 ---
 

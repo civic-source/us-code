@@ -3,9 +3,9 @@ title: "Section 2391 - Repealed. Pub. L. 103–322, title XXXIII, § 330004(13),
 usc_title: 18
 usc_section: "2391"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2391"
-generated_at: "2026-12-27T14:20:43.003Z"
+generated_at: "2026-12-27T14:22:01.789Z"
 status: "repealed"
 ---
 

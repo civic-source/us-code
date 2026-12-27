@@ -3,9 +3,9 @@ title: "Section 223 - Forfeiture of vessels owned by citizens of insurrectionary
 usc_title: 50
 usc_section: "223"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 223"
-generated_at: "2026-12-27T14:21:21.483Z"
+generated_at: "2026-12-27T14:22:38.643Z"
 status: "active"
 ---
 

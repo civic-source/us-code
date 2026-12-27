@@ -3,9 +3,9 @@ title: "Section 601 - Purposes"
 usc_title: 40
 usc_section: "601"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 601"
-generated_at: "2026-12-27T14:21:05.578Z"
+generated_at: "2026-12-27T14:22:24.558Z"
 status: "active"
 ---
 

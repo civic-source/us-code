@@ -3,9 +3,9 @@ title: "Section 926A - Interstate transportation of firearms"
 usc_title: 18
 usc_section: "926A"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 926A"
-generated_at: "2026-12-27T14:20:42.904Z"
+generated_at: "2026-12-27T14:22:01.693Z"
 status: "active"
 ---
 

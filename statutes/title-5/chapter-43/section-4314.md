@@ -3,9 +3,9 @@ title: "Section 4314 - Ratings for performance appraisals"
 usc_title: 5
 usc_section: "4314"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4314"
-generated_at: "2026-12-27T14:20:28.068Z"
+generated_at: "2026-12-27T14:21:46.188Z"
 status: "active"
 ---
 

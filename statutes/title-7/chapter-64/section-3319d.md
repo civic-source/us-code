@@ -3,9 +3,9 @@ title: "Section 3319d - Supplemental and alternative crops"
 usc_title: 7
 usc_section: "3319d"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3319d"
-generated_at: "2026-12-27T14:20:31.891Z"
+generated_at: "2026-12-27T14:21:49.580Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2803 - Trial and interim franchises"
 usc_title: 15
 usc_section: "2803"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2803"
-generated_at: "2026-12-27T14:20:39.416Z"
+generated_at: "2026-12-27T14:21:58.737Z"
 status: "active"
 ---
 

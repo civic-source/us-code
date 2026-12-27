@@ -3,9 +3,9 @@ title: "Section 3802 - Payment"
 usc_title: 10
 usc_section: "3802"
 chapter: 277
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3802"
-generated_at: "2026-12-27T14:20:35.512Z"
+generated_at: "2026-12-27T14:21:53.514Z"
 status: "active"
 ---
 

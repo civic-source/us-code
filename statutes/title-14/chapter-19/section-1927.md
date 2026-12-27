@@ -3,9 +3,9 @@ title: "Section 1927 - Cadets; initial clothing allowance"
 usc_title: 14
 usc_section: "1927"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 1927"
-generated_at: "2026-12-27T14:20:37.725Z"
+generated_at: "2026-12-27T14:21:55.411Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 360i - Records and reports on devices"
 usc_title: 21
 usc_section: "360i"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 360i"
-generated_at: "2026-12-27T14:20:49.386Z"
+generated_at: "2026-12-27T14:22:08.296Z"
 status: "active"
 ---
 

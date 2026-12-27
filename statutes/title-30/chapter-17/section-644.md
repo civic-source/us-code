@@ -3,9 +3,9 @@ title: "Section 644 - Advice and assistance by Government departments and agenci
 usc_title: 30
 usc_section: "644"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 644"
-generated_at: "2026-12-27T14:20:54.599Z"
+generated_at: "2026-12-27T14:22:11.937Z"
 status: "active"
 ---
 

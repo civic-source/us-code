@@ -3,9 +3,9 @@ title: "Section 3830 - Repealed. Pub. L. 113–79, title II, § 2701, Feb. 7, 20
 usc_title: 16
 usc_section: "3830"
 chapter: 58
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3830"
-generated_at: "2026-12-27T14:20:46.017Z"
+generated_at: "2026-12-27T14:22:05.232Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3502 - Interagency Working Group on Ocean and Coastal Mapping"
 usc_title: 33
 usc_section: "3502"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3502"
-generated_at: "2026-12-27T14:21:00.933Z"
+generated_at: "2026-12-27T14:22:19.645Z"
 status: "active"
 ---
 

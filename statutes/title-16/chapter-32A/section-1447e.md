@@ -3,9 +3,9 @@ title: "Section 1447e - Report on research program"
 usc_title: 16
 usc_section: "1447e"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1447e"
-generated_at: "2026-12-27T14:20:45.899Z"
+generated_at: "2026-12-27T14:22:05.095Z"
 status: "active"
 ---
 

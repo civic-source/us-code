@@ -3,9 +3,9 @@ title: "Section 17123 - Green Building Advisory Committee"
 usc_title: 42
 usc_section: "17123"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17123"
-generated_at: "2026-12-27T14:21:15.127Z"
+generated_at: "2026-12-27T14:22:36.451Z"
 status: "active"
 ---
 

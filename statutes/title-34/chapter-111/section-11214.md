@@ -3,9 +3,9 @@ title: "Section 11214 - Grants to private entities; staffing"
 usc_title: 34
 usc_section: "11214"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11214"
-generated_at: "2026-12-27T14:21:01.999Z"
+generated_at: "2026-12-27T14:22:20.088Z"
 status: "active"
 ---
 

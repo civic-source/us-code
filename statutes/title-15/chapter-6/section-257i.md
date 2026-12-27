@@ -3,9 +3,9 @@ title: "Section 257i - Repealed. Pub. L. 90–628, § 1(b), Oct. 22, 1968, 82 St
 usc_title: 15
 usc_section: "257i"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 257i"
-generated_at: "2026-12-27T14:20:39.092Z"
+generated_at: "2026-12-27T14:21:58.424Z"
 status: "repealed"
 ---
 

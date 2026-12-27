@@ -3,9 +3,9 @@ title: "Section 5653 - Equitable treatment of high-value and value-added United 
 usc_title: 7
 usc_section: "5653"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 5653"
-generated_at: "2026-12-27T14:20:31.922Z"
+generated_at: "2026-12-27T14:21:49.611Z"
 status: "active"
 ---
 

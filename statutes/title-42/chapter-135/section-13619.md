@@ -3,9 +3,9 @@ title: "Section 13619 - “Covered section 8 housing” defined"
 usc_title: 42
 usc_section: "13619"
 chapter: 135
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13619"
-generated_at: "2026-12-27T14:21:15.037Z"
+generated_at: "2026-12-27T14:22:36.358Z"
 status: "active"
 ---
 

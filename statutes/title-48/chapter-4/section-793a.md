@@ -3,9 +3,9 @@ title: "Section 793a - Repealed. June 30, 1954, ch. 428, § 1, 68 Stat. 336"
 usc_title: 48
 usc_section: "793a"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 793a"
-generated_at: "2026-12-27T14:21:18.269Z"
+generated_at: "2026-12-27T14:22:39.637Z"
 status: "repealed"
 ---
 

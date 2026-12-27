@@ -3,9 +3,9 @@ title: "Section 767 - Methods to pursue privatization"
 usc_title: 47
 usc_section: "767"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 767"
-generated_at: "2026-12-27T14:21:18.047Z"
+generated_at: "2026-12-27T14:22:39.411Z"
 status: "active"
 ---
 

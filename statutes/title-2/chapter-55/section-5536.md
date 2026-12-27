@@ -3,9 +3,9 @@ title: "Section 5536 - Office equipment for House Members, officers, and committ
 usc_title: 2
 usc_section: "5536"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5536"
-generated_at: "2026-12-27T14:20:27.103Z"
+generated_at: "2026-12-27T14:21:45.207Z"
 status: "active"
 ---
 

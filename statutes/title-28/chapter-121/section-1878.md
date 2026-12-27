@@ -3,9 +3,9 @@ title: "Section 1878 - Optional use of a one-step summoning and qualification pr
 usc_title: 28
 usc_section: "1878"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 1878"
-generated_at: "2026-12-27T14:20:54.285Z"
+generated_at: "2026-12-27T14:22:12.460Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 784 - Right to be heard"
 usc_title: 11
 usc_section: "784"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 784"
-generated_at: "2026-12-27T14:20:37.448Z"
+generated_at: "2026-12-27T14:21:55.728Z"
 status: "active"
 ---
 

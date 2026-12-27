@@ -3,9 +3,9 @@ title: "Section 3122 - Defenses and exceptions"
 usc_title: 50
 usc_section: "3122"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3122"
-generated_at: "2026-12-27T14:21:21.648Z"
+generated_at: "2026-12-27T14:22:38.818Z"
 status: "active"
 ---
 

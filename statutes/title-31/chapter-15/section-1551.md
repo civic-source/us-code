@@ -3,9 +3,9 @@ title: "Section 1551 - Definitions; applicability of subchapter"
 usc_title: 31
 usc_section: "1551"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1551"
-generated_at: "2026-12-27T14:21:01.473Z"
+generated_at: "2026-12-27T14:22:18.720Z"
 status: "active"
 ---
 

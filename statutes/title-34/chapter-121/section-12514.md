@@ -3,9 +3,9 @@ title: "Section 12514 - Pilot program on restorative practices"
 usc_title: 34
 usc_section: "12514"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12514"
-generated_at: "2026-12-27T14:21:02.030Z"
+generated_at: "2026-12-27T14:22:20.117Z"
 status: "active"
 ---
 

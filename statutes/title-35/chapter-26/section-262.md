@@ -3,9 +3,9 @@ title: "Section 262 - Joint owners"
 usc_title: 35
 usc_section: "262"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 262"
-generated_at: "2026-12-27T14:21:00.126Z"
+generated_at: "2026-12-27T14:22:18.176Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 508 - Separability"
 usc_title: 7
 usc_section: "508"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 508"
-generated_at: "2026-12-27T14:20:31.569Z"
+generated_at: "2026-12-27T14:21:49.260Z"
 status: "active"
 ---
 

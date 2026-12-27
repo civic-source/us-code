@@ -3,9 +3,9 @@ title: "Section 670e - Applicability to other laws; national forest lands"
 usc_title: 16
 usc_section: "670e"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 670e"
-generated_at: "2026-12-27T14:20:45.722Z"
+generated_at: "2026-12-27T14:22:04.915Z"
 status: "active"
 ---
 

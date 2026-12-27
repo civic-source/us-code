@@ -3,9 +3,9 @@ title: "Section 15812 - Advanced Building Efficiency Testbed"
 usc_title: 42
 usc_section: "15812"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15812"
-generated_at: "2026-12-27T14:21:15.061Z"
+generated_at: "2026-12-27T14:22:36.382Z"
 status: "active"
 ---
 

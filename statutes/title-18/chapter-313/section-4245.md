@@ -3,9 +3,9 @@ title: "Section 4245 - Hospitalization of an imprisoned person suffering from me
 usc_title: 18
 usc_section: "4245"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4245"
-generated_at: "2026-12-27T14:20:43.093Z"
+generated_at: "2026-12-27T14:22:01.873Z"
 status: "active"
 ---
 

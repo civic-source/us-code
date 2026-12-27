@@ -3,9 +3,9 @@ title: "Section 314 - Covered agreements"
 usc_title: 31
 usc_section: "314"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 314"
-generated_at: "2026-12-27T14:21:01.395Z"
+generated_at: "2026-12-27T14:22:18.653Z"
 status: "active"
 ---
 

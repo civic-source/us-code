@@ -3,9 +3,9 @@ title: "Section 7305 - Divisions of Veterans Health Administration"
 usc_title: 38
 usc_section: "7305"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7305"
-generated_at: "2026-12-27T14:21:05.064Z"
+generated_at: "2026-12-27T14:22:23.346Z"
 status: "active"
 ---
 

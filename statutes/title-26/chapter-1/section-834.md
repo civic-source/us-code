@@ -3,9 +3,9 @@ title: "Section 834 - Determination of taxable investment income"
 usc_title: 26
 usc_section: "834"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 834"
-generated_at: "2026-12-27T14:20:58.105Z"
+generated_at: "2026-12-27T14:22:16.229Z"
 status: "active"
 ---
 

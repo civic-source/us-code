@@ -3,9 +3,9 @@ title: "Section 2595 - Findings"
 usc_title: 22
 usc_section: "2595"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2595"
-generated_at: "2026-12-27T14:20:52.183Z"
+generated_at: "2026-12-27T14:22:10.047Z"
 status: "active"
 ---
 

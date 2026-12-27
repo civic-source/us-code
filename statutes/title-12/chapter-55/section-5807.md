@@ -3,9 +3,9 @@ title: "Section 5807 - Rulemaking"
 usc_title: 12
 usc_section: "5807"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5807"
-generated_at: "2026-12-27T14:20:41.101Z"
+generated_at: "2026-12-27T14:21:57.203Z"
 status: "active"
 ---
 

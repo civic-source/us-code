@@ -3,9 +3,9 @@ title: "Section 10225 - Location of test and evaluation facility"
 usc_title: 42
 usc_section: "10225"
 chapter: 108
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10225"
-generated_at: "2026-12-27T14:21:14.892Z"
+generated_at: "2026-12-27T14:22:36.210Z"
 status: "active"
 ---
 

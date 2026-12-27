@@ -3,9 +3,9 @@ title: "Section 80f - Woodrow Wilson International Center for Scholars; Board of
 usc_title: 20
 usc_section: "80f"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 80f"
-generated_at: "2026-12-27T14:20:47.003Z"
+generated_at: "2026-12-27T14:22:02.905Z"
 status: "active"
 ---
 

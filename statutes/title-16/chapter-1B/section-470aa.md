@@ -3,9 +3,9 @@ title: "Section 470aa - Congressional findings and declaration of purpose"
 usc_title: 16
 usc_section: "470aa"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 470aa"
-generated_at: "2026-12-27T14:20:45.641Z"
+generated_at: "2026-12-27T14:22:04.831Z"
 status: "active"
 ---
 

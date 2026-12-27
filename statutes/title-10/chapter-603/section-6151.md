@@ -3,9 +3,9 @@ title: "Section 6151 - Authority to conduct program relating to fissile material
 usc_title: 10
 usc_section: "6151"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 6151"
-generated_at: "2026-12-27T14:20:35.627Z"
+generated_at: "2026-12-27T14:21:53.625Z"
 status: "active"
 ---
 

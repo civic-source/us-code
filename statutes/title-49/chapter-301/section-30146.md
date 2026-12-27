@@ -3,9 +3,9 @@ title: "Section 30146 - Release of motor vehicles and bonds"
 usc_title: 49
 usc_section: "30146"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 30146"
-generated_at: "2026-12-27T14:21:20.372Z"
+generated_at: "2026-12-27T14:22:41.714Z"
 status: "active"
 ---
 

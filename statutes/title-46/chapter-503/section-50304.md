@@ -3,9 +3,9 @@ title: "Section 50304 - Sale and transfer of property"
 usc_title: 46
 usc_section: "50304"
 chapter: 503
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50304"
-generated_at: "2026-12-27T14:21:18.958Z"
+generated_at: "2026-12-27T14:22:40.272Z"
 status: "active"
 ---
 

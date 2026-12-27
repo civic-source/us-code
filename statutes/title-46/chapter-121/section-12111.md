@@ -3,9 +3,9 @@ title: "Section 12111 - Registry endorsement"
 usc_title: 46
 usc_section: "12111"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12111"
-generated_at: "2026-12-27T14:21:18.909Z"
+generated_at: "2026-12-27T14:22:40.219Z"
 status: "active"
 ---
 

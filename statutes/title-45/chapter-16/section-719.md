@@ -3,9 +3,9 @@ title: "Section 719 - Judicial review"
 usc_title: 45
 usc_section: "719"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 719"
-generated_at: "2026-12-27T14:21:16.365Z"
+generated_at: "2026-12-27T14:22:29.254Z"
 status: "active"
 ---
 

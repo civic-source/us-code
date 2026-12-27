@@ -3,9 +3,9 @@ title: "Section 7195 - Report to Congress; contents"
 usc_title: 42
 usc_section: "7195"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7195"
-generated_at: "2026-12-27T14:21:14.664Z"
+generated_at: "2026-12-27T14:22:35.995Z"
 status: "active"
 ---
 

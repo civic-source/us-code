@@ -3,9 +3,9 @@ title: "Section 20201 - Original appointments: how made"
 usc_title: 10
 usc_section: "20201"
 chapter: 2005
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 20201"
-generated_at: "2026-12-27T14:20:35.936Z"
+generated_at: "2026-12-27T14:21:53.927Z"
 status: "active"
 ---
 

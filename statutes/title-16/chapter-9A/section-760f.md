@@ -3,9 +3,9 @@ title: "Section 760f - Migratory game fish study; authorization to acquire facil
 usc_title: 16
 usc_section: "760f"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 760f"
-generated_at: "2026-12-27T14:20:45.755Z"
+generated_at: "2026-12-27T14:22:04.949Z"
 status: "active"
 ---
 

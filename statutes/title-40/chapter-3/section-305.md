@@ -3,9 +3,9 @@ title: "Section 305 - Electronic Government and information technologies"
 usc_title: 40
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 305"
-generated_at: "2026-12-27T14:21:05.556Z"
+generated_at: "2026-12-27T14:22:24.534Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1751 - Screening, counseling, and medical treatment"
 usc_title: 38
 usc_section: "1751"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1751"
-generated_at: "2026-12-27T14:21:04.864Z"
+generated_at: "2026-12-27T14:22:23.140Z"
 status: "active"
 ---
 

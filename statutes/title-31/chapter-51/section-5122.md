@@ -3,9 +3,9 @@ title: "Section 5122 - Payment to depositors"
 usc_title: 31
 usc_section: "5122"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5122"
-generated_at: "2026-12-27T14:21:01.544Z"
+generated_at: "2026-12-27T14:22:18.791Z"
 status: "active"
 ---
 

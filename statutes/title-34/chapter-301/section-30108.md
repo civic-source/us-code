@@ -3,9 +3,9 @@ title: "Section 30108 - National Resource Center grant"
 usc_title: 34
 usc_section: "30108"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 30108"
-generated_at: "2026-12-27T14:21:02.070Z"
+generated_at: "2026-12-27T14:22:20.160Z"
 status: "active"
 ---
 

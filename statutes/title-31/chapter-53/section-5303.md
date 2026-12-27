@@ -3,9 +3,9 @@ title: "Section 5303 - Reserved coins and currencies of foreign countries"
 usc_title: 31
 usc_section: "5303"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5303"
-generated_at: "2026-12-27T14:21:01.551Z"
+generated_at: "2026-12-27T14:22:18.797Z"
 status: "reserved"
 ---
 

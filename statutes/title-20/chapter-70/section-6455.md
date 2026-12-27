@@ -3,9 +3,9 @@ title: "Section 6455 - Program requirements for correctional facilities receivin
 usc_title: 20
 usc_section: "6455"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6455"
-generated_at: "2026-12-27T14:20:47.359Z"
+generated_at: "2026-12-27T14:22:03.288Z"
 status: "active"
 ---
 

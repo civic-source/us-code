@@ -3,9 +3,9 @@ title: "Section 1711 - Authorization of appropriations for hiring and training G
 usc_title: 8
 usc_section: "1711"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1711"
-generated_at: "2026-12-27T14:20:30.412Z"
+generated_at: "2026-12-27T14:21:50.477Z"
 status: "active"
 ---
 

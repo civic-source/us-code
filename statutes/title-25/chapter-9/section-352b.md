@@ -3,9 +3,9 @@ title: "Section 352b - Partial cancellation; issuance of new trust patents"
 usc_title: 25
 usc_section: "352b"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 352b"
-generated_at: "2026-12-27T14:20:50.424Z"
+generated_at: "2026-12-27T14:22:07.136Z"
 status: "active"
 ---
 

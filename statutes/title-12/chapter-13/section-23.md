@@ -3,9 +3,9 @@ title: "Section 23 - HOPE for Homeowners Program"
 usc_title: 12
 usc_section: "23"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 23"
-generated_at: "2026-12-27T14:20:40.785Z"
+generated_at: "2026-12-27T14:21:56.888Z"
 status: "active"
 ---
 

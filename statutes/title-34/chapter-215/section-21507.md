@@ -3,9 +3,9 @@ title: "Section 21507 - Implementation plan"
 usc_title: 34
 usc_section: "21507"
 chapter: 215
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21507"
-generated_at: "2026-12-27T14:21:02.067Z"
+generated_at: "2026-12-27T14:22:20.157Z"
 status: "active"
 ---
 

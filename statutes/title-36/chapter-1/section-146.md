@@ -3,9 +3,9 @@ title: "Section 146 - National Atomic Veterans Day"
 usc_title: 36
 usc_section: "146"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 146"
-generated_at: "2026-12-27T14:21:03.834Z"
+generated_at: "2026-12-27T14:22:21.670Z"
 status: "active"
 ---
 

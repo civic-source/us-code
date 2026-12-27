@@ -3,9 +3,9 @@ title: "Section 4506 - Regulations"
 usc_title: 5
 usc_section: "4506"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4506"
-generated_at: "2026-12-27T14:20:28.070Z"
+generated_at: "2026-12-27T14:21:46.190Z"
 status: "active"
 ---
 

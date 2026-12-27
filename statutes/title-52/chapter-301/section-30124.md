@@ -3,9 +3,9 @@ title: "Section 30124 - Fraudulent misrepresentation of campaign authority"
 usc_title: 52
 usc_section: "30124"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30124"
-generated_at: "2026-12-27T14:21:23.315Z"
+generated_at: "2026-12-27T14:22:43.905Z"
 status: "active"
 ---
 

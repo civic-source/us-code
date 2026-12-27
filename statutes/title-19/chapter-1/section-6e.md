@@ -3,9 +3,9 @@ title: "Section 6e - Overtime compensation based on standard or daylight saving 
 usc_title: 19
 usc_section: "6e"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 6e"
-generated_at: "2026-12-27T14:20:43.888Z"
+generated_at: "2026-12-27T14:22:00.794Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6701 - Findings"
 usc_title: 16
 usc_section: "6701"
 chapter: 86
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6701"
-generated_at: "2026-12-27T14:20:46.090Z"
+generated_at: "2026-12-27T14:22:05.306Z"
 status: "active"
 ---
 

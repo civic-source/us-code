@@ -3,9 +3,9 @@ title: "Section 719 - Establishment of Program"
 usc_title: 16
 usc_section: "719"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 719"
-generated_at: "2026-12-27T14:20:45.744Z"
+generated_at: "2026-12-27T14:22:04.935Z"
 status: "active"
 ---
 

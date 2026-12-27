@@ -3,9 +3,9 @@ title: "Section 84 - Prohibition on promotion of certain activities"
 usc_title: 42
 usc_section: "84"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 84"
-generated_at: "2026-12-27T14:21:13.228Z"
+generated_at: "2026-12-27T14:22:34.515Z"
 status: "active"
 ---
 

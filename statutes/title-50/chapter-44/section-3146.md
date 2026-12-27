@@ -3,9 +3,9 @@ title: "Section 3146 - Protection of certain files of the Office of the Director
 usc_title: 50
 usc_section: "3146"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3146"
-generated_at: "2026-12-27T14:21:21.650Z"
+generated_at: "2026-12-27T14:22:38.821Z"
 status: "active"
 ---
 

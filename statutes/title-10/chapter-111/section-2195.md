@@ -3,9 +3,9 @@ title: "Section 2195 - Department of Defense cooperative education programs"
 usc_title: 10
 usc_section: "2195"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2195"
-generated_at: "2026-12-27T14:20:35.267Z"
+generated_at: "2026-12-27T14:21:53.272Z"
 status: "active"
 ---
 

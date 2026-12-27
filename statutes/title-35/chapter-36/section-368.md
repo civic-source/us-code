@@ -3,9 +3,9 @@ title: "Section 368 - Secrecy of certain inventions; filing international applic
 usc_title: 35
 usc_section: "368"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 368"
-generated_at: "2026-12-27T14:21:00.135Z"
+generated_at: "2026-12-27T14:22:18.185Z"
 status: "active"
 ---
 

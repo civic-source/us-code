@@ -3,9 +3,9 @@ title: "Section 1441 - Exceptions to vessel entry and clearance requirements"
 usc_title: 19
 usc_section: "1441"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1441"
-generated_at: "2026-12-27T14:20:43.929Z"
+generated_at: "2026-12-27T14:22:00.831Z"
 status: "active"
 ---
 

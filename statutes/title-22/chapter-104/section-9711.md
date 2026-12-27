@@ -3,9 +3,9 @@ title: "Section 9711 - Humanitarian relief for the Venezuelan people"
 usc_title: 22
 usc_section: "9711"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9711"
-generated_at: "2026-12-27T14:20:52.529Z"
+generated_at: "2026-12-27T14:22:10.373Z"
 status: "active"
 ---
 

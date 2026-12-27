@@ -3,9 +3,9 @@ title: "Section 549 - Postpetition transactions"
 usc_title: 11
 usc_section: "549"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 549"
-generated_at: "2026-12-27T14:20:37.433Z"
+generated_at: "2026-12-27T14:21:55.716Z"
 status: "active"
 ---
 

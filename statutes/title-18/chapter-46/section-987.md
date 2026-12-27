@@ -3,9 +3,9 @@ title: "Section 987 - Anti-terrorist forfeiture protection"
 usc_title: 18
 usc_section: "987"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 987"
-generated_at: "2026-12-27T14:20:42.913Z"
+generated_at: "2026-12-27T14:22:01.701Z"
 status: "active"
 ---
 

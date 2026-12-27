@@ -3,9 +3,9 @@ title: "Section 5324 - Community development block grant disaster recovery progr
 usc_title: 42
 usc_section: "5324"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5324"
-generated_at: "2026-12-27T14:21:14.533Z"
+generated_at: "2026-12-27T14:22:35.860Z"
 status: "active"
 ---
 

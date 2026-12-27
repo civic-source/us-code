@@ -3,9 +3,9 @@ title: "Section 15911 - Denali Commission"
 usc_title: 42
 usc_section: "15911"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15911"
-generated_at: "2026-12-27T14:21:15.069Z"
+generated_at: "2026-12-27T14:22:36.390Z"
 status: "active"
 ---
 

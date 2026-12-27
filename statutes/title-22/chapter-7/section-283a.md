@@ -3,9 +3,9 @@ title: "Section 283a - Appointment of officers; term of office; salary"
 usc_title: 22
 usc_section: "283a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 283a"
-generated_at: "2026-12-27T14:20:51.931Z"
+generated_at: "2026-12-27T14:22:09.797Z"
 status: "active"
 ---
 

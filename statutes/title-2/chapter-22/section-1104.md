@@ -3,9 +3,9 @@ title: "Section 1104 - Purposes and authority of Center"
 usc_title: 2
 usc_section: "1104"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1104"
-generated_at: "2026-12-27T14:20:27.018Z"
+generated_at: "2026-12-27T14:21:45.118Z"
 status: "active"
 ---
 

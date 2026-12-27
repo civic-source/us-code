@@ -3,9 +3,9 @@ title: "Section 910 - Enforcement of exclusive rights"
 usc_title: 17
 usc_section: "910"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 910"
-generated_at: "2026-12-27T14:20:43.277Z"
+generated_at: "2026-12-27T14:22:00.203Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1744 - Sale of commodities in set-aside; exemption from pricing 
 usc_title: 7
 usc_section: "1744"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1744"
-generated_at: "2026-12-27T14:20:31.731Z"
+generated_at: "2026-12-27T14:21:49.418Z"
 status: "active"
 ---
 

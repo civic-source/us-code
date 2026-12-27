@@ -3,9 +3,9 @@ title: "Section 733 - Provision of pre-employment transition services"
 usc_title: 29
 usc_section: "733"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 733"
-generated_at: "2026-12-27T14:20:55.190Z"
+generated_at: "2026-12-27T14:22:13.243Z"
 status: "active"
 ---
 

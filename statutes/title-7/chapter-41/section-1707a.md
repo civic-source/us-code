@@ -3,9 +3,9 @@ title: "Section 1707a - Repealed. Pub. L. 101–624, title XV, § 1574, Nov. 28,
 usc_title: 7
 usc_section: "1707a"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1707a"
-generated_at: "2026-12-27T14:20:31.712Z"
+generated_at: "2026-12-27T14:21:49.401Z"
 status: "repealed"
 ---
 

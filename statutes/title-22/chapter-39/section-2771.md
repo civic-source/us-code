@@ -3,9 +3,9 @@ title: "Section 2771 - Military sales authorizations and ceilings"
 usc_title: 22
 usc_section: "2771"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2771"
-generated_at: "2026-12-27T14:20:52.253Z"
+generated_at: "2026-12-27T14:22:10.103Z"
 status: "active"
 ---
 

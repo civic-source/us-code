@@ -3,9 +3,9 @@ title: "Section 440 - Closure in times of national emergency"
 usc_title: 16
 usc_section: "440"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 440"
-generated_at: "2026-12-27T14:20:45.547Z"
+generated_at: "2026-12-27T14:22:04.736Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 887 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 50
 usc_section: "887"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 887"
-generated_at: "2026-12-27T14:21:21.498Z"
+generated_at: "2026-12-27T14:22:38.654Z"
 status: "repealed"
 ---
 

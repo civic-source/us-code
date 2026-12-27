@@ -3,9 +3,9 @@ title: "Section 3333 - Program approval"
 usc_title: 16
 usc_section: "3333"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3333"
-generated_at: "2026-12-27T14:20:45.999Z"
+generated_at: "2026-12-27T14:22:05.214Z"
 status: "active"
 ---
 

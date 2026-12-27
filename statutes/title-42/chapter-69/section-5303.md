@@ -3,9 +3,9 @@ title: "Section 5303 - Grants to States, units of general local government and I
 usc_title: 42
 usc_section: "5303"
 chapter: 69
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5303"
-generated_at: "2026-12-27T14:21:14.516Z"
+generated_at: "2026-12-27T14:22:35.843Z"
 status: "active"
 ---
 

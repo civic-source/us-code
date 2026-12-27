@@ -3,9 +3,9 @@ title: "Section 294 - Importation or transportation of falsely marked gold or si
 usc_title: 15
 usc_section: "294"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 294"
-generated_at: "2026-12-27T14:20:39.107Z"
+generated_at: "2026-12-27T14:21:58.441Z"
 status: "active"
 ---
 

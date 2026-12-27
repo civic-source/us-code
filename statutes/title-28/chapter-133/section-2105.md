@@ -3,9 +3,9 @@ title: "Section 2105 - Scope of review; abatement"
 usc_title: 28
 usc_section: "2105"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2105"
-generated_at: "2026-12-27T14:20:54.297Z"
+generated_at: "2026-12-27T14:22:12.471Z"
 status: "active"
 ---
 

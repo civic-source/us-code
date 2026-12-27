@@ -3,9 +3,9 @@ title: "Section 734 - Assignments and details to Congress"
 usc_title: 31
 usc_section: "734"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 734"
-generated_at: "2026-12-27T14:21:01.435Z"
+generated_at: "2026-12-27T14:22:18.682Z"
 status: "active"
 ---
 

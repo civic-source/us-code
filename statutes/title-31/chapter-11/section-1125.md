@@ -3,9 +3,9 @@ title: "Section 1125 - Elimination of unnecessary agency reporting"
 usc_title: 31
 usc_section: "1125"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1125"
-generated_at: "2026-12-27T14:21:01.455Z"
+generated_at: "2026-12-27T14:22:18.705Z"
 status: "active"
 ---
 

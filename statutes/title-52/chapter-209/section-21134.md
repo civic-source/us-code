@@ -3,9 +3,9 @@ title: "Section 21134 - Effective date; transition"
 usc_title: 52
 usc_section: "21134"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21134"
-generated_at: "2026-12-27T14:21:23.304Z"
+generated_at: "2026-12-27T14:22:43.889Z"
 status: "active"
 ---
 

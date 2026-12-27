@@ -3,9 +3,9 @@ title: "Section 15104 - National Merchant Mariner Medical Advisory Committee"
 usc_title: 46
 usc_section: "15104"
 chapter: 151
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 15104"
-generated_at: "2026-12-27T14:21:18.922Z"
+generated_at: "2026-12-27T14:22:40.235Z"
 status: "active"
 ---
 

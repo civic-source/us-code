@@ -3,9 +3,9 @@ title: "Section 11001 - Enhanced personnel security programs"
 usc_title: 5
 usc_section: "11001"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 11001"
-generated_at: "2026-12-27T14:20:28.350Z"
+generated_at: "2026-12-27T14:21:46.463Z"
 status: "active"
 ---
 

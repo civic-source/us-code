@@ -3,9 +3,9 @@ title: "Section 2341c - Criteria for funding environmental infrastructure projec
 usc_title: 33
 usc_section: "2341c"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2341c"
-generated_at: "2026-12-27T14:21:00.901Z"
+generated_at: "2026-12-27T14:22:19.612Z"
 status: "active"
 ---
 

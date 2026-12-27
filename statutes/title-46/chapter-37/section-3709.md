@@ -3,9 +3,9 @@ title: "Section 3709 - Exemptions"
 usc_title: 46
 usc_section: "3709"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 3709"
-generated_at: "2026-12-27T14:21:18.863Z"
+generated_at: "2026-12-27T14:22:40.175Z"
 status: "active"
 ---
 

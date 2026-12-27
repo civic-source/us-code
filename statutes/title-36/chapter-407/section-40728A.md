@@ -3,9 +3,9 @@ title: "Section 40728A - Recovery of excess firearms, ammunition, and parts gran
 usc_title: 36
 usc_section: "40728A"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40728A"
-generated_at: "2026-12-27T14:21:03.884Z"
+generated_at: "2026-12-27T14:22:21.723Z"
 status: "active"
 ---
 

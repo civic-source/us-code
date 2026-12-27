@@ -3,9 +3,9 @@ title: "Section 2464 - Ethical issues in international health research"
 usc_title: 22
 usc_section: "2464"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2464"
-generated_at: "2026-12-27T14:20:52.168Z"
+generated_at: "2026-12-27T14:22:10.032Z"
 status: "active"
 ---
 

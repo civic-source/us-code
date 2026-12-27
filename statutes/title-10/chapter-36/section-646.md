@@ -3,9 +3,9 @@ title: "Section 646 - Consideration of performance as a member of the Joint Staf
 usc_title: 10
 usc_section: "646"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 646"
-generated_at: "2026-12-27T14:20:34.926Z"
+generated_at: "2026-12-27T14:21:52.948Z"
 status: "active"
 ---
 

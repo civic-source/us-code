@@ -3,9 +3,9 @@ title: "Section 5192 - Federal emergency assistance"
 usc_title: 42
 usc_section: "5192"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5192"
-generated_at: "2026-12-27T14:21:14.500Z"
+generated_at: "2026-12-27T14:22:35.827Z"
 status: "active"
 ---
 

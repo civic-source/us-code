@@ -3,9 +3,9 @@ title: "Section 11709 - Native Hawaiian health scholarships"
 usc_title: 42
 usc_section: "11709"
 chapter: 122
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11709"
-generated_at: "2026-12-27T14:21:14.941Z"
+generated_at: "2026-12-27T14:22:36.260Z"
 status: "active"
 ---
 

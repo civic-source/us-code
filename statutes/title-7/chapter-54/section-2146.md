@@ -3,9 +3,9 @@ title: "Section 2146 - Administration and enforcement by Secretary"
 usc_title: 7
 usc_section: "2146"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2146"
-generated_at: "2026-12-27T14:20:31.832Z"
+generated_at: "2026-12-27T14:21:49.519Z"
 status: "active"
 ---
 

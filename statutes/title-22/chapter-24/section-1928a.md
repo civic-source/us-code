@@ -3,9 +3,9 @@ title: "Section 1928a - North Atlantic Treaty Parliamentary Conference; particip
 usc_title: 22
 usc_section: "1928a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1928a"
-generated_at: "2026-12-27T14:20:52.025Z"
+generated_at: "2026-12-27T14:22:09.893Z"
 status: "active"
 ---
 

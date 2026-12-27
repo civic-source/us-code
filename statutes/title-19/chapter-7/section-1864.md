@@ -3,9 +3,9 @@ title: "Section 1864 - Import sanctions for export violations"
 usc_title: 19
 usc_section: "1864"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1864"
-generated_at: "2026-12-27T14:20:44.003Z"
+generated_at: "2026-12-27T14:22:00.900Z"
 status: "active"
 ---
 

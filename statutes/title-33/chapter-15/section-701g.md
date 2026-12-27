@@ -3,9 +3,9 @@ title: "Section 701g - Removal of obstructions; clearing channels"
 usc_title: 33
 usc_section: "701g"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 701g"
-generated_at: "2026-12-27T14:21:00.735Z"
+generated_at: "2026-12-27T14:22:19.425Z"
 status: "active"
 ---
 

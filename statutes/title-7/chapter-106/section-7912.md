@@ -3,9 +3,9 @@ title: "Section 7912 - Establishment of payment yield"
 usc_title: 7
 usc_section: "7912"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7912"
-generated_at: "2026-12-27T14:20:32.100Z"
+generated_at: "2026-12-27T14:21:49.694Z"
 status: "active"
 ---
 

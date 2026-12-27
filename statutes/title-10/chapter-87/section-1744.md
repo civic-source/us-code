@@ -3,9 +3,9 @@ title: "Section 1744 - Repealed. Pub. L. 108–136, div. A, title VIII, § 834(b
 usc_title: 10
 usc_section: "1744"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1744"
-generated_at: "2026-12-27T14:20:35.223Z"
+generated_at: "2026-12-27T14:21:53.230Z"
 status: "repealed"
 ---
 

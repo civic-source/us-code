@@ -3,9 +3,9 @@ title: "Section 4907 - Federal agencies or instrumentalities"
 usc_title: 26
 usc_section: "4907"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4907"
-generated_at: "2026-12-27T14:20:58.427Z"
+generated_at: "2026-12-27T14:22:16.549Z"
 status: "active"
 ---
 

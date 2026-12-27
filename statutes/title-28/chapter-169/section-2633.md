@@ -3,9 +3,9 @@ title: "Section 2633 - Procedure and fees"
 usc_title: 28
 usc_section: "2633"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2633"
-generated_at: "2026-12-27T14:20:54.322Z"
+generated_at: "2026-12-27T14:22:12.496Z"
 status: "active"
 ---
 

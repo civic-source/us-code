@@ -3,9 +3,9 @@ title: "Section 823d - Alternative conditions and prescriptions"
 usc_title: 16
 usc_section: "823d"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 823d"
-generated_at: "2026-12-27T14:20:45.773Z"
+generated_at: "2026-12-27T14:22:04.964Z"
 status: "active"
 ---
 

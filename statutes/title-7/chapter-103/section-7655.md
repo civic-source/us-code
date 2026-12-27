@@ -3,9 +3,9 @@ title: "Section 7655 - Safe food handling education"
 usc_title: 7
 usc_section: "7655"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 7655"
-generated_at: "2026-12-27T14:20:32.091Z"
+generated_at: "2026-12-27T14:21:49.684Z"
 status: "active"
 ---
 

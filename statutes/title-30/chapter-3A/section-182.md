@@ -3,9 +3,9 @@ title: "Section 182 - Lands disposed of with reservation of deposits of coal, et
 usc_title: 30
 usc_section: "182"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 182"
-generated_at: "2026-12-27T14:20:54.574Z"
+generated_at: "2026-12-27T14:22:11.915Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7342 - Higher grade for service in special positions"
 usc_title: 10
 usc_section: "7342"
 chapter: 743
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7342"
-generated_at: "2026-12-27T14:20:35.667Z"
+generated_at: "2026-12-27T14:21:53.664Z"
 status: "active"
 ---
 

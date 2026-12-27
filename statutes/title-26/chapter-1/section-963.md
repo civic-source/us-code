@@ -3,9 +3,9 @@ title: "Section 963 - Repealed. Pub. L. 94–12, title VI, § 602(a)(1), Mar. 29
 usc_title: 26
 usc_section: "963"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 963"
-generated_at: "2026-12-27T14:20:58.177Z"
+generated_at: "2026-12-27T14:22:16.306Z"
 status: "repealed"
 ---
 

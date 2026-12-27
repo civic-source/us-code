@@ -3,9 +3,9 @@ title: "Section 12494 - Prohibition on retaliation"
 usc_title: 34
 usc_section: "12494"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12494"
-generated_at: "2026-12-27T14:21:02.028Z"
+generated_at: "2026-12-27T14:22:20.115Z"
 status: "active"
 ---
 

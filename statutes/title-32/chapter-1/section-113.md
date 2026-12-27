@@ -3,9 +3,9 @@ title: "Section 113 - Federal financial assistance for support of additional dut
 usc_title: 32
 usc_section: "113"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 113"
-generated_at: "2026-12-27T14:20:59.949Z"
+generated_at: "2026-12-27T14:22:18.269Z"
 status: "active"
 ---
 

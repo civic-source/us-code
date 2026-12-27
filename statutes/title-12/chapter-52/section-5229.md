@@ -3,9 +3,9 @@ title: "Section 5229 - Judicial review and related matters"
 usc_title: 12
 usc_section: "5229"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5229"
-generated_at: "2026-12-27T14:20:41.061Z"
+generated_at: "2026-12-27T14:21:57.162Z"
 status: "active"
 ---
 

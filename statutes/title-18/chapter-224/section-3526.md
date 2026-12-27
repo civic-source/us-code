@@ -3,9 +3,9 @@ title: "Section 3526 - Cooperation of other Federal agencies and State governmen
 usc_title: 18
 usc_section: "3526"
 chapter: 224
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3526"
-generated_at: "2026-12-27T14:20:43.054Z"
+generated_at: "2026-12-27T14:22:01.836Z"
 status: "active"
 ---
 

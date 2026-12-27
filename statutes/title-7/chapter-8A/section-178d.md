@@ -3,9 +3,9 @@ title: "Section 178d - Research and development program by Secretary of Commerce
 usc_title: 7
 usc_section: "178d"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 178d"
-generated_at: "2026-12-27T14:20:31.538Z"
+generated_at: "2026-12-27T14:21:49.230Z"
 status: "active"
 ---
 

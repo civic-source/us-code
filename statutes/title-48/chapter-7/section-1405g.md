@@ -3,9 +3,9 @@ title: "Section 1405g - Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 
 usc_title: 48
 usc_section: "1405g"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1405g"
-generated_at: "2026-12-27T14:21:18.277Z"
+generated_at: "2026-12-27T14:22:39.650Z"
 status: "repealed"
 ---
 

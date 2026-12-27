@@ -3,9 +3,9 @@ title: "Section 101333 - Criteria for providing housing"
 usc_title: 54
 usc_section: "101333"
 chapter: 1013
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 101333"
-generated_at: "2026-12-27T14:21:23.466Z"
+generated_at: "2026-12-27T14:22:43.569Z"
 status: "active"
 ---
 

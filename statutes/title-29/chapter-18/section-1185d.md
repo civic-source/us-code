@@ -3,9 +3,9 @@ title: "Section 1185d - Additional market reforms"
 usc_title: 29
 usc_section: "1185d"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1185d"
-generated_at: "2026-12-27T14:20:55.287Z"
+generated_at: "2026-12-27T14:22:13.350Z"
 status: "active"
 ---
 

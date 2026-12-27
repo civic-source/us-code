@@ -3,9 +3,9 @@ title: "Section 402b - Basic needs allowance for members on active service in th
 usc_title: 37
 usc_section: "402b"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 402b"
-generated_at: "2026-12-27T14:21:03.440Z"
+generated_at: "2026-12-27T14:22:22.081Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3785 - Technical data: decision by contracting officer; claims; 
 usc_title: 10
 usc_section: "3785"
 chapter: 275
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3785"
-generated_at: "2026-12-27T14:20:35.511Z"
+generated_at: "2026-12-27T14:21:53.512Z"
 status: "active"
 ---
 

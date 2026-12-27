@@ -3,9 +3,9 @@ title: "Section 393 - Reporting on penetrations of networks and information syst
 usc_title: 10
 usc_section: "393"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 393"
-generated_at: "2026-12-27T14:20:34.861Z"
+generated_at: "2026-12-27T14:21:52.887Z"
 status: "active"
 ---
 

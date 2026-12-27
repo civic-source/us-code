@@ -3,9 +3,9 @@ title: "Section 276k - Auditing of accounts"
 usc_title: 22
 usc_section: "276k"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 276k"
-generated_at: "2026-12-27T14:20:51.920Z"
+generated_at: "2026-12-27T14:22:09.789Z"
 status: "active"
 ---
 

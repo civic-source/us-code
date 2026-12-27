@@ -3,9 +3,9 @@ title: "Section 6066 - Repealed. Pub. L. 106–402, title IV, § 401(a), Oct. 30
 usc_title: 42
 usc_section: "6066"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6066"
-generated_at: "2026-12-27T14:21:14.560Z"
+generated_at: "2026-12-27T14:22:35.887Z"
 status: "repealed"
 ---
 

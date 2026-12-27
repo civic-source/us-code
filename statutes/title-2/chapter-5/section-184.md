@@ -3,9 +3,9 @@ title: "Section 184 - Incorporation of digital collections into educational curr
 usc_title: 2
 usc_section: "184"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 184"
-generated_at: "2026-12-27T14:20:26.958Z"
+generated_at: "2026-12-27T14:21:45.062Z"
 status: "active"
 ---
 

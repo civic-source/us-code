@@ -3,9 +3,9 @@ title: "Section 3373b - Unidentified anomalous phenomena reporting procedures"
 usc_title: 50
 usc_section: "3373b"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3373b"
-generated_at: "2026-12-27T14:21:21.693Z"
+generated_at: "2026-12-27T14:22:38.868Z"
 status: "active"
 ---
 

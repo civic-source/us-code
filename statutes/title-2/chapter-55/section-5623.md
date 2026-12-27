@@ -3,9 +3,9 @@ title: "Section 5623 - Effective date"
 usc_title: 2
 usc_section: "5623"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 5623"
-generated_at: "2026-12-27T14:20:27.106Z"
+generated_at: "2026-12-27T14:21:45.210Z"
 status: "active"
 ---
 

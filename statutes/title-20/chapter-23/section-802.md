@@ -3,9 +3,9 @@ title: "Section 802 - Fellowships for city planning, management, housing special
 usc_title: 20
 usc_section: "802"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 802"
-generated_at: "2026-12-27T14:20:47.028Z"
+generated_at: "2026-12-27T14:22:02.929Z"
 status: "active"
 ---
 

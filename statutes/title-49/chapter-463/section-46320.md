@@ -3,9 +3,9 @@ title: "Section 46320 - Interference with wildfire suppression, law enforcement,
 usc_title: 49
 usc_section: "46320"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46320"
-generated_at: "2026-12-27T14:21:20.637Z"
+generated_at: "2026-12-27T14:22:41.986Z"
 status: "active"
 ---
 

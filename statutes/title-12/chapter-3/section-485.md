@@ -3,9 +3,9 @@ title: "Section 485 - Examination of Federal reserve banks"
 usc_title: 12
 usc_section: "485"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 485"
-generated_at: "2026-12-27T14:20:40.647Z"
+generated_at: "2026-12-27T14:21:56.750Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5822 - Business and Agriculture Advisory Council"
 usc_title: 22
 usc_section: "5822"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5822"
-generated_at: "2026-12-27T14:20:52.381Z"
+generated_at: "2026-12-27T14:22:10.229Z"
 status: "active"
 ---
 

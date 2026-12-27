@@ -3,9 +3,9 @@ title: "Section 730a - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV]
 usc_title: 33
 usc_section: "730a"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 730a"
-generated_at: "2026-12-27T14:21:00.747Z"
+generated_at: "2026-12-27T14:22:19.434Z"
 status: "repealed"
 ---
 

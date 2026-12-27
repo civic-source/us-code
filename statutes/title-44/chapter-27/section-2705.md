@@ -3,9 +3,9 @@ title: "Section 2705 - Compensation and travel expenses"
 usc_title: 44
 usc_section: "2705"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 2705"
-generated_at: "2026-12-27T14:21:15.492Z"
+generated_at: "2026-12-27T14:22:29.507Z"
 status: "active"
 ---
 

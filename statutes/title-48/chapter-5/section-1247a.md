@@ -3,9 +3,9 @@ title: "Section 1247a - Transferred"
 usc_title: 48
 usc_section: "1247a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1247a"
-generated_at: "2026-12-27T14:21:18.273Z"
+generated_at: "2026-12-27T14:22:39.646Z"
 status: "transferred"
 ---
 

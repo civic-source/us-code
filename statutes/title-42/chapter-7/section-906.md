@@ -3,9 +3,9 @@ title: "Section 906 - Training grants for public welfare personnel"
 usc_title: 42
 usc_section: "906"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 906"
-generated_at: "2026-12-27T14:21:13.462Z"
+generated_at: "2026-12-27T14:22:34.752Z"
 status: "active"
 ---
 

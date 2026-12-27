@@ -3,9 +3,9 @@ title: "Section 1087g - Repealed. Pub. L. 111–39, title IV, § 404(b)(3), July
 usc_title: 20
 usc_section: "1087g"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1087g"
-generated_at: "2026-12-27T14:20:47.150Z"
+generated_at: "2026-12-27T14:22:03.051Z"
 status: "repealed"
 ---
 

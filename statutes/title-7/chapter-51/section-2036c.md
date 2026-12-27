@@ -3,9 +3,9 @@ title: "Section 2036c - Annual State report on verification of SNAP participatio
 usc_title: 7
 usc_section: "2036c"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2036c"
-generated_at: "2026-12-27T14:20:31.825Z"
+generated_at: "2026-12-27T14:21:49.513Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 395 - Prohibition on contracts with corporate expatriates"
 usc_title: 6
 usc_section: "395"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 395"
-generated_at: "2026-12-27T14:20:29.845Z"
+generated_at: "2026-12-27T14:21:47.974Z"
 status: "active"
 ---
 

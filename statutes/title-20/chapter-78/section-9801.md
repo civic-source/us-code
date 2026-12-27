@@ -3,9 +3,9 @@ title: "Section 9801 - Repealed. Pub. L. 111–358, title X, § 1002(a)(1), Jan.
 usc_title: 20
 usc_section: "9801"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9801"
-generated_at: "2026-12-27T14:20:47.443Z"
+generated_at: "2026-12-27T14:22:03.376Z"
 status: "repealed"
 ---
 

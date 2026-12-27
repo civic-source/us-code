@@ -3,9 +3,9 @@ title: "Section 223 - Repealed. Pub. L. 118–159, div. A, title XVI, § 1649(b)
 usc_title: 10
 usc_section: "223"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 223"
-generated_at: "2026-12-27T14:20:34.826Z"
+generated_at: "2026-12-27T14:21:52.855Z"
 status: "repealed"
 ---
 

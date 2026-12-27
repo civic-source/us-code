@@ -3,9 +3,9 @@ title: "Section 3372 - Assignment of contractual rights to receive surplus natur
 usc_title: 15
 usc_section: "3372"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3372"
-generated_at: "2026-12-27T14:20:39.428Z"
+generated_at: "2026-12-27T14:21:58.749Z"
 status: "active"
 ---
 

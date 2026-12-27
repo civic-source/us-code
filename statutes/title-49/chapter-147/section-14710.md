@@ -3,9 +3,9 @@ title: "Section 14710 - Enforcement of Federal laws and regulations with respect
 usc_title: 49
 usc_section: "14710"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 14710"
-generated_at: "2026-12-27T14:21:20.283Z"
+generated_at: "2026-12-27T14:22:41.624Z"
 status: "active"
 ---
 

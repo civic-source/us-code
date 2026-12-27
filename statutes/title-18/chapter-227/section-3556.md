@@ -3,9 +3,9 @@ title: "Section 3556 - Order of restitution"
 usc_title: 18
 usc_section: "3556"
 chapter: 227
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3556"
-generated_at: "2026-12-27T14:20:43.057Z"
+generated_at: "2026-12-27T14:22:01.839Z"
 status: "active"
 ---
 

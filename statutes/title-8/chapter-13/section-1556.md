@@ -3,9 +3,9 @@ title: "Section 1556 - Transferred"
 usc_title: 8
 usc_section: "1556"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1556"
-generated_at: "2026-12-27T14:20:30.404Z"
+generated_at: "2026-12-27T14:21:50.468Z"
 status: "transferred"
 ---
 

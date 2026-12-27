@@ -3,9 +3,9 @@ title: "Section 7610 - Fees and costs for witnesses"
 usc_title: 26
 usc_section: "7610"
 chapter: 78
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7610"
-generated_at: "2026-12-27T14:20:58.697Z"
+generated_at: "2026-12-27T14:22:16.828Z"
 status: "active"
 ---
 

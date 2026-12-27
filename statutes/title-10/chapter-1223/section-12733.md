@@ -3,9 +3,9 @@ title: "Section 12733 - Computation of retired pay: computation of years of serv
 usc_title: 10
 usc_section: "12733"
 chapter: 1223
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12733"
-generated_at: "2026-12-27T14:20:35.907Z"
+generated_at: "2026-12-27T14:21:53.899Z"
 status: "active"
 ---
 

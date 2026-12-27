@@ -3,9 +3,9 @@ title: "Section 913 - Omitted]"
 usc_title: 5
 usc_section: "913"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 913"
-generated_at: "2026-12-27T14:20:27.986Z"
+generated_at: "2026-12-27T14:21:46.111Z"
 status: "omitted"
 ---
 

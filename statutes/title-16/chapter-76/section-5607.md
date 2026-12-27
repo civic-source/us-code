@@ -3,9 +3,9 @@ title: "Section 5607 - Consultative committee"
 usc_title: 16
 usc_section: "5607"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5607"
-generated_at: "2026-12-27T14:20:46.068Z"
+generated_at: "2026-12-27T14:22:05.285Z"
 status: "active"
 ---
 

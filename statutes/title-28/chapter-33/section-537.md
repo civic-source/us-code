@@ -3,9 +3,9 @@ title: "Section 537 - Expenses of unforeseen emergencies of a confidential chara
 usc_title: 28
 usc_section: "537"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 537"
-generated_at: "2026-12-27T14:20:54.208Z"
+generated_at: "2026-12-27T14:22:12.386Z"
 status: "active"
 ---
 

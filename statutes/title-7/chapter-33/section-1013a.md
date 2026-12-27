@@ -3,9 +3,9 @@ title: "Section 1013a - Benefits extended to Puerto Rico and Virgin Islands; “
 usc_title: 7
 usc_section: "1013a"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1013a"
-generated_at: "2026-12-27T14:20:31.607Z"
+generated_at: "2026-12-27T14:21:49.299Z"
 status: "active"
 ---
 

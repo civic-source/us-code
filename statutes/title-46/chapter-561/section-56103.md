@@ -3,9 +3,9 @@ title: "Section 56103 - Conditional approvals"
 usc_title: 46
 usc_section: "56103"
 chapter: 561
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 56103"
-generated_at: "2026-12-27T14:21:19.018Z"
+generated_at: "2026-12-27T14:22:40.329Z"
 status: "active"
 ---
 

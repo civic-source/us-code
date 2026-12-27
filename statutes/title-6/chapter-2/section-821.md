@@ -3,9 +3,9 @@ title: "Section 821 - Definitions"
 usc_title: 6
 usc_section: "821"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 821"
-generated_at: "2026-12-27T14:20:29.893Z"
+generated_at: "2026-12-27T14:21:48.021Z"
 status: "active"
 ---
 

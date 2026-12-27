@@ -3,9 +3,9 @@ title: "Section 186 - Repealed. Pub. L. 113–291, div. A, title IX, § 901(c), 
 usc_title: 10
 usc_section: "186"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 186"
-generated_at: "2026-12-27T14:20:34.817Z"
+generated_at: "2026-12-27T14:21:52.835Z"
 status: "repealed"
 ---
 

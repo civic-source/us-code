@@ -3,9 +3,9 @@ title: "Section 10904 - Offers of financial assistance to avoid abandonment and 
 usc_title: 49
 usc_section: "10904"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 10904"
-generated_at: "2026-12-27T14:21:20.257Z"
+generated_at: "2026-12-27T14:22:41.598Z"
 status: "active"
 ---
 

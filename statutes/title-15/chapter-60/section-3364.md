@@ -3,9 +3,9 @@ title: "Section 3364 - Miscellaneous provisions"
 usc_title: 15
 usc_section: "3364"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3364"
-generated_at: "2026-12-27T14:20:39.427Z"
+generated_at: "2026-12-27T14:21:58.748Z"
 status: "active"
 ---
 

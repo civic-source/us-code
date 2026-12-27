@@ -3,9 +3,9 @@ title: "Section 110c - Boundary adjustments"
 usc_title: 16
 usc_section: "110c"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 110c"
-generated_at: "2026-12-27T14:20:45.429Z"
+generated_at: "2026-12-27T14:22:04.617Z"
 status: "active"
 ---
 

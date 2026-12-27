@@ -3,9 +3,9 @@ title: "Section 2413 - Repealed. Pub. L. 90–448, title XIII, § 1303(c), Aug. 
 usc_title: 42
 usc_section: "2413"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2413"
-generated_at: "2026-12-27T14:21:14.278Z"
+generated_at: "2026-12-27T14:22:35.600Z"
 status: "repealed"
 ---
 

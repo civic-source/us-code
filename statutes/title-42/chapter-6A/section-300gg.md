@@ -3,9 +3,9 @@ title: "Section 300gg - Fair health insurance premiums"
 usc_title: 42
 usc_section: "300gg"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 300gg"
-generated_at: "2026-12-27T14:21:13.231Z"
+generated_at: "2026-12-27T14:22:34.518Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 427 - Conflict Records Research Center"
 usc_title: 10
 usc_section: "427"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 427"
-generated_at: "2026-12-27T14:20:34.872Z"
+generated_at: "2026-12-27T14:21:52.898Z"
 status: "active"
 ---
 

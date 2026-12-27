@@ -3,9 +3,9 @@ title: "Section 1019 - Definitions"
 usc_title: 20
 usc_section: "1019"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1019"
-generated_at: "2026-12-27T14:20:47.060Z"
+generated_at: "2026-12-27T14:22:02.962Z"
 status: "active"
 ---
 

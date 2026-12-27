@@ -3,9 +3,9 @@ title: "Section 598a - Property acquisition"
 usc_title: 33
 usc_section: "598a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 598a"
-generated_at: "2026-12-27T14:21:00.723Z"
+generated_at: "2026-12-27T14:22:19.409Z"
 status: "active"
 ---
 

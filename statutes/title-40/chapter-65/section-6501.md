@@ -3,9 +3,9 @@ title: "Section 6501 - Definition"
 usc_title: 40
 usc_section: "6501"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6501"
-generated_at: "2026-12-27T14:21:05.614Z"
+generated_at: "2026-12-27T14:22:24.595Z"
 status: "active"
 ---
 

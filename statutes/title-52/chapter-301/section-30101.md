@@ -3,9 +3,9 @@ title: "Section 30101 - Definitions"
 usc_title: 52
 usc_section: "30101"
 chapter: 301
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 30101"
-generated_at: "2026-12-27T14:21:23.305Z"
+generated_at: "2026-12-27T14:22:43.890Z"
 status: "active"
 ---
 

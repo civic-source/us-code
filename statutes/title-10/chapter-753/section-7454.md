@@ -3,9 +3,9 @@ title: "Section 7454 - Buildings and grounds: memorial hall; buildings for relig
 usc_title: 10
 usc_section: "7454"
 chapter: 753
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7454"
-generated_at: "2026-12-27T14:20:35.682Z"
+generated_at: "2026-12-27T14:21:53.681Z"
 status: "active"
 ---
 

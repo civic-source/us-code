@@ -3,9 +3,9 @@ title: "Section 5206 - Loans to individuals and groups; appropriation"
 usc_title: 25
 usc_section: "5206"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 5206"
-generated_at: "2026-12-27T14:20:50.583Z"
+generated_at: "2026-12-27T14:22:07.305Z"
 status: "active"
 ---
 

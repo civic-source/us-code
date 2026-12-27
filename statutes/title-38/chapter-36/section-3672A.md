@@ -3,9 +3,9 @@ title: "Section 3672A - Uniform application"
 usc_title: 38
 usc_section: "3672A"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3672A"
-generated_at: "2026-12-27T14:21:04.962Z"
+generated_at: "2026-12-27T14:22:23.239Z"
 status: "active"
 ---
 

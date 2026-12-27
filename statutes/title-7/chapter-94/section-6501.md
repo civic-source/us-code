@@ -3,9 +3,9 @@ title: "Section 6501 - Purposes"
 usc_title: 7
 usc_section: "6501"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6501"
-generated_at: "2026-12-27T14:20:32.036Z"
+generated_at: "2026-12-27T14:21:49.635Z"
 status: "active"
 ---
 

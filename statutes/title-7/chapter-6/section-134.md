@@ -3,9 +3,9 @@ title: "Section 134 - Repealed. June 25, 1947, ch. 125, § 16, 61 Stat. 172"
 usc_title: 7
 usc_section: "134"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 134"
-generated_at: "2026-12-27T14:20:31.507Z"
+generated_at: "2026-12-27T14:21:49.200Z"
 status: "repealed"
 ---
 

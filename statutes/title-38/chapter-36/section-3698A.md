@@ -3,9 +3,9 @@ title: "Section 3698A - Provision of certificates of eligibility and award lette
 usc_title: 38
 usc_section: "3698A"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3698A"
-generated_at: "2026-12-27T14:21:04.980Z"
+generated_at: "2026-12-27T14:22:23.259Z"
 status: "active"
 ---
 

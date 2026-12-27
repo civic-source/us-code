@@ -3,9 +3,9 @@ title: "Section 9673 - Risk retention groups"
 usc_title: 42
 usc_section: "9673"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9673"
-generated_at: "2026-12-27T14:21:14.847Z"
+generated_at: "2026-12-27T14:22:36.164Z"
 status: "active"
 ---
 

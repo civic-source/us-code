@@ -3,9 +3,9 @@ title: "Section 294 - Position standards and descriptions"
 usc_title: 2
 usc_section: "294"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 294"
-generated_at: "2026-12-27T14:20:26.966Z"
+generated_at: "2026-12-27T14:21:45.074Z"
 status: "active"
 ---
 

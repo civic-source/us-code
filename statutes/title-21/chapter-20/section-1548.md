@@ -3,9 +3,9 @@ title: "Section 1548 - Repealed. Pub. L. 115–271, title VIII, § 8203(b)(5), O
 usc_title: 21
 usc_section: "1548"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1548"
-generated_at: "2026-12-27T14:20:49.525Z"
+generated_at: "2026-12-27T14:22:08.435Z"
 status: "repealed"
 ---
 

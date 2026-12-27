@@ -3,9 +3,9 @@ title: "Section 44721 - Aeronautical charts and related products and services"
 usc_title: 49
 usc_section: "44721"
 chapter: 447
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 44721"
-generated_at: "2026-12-27T14:21:20.573Z"
+generated_at: "2026-12-27T14:22:41.922Z"
 status: "active"
 ---
 

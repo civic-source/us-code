@@ -3,9 +3,9 @@ title: "Section 641 - Definitions"
 usc_title: 6
 usc_section: "641"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 641"
-generated_at: "2026-12-27T14:20:29.870Z"
+generated_at: "2026-12-27T14:21:47.999Z"
 status: "active"
 ---
 

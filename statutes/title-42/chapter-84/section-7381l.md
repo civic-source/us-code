@@ -3,9 +3,9 @@ title: "Section 7381l - National Laboratories Centers of Excellence in Science, 
 usc_title: 42
 usc_section: "7381l"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7381l"
-generated_at: "2026-12-27T14:21:14.675Z"
+generated_at: "2026-12-27T14:22:36.006Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9037 - Special marketing loan provisions for upland cotton"
 usc_title: 7
 usc_section: "9037"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 9037"
-generated_at: "2026-12-27T14:20:32.141Z"
+generated_at: "2026-12-27T14:21:49.733Z"
 status: "active"
 ---
 

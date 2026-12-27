@@ -3,9 +3,9 @@ title: "Section 57504 - Charter or sale of vessels acquired by Department of Tra
 usc_title: 46
 usc_section: "57504"
 chapter: 575
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57504"
-generated_at: "2026-12-27T14:21:19.024Z"
+generated_at: "2026-12-27T14:22:40.340Z"
 status: "active"
 ---
 

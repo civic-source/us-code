@@ -3,9 +3,9 @@ title: "Section 1122 - Definitions"
 usc_title: 33
 usc_section: "1122"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1122"
-generated_at: "2026-12-27T14:21:00.773Z"
+generated_at: "2026-12-27T14:22:19.463Z"
 status: "active"
 ---
 

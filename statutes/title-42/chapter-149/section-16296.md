@@ -3,9 +3,9 @@ title: "Section 16296 - Low-volume oil and gas reservoir research program"
 usc_title: 42
 usc_section: "16296"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16296"
-generated_at: "2026-12-27T14:21:15.096Z"
+generated_at: "2026-12-27T14:22:36.420Z"
 status: "active"
 ---
 

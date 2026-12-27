@@ -3,9 +3,9 @@ title: "Section 1514 - Civil action to restrain harassment of a victim or witnes
 usc_title: 18
 usc_section: "1514"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1514"
-generated_at: "2026-12-27T14:20:42.941Z"
+generated_at: "2026-12-27T14:22:01.729Z"
 status: "active"
 ---
 

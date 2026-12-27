@@ -3,9 +3,9 @@ title: "Section 4362 - Application to Canada and Mexico"
 usc_title: 19
 usc_section: "4362"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 4362"
-generated_at: "2026-12-27T14:20:44.211Z"
+generated_at: "2026-12-27T14:22:01.096Z"
 status: "active"
 ---
 

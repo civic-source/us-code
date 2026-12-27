@@ -3,9 +3,9 @@ title: "Section 1395e - Deductibles and coinsurance"
 usc_title: 42
 usc_section: "1395e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1395e"
-generated_at: "2026-12-27T14:21:13.577Z"
+generated_at: "2026-12-27T14:22:34.870Z"
 status: "active"
 ---
 

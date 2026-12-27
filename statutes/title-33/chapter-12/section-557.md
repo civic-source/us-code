@@ -3,9 +3,9 @@ title: "Section 557 - Payment of costs of printing"
 usc_title: 33
 usc_section: "557"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 557"
-generated_at: "2026-12-27T14:21:00.717Z"
+generated_at: "2026-12-27T14:22:19.403Z"
 status: "active"
 ---
 

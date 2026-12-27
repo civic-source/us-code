@@ -3,9 +3,9 @@ title: "Section 12407 - Technical panel"
 usc_title: 42
 usc_section: "12407"
 chapter: 128
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12407"
-generated_at: "2026-12-27T14:21:14.959Z"
+generated_at: "2026-12-27T14:22:36.278Z"
 status: "active"
 ---
 

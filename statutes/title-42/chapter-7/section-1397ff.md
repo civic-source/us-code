@@ -3,9 +3,9 @@ title: "Section 1397ff - Process for submission, approval, and amendment of Stat
 usc_title: 42
 usc_section: "1397ff"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1397ff"
-generated_at: "2026-12-27T14:21:13.989Z"
+generated_at: "2026-12-27T14:22:35.305Z"
 status: "active"
 ---
 

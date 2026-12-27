@@ -3,9 +3,9 @@ title: "Section 8042 - Headquarters, Marine Corps: general duties"
 usc_title: 10
 usc_section: "8042"
 chapter: 806
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8042"
-generated_at: "2026-12-27T14:20:35.710Z"
+generated_at: "2026-12-27T14:21:53.708Z"
 status: "active"
 ---
 

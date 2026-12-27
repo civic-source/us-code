@@ -3,9 +3,9 @@ title: "Section 240e - Audits: use of commercial data integration and analysis p
 usc_title: 10
 usc_section: "240e"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 240e"
-generated_at: "2026-12-27T14:20:34.832Z"
+generated_at: "2026-12-27T14:21:52.862Z"
 status: "active"
 ---
 

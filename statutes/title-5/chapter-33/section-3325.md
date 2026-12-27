@@ -3,9 +3,9 @@ title: "Section 3325 - Appointments to scientific and professional positions"
 usc_title: 5
 usc_section: "3325"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3325"
-generated_at: "2026-12-27T14:20:28.041Z"
+generated_at: "2026-12-27T14:21:46.159Z"
 status: "active"
 ---
 

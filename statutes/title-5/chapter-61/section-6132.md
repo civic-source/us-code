@@ -3,9 +3,9 @@ title: "Section 6132 - Prohibition of coercion"
 usc_title: 5
 usc_section: "6132"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 6132"
-generated_at: "2026-12-27T14:20:28.181Z"
+generated_at: "2026-12-27T14:21:46.301Z"
 status: "active"
 ---
 

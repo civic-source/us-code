@@ -3,9 +3,9 @@ title: "Section 313 - Application of antitrust laws to manufacture, sale, and tr
 usc_title: 47
 usc_section: "313"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 313"
-generated_at: "2026-12-27T14:21:18.000Z"
+generated_at: "2026-12-27T14:22:39.359Z"
 status: "active"
 ---
 

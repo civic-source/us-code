@@ -3,9 +3,9 @@ title: "Section 2021h - Alternative disposal methods"
 usc_title: 42
 usc_section: "2021h"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2021h"
-generated_at: "2026-12-27T14:21:14.224Z"
+generated_at: "2026-12-27T14:22:35.545Z"
 status: "active"
 ---
 

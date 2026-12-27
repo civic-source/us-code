@@ -3,9 +3,9 @@ title: "Section 2945 - Conveyance of real property"
 usc_title: 14
 usc_section: "2945"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2945"
-generated_at: "2026-12-27T14:20:37.751Z"
+generated_at: "2026-12-27T14:21:55.440Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1048 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21
 usc_title: 43
 usc_section: "1048"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1048"
-generated_at: "2026-12-27T14:21:15.944Z"
+generated_at: "2026-12-27T14:22:28.998Z"
 status: "repealed"
 ---
 

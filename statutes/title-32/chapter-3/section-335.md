@@ -3,9 +3,9 @@ title: "Section 335 - Repealed. Pub. L. 98–525, title IV, § 414(b)(2)(A), Oct
 usc_title: 32
 usc_section: "335"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "32 U.S.C. § 335"
-generated_at: "2026-12-27T14:20:59.956Z"
+generated_at: "2026-12-27T14:22:18.276Z"
 status: "repealed"
 ---
 

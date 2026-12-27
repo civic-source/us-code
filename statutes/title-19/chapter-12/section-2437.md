@@ -3,9 +3,9 @@ title: "Section 2437 - Procedure for Congressional approval or disapproval of ex
 usc_title: 19
 usc_section: "2437"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2437"
-generated_at: "2026-12-27T14:20:44.093Z"
+generated_at: "2026-12-27T14:22:00.969Z"
 status: "active"
 ---
 

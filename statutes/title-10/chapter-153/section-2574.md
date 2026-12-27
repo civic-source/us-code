@@ -3,9 +3,9 @@ title: "Section 2574 - Armament: sale of individual pieces"
 usc_title: 10
 usc_section: "2574"
 chapter: 153
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2574"
-generated_at: "2026-12-27T14:20:35.353Z"
+generated_at: "2026-12-27T14:21:53.357Z"
 status: "active"
 ---
 

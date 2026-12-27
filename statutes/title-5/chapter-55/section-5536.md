@@ -3,9 +3,9 @@ title: "Section 5536 - Extra pay for extra services prohibited"
 usc_title: 5
 usc_section: "5536"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5536"
-generated_at: "2026-12-27T14:20:28.134Z"
+generated_at: "2026-12-27T14:21:46.254Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 265 - Transfer of certain territory to standard central-time zon
 usc_title: 15
 usc_section: "265"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 265"
-generated_at: "2026-12-27T14:20:39.093Z"
+generated_at: "2026-12-27T14:21:58.425Z"
 status: "active"
 ---
 

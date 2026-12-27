@@ -3,9 +3,9 @@ title: "Section 2064 - Senate Employee Child Care Center employee benefits"
 usc_title: 2
 usc_section: "2064"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 2064"
-generated_at: "2026-12-27T14:20:27.064Z"
+generated_at: "2026-12-27T14:21:45.165Z"
 status: "active"
 ---
 

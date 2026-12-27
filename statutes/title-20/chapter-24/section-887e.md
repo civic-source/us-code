@@ -3,9 +3,9 @@ title: "Section 887e - Transferred"
 usc_title: 20
 usc_section: "887e"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 887e"
-generated_at: "2026-12-27T14:20:47.032Z"
+generated_at: "2026-12-27T14:22:02.935Z"
 status: "transferred"
 ---
 

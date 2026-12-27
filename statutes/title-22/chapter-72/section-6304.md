@@ -3,9 +3,9 @@ title: "Section 6304 - Reporting on demarches"
 usc_title: 22
 usc_section: "6304"
 chapter: 72
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6304"
-generated_at: "2026-12-27T14:20:52.399Z"
+generated_at: "2026-12-27T14:22:10.255Z"
 status: "active"
 ---
 

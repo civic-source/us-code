@@ -3,9 +3,9 @@ title: "Section 30916 - Recovery by the United States for salvage services"
 usc_title: 46
 usc_section: "30916"
 chapter: 309
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30916"
-generated_at: "2026-12-27T14:21:18.931Z"
+generated_at: "2026-12-27T14:22:40.243Z"
 status: "active"
 ---
 

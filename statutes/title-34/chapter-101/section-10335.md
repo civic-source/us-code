@@ -3,9 +3,9 @@ title: "Section 10335 - Reports"
 usc_title: 34
 usc_section: "10335"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10335"
-generated_at: "2026-12-27T14:21:01.955Z"
+generated_at: "2026-12-27T14:22:20.042Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10709 - Relations between Kosovo and Serbia"
 usc_title: 22
 usc_section: "10709"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 10709"
-generated_at: "2026-12-27T14:20:52.544Z"
+generated_at: "2026-12-27T14:22:10.389Z"
 status: "active"
 ---
 

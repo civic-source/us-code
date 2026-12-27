@@ -3,9 +3,9 @@ title: "Section 713 - Senior executives: removal, demotion, or suspension based 
 usc_title: 38
 usc_section: "713"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 713"
-generated_at: "2026-12-27T14:21:04.753Z"
+generated_at: "2026-12-27T14:22:23.016Z"
 status: "active"
 ---
 

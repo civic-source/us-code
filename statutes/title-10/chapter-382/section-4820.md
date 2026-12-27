@@ -3,9 +3,9 @@ title: "Section 4820 - National technology and industrial base plans, policy, an
 usc_title: 10
 usc_section: "4820"
 chapter: 382
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 4820"
-generated_at: "2026-12-27T14:20:35.593Z"
+generated_at: "2026-12-27T14:21:53.591Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5401 - Purpose"
 usc_title: 5
 usc_section: "5401"
 chapter: 54
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5401"
-generated_at: "2026-12-27T14:20:28.123Z"
+generated_at: "2026-12-27T14:21:46.245Z"
 status: "active"
 ---
 

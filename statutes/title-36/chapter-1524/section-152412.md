@@ -3,9 +3,9 @@ title: "Section 152412 - Annual report"
 usc_title: 36
 usc_section: "152412"
 chapter: 1524
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152412"
-generated_at: "2026-12-27T14:21:03.935Z"
+generated_at: "2026-12-27T14:22:21.770Z"
 status: "active"
 ---
 

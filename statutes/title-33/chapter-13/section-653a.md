@@ -3,9 +3,9 @@ title: "Section 653a - Extension of jurisdiction of Mississippi River Commission
 usc_title: 33
 usc_section: "653a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 653a"
-generated_at: "2026-12-27T14:21:00.729Z"
+generated_at: "2026-12-27T14:22:19.416Z"
 status: "active"
 ---
 

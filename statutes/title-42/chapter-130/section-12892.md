@@ -3,9 +3,9 @@ title: "Section 12892 - Planning grants"
 usc_title: 42
 usc_section: "12892"
 chapter: 130
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12892"
-generated_at: "2026-12-27T14:21:15.011Z"
+generated_at: "2026-12-27T14:22:36.331Z"
 status: "active"
 ---
 

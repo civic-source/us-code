@@ -3,9 +3,9 @@ title: "Section 8900 - Evidence admissible when witness is not available"
 usc_title: 10
 usc_section: "8900"
 chapter: 885
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8900"
-generated_at: "2026-12-27T14:20:35.803Z"
+generated_at: "2026-12-27T14:21:53.798Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 973b - Regulations"
 usc_title: 16
 usc_section: "973b"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 973b"
-generated_at: "2026-12-27T14:20:45.814Z"
+generated_at: "2026-12-27T14:22:05.006Z"
 status: "active"
 ---
 

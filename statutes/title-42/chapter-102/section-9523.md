@@ -3,9 +3,9 @@ title: "Section 9523 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 1
 usc_title: 42
 usc_section: "9523"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9523"
-generated_at: "2026-12-27T14:21:14.824Z"
+generated_at: "2026-12-27T14:22:36.142Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11323 - Consolidation, merger, and acquisition of control"
 usc_title: 49
 usc_section: "11323"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 11323"
-generated_at: "2026-12-27T14:21:20.261Z"
+generated_at: "2026-12-27T14:22:41.605Z"
 status: "active"
 ---
 

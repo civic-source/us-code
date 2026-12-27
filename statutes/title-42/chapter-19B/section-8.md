@@ -3,9 +3,9 @@ title: "Section 8 - Reports on Delmarva Peninsula hydrologic study"
 usc_title: 42
 usc_section: "8"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8"
-generated_at: "2026-12-27T14:21:14.184Z"
+generated_at: "2026-12-27T14:22:35.504Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 726 - Evaluation standards and performance indicators"
 usc_title: 29
 usc_section: "726"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 726"
-generated_at: "2026-12-27T14:20:55.188Z"
+generated_at: "2026-12-27T14:22:13.241Z"
 status: "active"
 ---
 

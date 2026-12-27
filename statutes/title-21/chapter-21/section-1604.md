@@ -3,9 +3,9 @@ title: "Section 1604 - Liability of biomaterials suppliers"
 usc_title: 21
 usc_section: "1604"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 1604"
-generated_at: "2026-12-27T14:20:49.526Z"
+generated_at: "2026-12-27T14:22:08.438Z"
 status: "active"
 ---
 

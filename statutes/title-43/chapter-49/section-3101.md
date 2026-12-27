@@ -3,9 +3,9 @@ title: "Section 3101 - Definitions"
 usc_title: 43
 usc_section: "3101"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 3101"
-generated_at: "2026-12-27T14:21:16.032Z"
+generated_at: "2026-12-27T14:22:29.091Z"
 status: "active"
 ---
 

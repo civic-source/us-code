@@ -3,9 +3,9 @@ title: "Section 50504 - Sailing school vessels"
 usc_title: 46
 usc_section: "50504"
 chapter: 505
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 50504"
-generated_at: "2026-12-27T14:21:18.961Z"
+generated_at: "2026-12-27T14:22:40.275Z"
 status: "active"
 ---
 

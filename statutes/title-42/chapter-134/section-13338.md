@@ -3,9 +3,9 @@ title: "Section 13338 - Utilization of coal wastes"
 usc_title: 42
 usc_section: "13338"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13338"
-generated_at: "2026-12-27T14:21:15.024Z"
+generated_at: "2026-12-27T14:22:36.345Z"
 status: "active"
 ---
 

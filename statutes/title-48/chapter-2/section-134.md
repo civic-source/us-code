@@ -3,9 +3,9 @@ title: "Section 134 - Repealed. Pub. L. 89–554, § 8(a), Sept. 8, 1966, 80 Sta
 usc_title: 48
 usc_section: "134"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 134"
-generated_at: "2026-12-27T14:21:18.252Z"
+generated_at: "2026-12-27T14:22:39.625Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 303 - Oaths to witnesses"
 usc_title: 5
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 303"
-generated_at: "2026-12-27T14:20:27.917Z"
+generated_at: "2026-12-27T14:21:46.036Z"
 status: "active"
 ---
 

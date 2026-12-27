@@ -3,9 +3,9 @@ title: "Section 519 - Supervision of litigation"
 usc_title: 28
 usc_section: "519"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 519"
-generated_at: "2026-12-27T14:20:54.198Z"
+generated_at: "2026-12-27T14:22:12.376Z"
 status: "active"
 ---
 

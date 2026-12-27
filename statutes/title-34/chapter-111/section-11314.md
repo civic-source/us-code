@@ -3,9 +3,9 @@ title: "Section 11314 - Grants for tribal delinquency prevention and response pr
 usc_title: 34
 usc_section: "11314"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11314"
-generated_at: "2026-12-27T14:21:02.008Z"
+generated_at: "2026-12-27T14:22:20.097Z"
 status: "active"
 ---
 

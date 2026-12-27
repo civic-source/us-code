@@ -3,9 +3,9 @@ title: "Section 426k - Five year demonstration program to temporarily increase d
 usc_title: 33
 usc_section: "426k"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 426k"
-generated_at: "2026-12-27T14:21:00.699Z"
+generated_at: "2026-12-27T14:22:19.389Z"
 status: "active"
 ---
 

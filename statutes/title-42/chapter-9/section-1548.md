@@ -3,9 +3,9 @@ title: "Section 1548 - Rules and regulations; standards of safety, convenience, 
 usc_title: 42
 usc_section: "1548"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1548"
-generated_at: "2026-12-27T14:21:14.081Z"
+generated_at: "2026-12-27T14:22:35.398Z"
 status: "active"
 ---
 

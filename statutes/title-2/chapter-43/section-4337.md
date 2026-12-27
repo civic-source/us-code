@@ -3,9 +3,9 @@ title: "Section 4337 - Transfer of funds by Chairman of Senate Committee on Appr
 usc_title: 2
 usc_section: "4337"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4337"
-generated_at: "2026-12-27T14:20:27.076Z"
+generated_at: "2026-12-27T14:21:45.181Z"
 status: "active"
 ---
 

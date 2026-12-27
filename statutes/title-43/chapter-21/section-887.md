@@ -3,9 +3,9 @@ title: "Section 887 - Deposits for surveys of lands granted to railroads"
 usc_title: 43
 usc_section: "887"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 887"
-generated_at: "2026-12-27T14:21:15.937Z"
+generated_at: "2026-12-27T14:22:28.990Z"
 status: "active"
 ---
 

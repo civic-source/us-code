@@ -3,9 +3,9 @@ title: "Section 8286 - Consensus on factors and data for energy conservation sta
 usc_title: 42
 usc_section: "8286"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8286"
-generated_at: "2026-12-27T14:21:14.794Z"
+generated_at: "2026-12-27T14:22:36.111Z"
 status: "active"
 ---
 

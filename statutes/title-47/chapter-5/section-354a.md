@@ -3,9 +3,9 @@ title: "Section 354a - Technical requirements of equipment on radiotelephone equ
 usc_title: 47
 usc_section: "354a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 354a"
-generated_at: "2026-12-27T14:21:18.013Z"
+generated_at: "2026-12-27T14:22:39.376Z"
 status: "active"
 ---
 

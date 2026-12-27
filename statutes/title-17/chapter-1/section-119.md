@@ -3,9 +3,9 @@ title: "Section 119 - Limitations on exclusive rights: Secondary transmissions o
 usc_title: 17
 usc_section: "119"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 119"
-generated_at: "2026-12-27T14:20:43.256Z"
+generated_at: "2026-12-27T14:22:00.183Z"
 status: "active"
 ---
 

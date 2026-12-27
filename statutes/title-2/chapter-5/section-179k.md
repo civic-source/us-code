@@ -3,9 +3,9 @@ title: "Section 179k - Repealed. Pub. L. 104–285, title I, § 114, Oct. 11, 19
 usc_title: 2
 usc_section: "179k"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 179k"
-generated_at: "2026-12-27T14:20:26.955Z"
+generated_at: "2026-12-27T14:21:45.058Z"
 status: "repealed"
 ---
 

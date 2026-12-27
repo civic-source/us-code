@@ -3,9 +3,9 @@ title: "Section 1437m - Payment of non-Federal share"
 usc_title: 42
 usc_section: "1437m"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1437m"
-generated_at: "2026-12-27T14:21:14.037Z"
+generated_at: "2026-12-27T14:22:35.354Z"
 status: "active"
 ---
 

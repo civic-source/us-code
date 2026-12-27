@@ -3,9 +3,9 @@ title: "Section 1481 - Loss of nationality by native-born or naturalized citizen
 usc_title: 8
 usc_section: "1481"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1481"
-generated_at: "2026-12-27T14:20:30.395Z"
+generated_at: "2026-12-27T14:21:50.458Z"
 status: "active"
 ---
 

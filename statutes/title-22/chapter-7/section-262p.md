@@ -3,9 +3,9 @@ title: "Section 262p - Impact adjustment lending programs"
 usc_title: 22
 usc_section: "262p"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 262p"
-generated_at: "2026-12-27T14:20:51.907Z"
+generated_at: "2026-12-27T14:22:09.774Z"
 status: "active"
 ---
 

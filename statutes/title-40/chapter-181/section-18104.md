@@ -3,9 +3,9 @@ title: "Section 18104 - TTY installation by Congress"
 usc_title: 40
 usc_section: "18104"
 chapter: 181
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 18104"
-generated_at: "2026-12-27T14:21:05.660Z"
+generated_at: "2026-12-27T14:22:24.648Z"
 status: "active"
 ---
 

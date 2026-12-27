@@ -3,9 +3,9 @@ title: "Section 2561 - Humanitarian assistance"
 usc_title: 10
 usc_section: "2561"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2561"
-generated_at: "2026-12-27T14:20:35.350Z"
+generated_at: "2026-12-27T14:21:53.355Z"
 status: "active"
 ---
 

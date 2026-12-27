@@ -3,9 +3,9 @@ title: "Section 12532 - Termination for nonpayment of premiums; forfeiture"
 usc_title: 10
 usc_section: "12532"
 chapter: 1214
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12532"
-generated_at: "2026-12-27T14:20:35.900Z"
+generated_at: "2026-12-27T14:21:53.893Z"
 status: "active"
 ---
 

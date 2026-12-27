@@ -3,9 +3,9 @@ title: "Section 3911 - Equal representation for Federal Deposit Insurance Corpor
 usc_title: 12
 usc_section: "3911"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3911"
-generated_at: "2026-12-27T14:20:41.007Z"
+generated_at: "2026-12-27T14:21:57.108Z"
 status: "active"
 ---
 

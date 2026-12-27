@@ -3,9 +3,9 @@ title: "Section 200 - Policy and objective"
 usc_title: 35
 usc_section: "200"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 200"
-generated_at: "2026-12-27T14:21:00.122Z"
+generated_at: "2026-12-27T14:22:18.172Z"
 status: "active"
 ---
 

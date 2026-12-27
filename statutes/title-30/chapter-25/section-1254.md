@@ -3,9 +3,9 @@ title: "Section 1254 - Federal programs"
 usc_title: 30
 usc_section: "1254"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1254"
-generated_at: "2026-12-27T14:20:54.637Z"
+generated_at: "2026-12-27T14:22:11.972Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 190g - Nonconsideration of certain private bills and resolutions
 usc_title: 2
 usc_section: "190g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 190g"
-generated_at: "2026-12-27T14:20:26.960Z"
+generated_at: "2026-12-27T14:21:45.063Z"
 status: "active"
 ---
 

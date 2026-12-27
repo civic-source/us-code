@@ -3,9 +3,9 @@ title: "Section 1821 - Information and recordkeeping requirements"
 usc_title: 29
 usc_section: "1821"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1821"
-generated_at: "2026-12-27T14:20:55.328Z"
+generated_at: "2026-12-27T14:22:13.391Z"
 status: "active"
 ---
 

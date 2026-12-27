@@ -3,9 +3,9 @@ title: "Section 574 - Omitted"
 usc_title: 33
 usc_section: "574"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 574"
-generated_at: "2026-12-27T14:21:00.719Z"
+generated_at: "2026-12-27T14:22:19.406Z"
 status: "omitted"
 ---
 

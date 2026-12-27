@@ -3,9 +3,9 @@ title: "Section 239h - Relationship to other laws"
 usc_title: 42
 usc_section: "239h"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 239h"
-generated_at: "2026-12-27T14:21:12.863Z"
+generated_at: "2026-12-27T14:22:33.975Z"
 status: "active"
 ---
 

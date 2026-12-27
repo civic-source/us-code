@@ -3,9 +3,9 @@ title: "Section 139c - Repealed. Pub. L. 114–328, div. A, title IX, § 901(e)(
 usc_title: 10
 usc_section: "139c"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 139c"
-generated_at: "2026-12-27T14:20:34.796Z"
+generated_at: "2026-12-27T14:21:52.813Z"
 status: "repealed"
 ---
 

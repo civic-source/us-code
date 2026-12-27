@@ -3,9 +3,9 @@ title: "Section 9 - Conduct of hearings and investigations pursuant to section 1
 usc_title: 42
 usc_section: "9"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9"
-generated_at: "2026-12-27T14:21:14.203Z"
+generated_at: "2026-12-27T14:22:35.523Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 79 - Transferred"
 usc_title: 22
 usc_section: "79"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 79"
-generated_at: "2026-12-27T14:20:51.885Z"
+generated_at: "2026-12-27T14:22:09.761Z"
 status: "transferred"
 ---
 

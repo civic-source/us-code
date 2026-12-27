@@ -3,9 +3,9 @@ title: "Section 1392 - Local laws continued; courts"
 usc_title: 48
 usc_section: "1392"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1392"
-generated_at: "2026-12-27T14:21:18.276Z"
+generated_at: "2026-12-27T14:22:39.649Z"
 status: "active"
 ---
 

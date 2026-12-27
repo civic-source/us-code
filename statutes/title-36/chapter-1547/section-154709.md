@@ -3,9 +3,9 @@ title: "Section 154709 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "154709"
 chapter: 1547
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154709"
-generated_at: "2026-12-27T14:21:03.950Z"
+generated_at: "2026-12-27T14:22:21.781Z"
 status: "active"
 ---
 

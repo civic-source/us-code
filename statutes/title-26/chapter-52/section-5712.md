@@ -3,9 +3,9 @@ title: "Section 5712 - Application for permit"
 usc_title: 26
 usc_section: "5712"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5712"
-generated_at: "2026-12-27T14:20:58.496Z"
+generated_at: "2026-12-27T14:22:16.622Z"
 status: "active"
 ---
 

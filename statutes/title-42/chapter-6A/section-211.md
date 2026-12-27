@@ -3,9 +3,9 @@ title: "Section 211 - Promotion of commissioned officers"
 usc_title: 42
 usc_section: "211"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 211"
-generated_at: "2026-12-27T14:21:12.847Z"
+generated_at: "2026-12-27T14:22:33.947Z"
 status: "active"
 ---
 

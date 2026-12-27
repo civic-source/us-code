@@ -3,9 +3,9 @@ title: "Section 82 - New or supplemental patents, in case of lands subsequently 
 usc_title: 30
 usc_section: "82"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 82"
-generated_at: "2026-12-27T14:20:54.572Z"
+generated_at: "2026-12-27T14:22:11.913Z"
 status: "active"
 ---
 

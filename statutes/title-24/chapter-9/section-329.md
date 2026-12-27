@@ -3,9 +3,9 @@ title: "Section 329 - Availability of appropriations for transportation"
 usc_title: 24
 usc_section: "329"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 329"
-generated_at: "2026-12-27T14:20:48.767Z"
+generated_at: "2026-12-27T14:22:06.652Z"
 status: "active"
 ---
 

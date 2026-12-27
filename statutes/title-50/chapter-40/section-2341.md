@@ -3,9 +3,9 @@ title: "Section 2341 - Elimination of plutonium production"
 usc_title: 50
 usc_section: "2341"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2341"
-generated_at: "2026-12-27T14:21:21.583Z"
+generated_at: "2026-12-27T14:22:38.749Z"
 status: "active"
 ---
 

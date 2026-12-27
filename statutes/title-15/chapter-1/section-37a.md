@@ -3,9 +3,9 @@ title: "Section 37a - Definitions"
 usc_title: 15
 usc_section: "37a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 37a"
-generated_at: "2026-12-27T14:20:38.957Z"
+generated_at: "2026-12-27T14:21:58.290Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17084 - Separate spaces with high-performance energy efficiency 
 usc_title: 42
 usc_section: "17084"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17084"
-generated_at: "2026-12-27T14:21:15.122Z"
+generated_at: "2026-12-27T14:22:36.444Z"
 status: "active"
 ---
 

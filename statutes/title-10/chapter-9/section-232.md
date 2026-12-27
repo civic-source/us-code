@@ -3,9 +3,9 @@ title: "Section 232 - Repealed. Pub. L. 112–239, div. A, title X, § 1081(1)(A
 usc_title: 10
 usc_section: "232"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 232"
-generated_at: "2026-12-27T14:20:34.828Z"
+generated_at: "2026-12-27T14:21:52.857Z"
 status: "repealed"
 ---
 

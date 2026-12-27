@@ -3,9 +3,9 @@ title: "Section 11047 - Exemption"
 usc_title: 42
 usc_section: "11047"
 chapter: 116
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11047"
-generated_at: "2026-12-27T14:21:14.915Z"
+generated_at: "2026-12-27T14:22:36.233Z"
 status: "active"
 ---
 

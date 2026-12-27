@@ -3,9 +3,9 @@ title: "Section 19037 - Research security and integrity information sharing anal
 usc_title: 42
 usc_section: "19037"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19037"
-generated_at: "2026-12-27T14:21:15.190Z"
+generated_at: "2026-12-27T14:22:36.516Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17111 - Future of industry program"
 usc_title: 42
 usc_section: "17111"
 chapter: 152
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 17111"
-generated_at: "2026-12-27T14:21:15.124Z"
+generated_at: "2026-12-27T14:22:36.446Z"
 status: "active"
 ---
 

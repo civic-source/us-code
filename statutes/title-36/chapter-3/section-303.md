@@ -3,9 +3,9 @@ title: "Section 303 - National floral emblem"
 usc_title: 36
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 303"
-generated_at: "2026-12-27T14:21:03.835Z"
+generated_at: "2026-12-27T14:22:21.670Z"
 status: "active"
 ---
 

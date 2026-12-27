@@ -3,9 +3,9 @@ title: "Section 634 - Concurrent resolution on the budget must be adopted before
 usc_title: 2
 usc_section: "634"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 634"
-generated_at: "2026-12-27T14:20:26.988Z"
+generated_at: "2026-12-27T14:21:45.088Z"
 status: "active"
 ---
 

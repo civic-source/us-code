@@ -3,9 +3,9 @@ title: "Section 8803 - Sales: veterans under treatment"
 usc_title: 10
 usc_section: "8803"
 chapter: 879
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8803"
-generated_at: "2026-12-27T14:20:35.794Z"
+generated_at: "2026-12-27T14:21:53.790Z"
 status: "active"
 ---
 

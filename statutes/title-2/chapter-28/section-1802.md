@@ -3,9 +3,9 @@ title: "Section 1802 - Compensation"
 usc_title: 2
 usc_section: "1802"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1802"
-generated_at: "2026-12-27T14:20:27.039Z"
+generated_at: "2026-12-27T14:21:45.138Z"
 status: "active"
 ---
 

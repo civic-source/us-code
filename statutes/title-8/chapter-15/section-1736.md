@@ -3,9 +3,9 @@ title: "Section 1736 - Check of lookout databases"
 usc_title: 8
 usc_section: "1736"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1736"
-generated_at: "2026-12-27T14:20:30.416Z"
+generated_at: "2026-12-27T14:21:50.479Z"
 status: "active"
 ---
 

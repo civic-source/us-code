@@ -3,9 +3,9 @@ title: "Section 6303 - Great ape conservation assistance"
 usc_title: 16
 usc_section: "6303"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6303"
-generated_at: "2026-12-27T14:20:46.075Z"
+generated_at: "2026-12-27T14:22:05.291Z"
 status: "active"
 ---
 

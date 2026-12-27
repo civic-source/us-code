@@ -3,9 +3,9 @@ title: "Section 95 - Emergency limitations and restrictions on business of membe
 usc_title: 12
 usc_section: "95"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 95"
-generated_at: "2026-12-27T14:20:40.613Z"
+generated_at: "2026-12-27T14:21:56.716Z"
 status: "active"
 ---
 

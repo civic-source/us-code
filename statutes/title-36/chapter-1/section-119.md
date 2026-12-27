@@ -3,9 +3,9 @@ title: "Section 119 - National Day of Prayer"
 usc_title: 36
 usc_section: "119"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 119"
-generated_at: "2026-12-27T14:21:03.832Z"
+generated_at: "2026-12-27T14:22:21.667Z"
 status: "active"
 ---
 

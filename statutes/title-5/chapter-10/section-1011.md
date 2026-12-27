@@ -3,9 +3,9 @@ title: "Section 1011 - Fiscal and administrative provisions"
 usc_title: 5
 usc_section: "1011"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1011"
-generated_at: "2026-12-27T14:20:27.988Z"
+generated_at: "2026-12-27T14:21:46.112Z"
 status: "active"
 ---
 

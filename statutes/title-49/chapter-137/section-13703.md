@@ -3,9 +3,9 @@ title: "Section 13703 - Certain collective activities; exemption from antitrust 
 usc_title: 49
 usc_section: "13703"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 13703"
-generated_at: "2026-12-27T14:21:20.270Z"
+generated_at: "2026-12-27T14:22:41.611Z"
 status: "active"
 ---
 

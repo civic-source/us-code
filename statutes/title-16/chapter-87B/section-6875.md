@@ -3,9 +3,9 @@ title: "Section 6875 - Reports"
 usc_title: 16
 usc_section: "6875"
 chapter: 87
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6875"
-generated_at: "2026-12-27T14:20:46.099Z"
+generated_at: "2026-12-27T14:22:05.314Z"
 status: "active"
 ---
 

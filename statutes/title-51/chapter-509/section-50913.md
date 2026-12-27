@@ -3,9 +3,9 @@ title: "Section 50913 - Acquiring United States Government property and services
 usc_title: 51
 usc_section: "50913"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50913"
-generated_at: "2026-12-27T14:21:23.160Z"
+generated_at: "2026-12-27T14:22:43.782Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2349 - Overseas Workload Program"
 usc_title: 10
 usc_section: "2349"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2349"
-generated_at: "2026-12-27T14:20:35.318Z"
+generated_at: "2026-12-27T14:21:53.322Z"
 status: "active"
 ---
 

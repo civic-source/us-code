@@ -3,9 +3,9 @@ title: "Section 506 - Duration of regulations and licenses and publication of re
 usc_title: 36
 usc_section: "506"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 506"
-generated_at: "2026-12-27T14:21:03.836Z"
+generated_at: "2026-12-27T14:22:21.672Z"
 status: "active"
 ---
 

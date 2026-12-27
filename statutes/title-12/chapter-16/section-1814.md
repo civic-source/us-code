@@ -3,9 +3,9 @@ title: "Section 1814 - Insured depository institutions"
 usc_title: 12
 usc_section: "1814"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1814"
-generated_at: "2026-12-27T14:20:40.845Z"
+generated_at: "2026-12-27T14:21:56.965Z"
 status: "active"
 ---
 

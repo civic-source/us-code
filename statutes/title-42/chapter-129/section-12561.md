@@ -3,9 +3,9 @@ title: "Section 12561 - Higher education innovative programs for community servi
 usc_title: 42
 usc_section: "12561"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12561"
-generated_at: "2026-12-27T14:21:14.963Z"
+generated_at: "2026-12-27T14:22:36.282Z"
 status: "active"
 ---
 

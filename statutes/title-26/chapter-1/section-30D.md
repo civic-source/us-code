@@ -3,9 +3,9 @@ title: "Section 30D - Clean vehicle credit"
 usc_title: 26
 usc_section: "30D"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 30D"
-generated_at: "2026-12-27T14:20:57.598Z"
+generated_at: "2026-12-27T14:22:15.693Z"
 status: "active"
 ---
 

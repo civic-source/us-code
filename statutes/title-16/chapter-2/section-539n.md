@@ -3,9 +3,9 @@ title: "Section 539n - Crystal Springs Watershed Special Resources Management Un
 usc_title: 16
 usc_section: "539n"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 539n"
-generated_at: "2026-12-27T14:20:45.665Z"
+generated_at: "2026-12-27T14:22:04.856Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1003 - Authorization for free travel on Golden Gate Bridge; issu
 usc_title: 15
 usc_section: "1003"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1003"
-generated_at: "2026-12-27T14:20:39.244Z"
+generated_at: "2026-12-27T14:21:58.577Z"
 status: "active"
 ---
 

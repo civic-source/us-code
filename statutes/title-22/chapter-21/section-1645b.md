@@ -3,9 +3,9 @@ title: "Section 1645b - Receipt and determination of claims; notice by publicati
 usc_title: 22
 usc_section: "1645b"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1645b"
-generated_at: "2026-12-27T14:20:52.013Z"
+generated_at: "2026-12-27T14:22:09.879Z"
 status: "active"
 ---
 

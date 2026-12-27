@@ -3,9 +3,9 @@ title: "Section 140505 - Powers"
 usc_title: 36
 usc_section: "140505"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 140505"
-generated_at: "2026-12-27T14:21:03.913Z"
+generated_at: "2026-12-27T14:22:21.748Z"
 status: "active"
 ---
 

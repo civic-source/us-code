@@ -3,9 +3,9 @@ title: "Section 904 - Limitation on jurisdiction and powers of court"
 usc_title: 11
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 904"
-generated_at: "2026-12-27T14:20:37.449Z"
+generated_at: "2026-12-27T14:21:55.729Z"
 status: "active"
 ---
 

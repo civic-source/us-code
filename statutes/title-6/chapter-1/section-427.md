@@ -3,9 +3,9 @@ title: "Section 427 - Review and report by Comptroller General"
 usc_title: 6
 usc_section: "427"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 427"
-generated_at: "2026-12-27T14:20:29.847Z"
+generated_at: "2026-12-27T14:21:47.976Z"
 status: "active"
 ---
 

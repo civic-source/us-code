@@ -3,9 +3,9 @@ title: "Section 50901 - Findings and purposes"
 usc_title: 51
 usc_section: "50901"
 chapter: 509
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 50901"
-generated_at: "2026-12-27T14:21:23.156Z"
+generated_at: "2026-12-27T14:22:43.778Z"
 status: "active"
 ---
 

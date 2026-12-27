@@ -3,9 +3,9 @@ title: "Section 2389 - Recruiting for service against United States"
 usc_title: 18
 usc_section: "2389"
 chapter: 115
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2389"
-generated_at: "2026-12-27T14:20:43.003Z"
+generated_at: "2026-12-27T14:22:01.789Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 316 - Special pay: bonus for members with foreign language profi
 usc_title: 37
 usc_section: "316"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 316"
-generated_at: "2026-12-27T14:21:03.424Z"
+generated_at: "2026-12-27T14:22:22.065Z"
 status: "active"
 ---
 

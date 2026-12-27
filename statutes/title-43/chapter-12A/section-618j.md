@@ -3,9 +3,9 @@ title: "Section 618j - Effect of refusal to modify existing contracts"
 usc_title: 43
 usc_section: "618j"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 618j"
-generated_at: "2026-12-27T14:21:15.922Z"
+generated_at: "2026-12-27T14:22:28.971Z"
 status: "active"
 ---
 

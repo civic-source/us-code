@@ -3,9 +3,9 @@ title: "Section 2734 - Property loss; personal injury or death: incident to nonc
 usc_title: 10
 usc_section: "2734"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2734"
-generated_at: "2026-12-27T14:20:35.413Z"
+generated_at: "2026-12-27T14:21:53.417Z"
 status: "active"
 ---
 

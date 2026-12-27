@@ -3,9 +3,9 @@ title: "Section 1862s - Reaffirmation of merit-based peer review"
 usc_title: 42
 usc_section: "1862s"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1862s"
-generated_at: "2026-12-27T14:21:14.164Z"
+generated_at: "2026-12-27T14:22:35.483Z"
 status: "active"
 ---
 

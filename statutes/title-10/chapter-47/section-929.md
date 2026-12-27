@@ -3,9 +3,9 @@ title: "Section 929 - Art. 129. Burglary; unlawful entry"
 usc_title: 10
 usc_section: "929"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 929"
-generated_at: "2026-12-27T14:20:34.996Z"
+generated_at: "2026-12-27T14:21:53.013Z"
 status: "active"
 ---
 

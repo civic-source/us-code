@@ -3,9 +3,9 @@ title: "Section 602 - Congressional statement of findings"
 usc_title: 21
 usc_section: "602"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 602"
-generated_at: "2026-12-27T14:20:49.471Z"
+generated_at: "2026-12-27T14:22:08.382Z"
 status: "active"
 ---
 

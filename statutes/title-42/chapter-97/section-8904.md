@@ -3,9 +3,9 @@ title: "Section 8904 - Implementation of comprehensive plan; new or existing reg
 usc_title: 42
 usc_section: "8904"
 chapter: 97
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8904"
-generated_at: "2026-12-27T14:21:14.816Z"
+generated_at: "2026-12-27T14:22:36.134Z"
 status: "active"
 ---
 

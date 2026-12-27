@@ -3,9 +3,9 @@ title: "Section 903a - Art. 103a. Espionage"
 usc_title: 10
 usc_section: "903a"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 903a"
-generated_at: "2026-12-27T14:20:34.986Z"
+generated_at: "2026-12-27T14:21:53.006Z"
 status: "active"
 ---
 

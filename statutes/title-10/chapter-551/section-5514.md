@@ -3,9 +3,9 @@ title: "Section 5514 - Acquisition accountability on the missile defense system"
 usc_title: 10
 usc_section: "5514"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 5514"
-generated_at: "2026-12-27T14:20:35.616Z"
+generated_at: "2026-12-27T14:21:53.616Z"
 status: "active"
 ---
 

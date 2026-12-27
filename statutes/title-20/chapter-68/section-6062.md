@@ -3,9 +3,9 @@ title: "Section 6062 - Funding for Individuals with Disabilities Education Act"
 usc_title: 20
 usc_section: "6062"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6062"
-generated_at: "2026-12-27T14:20:47.338Z"
+generated_at: "2026-12-27T14:22:03.268Z"
 status: "active"
 ---
 

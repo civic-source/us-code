@@ -3,9 +3,9 @@ title: "Section 3032g - Native American programs"
 usc_title: 42
 usc_section: "3032g"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3032g"
-generated_at: "2026-12-27T14:21:14.331Z"
+generated_at: "2026-12-27T14:22:35.655Z"
 status: "active"
 ---
 

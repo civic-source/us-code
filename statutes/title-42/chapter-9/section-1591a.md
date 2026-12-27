@@ -3,9 +3,9 @@ title: "Section 1591a - Construction by private enterprise"
 usc_title: 42
 usc_section: "1591a"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1591a"
-generated_at: "2026-12-27T14:21:14.086Z"
+generated_at: "2026-12-27T14:22:35.404Z"
 status: "active"
 ---
 

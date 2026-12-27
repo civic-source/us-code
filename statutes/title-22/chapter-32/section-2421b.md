@@ -3,9 +3,9 @@ title: "Section 2421b - Capital projects for poverty alleviation and environment
 usc_title: 22
 usc_section: "2421b"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2421b"
-generated_at: "2026-12-27T14:20:52.155Z"
+generated_at: "2026-12-27T14:22:10.021Z"
 status: "active"
 ---
 

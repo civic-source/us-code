@@ -3,9 +3,9 @@ title: "Section 10 - Waters in Louisiana Purchase as public highways"
 usc_title: 33
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 10"
-generated_at: "2026-12-27T14:21:00.681Z"
+generated_at: "2026-12-27T14:22:19.367Z"
 status: "active"
 ---
 

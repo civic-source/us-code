@@ -3,9 +3,9 @@ title: "Section 1687 - Interpretation of “program or activity”"
 usc_title: 20
 usc_section: "1687"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1687"
-generated_at: "2026-12-27T14:20:47.261Z"
+generated_at: "2026-12-27T14:22:03.187Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - Records of former court of appeals"
 usc_title: 28
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 6"
-generated_at: "2026-12-27T14:20:54.130Z"
+generated_at: "2026-12-27T14:22:12.312Z"
 status: "active"
 ---
 

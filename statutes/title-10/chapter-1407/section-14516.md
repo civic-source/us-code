@@ -3,9 +3,9 @@ title: "Section 14516 - Separation to be considered involuntary"
 usc_title: 10
 usc_section: "14516"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14516"
-generated_at: "2026-12-27T14:20:35.918Z"
+generated_at: "2026-12-27T14:21:53.912Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 230504 - Membership"
 usc_title: 36
 usc_section: "230504"
 chapter: 2305
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 230504"
-generated_at: "2026-12-27T14:21:03.979Z"
+generated_at: "2026-12-27T14:22:21.810Z"
 status: "active"
 ---
 

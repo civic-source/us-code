@@ -3,9 +3,9 @@ title: "Section 2130 - Promotion to certain grades for officers with critical sk
 usc_title: 14
 usc_section: "2130"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 2130"
-generated_at: "2026-12-27T14:20:37.731Z"
+generated_at: "2026-12-27T14:21:55.417Z"
 status: "active"
 ---
 

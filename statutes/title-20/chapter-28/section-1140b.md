@@ -3,9 +3,9 @@ title: "Section 1140b - Grants, contracts, and cooperative agreements authorized
 usc_title: 20
 usc_section: "1140b"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1140b"
-generated_at: "2026-12-27T14:20:47.211Z"
+generated_at: "2026-12-27T14:22:03.136Z"
 status: "active"
 ---
 

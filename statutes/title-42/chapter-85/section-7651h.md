@@ -3,9 +3,9 @@ title: "Section 7651h - Repowered sources"
 usc_title: 42
 usc_section: "7651h"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7651h"
-generated_at: "2026-12-27T14:21:14.744Z"
+generated_at: "2026-12-27T14:22:36.077Z"
 status: "active"
 ---
 

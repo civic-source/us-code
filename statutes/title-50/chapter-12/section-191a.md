@@ -3,9 +3,9 @@ title: "Section 191a - Transfer of Secretary of Transportation’s powers to Sec
 usc_title: 50
 usc_section: "191a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 191a"
-generated_at: "2026-12-27T14:21:21.481Z"
+generated_at: "2026-12-27T14:22:38.641Z"
 status: "active"
 ---
 

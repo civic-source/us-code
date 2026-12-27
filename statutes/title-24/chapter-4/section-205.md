@@ -3,9 +3,9 @@ title: "Section 205 - Repealed. Pub. L. 88–597, § 19(d), Sept. 15, 1964, 78 S
 usc_title: 24
 usc_section: "205"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 205"
-generated_at: "2026-12-27T14:20:48.763Z"
+generated_at: "2026-12-27T14:22:06.647Z"
 status: "repealed"
 ---
 

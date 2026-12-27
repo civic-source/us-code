@@ -3,9 +3,9 @@ title: "Section 834 - Art. 34. Advice to convening authority before referral for
 usc_title: 10
 usc_section: "834"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 834"
-generated_at: "2026-12-27T14:20:34.963Z"
+generated_at: "2026-12-27T14:21:52.984Z"
 status: "active"
 ---
 

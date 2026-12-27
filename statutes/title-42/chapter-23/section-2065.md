@@ -3,9 +3,9 @@ title: "Section 2065 - Improving the reliability of domestic medical isotope sup
 usc_title: 42
 usc_section: "2065"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2065"
-generated_at: "2026-12-27T14:21:14.227Z"
+generated_at: "2026-12-27T14:22:35.547Z"
 status: "active"
 ---
 

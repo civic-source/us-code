@@ -3,9 +3,9 @@ title: "Section 40129 - Collaborative decisionmaking pilot program"
 usc_title: 49
 usc_section: "40129"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40129"
-generated_at: "2026-12-27T14:21:20.483Z"
+generated_at: "2026-12-27T14:22:41.828Z"
 status: "active"
 ---
 

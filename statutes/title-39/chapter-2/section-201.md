@@ -3,9 +3,9 @@ title: "Section 201 - United States Postal Service"
 usc_title: 39
 usc_section: "201"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 201"
-generated_at: "2026-12-27T14:21:05.287Z"
+generated_at: "2026-12-27T14:22:24.255Z"
 status: "active"
 ---
 

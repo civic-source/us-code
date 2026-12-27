@@ -3,9 +3,9 @@ title: "Section 450ll - Booker T. Washington National Monument; acquisition of s
 usc_title: 16
 usc_section: "450ll"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 450ll"
-generated_at: "2026-12-27T14:20:45.557Z"
+generated_at: "2026-12-27T14:22:04.748Z"
 status: "active"
 ---
 

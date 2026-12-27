@@ -3,9 +3,9 @@ title: "Section 3582 - Expanding secure access to CIPSEA data assets"
 usc_title: 44
 usc_section: "3582"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "44 U.S.C. § 3582"
-generated_at: "2026-12-27T14:21:15.517Z"
+generated_at: "2026-12-27T14:22:29.534Z"
 status: "active"
 ---
 

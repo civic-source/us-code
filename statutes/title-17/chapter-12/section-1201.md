@@ -3,9 +3,9 @@ title: "Section 1201 - Circumvention of copyright protection systems"
 usc_title: 17
 usc_section: "1201"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1201"
-generated_at: "2026-12-27T14:20:43.279Z"
+generated_at: "2026-12-27T14:22:00.208Z"
 status: "active"
 ---
 

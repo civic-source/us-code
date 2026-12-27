@@ -3,9 +3,9 @@ title: "Section 5102 - Advisory board on child abuse and neglect"
 usc_title: 42
 usc_section: "5102"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 5102"
-generated_at: "2026-12-27T14:21:14.469Z"
+generated_at: "2026-12-27T14:22:35.793Z"
 status: "active"
 ---
 

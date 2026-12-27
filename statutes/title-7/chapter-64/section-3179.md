@@ -3,9 +3,9 @@ title: "Section 3179 - Research on strategies to promote the selection and consu
 usc_title: 7
 usc_section: "3179"
 chapter: 64
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 3179"
-generated_at: "2026-12-27T14:20:31.881Z"
+generated_at: "2026-12-27T14:21:49.570Z"
 status: "active"
 ---
 

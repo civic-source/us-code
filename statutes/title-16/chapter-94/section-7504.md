@@ -3,9 +3,9 @@ title: "Section 7504 - Eligible uses"
 usc_title: 16
 usc_section: "7504"
 chapter: 94
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7504"
-generated_at: "2026-12-27T14:20:46.110Z"
+generated_at: "2026-12-27T14:22:05.324Z"
 status: "active"
 ---
 

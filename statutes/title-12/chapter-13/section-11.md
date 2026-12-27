@@ -3,9 +3,9 @@ title: "Section 11 - Review of mortgagee performance and authority to terminate"
 usc_title: 12
 usc_section: "11"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 11"
-generated_at: "2026-12-27T14:20:40.801Z"
+generated_at: "2026-12-27T14:21:56.904Z"
 status: "active"
 ---
 

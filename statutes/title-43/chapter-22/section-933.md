@@ -3,9 +3,9 @@ title: "Section 933 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 43
 usc_section: "933"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 933"
-generated_at: "2026-12-27T14:21:15.939Z"
+generated_at: "2026-12-27T14:22:28.992Z"
 status: "repealed"
 ---
 

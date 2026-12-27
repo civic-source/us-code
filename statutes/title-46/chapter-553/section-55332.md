@@ -3,9 +3,9 @@ title: "Section 55332 - Designating American Great Lakes vessels"
 usc_title: 46
 usc_section: "55332"
 chapter: 553
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 55332"
-generated_at: "2026-12-27T14:21:19.015Z"
+generated_at: "2026-12-27T14:22:40.327Z"
 status: "active"
 ---
 

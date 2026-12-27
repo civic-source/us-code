@@ -3,9 +3,9 @@ title: "Section 1812 - Issuance of certificate of registration"
 usc_title: 29
 usc_section: "1812"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1812"
-generated_at: "2026-12-27T14:20:55.328Z"
+generated_at: "2026-12-27T14:22:13.391Z"
 status: "active"
 ---
 

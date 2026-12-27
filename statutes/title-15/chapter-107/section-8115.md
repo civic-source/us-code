@@ -3,9 +3,9 @@ title: "Section 8115 - Savings and repeals"
 usc_title: 15
 usc_section: "8115"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 8115"
-generated_at: "2026-12-27T14:20:39.521Z"
+generated_at: "2026-12-27T14:21:58.840Z"
 status: "active"
 ---
 

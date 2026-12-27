@@ -3,9 +3,9 @@ title: "Section 502 - Allowance of claims or interests"
 usc_title: 11
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 502"
-generated_at: "2026-12-27T14:20:37.415Z"
+generated_at: "2026-12-27T14:21:55.695Z"
 status: "active"
 ---
 

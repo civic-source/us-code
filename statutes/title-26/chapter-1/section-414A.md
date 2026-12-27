@@ -3,9 +3,9 @@ title: "Section 414A - Requirements related to automatic enrollment"
 usc_title: 26
 usc_section: "414A"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 414A"
-generated_at: "2026-12-27T14:20:57.972Z"
+generated_at: "2026-12-27T14:22:16.088Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6712 - Powers of other agencies and instrumentalities in the dev
 usc_title: 40
 usc_section: "6712"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 6712"
-generated_at: "2026-12-27T14:21:05.616Z"
+generated_at: "2026-12-27T14:22:24.599Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1632e - Cattle Contracts Library"
 usc_title: 7
 usc_section: "1632e"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1632e"
-generated_at: "2026-12-27T14:20:31.700Z"
+generated_at: "2026-12-27T14:21:49.388Z"
 status: "active"
 ---
 

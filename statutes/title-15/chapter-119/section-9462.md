@@ -3,9 +3,9 @@ title: "Section 9462 - Veterans’ health initiative"
 usc_title: 15
 usc_section: "9462"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9462"
-generated_at: "2026-12-27T14:20:39.559Z"
+generated_at: "2026-12-27T14:21:58.879Z"
 status: "active"
 ---
 

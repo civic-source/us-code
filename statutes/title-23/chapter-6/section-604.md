@@ -3,9 +3,9 @@ title: "Section 604 - Lines of credit"
 usc_title: 23
 usc_section: "604"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 604"
-generated_at: "2026-12-27T14:20:49.975Z"
+generated_at: "2026-12-27T14:22:07.738Z"
 status: "active"
 ---
 

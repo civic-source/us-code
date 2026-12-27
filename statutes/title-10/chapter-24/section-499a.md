@@ -3,9 +3,9 @@ title: "Section 499a - Collection, storage, and sharing of data relating to nucl
 usc_title: 10
 usc_section: "499a"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 499a"
-generated_at: "2026-12-27T14:20:34.887Z"
+generated_at: "2026-12-27T14:21:52.911Z"
 status: "active"
 ---
 

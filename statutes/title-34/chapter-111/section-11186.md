@@ -3,9 +3,9 @@ title: "Section 11186 - Confidentiality of program records"
 usc_title: 34
 usc_section: "11186"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11186"
-generated_at: "2026-12-27T14:21:01.997Z"
+generated_at: "2026-12-27T14:22:20.086Z"
 status: "active"
 ---
 

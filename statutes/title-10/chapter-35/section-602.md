@@ -3,9 +3,9 @@ title: "Section 602 - Flexibility in determining terms of appointment for certai
 usc_title: 10
 usc_section: "602"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 602"
-generated_at: "2026-12-27T14:20:34.908Z"
+generated_at: "2026-12-27T14:21:52.932Z"
 status: "active"
 ---
 

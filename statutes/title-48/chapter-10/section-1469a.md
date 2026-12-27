@@ -3,9 +3,9 @@ title: "Section 1469a - Congressional declaration of policy respecting “Insula
 usc_title: 48
 usc_section: "1469a"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1469a"
-generated_at: "2026-12-27T14:21:18.287Z"
+generated_at: "2026-12-27T14:22:39.660Z"
 status: "active"
 ---
 

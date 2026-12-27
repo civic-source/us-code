@@ -3,9 +3,9 @@ title: "Section 4302 - Property rights"
 usc_title: 20
 usc_section: "4302"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 4302"
-generated_at: "2026-12-27T14:20:47.315Z"
+generated_at: "2026-12-27T14:22:03.243Z"
 status: "active"
 ---
 

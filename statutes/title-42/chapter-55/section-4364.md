@@ -3,9 +3,9 @@ title: "Section 4364 - Expenditure of funds for research and development related
 usc_title: 42
 usc_section: "4364"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4364"
-generated_at: "2026-12-27T14:21:14.430Z"
+generated_at: "2026-12-27T14:22:35.753Z"
 status: "active"
 ---
 

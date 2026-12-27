@@ -3,9 +3,9 @@ title: "Section 3506 - Travel and subsistence expenses of officers and employees
 usc_title: 42
 usc_section: "3506"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3506"
-generated_at: "2026-12-27T14:21:14.367Z"
+generated_at: "2026-12-27T14:22:35.690Z"
 status: "active"
 ---
 

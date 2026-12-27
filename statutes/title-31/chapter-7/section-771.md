@@ -3,9 +3,9 @@ title: "Section 771 - Definitions"
 usc_title: 31
 usc_section: "771"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 771"
-generated_at: "2026-12-27T14:21:01.437Z"
+generated_at: "2026-12-27T14:22:18.684Z"
 status: "active"
 ---
 

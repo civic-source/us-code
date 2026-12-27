@@ -3,9 +3,9 @@ title: "Section 698n - Timucuan Ecological and Historic Preserve"
 usc_title: 16
 usc_section: "698n"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 698n"
-generated_at: "2026-12-27T14:20:45.732Z"
+generated_at: "2026-12-27T14:22:04.923Z"
 status: "active"
 ---
 

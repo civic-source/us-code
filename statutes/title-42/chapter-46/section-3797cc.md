@@ -3,9 +3,9 @@ title: "Section 3797cc - Transferred"
 usc_title: 42
 usc_section: "3797cc"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3797cc"
-generated_at: "2026-12-27T14:21:14.393Z"
+generated_at: "2026-12-27T14:22:35.714Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3355 - Repealed. Pub. L. 105–332, § 6(b)(1), Oct. 31, 1998, 1
 usc_title: 25
 usc_section: "3355"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 3355"
-generated_at: "2026-12-27T14:20:50.550Z"
+generated_at: "2026-12-27T14:22:07.270Z"
 status: "repealed"
 ---
 

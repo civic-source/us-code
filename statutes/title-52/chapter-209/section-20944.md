@@ -3,9 +3,9 @@ title: "Section 20944 - Membership of Board of Advisors"
 usc_title: 52
 usc_section: "20944"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 20944"
-generated_at: "2026-12-27T14:21:23.298Z"
+generated_at: "2026-12-27T14:22:43.884Z"
 status: "active"
 ---
 

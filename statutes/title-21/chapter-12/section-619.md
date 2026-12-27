@@ -3,9 +3,9 @@ title: "Section 619 - Marking, labeling, or other identification to show kinds o
 usc_title: 21
 usc_section: "619"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 619"
-generated_at: "2026-12-27T14:20:49.473Z"
+generated_at: "2026-12-27T14:22:08.385Z"
 status: "active"
 ---
 

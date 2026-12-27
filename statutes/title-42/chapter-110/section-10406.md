@@ -3,9 +3,9 @@ title: "Section 10406 - Formula grants to States"
 usc_title: 42
 usc_section: "10406"
 chapter: 110
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10406"
-generated_at: "2026-12-27T14:21:14.901Z"
+generated_at: "2026-12-27T14:22:36.222Z"
 status: "active"
 ---
 

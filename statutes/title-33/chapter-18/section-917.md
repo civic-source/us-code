@@ -3,9 +3,9 @@ title: "Section 917 - Lien against compensation"
 usc_title: 33
 usc_section: "917"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 917"
-generated_at: "2026-12-27T14:21:00.765Z"
+generated_at: "2026-12-27T14:22:19.452Z"
 status: "active"
 ---
 

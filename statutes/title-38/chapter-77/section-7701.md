@@ -3,9 +3,9 @@ title: "Section 7701 - Organization of the Administration"
 usc_title: 38
 usc_section: "7701"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7701"
-generated_at: "2026-12-27T14:21:05.097Z"
+generated_at: "2026-12-27T14:22:23.380Z"
 status: "active"
 ---
 

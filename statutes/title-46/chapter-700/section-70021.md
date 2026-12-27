@@ -3,9 +3,9 @@ title: "Section 70021 - Conditions for entry to ports in the United States"
 usc_title: 46
 usc_section: "70021"
 chapter: 700
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 70021"
-generated_at: "2026-12-27T14:21:19.034Z"
+generated_at: "2026-12-27T14:22:40.350Z"
 status: "active"
 ---
 

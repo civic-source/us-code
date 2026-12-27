@@ -3,9 +3,9 @@ title: "Section 707a - Payment upon disapproval of certain board of inquiry reco
 usc_title: 10
 usc_section: "707a"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 707a"
-generated_at: "2026-12-27T14:20:34.937Z"
+generated_at: "2026-12-27T14:21:52.960Z"
 status: "active"
 ---
 

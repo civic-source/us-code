@@ -3,9 +3,9 @@ title: "Section 2905 - Regulations"
 usc_title: 12
 usc_section: "2905"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2905"
-generated_at: "2026-12-27T14:20:40.984Z"
+generated_at: "2026-12-27T14:21:57.085Z"
 status: "active"
 ---
 

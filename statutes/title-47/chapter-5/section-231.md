@@ -3,9 +3,9 @@ title: "Section 231 - Restriction of access by minors to materials commercially 
 usc_title: 47
 usc_section: "231"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 231"
-generated_at: "2026-12-27T14:21:17.979Z"
+generated_at: "2026-12-27T14:22:39.341Z"
 status: "active"
 ---
 

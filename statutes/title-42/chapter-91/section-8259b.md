@@ -3,9 +3,9 @@ title: "Section 8259b - Federal procurement of energy efficient products"
 usc_title: 42
 usc_section: "8259b"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8259b"
-generated_at: "2026-12-27T14:21:14.791Z"
+generated_at: "2026-12-27T14:22:36.108Z"
 status: "active"
 ---
 

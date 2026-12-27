@@ -3,9 +3,9 @@ title: "Section 2286h - Contract authority subject to appropriations"
 usc_title: 42
 usc_section: "2286h"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2286h"
-generated_at: "2026-12-27T14:21:14.266Z"
+generated_at: "2026-12-27T14:22:35.588Z"
 status: "active"
 ---
 

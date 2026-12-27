@@ -3,9 +3,9 @@ title: "Section 150413 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "150413"
 chapter: 1504
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150413"
-generated_at: "2026-12-27T14:21:03.918Z"
+generated_at: "2026-12-27T14:22:21.752Z"
 status: "active"
 ---
 

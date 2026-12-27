@@ -3,9 +3,9 @@ title: "Section 589b - Bankruptcy data"
 usc_title: 28
 usc_section: "589b"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 589b"
-generated_at: "2026-12-27T14:20:54.220Z"
+generated_at: "2026-12-27T14:22:12.395Z"
 status: "active"
 ---
 

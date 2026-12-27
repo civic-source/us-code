@@ -3,9 +3,9 @@ title: "Section 14703 - Authorization of appropriations"
 usc_title: 40
 usc_section: "14703"
 chapter: 147
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14703"
-generated_at: "2026-12-27T14:21:05.651Z"
+generated_at: "2026-12-27T14:22:24.638Z"
 status: "active"
 ---
 

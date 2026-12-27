@@ -3,9 +3,9 @@ title: "Section 1130 - Consideration of proposals for decorations not previously
 usc_title: 10
 usc_section: "1130"
 chapter: 57
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1130"
-generated_at: "2026-12-27T14:20:35.109Z"
+generated_at: "2026-12-27T14:21:53.118Z"
 status: "active"
 ---
 

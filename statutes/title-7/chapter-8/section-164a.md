@@ -3,9 +3,9 @@ title: "Section 164a - Repealed. Pub. L. 106–224, title IV, § 438(a)(1), June
 usc_title: 7
 usc_section: "164a"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 164a"
-generated_at: "2026-12-27T14:20:31.536Z"
+generated_at: "2026-12-27T14:21:49.227Z"
 status: "repealed"
 ---
 

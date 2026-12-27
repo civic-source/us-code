@@ -3,9 +3,9 @@ title: "Section 7631 - Assistance to combat HIV/AIDS"
 usc_title: 22
 usc_section: "7631"
 chapter: 83
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7631"
-generated_at: "2026-12-27T14:20:52.450Z"
+generated_at: "2026-12-27T14:22:10.300Z"
 status: "active"
 ---
 

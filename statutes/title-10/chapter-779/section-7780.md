@@ -3,9 +3,9 @@ title: "Section 7780 - Acquisition of buildings in District of Columbia"
 usc_title: 10
 usc_section: "7780"
 chapter: 779
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7780"
-generated_at: "2026-12-27T14:20:35.700Z"
+generated_at: "2026-12-27T14:21:53.697Z"
 status: "active"
 ---
 

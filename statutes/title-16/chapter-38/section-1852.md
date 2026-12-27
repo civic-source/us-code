@@ -3,9 +3,9 @@ title: "Section 1852 - Regional Fishery Management Councils"
 usc_title: 16
 usc_section: "1852"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1852"
-generated_at: "2026-12-27T14:20:45.945Z"
+generated_at: "2026-12-27T14:22:05.159Z"
 status: "active"
 ---
 

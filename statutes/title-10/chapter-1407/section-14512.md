@@ -3,9 +3,9 @@ title: "Section 14512 - Separation at age 66: officers holding certain offices"
 usc_title: 10
 usc_section: "14512"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14512"
-generated_at: "2026-12-27T14:20:35.917Z"
+generated_at: "2026-12-27T14:21:53.912Z"
 status: "active"
 ---
 

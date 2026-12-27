@@ -3,9 +3,9 @@ title: "Section 2113b - Academic Health System"
 usc_title: 10
 usc_section: "2113b"
 chapter: 104
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2113b"
-generated_at: "2026-12-27T14:20:35.252Z"
+generated_at: "2026-12-27T14:21:53.258Z"
 status: "active"
 ---
 

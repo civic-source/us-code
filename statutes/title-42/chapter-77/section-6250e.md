@@ -3,9 +3,9 @@ title: "Section 6250e - Repealed. Pub. L. 109–58, title III, § 301(a)(2), Aug
 usc_title: 42
 usc_section: "6250e"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6250e"
-generated_at: "2026-12-27T14:21:14.571Z"
+generated_at: "2026-12-27T14:22:35.899Z"
 status: "repealed"
 ---
 

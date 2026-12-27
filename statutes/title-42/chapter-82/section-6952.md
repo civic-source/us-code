@@ -3,9 +3,9 @@ title: "Section 6952 - Development of specifications for secondary materials"
 usc_title: 42
 usc_section: "6952"
 chapter: 82
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6952"
-generated_at: "2026-12-27T14:21:14.644Z"
+generated_at: "2026-12-27T14:22:35.973Z"
 status: "active"
 ---
 

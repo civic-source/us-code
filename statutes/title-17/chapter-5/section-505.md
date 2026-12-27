@@ -3,9 +3,9 @@ title: "Section 505 - Remedies for infringement: Costs and attorney’s fees"
 usc_title: 17
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 505"
-generated_at: "2026-12-27T14:20:43.270Z"
+generated_at: "2026-12-27T14:22:00.196Z"
 status: "active"
 ---
 

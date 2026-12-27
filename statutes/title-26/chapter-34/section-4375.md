@@ -3,9 +3,9 @@ title: "Section 4375 - Health insurance"
 usc_title: 26
 usc_section: "4375"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 4375"
-generated_at: "2026-12-27T14:20:58.415Z"
+generated_at: "2026-12-27T14:22:16.535Z"
 status: "active"
 ---
 

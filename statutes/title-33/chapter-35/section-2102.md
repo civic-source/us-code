@@ -3,9 +3,9 @@ title: "Section 2102 - Establishment of standards"
 usc_title: 33
 usc_section: "2102"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2102"
-generated_at: "2026-12-27T14:21:00.860Z"
+generated_at: "2026-12-27T14:22:19.568Z"
 status: "active"
 ---
 

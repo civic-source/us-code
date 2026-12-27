@@ -3,9 +3,9 @@ title: "Section 3631 - Applicability; definitions and updates"
 usc_title: 39
 usc_section: "3631"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3631"
-generated_at: "2026-12-27T14:21:05.312Z"
+generated_at: "2026-12-27T14:22:24.280Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16013 - Authorization of appropriations"
 usc_title: 42
 usc_section: "16013"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16013"
-generated_at: "2026-12-27T14:21:15.073Z"
+generated_at: "2026-12-27T14:22:36.394Z"
 status: "active"
 ---
 

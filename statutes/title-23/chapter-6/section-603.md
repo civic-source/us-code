@@ -3,9 +3,9 @@ title: "Section 603 - Secured loans"
 usc_title: 23
 usc_section: "603"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 603"
-generated_at: "2026-12-27T14:20:49.974Z"
+generated_at: "2026-12-27T14:22:07.737Z"
 status: "active"
 ---
 

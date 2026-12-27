@@ -3,9 +3,9 @@ title: "Section 1962c - Authorization of appropriations; coordination of related
 usc_title: 42
 usc_section: "1962c"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1962c"
-generated_at: "2026-12-27T14:21:14.179Z"
+generated_at: "2026-12-27T14:22:35.498Z"
 status: "active"
 ---
 

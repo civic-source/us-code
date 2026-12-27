@@ -3,9 +3,9 @@ title: "Section 813 - Art. 13. Punishment prohibited before trial"
 usc_title: 10
 usc_section: "813"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 813"
-generated_at: "2026-12-27T14:20:34.956Z"
+generated_at: "2026-12-27T14:21:52.978Z"
 status: "active"
 ---
 

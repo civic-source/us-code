@@ -3,9 +3,9 @@ title: "Section 6708 - Failure to maintain lists of advisees with respect to rep
 usc_title: 26
 usc_section: "6708"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6708"
-generated_at: "2026-12-27T14:20:58.650Z"
+generated_at: "2026-12-27T14:22:16.778Z"
 status: "active"
 ---
 

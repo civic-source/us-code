@@ -3,9 +3,9 @@ title: "Section 14508 - Economic and energy development initiative"
 usc_title: 40
 usc_section: "14508"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14508"
-generated_at: "2026-12-27T14:21:05.649Z"
+generated_at: "2026-12-27T14:22:24.637Z"
 status: "active"
 ---
 

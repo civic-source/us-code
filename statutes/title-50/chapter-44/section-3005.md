@@ -3,9 +3,9 @@ title: "Section 3005 - Department of Defense"
 usc_title: 50
 usc_section: "3005"
 chapter: 44
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3005"
-generated_at: "2026-12-27T14:21:21.612Z"
+generated_at: "2026-12-27T14:22:38.780Z"
 status: "active"
 ---
 

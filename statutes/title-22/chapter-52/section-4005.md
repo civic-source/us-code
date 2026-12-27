@@ -3,9 +3,9 @@ title: "Section 4005 - Implementation of selection board recommendations"
 usc_title: 22
 usc_section: "4005"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4005"
-generated_at: "2026-12-27T14:20:52.314Z"
+generated_at: "2026-12-27T14:22:10.163Z"
 status: "active"
 ---
 

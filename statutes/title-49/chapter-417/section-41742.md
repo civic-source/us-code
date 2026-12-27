@@ -3,9 +3,9 @@ title: "Section 41742 - Essential air service authorization"
 usc_title: 49
 usc_section: "41742"
 chapter: 417
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 41742"
-generated_at: "2026-12-27T14:21:20.512Z"
+generated_at: "2026-12-27T14:22:41.857Z"
 status: "active"
 ---
 

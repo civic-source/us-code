@@ -3,9 +3,9 @@ title: "Section 8416 - Survivor reduction for a current spouse"
 usc_title: 5
 usc_section: "8416"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8416"
-generated_at: "2026-12-27T14:20:28.285Z"
+generated_at: "2026-12-27T14:21:46.405Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4913 - Regulations of Page Board"
 usc_title: 2
 usc_section: "4913"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 4913"
-generated_at: "2026-12-27T14:20:27.096Z"
+generated_at: "2026-12-27T14:21:45.200Z"
 status: "active"
 ---
 

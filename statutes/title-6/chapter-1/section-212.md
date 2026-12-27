@@ -3,9 +3,9 @@ title: "Section 212 - Retention of Customs revenue functions by Secretary of the
 usc_title: 6
 usc_section: "212"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 212"
-generated_at: "2026-12-27T14:20:29.820Z"
+generated_at: "2026-12-27T14:21:47.948Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1308 - Interagency agreement"
 usc_title: 47
 usc_section: "1308"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1308"
-generated_at: "2026-12-27T14:21:18.062Z"
+generated_at: "2026-12-27T14:22:39.427Z"
 status: "active"
 ---
 

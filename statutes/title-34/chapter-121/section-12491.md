@@ -3,9 +3,9 @@ title: "Section 12491 - Housing protections for victims of domestic violence, da
 usc_title: 34
 usc_section: "12491"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 12491"
-generated_at: "2026-12-27T14:21:02.027Z"
+generated_at: "2026-12-27T14:22:20.114Z"
 status: "active"
 ---
 

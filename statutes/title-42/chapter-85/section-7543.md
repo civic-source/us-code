@@ -3,9 +3,9 @@ title: "Section 7543 - State standards"
 usc_title: 42
 usc_section: "7543"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7543"
-generated_at: "2026-12-27T14:21:14.722Z"
+generated_at: "2026-12-27T14:22:36.055Z"
 status: "active"
 ---
 

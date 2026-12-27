@@ -3,9 +3,9 @@ title: "Section 4104 - Repealed. Pub. L. 101–595, title VI, § 603(3)(A), Nov.
 usc_title: 46
 usc_section: "4104"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 4104"
-generated_at: "2026-12-27T14:21:18.865Z"
+generated_at: "2026-12-27T14:22:40.177Z"
 status: "repealed"
 ---
 

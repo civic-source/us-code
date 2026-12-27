@@ -3,9 +3,9 @@ title: "Section 154707 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "154707"
 chapter: 1547
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 154707"
-generated_at: "2026-12-27T14:21:03.949Z"
+generated_at: "2026-12-27T14:22:21.781Z"
 status: "active"
 ---
 

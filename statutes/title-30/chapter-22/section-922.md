@@ -3,9 +3,9 @@ title: "Section 922 - Payment of benefits"
 usc_title: 30
 usc_section: "922"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 922"
-generated_at: "2026-12-27T14:20:54.612Z"
+generated_at: "2026-12-27T14:22:11.949Z"
 status: "active"
 ---
 

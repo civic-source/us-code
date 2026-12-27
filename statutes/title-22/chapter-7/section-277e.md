@@ -3,9 +3,9 @@ title: "Section 277e - Disposal of lands; issuance of licenses for use of lands;
 usc_title: 22
 usc_section: "277e"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 277e"
-generated_at: "2026-12-27T14:20:51.928Z"
+generated_at: "2026-12-27T14:22:09.794Z"
 status: "active"
 ---
 

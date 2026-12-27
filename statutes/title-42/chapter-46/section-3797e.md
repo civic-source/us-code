@@ -3,9 +3,9 @@ title: "Section 3797e - Repealed. Pub. L. 115–141, div. S, title V, § 502(5),
 usc_title: 42
 usc_section: "3797e"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3797e"
-generated_at: "2026-12-27T14:21:14.392Z"
+generated_at: "2026-12-27T14:22:35.713Z"
 status: "repealed"
 ---
 

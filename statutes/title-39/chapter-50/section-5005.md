@@ -3,9 +3,9 @@ title: "Section 5005 - Mail transportation"
 usc_title: 39
 usc_section: "5005"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 5005"
-generated_at: "2026-12-27T14:21:05.319Z"
+generated_at: "2026-12-27T14:22:24.289Z"
 status: "active"
 ---
 

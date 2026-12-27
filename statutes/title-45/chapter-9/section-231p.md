@@ -3,9 +3,9 @@ title: "Section 231p - Free transportation"
 usc_title: 45
 usc_section: "231p"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231p"
-generated_at: "2026-12-27T14:21:16.342Z"
+generated_at: "2026-12-27T14:22:29.230Z"
 status: "active"
 ---
 

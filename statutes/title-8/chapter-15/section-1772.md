@@ -3,9 +3,9 @@ title: "Section 1772 - International cooperation"
 usc_title: 8
 usc_section: "1772"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1772"
-generated_at: "2026-12-27T14:20:30.417Z"
+generated_at: "2026-12-27T14:21:50.480Z"
 status: "active"
 ---
 

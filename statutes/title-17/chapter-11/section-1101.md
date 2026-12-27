@@ -3,9 +3,9 @@ title: "Section 1101 - Unauthorized fixation and trafficking in sound recordings
 usc_title: 17
 usc_section: "1101"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 1101"
-generated_at: "2026-12-27T14:20:43.279Z"
+generated_at: "2026-12-27T14:22:00.207Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 569a - Temporary employment of experts or consultants; compensat
 usc_title: 33
 usc_section: "569a"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 569a"
-generated_at: "2026-12-27T14:21:00.718Z"
+generated_at: "2026-12-27T14:22:19.405Z"
 status: "active"
 ---
 

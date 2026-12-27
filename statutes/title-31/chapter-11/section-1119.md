@@ -3,9 +3,9 @@ title: "Section 1119 - Repealed. Pub. L. 118–190, § 6(a), Dec. 23, 2024, 138 
 usc_title: 31
 usc_section: "1119"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 1119"
-generated_at: "2026-12-27T14:21:01.453Z"
+generated_at: "2026-12-27T14:22:18.699Z"
 status: "repealed"
 ---
 

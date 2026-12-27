@@ -3,9 +3,9 @@ title: "Section 343 - Appropriations; distribution; allotment and apportionment;
 usc_title: 7
 usc_section: "343"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 343"
-generated_at: "2026-12-27T14:20:31.551Z"
+generated_at: "2026-12-27T14:21:49.244Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 657 - Oversight of regulatory enforcement"
 usc_title: 15
 usc_section: "657"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 657"
-generated_at: "2026-12-27T14:20:39.194Z"
+generated_at: "2026-12-27T14:21:58.525Z"
 status: "active"
 ---
 

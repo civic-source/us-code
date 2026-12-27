@@ -3,9 +3,9 @@ title: "Section 6598 - Designation by Sergeant at Arms and Doorkeeper of Senate 
 usc_title: 2
 usc_section: "6598"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 6598"
-generated_at: "2026-12-27T14:20:27.120Z"
+generated_at: "2026-12-27T14:21:45.225Z"
 status: "active"
 ---
 

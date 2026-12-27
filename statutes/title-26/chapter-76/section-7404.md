@@ -3,9 +3,9 @@ title: "Section 7404 - Authority to bring civil action for estate taxes"
 usc_title: 26
 usc_section: "7404"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7404"
-generated_at: "2026-12-27T14:20:58.666Z"
+generated_at: "2026-12-27T14:22:16.797Z"
 status: "active"
 ---
 

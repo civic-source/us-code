@@ -3,9 +3,9 @@ title: "Section 9859e - Use of funds"
 usc_title: 42
 usc_section: "9859e"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9859e"
-generated_at: "2026-12-27T14:21:14.876Z"
+generated_at: "2026-12-27T14:22:36.193Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 239b - Smallpox vaccine injury table"
 usc_title: 42
 usc_section: "239b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 239b"
-generated_at: "2026-12-27T14:21:12.863Z"
+generated_at: "2026-12-27T14:22:33.974Z"
 status: "active"
 ---
 

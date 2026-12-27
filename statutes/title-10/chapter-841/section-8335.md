@@ -3,9 +3,9 @@ title: "Section 8335 - Restoration to former grade: warrant officers and enliste
 usc_title: 10
 usc_section: "8335"
 chapter: 841
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8335"
-generated_at: "2026-12-27T14:20:35.741Z"
+generated_at: "2026-12-27T14:21:53.739Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 49a - Mining laws of United States extended to Alaska; explorati
 usc_title: 30
 usc_section: "49a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 49a"
-generated_at: "2026-12-27T14:20:54.571Z"
+generated_at: "2026-12-27T14:22:11.911Z"
 status: "active"
 ---
 

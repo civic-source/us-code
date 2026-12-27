@@ -3,9 +3,9 @@ title: "Section 4303 - Actions based on unacceptable performance"
 usc_title: 5
 usc_section: "4303"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 4303"
-generated_at: "2026-12-27T14:20:28.067Z"
+generated_at: "2026-12-27T14:21:46.187Z"
 status: "active"
 ---
 

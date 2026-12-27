@@ -3,9 +3,9 @@ title: "Section 908 - Reduction of credit for participation in or cooperation wi
 usc_title: 26
 usc_section: "908"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 908"
-generated_at: "2026-12-27T14:20:58.161Z"
+generated_at: "2026-12-27T14:22:16.287Z"
 status: "active"
 ---
 

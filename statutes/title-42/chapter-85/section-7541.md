@@ -3,9 +3,9 @@ title: "Section 7541 - Compliance by vehicles and engines in actual use"
 usc_title: 42
 usc_section: "7541"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7541"
-generated_at: "2026-12-27T14:21:14.721Z"
+generated_at: "2026-12-27T14:22:36.054Z"
 status: "active"
 ---
 

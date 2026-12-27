@@ -3,9 +3,9 @@ title: "Section 603 - Restrictions imposed by Board of Governors of the Federal 
 usc_title: 12
 usc_section: "603"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 603"
-generated_at: "2026-12-27T14:20:40.650Z"
+generated_at: "2026-12-27T14:21:56.753Z"
 status: "active"
 ---
 

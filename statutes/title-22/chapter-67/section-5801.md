@@ -3,9 +3,9 @@ title: "Section 5801 - Definition of independent states"
 usc_title: 22
 usc_section: "5801"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5801"
-generated_at: "2026-12-27T14:20:52.374Z"
+generated_at: "2026-12-27T14:22:10.224Z"
 status: "active"
 ---
 

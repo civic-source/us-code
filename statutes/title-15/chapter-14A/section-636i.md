@@ -3,9 +3,9 @@ title: "Section 636i - Small business bonding threshold"
 usc_title: 15
 usc_section: "636i"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 636i"
-generated_at: "2026-12-27T14:20:39.153Z"
+generated_at: "2026-12-27T14:21:58.485Z"
 status: "active"
 ---
 

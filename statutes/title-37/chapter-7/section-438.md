@@ -3,9 +3,9 @@ title: "Section 438 - Preventive health services allowance"
 usc_title: 37
 usc_section: "438"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 438"
-generated_at: "2026-12-27T14:21:03.454Z"
+generated_at: "2026-12-27T14:22:22.094Z"
 status: "active"
 ---
 

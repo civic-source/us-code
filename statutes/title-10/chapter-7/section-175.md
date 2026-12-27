@@ -3,9 +3,9 @@ title: "Section 175 - Reserve Forces Policy Board"
 usc_title: 10
 usc_section: "175"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 175"
-generated_at: "2026-12-27T14:20:34.811Z"
+generated_at: "2026-12-27T14:21:52.829Z"
 status: "active"
 ---
 

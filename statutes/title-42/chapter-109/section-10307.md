@@ -3,9 +3,9 @@ title: "Section 10307 - Types of research and development"
 usc_title: 42
 usc_section: "10307"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10307"
-generated_at: "2026-12-27T14:21:14.897Z"
+generated_at: "2026-12-27T14:22:36.215Z"
 status: "active"
 ---
 

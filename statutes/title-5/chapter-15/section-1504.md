@@ -3,9 +3,9 @@ title: "Section 1504 - Investigations; notice of hearing"
 usc_title: 5
 usc_section: "1504"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1504"
-generated_at: "2026-12-27T14:20:28.005Z"
+generated_at: "2026-12-27T14:21:46.125Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2804 - Contingency construction"
 usc_title: 10
 usc_section: "2804"
 chapter: 169
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2804"
-generated_at: "2026-12-27T14:20:35.426Z"
+generated_at: "2026-12-27T14:21:53.428Z"
 status: "active"
 ---
 

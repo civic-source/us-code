@@ -3,9 +3,9 @@ title: "Section 1120 - Civil liability for false or fraudulent registration"
 usc_title: 15
 usc_section: "1120"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1120"
-generated_at: "2026-12-27T14:20:39.261Z"
+generated_at: "2026-12-27T14:21:58.592Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1720D - Counseling and treatment for sexual trauma"
 usc_title: 38
 usc_section: "1720D"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1720D"
-generated_at: "2026-12-27T14:21:04.846Z"
+generated_at: "2026-12-27T14:22:23.121Z"
 status: "active"
 ---
 

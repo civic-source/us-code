@@ -3,9 +3,9 @@ title: "Section 4104 - Employee rights"
 usc_title: 22
 usc_section: "4104"
 chapter: 52
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 4104"
-generated_at: "2026-12-27T14:20:52.333Z"
+generated_at: "2026-12-27T14:22:10.183Z"
 status: "active"
 ---
 

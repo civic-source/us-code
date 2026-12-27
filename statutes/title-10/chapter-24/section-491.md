@@ -3,9 +3,9 @@ title: "Section 491 - Nuclear weapons employment strategy of the United States: 
 usc_title: 10
 usc_section: "491"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 491"
-generated_at: "2026-12-27T14:20:34.882Z"
+generated_at: "2026-12-27T14:21:52.906Z"
 status: "active"
 ---
 

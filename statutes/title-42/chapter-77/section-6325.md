@@ -3,9 +3,9 @@ title: "Section 6325 - General provisions"
 usc_title: 42
 usc_section: "6325"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6325"
-generated_at: "2026-12-27T14:21:14.597Z"
+generated_at: "2026-12-27T14:22:35.925Z"
 status: "active"
 ---
 

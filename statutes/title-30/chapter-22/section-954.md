@@ -3,9 +3,9 @@ title: "Section 954 - Appointment of administrative personnel and inspectors; qu
 usc_title: 30
 usc_section: "954"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 954"
-generated_at: "2026-12-27T14:20:54.620Z"
+generated_at: "2026-12-27T14:22:11.954Z"
 status: "active"
 ---
 

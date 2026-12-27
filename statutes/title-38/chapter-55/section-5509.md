@@ -3,9 +3,9 @@ title: "Section 5509 - Authority to require fiduciary to receive payments at reg
 usc_title: 38
 usc_section: "5509"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 5509"
-generated_at: "2026-12-27T14:21:05.043Z"
+generated_at: "2026-12-27T14:22:23.324Z"
 status: "active"
 ---
 

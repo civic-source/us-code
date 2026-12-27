@@ -3,9 +3,9 @@ title: "Section 492 - Biennial assessment and report on the delivery platforms f
 usc_title: 10
 usc_section: "492"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 492"
-generated_at: "2026-12-27T14:20:34.884Z"
+generated_at: "2026-12-27T14:21:52.908Z"
 status: "active"
 ---
 

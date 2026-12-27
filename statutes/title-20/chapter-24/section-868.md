@@ -3,9 +3,9 @@ title: "Section 868 - Omitted"
 usc_title: 20
 usc_section: "868"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 868"
-generated_at: "2026-12-27T14:20:47.030Z"
+generated_at: "2026-12-27T14:22:02.933Z"
 status: "omitted"
 ---
 

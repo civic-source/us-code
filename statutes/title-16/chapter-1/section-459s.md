@@ -3,9 +3,9 @@ title: "Section 459s - Lands for certain projects added to certain projects"
 usc_title: 16
 usc_section: "459s"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 459s"
-generated_at: "2026-12-27T14:20:45.572Z"
+generated_at: "2026-12-27T14:22:04.760Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2705 - Notice of environmental restoration activities"
 usc_title: 10
 usc_section: "2705"
 chapter: 160
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2705"
-generated_at: "2026-12-27T14:20:35.407Z"
+generated_at: "2026-12-27T14:21:53.409Z"
 status: "active"
 ---
 

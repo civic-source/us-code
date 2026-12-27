@@ -3,9 +3,9 @@ title: "Section 688a - Authority to order to active duty in high-demand, low-den
 usc_title: 10
 usc_section: "688a"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 688a"
-generated_at: "2026-12-27T14:20:34.933Z"
+generated_at: "2026-12-27T14:21:52.955Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6208a - Open Technology Fund"
 usc_title: 22
 usc_section: "6208a"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6208a"
-generated_at: "2026-12-27T14:20:52.397Z"
+generated_at: "2026-12-27T14:22:10.244Z"
 status: "active"
 ---
 

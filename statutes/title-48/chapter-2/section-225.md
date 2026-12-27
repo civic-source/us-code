@@ -3,9 +3,9 @@ title: "Section 225 - Repealed. Pub. L. 85–296, Sept. 4, 1957, 71 Stat. 617"
 usc_title: 48
 usc_section: "225"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 225"
-generated_at: "2026-12-27T14:21:18.253Z"
+generated_at: "2026-12-27T14:22:39.626Z"
 status: "repealed"
 ---
 

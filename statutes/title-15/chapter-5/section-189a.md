@@ -3,9 +3,9 @@ title: "Section 189a - Repealed. Pub. L. 91–412, § 3(b), (c), Sept. 25, 1970,
 usc_title: 15
 usc_section: "189a"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 189a"
-generated_at: "2026-12-27T14:20:39.085Z"
+generated_at: "2026-12-27T14:21:58.419Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6922 - Office of Homeland Security"
 usc_title: 7
 usc_section: "6922"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6922"
-generated_at: "2026-12-27T14:20:32.054Z"
+generated_at: "2026-12-27T14:21:49.646Z"
 status: "active"
 ---
 

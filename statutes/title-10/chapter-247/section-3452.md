@@ -3,9 +3,9 @@ title: "Section 3452 - Relationship of other provisions of law to procurement of
 usc_title: 10
 usc_section: "3452"
 chapter: 247
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3452"
-generated_at: "2026-12-27T14:20:35.492Z"
+generated_at: "2026-12-27T14:21:53.493Z"
 status: "active"
 ---
 

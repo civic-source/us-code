@@ -3,9 +3,9 @@ title: "Section 2225 - Fire prevention and control guidelines for places of publ
 usc_title: 15
 usc_section: "2225"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2225"
-generated_at: "2026-12-27T14:20:39.387Z"
+generated_at: "2026-12-27T14:21:58.708Z"
 status: "active"
 ---
 

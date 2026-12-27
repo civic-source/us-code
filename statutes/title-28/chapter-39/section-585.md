@@ -3,9 +3,9 @@ title: "Section 585 - Vacancies"
 usc_title: 28
 usc_section: "585"
 chapter: 39
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 585"
-generated_at: "2026-12-27T14:20:54.216Z"
+generated_at: "2026-12-27T14:22:12.393Z"
 status: "active"
 ---
 

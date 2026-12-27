@@ -3,9 +3,9 @@ title: "Section 721 - Responses to safety recommendations"
 usc_title: 14
 usc_section: "721"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 721"
-generated_at: "2026-12-27T14:20:37.708Z"
+generated_at: "2026-12-27T14:21:55.395Z"
 status: "active"
 ---
 

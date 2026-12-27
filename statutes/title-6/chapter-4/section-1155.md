@@ -3,9 +3,9 @@ title: "Section 1155 - Security awareness program"
 usc_title: 6
 usc_section: "1155"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 1155"
-generated_at: "2026-12-27T14:20:29.905Z"
+generated_at: "2026-12-27T14:21:48.033Z"
 status: "active"
 ---
 

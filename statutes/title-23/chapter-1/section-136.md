@@ -3,9 +3,9 @@ title: "Section 136 - Control of junkyards"
 usc_title: 23
 usc_section: "136"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "23 U.S.C. § 136"
-generated_at: "2026-12-27T14:20:49.898Z"
+generated_at: "2026-12-27T14:22:07.657Z"
 status: "active"
 ---
 

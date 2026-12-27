@@ -3,9 +3,9 @@ title: "Section 21107 - Maximum duty hours and subjects of collective bargaining
 usc_title: 49
 usc_section: "21107"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 21107"
-generated_at: "2026-12-27T14:21:20.313Z"
+generated_at: "2026-12-27T14:22:41.654Z"
 status: "active"
 ---
 

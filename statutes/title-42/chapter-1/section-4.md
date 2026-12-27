@@ -3,9 +3,9 @@ title: "Section 4 - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 Sta
 usc_title: 42
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4"
-generated_at: "2026-12-27T14:21:12.816Z"
+generated_at: "2026-12-27T14:22:33.882Z"
 status: "repealed"
 ---
 

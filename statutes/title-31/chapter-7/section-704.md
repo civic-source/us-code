@@ -3,9 +3,9 @@ title: "Section 704 - Relationship to other laws"
 usc_title: 31
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 704"
-generated_at: "2026-12-27T14:21:01.424Z"
+generated_at: "2026-12-27T14:22:18.673Z"
 status: "active"
 ---
 

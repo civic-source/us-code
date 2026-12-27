@@ -3,9 +3,9 @@ title: "Section 711 - General authority"
 usc_title: 31
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 711"
-generated_at: "2026-12-27T14:21:01.425Z"
+generated_at: "2026-12-27T14:22:18.674Z"
 status: "active"
 ---
 

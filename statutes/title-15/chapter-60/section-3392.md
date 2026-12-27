@@ -3,9 +3,9 @@ title: "Section 3392 - Natural gas for essential industrial process and feedstoc
 usc_title: 15
 usc_section: "3392"
 chapter: 60
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3392"
-generated_at: "2026-12-27T14:20:39.429Z"
+generated_at: "2026-12-27T14:21:58.749Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1207 - Property of the estate"
 usc_title: 11
 usc_section: "1207"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1207"
-generated_at: "2026-12-27T14:20:37.467Z"
+generated_at: "2026-12-27T14:21:55.749Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1966 - Emergency Credit Revolving Fund utilization"
 usc_title: 7
 usc_section: "1966"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1966"
-generated_at: "2026-12-27T14:20:31.753Z"
+generated_at: "2026-12-27T14:21:49.442Z"
 status: "active"
 ---
 

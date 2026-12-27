@@ -3,9 +3,9 @@ title: "Section 751 - Personnel"
 usc_title: 16
 usc_section: "751"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 751"
-generated_at: "2026-12-27T14:20:45.752Z"
+generated_at: "2026-12-27T14:22:04.943Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21131 - Repealed. Pub. L. 119–60, div. H, title LXXXII, § 820
 usc_title: 34
 usc_section: "21131"
 chapter: 211
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 21131"
-generated_at: "2026-12-27T14:21:02.065Z"
+generated_at: "2026-12-27T14:22:20.155Z"
 status: "repealed"
 ---
 

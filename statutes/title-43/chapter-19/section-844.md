@@ -3,9 +3,9 @@ title: "Section 844 - Repealed. June 17, 1957, Pub. L. 85–56, title XXII, § 2
 usc_title: 43
 usc_section: "844"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 844"
-generated_at: "2026-12-27T14:21:15.934Z"
+generated_at: "2026-12-27T14:22:28.983Z"
 status: "repealed"
 ---
 

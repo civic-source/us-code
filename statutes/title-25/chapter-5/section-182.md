@@ -3,9 +3,9 @@ title: "Section 182 - Rights of Indian women marrying white men; tribal property
 usc_title: 25
 usc_section: "182"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 182"
-generated_at: "2026-12-27T14:20:50.407Z"
+generated_at: "2026-12-27T14:22:07.122Z"
 status: "active"
 ---
 

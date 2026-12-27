@@ -3,9 +3,9 @@ title: "Section 3702 - Definitions"
 usc_title: 33
 usc_section: "3702"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3702"
-generated_at: "2026-12-27T14:21:00.937Z"
+generated_at: "2026-12-27T14:22:19.649Z"
 status: "active"
 ---
 

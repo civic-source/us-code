@@ -3,9 +3,9 @@ title: "Section 18642 - Advanced scientific computing research"
 usc_title: 42
 usc_section: "18642"
 chapter: 161
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18642"
-generated_at: "2026-12-27T14:21:15.169Z"
+generated_at: "2026-12-27T14:22:36.492Z"
 status: "active"
 ---
 

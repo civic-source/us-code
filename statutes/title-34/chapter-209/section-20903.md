@@ -3,9 +3,9 @@ title: "Section 20903 - Tribal registry"
 usc_title: 34
 usc_section: "20903"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20903"
-generated_at: "2026-12-27T14:21:02.058Z"
+generated_at: "2026-12-27T14:22:20.145Z"
 status: "active"
 ---
 

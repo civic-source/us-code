@@ -3,9 +3,9 @@ title: "Section 2151y - Accelerated loan repayments; annual review of countries 
 usc_title: 22
 usc_section: "2151y"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2151y"
-generated_at: "2026-12-27T14:20:52.070Z"
+generated_at: "2026-12-27T14:22:09.935Z"
 status: "active"
 ---
 

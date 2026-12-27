@@ -3,9 +3,9 @@ title: "Section 894b - Rights of the victim of a sexual assault"
 usc_title: 33
 usc_section: "894b"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 894b"
-generated_at: "2026-12-27T14:21:00.760Z"
+generated_at: "2026-12-27T14:22:19.447Z"
 status: "active"
 ---
 

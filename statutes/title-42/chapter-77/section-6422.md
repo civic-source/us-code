@@ -3,9 +3,9 @@ title: "Section 6422 - Expedited procedure for Congressional consideration of ce
 usc_title: 42
 usc_section: "6422"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6422"
-generated_at: "2026-12-27T14:21:14.607Z"
+generated_at: "2026-12-27T14:22:35.935Z"
 status: "active"
 ---
 

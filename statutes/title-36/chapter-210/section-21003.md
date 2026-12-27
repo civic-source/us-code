@@ -3,9 +3,9 @@ title: "Section 21003 - Purposes"
 usc_title: 36
 usc_section: "21003"
 chapter: 210
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 21003"
-generated_at: "2026-12-27T14:21:03.857Z"
+generated_at: "2026-12-27T14:22:21.693Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2005 - Appraisal of goods taken on execution"
 usc_title: 28
 usc_section: "2005"
 chapter: 127
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2005"
-generated_at: "2026-12-27T14:20:54.293Z"
+generated_at: "2026-12-27T14:22:12.466Z"
 status: "active"
 ---
 

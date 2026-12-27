@@ -3,9 +3,9 @@ title: "Section 60308 - Vessels engaged in Great Lakes trade"
 usc_title: 46
 usc_section: "60308"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 60308"
-generated_at: "2026-12-27T14:21:19.030Z"
+generated_at: "2026-12-27T14:22:40.345Z"
 status: "active"
 ---
 

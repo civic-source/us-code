@@ -3,9 +3,9 @@ title: "Section 24 - Vessels laying cables; signals; avoidance of buoys"
 usc_title: 47
 usc_section: "24"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 24"
-generated_at: "2026-12-27T14:21:17.952Z"
+generated_at: "2026-12-27T14:22:39.313Z"
 status: "active"
 ---
 

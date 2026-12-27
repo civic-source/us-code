@@ -3,9 +3,9 @@ title: "Section 391a - Boundary on island of Maui changed"
 usc_title: 16
 usc_section: "391a"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 391a"
-generated_at: "2026-12-27T14:20:45.458Z"
+generated_at: "2026-12-27T14:22:04.647Z"
 status: "active"
 ---
 

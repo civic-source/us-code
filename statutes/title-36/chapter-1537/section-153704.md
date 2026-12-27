@@ -3,9 +3,9 @@ title: "Section 153704 - Governing body"
 usc_title: 36
 usc_section: "153704"
 chapter: 1537
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 153704"
-generated_at: "2026-12-27T14:21:03.943Z"
+generated_at: "2026-12-27T14:22:21.776Z"
 status: "active"
 ---
 

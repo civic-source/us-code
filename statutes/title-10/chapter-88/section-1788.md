@@ -3,9 +3,9 @@ title: "Section 1788 - Additional family assistance"
 usc_title: 10
 usc_section: "1788"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1788"
-generated_at: "2026-12-27T14:20:35.234Z"
+generated_at: "2026-12-27T14:21:53.239Z"
 status: "active"
 ---
 

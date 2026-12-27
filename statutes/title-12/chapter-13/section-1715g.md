@@ -3,9 +3,9 @@ title: "Section 1715g - Insurance of mortgage where mortgagor is not occupant of
 usc_title: 12
 usc_section: "1715g"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715g"
-generated_at: "2026-12-27T14:20:40.751Z"
+generated_at: "2026-12-27T14:21:56.853Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2664 - Model construction standards and techniques"
 usc_title: 15
 usc_section: "2664"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2664"
-generated_at: "2026-12-27T14:20:39.411Z"
+generated_at: "2026-12-27T14:21:58.731Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3755 - Prerequisites to foreclosure"
 usc_title: 12
 usc_section: "3755"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3755"
-generated_at: "2026-12-27T14:20:41.004Z"
+generated_at: "2026-12-27T14:21:57.105Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Federal enforcement of other laws"
 usc_title: 16
 usc_section: "1"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-12-27T14:20:45.722Z"
+generated_at: "2026-12-27T14:22:04.915Z"
 status: "active"
 ---
 

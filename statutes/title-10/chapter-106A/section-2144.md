@@ -3,9 +3,9 @@ title: "Section 2144 - Subsistence allowance"
 usc_title: 10
 usc_section: "2144"
 chapter: 106
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2144"
-generated_at: "2026-12-27T14:20:35.257Z"
+generated_at: "2026-12-27T14:21:53.263Z"
 status: "active"
 ---
 

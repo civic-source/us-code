@@ -3,9 +3,9 @@ title: "Section 210 - Recognition of equitable claims on certain lands in Oklaho
 usc_title: 43
 usc_section: "210"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 210"
-generated_at: "2026-12-27T14:21:15.872Z"
+generated_at: "2026-12-27T14:22:28.917Z"
 status: "active"
 ---
 

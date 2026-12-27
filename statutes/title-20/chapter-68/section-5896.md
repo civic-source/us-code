@@ -3,9 +3,9 @@ title: "Section 5896 - Repealed. Pub. L. 104–134, title I, § 101(d) [title VI
 usc_title: 20
 usc_section: "5896"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5896"
-generated_at: "2026-12-27T14:20:47.335Z"
+generated_at: "2026-12-27T14:22:03.265Z"
 status: "repealed"
 ---
 

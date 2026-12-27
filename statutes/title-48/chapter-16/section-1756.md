@@ -3,9 +3,9 @@ title: "Section 1756 - Lack of effect on covenant"
 usc_title: 48
 usc_section: "1756"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1756"
-generated_at: "2026-12-27T14:21:18.306Z"
+generated_at: "2026-12-27T14:22:39.675Z"
 status: "active"
 ---
 

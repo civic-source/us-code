@@ -3,9 +3,9 @@ title: "Section 1637a - Definitions"
 usc_title: 7
 usc_section: "1637a"
 chapter: 38
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1637a"
-generated_at: "2026-12-27T14:20:31.704Z"
+generated_at: "2026-12-27T14:21:49.392Z"
 status: "active"
 ---
 

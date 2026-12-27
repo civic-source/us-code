@@ -3,9 +3,9 @@ title: "Section 442 - Change of annual accounting period"
 usc_title: 26
 usc_section: "442"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 442"
-generated_at: "2026-12-27T14:20:58.001Z"
+generated_at: "2026-12-27T14:22:16.118Z"
 status: "active"
 ---
 

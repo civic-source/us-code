@@ -3,9 +3,9 @@ title: "Section 312 - Employees"
 usc_title: 15
 usc_section: "312"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 312"
-generated_at: "2026-12-27T14:20:39.108Z"
+generated_at: "2026-12-27T14:21:58.442Z"
 status: "active"
 ---
 

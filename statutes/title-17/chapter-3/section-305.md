@@ -3,9 +3,9 @@ title: "Section 305 - Duration of copyright: Terminal date"
 usc_title: 17
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 305"
-generated_at: "2026-12-27T14:20:43.265Z"
+generated_at: "2026-12-27T14:22:00.192Z"
 status: "active"
 ---
 

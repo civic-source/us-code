@@ -3,9 +3,9 @@ title: "Section 51101 - Definitions"
 usc_title: 51
 usc_section: "51101"
 chapter: 511
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 51101"
-generated_at: "2026-12-27T14:21:23.164Z"
+generated_at: "2026-12-27T14:22:43.786Z"
 status: "active"
 ---
 

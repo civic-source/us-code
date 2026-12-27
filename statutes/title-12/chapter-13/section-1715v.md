@@ -3,9 +3,9 @@ title: "Section 1715v - Insurance of mortgages for housing for elderly persons"
 usc_title: 12
 usc_section: "1715v"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1715v"
-generated_at: "2026-12-27T14:20:40.763Z"
+generated_at: "2026-12-27T14:21:56.866Z"
 status: "active"
 ---
 

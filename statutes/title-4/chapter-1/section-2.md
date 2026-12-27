@@ -3,9 +3,9 @@ title: "Section 2 - Same; additional stars"
 usc_title: 4
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "4 U.S.C. § 2"
-generated_at: "2026-12-27T14:20:26.501Z"
+generated_at: "2026-12-27T14:21:44.452Z"
 status: "active"
 ---
 

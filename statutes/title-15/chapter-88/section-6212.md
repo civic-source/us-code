@@ -3,9 +3,9 @@ title: "Section 6212 - Authority to receive reimbursement"
 usc_title: 15
 usc_section: "6212"
 chapter: 88
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 6212"
-generated_at: "2026-12-27T14:20:39.482Z"
+generated_at: "2026-12-27T14:21:58.800Z"
 status: "active"
 ---
 

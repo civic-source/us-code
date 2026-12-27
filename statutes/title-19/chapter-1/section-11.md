@@ -3,9 +3,9 @@ title: "Section 11 - Repealed. Pub. L. 91–271, title III, § 321(c)–(g), Jun
 usc_title: 19
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 11"
-generated_at: "2026-12-27T14:20:43.888Z"
+generated_at: "2026-12-27T14:22:00.794Z"
 status: "repealed"
 ---
 

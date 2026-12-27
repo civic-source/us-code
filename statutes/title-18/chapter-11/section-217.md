@@ -3,9 +3,9 @@ title: "Section 217 - Acceptance of consideration for adjustment of farm indebte
 usc_title: 18
 usc_section: "217"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 217"
-generated_at: "2026-12-27T14:20:42.853Z"
+generated_at: "2026-12-27T14:22:01.643Z"
 status: "active"
 ---
 

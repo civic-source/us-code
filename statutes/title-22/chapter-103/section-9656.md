@@ -3,9 +3,9 @@ title: "Section 9656 - Notifications to be provided by the Corporation"
 usc_title: 22
 usc_section: "9656"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9656"
-generated_at: "2026-12-27T14:20:52.527Z"
+generated_at: "2026-12-27T14:22:10.372Z"
 status: "active"
 ---
 

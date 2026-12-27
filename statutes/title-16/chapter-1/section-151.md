@@ -3,9 +3,9 @@ title: "Section 151 - Acquisition; payment"
 usc_title: 16
 usc_section: "151"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 151"
-generated_at: "2026-12-27T14:20:45.431Z"
+generated_at: "2026-12-27T14:22:04.620Z"
 status: "active"
 ---
 

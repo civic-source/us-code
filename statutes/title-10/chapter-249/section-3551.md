@@ -3,9 +3,9 @@ title: "Section 3551 - Multiyear procurement authority: purchase of dinitrogen t
 usc_title: 10
 usc_section: "3551"
 chapter: 249
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3551"
-generated_at: "2026-12-27T14:20:35.497Z"
+generated_at: "2026-12-27T14:21:53.498Z"
 status: "active"
 ---
 

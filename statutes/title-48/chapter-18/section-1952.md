@@ -3,9 +3,9 @@ title: "Section 1952 - Fiscal procedures assistance"
 usc_title: 48
 usc_section: "1952"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1952"
-generated_at: "2026-12-27T14:21:18.356Z"
+generated_at: "2026-12-27T14:22:39.731Z"
 status: "active"
 ---
 

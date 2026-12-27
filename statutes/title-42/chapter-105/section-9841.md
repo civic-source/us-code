@@ -3,9 +3,9 @@ title: "Section 9841 - Appeals, notice, hearing, and mediation; alternative agen
 usc_title: 42
 usc_section: "9841"
 chapter: 105
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9841"
-generated_at: "2026-12-27T14:21:14.862Z"
+generated_at: "2026-12-27T14:22:36.179Z"
 status: "active"
 ---
 

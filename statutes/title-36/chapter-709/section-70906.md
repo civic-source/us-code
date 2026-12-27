@@ -3,9 +3,9 @@ title: "Section 70906 - Powers"
 usc_title: 36
 usc_section: "70906"
 chapter: 709
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70906"
-generated_at: "2026-12-27T14:21:03.898Z"
+generated_at: "2026-12-27T14:22:21.733Z"
 status: "active"
 ---
 

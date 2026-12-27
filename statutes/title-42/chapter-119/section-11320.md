@@ -3,9 +3,9 @@ title: "Section 11320 - Encouragement of State involvement"
 usc_title: 42
 usc_section: "11320"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11320"
-generated_at: "2026-12-27T14:21:14.922Z"
+generated_at: "2026-12-27T14:22:36.241Z"
 status: "active"
 ---
 

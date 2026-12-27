@@ -3,9 +3,9 @@ title: "Section 1007 - Seniority for employees in rural service"
 usc_title: 39
 usc_section: "1007"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 1007"
-generated_at: "2026-12-27T14:21:05.296Z"
+generated_at: "2026-12-27T14:22:24.264Z"
 status: "active"
 ---
 

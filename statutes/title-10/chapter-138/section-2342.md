@@ -3,9 +3,9 @@ title: "Section 2342 - Cross-servicing agreements"
 usc_title: 10
 usc_section: "2342"
 chapter: 138
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2342"
-generated_at: "2026-12-27T14:20:35.316Z"
+generated_at: "2026-12-27T14:21:53.320Z"
 status: "active"
 ---
 

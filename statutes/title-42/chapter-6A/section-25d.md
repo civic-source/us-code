@@ -3,9 +3,9 @@ title: "Section 25d - Centers of excellence on services for individuals with fet
 usc_title: 42
 usc_section: "25d"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 25d"
-generated_at: "2026-12-27T14:21:13.052Z"
+generated_at: "2026-12-27T14:22:34.335Z"
 status: "active"
 ---
 

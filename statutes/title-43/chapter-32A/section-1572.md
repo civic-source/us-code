@@ -3,9 +3,9 @@ title: "Section 1572 - Canal or canal lining"
 usc_title: 43
 usc_section: "1572"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1572"
-generated_at: "2026-12-27T14:21:15.973Z"
+generated_at: "2026-12-27T14:22:29.030Z"
 status: "active"
 ---
 

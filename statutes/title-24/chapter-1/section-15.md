@@ -3,9 +3,9 @@ title: "Section 15 - Superintendence of Navy hospitals"
 usc_title: 24
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 15"
-generated_at: "2026-12-27T14:20:48.758Z"
+generated_at: "2026-12-27T14:22:06.641Z"
 status: "active"
 ---
 

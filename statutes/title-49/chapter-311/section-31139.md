@@ -3,9 +3,9 @@ title: "Section 31139 - Minimum financial responsibility for transporting proper
 usc_title: 49
 usc_section: "31139"
 chapter: 311
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31139"
-generated_at: "2026-12-27T14:21:20.398Z"
+generated_at: "2026-12-27T14:22:41.742Z"
 status: "active"
 ---
 

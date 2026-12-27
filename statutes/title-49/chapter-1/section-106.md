@@ -3,9 +3,9 @@ title: "Section 106 - Federal Aviation Administration"
 usc_title: 49
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 106"
-generated_at: "2026-12-27T14:21:20.117Z"
+generated_at: "2026-12-27T14:22:41.460Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8046 - Staff Judge Advocate to the Commandant of the Marine Corp
 usc_title: 10
 usc_section: "8046"
 chapter: 806
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8046"
-generated_at: "2026-12-27T14:20:35.711Z"
+generated_at: "2026-12-27T14:21:53.709Z"
 status: "active"
 ---
 

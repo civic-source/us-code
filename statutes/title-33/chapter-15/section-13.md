@@ -3,9 +3,9 @@ title: "Section 13 - Repealed. Pub. L. 113–121, title I, § 1014(c)(3), June 1
 usc_title: 33
 usc_section: "13"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 13"
-generated_at: "2026-12-27T14:21:00.733Z"
+generated_at: "2026-12-27T14:22:19.423Z"
 status: "repealed"
 ---
 

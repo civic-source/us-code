@@ -3,9 +3,9 @@ title: "Section 601 - Creation; Director and Deputy Director"
 usc_title: 28
 usc_section: "601"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 601"
-generated_at: "2026-12-27T14:20:54.224Z"
+generated_at: "2026-12-27T14:22:12.399Z"
 status: "active"
 ---
 

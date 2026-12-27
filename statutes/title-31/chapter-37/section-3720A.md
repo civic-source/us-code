@@ -3,9 +3,9 @@ title: "Section 3720A - Reduction of tax refund by amount of debt"
 usc_title: 31
 usc_section: "3720A"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 3720A"
-generated_at: "2026-12-27T14:21:01.516Z"
+generated_at: "2026-12-27T14:22:18.762Z"
 status: "active"
 ---
 

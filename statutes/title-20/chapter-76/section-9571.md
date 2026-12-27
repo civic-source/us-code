@@ -3,9 +3,9 @@ title: "Section 9571 - Interagency data sources and formats"
 usc_title: 20
 usc_section: "9571"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9571"
-generated_at: "2026-12-27T14:20:47.436Z"
+generated_at: "2026-12-27T14:22:03.370Z"
 status: "active"
 ---
 

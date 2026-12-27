@@ -3,9 +3,9 @@ title: "Section 7714 - Collection of captured flags, standards, and colors"
 usc_title: 10
 usc_section: "7714"
 chapter: 775
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7714"
-generated_at: "2026-12-27T14:20:35.698Z"
+generated_at: "2026-12-27T14:21:53.694Z"
 status: "active"
 ---
 

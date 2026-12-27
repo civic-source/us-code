@@ -3,9 +3,9 @@ title: "Section 2108 - Advanced standing; interruption of training; delay in sta
 usc_title: 10
 usc_section: "2108"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2108"
-generated_at: "2026-12-27T14:20:35.250Z"
+generated_at: "2026-12-27T14:21:53.256Z"
 status: "active"
 ---
 

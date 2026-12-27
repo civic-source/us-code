@@ -3,9 +3,9 @@ title: "Section 10285 - Administrative provisions"
 usc_title: 34
 usc_section: "10285"
 chapter: 101
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 10285"
-generated_at: "2026-12-27T14:21:01.952Z"
+generated_at: "2026-12-27T14:22:20.039Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 356 - Receipt of additional consideration"
 usc_title: 26
 usc_section: "356"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 356"
-generated_at: "2026-12-27T14:20:57.894Z"
+generated_at: "2026-12-27T14:22:16.004Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 57303 - Utility value and tonnage requirements"
 usc_title: 46
 usc_section: "57303"
 chapter: 573
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57303"
-generated_at: "2026-12-27T14:21:19.023Z"
+generated_at: "2026-12-27T14:22:40.339Z"
 status: "active"
 ---
 

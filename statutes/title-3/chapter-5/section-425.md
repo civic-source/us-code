@@ -3,9 +3,9 @@ title: "Section 425 - Rights and protections under the Occupational Safety and H
 usc_title: 3
 usc_section: "425"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "3 U.S.C. § 425"
-generated_at: "2026-12-27T14:20:26.436Z"
+generated_at: "2026-12-27T14:21:44.509Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1223 - Modification of plan before confirmation"
 usc_title: 11
 usc_section: "1223"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1223"
-generated_at: "2026-12-27T14:20:37.468Z"
+generated_at: "2026-12-27T14:21:55.750Z"
 status: "active"
 ---
 

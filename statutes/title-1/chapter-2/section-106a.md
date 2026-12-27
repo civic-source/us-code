@@ -3,9 +3,9 @@ title: "Section 106a - Promulgation of laws"
 usc_title: 1
 usc_section: "106a"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 106a"
-generated_at: "2026-12-27T14:20:26.338Z"
+generated_at: "2026-12-27T14:21:44.549Z"
 status: "active"
 ---
 

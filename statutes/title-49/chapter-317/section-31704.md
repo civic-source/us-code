@@ -3,9 +3,9 @@ title: "Section 31704 - Vehicle registration"
 usc_title: 49
 usc_section: "31704"
 chapter: 317
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 31704"
-generated_at: "2026-12-27T14:21:20.417Z"
+generated_at: "2026-12-27T14:22:41.759Z"
 status: "active"
 ---
 

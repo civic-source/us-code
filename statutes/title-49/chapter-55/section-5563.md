@@ -3,9 +3,9 @@ title: "Section 5563 - Conversion of certain rail passenger terminals"
 usc_title: 49
 usc_section: "5563"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 5563"
-generated_at: "2026-12-27T14:21:20.244Z"
+generated_at: "2026-12-27T14:22:41.584Z"
 status: "active"
 ---
 

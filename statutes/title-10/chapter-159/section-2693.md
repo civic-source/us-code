@@ -3,9 +3,9 @@ title: "Section 2693 - Sentinel Landscapes Partnership"
 usc_title: 10
 usc_section: "2693"
 chapter: 159
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2693"
-generated_at: "2026-12-27T14:20:35.398Z"
+generated_at: "2026-12-27T14:21:53.400Z"
 status: "active"
 ---
 

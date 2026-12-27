@@ -3,9 +3,9 @@ title: "Section 581k - Authorization of appropriations for reforestation and rev
 usc_title: 16
 usc_section: "581k"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 581k"
-generated_at: "2026-12-27T14:20:45.688Z"
+generated_at: "2026-12-27T14:22:04.880Z"
 status: "active"
 ---
 

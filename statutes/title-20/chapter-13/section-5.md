@@ -3,9 +3,9 @@ title: "Section 5 - Repealed. Pub. L. 95–561, title I, § 101(c), Nov. 1, 1978
 usc_title: 20
 usc_section: "5"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 5"
-generated_at: "2026-12-27T14:20:47.021Z"
+generated_at: "2026-12-27T14:22:02.921Z"
 status: "repealed"
 ---
 

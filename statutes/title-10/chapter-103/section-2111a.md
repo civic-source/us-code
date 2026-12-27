@@ -3,9 +3,9 @@ title: "Section 2111a - Support for senior military colleges"
 usc_title: 10
 usc_section: "2111a"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2111a"
-generated_at: "2026-12-27T14:20:35.250Z"
+generated_at: "2026-12-27T14:21:53.257Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1413 - Dumping permit program for dredged mate­rial"
 usc_title: 33
 usc_section: "1413"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1413"
-generated_at: "2026-12-27T14:21:00.838Z"
+generated_at: "2026-12-27T14:22:19.547Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5519 - Exclusion for auto dealers"
 usc_title: 12
 usc_section: "5519"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5519"
-generated_at: "2026-12-27T14:20:41.091Z"
+generated_at: "2026-12-27T14:21:57.192Z"
 status: "active"
 ---
 

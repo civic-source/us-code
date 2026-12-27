@@ -3,9 +3,9 @@ title: "Section 40123 - Protection of voluntarily submitted information"
 usc_title: 49
 usc_section: "40123"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 40123"
-generated_at: "2026-12-27T14:21:20.480Z"
+generated_at: "2026-12-27T14:22:41.825Z"
 status: "active"
 ---
 

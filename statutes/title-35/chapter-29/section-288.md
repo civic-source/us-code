@@ -3,9 +3,9 @@ title: "Section 288 - Action for infringement of a patent containing an invalid 
 usc_title: 35
 usc_section: "288"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 288"
-generated_at: "2026-12-27T14:21:00.128Z"
+generated_at: "2026-12-27T14:22:18.178Z"
 status: "active"
 ---
 

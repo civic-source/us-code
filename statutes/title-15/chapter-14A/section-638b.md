@@ -3,9 +3,9 @@ title: "Section 638b - Reducing vulnerability of SBIR and STTR programs to fraud
 usc_title: 15
 usc_section: "638b"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 638b"
-generated_at: "2026-12-27T14:20:39.174Z"
+generated_at: "2026-12-27T14:21:58.505Z"
 status: "active"
 ---
 

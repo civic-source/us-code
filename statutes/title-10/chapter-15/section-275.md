@@ -3,9 +3,9 @@ title: "Section 275 - Restriction on direct participation by military personnel"
 usc_title: 10
 usc_section: "275"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 275"
-generated_at: "2026-12-27T14:20:34.836Z"
+generated_at: "2026-12-27T14:21:52.867Z"
 status: "active"
 ---
 

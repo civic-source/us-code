@@ -3,9 +3,9 @@ title: "Section 70501 - Organization"
 usc_title: 36
 usc_section: "70501"
 chapter: 705
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 70501"
-generated_at: "2026-12-27T14:21:03.895Z"
+generated_at: "2026-12-27T14:22:21.730Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2005a - Repealed. Pub. L. 104–127, title III, § 336(e), Apr. 
 usc_title: 16
 usc_section: "2005a"
 chapter: 40
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2005a"
-generated_at: "2026-12-27T14:20:45.965Z"
+generated_at: "2026-12-27T14:22:05.180Z"
 status: "repealed"
 ---
 

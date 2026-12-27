@@ -3,9 +3,9 @@ title: "Section 6371k - Coordination of energy retrofitting assistance for schoo
 usc_title: 42
 usc_section: "6371k"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6371k"
-generated_at: "2026-12-27T14:21:14.603Z"
+generated_at: "2026-12-27T14:22:35.931Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1375a - Report on coastal recreation waters"
 usc_title: 33
 usc_section: "1375a"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1375a"
-generated_at: "2026-12-27T14:21:00.834Z"
+generated_at: "2026-12-27T14:22:19.543Z"
 status: "active"
 ---
 

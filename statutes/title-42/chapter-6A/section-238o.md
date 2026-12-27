@@ -3,9 +3,9 @@ title: "Section 238o - Restriction on use of funds for assisted suicide, euthana
 usc_title: 42
 usc_section: "238o"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 238o"
-generated_at: "2026-12-27T14:21:12.862Z"
+generated_at: "2026-12-27T14:22:33.972Z"
 status: "active"
 ---
 

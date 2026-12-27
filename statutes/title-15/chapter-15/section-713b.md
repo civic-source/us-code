@@ -3,9 +3,9 @@ title: "Section 713b - Repealed. July 31, 1945, ch. 341, § 10, 59 Stat. 529"
 usc_title: 15
 usc_section: "713b"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 713b"
-generated_at: "2026-12-27T14:20:39.221Z"
+generated_at: "2026-12-27T14:21:58.554Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1153 - Aggravation"
 usc_title: 38
 usc_section: "1153"
 chapter: 11
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 1153"
-generated_at: "2026-12-27T14:21:04.776Z"
+generated_at: "2026-12-27T14:22:23.042Z"
 status: "active"
 ---
 

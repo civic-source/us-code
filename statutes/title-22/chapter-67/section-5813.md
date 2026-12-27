@@ -3,9 +3,9 @@ title: "Section 5813 - Report on overall assistance and economic cooperation str
 usc_title: 22
 usc_section: "5813"
 chapter: 67
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5813"
-generated_at: "2026-12-27T14:20:52.380Z"
+generated_at: "2026-12-27T14:22:10.228Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3141 - Definitions"
 usc_title: 40
 usc_section: "3141"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3141"
-generated_at: "2026-12-27T14:21:05.592Z"
+generated_at: "2026-12-27T14:22:24.572Z"
 status: "active"
 ---
 

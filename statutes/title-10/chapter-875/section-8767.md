@@ -3,9 +3,9 @@ title: "Section 8767 - Equipment for instruction in seamanship: loan to military
 usc_title: 10
 usc_section: "8767"
 chapter: 875
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8767"
-generated_at: "2026-12-27T14:20:35.791Z"
+generated_at: "2026-12-27T14:21:53.787Z"
 status: "active"
 ---
 

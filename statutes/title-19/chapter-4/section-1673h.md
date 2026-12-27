@@ -3,9 +3,9 @@ title: "Section 1673h - Establishment of product categories for short life cycle
 usc_title: 19
 usc_section: "1673h"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 1673h"
-generated_at: "2026-12-27T14:20:43.986Z"
+generated_at: "2026-12-27T14:22:00.882Z"
 status: "active"
 ---
 

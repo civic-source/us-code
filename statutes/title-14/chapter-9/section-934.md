@@ -3,9 +3,9 @@ title: "Section 934 - Penalty for unauthorized use of words “Coast Guard”"
 usc_title: 14
 usc_section: "934"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 934"
-generated_at: "2026-12-27T14:20:37.711Z"
+generated_at: "2026-12-27T14:21:55.397Z"
 status: "active"
 ---
 

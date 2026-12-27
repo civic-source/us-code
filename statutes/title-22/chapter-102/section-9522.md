@@ -3,9 +3,9 @@ title: "Section 9522 - Codification of sanctions relating to the Russian Federat
 usc_title: 22
 usc_section: "9522"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9522"
-generated_at: "2026-12-27T14:20:52.517Z"
+generated_at: "2026-12-27T14:22:10.362Z"
 status: "active"
 ---
 

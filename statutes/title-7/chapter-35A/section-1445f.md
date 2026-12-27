@@ -3,9 +3,9 @@ title: "Section 1445f - International Emergency Food Reserve"
 usc_title: 7
 usc_section: "1445f"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1445f"
-generated_at: "2026-12-27T14:20:31.660Z"
+generated_at: "2026-12-27T14:21:49.349Z"
 status: "active"
 ---
 

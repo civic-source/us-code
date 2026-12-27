@@ -3,9 +3,9 @@ title: "Section 20162 - Minimum training standards and plans"
 usc_title: 49
 usc_section: "20162"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 20162"
-generated_at: "2026-12-27T14:21:20.305Z"
+generated_at: "2026-12-27T14:22:41.646Z"
 status: "active"
 ---
 

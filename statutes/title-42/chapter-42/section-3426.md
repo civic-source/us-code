@@ -3,9 +3,9 @@ title: "Section 3426 - Repealed. Pub. L. 106–310, div. B, title XXXIV, § 3405
 usc_title: 42
 usc_section: "3426"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3426"
-generated_at: "2026-12-27T14:21:14.363Z"
+generated_at: "2026-12-27T14:22:35.687Z"
 status: "repealed"
 ---
 

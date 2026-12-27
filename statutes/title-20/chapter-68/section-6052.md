@@ -3,9 +3,9 @@ title: "Section 6052 - Continuation of awards"
 usc_title: 20
 usc_section: "6052"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 6052"
-generated_at: "2026-12-27T14:20:47.337Z"
+generated_at: "2026-12-27T14:22:03.267Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8144 - Delivery of fuel for use during ensuing fiscal year"
 usc_title: 40
 usc_section: "8144"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8144"
-generated_at: "2026-12-27T14:21:05.621Z"
+generated_at: "2026-12-27T14:22:24.607Z"
 status: "active"
 ---
 

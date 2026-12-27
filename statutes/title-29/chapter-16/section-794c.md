@@ -3,9 +3,9 @@ title: "Section 794c - Interagency Disability Coordinating Council"
 usc_title: 29
 usc_section: "794c"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 794c"
-generated_at: "2026-12-27T14:20:55.202Z"
+generated_at: "2026-12-27T14:22:13.256Z"
 status: "active"
 ---
 

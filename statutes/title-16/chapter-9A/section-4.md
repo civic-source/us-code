@@ -3,9 +3,9 @@ title: "Section 4 - Establishment of trout hatchery at Pittsford, Vermont"
 usc_title: 16
 usc_section: "4"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4"
-generated_at: "2026-12-27T14:20:45.755Z"
+generated_at: "2026-12-27T14:22:04.948Z"
 status: "active"
 ---
 

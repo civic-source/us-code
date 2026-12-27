@@ -3,9 +3,9 @@ title: "Section 278m - Repealed. Pub. L. 110–69, title III, § 3013(d), Aug. 9
 usc_title: 15
 usc_section: "278m"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 278m"
-generated_at: "2026-12-27T14:20:39.104Z"
+generated_at: "2026-12-27T14:21:58.436Z"
 status: "repealed"
 ---
 

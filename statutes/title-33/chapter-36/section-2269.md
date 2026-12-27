@@ -3,9 +3,9 @@ title: "Section 2269 - Tribal partnership program"
 usc_title: 33
 usc_section: "2269"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2269"
-generated_at: "2026-12-27T14:21:00.879Z"
+generated_at: "2026-12-27T14:22:19.588Z"
 status: "active"
 ---
 

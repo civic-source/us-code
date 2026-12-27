@@ -3,9 +3,9 @@ title: "Section 2916a - Transferred"
 usc_title: 29
 usc_section: "2916a"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 2916a"
-generated_at: "2026-12-27T14:20:55.342Z"
+generated_at: "2026-12-27T14:22:13.405Z"
 status: "transferred"
 ---
 

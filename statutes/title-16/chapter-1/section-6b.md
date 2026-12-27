@@ -3,9 +3,9 @@ title: "Section 6b - Repealed. Pub. L. 100–203, title V, § 5201(d)(2), Dec. 2
 usc_title: 16
 usc_section: "6b"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6b"
-generated_at: "2026-12-27T14:20:45.576Z"
+generated_at: "2026-12-27T14:22:04.764Z"
 status: "repealed"
 ---
 

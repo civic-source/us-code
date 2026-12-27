@@ -3,9 +3,9 @@ title: "Section 215 - Examination of transactions relating to furnishing of serv
 usc_title: 47
 usc_section: "215"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 215"
-generated_at: "2026-12-27T14:21:17.969Z"
+generated_at: "2026-12-27T14:22:39.326Z"
 status: "active"
 ---
 

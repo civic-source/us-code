@@ -3,9 +3,9 @@ title: "Section 1473b - Awards for contributions to Department of the Interior p
 usc_title: 43
 usc_section: "1473b"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1473b"
-generated_at: "2026-12-27T14:21:15.967Z"
+generated_at: "2026-12-27T14:22:29.020Z"
 status: "active"
 ---
 

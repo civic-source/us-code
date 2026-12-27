@@ -3,9 +3,9 @@ title: "Section 214 - Employment under special certificates"
 usc_title: 29
 usc_section: "214"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 214"
-generated_at: "2026-12-27T14:20:55.158Z"
+generated_at: "2026-12-27T14:22:13.208Z"
 status: "active"
 ---
 

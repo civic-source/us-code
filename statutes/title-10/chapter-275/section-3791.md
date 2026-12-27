@@ -3,9 +3,9 @@ title: "Section 3791 - Management of intellectual property matters within the De
 usc_title: 10
 usc_section: "3791"
 chapter: 275
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 3791"
-generated_at: "2026-12-27T14:20:35.511Z"
+generated_at: "2026-12-27T14:21:53.513Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 557 - Settlement of accounts"
 usc_title: 37
 usc_section: "557"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 557"
-generated_at: "2026-12-27T14:21:03.463Z"
+generated_at: "2026-12-27T14:22:22.105Z"
 status: "active"
 ---
 

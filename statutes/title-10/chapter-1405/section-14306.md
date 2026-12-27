@@ -3,9 +3,9 @@ title: "Section 14306 - Establishment of promotion zones: Navy Reserve and Marin
 usc_title: 10
 usc_section: "14306"
 chapter: 1405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14306"
-generated_at: "2026-12-27T14:20:35.913Z"
+generated_at: "2026-12-27T14:21:53.907Z"
 status: "active"
 ---
 

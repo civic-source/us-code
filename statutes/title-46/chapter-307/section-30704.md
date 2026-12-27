@@ -3,9 +3,9 @@ title: "Section 30704 - Loading, stowage, custody, care, and delivery"
 usc_title: 46
 usc_section: "30704"
 chapter: 307
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 30704"
-generated_at: "2026-12-27T14:21:18.928Z"
+generated_at: "2026-12-27T14:22:40.241Z"
 status: "active"
 ---
 

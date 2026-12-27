@@ -3,9 +3,9 @@ title: "Section 62 - Authority to assess and use outsourcing facility fees"
 usc_title: 21
 usc_section: "62"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 62"
-generated_at: "2026-12-27T14:20:49.443Z"
+generated_at: "2026-12-27T14:22:08.354Z"
 status: "active"
 ---
 

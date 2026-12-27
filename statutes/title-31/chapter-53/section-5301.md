@@ -3,9 +3,9 @@ title: "Section 5301 - Buying obligations of the United States Government"
 usc_title: 31
 usc_section: "5301"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5301"
-generated_at: "2026-12-27T14:21:01.549Z"
+generated_at: "2026-12-27T14:22:18.796Z"
 status: "active"
 ---
 

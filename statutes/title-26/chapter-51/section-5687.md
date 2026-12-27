@@ -3,9 +3,9 @@ title: "Section 5687 - Penalty for offenses not specifically covered"
 usc_title: 26
 usc_section: "5687"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5687"
-generated_at: "2026-12-27T14:20:58.491Z"
+generated_at: "2026-12-27T14:22:16.618Z"
 status: "active"
 ---
 

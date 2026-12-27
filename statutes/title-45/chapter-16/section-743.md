@@ -3,9 +3,9 @@ title: "Section 743 - Valuation and conveyance of rail properties"
 usc_title: 45
 usc_section: "743"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 743"
-generated_at: "2026-12-27T14:21:16.370Z"
+generated_at: "2026-12-27T14:22:29.259Z"
 status: "active"
 ---
 

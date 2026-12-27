@@ -3,9 +3,9 @@ title: "Section 1712 - Promoting accessibility and public awareness of sound rec
 usc_title: 2
 usc_section: "1712"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1712"
-generated_at: "2026-12-27T14:20:27.038Z"
+generated_at: "2026-12-27T14:21:45.137Z"
 status: "active"
 ---
 

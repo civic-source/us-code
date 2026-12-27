@@ -3,9 +3,9 @@ title: "Section 1195 - Injunction and condemnation proceedings"
 usc_title: 15
 usc_section: "1195"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1195"
-generated_at: "2026-12-27T14:20:39.268Z"
+generated_at: "2026-12-27T14:21:58.599Z"
 status: "active"
 ---
 

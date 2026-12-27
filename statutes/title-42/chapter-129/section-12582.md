@@ -3,9 +3,9 @@ title: "Section 12582 - Application for assistance and approved national service
 usc_title: 42
 usc_section: "12582"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12582"
-generated_at: "2026-12-27T14:21:14.969Z"
+generated_at: "2026-12-27T14:22:36.289Z"
 status: "active"
 ---
 

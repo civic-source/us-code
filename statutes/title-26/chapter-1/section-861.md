@@ -3,9 +3,9 @@ title: "Section 861 - Income from sources within the United States"
 usc_title: 26
 usc_section: "861"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 861"
-generated_at: "2026-12-27T14:20:58.127Z"
+generated_at: "2026-12-27T14:22:16.251Z"
 status: "active"
 ---
 

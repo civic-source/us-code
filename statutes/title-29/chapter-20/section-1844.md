@@ -3,9 +3,9 @@ title: "Section 1844 - Compliance with written agreements"
 usc_title: 29
 usc_section: "1844"
 chapter: 20
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1844"
-generated_at: "2026-12-27T14:20:55.329Z"
+generated_at: "2026-12-27T14:22:13.392Z"
 status: "active"
 ---
 

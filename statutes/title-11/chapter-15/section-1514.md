@@ -3,9 +3,9 @@ title: "Section 1514 - Notification to foreign creditors concerning a case under
 usc_title: 11
 usc_section: "1514"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 1514"
-generated_at: "2026-12-27T14:20:37.476Z"
+generated_at: "2026-12-27T14:21:55.758Z"
 status: "active"
 ---
 

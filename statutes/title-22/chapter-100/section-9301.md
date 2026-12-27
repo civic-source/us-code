@@ -3,9 +3,9 @@ title: "Section 9301 - Findings"
 usc_title: 22
 usc_section: "9301"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9301"
-generated_at: "2026-12-27T14:20:52.507Z"
+generated_at: "2026-12-27T14:22:10.355Z"
 status: "active"
 ---
 

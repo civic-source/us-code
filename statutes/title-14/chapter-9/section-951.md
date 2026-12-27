@@ -3,9 +3,9 @@ title: "Section 951 - Aircraft accident investigations"
 usc_title: 14
 usc_section: "951"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "14 U.S.C. § 951"
-generated_at: "2026-12-27T14:20:37.713Z"
+generated_at: "2026-12-27T14:21:55.402Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 776 - Transferred"
 usc_title: 33
 usc_section: "776"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 776"
-generated_at: "2026-12-27T14:21:00.749Z"
+generated_at: "2026-12-27T14:22:19.436Z"
 status: "transferred"
 ---
 

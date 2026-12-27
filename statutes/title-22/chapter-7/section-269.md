@@ -3,9 +3,9 @@ title: "Section 269 - Permanent International Association of Road Congresses; au
 usc_title: 22
 usc_section: "269"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 269"
-generated_at: "2026-12-27T14:20:51.915Z"
+generated_at: "2026-12-27T14:22:09.785Z"
 status: "active"
 ---
 

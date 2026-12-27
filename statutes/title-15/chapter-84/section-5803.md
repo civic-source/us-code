@@ -3,9 +3,9 @@ title: "Section 5803 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Sta
 usc_title: 15
 usc_section: "5803"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5803"
-generated_at: "2026-12-27T14:20:39.478Z"
+generated_at: "2026-12-27T14:21:58.796Z"
 status: "repealed"
 ---
 

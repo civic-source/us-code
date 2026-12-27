@@ -3,9 +3,9 @@ title: "Section 8007 - Evaluation of applications and programs"
 usc_title: 42
 usc_section: "8007"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8007"
-generated_at: "2026-12-27T14:21:14.779Z"
+generated_at: "2026-12-27T14:22:36.095Z"
 status: "active"
 ---
 

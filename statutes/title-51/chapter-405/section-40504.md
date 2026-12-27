@@ -3,9 +3,9 @@ title: "Section 40504 - Establishment of electronic data archive"
 usc_title: 51
 usc_section: "40504"
 chapter: 405
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "51 U.S.C. § 40504"
-generated_at: "2026-12-27T14:21:23.149Z"
+generated_at: "2026-12-27T14:22:43.765Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1201 - Findings"
 usc_title: 45
 usc_section: "1201"
 chapter: 21
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 1201"
-generated_at: "2026-12-27T14:21:16.388Z"
+generated_at: "2026-12-27T14:22:29.276Z"
 status: "active"
 ---
 

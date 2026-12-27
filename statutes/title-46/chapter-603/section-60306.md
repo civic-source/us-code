@@ -3,9 +3,9 @@ title: "Section 60306 - Vessels not engaged in trade"
 usc_title: 46
 usc_section: "60306"
 chapter: 603
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 60306"
-generated_at: "2026-12-27T14:21:19.030Z"
+generated_at: "2026-12-27T14:22:40.345Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 677d - Notification and reporting"
 usc_title: 6
 usc_section: "677d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 677d"
-generated_at: "2026-12-27T14:20:29.886Z"
+generated_at: "2026-12-27T14:21:48.013Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2251 - Inland Waterways Users Board"
 usc_title: 33
 usc_section: "2251"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2251"
-generated_at: "2026-12-27T14:21:00.874Z"
+generated_at: "2026-12-27T14:22:19.585Z"
 status: "active"
 ---
 

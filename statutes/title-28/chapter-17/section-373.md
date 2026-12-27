@@ -3,9 +3,9 @@ title: "Section 373 - Judges in territories and possessions"
 usc_title: 28
 usc_section: "373"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 373"
-generated_at: "2026-12-27T14:20:54.176Z"
+generated_at: "2026-12-27T14:22:12.354Z"
 status: "active"
 ---
 

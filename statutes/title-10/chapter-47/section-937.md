@@ -3,9 +3,9 @@ title: "Section 937 - Art. 137. Articles to be explained"
 usc_title: 10
 usc_section: "937"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 937"
-generated_at: "2026-12-27T14:20:34.998Z"
+generated_at: "2026-12-27T14:21:53.015Z"
 status: "active"
 ---
 

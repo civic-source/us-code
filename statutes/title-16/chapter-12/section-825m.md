@@ -3,9 +3,9 @@ title: "Section 825m - Enforcement provisions"
 usc_title: 16
 usc_section: "825m"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 825m"
-generated_at: "2026-12-27T14:20:45.782Z"
+generated_at: "2026-12-27T14:22:04.974Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 287 - Representation in Organization"
 usc_title: 22
 usc_section: "287"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 287"
-generated_at: "2026-12-27T14:20:51.947Z"
+generated_at: "2026-12-27T14:22:09.813Z"
 status: "active"
 ---
 

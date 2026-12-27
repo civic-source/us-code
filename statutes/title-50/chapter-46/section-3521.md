@@ -3,9 +3,9 @@ title: "Section 3521 - Central services program"
 usc_title: 50
 usc_section: "3521"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3521"
-generated_at: "2026-12-27T14:21:21.706Z"
+generated_at: "2026-12-27T14:22:38.880Z"
 status: "active"
 ---
 

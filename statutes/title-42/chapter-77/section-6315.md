@@ -3,9 +3,9 @@ title: "Section 6315 - Labeling"
 usc_title: 42
 usc_section: "6315"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6315"
-generated_at: "2026-12-27T14:21:14.594Z"
+generated_at: "2026-12-27T14:22:35.922Z"
 status: "active"
 ---
 

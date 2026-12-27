@@ -3,9 +3,9 @@ title: "Section 18791 - Definitions"
 usc_title: 42
 usc_section: "18791"
 chapter: 162
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 18791"
-generated_at: "2026-12-27T14:21:15.181Z"
+generated_at: "2026-12-27T14:22:36.504Z"
 status: "active"
 ---
 

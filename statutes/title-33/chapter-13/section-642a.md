@@ -3,9 +3,9 @@ title: "Section 642a - Rank, pay, and allowances of Corps of Engineers officers 
 usc_title: 33
 usc_section: "642a"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 642a"
-generated_at: "2026-12-27T14:21:00.727Z"
+generated_at: "2026-12-27T14:22:19.414Z"
 status: "active"
 ---
 

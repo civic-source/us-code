@@ -3,9 +3,9 @@ title: "Section 13032 - Repealed. Pub. L. 110–401, title V, § 501(b)(1), Oct.
 usc_title: 42
 usc_section: "13032"
 chapter: 132
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13032"
-generated_at: "2026-12-27T14:21:15.015Z"
+generated_at: "2026-12-27T14:22:36.335Z"
 status: "repealed"
 ---
 

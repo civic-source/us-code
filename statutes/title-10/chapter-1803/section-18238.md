@@ -3,9 +3,9 @@ title: "Section 18238 - Army National Guard of United States; Air National Guard
 usc_title: 10
 usc_section: "18238"
 chapter: 1803
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 18238"
-generated_at: "2026-12-27T14:20:35.932Z"
+generated_at: "2026-12-27T14:21:53.925Z"
 status: "active"
 ---
 

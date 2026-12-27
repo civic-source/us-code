@@ -3,9 +3,9 @@ title: "Section 415 - Limitations on benefits and contribution under qualified p
 usc_title: 26
 usc_section: "415"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 415"
-generated_at: "2026-12-27T14:20:57.972Z"
+generated_at: "2026-12-27T14:22:16.089Z"
 status: "active"
 ---
 

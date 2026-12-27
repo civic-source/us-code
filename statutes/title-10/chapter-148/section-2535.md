@@ -3,9 +3,9 @@ title: "Section 2535 - Renumbered § 4881]"
 usc_title: 10
 usc_section: "2535"
 chapter: 148
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2535"
-generated_at: "2026-12-27T14:20:35.348Z"
+generated_at: "2026-12-27T14:21:53.353Z"
 status: "renumbered"
 ---
 

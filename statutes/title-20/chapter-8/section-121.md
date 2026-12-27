@@ -3,9 +3,9 @@ title: "Section 121 - Annual report of president and directors"
 usc_title: 20
 usc_section: "121"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 121"
-generated_at: "2026-12-27T14:20:47.017Z"
+generated_at: "2026-12-27T14:22:02.917Z"
 status: "active"
 ---
 

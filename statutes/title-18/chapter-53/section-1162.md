@@ -3,9 +3,9 @@ title: "Section 1162 - State jurisdiction over offenses committed by or against 
 usc_title: 18
 usc_section: "1162"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1162"
-generated_at: "2026-12-27T14:20:42.928Z"
+generated_at: "2026-12-27T14:22:01.717Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1385 - Expenses"
 usc_title: 2
 usc_section: "1385"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1385"
-generated_at: "2026-12-27T14:20:27.028Z"
+generated_at: "2026-12-27T14:21:45.127Z"
 status: "active"
 ---
 

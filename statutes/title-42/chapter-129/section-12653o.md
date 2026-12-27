@@ -3,9 +3,9 @@ title: "Section 12653o - National service programs clearinghouses"
 usc_title: 42
 usc_section: "12653o"
 chapter: 129
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12653o"
-generated_at: "2026-12-27T14:21:14.989Z"
+generated_at: "2026-12-27T14:22:36.309Z"
 status: "active"
 ---
 

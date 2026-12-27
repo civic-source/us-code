@@ -3,9 +3,9 @@ title: "Section 2317 - Sale or receipt of livestock"
 usc_title: 18
 usc_section: "2317"
 chapter: 113
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 2317"
-generated_at: "2026-12-27T14:20:42.992Z"
+generated_at: "2026-12-27T14:22:01.776Z"
 status: "active"
 ---
 

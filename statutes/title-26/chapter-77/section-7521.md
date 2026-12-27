@@ -3,9 +3,9 @@ title: "Section 7521 - Procedures involving taxpayer interviews"
 usc_title: 26
 usc_section: "7521"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7521"
-generated_at: "2026-12-27T14:20:58.691Z"
+generated_at: "2026-12-27T14:22:16.822Z"
 status: "active"
 ---
 

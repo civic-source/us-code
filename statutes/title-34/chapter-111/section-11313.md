@@ -3,9 +3,9 @@ title: "Section 11313 - Grants for local delinquency prevention programs"
 usc_title: 34
 usc_section: "11313"
 chapter: 111
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 11313"
-generated_at: "2026-12-27T14:21:02.006Z"
+generated_at: "2026-12-27T14:22:20.096Z"
 status: "active"
 ---
 

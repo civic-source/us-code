@@ -3,9 +3,9 @@ title: "Section 2523b - Transferred"
 usc_title: 50
 usc_section: "2523b"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2523b"
-generated_at: "2026-12-27T14:21:21.594Z"
+generated_at: "2026-12-27T14:22:38.764Z"
 status: "transferred"
 ---
 

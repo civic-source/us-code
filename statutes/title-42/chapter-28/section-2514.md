@@ -3,9 +3,9 @@ title: "Section 2514 - Repealed. Pub. L. 89–15, § 9(b), Apr. 26, 1965, 79 Sta
 usc_title: 42
 usc_section: "2514"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2514"
-generated_at: "2026-12-27T14:21:14.281Z"
+generated_at: "2026-12-27T14:22:35.603Z"
 status: "repealed"
 ---
 

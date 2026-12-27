@@ -3,9 +3,9 @@ title: "Section 8282 - Insane members of the naval service"
 usc_title: 10
 usc_section: "8282"
 chapter: 833
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8282"
-generated_at: "2026-12-27T14:20:35.731Z"
+generated_at: "2026-12-27T14:21:53.727Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 354 - Veterinary feed directive drugs"
 usc_title: 21
 usc_section: "354"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 354"
-generated_at: "2026-12-27T14:20:49.346Z"
+generated_at: "2026-12-27T14:22:08.256Z"
 status: "active"
 ---
 

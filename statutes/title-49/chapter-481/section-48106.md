@@ -3,9 +3,9 @@ title: "Section 48106 - Airway science curriculum grants"
 usc_title: 49
 usc_section: "48106"
 chapter: 481
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 48106"
-generated_at: "2026-12-27T14:21:20.690Z"
+generated_at: "2026-12-27T14:22:42.041Z"
 status: "active"
 ---
 

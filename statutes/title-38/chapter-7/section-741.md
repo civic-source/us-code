@@ -3,9 +3,9 @@ title: "Section 741 - Executive Management Fellowship Program"
 usc_title: 38
 usc_section: "741"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 741"
-generated_at: "2026-12-27T14:21:04.755Z"
+generated_at: "2026-12-27T14:22:23.019Z"
 status: "active"
 ---
 

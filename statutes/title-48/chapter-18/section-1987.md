@@ -3,9 +3,9 @@ title: "Section 1987 - Oversight provisions"
 usc_title: 48
 usc_section: "1987"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 1987"
-generated_at: "2026-12-27T14:21:18.359Z"
+generated_at: "2026-12-27T14:22:39.734Z"
 status: "active"
 ---
 

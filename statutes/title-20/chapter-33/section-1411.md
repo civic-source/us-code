@@ -3,9 +3,9 @@ title: "Section 1411 - Authorization; allotment; use of funds; authorization of 
 usc_title: 20
 usc_section: "1411"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1411"
-generated_at: "2026-12-27T14:20:47.242Z"
+generated_at: "2026-12-27T14:22:03.169Z"
 status: "active"
 ---
 

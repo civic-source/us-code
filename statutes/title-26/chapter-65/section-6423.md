@@ -3,9 +3,9 @@ title: "Section 6423 - Conditions to allowance in the case of alcohol and tobacc
 usc_title: 26
 usc_section: "6423"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6423"
-generated_at: "2026-12-27T14:20:58.600Z"
+generated_at: "2026-12-27T14:22:16.729Z"
 status: "active"
 ---
 

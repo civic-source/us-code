@@ -3,9 +3,9 @@ title: "Section 286a - Appointments"
 usc_title: 22
 usc_section: "286a"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286a"
-generated_at: "2026-12-27T14:20:51.938Z"
+generated_at: "2026-12-27T14:22:09.804Z"
 status: "active"
 ---
 

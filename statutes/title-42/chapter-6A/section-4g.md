@@ -3,9 +3,9 @@ title: "Section 4g - Repealed. Pub. L. 113–55, title I, § 104(a), Nov. 27, 20
 usc_title: 42
 usc_section: "4g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4g"
-generated_at: "2026-12-27T14:21:12.882Z"
+generated_at: "2026-12-27T14:22:34.025Z"
 status: "repealed"
 ---
 

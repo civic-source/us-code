@@ -3,9 +3,9 @@ title: "Section 10214 - Adjutants general and assistant adjutants general: refer
 usc_title: 10
 usc_section: "10214"
 chapter: 1007
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10214"
-generated_at: "2026-12-27T14:20:35.869Z"
+generated_at: "2026-12-27T14:21:53.864Z"
 status: "active"
 ---
 

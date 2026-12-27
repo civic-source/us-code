@@ -3,9 +3,9 @@ title: "Section 526 - Authorized strength: general officers and flag officers on
 usc_title: 10
 usc_section: "526"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 526"
-generated_at: "2026-12-27T14:20:34.900Z"
+generated_at: "2026-12-27T14:21:52.925Z"
 status: "active"
 ---
 

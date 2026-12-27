@@ -3,9 +3,9 @@ title: "Section 656 - Administration"
 usc_title: 29
 usc_section: "656"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 656"
-generated_at: "2026-12-27T14:20:55.179Z"
+generated_at: "2026-12-27T14:22:13.231Z"
 status: "active"
 ---
 

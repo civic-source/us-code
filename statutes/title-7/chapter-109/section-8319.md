@@ -3,9 +3,9 @@ title: "Section 8319 - Surveillance of zoonotic diseases"
 usc_title: 7
 usc_section: "8319"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8319"
-generated_at: "2026-12-27T14:20:32.120Z"
+generated_at: "2026-12-27T14:21:49.712Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1841 - Single per annum gross rates of pay"
 usc_title: 2
 usc_section: "1841"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1841"
-generated_at: "2026-12-27T14:20:27.044Z"
+generated_at: "2026-12-27T14:21:45.145Z"
 status: "active"
 ---
 

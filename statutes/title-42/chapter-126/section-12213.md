@@ -3,9 +3,9 @@ title: "Section 12213 - Severability"
 usc_title: 42
 usc_section: "12213"
 chapter: 126
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 12213"
-generated_at: "2026-12-27T14:21:14.954Z"
+generated_at: "2026-12-27T14:22:36.273Z"
 status: "active"
 ---
 

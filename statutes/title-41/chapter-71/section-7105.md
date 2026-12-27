@@ -3,9 +3,9 @@ title: "Section 7105 - Agency boards"
 usc_title: 41
 usc_section: "7105"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 7105"
-generated_at: "2026-12-27T14:21:07.140Z"
+generated_at: "2026-12-27T14:22:28.327Z"
 status: "active"
 ---
 

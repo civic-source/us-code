@@ -3,9 +3,9 @@ title: "Section 437 - Repealed. Pub. L. 91–224, title I, § 108, Apr. 3, 1970,
 usc_title: 33
 usc_section: "437"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 437"
-generated_at: "2026-12-27T14:21:00.700Z"
+generated_at: "2026-12-27T14:22:19.390Z"
 status: "repealed"
 ---
 

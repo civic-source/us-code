@@ -3,9 +3,9 @@ title: "Section 1747 - Loans to States and political subdivisions; purposes; amo
 usc_title: 43
 usc_section: "1747"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 1747"
-generated_at: "2026-12-27T14:21:16.005Z"
+generated_at: "2026-12-27T14:22:29.064Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 951 - Declaration of findings and purposes"
 usc_title: 20
 usc_section: "951"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 951"
-generated_at: "2026-12-27T14:20:47.036Z"
+generated_at: "2026-12-27T14:22:02.939Z"
 status: "active"
 ---
 

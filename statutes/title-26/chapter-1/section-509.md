@@ -3,9 +3,9 @@ title: "Section 509 - Private foundation defined"
 usc_title: 26
 usc_section: "509"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 509"
-generated_at: "2026-12-27T14:20:58.040Z"
+generated_at: "2026-12-27T14:22:16.160Z"
 status: "active"
 ---
 

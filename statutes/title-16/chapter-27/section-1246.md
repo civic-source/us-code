@@ -3,9 +3,9 @@ title: "Section 1246 - Administration and development of national trails system"
 usc_title: 16
 usc_section: "1246"
 chapter: 27
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1246"
-generated_at: "2026-12-27T14:20:45.851Z"
+generated_at: "2026-12-27T14:22:05.046Z"
 status: "active"
 ---
 

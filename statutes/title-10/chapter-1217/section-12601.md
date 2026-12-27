@@ -3,9 +3,9 @@ title: "Section 12601 - Compensation: Reserve on active duty accepting from any 
 usc_title: 10
 usc_section: "12601"
 chapter: 1217
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12601"
-generated_at: "2026-12-27T14:20:35.900Z"
+generated_at: "2026-12-27T14:21:53.893Z"
 status: "active"
 ---
 

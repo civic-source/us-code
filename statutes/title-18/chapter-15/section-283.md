@@ -3,9 +3,9 @@ title: "Section 283 - Repealed. Pub. L. 87–849, § 2, Oct. 23, 1962, 76 Stat. 
 usc_title: 18
 usc_section: "283"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 283"
-generated_at: "2026-12-27T14:20:42.858Z"
+generated_at: "2026-12-27T14:22:01.648Z"
 status: "repealed"
 ---
 

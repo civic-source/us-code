@@ -3,9 +3,9 @@ title: "Section 673g - Plan for elk restoration and conservation; coordination o
 usc_title: 16
 usc_section: "673g"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 673g"
-generated_at: "2026-12-27T14:20:45.726Z"
+generated_at: "2026-12-27T14:22:04.917Z"
 status: "active"
 ---
 

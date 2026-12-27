@@ -3,9 +3,9 @@ title: "Section 3173 - Working capital fund for General Services Administration"
 usc_title: 40
 usc_section: "3173"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 3173"
-generated_at: "2026-12-27T14:21:05.594Z"
+generated_at: "2026-12-27T14:22:24.578Z"
 status: "active"
 ---
 

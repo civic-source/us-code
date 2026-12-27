@@ -3,9 +3,9 @@ title: "Section 7103 - Authority of the President and heads of executive agencie
 usc_title: 31
 usc_section: "7103"
 chapter: 71
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 7103"
-generated_at: "2026-12-27T14:21:01.591Z"
+generated_at: "2026-12-27T14:22:18.837Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7429 - Review of jeopardy levy or assessment procedures"
 usc_title: 26
 usc_section: "7429"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7429"
-generated_at: "2026-12-27T14:20:58.672Z"
+generated_at: "2026-12-27T14:22:16.801Z"
 status: "active"
 ---
 

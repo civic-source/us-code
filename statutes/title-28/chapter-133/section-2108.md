@@ -3,9 +3,9 @@ title: "Section 2108 - Proof of amount in controversy"
 usc_title: 28
 usc_section: "2108"
 chapter: 133
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 2108"
-generated_at: "2026-12-27T14:20:54.297Z"
+generated_at: "2026-12-27T14:22:12.472Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6704 - Failure to keep records necessary to meet reporting requi
 usc_title: 26
 usc_section: "6704"
 chapter: 68
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 6704"
-generated_at: "2026-12-27T14:20:58.649Z"
+generated_at: "2026-12-27T14:22:16.777Z"
 status: "active"
 ---
 

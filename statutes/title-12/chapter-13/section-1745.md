@@ -3,9 +3,9 @@ title: "Section 1745 - Insurance of mortgages on sales of Government housing; li
 usc_title: 12
 usc_section: "1745"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1745"
-generated_at: "2026-12-27T14:20:40.805Z"
+generated_at: "2026-12-27T14:21:56.908Z"
 status: "active"
 ---
 

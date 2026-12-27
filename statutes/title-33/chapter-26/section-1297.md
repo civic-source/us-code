@@ -3,9 +3,9 @@ title: "Section 1297 - Guidelines for cost-effectiveness analysis"
 usc_title: 33
 usc_section: "1297"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 1297"
-generated_at: "2026-12-27T14:21:00.802Z"
+generated_at: "2026-12-27T14:22:19.493Z"
 status: "active"
 ---
 

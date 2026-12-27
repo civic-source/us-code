@@ -3,9 +3,9 @@ title: "Section 10107 - Army National Guard of the United States: status when no
 usc_title: 10
 usc_section: "10107"
 chapter: 1003
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 10107"
-generated_at: "2026-12-27T14:20:35.865Z"
+generated_at: "2026-12-27T14:21:53.860Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 215 - Repealed. Pub. L. 115–97, title I, § 11051(a), Dec. 22,
 usc_title: 26
 usc_section: "215"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 215"
-generated_at: "2026-12-27T14:20:57.840Z"
+generated_at: "2026-12-27T14:22:15.948Z"
 status: "repealed"
 ---
 

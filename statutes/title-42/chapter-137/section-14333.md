@@ -3,9 +3,9 @@ title: "Section 14333 - Limitations on sale of zinc-carbon batteries containing 
 usc_title: 42
 usc_section: "14333"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14333"
-generated_at: "2026-12-27T14:21:15.045Z"
+generated_at: "2026-12-27T14:22:36.365Z"
 status: "active"
 ---
 

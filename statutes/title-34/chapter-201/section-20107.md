@@ -3,9 +3,9 @@ title: "Section 20107 - Crime victims legal assistance grants"
 usc_title: 34
 usc_section: "20107"
 chapter: 201
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "34 U.S.C. § 20107"
-generated_at: "2026-12-27T14:21:02.040Z"
+generated_at: "2026-12-27T14:22:20.129Z"
 status: "active"
 ---
 

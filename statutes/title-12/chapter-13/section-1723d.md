@@ -3,9 +3,9 @@ title: "Section 1723d - Transfer of certain functions to Association"
 usc_title: 12
 usc_section: "1723d"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1723d"
-generated_at: "2026-12-27T14:20:40.794Z"
+generated_at: "2026-12-27T14:21:56.899Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 685 - Construction by commission of restraining works, etc.; use
 usc_title: 33
 usc_section: "685"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 685"
-generated_at: "2026-12-27T14:21:00.731Z"
+generated_at: "2026-12-27T14:22:19.418Z"
 status: "active"
 ---
 

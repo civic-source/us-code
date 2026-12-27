@@ -3,9 +3,9 @@ title: "Section 602 - Reports and examinations"
 usc_title: 12
 usc_section: "602"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 602"
-generated_at: "2026-12-27T14:20:40.650Z"
+generated_at: "2026-12-27T14:21:56.753Z"
 status: "active"
 ---
 

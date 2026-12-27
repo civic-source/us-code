@@ -3,9 +3,9 @@ title: "Section 0d - Omitted"
 usc_title: 42
 usc_section: "0d"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 0d"
-generated_at: "2026-12-27T14:21:14.391Z"
+generated_at: "2026-12-27T14:22:35.712Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1765c - Performance of functions in foreign localities"
 usc_title: 7
 usc_section: "1765c"
 chapter: 43
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1765c"
-generated_at: "2026-12-27T14:20:31.732Z"
+generated_at: "2026-12-27T14:21:49.420Z"
 status: "active"
 ---
 

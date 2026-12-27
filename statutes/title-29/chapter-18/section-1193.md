@@ -3,9 +3,9 @@ title: "Section 1193 - Pension-linked emergency savings accounts"
 usc_title: 29
 usc_section: "1193"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 1193"
-generated_at: "2026-12-27T14:20:55.294Z"
+generated_at: "2026-12-27T14:22:13.355Z"
 status: "active"
 ---
 

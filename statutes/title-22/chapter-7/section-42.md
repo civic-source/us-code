@@ -3,9 +3,9 @@ title: "Section 42 - Construction, operation, and maintenance of flood control w
 usc_title: 22
 usc_section: "42"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 42"
-generated_at: "2026-12-27T14:20:51.927Z"
+generated_at: "2026-12-27T14:22:09.793Z"
 status: "active"
 ---
 

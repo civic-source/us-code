@@ -3,9 +3,9 @@ title: "Section 5912 - Quarters in Government owned or rented buildings; employe
 usc_title: 5
 usc_section: "5912"
 chapter: 59
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5912"
-generated_at: "2026-12-27T14:20:28.170Z"
+generated_at: "2026-12-27T14:21:46.290Z"
 status: "active"
 ---
 

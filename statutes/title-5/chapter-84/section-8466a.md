@@ -3,9 +3,9 @@ title: "Section 8466a - Embezzlement or conversion of payments"
 usc_title: 5
 usc_section: "8466a"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8466a"
-generated_at: "2026-12-27T14:20:28.302Z"
+generated_at: "2026-12-27T14:21:46.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1161 - Repealed. Pub. L. 103–416, title II, § 219(ee)(1), Oct
 usc_title: 8
 usc_section: "1161"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 1161"
-generated_at: "2026-12-27T14:20:30.299Z"
+generated_at: "2026-12-27T14:21:50.357Z"
 status: "repealed"
 ---
 

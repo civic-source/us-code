@@ -3,9 +3,9 @@ title: "Section 517 - Authorized enlisted end strength: members in pay grades Eโ
 usc_title: 10
 usc_section: "517"
 chapter: 31
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. ยง 517"
-generated_at: "2026-12-27T14:20:34.894Z"
+generated_at: "2026-12-27T14:21:52.918Z"
 status: "active"
 ---
 

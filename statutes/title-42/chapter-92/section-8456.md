@@ -3,9 +3,9 @@ title: "Section 8456 - Socioeconomic impacts of increased coal production and ot
 usc_title: 42
 usc_section: "8456"
 chapter: 92
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8456"
-generated_at: "2026-12-27T14:21:14.802Z"
+generated_at: "2026-12-27T14:22:36.121Z"
 status: "active"
 ---
 

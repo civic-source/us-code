@@ -3,9 +3,9 @@ title: "Section 803 - Commissioned officers of the Army, Air Force, or Space For
 usc_title: 37
 usc_section: "803"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 803"
-generated_at: "2026-12-27T14:21:03.466Z"
+generated_at: "2026-12-27T14:22:22.108Z"
 status: "active"
 ---
 

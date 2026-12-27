@@ -3,9 +3,9 @@ title: "Section 441m - Disposition of excess gunnery range lands and reservation
 usc_title: 16
 usc_section: "441m"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 441m"
-generated_at: "2026-12-27T14:20:45.548Z"
+generated_at: "2026-12-27T14:22:04.738Z"
 status: "active"
 ---
 

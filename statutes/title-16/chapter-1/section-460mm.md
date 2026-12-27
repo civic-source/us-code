@@ -3,9 +3,9 @@ title: "Section 460mm - Establishment of conservation area"
 usc_title: 16
 usc_section: "460mm"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 460mm"
-generated_at: "2026-12-27T14:20:45.603Z"
+generated_at: "2026-12-27T14:22:04.792Z"
 status: "active"
 ---
 

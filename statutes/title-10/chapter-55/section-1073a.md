@@ -3,9 +3,9 @@ title: "Section 1073a - Contracts for health care: best value contracting"
 usc_title: 10
 usc_section: "1073a"
 chapter: 55
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1073a"
-generated_at: "2026-12-27T14:20:35.050Z"
+generated_at: "2026-12-27T14:21:53.068Z"
 status: "active"
 ---
 

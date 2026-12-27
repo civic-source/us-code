@@ -3,9 +3,9 @@ title: "Section 2265 - Access to broadband internet access service for certain m
 usc_title: 10
 usc_section: "2265"
 chapter: 134
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2265"
-generated_at: "2026-12-27T14:20:35.303Z"
+generated_at: "2026-12-27T14:21:53.306Z"
 status: "active"
 ---
 

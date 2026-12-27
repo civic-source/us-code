@@ -3,9 +3,9 @@ title: "Section 8142 - Rent of other buildings"
 usc_title: 40
 usc_section: "8142"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 8142"
-generated_at: "2026-12-27T14:21:05.621Z"
+generated_at: "2026-12-27T14:22:24.606Z"
 status: "active"
 ---
 

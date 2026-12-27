@@ -3,9 +3,9 @@ title: "Section 1159 - Federal agency consultations with and technical assistanc
 usc_title: 16
 usc_section: "1159"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1159"
-generated_at: "2026-12-27T14:20:45.843Z"
+generated_at: "2026-12-27T14:22:05.037Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 78 - Repealed. Pub. L. 85–56, title XXII, § 2202(58), June 17
 usc_title: 24
 usc_section: "78"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "24 U.S.C. § 78"
-generated_at: "2026-12-27T14:20:48.760Z"
+generated_at: "2026-12-27T14:22:06.643Z"
 status: "repealed"
 ---
 

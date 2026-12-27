@@ -3,9 +3,9 @@ title: "Section 522 - Repealed. Pub. L. 87–834, § 17(b)(2), Oct. 16, 1962, 76
 usc_title: 26
 usc_section: "522"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 522"
-generated_at: "2026-12-27T14:20:58.047Z"
+generated_at: "2026-12-27T14:22:16.167Z"
 status: "repealed"
 ---
 

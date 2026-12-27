@@ -3,9 +3,9 @@ title: "Section 1912 - Funding for scholarship program for advanced English lang
 usc_title: 50
 usc_section: "1912"
 chapter: 37
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 1912"
-generated_at: "2026-12-27T14:21:21.568Z"
+generated_at: "2026-12-27T14:22:38.734Z"
 status: "active"
 ---
 

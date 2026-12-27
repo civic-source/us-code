@@ -3,9 +3,9 @@ title: "Section 284e - Research on osteoporosis, Paget’s disease, and related 
 usc_title: 42
 usc_section: "284e"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 284e"
-generated_at: "2026-12-27T14:21:12.997Z"
+generated_at: "2026-12-27T14:22:34.263Z"
 status: "active"
 ---
 

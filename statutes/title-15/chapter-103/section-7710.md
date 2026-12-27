@@ -3,9 +3,9 @@ title: "Section 7710 - Improving enforcement by providing rewards for informatio
 usc_title: 15
 usc_section: "7710"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7710"
-generated_at: "2026-12-27T14:20:39.517Z"
+generated_at: "2026-12-27T14:21:58.837Z"
 status: "active"
 ---
 

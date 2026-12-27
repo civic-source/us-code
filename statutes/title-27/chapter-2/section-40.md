@@ -3,9 +3,9 @@ title: "Section 40 - Repealed. Aug. 27, 1935, ch. 740, title I, § 1, 49 Stat. 8
 usc_title: 27
 usc_section: "40"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 40"
-generated_at: "2026-12-27T14:20:54.371Z"
+generated_at: "2026-12-27T14:22:11.557Z"
 status: "repealed"
 ---
 

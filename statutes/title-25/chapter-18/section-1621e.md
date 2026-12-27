@@ -3,9 +3,9 @@ title: "Section 1621e - Reimbursement from certain third parties of costs of hea
 usc_title: 25
 usc_section: "1621e"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 1621e"
-generated_at: "2026-12-27T14:20:50.475Z"
+generated_at: "2026-12-27T14:22:07.193Z"
 status: "active"
 ---
 

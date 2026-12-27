@@ -3,9 +3,9 @@ title: "Section 928 - Spectrum Relocation Fund"
 usc_title: 47
 usc_section: "928"
 chapter: 8
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 928"
-generated_at: "2026-12-27T14:21:18.055Z"
+generated_at: "2026-12-27T14:22:39.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 910b - Ratification of prior acts"
 usc_title: 48
 usc_section: "910b"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 910b"
-generated_at: "2026-12-27T14:21:18.271Z"
+generated_at: "2026-12-27T14:22:39.639Z"
 status: "active"
 ---
 

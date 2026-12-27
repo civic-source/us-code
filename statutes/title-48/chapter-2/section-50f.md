@@ -3,9 +3,9 @@ title: "Section 50f - Disposal of miscellaneous revenues from schools, hospitals
 usc_title: 48
 usc_section: "50f"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "48 U.S.C. § 50f"
-generated_at: "2026-12-27T14:21:18.251Z"
+generated_at: "2026-12-27T14:22:39.624Z"
 status: "active"
 ---
 

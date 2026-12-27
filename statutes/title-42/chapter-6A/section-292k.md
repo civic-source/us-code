@@ -3,9 +3,9 @@ title: "Section 292k - Participation by Federal credit unions in Federal, State,
 usc_title: 42
 usc_section: "292k"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 292k"
-generated_at: "2026-12-27T14:21:13.082Z"
+generated_at: "2026-12-27T14:22:34.367Z"
 status: "active"
 ---
 

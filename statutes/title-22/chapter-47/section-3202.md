@@ -3,9 +3,9 @@ title: "Section 3202 - Congressional statement of purpose"
 usc_title: 22
 usc_section: "3202"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3202"
-generated_at: "2026-12-27T14:20:52.278Z"
+generated_at: "2026-12-27T14:22:10.127Z"
 status: "active"
 ---
 

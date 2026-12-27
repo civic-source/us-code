@@ -3,9 +3,9 @@ title: "Section 14506 - Effect of failure of selection for promotion: reserve ma
 usc_title: 10
 usc_section: "14506"
 chapter: 1407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 14506"
-generated_at: "2026-12-27T14:20:35.916Z"
+generated_at: "2026-12-27T14:21:53.911Z"
 status: "active"
 ---
 

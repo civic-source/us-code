@@ -3,9 +3,9 @@ title: "Section 672 - Agreements; licenses, regulations, programs, etc., unaffec
 usc_title: 7
 usc_section: "672"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 672"
-generated_at: "2026-12-27T14:20:31.588Z"
+generated_at: "2026-12-27T14:21:49.281Z"
 status: "active"
 ---
 

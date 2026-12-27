@@ -3,9 +3,9 @@ title: "Section 269h - International Union for the Publication of Customs Tariff
 usc_title: 22
 usc_section: "269h"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 269h"
-generated_at: "2026-12-27T14:20:51.916Z"
+generated_at: "2026-12-27T14:22:09.786Z"
 status: "active"
 ---
 

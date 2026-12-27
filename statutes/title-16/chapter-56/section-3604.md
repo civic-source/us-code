@@ -3,9 +3,9 @@ title: "Section 3604 - Regulations and reports"
 usc_title: 16
 usc_section: "3604"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 3604"
-generated_at: "2026-12-27T14:20:46.007Z"
+generated_at: "2026-12-27T14:22:05.222Z"
 status: "active"
 ---
 

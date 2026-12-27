@@ -3,9 +3,9 @@ title: "Section 7264 - Code of ethics for senior financial officers"
 usc_title: 15
 usc_section: "7264"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 7264"
-generated_at: "2026-12-27T14:20:39.508Z"
+generated_at: "2026-12-27T14:21:58.825Z"
 status: "active"
 ---
 

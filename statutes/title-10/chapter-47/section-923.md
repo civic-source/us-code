@@ -3,9 +3,9 @@ title: "Section 923 - Art. 123. Offenses concerning Government computers"
 usc_title: 10
 usc_section: "923"
 chapter: 47
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 923"
-generated_at: "2026-12-27T14:20:34.993Z"
+generated_at: "2026-12-27T14:21:53.011Z"
 status: "active"
 ---
 

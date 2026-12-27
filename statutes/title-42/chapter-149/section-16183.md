@@ -3,9 +3,9 @@ title: "Section 16183 - Energy and water for sustainability"
 usc_title: 42
 usc_section: "16183"
 chapter: 149
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 16183"
-generated_at: "2026-12-27T14:21:15.081Z"
+generated_at: "2026-12-27T14:22:36.403Z"
 status: "active"
 ---
 

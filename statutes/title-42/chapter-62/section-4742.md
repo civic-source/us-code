@@ -3,9 +3,9 @@ title: "Section 4742 - Admission to Federal employee training programs"
 usc_title: 42
 usc_section: "4742"
 chapter: 62
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4742"
-generated_at: "2026-12-27T14:21:14.447Z"
+generated_at: "2026-12-27T14:22:35.770Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2081 - Undercover investigative operations of Customs Service"
 usc_title: 19
 usc_section: "2081"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2081"
-generated_at: "2026-12-27T14:20:44.011Z"
+generated_at: "2026-12-27T14:22:00.907Z"
 status: "active"
 ---
 

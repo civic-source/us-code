@@ -3,9 +3,9 @@ title: "Section 11 - Annual appropriations to reimburse Commodity Credit Corpora
 usc_title: 15
 usc_section: "11"
 chapter: 15
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 11"
-generated_at: "2026-12-27T14:20:39.221Z"
+generated_at: "2026-12-27T14:21:58.554Z"
 status: "active"
 ---
 

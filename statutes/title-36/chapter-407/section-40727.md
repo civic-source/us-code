@@ -3,9 +3,9 @@ title: "Section 40727 - Army support"
 usc_title: 36
 usc_section: "40727"
 chapter: 407
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40727"
-generated_at: "2026-12-27T14:21:03.884Z"
+generated_at: "2026-12-27T14:22:21.722Z"
 status: "active"
 ---
 

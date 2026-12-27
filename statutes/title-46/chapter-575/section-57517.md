@@ -3,9 +3,9 @@ title: "Section 57517 - Recovery of excess profits"
 usc_title: 46
 usc_section: "57517"
 chapter: 575
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 57517"
-generated_at: "2026-12-27T14:21:19.026Z"
+generated_at: "2026-12-27T14:22:40.341Z"
 status: "active"
 ---
 

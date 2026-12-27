@@ -3,9 +3,9 @@ title: "Section 7462 - Major adverse actions involving professional conduct or c
 usc_title: 38
 usc_section: "7462"
 chapter: 74
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 7462"
-generated_at: "2026-12-27T14:21:05.089Z"
+generated_at: "2026-12-27T14:22:23.372Z"
 status: "active"
 ---
 

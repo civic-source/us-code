@@ -3,9 +3,9 @@ title: "Section 3370a - Repealed. Pub. L. 118–159, div. F, title LXIX, § 6901
 usc_title: 50
 usc_section: "3370a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3370a"
-generated_at: "2026-12-27T14:21:21.691Z"
+generated_at: "2026-12-27T14:22:38.866Z"
 status: "repealed"
 ---
 

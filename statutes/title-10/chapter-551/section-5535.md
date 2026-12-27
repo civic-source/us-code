@@ -3,9 +3,9 @@ title: "Section 5535 - Development of requirements to support integrated air and
 usc_title: 10
 usc_section: "5535"
 chapter: 551
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 5535"
-generated_at: "2026-12-27T14:20:35.619Z"
+generated_at: "2026-12-27T14:21:53.617Z"
 status: "active"
 ---
 

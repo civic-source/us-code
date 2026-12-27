@@ -3,9 +3,9 @@ title: "Section 2903 - Financial institutions; evaluation"
 usc_title: 12
 usc_section: "2903"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2903"
-generated_at: "2026-12-27T14:20:40.984Z"
+generated_at: "2026-12-27T14:21:57.084Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 617n - Projects for irrigation, generation of electric power, an
 usc_title: 43
 usc_section: "617n"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 617n"
-generated_at: "2026-12-27T14:21:15.921Z"
+generated_at: "2026-12-27T14:22:28.969Z"
 status: "active"
 ---
 

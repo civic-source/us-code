@@ -3,9 +3,9 @@ title: "Section 8464 - Outdoor Recreation Legacy Partnership Program"
 usc_title: 16
 usc_section: "8464"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 8464"
-generated_at: "2026-12-27T14:20:46.122Z"
+generated_at: "2026-12-27T14:22:05.338Z"
 status: "active"
 ---
 

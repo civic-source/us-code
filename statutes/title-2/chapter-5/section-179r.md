@@ -3,9 +3,9 @@ title: "Section 179r - Remedies"
 usc_title: 2
 usc_section: "179r"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 179r"
-generated_at: "2026-12-27T14:20:26.956Z"
+generated_at: "2026-12-27T14:21:45.060Z"
 status: "active"
 ---
 

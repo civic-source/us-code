@@ -3,9 +3,9 @@ title: "Section 225a - Maintenance of long run growth of monetary and credit agg
 usc_title: 12
 usc_section: "225a"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 225a"
-generated_at: "2026-12-27T14:20:40.620Z"
+generated_at: "2026-12-27T14:21:56.727Z"
 status: "active"
 ---
 

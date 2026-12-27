@@ -3,9 +3,9 @@ title: "Section 1854 - Trees boxed for pitch or turpentine"
 usc_title: 18
 usc_section: "1854"
 chapter: 91
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1854"
-generated_at: "2026-12-27T14:20:42.959Z"
+generated_at: "2026-12-27T14:22:01.745Z"
 status: "active"
 ---
 

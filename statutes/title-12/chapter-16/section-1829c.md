@@ -3,9 +3,9 @@ title: "Section 1829c - Making online banking initiation legal and easy"
 usc_title: 12
 usc_section: "1829c"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1829c"
-generated_at: "2026-12-27T14:20:40.883Z"
+generated_at: "2026-12-27T14:21:57.002Z"
 status: "active"
 ---
 

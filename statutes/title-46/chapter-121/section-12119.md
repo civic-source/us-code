@@ -3,9 +3,9 @@ title: "Section 12119 - Owners engaged primarily in leasing or financing transac
 usc_title: 46
 usc_section: "12119"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12119"
-generated_at: "2026-12-27T14:21:18.912Z"
+generated_at: "2026-12-27T14:22:40.221Z"
 status: "active"
 ---
 

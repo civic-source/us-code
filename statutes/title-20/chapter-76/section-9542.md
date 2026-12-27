@@ -3,9 +3,9 @@ title: "Section 9542 - Commissioner for Education Statistics"
 usc_title: 20
 usc_section: "9542"
 chapter: 76
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9542"
-generated_at: "2026-12-27T14:20:47.434Z"
+generated_at: "2026-12-27T14:22:03.368Z"
 status: "active"
 ---
 

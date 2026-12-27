@@ -3,9 +3,9 @@ title: "Section 912 - Procedure after report or discharge of committee; debate; 
 usc_title: 5
 usc_section: "912"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 912"
-generated_at: "2026-12-27T14:20:27.986Z"
+generated_at: "2026-12-27T14:21:46.110Z"
 status: "active"
 ---
 

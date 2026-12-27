@@ -3,9 +3,9 @@ title: "Section 844b - Repealed. Pub. L. 93–380, title IV, § 402(c)(2)(ii), A
 usc_title: 20
 usc_section: "844b"
 chapter: 24
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 844b"
-generated_at: "2026-12-27T14:20:47.029Z"
+generated_at: "2026-12-27T14:22:02.930Z"
 status: "repealed"
 ---
 

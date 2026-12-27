@@ -3,9 +3,9 @@ title: "Section 1223 - Agreements with States and subdivisions; equitable sharin
 usc_title: 16
 usc_section: "1223"
 chapter: 26
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1223"
-generated_at: "2026-12-27T14:20:45.846Z"
+generated_at: "2026-12-27T14:22:05.040Z"
 status: "active"
 ---
 

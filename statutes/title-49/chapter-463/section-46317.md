@@ -3,9 +3,9 @@ title: "Section 46317 - Criminal penalty for pilots operating in air transportat
 usc_title: 49
 usc_section: "46317"
 chapter: 463
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 46317"
-generated_at: "2026-12-27T14:21:20.636Z"
+generated_at: "2026-12-27T14:22:41.985Z"
 status: "active"
 ---
 

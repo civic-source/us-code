@@ -3,9 +3,9 @@ title: "Section 3622 - Repealed. Pub. L. 105–362, title XIV, § 1401(c), Nov. 
 usc_title: 19
 usc_section: "3622"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3622"
-generated_at: "2026-12-27T14:20:44.145Z"
+generated_at: "2026-12-27T14:22:01.021Z"
 status: "repealed"
 ---
 

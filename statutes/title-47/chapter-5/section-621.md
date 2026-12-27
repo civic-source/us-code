@@ -3,9 +3,9 @@ title: "Section 621 - Rulemaking on loud commercials required"
 usc_title: 47
 usc_section: "621"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 621"
-generated_at: "2026-12-27T14:21:18.042Z"
+generated_at: "2026-12-27T14:22:39.404Z"
 status: "active"
 ---
 

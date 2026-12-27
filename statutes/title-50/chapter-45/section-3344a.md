@@ -3,9 +3,9 @@ title: "Section 3344a - Training to promote sensible classification"
 usc_title: 50
 usc_section: "3344a"
 chapter: 45
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3344a"
-generated_at: "2026-12-27T14:21:21.682Z"
+generated_at: "2026-12-27T14:22:38.855Z"
 status: "active"
 ---
 

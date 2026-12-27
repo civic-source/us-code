@@ -3,9 +3,9 @@ title: "Section 157 - Investments of stock required by treaties"
 usc_title: 25
 usc_section: "157"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 157"
-generated_at: "2026-12-27T14:20:50.406Z"
+generated_at: "2026-12-27T14:22:07.120Z"
 status: "active"
 ---
 

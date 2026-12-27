@@ -3,9 +3,9 @@ title: "Section 2904 - National Climate Program"
 usc_title: 15
 usc_section: "2904"
 chapter: 56
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 2904"
-generated_at: "2026-12-27T14:20:39.419Z"
+generated_at: "2026-12-27T14:21:58.739Z"
 status: "active"
 ---
 

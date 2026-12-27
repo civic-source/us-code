@@ -3,9 +3,9 @@ title: "Section 763c - Space segment capacity of the GMDSS"
 usc_title: 47
 usc_section: "763c"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 763c"
-generated_at: "2026-12-27T14:21:18.046Z"
+generated_at: "2026-12-27T14:22:39.408Z"
 status: "active"
 ---
 

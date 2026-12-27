@@ -3,9 +3,9 @@ title: "Section 14511 - Appalachian regional energy hub initiative"
 usc_title: 40
 usc_section: "14511"
 chapter: 145
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 14511"
-generated_at: "2026-12-27T14:21:05.649Z"
+generated_at: "2026-12-27T14:22:24.637Z"
 status: "active"
 ---
 

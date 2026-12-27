@@ -3,9 +3,9 @@ title: "Section 15501 - Standards for pipeline rates, classifications, through r
 usc_title: 49
 usc_section: "15501"
 chapter: 155
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "49 U.S.C. § 15501"
-generated_at: "2026-12-27T14:21:20.286Z"
+generated_at: "2026-12-27T14:22:41.627Z"
 status: "active"
 ---
 

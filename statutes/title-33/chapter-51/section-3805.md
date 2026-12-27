@@ -3,9 +3,9 @@ title: "Section 3805 - Utilization of personnel, facilities or equipment of othe
 usc_title: 33
 usc_section: "3805"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 3805"
-generated_at: "2026-12-27T14:21:00.939Z"
+generated_at: "2026-12-27T14:22:19.651Z"
 status: "active"
 ---
 

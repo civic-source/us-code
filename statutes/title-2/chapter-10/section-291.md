@@ -3,9 +3,9 @@ title: "Section 291 - Congressional declaration of purpose"
 usc_title: 2
 usc_section: "291"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 291"
-generated_at: "2026-12-27T14:20:26.966Z"
+generated_at: "2026-12-27T14:21:45.073Z"
 status: "active"
 ---
 

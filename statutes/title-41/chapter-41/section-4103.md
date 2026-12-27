@@ -3,9 +3,9 @@ title: "Section 4103 - General authority"
 usc_title: 41
 usc_section: "4103"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "41 U.S.C. § 4103"
-generated_at: "2026-12-27T14:21:07.121Z"
+generated_at: "2026-12-27T14:22:28.307Z"
 status: "active"
 ---
 

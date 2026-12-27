@@ -3,9 +3,9 @@ title: "Section 9803 - Restrictions"
 usc_title: 5
 usc_section: "9803"
 chapter: 98
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9803"
-generated_at: "2026-12-27T14:20:28.344Z"
+generated_at: "2026-12-27T14:21:46.457Z"
 status: "active"
 ---
 

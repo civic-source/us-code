@@ -3,9 +3,9 @@ title: "Section 5334 - Training regarding anti-money laundering and countering t
 usc_title: 31
 usc_section: "5334"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 5334"
-generated_at: "2026-12-27T14:21:01.566Z"
+generated_at: "2026-12-27T14:22:18.815Z"
 status: "active"
 ---
 

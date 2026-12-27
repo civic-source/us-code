@@ -3,9 +3,9 @@ title: "Section 12312 - Active duty agreements: release from duty"
 usc_title: 10
 usc_section: "12312"
 chapter: 1209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 12312"
-generated_at: "2026-12-27T14:20:35.896Z"
+generated_at: "2026-12-27T14:21:53.889Z"
 status: "active"
 ---
 

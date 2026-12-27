@@ -3,9 +3,9 @@ title: "Section 9682 - Reorganization plan"
 usc_title: 22
 usc_section: "9682"
 chapter: 103
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9682"
-generated_at: "2026-12-27T14:20:52.528Z"
+generated_at: "2026-12-27T14:22:10.372Z"
 status: "active"
 ---
 

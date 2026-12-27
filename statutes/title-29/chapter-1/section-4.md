@@ -3,9 +3,9 @@ title: "Section 4 - Duties of Commissioner in general"
 usc_title: 29
 usc_section: "4"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 4"
-generated_at: "2026-12-27T14:20:55.128Z"
+generated_at: "2026-12-27T14:22:13.174Z"
 status: "active"
 ---
 

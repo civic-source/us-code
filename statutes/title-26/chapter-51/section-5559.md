@@ -3,9 +3,9 @@ title: "Section 5559 - Determinations"
 usc_title: 26
 usc_section: "5559"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5559"
-generated_at: "2026-12-27T14:20:58.487Z"
+generated_at: "2026-12-27T14:22:16.611Z"
 status: "active"
 ---
 

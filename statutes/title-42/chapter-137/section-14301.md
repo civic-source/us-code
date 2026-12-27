@@ -3,9 +3,9 @@ title: "Section 14301 - Findings"
 usc_title: 42
 usc_section: "14301"
 chapter: 137
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14301"
-generated_at: "2026-12-27T14:21:15.044Z"
+generated_at: "2026-12-27T14:22:36.365Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 43 - Enhanced oil recovery credit"
 usc_title: 26
 usc_section: "43"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 43"
-generated_at: "2026-12-27T14:20:57.632Z"
+generated_at: "2026-12-27T14:22:15.729Z"
 status: "active"
 ---
 

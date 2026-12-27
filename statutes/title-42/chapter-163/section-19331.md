@@ -3,9 +3,9 @@ title: "Section 19331 - Microelectronics research for energy innovation"
 usc_title: 42
 usc_section: "19331"
 chapter: 163
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19331"
-generated_at: "2026-12-27T14:21:15.204Z"
+generated_at: "2026-12-27T14:22:36.528Z"
 status: "active"
 ---
 

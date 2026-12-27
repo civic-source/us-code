@@ -3,9 +3,9 @@ title: "Section 1534 - State, local, and tribal government input"
 usc_title: 2
 usc_section: "1534"
 chapter: 25
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1534"
-generated_at: "2026-12-27T14:20:27.034Z"
+generated_at: "2026-12-27T14:21:45.133Z"
 status: "active"
 ---
 

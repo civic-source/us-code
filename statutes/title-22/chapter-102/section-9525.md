@@ -3,9 +3,9 @@ title: "Section 9525 - Imposition of sanctions with respect to persons engaging 
 usc_title: 22
 usc_section: "9525"
 chapter: 102
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 9525"
-generated_at: "2026-12-27T14:20:52.518Z"
+generated_at: "2026-12-27T14:22:10.363Z"
 status: "active"
 ---
 

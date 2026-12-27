@@ -3,9 +3,9 @@ title: "Section 376 - Examination of sea food on request of packer; marking food
 usc_title: 21
 usc_section: "376"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 376"
-generated_at: "2026-12-27T14:20:49.417Z"
+generated_at: "2026-12-27T14:22:08.328Z"
 status: "active"
 ---
 

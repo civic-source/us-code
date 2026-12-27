@@ -3,9 +3,9 @@ title: "Section 4514 - Authority to require reports by regulated entities"
 usc_title: 12
 usc_section: "4514"
 chapter: 46
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 4514"
-generated_at: "2026-12-27T14:20:41.025Z"
+generated_at: "2026-12-27T14:21:57.126Z"
 status: "active"
 ---
 

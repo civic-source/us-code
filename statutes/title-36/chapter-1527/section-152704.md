@@ -3,9 +3,9 @@ title: "Section 152704 - Membership"
 usc_title: 36
 usc_section: "152704"
 chapter: 1527
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 152704"
-generated_at: "2026-12-27T14:21:03.937Z"
+generated_at: "2026-12-27T14:22:21.771Z"
 status: "active"
 ---
 

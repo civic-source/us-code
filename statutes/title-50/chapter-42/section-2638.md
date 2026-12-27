@@ -3,9 +3,9 @@ title: "Section 2638 - Repealed. Pub. L. 117–263, div. C, title XXXI, § 3132(
 usc_title: 50
 usc_section: "2638"
 chapter: 42
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 2638"
-generated_at: "2026-12-27T14:21:21.597Z"
+generated_at: "2026-12-27T14:22:38.766Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12121 - Small passenger vessels and uninspected passenger vessel
 usc_title: 46
 usc_section: "12121"
 chapter: 121
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 12121"
-generated_at: "2026-12-27T14:21:18.913Z"
+generated_at: "2026-12-27T14:22:40.222Z"
 status: "active"
 ---
 

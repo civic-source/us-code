@@ -3,9 +3,9 @@ title: "Section 6215 - Major fuel burning stationary source"
 usc_title: 42
 usc_section: "6215"
 chapter: 77
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6215"
-generated_at: "2026-12-27T14:21:14.566Z"
+generated_at: "2026-12-27T14:22:35.893Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - Safeguarding and elimination of conventional arms"
 usc_title: 22
 usc_section: "6"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6"
-generated_at: "2026-12-27T14:20:52.123Z"
+generated_at: "2026-12-27T14:22:09.989Z"
 status: "active"
 ---
 

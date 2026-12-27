@@ -3,9 +3,9 @@ title: "Section 1881d - Effective date"
 usc_title: 2
 usc_section: "1881d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1881d"
-generated_at: "2026-12-27T14:20:27.047Z"
+generated_at: "2026-12-27T14:21:45.149Z"
 status: "active"
 ---
 

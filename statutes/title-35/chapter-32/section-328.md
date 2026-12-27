@@ -3,9 +3,9 @@ title: "Section 328 - Decision of the Board"
 usc_title: 35
 usc_section: "328"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "35 U.S.C. § 328"
-generated_at: "2026-12-27T14:21:00.133Z"
+generated_at: "2026-12-27T14:22:18.183Z"
 status: "active"
 ---
 

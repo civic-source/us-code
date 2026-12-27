@@ -3,9 +3,9 @@ title: "Section 40111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "40111"
 chapter: 401
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 40111"
-generated_at: "2026-12-27T14:21:03.880Z"
+generated_at: "2026-12-27T14:22:21.714Z"
 status: "active"
 ---
 

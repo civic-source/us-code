@@ -3,9 +3,9 @@ title: "Section 13d - Limits on use of appropriated funds by Bureau for general 
 usc_title: 25
 usc_section: "13d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 13d"
-generated_at: "2026-12-27T14:20:50.398Z"
+generated_at: "2026-12-27T14:22:07.107Z"
 status: "active"
 ---
 

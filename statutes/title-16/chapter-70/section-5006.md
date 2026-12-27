@@ -3,9 +3,9 @@ title: "Section 5006 - Administration and enforcement of Convention"
 usc_title: 16
 usc_section: "5006"
 chapter: 70
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 5006"
-generated_at: "2026-12-27T14:20:46.058Z"
+generated_at: "2026-12-27T14:22:05.278Z"
 status: "active"
 ---
 

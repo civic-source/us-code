@@ -3,9 +3,9 @@ title: "Section 1202 - Term of office; filling vacancies; removal"
 usc_title: 5
 usc_section: "1202"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1202"
-generated_at: "2026-12-27T14:20:27.994Z"
+generated_at: "2026-12-27T14:21:46.118Z"
 status: "active"
 ---
 

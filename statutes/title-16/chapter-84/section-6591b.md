@@ -3,9 +3,9 @@ title: "Section 6591b - Administrative review"
 usc_title: 16
 usc_section: "6591b"
 chapter: 84
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6591b"
-generated_at: "2026-12-27T14:20:46.085Z"
+generated_at: "2026-12-27T14:22:05.301Z"
 status: "active"
 ---
 

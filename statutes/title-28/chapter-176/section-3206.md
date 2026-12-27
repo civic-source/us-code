@@ -3,9 +3,9 @@ title: "Section 3206 - Discharge"
 usc_title: 28
 usc_section: "3206"
 chapter: 176
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 3206"
-generated_at: "2026-12-27T14:20:54.332Z"
+generated_at: "2026-12-27T14:22:12.506Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5122 - Recordkeeping by retail dealers"
 usc_title: 26
 usc_section: "5122"
 chapter: 51
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 5122"
-generated_at: "2026-12-27T14:20:58.470Z"
+generated_at: "2026-12-27T14:22:16.593Z"
 status: "active"
 ---
 

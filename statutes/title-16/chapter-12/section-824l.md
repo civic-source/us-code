@@ -3,9 +3,9 @@ title: "Section 824l - Information requirements"
 usc_title: 16
 usc_section: "824l"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 824l"
-generated_at: "2026-12-27T14:20:45.778Z"
+generated_at: "2026-12-27T14:22:04.970Z"
 status: "active"
 ---
 

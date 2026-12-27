@@ -3,9 +3,9 @@ title: "Section 8038 - Director for Expeditionary Warfare"
 usc_title: 10
 usc_section: "8038"
 chapter: 805
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 8038"
-generated_at: "2026-12-27T14:20:35.709Z"
+generated_at: "2026-12-27T14:21:53.708Z"
 status: "active"
 ---
 

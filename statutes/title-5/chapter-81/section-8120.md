@@ -3,9 +3,9 @@ title: "Section 8120 - Report of injury"
 usc_title: 5
 usc_section: "8120"
 chapter: 81
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 8120"
-generated_at: "2026-12-27T14:20:28.223Z"
+generated_at: "2026-12-27T14:21:46.343Z"
 status: "active"
 ---
 

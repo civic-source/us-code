@@ -3,9 +3,9 @@ title: "Section 371 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [t
 usc_title: 20
 usc_section: "371"
 chapter: 16
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 371"
-generated_at: "2026-12-27T14:20:47.024Z"
+generated_at: "2026-12-27T14:22:02.924Z"
 status: "repealed"
 ---
 

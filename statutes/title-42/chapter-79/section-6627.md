@@ -3,9 +3,9 @@ title: "Section 6627 - Federally-funded research with enhanced pathogens of pand
 usc_title: 42
 usc_section: "6627"
 chapter: 79
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 6627"
-generated_at: "2026-12-27T14:21:14.617Z"
+generated_at: "2026-12-27T14:22:35.945Z"
 status: "active"
 ---
 

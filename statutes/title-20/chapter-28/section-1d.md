@@ -3,9 +3,9 @@ title: "Section 1d - Repealed. Pub. L. 102–325, title IV, § 402(a)(1), July 2
 usc_title: 20
 usc_section: "1d"
 chapter: 28
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 1d"
-generated_at: "2026-12-27T14:20:47.101Z"
+generated_at: "2026-12-27T14:22:02.999Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 228 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 27
 usc_section: "228"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "27 U.S.C. § 228"
-generated_at: "2026-12-27T14:20:54.376Z"
+generated_at: "2026-12-27T14:22:11.562Z"
 status: "repealed"
 ---
 

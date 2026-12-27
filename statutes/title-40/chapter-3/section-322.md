@@ -3,9 +3,9 @@ title: "Section 322 - Repealed. Pub. L. 109–313, § 3(h)(1), Oct. 6, 2006, 120
 usc_title: 40
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 322"
-generated_at: "2026-12-27T14:21:05.558Z"
+generated_at: "2026-12-27T14:22:24.541Z"
 status: "repealed"
 ---
 

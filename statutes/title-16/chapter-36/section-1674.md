@@ -3,9 +3,9 @@ title: "Section 1674 - Renewable Resources Extension Program plan"
 usc_title: 16
 usc_section: "1674"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1674"
-generated_at: "2026-12-27T14:20:45.923Z"
+generated_at: "2026-12-27T14:22:05.119Z"
 status: "active"
 ---
 

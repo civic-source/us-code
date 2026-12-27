@@ -3,9 +3,9 @@ title: "Section 7308 - Able seamen—limited"
 usc_title: 46
 usc_section: "7308"
 chapter: 73
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 7308"
-generated_at: "2026-12-27T14:21:18.882Z"
+generated_at: "2026-12-27T14:22:40.194Z"
 status: "active"
 ---
 

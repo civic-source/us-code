@@ -3,9 +3,9 @@ title: "Section 1367 - Interference with the operation of a satellite"
 usc_title: 18
 usc_section: "1367"
 chapter: 65
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 1367"
-generated_at: "2026-12-27T14:20:42.934Z"
+generated_at: "2026-12-27T14:22:01.723Z"
 status: "active"
 ---
 

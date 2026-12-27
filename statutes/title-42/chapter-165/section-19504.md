@@ -3,9 +3,9 @@ title: "Section 19504 - Grants for planning and implementation associated with a
 usc_title: 42
 usc_section: "19504"
 chapter: 165
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19504"
-generated_at: "2026-12-27T14:21:15.206Z"
+generated_at: "2026-12-27T14:22:36.531Z"
 status: "active"
 ---
 

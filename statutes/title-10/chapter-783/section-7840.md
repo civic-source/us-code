@@ -3,9 +3,9 @@ title: "Section 7840 - Final settlement of officer’s accounts"
 usc_title: 10
 usc_section: "7840"
 chapter: 783
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7840"
-generated_at: "2026-12-27T14:20:35.702Z"
+generated_at: "2026-12-27T14:21:53.699Z"
 status: "active"
 ---
 

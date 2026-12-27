@@ -3,9 +3,9 @@ title: "Section 3425 - Office of Educational Technology"
 usc_title: 20
 usc_section: "3425"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 3425"
-generated_at: "2026-12-27T14:20:47.299Z"
+generated_at: "2026-12-27T14:22:03.228Z"
 status: "active"
 ---
 

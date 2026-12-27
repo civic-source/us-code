@@ -3,9 +3,9 @@ title: "Section 102 - Military departments"
 usc_title: 5
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 102"
-generated_at: "2026-12-27T14:20:27.914Z"
+generated_at: "2026-12-27T14:21:46.032Z"
 status: "active"
 ---
 

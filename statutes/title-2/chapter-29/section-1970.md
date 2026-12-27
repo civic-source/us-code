@@ -3,9 +3,9 @@ title: "Section 1970 - Assistance by Executive departments and agencies"
 usc_title: 2
 usc_section: "1970"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1970"
-generated_at: "2026-12-27T14:20:27.056Z"
+generated_at: "2026-12-27T14:21:45.157Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 641 - Repealed. Pub. L. 96–73, title I, § 111(b), Sept. 29, 1
 usc_title: 45
 usc_section: "641"
 chapter: 14
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 641"
-generated_at: "2026-12-27T14:21:16.360Z"
+generated_at: "2026-12-27T14:22:29.250Z"
 status: "repealed"
 ---
 

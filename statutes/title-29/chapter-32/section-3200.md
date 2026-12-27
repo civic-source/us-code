@@ -3,9 +3,9 @@ title: "Section 3200 - Support"
 usc_title: 29
 usc_section: "3200"
 chapter: 32
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3200"
-generated_at: "2026-12-27T14:20:55.364Z"
+generated_at: "2026-12-27T14:22:13.429Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 395 - Death of contestant"
 usc_title: 2
 usc_section: "395"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 395"
-generated_at: "2026-12-27T14:20:26.972Z"
+generated_at: "2026-12-27T14:21:45.079Z"
 status: "active"
 ---
 

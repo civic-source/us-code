@@ -3,9 +3,9 @@ title: "Section 1639d - Escrow or impound accounts relating to certain consumer 
 usc_title: 15
 usc_section: "1639d"
 chapter: 41
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1639d"
-generated_at: "2026-12-27T14:20:39.316Z"
+generated_at: "2026-12-27T14:21:58.638Z"
 status: "active"
 ---
 

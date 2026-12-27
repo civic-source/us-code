@@ -3,9 +3,9 @@ title: "Section 3316 - Severability"
 usc_title: 22
 usc_section: "3316"
 chapter: 48
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3316"
-generated_at: "2026-12-27T14:20:52.284Z"
+generated_at: "2026-12-27T14:22:10.133Z"
 status: "active"
 ---
 

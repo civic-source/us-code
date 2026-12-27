@@ -3,9 +3,9 @@ title: "Section 965 - Brookwood-Sago Mine Safety Grants"
 usc_title: 30
 usc_section: "965"
 chapter: 22
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 965"
-generated_at: "2026-12-27T14:20:54.621Z"
+generated_at: "2026-12-27T14:22:11.955Z"
 status: "active"
 ---
 

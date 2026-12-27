@@ -3,9 +3,9 @@ title: "Section 974 - Military musical units and musicians: performance policies
 usc_title: 10
 usc_section: "974"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 974"
-generated_at: "2026-12-27T14:20:35.009Z"
+generated_at: "2026-12-27T14:21:53.028Z"
 status: "active"
 ---
 

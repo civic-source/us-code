@@ -3,9 +3,9 @@ title: "Section 2295 - Compilation of laws; annual reports"
 usc_title: 33
 usc_section: "2295"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2295"
-generated_at: "2026-12-27T14:21:00.887Z"
+generated_at: "2026-12-27T14:22:19.596Z"
 status: "active"
 ---
 

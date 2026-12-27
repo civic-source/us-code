@@ -3,9 +3,9 @@ title: "Section 18102 - Federal telecommunications system"
 usc_title: 40
 usc_section: "18102"
 chapter: 181
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "40 U.S.C. § 18102"
-generated_at: "2026-12-27T14:21:05.659Z"
+generated_at: "2026-12-27T14:22:24.648Z"
 status: "active"
 ---
 

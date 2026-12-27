@@ -3,9 +3,9 @@ title: "Section 3402 - Access to financial records by Government authorities pro
 usc_title: 12
 usc_section: "3402"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3402"
-generated_at: "2026-12-27T14:20:40.997Z"
+generated_at: "2026-12-27T14:21:57.098Z"
 status: "active"
 ---
 

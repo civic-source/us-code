@@ -3,9 +3,9 @@ title: "Section 4634 - Agency coordination"
 usc_title: 42
 usc_section: "4634"
 chapter: 61
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 4634"
-generated_at: "2026-12-27T14:21:14.444Z"
+generated_at: "2026-12-27T14:22:35.768Z"
 status: "active"
 ---
 

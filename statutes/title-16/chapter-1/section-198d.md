@@ -3,9 +3,9 @@ title: "Section 198d - Forfeiture of property used in commission of offenses"
 usc_title: 16
 usc_section: "198d"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 198d"
-generated_at: "2026-12-27T14:20:45.436Z"
+generated_at: "2026-12-27T14:22:04.625Z"
 status: "active"
 ---
 

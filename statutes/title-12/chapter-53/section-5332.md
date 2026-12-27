@@ -3,9 +3,9 @@ title: "Section 5332 - GAO audit of Council"
 usc_title: 12
 usc_section: "5332"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 5332"
-generated_at: "2026-12-27T14:20:41.066Z"
+generated_at: "2026-12-27T14:21:57.168Z"
 status: "active"
 ---
 

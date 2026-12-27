@@ -3,9 +3,9 @@ title: "Section 3316 - Preference eligibles; reinstatement"
 usc_title: 5
 usc_section: "3316"
 chapter: 33
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 3316"
-generated_at: "2026-12-27T14:20:28.039Z"
+generated_at: "2026-12-27T14:21:46.157Z"
 status: "active"
 ---
 

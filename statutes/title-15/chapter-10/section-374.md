@@ -3,9 +3,9 @@ title: "Section 374 - Omitted"
 usc_title: 15
 usc_section: "374"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 374"
-generated_at: "2026-12-27T14:20:39.112Z"
+generated_at: "2026-12-27T14:21:58.446Z"
 status: "omitted"
 ---
 

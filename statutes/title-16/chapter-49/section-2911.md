@@ -3,9 +3,9 @@ title: "Section 2911 - Study on most equitable and effective mechanism for fundi
 usc_title: 16
 usc_section: "2911"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 2911"
-generated_at: "2026-12-27T14:20:45.986Z"
+generated_at: "2026-12-27T14:22:05.201Z"
 status: "active"
 ---
 

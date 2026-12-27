@@ -3,9 +3,9 @@ title: "Section 982 - Management of Corporation; appointment of Administrator; t
 usc_title: 33
 usc_section: "982"
 chapter: 19
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 982"
-generated_at: "2026-12-27T14:21:00.770Z"
+generated_at: "2026-12-27T14:22:19.460Z"
 status: "active"
 ---
 

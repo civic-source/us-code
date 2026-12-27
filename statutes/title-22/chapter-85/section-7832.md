@@ -3,9 +3,9 @@ title: "Section 7832 - Assistance provided inside North Korea"
 usc_title: 22
 usc_section: "7832"
 chapter: 85
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7832"
-generated_at: "2026-12-27T14:20:52.458Z"
+generated_at: "2026-12-27T14:22:10.307Z"
 status: "active"
 ---
 

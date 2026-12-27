@@ -3,9 +3,9 @@ title: "Section 10309 - New spending authority; amounts provided in advance"
 usc_title: 42
 usc_section: "10309"
 chapter: 109
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10309"
-generated_at: "2026-12-27T14:21:14.897Z"
+generated_at: "2026-12-27T14:22:36.215Z"
 status: "active"
 ---
 

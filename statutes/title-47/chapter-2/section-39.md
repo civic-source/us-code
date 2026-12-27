@@ -3,9 +3,9 @@ title: "Section 39 - Amendment, modification, etc., of rights granted"
 usc_title: 47
 usc_section: "39"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 39"
-generated_at: "2026-12-27T14:21:17.953Z"
+generated_at: "2026-12-27T14:22:39.314Z"
 status: "active"
 ---
 

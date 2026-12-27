@@ -3,9 +3,9 @@ title: "Section 31323 - Disclosing and incurring obligations before executing pr
 usc_title: 46
 usc_section: "31323"
 chapter: 313
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "46 U.S.C. § 31323"
-generated_at: "2026-12-27T14:21:18.935Z"
+generated_at: "2026-12-27T14:22:40.247Z"
 status: "active"
 ---
 

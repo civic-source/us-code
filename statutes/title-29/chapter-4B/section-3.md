@@ -3,9 +3,9 @@ title: "Section 3 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat.
 usc_title: 29
 usc_section: "3"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 3"
-generated_at: "2026-12-27T14:20:55.133Z"
+generated_at: "2026-12-27T14:22:13.186Z"
 status: "repealed"
 ---
 

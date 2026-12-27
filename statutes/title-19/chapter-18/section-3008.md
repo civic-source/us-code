@@ -3,9 +3,9 @@ title: "Section 3008 - Import and export statistics"
 usc_title: 19
 usc_section: "3008"
 chapter: 18
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 3008"
-generated_at: "2026-12-27T14:20:44.129Z"
+generated_at: "2026-12-27T14:22:01.003Z"
 status: "active"
 ---
 

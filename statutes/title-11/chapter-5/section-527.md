@@ -3,9 +3,9 @@ title: "Section 527 - Disclosures"
 usc_title: 11
 usc_section: "527"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "11 U.S.C. § 527"
-generated_at: "2026-12-27T14:20:37.428Z"
+generated_at: "2026-12-27T14:21:55.711Z"
 status: "active"
 ---
 

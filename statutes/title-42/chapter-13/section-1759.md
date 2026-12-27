@@ -3,9 +3,9 @@ title: "Section 1759 - Direct disbursement to schools by Secretary"
 usc_title: 42
 usc_section: "1759"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1759"
-generated_at: "2026-12-27T14:21:14.104Z"
+generated_at: "2026-12-27T14:22:35.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12 - Notice of motions to vacate or modify; service; stay of pro
 usc_title: 9
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "9 U.S.C. § 12"
-generated_at: "2026-12-27T14:20:32.288Z"
+generated_at: "2026-12-27T14:21:47.609Z"
 status: "active"
 ---
 

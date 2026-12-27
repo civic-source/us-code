@@ -3,9 +3,9 @@ title: "Section 109 - New Hampshire"
 usc_title: 28
 usc_section: "109"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "28 U.S.C. § 109"
-generated_at: "2026-12-27T14:20:54.140Z"
+generated_at: "2026-12-27T14:22:12.321Z"
 status: "active"
 ---
 

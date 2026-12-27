@@ -3,9 +3,9 @@ title: "Section 1730d - Repealed. Pub. L. 101–73, title IV, § 407, Aug. 9, 19
 usc_title: 12
 usc_section: "1730d"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 1730d"
-generated_at: "2026-12-27T14:20:40.795Z"
+generated_at: "2026-12-27T14:21:56.900Z"
 status: "repealed"
 ---
 

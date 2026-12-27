@@ -3,9 +3,9 @@ title: "Section 2128 - Loans, commitments, and technical and financial assistanc
 usc_title: 12
 usc_section: "2128"
 chapter: 23
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 2128"
-generated_at: "2026-12-27T14:20:40.924Z"
+generated_at: "2026-12-27T14:21:57.044Z"
 status: "active"
 ---
 

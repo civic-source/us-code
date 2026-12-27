@@ -3,9 +3,9 @@ title: "Section 195b - Fees for witnesses requested to appear before Majority Po
 usc_title: 2
 usc_section: "195b"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 195b"
-generated_at: "2026-12-27T14:20:26.961Z"
+generated_at: "2026-12-27T14:21:45.064Z"
 status: "active"
 ---
 

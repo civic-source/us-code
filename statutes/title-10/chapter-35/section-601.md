@@ -3,9 +3,9 @@ title: "Section 601 - Positions of importance and responsibility: generals and l
 usc_title: 10
 usc_section: "601"
 chapter: 35
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 601"
-generated_at: "2026-12-27T14:20:34.907Z"
+generated_at: "2026-12-27T14:21:52.932Z"
 status: "active"
 ---
 

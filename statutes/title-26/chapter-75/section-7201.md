@@ -3,9 +3,9 @@ title: "Section 7201 - Attempt to evade or defeat tax"
 usc_title: 26
 usc_section: "7201"
 chapter: 75
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 7201"
-generated_at: "2026-12-27T14:20:58.660Z"
+generated_at: "2026-12-27T14:22:16.790Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1441 - State and Local Implementation Fund"
 usc_title: 47
 usc_section: "1441"
 chapter: 13
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 1441"
-generated_at: "2026-12-27T14:21:18.067Z"
+generated_at: "2026-12-27T14:22:39.430Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11346 - Program guidelines"
 usc_title: 42
 usc_section: "11346"
 chapter: 119
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11346"
-generated_at: "2026-12-27T14:21:14.923Z"
+generated_at: "2026-12-27T14:22:36.242Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7003 - United States representation on the scientific review gro
 usc_title: 16
 usc_section: "7003"
 chapter: 89
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 7003"
-generated_at: "2026-12-27T14:20:46.103Z"
+generated_at: "2026-12-27T14:22:05.316Z"
 status: "active"
 ---
 

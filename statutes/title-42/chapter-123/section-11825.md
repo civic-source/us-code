@@ -3,9 +3,9 @@ title: "Section 11825 - Review of applications"
 usc_title: 42
 usc_section: "11825"
 chapter: 123
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11825"
-generated_at: "2026-12-27T14:21:14.942Z"
+generated_at: "2026-12-27T14:22:36.262Z"
 status: "active"
 ---
 

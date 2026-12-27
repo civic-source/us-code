@@ -3,9 +3,9 @@ title: "Section 9811 - Standards relating to benefits for mothers and newborns"
 usc_title: 26
 usc_section: "9811"
 chapter: 100
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9811"
-generated_at: "2026-12-27T14:20:58.752Z"
+generated_at: "2026-12-27T14:22:16.883Z"
 status: "active"
 ---
 

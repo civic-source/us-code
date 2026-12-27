@@ -3,9 +3,9 @@ title: "Section 1008 - Establishment and purpose of advisory committees"
 usc_title: 5
 usc_section: "1008"
 chapter: 10
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 1008"
-generated_at: "2026-12-27T14:20:27.987Z"
+generated_at: "2026-12-27T14:21:46.112Z"
 status: "active"
 ---
 

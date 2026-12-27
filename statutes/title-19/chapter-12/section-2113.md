@@ -3,9 +3,9 @@ title: "Section 2113 - Overall negotiating objective"
 usc_title: 19
 usc_section: "2113"
 chapter: 12
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2113"
-generated_at: "2026-12-27T14:20:44.039Z"
+generated_at: "2026-12-27T14:22:00.920Z"
 status: "active"
 ---
 

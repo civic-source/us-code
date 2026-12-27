@@ -3,9 +3,9 @@ title: "Section 2903 - Implementation of trade agreements"
 usc_title: 19
 usc_section: "2903"
 chapter: 17
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 2903"
-generated_at: "2026-12-27T14:20:44.127Z"
+generated_at: "2026-12-27T14:22:01.001Z"
 status: "active"
 ---
 

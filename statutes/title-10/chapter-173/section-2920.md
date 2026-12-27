@@ -3,9 +3,9 @@ title: "Section 2920 - Energy resilience and energy security measures on militar
 usc_title: 10
 usc_section: "2920"
 chapter: 173
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 2920"
-generated_at: "2026-12-27T14:20:35.462Z"
+generated_at: "2026-12-27T14:21:53.464Z"
 status: "active"
 ---
 

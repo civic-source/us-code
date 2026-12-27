@@ -3,9 +3,9 @@ title: "Section 3003 - Mail bearing a fictitious name or address"
 usc_title: 39
 usc_section: "3003"
 chapter: 30
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3003"
-generated_at: "2026-12-27T14:21:05.303Z"
+generated_at: "2026-12-27T14:22:24.271Z"
 status: "active"
 ---
 

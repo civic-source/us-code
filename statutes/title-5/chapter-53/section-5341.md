@@ -3,9 +3,9 @@ title: "Section 5341 - Policy"
 usc_title: 5
 usc_section: "5341"
 chapter: 53
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 5341"
-generated_at: "2026-12-27T14:20:28.114Z"
+generated_at: "2026-12-27T14:21:46.233Z"
 status: "active"
 ---
 

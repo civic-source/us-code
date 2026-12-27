@@ -3,9 +3,9 @@ title: "Section 8109 - Repealed. Pub. L. 115–334, title IX, § 9008, Dec. 20, 
 usc_title: 7
 usc_section: "8109"
 chapter: 107
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 8109"
-generated_at: "2026-12-27T14:20:32.114Z"
+generated_at: "2026-12-27T14:21:49.706Z"
 status: "repealed"
 ---
 

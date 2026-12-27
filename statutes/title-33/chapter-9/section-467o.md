@@ -3,9 +3,9 @@ title: "Section 467o - Repealed. Pub. L. 118–272, div. A, title I, § 1132(e),
 usc_title: 33
 usc_section: "467o"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 467o"
-generated_at: "2026-12-27T14:21:00.710Z"
+generated_at: "2026-12-27T14:22:19.397Z"
 status: "repealed"
 ---
 

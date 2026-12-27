@@ -3,9 +3,9 @@ title: "Section 116 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(13),
 usc_title: 8
 usc_section: "116"
 chapter: 6
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "8 U.S.C. § 116"
-generated_at: "2026-12-27T14:20:30.255Z"
+generated_at: "2026-12-27T14:21:50.303Z"
 status: "repealed"
 ---
 

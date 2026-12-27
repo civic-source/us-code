@@ -3,9 +3,9 @@ title: "Section 3816 - Utilization of industry"
 usc_title: 50
 usc_section: "3816"
 chapter: 49
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "50 U.S.C. § 3816"
-generated_at: "2026-12-27T14:21:21.724Z"
+generated_at: "2026-12-27T14:22:38.898Z"
 status: "active"
 ---
 

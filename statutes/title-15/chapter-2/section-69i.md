@@ -3,9 +3,9 @@ title: "Section 69i - Criminal penalty"
 usc_title: 15
 usc_section: "69i"
 chapter: 2
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 69i"
-generated_at: "2026-12-27T14:20:38.971Z"
+generated_at: "2026-12-27T14:21:58.305Z"
 status: "active"
 ---
 

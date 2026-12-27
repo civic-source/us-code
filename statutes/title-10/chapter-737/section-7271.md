@@ -3,9 +3,9 @@ title: "Section 7271 - Medal of honor: award"
 usc_title: 10
 usc_section: "7271"
 chapter: 737
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 7271"
-generated_at: "2026-12-27T14:20:35.660Z"
+generated_at: "2026-12-27T14:21:53.658Z"
 status: "active"
 ---
 

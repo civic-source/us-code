@@ -3,9 +3,9 @@ title: "Section 1966a - Protection of former Speakers of the House of Representa
 usc_title: 2
 usc_section: "1966a"
 chapter: 29
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 1966a"
-generated_at: "2026-12-27T14:20:27.056Z"
+generated_at: "2026-12-27T14:21:45.157Z"
 status: "active"
 ---
 

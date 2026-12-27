@@ -3,9 +3,9 @@ title: "Section 3512 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XIV
 usc_title: 22
 usc_section: "3512"
 chapter: 50
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 3512"
-generated_at: "2026-12-27T14:20:52.289Z"
+generated_at: "2026-12-27T14:22:10.138Z"
 status: "repealed"
 ---
 

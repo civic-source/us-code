@@ -3,9 +3,9 @@ title: "Section 404 - Notice of copyright: Contributions to collective works"
 usc_title: 17
 usc_section: "404"
 chapter: 4
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 404"
-generated_at: "2026-12-27T14:20:43.266Z"
+generated_at: "2026-12-27T14:22:00.192Z"
 status: "active"
 ---
 

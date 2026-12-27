@@ -3,9 +3,9 @@ title: "Section 286ww - Acceptance of amendments to Articles of Agreement of Fun
 usc_title: 22
 usc_section: "286ww"
 chapter: 7
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 286ww"
-generated_at: "2026-12-27T14:20:51.946Z"
+generated_at: "2026-12-27T14:22:09.812Z"
 status: "active"
 ---
 

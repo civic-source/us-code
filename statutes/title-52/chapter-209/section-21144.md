@@ -3,9 +3,9 @@ title: "Section 21144 - Other criminal penalties"
 usc_title: 52
 usc_section: "21144"
 chapter: 209
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "52 U.S.C. § 21144"
-generated_at: "2026-12-27T14:21:23.304Z"
+generated_at: "2026-12-27T14:22:43.890Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10806 - Access to records"
 usc_title: 42
 usc_section: "10806"
 chapter: 114
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10806"
-generated_at: "2026-12-27T14:21:14.910Z"
+generated_at: "2026-12-27T14:22:36.228Z"
 status: "active"
 ---
 

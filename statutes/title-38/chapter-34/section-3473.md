@@ -3,9 +3,9 @@ title: "Section 3473 - Repealed. Pub. L. 102–568, title III, § 313(a)(3)(A), 
 usc_title: 38
 usc_section: "3473"
 chapter: 34
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "38 U.S.C. § 3473"
-generated_at: "2026-12-27T14:21:04.946Z"
+generated_at: "2026-12-27T14:22:23.224Z"
 status: "repealed"
 ---
 

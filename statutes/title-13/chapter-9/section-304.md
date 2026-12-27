@@ -3,9 +3,9 @@ title: "Section 304 - Filing export information, delayed filings, penalties for 
 usc_title: 13
 usc_section: "304"
 chapter: 9
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 304"
-generated_at: "2026-12-27T14:20:37.227Z"
+generated_at: "2026-12-27T14:21:55.510Z"
 status: "active"
 ---
 

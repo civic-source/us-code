@@ -3,9 +3,9 @@ title: "Section 184 - Rights of children born of marriages between white men and
 usc_title: 25
 usc_section: "184"
 chapter: 5
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 184"
-generated_at: "2026-12-27T14:20:50.407Z"
+generated_at: "2026-12-27T14:22:07.122Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 213 - Royalties for use of deposits of silica, limestone, or oth
 usc_title: 30
 usc_section: "213"
 chapter: 3
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 213"
-generated_at: "2026-12-27T14:20:54.588Z"
+generated_at: "2026-12-27T14:22:11.923Z"
 status: "active"
 ---
 

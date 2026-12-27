@@ -3,9 +3,9 @@ title: "Section 2332 - Shoreline and riverine protection and restoration"
 usc_title: 33
 usc_section: "2332"
 chapter: 36
-current_through: "PL 119-149"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2332"
-generated_at: "2026-12-27T14:21:00.899Z"
+generated_at: "2026-12-27T14:22:19.610Z"
 status: "active"
 ---
 
