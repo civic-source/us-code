@@ -3,9 +3,9 @@ title: "Section 2770 - Special instruction at universities"
 usc_title: 14
 usc_section: "2770"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2770"
-generated_at: "2026-12-27T14:21:55.436Z"
+generated_at: "2026-12-27T14:23:17.847Z"
 status: "active"
 ---
 

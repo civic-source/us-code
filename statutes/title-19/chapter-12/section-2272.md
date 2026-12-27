@@ -3,9 +3,9 @@ title: "Section 2272 - Group eligibility requirements"
 usc_title: 19
 usc_section: "2272"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2272"
-generated_at: "2026-12-27T14:22:00.937Z"
+generated_at: "2026-12-27T14:23:23.287Z"
 status: "active"
 ---
 

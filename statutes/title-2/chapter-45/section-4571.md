@@ -3,9 +3,9 @@ title: "Section 4571 - Senate pay adjustments; action by President pro tempore o
 usc_title: 2
 usc_section: "4571"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4571"
-generated_at: "2026-12-27T14:21:45.186Z"
+generated_at: "2026-12-27T14:23:07.405Z"
 status: "active"
 ---
 

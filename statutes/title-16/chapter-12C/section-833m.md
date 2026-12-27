@@ -3,9 +3,9 @@ title: "Section 833m - Determination of compensation for acquisition of Indian l
 usc_title: 16
 usc_section: "833m"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 833m"
-generated_at: "2026-12-27T14:22:04.987Z"
+generated_at: "2026-12-27T14:23:27.154Z"
 status: "active"
 ---
 

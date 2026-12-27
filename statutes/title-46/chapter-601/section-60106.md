@@ -3,9 +3,9 @@ title: "Section 60106 - State inspection laws"
 usc_title: 46
 usc_section: "60106"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 60106"
-generated_at: "2026-12-27T14:22:40.344Z"
+generated_at: "2026-12-27T14:24:00.211Z"
 status: "active"
 ---
 

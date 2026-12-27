@@ -3,9 +3,9 @@ title: "Section 273 - Holders of life or terminable interest"
 usc_title: 26
 usc_section: "273"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 273"
-generated_at: "2026-12-27T14:22:15.976Z"
+generated_at: "2026-12-27T14:23:37.902Z"
 status: "active"
 ---
 

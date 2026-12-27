@@ -3,9 +3,9 @@ title: "Section 313 - Repealed. Aug. 1, 1955, ch. 448, 69 Stat. 434"
 usc_title: 43
 usc_section: "313"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 313"
-generated_at: "2026-12-27T14:22:28.920Z"
+generated_at: "2026-12-27T14:23:55.692Z"
 status: "repealed"
 ---
 

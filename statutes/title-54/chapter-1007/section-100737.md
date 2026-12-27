@@ -3,9 +3,9 @@ title: "Section 100737 - Financial disclosure by officer or employee of Secretar
 usc_title: 54
 usc_section: "100737"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100737"
-generated_at: "2026-12-27T14:22:43.563Z"
+generated_at: "2026-12-27T14:24:02.843Z"
 status: "active"
 ---
 

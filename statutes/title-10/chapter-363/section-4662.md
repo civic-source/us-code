@@ -3,9 +3,9 @@ title: "Section 4662 - Prohibition on the transfer of certain data on employees 
 usc_title: 10
 usc_section: "4662"
 chapter: 363
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4662"
-generated_at: "2026-12-27T14:21:53.576Z"
+generated_at: "2026-12-27T14:23:13.802Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6322 - Leave for jury or witness service; official duty status f
 usc_title: 5
 usc_section: "6322"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6322"
-generated_at: "2026-12-27T14:21:46.306Z"
+generated_at: "2026-12-27T14:23:08.508Z"
 status: "active"
 ---
 

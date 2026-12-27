@@ -3,9 +3,9 @@ title: "Section 328 - Repealed. Pub. L. 114–328, div. A, title VI, § 647(a), 
 usc_title: 37
 usc_section: "328"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 328"
-generated_at: "2026-12-27T14:22:22.071Z"
+generated_at: "2026-12-27T14:23:43.591Z"
 status: "repealed"
 ---
 

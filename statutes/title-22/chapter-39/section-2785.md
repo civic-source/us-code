@@ -3,9 +3,9 @@ title: "Section 2785 - End-use monitoring of defense articles and defense servic
 usc_title: 22
 usc_section: "2785"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2785"
-generated_at: "2026-12-27T14:22:10.113Z"
+generated_at: "2026-12-27T14:23:31.505Z"
 status: "active"
 ---
 

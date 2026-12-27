@@ -3,9 +3,9 @@ title: "Section 800 - Transferred"
 usc_title: 8
 usc_section: "800"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 800"
-generated_at: "2026-12-27T14:21:50.308Z"
+generated_at: "2026-12-27T14:23:10.146Z"
 status: "transferred"
 ---
 

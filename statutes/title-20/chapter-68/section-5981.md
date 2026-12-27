@@ -3,9 +3,9 @@ title: "Section 5981 - Short title"
 usc_title: 20
 usc_section: "5981"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5981"
-generated_at: "2026-12-27T14:22:03.267Z"
+generated_at: "2026-12-27T14:23:25.425Z"
 status: "active"
 ---
 

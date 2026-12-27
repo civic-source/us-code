@@ -3,9 +3,9 @@ title: "Section 203 - Replacing lost standard weights and measures; cost"
 usc_title: 15
 usc_section: "203"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 203"
-generated_at: "2026-12-27T14:21:58.420Z"
+generated_at: "2026-12-27T14:23:20.644Z"
 status: "active"
 ---
 

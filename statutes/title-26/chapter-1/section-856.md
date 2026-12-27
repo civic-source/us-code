@@ -3,9 +3,9 @@ title: "Section 856 - Definition of real estate investment trust"
 usc_title: 26
 usc_section: "856"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 856"
-generated_at: "2026-12-27T14:22:16.239Z"
+generated_at: "2026-12-27T14:23:38.150Z"
 status: "active"
 ---
 

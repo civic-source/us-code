@@ -3,9 +3,9 @@ title: "Section 4952 - Taxes on taxable expenditures"
 usc_title: 26
 usc_section: "4952"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4952"
-generated_at: "2026-12-27T14:22:16.556Z"
+generated_at: "2026-12-27T14:23:38.445Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1864a - Deputy Director of the Foundation"
 usc_title: 42
 usc_section: "1864a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1864a"
-generated_at: "2026-12-27T14:22:35.487Z"
+generated_at: "2026-12-27T14:23:53.362Z"
 status: "active"
 ---
 

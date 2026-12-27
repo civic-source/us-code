@@ -3,9 +3,9 @@ title: "Section 9b - Adult health quality measures"
 usc_title: 42
 usc_section: "9b"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9b"
-generated_at: "2026-12-27T14:22:34.805Z"
+generated_at: "2026-12-27T14:23:52.676Z"
 status: "active"
 ---
 

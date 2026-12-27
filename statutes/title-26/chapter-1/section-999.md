@@ -3,9 +3,9 @@ title: "Section 999 - Reports by taxpayers; determinations"
 usc_title: 26
 usc_section: "999"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 999"
-generated_at: "2026-12-27T14:22:16.314Z"
+generated_at: "2026-12-27T14:23:38.220Z"
 status: "active"
 ---
 

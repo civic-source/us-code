@@ -3,9 +3,9 @@ title: "Section 152 - General duties"
 usc_title: 45
 usc_section: "152"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 152"
-generated_at: "2026-12-27T14:22:29.212Z"
+generated_at: "2026-12-27T14:23:54.845Z"
 status: "active"
 ---
 

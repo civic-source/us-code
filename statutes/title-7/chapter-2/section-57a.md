@@ -3,9 +3,9 @@ title: "Section 57a - Agreements with cotton associations, etc., in foreign coun
 usc_title: 7
 usc_section: "57a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 57a"
-generated_at: "2026-12-27T14:21:49.188Z"
+generated_at: "2026-12-27T14:23:15.480Z"
 status: "active"
 ---
 

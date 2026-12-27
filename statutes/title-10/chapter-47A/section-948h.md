@@ -3,9 +3,9 @@ title: "Section 948h - Who may convene military commissions"
 usc_title: 10
 usc_section: "948h"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 948h"
-generated_at: "2026-12-27T14:21:53.019Z"
+generated_at: "2026-12-27T14:23:13.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3049 - Recall to active duty"
 usc_title: 33
 usc_section: "3049"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3049"
-generated_at: "2026-12-27T14:22:19.634Z"
+generated_at: "2026-12-27T14:23:41.708Z"
 status: "active"
 ---
 

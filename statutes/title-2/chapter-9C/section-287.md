@@ -3,9 +3,9 @@ title: "Section 287 - Establishment"
 usc_title: 2
 usc_section: "287"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 287"
-generated_at: "2026-12-27T14:21:45.067Z"
+generated_at: "2026-12-27T14:23:07.292Z"
 status: "active"
 ---
 

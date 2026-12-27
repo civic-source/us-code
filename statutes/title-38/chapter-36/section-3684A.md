@@ -3,9 +3,9 @@ title: "Section 3684A - Procedures relating to computer matching program"
 usc_title: 38
 usc_section: "3684A"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3684A"
-generated_at: "2026-12-27T14:22:23.249Z"
+generated_at: "2026-12-27T14:23:44.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 951a - Health, Safety, and Mining Technology Research program"
 usc_title: 30
 usc_section: "951a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 951a"
-generated_at: "2026-12-27T14:22:11.953Z"
+generated_at: "2026-12-27T14:23:34.018Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3141 - Performance accountability system"
 usc_title: 29
 usc_section: "3141"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3141"
-generated_at: "2026-12-27T14:22:13.415Z"
+generated_at: "2026-12-27T14:23:34.771Z"
 status: "active"
 ---
 

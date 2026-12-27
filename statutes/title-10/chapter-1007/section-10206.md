@@ -3,9 +3,9 @@ title: "Section 10206 - Members: physical examinations"
 usc_title: 10
 usc_section: "10206"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10206"
-generated_at: "2026-12-27T14:21:53.863Z"
+generated_at: "2026-12-27T14:23:14.098Z"
 status: "active"
 ---
 

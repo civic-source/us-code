@@ -3,9 +3,9 @@ title: "Section 256c - Bulk purchases of vaccines for certain programs"
 usc_title: 42
 usc_section: "256c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 256c"
-generated_at: "2026-12-27T14:22:34.114Z"
+generated_at: "2026-12-27T14:23:52.082Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 499s - Depositing appropriations in fund"
 usc_title: 7
 usc_section: "499s"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 499s"
-generated_at: "2026-12-27T14:21:49.259Z"
+generated_at: "2026-12-27T14:23:15.551Z"
 status: "active"
 ---
 

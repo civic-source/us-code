@@ -3,9 +3,9 @@ title: "Section 31110 - Subpoenas to officers or members of crew"
 usc_title: 46
 usc_section: "31110"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31110"
-generated_at: "2026-12-27T14:22:40.244Z"
+generated_at: "2026-12-27T14:24:00.109Z"
 status: "active"
 ---
 

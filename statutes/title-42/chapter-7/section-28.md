@@ -3,9 +3,9 @@ title: "Section 28 - Definitions; miscellaneous provisions"
 usc_title: 42
 usc_section: "28"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 28"
-generated_at: "2026-12-27T14:22:35.027Z"
+generated_at: "2026-12-27T14:23:52.876Z"
 status: "active"
 ---
 

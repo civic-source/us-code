@@ -3,9 +3,9 @@ title: "Section 5624 - Transfer of positions in Corrections Calendar Office"
 usc_title: 2
 usc_section: "5624"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5624"
-generated_at: "2026-12-27T14:21:45.210Z"
+generated_at: "2026-12-27T14:23:07.430Z"
 status: "active"
 ---
 

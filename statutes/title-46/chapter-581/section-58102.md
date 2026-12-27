@@ -3,9 +3,9 @@ title: "Section 58102 - Default on payment or maintenance of reserves"
 usc_title: 46
 usc_section: "58102"
 chapter: 581
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 58102"
-generated_at: "2026-12-27T14:22:40.342Z"
+generated_at: "2026-12-27T14:24:00.209Z"
 status: "active"
 ---
 

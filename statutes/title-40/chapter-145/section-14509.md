@@ -3,9 +3,9 @@ title: "Section 14509 - High-speed broadband deployment initiative"
 usc_title: 40
 usc_section: "14509"
 chapter: 145
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 14509"
-generated_at: "2026-12-27T14:22:24.637Z"
+generated_at: "2026-12-27T14:23:45.755Z"
 status: "active"
 ---
 

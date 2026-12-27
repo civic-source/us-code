@@ -3,9 +3,9 @@ title: "Section 316 - Dividend defined"
 usc_title: 26
 usc_section: "316"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 316"
-generated_at: "2026-12-27T14:22:15.995Z"
+generated_at: "2026-12-27T14:23:37.920Z"
 status: "active"
 ---
 

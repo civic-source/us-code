@@ -3,9 +3,9 @@ title: "Section 3056A - Powers, authorities, and duties of United States Secret 
 usc_title: 18
 usc_section: "3056A"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3056A"
-generated_at: "2026-12-27T14:22:01.808Z"
+generated_at: "2026-12-27T14:23:24.087Z"
 status: "active"
 ---
 

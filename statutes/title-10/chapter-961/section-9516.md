@@ -3,9 +3,9 @@ title: "Section 9516 - Airlift service"
 usc_title: 10
 usc_section: "9516"
 chapter: 961
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9516"
-generated_at: "2026-12-27T14:21:53.847Z"
+generated_at: "2026-12-27T14:23:14.082Z"
 status: "active"
 ---
 

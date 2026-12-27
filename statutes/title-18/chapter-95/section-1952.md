@@ -3,9 +3,9 @@ title: "Section 1952 - Interstate and foreign travel or transportation in aid of
 usc_title: 18
 usc_section: "1952"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1952"
-generated_at: "2026-12-27T14:22:01.751Z"
+generated_at: "2026-12-27T14:23:24.026Z"
 status: "active"
 ---
 

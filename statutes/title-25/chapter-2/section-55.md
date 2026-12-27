@@ -3,9 +3,9 @@ title: "Section 55 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat
 usc_title: 25
 usc_section: "55"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 55"
-generated_at: "2026-12-27T14:22:07.115Z"
+generated_at: "2026-12-27T14:23:29.627Z"
 status: "repealed"
 ---
 

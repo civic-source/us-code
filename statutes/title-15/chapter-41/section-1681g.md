@@ -3,9 +3,9 @@ title: "Section 1681g - Disclosures to consumers"
 usc_title: 15
 usc_section: "1681g"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1681g"
-generated_at: "2026-12-27T14:21:58.654Z"
+generated_at: "2026-12-27T14:23:20.898Z"
 status: "active"
 ---
 

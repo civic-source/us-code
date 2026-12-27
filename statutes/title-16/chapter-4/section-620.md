@@ -3,9 +3,9 @@ title: "Section 620 - Findings and purposes"
 usc_title: 16
 usc_section: "620"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 620"
-generated_at: "2026-12-27T14:22:04.893Z"
+generated_at: "2026-12-27T14:23:27.062Z"
 status: "active"
 ---
 

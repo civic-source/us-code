@@ -3,9 +3,9 @@ title: "Section 2192 - Incitation of seamen to revolt or mutiny"
 usc_title: 18
 usc_section: "2192"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2192"
-generated_at: "2026-12-27T14:22:01.760Z"
+generated_at: "2026-12-27T14:23:24.035Z"
 status: "active"
 ---
 

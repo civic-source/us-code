@@ -3,9 +3,9 @@ title: "Section 2736a - Recruitment and retention"
 usc_title: 22
 usc_section: "2736a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2736a"
-generated_at: "2026-12-27T14:22:10.088Z"
+generated_at: "2026-12-27T14:23:31.476Z"
 status: "active"
 ---
 

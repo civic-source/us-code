@@ -3,9 +3,9 @@ title: "Section 6306 - Qualified tax collection contracts"
 usc_title: 26
 usc_section: "6306"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6306"
-generated_at: "2026-12-27T14:22:16.702Z"
+generated_at: "2026-12-27T14:23:38.604Z"
 status: "active"
 ---
 

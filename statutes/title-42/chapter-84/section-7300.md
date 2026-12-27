@@ -3,9 +3,9 @@ title: "Section 7300 - Report to Congress; effect on personnel"
 usc_title: 42
 usc_section: "7300"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7300"
-generated_at: "2026-12-27T14:22:36.003Z"
+generated_at: "2026-12-27T14:23:53.890Z"
 status: "active"
 ---
 

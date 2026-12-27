@@ -3,9 +3,9 @@ title: "Section 10102 - Strategic human capital plan"
 usc_title: 5
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 10102"
-generated_at: "2026-12-27T14:21:46.461Z"
+generated_at: "2026-12-27T14:23:08.667Z"
 status: "active"
 ---
 

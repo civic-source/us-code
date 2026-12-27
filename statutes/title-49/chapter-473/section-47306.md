@@ -3,9 +3,9 @@ title: "Section 47306 - Repealed. Pub. L. 118–63, title VII, § 727, May 16, 2
 usc_title: 49
 usc_section: "47306"
 chapter: 473
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47306"
-generated_at: "2026-12-27T14:22:42.031Z"
+generated_at: "2026-12-27T14:23:59.551Z"
 status: "repealed"
 ---
 

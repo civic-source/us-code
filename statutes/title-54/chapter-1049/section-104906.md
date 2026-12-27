@@ -3,9 +3,9 @@ title: "Section 104906 - Protection of right of individuals to bear arms"
 usc_title: 54
 usc_section: "104906"
 chapter: 1049
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 104906"
-generated_at: "2026-12-27T14:22:43.587Z"
+generated_at: "2026-12-27T14:24:02.869Z"
 status: "active"
 ---
 

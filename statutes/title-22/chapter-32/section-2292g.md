@@ -3,9 +3,9 @@ title: "Section 2292g - Repealed. Pub. L. 95–424, title VI, § 604, Oct. 6, 19
 usc_title: 22
 usc_section: "2292g"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2292g"
-generated_at: "2026-12-27T14:22:09.967Z"
+generated_at: "2026-12-27T14:23:31.347Z"
 status: "repealed"
 ---
 

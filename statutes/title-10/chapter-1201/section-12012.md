@@ -3,9 +3,9 @@ title: "Section 12012 - Authorized strengths: senior enlisted members on active 
 usc_title: 10
 usc_section: "12012"
 chapter: 1201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12012"
-generated_at: "2026-12-27T14:21:53.876Z"
+generated_at: "2026-12-27T14:23:14.109Z"
 status: "active"
 ---
 

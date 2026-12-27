@@ -3,9 +3,9 @@ title: "Section 1830 - Omitted"
 usc_title: 15
 usc_section: "1830"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1830"
-generated_at: "2026-12-27T14:21:58.679Z"
+generated_at: "2026-12-27T14:23:20.924Z"
 status: "omitted"
 ---
 

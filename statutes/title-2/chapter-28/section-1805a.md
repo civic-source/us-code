@@ -3,9 +3,9 @@ title: "Section 1805a - Deputy Architect of the Capitol to serve as acting in ca
 usc_title: 2
 usc_section: "1805a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1805a"
-generated_at: "2026-12-27T14:21:45.141Z"
+generated_at: "2026-12-27T14:23:07.361Z"
 status: "active"
 ---
 

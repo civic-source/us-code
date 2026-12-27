@@ -3,9 +3,9 @@ title: "Section 1165a - Transferred"
 usc_title: 33
 usc_section: "1165a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1165a"
-generated_at: "2026-12-27T14:22:19.467Z"
+generated_at: "2026-12-27T14:23:41.554Z"
 status: "transferred"
 ---
 

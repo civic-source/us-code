@@ -3,9 +3,9 @@ title: "Section 6431 - Repealed. Pub. L. 115–97, title I, § 13404(b), Dec. 22
 usc_title: 26
 usc_section: "6431"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6431"
-generated_at: "2026-12-27T14:22:16.739Z"
+generated_at: "2026-12-27T14:23:38.640Z"
 status: "repealed"
 ---
 

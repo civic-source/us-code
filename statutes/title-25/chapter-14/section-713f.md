@@ -3,9 +3,9 @@ title: "Section 713f - Omitted"
 usc_title: 25
 usc_section: "713f"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 713f"
-generated_at: "2026-12-27T14:22:07.161Z"
+generated_at: "2026-12-27T14:23:29.673Z"
 status: "omitted"
 ---
 

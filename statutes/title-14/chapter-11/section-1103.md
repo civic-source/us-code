@@ -3,9 +3,9 @@ title: "Section 1103 - Role of Vice Commandant in major acquisition programs"
 usc_title: 14
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1103"
-generated_at: "2026-12-27T14:21:55.403Z"
+generated_at: "2026-12-27T14:23:17.815Z"
 status: "active"
 ---
 

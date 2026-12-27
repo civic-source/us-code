@@ -3,9 +3,9 @@ title: "Section 19083 - Helium conservation"
 usc_title: 42
 usc_section: "19083"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19083"
-generated_at: "2026-12-27T14:22:36.518Z"
+generated_at: "2026-12-27T14:23:54.423Z"
 status: "active"
 ---
 

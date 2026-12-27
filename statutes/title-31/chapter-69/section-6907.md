@@ -3,9 +3,9 @@ title: "Section 6907 - State legislation requiring reallocation or redistributio
 usc_title: 31
 usc_section: "6907"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6907"
-generated_at: "2026-12-27T14:22:18.837Z"
+generated_at: "2026-12-27T14:23:42.266Z"
 status: "active"
 ---
 

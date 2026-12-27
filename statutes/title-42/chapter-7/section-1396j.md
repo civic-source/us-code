@@ -3,9 +3,9 @@ title: "Section 1396j - Indian Health Service facilities"
 usc_title: 42
 usc_section: "1396j"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1396j"
-generated_at: "2026-12-27T14:22:35.239Z"
+generated_at: "2026-12-27T14:23:53.108Z"
 status: "active"
 ---
 

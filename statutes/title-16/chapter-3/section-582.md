@@ -3,9 +3,9 @@ title: "Section 582 - Puerto Rico; application of forest protection laws"
 usc_title: 16
 usc_section: "582"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 582"
-generated_at: "2026-12-27T14:22:04.880Z"
+generated_at: "2026-12-27T14:23:27.048Z"
 status: "active"
 ---
 

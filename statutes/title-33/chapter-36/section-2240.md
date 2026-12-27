@@ -3,9 +3,9 @@ title: "Section 2240 - Emergency response services"
 usc_title: 33
 usc_section: "2240"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2240"
-generated_at: "2026-12-27T14:22:19.584Z"
+generated_at: "2026-12-27T14:23:41.657Z"
 status: "active"
 ---
 

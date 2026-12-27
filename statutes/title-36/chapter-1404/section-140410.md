@@ -3,9 +3,9 @@ title: "Section 140410 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "140410"
 chapter: 1404
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 140410"
-generated_at: "2026-12-27T14:22:21.747Z"
+generated_at: "2026-12-27T14:23:45.237Z"
 status: "active"
 ---
 

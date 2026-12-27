@@ -3,9 +3,9 @@ title: "Section 427i - Transferred"
 usc_title: 7
 usc_section: "427i"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 427i"
-generated_at: "2026-12-27T14:21:49.252Z"
+generated_at: "2026-12-27T14:23:15.544Z"
 status: "transferred"
 ---
 

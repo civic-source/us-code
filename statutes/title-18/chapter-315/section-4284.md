@@ -3,9 +3,9 @@ title: "Section 4284 - Repealed. Pub. L. 98–473, title II, § 218(a)(7), Oct. 
 usc_title: 18
 usc_section: "4284"
 chapter: 315
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4284"
-generated_at: "2026-12-27T14:22:01.874Z"
+generated_at: "2026-12-27T14:23:24.157Z"
 status: "repealed"
 ---
 

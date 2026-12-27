@@ -3,9 +3,9 @@ title: "Section 6336 - Report on use of funds for certain research and developme
 usc_title: 10
 usc_section: "6336"
 chapter: 608
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6336"
-generated_at: "2026-12-27T14:21:53.639Z"
+generated_at: "2026-12-27T14:23:13.865Z"
 status: "active"
 ---
 

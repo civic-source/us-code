@@ -3,9 +3,9 @@ title: "Section 392 - Payments into reclamation fund of moneys received from ent
 usc_title: 43
 usc_section: "392"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 392"
-generated_at: "2026-12-27T14:22:28.940Z"
+generated_at: "2026-12-27T14:23:55.717Z"
 status: "active"
 ---
 

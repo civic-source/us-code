@@ -3,9 +3,9 @@ title: "Section 1710 - Public-private competition required before conversion to 
 usc_title: 41
 usc_section: "1710"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1710"
-generated_at: "2026-12-27T14:22:28.286Z"
+generated_at: "2026-12-27T14:23:54.664Z"
 status: "active"
 ---
 

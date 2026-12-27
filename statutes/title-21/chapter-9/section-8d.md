@@ -3,9 +3,9 @@ title: "Section 8d - Notification, nondistribution, and recall of controlled sub
 usc_title: 21
 usc_section: "8d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 8d"
-generated_at: "2026-12-27T14:22:08.316Z"
+generated_at: "2026-12-27T14:23:32.393Z"
 status: "active"
 ---
 

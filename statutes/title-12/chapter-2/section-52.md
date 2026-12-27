@@ -3,9 +3,9 @@ title: "Section 52 - Par value and incidents of stock; transfer of shares"
 usc_title: 12
 usc_section: "52"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 52"
-generated_at: "2026-12-27T14:21:56.710Z"
+generated_at: "2026-12-27T14:23:18.811Z"
 status: "active"
 ---
 

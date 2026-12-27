@@ -3,9 +3,9 @@ title: "Section 1692m - Reports to Congress by the Bureau; views of other Federa
 usc_title: 15
 usc_section: "1692m"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1692m"
-generated_at: "2026-12-27T14:21:58.668Z"
+generated_at: "2026-12-27T14:23:20.914Z"
 status: "active"
 ---
 

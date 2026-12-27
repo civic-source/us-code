@@ -3,9 +3,9 @@ title: "Section 1116 - Injunctive relief"
 usc_title: 15
 usc_section: "1116"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1116"
-generated_at: "2026-12-27T14:21:58.590Z"
+generated_at: "2026-12-27T14:23:20.832Z"
 status: "active"
 ---
 

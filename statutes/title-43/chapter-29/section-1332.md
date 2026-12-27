@@ -3,9 +3,9 @@ title: "Section 1332 - Congressional declaration of policy"
 usc_title: 43
 usc_section: "1332"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1332"
-generated_at: "2026-12-27T14:22:29.005Z"
+generated_at: "2026-12-27T14:23:55.777Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 506 - Time for printing documents or reports which include illus
 usc_title: 44
 usc_section: "506"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 506"
-generated_at: "2026-12-27T14:22:29.473Z"
+generated_at: "2026-12-27T14:23:55.213Z"
 status: "active"
 ---
 

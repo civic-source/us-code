@@ -3,9 +3,9 @@ title: "Section 670n - Repealed. Pub. L. 112–81, div. A, title III, § 312(d),
 usc_title: 16
 usc_section: "670n"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 670n"
-generated_at: "2026-12-27T14:22:04.916Z"
+generated_at: "2026-12-27T14:23:27.083Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3844 - [Reserved]"
 usc_title: 10
 usc_section: "3844"
 chapter: 279
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3844"
-generated_at: "2026-12-27T14:21:53.516Z"
+generated_at: "2026-12-27T14:23:13.741Z"
 status: "reserved"
 ---
 

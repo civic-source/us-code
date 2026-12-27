@@ -3,9 +3,9 @@ title: "Section 944 - Confidential investigative expenses"
 usc_title: 14
 usc_section: "944"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 944"
-generated_at: "2026-12-27T14:21:55.401Z"
+generated_at: "2026-12-27T14:23:17.813Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 554 - Assistants to Secretary"
 usc_title: 29
 usc_section: "554"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 554"
-generated_at: "2026-12-27T14:22:13.217Z"
+generated_at: "2026-12-27T14:23:34.598Z"
 status: "active"
 ---
 

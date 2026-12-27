@@ -3,9 +3,9 @@ title: "Section 10 - Salaries of Deputy Comptrollers, examiners, and other emplo
 usc_title: 12
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 10"
-generated_at: "2026-12-27T14:21:56.703Z"
+generated_at: "2026-12-27T14:23:18.799Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 325 - State to replace funds misapplied, etc.; restrictions on u
 usc_title: 7
 usc_section: "325"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 325"
-generated_at: "2026-12-27T14:21:49.242Z"
+generated_at: "2026-12-27T14:23:15.534Z"
 status: "active"
 ---
 

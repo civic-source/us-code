@@ -3,9 +3,9 @@ title: "Section 1339 - Postal matters"
 usc_title: 28
 usc_section: "1339"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1339"
-generated_at: "2026-12-27T14:22:12.429Z"
+generated_at: "2026-12-27T14:23:35.273Z"
 status: "active"
 ---
 

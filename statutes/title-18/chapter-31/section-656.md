@@ -3,9 +3,9 @@ title: "Section 656 - Theft, embezzlement, or misapplication by bank officer or 
 usc_title: 18
 usc_section: "656"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 656"
-generated_at: "2026-12-27T14:22:01.663Z"
+generated_at: "2026-12-27T14:23:23.938Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 513 - Repealed. Pub. L. 96–374, title VI, § 601(c)(1), Oct. 3
 usc_title: 20
 usc_section: "513"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 513"
-generated_at: "2026-12-27T14:22:02.925Z"
+generated_at: "2026-12-27T14:23:25.119Z"
 status: "repealed"
 ---
 

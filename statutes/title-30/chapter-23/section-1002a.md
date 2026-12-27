@@ -3,9 +3,9 @@ title: "Section 1002a - Repealed. Pub. L. 97–214, § 7(16), July 12, 1982, 96 
 usc_title: 30
 usc_section: "1002a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1002a"
-generated_at: "2026-12-27T14:22:11.956Z"
+generated_at: "2026-12-27T14:23:34.024Z"
 status: "repealed"
 ---
 

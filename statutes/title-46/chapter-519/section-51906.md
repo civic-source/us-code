@@ -3,9 +3,9 @@ title: "Section 51906 - Special certificates for civilian service to armed force
 usc_title: 46
 usc_section: "51906"
 chapter: 519
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51906"
-generated_at: "2026-12-27T14:22:40.288Z"
+generated_at: "2026-12-27T14:24:00.158Z"
 status: "active"
 ---
 

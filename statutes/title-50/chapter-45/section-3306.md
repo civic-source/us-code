@@ -3,9 +3,9 @@ title: "Section 3306 - Availability to public of certain intelligence funding in
 usc_title: 50
 usc_section: "3306"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3306"
-generated_at: "2026-12-27T14:22:38.844Z"
+generated_at: "2026-12-27T14:24:01.125Z"
 status: "active"
 ---
 

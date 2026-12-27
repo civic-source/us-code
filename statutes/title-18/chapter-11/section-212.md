@@ -3,9 +3,9 @@ title: "Section 212 - Offer of loan or gratuity to financial institution examine
 usc_title: 18
 usc_section: "212"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 212"
-generated_at: "2026-12-27T14:22:01.639Z"
+generated_at: "2026-12-27T14:23:23.916Z"
 status: "active"
 ---
 

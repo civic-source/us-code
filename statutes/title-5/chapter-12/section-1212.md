@@ -3,9 +3,9 @@ title: "Section 1212 - Powers and functions of the Office of Special Counsel"
 usc_title: 5
 usc_section: "1212"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1212"
-generated_at: "2026-12-27T14:21:46.119Z"
+generated_at: "2026-12-27T14:23:08.312Z"
 status: "active"
 ---
 

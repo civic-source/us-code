@@ -3,9 +3,9 @@ title: "Section 360 - Railroad unemployment insurance account"
 usc_title: 45
 usc_section: "360"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 360"
-generated_at: "2026-12-27T14:22:29.245Z"
+generated_at: "2026-12-27T14:23:54.875Z"
 status: "active"
 ---
 

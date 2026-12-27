@@ -3,9 +3,9 @@ title: "Section 792 - Account"
 usc_title: 31
 usc_section: "792"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 792"
-generated_at: "2026-12-27T14:22:18.687Z"
+generated_at: "2026-12-27T14:23:42.114Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 190304 - Membership"
 usc_title: 36
 usc_section: "190304"
 chapter: 1903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 190304"
-generated_at: "2026-12-27T14:22:21.787Z"
+generated_at: "2026-12-27T14:23:45.278Z"
 status: "active"
 ---
 

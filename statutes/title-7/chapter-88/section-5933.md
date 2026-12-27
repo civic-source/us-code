@@ -3,9 +3,9 @@ title: "Section 5933 - Assistive technology program for farmers with disabilitie
 usc_title: 7
 usc_section: "5933"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5933"
-generated_at: "2026-12-27T14:21:49.622Z"
+generated_at: "2026-12-27T14:23:15.916Z"
 status: "active"
 ---
 

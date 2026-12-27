@@ -3,9 +3,9 @@ title: "Section 11332 - Repealed. Pub. L. 107–296, title X, § 1005(a)(1), Nov
 usc_title: 40
 usc_section: "11332"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 11332"
-generated_at: "2026-12-27T14:22:24.629Z"
+generated_at: "2026-12-27T14:23:45.747Z"
 status: "repealed"
 ---
 

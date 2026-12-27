@@ -3,9 +3,9 @@ title: "Section 228d - Annual assessment of cattle and hog industries"
 usc_title: 7
 usc_section: "228d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 228d"
-generated_at: "2026-12-27T14:21:49.237Z"
+generated_at: "2026-12-27T14:23:15.529Z"
 status: "active"
 ---
 

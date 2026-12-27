@@ -3,9 +3,9 @@ title: "Section 3175 - Assistance to parts of economic development districts not
 usc_title: 42
 usc_section: "3175"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3175"
-generated_at: "2026-12-27T14:22:35.680Z"
+generated_at: "2026-12-27T14:23:53.559Z"
 status: "active"
 ---
 

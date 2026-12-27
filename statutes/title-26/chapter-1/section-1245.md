@@ -3,9 +3,9 @@ title: "Section 1245 - Gain from dispositions of certain depreciable property"
 usc_title: 26
 usc_section: "1245"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1245"
-generated_at: "2026-12-27T14:22:16.344Z"
+generated_at: "2026-12-27T14:23:38.249Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 70304 - Membership"
 usc_title: 36
 usc_section: "70304"
 chapter: 703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70304"
-generated_at: "2026-12-27T14:22:21.729Z"
+generated_at: "2026-12-27T14:23:45.214Z"
 status: "active"
 ---
 

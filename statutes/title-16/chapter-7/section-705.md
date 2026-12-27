@@ -3,9 +3,9 @@ title: "Section 705 - Transportation or importation of migratory birds; when unl
 usc_title: 16
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 705"
-generated_at: "2026-12-27T14:22:04.928Z"
+generated_at: "2026-12-27T14:23:27.097Z"
 status: "active"
 ---
 

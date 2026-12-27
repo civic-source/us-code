@@ -3,9 +3,9 @@ title: "Section 3237 - Offenses begun in one district and completed in another"
 usc_title: 18
 usc_section: "3237"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3237"
-generated_at: "2026-12-27T14:22:01.826Z"
+generated_at: "2026-12-27T14:23:24.104Z"
 status: "active"
 ---
 

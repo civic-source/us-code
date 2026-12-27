@@ -3,9 +3,9 @@ title: "Section 7883 - Repealed. Pub. L. 98–242, title I, § 110(a), Mar. 22, 
 usc_title: 42
 usc_section: "7883"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7883"
-generated_at: "2026-12-27T14:22:36.092Z"
+generated_at: "2026-12-27T14:23:53.993Z"
 status: "repealed"
 ---
 

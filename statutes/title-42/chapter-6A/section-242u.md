@@ -3,9 +3,9 @@ title: "Section 242u - Improving State, local, and Tribal information sharing"
 usc_title: 42
 usc_section: "242u"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 242u"
-generated_at: "2026-12-27T14:22:33.989Z"
+generated_at: "2026-12-27T14:23:52.010Z"
 status: "active"
 ---
 

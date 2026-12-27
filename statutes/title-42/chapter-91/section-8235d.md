@@ -3,9 +3,9 @@ title: "Section 8235d - Rules and regulations"
 usc_title: 42
 usc_section: "8235d"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8235d"
-generated_at: "2026-12-27T14:22:36.103Z"
+generated_at: "2026-12-27T14:23:54.006Z"
 status: "active"
 ---
 

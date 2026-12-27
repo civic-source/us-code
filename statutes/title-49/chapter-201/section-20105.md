@@ -3,9 +3,9 @@ title: "Section 20105 - State participation"
 usc_title: 49
 usc_section: "20105"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20105"
-generated_at: "2026-12-27T14:22:41.631Z"
+generated_at: "2026-12-27T14:23:59.151Z"
 status: "active"
 ---
 

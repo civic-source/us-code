@@ -3,9 +3,9 @@ title: "Section 12134 - Regulations"
 usc_title: 42
 usc_section: "12134"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12134"
-generated_at: "2026-12-27T14:22:36.268Z"
+generated_at: "2026-12-27T14:23:54.173Z"
 status: "active"
 ---
 

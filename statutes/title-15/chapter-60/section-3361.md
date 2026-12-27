@@ -3,9 +3,9 @@ title: "Section 3361 - Declaration of emergency"
 usc_title: 15
 usc_section: "3361"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3361"
-generated_at: "2026-12-27T14:21:58.748Z"
+generated_at: "2026-12-27T14:23:20.996Z"
 status: "active"
 ---
 

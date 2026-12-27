@@ -3,9 +3,9 @@ title: "Section 613A - Limitations on percentage depletion in case of oil and ga
 usc_title: 26
 usc_section: "613A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 613A"
-generated_at: "2026-12-27T14:22:16.188Z"
+generated_at: "2026-12-27T14:23:38.104Z"
 status: "active"
 ---
 

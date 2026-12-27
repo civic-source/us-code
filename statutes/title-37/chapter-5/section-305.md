@@ -3,9 +3,9 @@ title: "Section 305 - Special pay: hardship duty pay"
 usc_title: 37
 usc_section: "305"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 305"
-generated_at: "2026-12-27T14:22:22.051Z"
+generated_at: "2026-12-27T14:23:43.570Z"
 status: "active"
 ---
 

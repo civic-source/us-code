@@ -3,9 +3,9 @@ title: "Section 3122 - Federal service"
 usc_title: 26
 usc_section: "3122"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3122"
-generated_at: "2026-12-27T14:22:16.457Z"
+generated_at: "2026-12-27T14:23:38.352Z"
 status: "active"
 ---
 

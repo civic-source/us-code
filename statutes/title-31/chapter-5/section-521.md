@@ -3,9 +3,9 @@ title: "Section 521 - Employees"
 usc_title: 31
 usc_section: "521"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 521"
-generated_at: "2026-12-27T14:22:18.672Z"
+generated_at: "2026-12-27T14:23:42.095Z"
 status: "active"
 ---
 

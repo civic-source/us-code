@@ -3,9 +3,9 @@ title: "Section 1832 - Withdrawals by negotiable or transferable instruments for
 usc_title: 12
 usc_section: "1832"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1832"
-generated_at: "2026-12-27T14:21:57.018Z"
+generated_at: "2026-12-27T14:23:19.117Z"
 status: "active"
 ---
 

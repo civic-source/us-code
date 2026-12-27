@@ -3,9 +3,9 @@ title: "Section 217a - Validity of passport; limitation of time"
 usc_title: 22
 usc_section: "217a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 217a"
-generated_at: "2026-12-27T14:22:09.765Z"
+generated_at: "2026-12-27T14:23:31.110Z"
 status: "active"
 ---
 

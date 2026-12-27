@@ -3,9 +3,9 @@ title: "Section 302 - Request for reexamination"
 usc_title: 35
 usc_section: "302"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 302"
-generated_at: "2026-12-27T14:22:18.180Z"
+generated_at: "2026-12-27T14:23:40.310Z"
 status: "active"
 ---
 

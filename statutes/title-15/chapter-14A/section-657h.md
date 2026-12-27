@@ -3,9 +3,9 @@ title: "Section 657h - Small business energy efficiency"
 usc_title: 15
 usc_section: "657h"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 657h"
-generated_at: "2026-12-27T14:21:58.530Z"
+generated_at: "2026-12-27T14:23:20.770Z"
 status: "active"
 ---
 

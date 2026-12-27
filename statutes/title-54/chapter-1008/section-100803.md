@@ -3,9 +3,9 @@ title: "Section 100803 - Interpretation and education evaluation and quality imp
 usc_title: 54
 usc_section: "100803"
 chapter: 1008
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100803"
-generated_at: "2026-12-27T14:22:43.564Z"
+generated_at: "2026-12-27T14:24:02.844Z"
 status: "active"
 ---
 

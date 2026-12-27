@@ -3,9 +3,9 @@ title: "Section 11297 - Authorization of appropriations"
 usc_title: 34
 usc_section: "11297"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11297"
-generated_at: "2026-12-27T14:22:20.095Z"
+generated_at: "2026-12-27T14:23:40.866Z"
 status: "active"
 ---
 

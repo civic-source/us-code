@@ -3,9 +3,9 @@ title: "Section 2200b - Repealed. Pub. L. 115–254, div. F, title VI, § 1464(2
 usc_title: 22
 usc_section: "2200b"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2200b"
-generated_at: "2026-12-27T14:22:09.946Z"
+generated_at: "2026-12-27T14:23:31.327Z"
 status: "repealed"
 ---
 

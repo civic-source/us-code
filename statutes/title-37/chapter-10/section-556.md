@@ -3,9 +3,9 @@ title: "Section 556 - Secretarial determinations"
 usc_title: 37
 usc_section: "556"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 556"
-generated_at: "2026-12-27T14:22:22.104Z"
+generated_at: "2026-12-27T14:23:43.642Z"
 status: "active"
 ---
 

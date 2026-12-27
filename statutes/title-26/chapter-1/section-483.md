@@ -3,9 +3,9 @@ title: "Section 483 - Interest on certain deferred payments"
 usc_title: 26
 usc_section: "483"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 483"
-generated_at: "2026-12-27T14:22:16.148Z"
+generated_at: "2026-12-27T14:23:38.067Z"
 status: "active"
 ---
 

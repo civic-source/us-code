@@ -3,9 +3,9 @@ title: "Section 204 - Entitlement"
 usc_title: 37
 usc_section: "204"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 204"
-generated_at: "2026-12-27T14:22:22.026Z"
+generated_at: "2026-12-27T14:23:43.543Z"
 status: "active"
 ---
 

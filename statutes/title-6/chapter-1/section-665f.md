@@ -3,9 +3,9 @@ title: "Section 665f - Cybersecurity education and training programs"
 usc_title: 6
 usc_section: "665f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 665f"
-generated_at: "2026-12-27T14:21:48.009Z"
+generated_at: "2026-12-27T14:23:10.649Z"
 status: "active"
 ---
 

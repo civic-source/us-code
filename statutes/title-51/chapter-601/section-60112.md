@@ -3,9 +3,9 @@ title: "Section 60112 - Transfer of Landsat 6 program responsibilities"
 usc_title: 51
 usc_section: "60112"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60112"
-generated_at: "2026-12-27T14:22:43.788Z"
+generated_at: "2026-12-27T14:24:03.064Z"
 status: "active"
 ---
 

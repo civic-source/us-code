@@ -3,9 +3,9 @@ title: "Section 604 - Duties of Director generally"
 usc_title: 28
 usc_section: "604"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 604"
-generated_at: "2026-12-27T14:22:12.404Z"
+generated_at: "2026-12-27T14:23:35.247Z"
 status: "active"
 ---
 

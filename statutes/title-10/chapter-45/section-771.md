@@ -3,9 +3,9 @@ title: "Section 771 - Unauthorized wearing prohibited"
 usc_title: 10
 usc_section: "771"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 771"
-generated_at: "2026-12-27T14:21:52.965Z"
+generated_at: "2026-12-27T14:23:13.172Z"
 status: "active"
 ---
 

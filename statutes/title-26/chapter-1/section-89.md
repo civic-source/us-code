@@ -3,9 +3,9 @@ title: "Section 89 - Repealed. Pub. L. 101–140, title II, § 202(a), Nov. 8, 1
 usc_title: 26
 usc_section: "89"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 89"
-generated_at: "2026-12-27T14:22:15.810Z"
+generated_at: "2026-12-27T14:23:37.742Z"
 status: "repealed"
 ---
 

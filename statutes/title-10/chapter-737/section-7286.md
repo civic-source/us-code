@@ -3,9 +3,9 @@ title: "Section 7286 - Korea Defense Service Medal"
 usc_title: 10
 usc_section: "7286"
 chapter: 737
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7286"
-generated_at: "2026-12-27T14:21:53.661Z"
+generated_at: "2026-12-27T14:23:13.890Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3132 - Alternatives to payment bonds provided by Federal Acquisi
 usc_title: 40
 usc_section: "3132"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3132"
-generated_at: "2026-12-27T14:22:24.571Z"
+generated_at: "2026-12-27T14:23:45.700Z"
 status: "active"
 ---
 

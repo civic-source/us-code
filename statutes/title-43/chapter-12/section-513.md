@@ -3,9 +3,9 @@ title: "Section 513 - Lands in project subject to provisions of chapter; after c
 usc_title: 43
 usc_section: "513"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 513"
-generated_at: "2026-12-27T14:22:28.961Z"
+generated_at: "2026-12-27T14:23:55.732Z"
 status: "active"
 ---
 

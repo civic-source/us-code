@@ -3,9 +3,9 @@ title: "Section 765a - Signatory role"
 usc_title: 47
 usc_section: "765a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 765a"
-generated_at: "2026-12-27T14:22:39.408Z"
+generated_at: "2026-12-27T14:23:57.500Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2051 - Research and development assistance"
 usc_title: 42
 usc_section: "2051"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2051"
-generated_at: "2026-12-27T14:22:35.546Z"
+generated_at: "2026-12-27T14:23:53.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1099b - Recognition of accrediting agency or association"
 usc_title: 20
 usc_section: "1099b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1099b"
-generated_at: "2026-12-27T14:22:03.115Z"
+generated_at: "2026-12-27T14:23:25.282Z"
 status: "active"
 ---
 

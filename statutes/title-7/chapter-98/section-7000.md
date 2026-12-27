@@ -3,9 +3,9 @@ title: "Section 7000 - Implementation of final determinations of Division"
 usc_title: 7
 usc_section: "7000"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7000"
-generated_at: "2026-12-27T14:21:49.653Z"
+generated_at: "2026-12-27T14:23:15.948Z"
 status: "active"
 ---
 

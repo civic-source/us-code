@@ -3,9 +3,9 @@ title: "Section 5389 - Construction projects"
 usc_title: 25
 usc_section: "5389"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5389"
-generated_at: "2026-12-27T14:22:07.323Z"
+generated_at: "2026-12-27T14:23:29.831Z"
 status: "active"
 ---
 

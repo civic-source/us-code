@@ -3,9 +3,9 @@ title: "Section 707 - Use of public buildings for offices by instructors"
 usc_title: 32
 usc_section: "707"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 707"
-generated_at: "2026-12-27T14:22:18.285Z"
+generated_at: "2026-12-27T14:23:40.422Z"
 status: "active"
 ---
 

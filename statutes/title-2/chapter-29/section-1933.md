@@ -3,9 +3,9 @@ title: "Section 1933 - Clarification of authorities regarding certain personnel 
 usc_title: 2
 usc_section: "1933"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1933"
-generated_at: "2026-12-27T14:21:45.154Z"
+generated_at: "2026-12-27T14:23:07.374Z"
 status: "active"
 ---
 

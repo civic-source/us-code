@@ -3,9 +3,9 @@ title: "Section 1386 - Disposition of surplus or obsolete personal property"
 usc_title: 2
 usc_section: "1386"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1386"
-generated_at: "2026-12-27T14:21:45.127Z"
+generated_at: "2026-12-27T14:23:07.350Z"
 status: "active"
 ---
 

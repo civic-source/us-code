@@ -3,9 +3,9 @@ title: "Section 372 - Water right as appurtenant to land and extent of right"
 usc_title: 43
 usc_section: "372"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 372"
-generated_at: "2026-12-27T14:22:28.927Z"
+generated_at: "2026-12-27T14:23:55.704Z"
 status: "active"
 ---
 

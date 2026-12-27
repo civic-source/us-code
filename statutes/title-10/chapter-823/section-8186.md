@@ -3,9 +3,9 @@ title: "Section 8186 - Technical institutions: detail of naval officers to promo
 usc_title: 10
 usc_section: "8186"
 chapter: 823
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8186"
-generated_at: "2026-12-27T14:21:53.721Z"
+generated_at: "2026-12-27T14:23:13.951Z"
 status: "active"
 ---
 

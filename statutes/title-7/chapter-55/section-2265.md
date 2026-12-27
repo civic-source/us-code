@@ -3,9 +3,9 @@ title: "Section 2265 - Deposit of money accepted for benefit of National Agricul
 usc_title: 7
 usc_section: "2265"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2265"
-generated_at: "2026-12-27T14:21:49.535Z"
+generated_at: "2026-12-27T14:23:15.829Z"
 status: "active"
 ---
 

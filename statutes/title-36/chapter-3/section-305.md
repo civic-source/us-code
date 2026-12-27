@@ -3,9 +3,9 @@ title: "Section 305 - National tree"
 usc_title: 36
 usc_section: "305"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 305"
-generated_at: "2026-12-27T14:22:21.671Z"
+generated_at: "2026-12-27T14:23:45.153Z"
 status: "active"
 ---
 

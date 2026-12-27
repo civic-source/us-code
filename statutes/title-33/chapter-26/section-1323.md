@@ -3,9 +3,9 @@ title: "Section 1323 - Federal facilities pollution control"
 usc_title: 33
 usc_section: "1323"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1323"
-generated_at: "2026-12-27T14:22:19.532Z"
+generated_at: "2026-12-27T14:23:41.603Z"
 status: "active"
 ---
 

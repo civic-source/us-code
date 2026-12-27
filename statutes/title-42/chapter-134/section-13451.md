@@ -3,9 +3,9 @@ title: "Section 13451 - General improved energy efficiency"
 usc_title: 42
 usc_section: "13451"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13451"
-generated_at: "2026-12-27T14:22:36.349Z"
+generated_at: "2026-12-27T14:23:54.254Z"
 status: "active"
 ---
 

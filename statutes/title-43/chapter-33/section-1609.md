@@ -3,9 +3,9 @@ title: "Section 1609 - Limitation of actions"
 usc_title: 43
 usc_section: "1609"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1609"
-generated_at: "2026-12-27T14:22:29.038Z"
+generated_at: "2026-12-27T14:23:55.806Z"
 status: "active"
 ---
 

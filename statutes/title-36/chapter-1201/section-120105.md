@@ -3,9 +3,9 @@ title: "Section 120105 - Powers"
 usc_title: 36
 usc_section: "120105"
 chapter: 1201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 120105"
-generated_at: "2026-12-27T14:22:21.742Z"
+generated_at: "2026-12-27T14:23:45.227Z"
 status: "active"
 ---
 

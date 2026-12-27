@@ -3,9 +3,9 @@ title: "Section 4305 - Regulations"
 usc_title: 5
 usc_section: "4305"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4305"
-generated_at: "2026-12-27T14:21:46.187Z"
+generated_at: "2026-12-27T14:23:08.385Z"
 status: "active"
 ---
 

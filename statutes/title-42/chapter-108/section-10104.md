@@ -3,9 +3,9 @@ title: "Section 10104 - Ocean disposal"
 usc_title: 42
 usc_section: "10104"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10104"
-generated_at: "2026-12-27T14:22:36.201Z"
+generated_at: "2026-12-27T14:23:54.106Z"
 status: "active"
 ---
 

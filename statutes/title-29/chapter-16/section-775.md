@@ -3,9 +3,9 @@ title: "Section 775 - Repealed. Pub. L. 113–128, title IV, § 443(1), July 22,
 usc_title: 29
 usc_section: "775"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 775"
-generated_at: "2026-12-27T14:22:13.249Z"
+generated_at: "2026-12-27T14:23:34.625Z"
 status: "repealed"
 ---
 

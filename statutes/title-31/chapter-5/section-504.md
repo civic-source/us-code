@@ -3,9 +3,9 @@ title: "Section 504 - Office of Federal Financial Management"
 usc_title: 31
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 504"
-generated_at: "2026-12-27T14:22:18.671Z"
+generated_at: "2026-12-27T14:23:42.095Z"
 status: "active"
 ---
 

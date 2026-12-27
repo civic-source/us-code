@@ -3,9 +3,9 @@ title: "Section 9104 - Congressional action on budgets of wholly owned Governmen
 usc_title: 31
 usc_section: "9104"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9104"
-generated_at: "2026-12-27T14:22:18.843Z"
+generated_at: "2026-12-27T14:23:42.272Z"
 status: "active"
 ---
 

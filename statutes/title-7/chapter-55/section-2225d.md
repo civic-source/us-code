@@ -3,9 +3,9 @@ title: "Section 2225d - Availability of Department of Agriculture funds for temp
 usc_title: 7
 usc_section: "2225d"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2225d"
-generated_at: "2026-12-27T14:21:49.531Z"
+generated_at: "2026-12-27T14:23:15.825Z"
 status: "active"
 ---
 

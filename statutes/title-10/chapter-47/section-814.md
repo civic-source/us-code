@@ -3,9 +3,9 @@ title: "Section 814 - Art. 14. Delivery of offenders to civil authorities"
 usc_title: 10
 usc_section: "814"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 814"
-generated_at: "2026-12-27T14:21:52.978Z"
+generated_at: "2026-12-27T14:23:13.187Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 292m - Repayment by Secretary of loans of deceased or disabled b
 usc_title: 42
 usc_section: "292m"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 292m"
-generated_at: "2026-12-27T14:22:34.367Z"
+generated_at: "2026-12-27T14:23:52.236Z"
 status: "active"
 ---
 

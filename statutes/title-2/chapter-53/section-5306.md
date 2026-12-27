@@ -3,9 +3,9 @@ title: "Section 5306 - Deductions for absence"
 usc_title: 2
 usc_section: "5306"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5306"
-generated_at: "2026-12-27T14:21:45.203Z"
+generated_at: "2026-12-27T14:23:07.423Z"
 status: "active"
 ---
 

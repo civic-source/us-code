@@ -3,9 +3,9 @@ title: "Section 7109 - Review of criminal records"
 usc_title: 46
 usc_section: "7109"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7109"
-generated_at: "2026-12-27T14:22:40.192Z"
+generated_at: "2026-12-27T14:24:00.052Z"
 status: "active"
 ---
 

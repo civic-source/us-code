@@ -3,9 +3,9 @@ title: "Section 5463 - Encouraging voluntary assistance for Poland and Hungary"
 usc_title: 22
 usc_section: "5463"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5463"
-generated_at: "2026-12-27T14:22:10.216Z"
+generated_at: "2026-12-27T14:23:31.612Z"
 status: "active"
 ---
 

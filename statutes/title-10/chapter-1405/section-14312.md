@@ -3,9 +3,9 @@ title: "Section 14312 - Delay of promotion: voluntary"
 usc_title: 10
 usc_section: "14312"
 chapter: 1405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14312"
-generated_at: "2026-12-27T14:21:53.909Z"
+generated_at: "2026-12-27T14:23:14.142Z"
 status: "active"
 ---
 

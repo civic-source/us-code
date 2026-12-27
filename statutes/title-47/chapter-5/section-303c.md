@@ -3,9 +3,9 @@ title: "Section 303c - Television program improvement"
 usc_title: 47
 usc_section: "303c"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 303c"
-generated_at: "2026-12-27T14:22:39.351Z"
+generated_at: "2026-12-27T14:23:57.444Z"
 status: "active"
 ---
 

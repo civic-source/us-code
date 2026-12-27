@@ -3,9 +3,9 @@ title: "Section 2357d - Administrative support"
 usc_title: 50
 usc_section: "2357d"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2357d"
-generated_at: "2026-12-27T14:22:38.754Z"
+generated_at: "2026-12-27T14:24:01.036Z"
 status: "active"
 ---
 

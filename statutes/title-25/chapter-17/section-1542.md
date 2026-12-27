@@ -3,9 +3,9 @@ title: "Section 1542 - Agency cooperation; private contracts for management serv
 usc_title: 25
 usc_section: "1542"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1542"
-generated_at: "2026-12-27T14:22:07.182Z"
+generated_at: "2026-12-27T14:23:29.697Z"
 status: "active"
 ---
 

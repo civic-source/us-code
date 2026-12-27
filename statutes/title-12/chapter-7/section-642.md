@@ -3,9 +3,9 @@ title: "Section 642 - Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 
 usc_title: 12
 usc_section: "642"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 642"
-generated_at: "2026-12-27T14:21:56.773Z"
+generated_at: "2026-12-27T14:23:18.871Z"
 status: "repealed"
 ---
 

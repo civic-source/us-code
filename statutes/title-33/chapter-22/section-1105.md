@@ -3,9 +3,9 @@ title: "Section 1105 - Omitted"
 usc_title: 33
 usc_section: "1105"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1105"
-generated_at: "2026-12-27T14:22:19.462Z"
+generated_at: "2026-12-27T14:23:41.549Z"
 status: "omitted"
 ---
 

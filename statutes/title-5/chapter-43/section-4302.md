@@ -3,9 +3,9 @@ title: "Section 4302 - Establishment of performance appraisal systems"
 usc_title: 5
 usc_section: "4302"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4302"
-generated_at: "2026-12-27T14:21:46.186Z"
+generated_at: "2026-12-27T14:23:08.384Z"
 status: "active"
 ---
 

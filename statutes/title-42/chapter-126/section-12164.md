@@ -3,9 +3,9 @@ title: "Section 12164 - Regulations"
 usc_title: 42
 usc_section: "12164"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12164"
-generated_at: "2026-12-27T14:22:36.270Z"
+generated_at: "2026-12-27T14:23:54.175Z"
 status: "active"
 ---
 

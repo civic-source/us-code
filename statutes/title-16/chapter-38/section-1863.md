@@ -3,9 +3,9 @@ title: "Section 1863 - Northwest Atlantic Ocean Fisheries Reinvestment Program"
 usc_title: 16
 usc_section: "1863"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1863"
-generated_at: "2026-12-27T14:22:05.172Z"
+generated_at: "2026-12-27T14:23:27.329Z"
 status: "active"
 ---
 

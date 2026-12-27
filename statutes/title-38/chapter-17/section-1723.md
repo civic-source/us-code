@@ -3,9 +3,9 @@ title: "Section 1723 - Furnishing of clothing"
 usc_title: 38
 usc_section: "1723"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1723"
-generated_at: "2026-12-27T14:22:23.132Z"
+generated_at: "2026-12-27T14:23:44.556Z"
 status: "active"
 ---
 

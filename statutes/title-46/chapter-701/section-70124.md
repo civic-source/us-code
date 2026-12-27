@@ -3,9 +3,9 @@ title: "Section 70124 - Regulations"
 usc_title: 46
 usc_section: "70124"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70124"
-generated_at: "2026-12-27T14:22:40.361Z"
+generated_at: "2026-12-27T14:24:00.231Z"
 status: "active"
 ---
 

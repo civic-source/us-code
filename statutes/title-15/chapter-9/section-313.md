@@ -3,9 +3,9 @@ title: "Section 313 - Duties of Secretary of Commerce"
 usc_title: 15
 usc_section: "313"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 313"
-generated_at: "2026-12-27T14:21:58.442Z"
+generated_at: "2026-12-27T14:23:20.674Z"
 status: "active"
 ---
 

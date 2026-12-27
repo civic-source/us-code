@@ -3,9 +3,9 @@ title: "Section 70710 - Reporting requirements and termination"
 usc_title: 51
 usc_section: "70710"
 chapter: 707
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 70710"
-generated_at: "2026-12-27T14:22:43.797Z"
+generated_at: "2026-12-27T14:24:03.073Z"
 status: "active"
 ---
 

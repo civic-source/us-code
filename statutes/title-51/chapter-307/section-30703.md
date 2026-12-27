@@ -3,9 +3,9 @@ title: "Section 30703 - Foreign launch vehicles"
 usc_title: 51
 usc_section: "30703"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30703"
-generated_at: "2026-12-27T14:22:43.759Z"
+generated_at: "2026-12-27T14:24:03.034Z"
 status: "active"
 ---
 

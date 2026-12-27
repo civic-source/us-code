@@ -3,9 +3,9 @@ title: "Section 681 - Limitation on charitable deduction"
 usc_title: 26
 usc_section: "681"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 681"
-generated_at: "2026-12-27T14:22:16.204Z"
+generated_at: "2026-12-27T14:23:38.117Z"
 status: "active"
 ---
 

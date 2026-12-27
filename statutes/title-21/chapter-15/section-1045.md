@@ -3,9 +3,9 @@ title: "Section 1045 - Limitation on entry of eggs and egg products and other ma
 usc_title: 21
 usc_section: "1045"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1045"
-generated_at: "2026-12-27T14:22:08.427Z"
+generated_at: "2026-12-27T14:23:32.509Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 601 - Interstate Commerce Commission and Postmaster General; dut
 usc_title: 47
 usc_section: "601"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 601"
-generated_at: "2026-12-27T14:22:39.397Z"
+generated_at: "2026-12-27T14:23:57.489Z"
 status: "active"
 ---
 

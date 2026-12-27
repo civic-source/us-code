@@ -3,9 +3,9 @@ title: "Section 18652 - Helium conservation program"
 usc_title: 42
 usc_section: "18652"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18652"
-generated_at: "2026-12-27T14:22:36.496Z"
+generated_at: "2026-12-27T14:23:54.402Z"
 status: "active"
 ---
 

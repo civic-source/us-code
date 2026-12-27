@@ -3,9 +3,9 @@ title: "Section 3170 - Speedy trial data"
 usc_title: 18
 usc_section: "3170"
 chapter: 208
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3170"
-generated_at: "2026-12-27T14:22:01.820Z"
+generated_at: "2026-12-27T14:23:24.097Z"
 status: "active"
 ---
 

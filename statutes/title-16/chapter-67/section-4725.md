@@ -3,9 +3,9 @@ title: "Section 4725 - Relationship to other laws"
 usc_title: 16
 usc_section: "4725"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4725"
-generated_at: "2026-12-27T14:22:05.272Z"
+generated_at: "2026-12-27T14:23:27.428Z"
 status: "active"
 ---
 

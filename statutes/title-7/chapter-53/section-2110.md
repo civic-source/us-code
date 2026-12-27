@@ -3,9 +3,9 @@ title: "Section 2110 - Refund of producer assessments"
 usc_title: 7
 usc_section: "2110"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2110"
-generated_at: "2026-12-27T14:21:49.516Z"
+generated_at: "2026-12-27T14:23:15.810Z"
 status: "active"
 ---
 

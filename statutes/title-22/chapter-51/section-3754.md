@@ -3,9 +3,9 @@ title: "Section 3754 - Congressional restraints on property transfers and tax ex
 usc_title: 22
 usc_section: "3754"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3754"
-generated_at: "2026-12-27T14:22:10.149Z"
+generated_at: "2026-12-27T14:23:31.541Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5821 - Integrated management systems"
 usc_title: 7
 usc_section: "5821"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5821"
-generated_at: "2026-12-27T14:21:49.614Z"
+generated_at: "2026-12-27T14:23:15.909Z"
 status: "active"
 ---
 

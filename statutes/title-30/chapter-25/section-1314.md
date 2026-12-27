@@ -3,9 +3,9 @@ title: "Section 1314 - Payments; Federal share of operating expenses"
 usc_title: 30
 usc_section: "1314"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1314"
-generated_at: "2026-12-27T14:22:11.979Z"
+generated_at: "2026-12-27T14:23:34.051Z"
 status: "active"
 ---
 

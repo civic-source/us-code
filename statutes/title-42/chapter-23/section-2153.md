@@ -3,9 +3,9 @@ title: "Section 2153 - Cooperation with other nations"
 usc_title: 42
 usc_section: "2153"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2153"
-generated_at: "2026-12-27T14:22:35.557Z"
+generated_at: "2026-12-27T14:23:53.433Z"
 status: "active"
 ---
 

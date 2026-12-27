@@ -3,9 +3,9 @@ title: "Section 1148a - Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10
 usc_title: 12
 usc_section: "1148a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1148a"
-generated_at: "2026-12-27T14:21:56.774Z"
+generated_at: "2026-12-27T14:23:18.873Z"
 status: "repealed"
 ---
 

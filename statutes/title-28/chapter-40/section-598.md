@@ -3,9 +3,9 @@ title: "Section 598 - Severability"
 usc_title: 28
 usc_section: "598"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 598"
-generated_at: "2026-12-27T14:22:12.398Z"
+generated_at: "2026-12-27T14:23:35.245Z"
 status: "active"
 ---
 

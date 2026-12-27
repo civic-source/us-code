@@ -3,9 +3,9 @@ title: "Section 4584 - Multilateral engagement and coordination"
 usc_title: 50
 usc_section: "4584"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4584"
-generated_at: "2026-12-27T14:22:38.953Z"
+generated_at: "2026-12-27T14:24:01.232Z"
 status: "active"
 ---
 

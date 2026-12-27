@@ -3,9 +3,9 @@ title: "Section 1017 - Government seals wrongfully used and instruments wrongful
 usc_title: 18
 usc_section: "1017"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1017"
-generated_at: "2026-12-27T14:22:01.704Z"
+generated_at: "2026-12-27T14:23:23.978Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3603 - Receipt of Organization communications by Secretary of St
 usc_title: 16
 usc_section: "3603"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3603"
-generated_at: "2026-12-27T14:22:05.222Z"
+generated_at: "2026-12-27T14:23:27.378Z"
 status: "active"
 ---
 

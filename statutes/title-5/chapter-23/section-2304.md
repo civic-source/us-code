@@ -3,9 +3,9 @@ title: "Section 2304 - Prohibited personnel practices affecting the Transportati
 usc_title: 5
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2304"
-generated_at: "2026-12-27T14:21:46.134Z"
+generated_at: "2026-12-27T14:23:08.331Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12474 - Collaborative grants to increase the long-term stability
 usc_title: 34
 usc_section: "12474"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12474"
-generated_at: "2026-12-27T14:22:20.114Z"
+generated_at: "2026-12-27T14:23:40.888Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 611 - Common varieties of sand, stone, gravel, pumice, pumicite,
 usc_title: 30
 usc_section: "611"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 611"
-generated_at: "2026-12-27T14:22:11.936Z"
+generated_at: "2026-12-27T14:23:33.997Z"
 status: "active"
 ---
 

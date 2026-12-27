@@ -3,9 +3,9 @@ title: "Section 9048 - Temporary Government in the Sunshine Act relief"
 usc_title: 15
 usc_section: "9048"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9048"
-generated_at: "2026-12-27T14:21:58.865Z"
+generated_at: "2026-12-27T14:23:21.122Z"
 status: "active"
 ---
 

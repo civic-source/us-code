@@ -3,9 +3,9 @@ title: "Section 198b - Report on the Secretary’s jurisdiction, power, duties, 
 usc_title: 7
 usc_section: "198b"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 198b"
-generated_at: "2026-12-27T14:21:49.234Z"
+generated_at: "2026-12-27T14:23:15.523Z"
 status: "active"
 ---
 

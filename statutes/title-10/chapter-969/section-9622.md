@@ -3,9 +3,9 @@ title: "Section 9622 - Rations: commissioned officers in field"
 usc_title: 10
 usc_section: "9622"
 chapter: 969
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9622"
-generated_at: "2026-12-27T14:21:53.850Z"
+generated_at: "2026-12-27T14:23:14.085Z"
 status: "active"
 ---
 

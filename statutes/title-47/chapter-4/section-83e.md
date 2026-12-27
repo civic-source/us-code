@@ -3,9 +3,9 @@ title: "Section 83e - Omitted"
 usc_title: 47
 usc_section: "83e"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 83e"
-generated_at: "2026-12-27T14:22:39.315Z"
+generated_at: "2026-12-27T14:23:57.408Z"
 status: "omitted"
 ---
 

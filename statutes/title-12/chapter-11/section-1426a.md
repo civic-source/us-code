@@ -3,9 +3,9 @@ title: "Section 1426a - Exclusion from certain requirements"
 usc_title: 12
 usc_section: "1426a"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1426a"
-generated_at: "2026-12-27T14:21:56.778Z"
+generated_at: "2026-12-27T14:23:18.878Z"
 status: "active"
 ---
 

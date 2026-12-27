@@ -3,9 +3,9 @@ title: "Section 80503 - Payments for inspection and quarantine services"
 usc_title: 49
 usc_section: "80503"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 80503"
-generated_at: "2026-12-27T14:22:42.083Z"
+generated_at: "2026-12-27T14:23:59.606Z"
 status: "active"
 ---
 

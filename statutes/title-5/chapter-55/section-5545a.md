@@ -3,9 +3,9 @@ title: "Section 5545a - Availability pay for criminal investigators"
 usc_title: 5
 usc_section: "5545a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5545a"
-generated_at: "2026-12-27T14:21:46.259Z"
+generated_at: "2026-12-27T14:23:08.461Z"
 status: "active"
 ---
 

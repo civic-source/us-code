@@ -3,9 +3,9 @@ title: "Section 4504 - Authority to make payments; purposes"
 usc_title: 22
 usc_section: "4504"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4504"
-generated_at: "2026-12-27T14:22:10.196Z"
+generated_at: "2026-12-27T14:23:31.591Z"
 status: "active"
 ---
 

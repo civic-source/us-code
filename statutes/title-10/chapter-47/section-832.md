@@ -3,9 +3,9 @@ title: "Section 832 - Art. 32. Preliminary hearing required before referral to g
 usc_title: 10
 usc_section: "832"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 832"
-generated_at: "2026-12-27T14:21:52.984Z"
+generated_at: "2026-12-27T14:23:13.193Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 523 - Excess real property located on Indian reservations"
 usc_title: 40
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 523"
-generated_at: "2026-12-27T14:22:24.544Z"
+generated_at: "2026-12-27T14:23:45.669Z"
 status: "active"
 ---
 

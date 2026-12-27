@@ -3,9 +3,9 @@ title: "Section 2347 - Limitation on amounts that may be obligated or accrued by
 usc_title: 10
 usc_section: "2347"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2347"
-generated_at: "2026-12-27T14:21:53.322Z"
+generated_at: "2026-12-27T14:23:13.544Z"
 status: "active"
 ---
 

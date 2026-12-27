@@ -3,9 +3,9 @@ title: "Section 5614 - Exercise of Federal Reserve authority"
 usc_title: 12
 usc_section: "5614"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5614"
-generated_at: "2026-12-27T14:21:57.199Z"
+generated_at: "2026-12-27T14:23:19.303Z"
 status: "active"
 ---
 

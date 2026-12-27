@@ -3,9 +3,9 @@ title: "Section 41302 - Investigations"
 usc_title: 46
 usc_section: "41302"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 41302"
-generated_at: "2026-12-27T14:22:40.257Z"
+generated_at: "2026-12-27T14:24:00.125Z"
 status: "active"
 ---
 

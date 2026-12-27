@@ -3,9 +3,9 @@ title: "Section 57105 - Acquisition of vessels for essential services, routes, o
 usc_title: 46
 usc_section: "57105"
 chapter: 571
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 57105"
-generated_at: "2026-12-27T14:22:40.337Z"
+generated_at: "2026-12-27T14:24:00.204Z"
 status: "active"
 ---
 

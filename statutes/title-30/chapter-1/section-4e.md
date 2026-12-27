@@ -3,9 +3,9 @@ title: "Section 4e - Omitted"
 usc_title: 30
 usc_section: "4e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 4e"
-generated_at: "2026-12-27T14:22:11.907Z"
+generated_at: "2026-12-27T14:23:33.960Z"
 status: "omitted"
 ---
 

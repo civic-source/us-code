@@ -3,9 +3,9 @@ title: "Section 60311 - Hospital vessels in time of war"
 usc_title: 46
 usc_section: "60311"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 60311"
-generated_at: "2026-12-27T14:22:40.346Z"
+generated_at: "2026-12-27T14:24:00.213Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14161 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(4), Ja
 usc_title: 42
 usc_section: "14161"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14161"
-generated_at: "2026-12-27T14:22:36.364Z"
+generated_at: "2026-12-27T14:23:54.269Z"
 status: "repealed"
 ---
 

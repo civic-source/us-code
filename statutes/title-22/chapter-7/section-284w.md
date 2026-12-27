@@ -3,9 +3,9 @@ title: "Section 284w - Multilateral debt relief"
 usc_title: 22
 usc_section: "284w"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 284w"
-generated_at: "2026-12-27T14:22:09.802Z"
+generated_at: "2026-12-27T14:23:31.154Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9201 - Findings"
 usc_title: 15
 usc_section: "9201"
 chapter: 117
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9201"
-generated_at: "2026-12-27T14:21:58.874Z"
+generated_at: "2026-12-27T14:23:21.133Z"
 status: "active"
 ---
 

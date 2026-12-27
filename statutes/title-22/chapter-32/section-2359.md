@@ -3,9 +3,9 @@ title: "Section 2359 - Repealed. Pub. L. 105–277, div. A, § 101(d) [title V, 
 usc_title: 22
 usc_section: "2359"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2359"
-generated_at: "2026-12-27T14:22:09.992Z"
+generated_at: "2026-12-27T14:23:31.374Z"
 status: "repealed"
 ---
 

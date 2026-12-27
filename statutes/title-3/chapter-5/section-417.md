@@ -3,9 +3,9 @@ title: "Section 417 - Prohibition of intimidation or reprisal"
 usc_title: 3
 usc_section: "417"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 417"
-generated_at: "2026-12-27T14:21:44.509Z"
+generated_at: "2026-12-27T14:23:06.735Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 606 - Effect on other law"
 usc_title: 5
 usc_section: "606"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 606"
-generated_at: "2026-12-27T14:21:46.102Z"
+generated_at: "2026-12-27T14:23:08.293Z"
 status: "active"
 ---
 

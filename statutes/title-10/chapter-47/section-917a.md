@@ -3,9 +3,9 @@ title: "Section 917a - Art. 117a. Wrongful broadcast or distribution of intimate
 usc_title: 10
 usc_section: "917a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 917a"
-generated_at: "2026-12-27T14:21:53.009Z"
+generated_at: "2026-12-27T14:23:13.219Z"
 status: "active"
 ---
 

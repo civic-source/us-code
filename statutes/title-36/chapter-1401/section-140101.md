@@ -3,9 +3,9 @@ title: "Section 140101 - Organization"
 usc_title: 36
 usc_section: "140101"
 chapter: 1401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 140101"
-generated_at: "2026-12-27T14:22:21.746Z"
+generated_at: "2026-12-27T14:23:45.232Z"
 status: "active"
 ---
 

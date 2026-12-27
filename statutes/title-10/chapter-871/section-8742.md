@@ -3,9 +3,9 @@ title: "Section 8742 - Physical examination: employees engaged in hazardous occu
 usc_title: 10
 usc_section: "8742"
 chapter: 871
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8742"
-generated_at: "2026-12-27T14:21:53.783Z"
+generated_at: "2026-12-27T14:23:14.016Z"
 status: "active"
 ---
 

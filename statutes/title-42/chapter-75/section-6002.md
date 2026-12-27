@@ -3,9 +3,9 @@ title: "Section 6002 - Repealed. Pub. L. 103–230, title I, § 104, Apr. 6, 199
 usc_title: 42
 usc_section: "6002"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6002"
-generated_at: "2026-12-27T14:22:35.886Z"
+generated_at: "2026-12-27T14:23:53.770Z"
 status: "repealed"
 ---
 

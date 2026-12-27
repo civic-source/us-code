@@ -3,9 +3,9 @@ title: "Section 11103 - Applicability to national security systems"
 usc_title: 40
 usc_section: "11103"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 11103"
-generated_at: "2026-12-27T14:22:24.622Z"
+generated_at: "2026-12-27T14:23:45.741Z"
 status: "active"
 ---
 

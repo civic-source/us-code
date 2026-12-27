@@ -3,9 +3,9 @@ title: "Section 1951 - Information availability to and disclosure by Secretary"
 usc_title: 25
 usc_section: "1951"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1951"
-generated_at: "2026-12-27T14:22:07.227Z"
+generated_at: "2026-12-27T14:23:29.737Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5104 - State license and registration application and issuance"
 usc_title: 12
 usc_section: "5104"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5104"
-generated_at: "2026-12-27T14:21:57.156Z"
+generated_at: "2026-12-27T14:23:19.260Z"
 status: "active"
 ---
 

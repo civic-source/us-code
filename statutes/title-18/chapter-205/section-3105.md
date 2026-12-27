@@ -3,9 +3,9 @@ title: "Section 3105 - Persons authorized to serve search warrant"
 usc_title: 18
 usc_section: "3105"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3105"
-generated_at: "2026-12-27T14:22:01.812Z"
+generated_at: "2026-12-27T14:23:24.090Z"
 status: "active"
 ---
 

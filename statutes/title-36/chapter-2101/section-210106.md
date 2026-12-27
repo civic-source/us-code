@@ -3,9 +3,9 @@ title: "Section 210106 - Restrictions"
 usc_title: 36
 usc_section: "210106"
 chapter: 2101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 210106"
-generated_at: "2026-12-27T14:22:21.794Z"
+generated_at: "2026-12-27T14:23:45.281Z"
 status: "active"
 ---
 

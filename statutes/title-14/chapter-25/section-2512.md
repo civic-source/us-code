@@ -3,9 +3,9 @@ title: "Section 2512 - Family leave policies for the Coast Guard"
 usc_title: 14
 usc_section: "2512"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2512"
-generated_at: "2026-12-27T14:21:55.426Z"
+generated_at: "2026-12-27T14:23:17.839Z"
 status: "active"
 ---
 

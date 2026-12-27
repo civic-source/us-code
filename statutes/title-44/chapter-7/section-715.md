@@ -3,9 +3,9 @@ title: "Section 715 - Senate and House documents and reports for Department of S
 usc_title: 44
 usc_section: "715"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 715"
-generated_at: "2026-12-27T14:22:29.475Z"
+generated_at: "2026-12-27T14:23:55.217Z"
 status: "active"
 ---
 

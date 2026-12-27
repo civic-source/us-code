@@ -3,9 +3,9 @@ title: "Section 1365 - Public committee; appointment; functions; report"
 usc_title: 15
 usc_section: "1365"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1365"
-generated_at: "2026-12-27T14:21:58.613Z"
+generated_at: "2026-12-27T14:23:20.855Z"
 status: "active"
 ---
 

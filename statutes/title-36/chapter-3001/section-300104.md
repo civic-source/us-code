@@ -3,9 +3,9 @@ title: "Section 300104 - Board of governors"
 usc_title: 36
 usc_section: "300104"
 chapter: 3001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 300104"
-generated_at: "2026-12-27T14:22:21.813Z"
+generated_at: "2026-12-27T14:23:45.301Z"
 status: "active"
 ---
 

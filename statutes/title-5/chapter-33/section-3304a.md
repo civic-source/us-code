@@ -3,9 +3,9 @@ title: "Section 3304a - Competitive service; career appointment after 3 years’
 usc_title: 5
 usc_section: "3304a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3304a"
-generated_at: "2026-12-27T14:21:46.155Z"
+generated_at: "2026-12-27T14:23:08.354Z"
 status: "active"
 ---
 

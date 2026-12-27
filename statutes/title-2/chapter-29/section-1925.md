@@ -3,9 +3,9 @@ title: "Section 1925 - Repealed. Pub. L. 111–145, § 5(a)(2)(B), Mar. 4, 2010,
 usc_title: 2
 usc_section: "1925"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1925"
-generated_at: "2026-12-27T14:21:45.153Z"
+generated_at: "2026-12-27T14:23:07.373Z"
 status: "repealed"
 ---
 

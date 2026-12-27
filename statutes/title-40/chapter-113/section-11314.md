@@ -3,9 +3,9 @@ title: "Section 11314 - Authority to acquire and manage information technology"
 usc_title: 40
 usc_section: "11314"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 11314"
-generated_at: "2026-12-27T14:22:24.627Z"
+generated_at: "2026-12-27T14:23:45.745Z"
 status: "active"
 ---
 

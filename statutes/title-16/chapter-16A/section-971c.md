@@ -3,9 +3,9 @@ title: "Section 971c - Authority of Secretary of State; cooperative enforcement 
 usc_title: 16
 usc_section: "971c"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 971c"
-generated_at: "2026-12-27T14:22:05.004Z"
+generated_at: "2026-12-27T14:23:27.171Z"
 status: "active"
 ---
 

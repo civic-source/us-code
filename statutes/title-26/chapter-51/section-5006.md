@@ -3,9 +3,9 @@ title: "Section 5006 - Determination of tax"
 usc_title: 26
 usc_section: "5006"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5006"
-generated_at: "2026-12-27T14:22:16.584Z"
+generated_at: "2026-12-27T14:23:38.471Z"
 status: "active"
 ---
 

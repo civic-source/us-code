@@ -3,9 +3,9 @@ title: "Section 3632 - Development of risk and needs assessment system"
 usc_title: 18
 usc_section: "3632"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3632"
-generated_at: "2026-12-27T14:22:01.854Z"
+generated_at: "2026-12-27T14:23:24.133Z"
 status: "active"
 ---
 

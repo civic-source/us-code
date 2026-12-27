@@ -3,9 +3,9 @@ title: "Section 1433a - Forgiveness of violations; determinations"
 usc_title: 7
 usc_section: "1433a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1433a"
-generated_at: "2026-12-27T14:21:49.339Z"
+generated_at: "2026-12-27T14:23:15.631Z"
 status: "active"
 ---
 

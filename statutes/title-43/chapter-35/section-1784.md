@@ -3,9 +3,9 @@ title: "Section 1784 - Lands in Alaska; designation as wilderness; management by
 usc_title: 43
 usc_section: "1784"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1784"
-generated_at: "2026-12-27T14:22:29.072Z"
+generated_at: "2026-12-27T14:23:55.840Z"
 status: "active"
 ---
 

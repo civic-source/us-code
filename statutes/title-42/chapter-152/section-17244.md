@@ -3,9 +3,9 @@ title: "Section 17244 - Renewable Energy Innovation Manufacturing Partnership"
 usc_title: 42
 usc_section: "17244"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17244"
-generated_at: "2026-12-27T14:22:36.459Z"
+generated_at: "2026-12-27T14:23:54.365Z"
 status: "active"
 ---
 

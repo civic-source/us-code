@@ -3,9 +3,9 @@ title: "Section 7982 - National dairy market loss payments"
 usc_title: 7
 usc_section: "7982"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7982"
-generated_at: "2026-12-27T14:21:49.699Z"
+generated_at: "2026-12-27T14:23:15.994Z"
 status: "active"
 ---
 

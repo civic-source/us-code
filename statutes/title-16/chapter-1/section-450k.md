@@ -3,9 +3,9 @@ title: "Section 450k - Repealed. Dec. 21, 1944, ch. 634, § 1, 58 Stat. 852"
 usc_title: 16
 usc_section: "450k"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 450k"
-generated_at: "2026-12-27T14:22:04.742Z"
+generated_at: "2026-12-27T14:23:26.912Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3352c - Goals for promptness of determinations regarding securit
 usc_title: 50
 usc_section: "3352c"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3352c"
-generated_at: "2026-12-27T14:22:38.857Z"
+generated_at: "2026-12-27T14:24:01.137Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8303 - Contracts for public works"
 usc_title: 41
 usc_section: "8303"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8303"
-generated_at: "2026-12-27T14:22:28.334Z"
+generated_at: "2026-12-27T14:23:54.712Z"
 status: "active"
 ---
 

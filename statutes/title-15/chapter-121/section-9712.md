@@ -3,9 +3,9 @@ title: "Section 9712 - Availability to the public of flood-related data"
 usc_title: 15
 usc_section: "9712"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9712"
-generated_at: "2026-12-27T14:21:58.884Z"
+generated_at: "2026-12-27T14:23:21.142Z"
 status: "active"
 ---
 

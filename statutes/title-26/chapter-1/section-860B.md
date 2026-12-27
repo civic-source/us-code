@@ -3,9 +3,9 @@ title: "Section 860B - Taxation of holders of regular interests"
 usc_title: 26
 usc_section: "860B"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 860B"
-generated_at: "2026-12-27T14:22:16.248Z"
+generated_at: "2026-12-27T14:23:38.159Z"
 status: "active"
 ---
 

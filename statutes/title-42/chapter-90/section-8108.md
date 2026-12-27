@@ -3,9 +3,9 @@ title: "Section 8108 - Warnings to homeowners of foreclosure rescue scams"
 usc_title: 42
 usc_section: "8108"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8108"
-generated_at: "2026-12-27T14:22:36.101Z"
+generated_at: "2026-12-27T14:23:54.004Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9106 - Management reports"
 usc_title: 31
 usc_section: "9106"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9106"
-generated_at: "2026-12-27T14:22:18.843Z"
+generated_at: "2026-12-27T14:23:42.273Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5532 - Repealed. Pub. L. 106–65, div. A, title VI, § 651(a)(1
 usc_title: 5
 usc_section: "5532"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5532"
-generated_at: "2026-12-27T14:21:46.252Z"
+generated_at: "2026-12-27T14:23:08.452Z"
 status: "repealed"
 ---
 

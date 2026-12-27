@@ -3,9 +3,9 @@ title: "Section 909a - Art. 109a. Mail matter: wrongful taking, opening, etc."
 usc_title: 10
 usc_section: "909a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 909a"
-generated_at: "2026-12-27T14:21:53.007Z"
+generated_at: "2026-12-27T14:23:13.218Z"
 status: "active"
 ---
 

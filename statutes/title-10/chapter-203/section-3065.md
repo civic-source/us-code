@@ -3,9 +3,9 @@ title: "Section 3065 - Assignment and delegation of procurement functions and re
 usc_title: 10
 usc_section: "3065"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3065"
-generated_at: "2026-12-27T14:21:53.471Z"
+generated_at: "2026-12-27T14:23:13.697Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7622 - Employee protection"
 usc_title: 42
 usc_section: "7622"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7622"
-generated_at: "2026-12-27T14:22:36.070Z"
+generated_at: "2026-12-27T14:23:53.973Z"
 status: "active"
 ---
 

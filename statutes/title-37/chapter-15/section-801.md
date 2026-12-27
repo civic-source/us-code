@@ -3,9 +3,9 @@ title: "Section 801 - Repealed. Pub. L. 103–355, title VI, § 6001(a)(1), Oct.
 usc_title: 37
 usc_section: "801"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 801"
-generated_at: "2026-12-27T14:22:22.108Z"
+generated_at: "2026-12-27T14:23:43.645Z"
 status: "repealed"
 ---
 

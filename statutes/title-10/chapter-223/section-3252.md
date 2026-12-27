@@ -3,9 +3,9 @@ title: "Section 3252 - Requirements for information relating to supply chain ris
 usc_title: 10
 usc_section: "3252"
 chapter: 223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3252"
-generated_at: "2026-12-27T14:21:53.485Z"
+generated_at: "2026-12-27T14:23:13.710Z"
 status: "active"
 ---
 

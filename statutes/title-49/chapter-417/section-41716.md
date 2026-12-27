@@ -3,9 +3,9 @@ title: "Section 41716 - Interim slot rules at New York airports"
 usc_title: 49
 usc_section: "41716"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41716"
-generated_at: "2026-12-27T14:22:41.849Z"
+generated_at: "2026-12-27T14:23:59.367Z"
 status: "active"
 ---
 

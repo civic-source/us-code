@@ -3,9 +3,9 @@ title: "Section 413 - Rights and protections under the Fair Labor Standards Act 
 usc_title: 3
 usc_section: "413"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 413"
-generated_at: "2026-12-27T14:21:44.508Z"
+generated_at: "2026-12-27T14:23:06.734Z"
 status: "active"
 ---
 

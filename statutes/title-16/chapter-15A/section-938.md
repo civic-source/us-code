@@ -3,9 +3,9 @@ title: "Section 938 - Notice of proposals"
 usc_title: 16
 usc_section: "938"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 938"
-generated_at: "2026-12-27T14:22:05.000Z"
+generated_at: "2026-12-27T14:23:27.167Z"
 status: "active"
 ---
 

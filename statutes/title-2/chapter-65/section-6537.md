@@ -3,9 +3,9 @@ title: "Section 6537 - Repealed. Pub. L. 116–94, div. E, title II, § 212(a)(3
 usc_title: 2
 usc_section: "6537"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6537"
-generated_at: "2026-12-27T14:21:45.223Z"
+generated_at: "2026-12-27T14:23:07.440Z"
 status: "repealed"
 ---
 

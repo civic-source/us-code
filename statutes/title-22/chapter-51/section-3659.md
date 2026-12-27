@@ -3,9 +3,9 @@ title: "Section 3659 - Repealed. Pub. L. 105–85, div. C, title XXXV, § 3523(a
 usc_title: 22
 usc_section: "3659"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3659"
-generated_at: "2026-12-27T14:22:10.143Z"
+generated_at: "2026-12-27T14:23:31.537Z"
 status: "repealed"
 ---
 

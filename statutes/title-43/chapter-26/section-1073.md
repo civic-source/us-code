@@ -3,9 +3,9 @@ title: "Section 1073 - Repealed. Oct. 31, 1951, ch. 654, § 1(114), 65 Stat. 706
 usc_title: 43
 usc_section: "1073"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1073"
-generated_at: "2026-12-27T14:22:28.999Z"
+generated_at: "2026-12-27T14:23:55.769Z"
 status: "repealed"
 ---
 

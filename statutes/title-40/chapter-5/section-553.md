@@ -3,9 +3,9 @@ title: "Section 553 - Property for correctional facility, law enforcement, and e
 usc_title: 40
 usc_section: "553"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 553"
-generated_at: "2026-12-27T14:22:24.550Z"
+generated_at: "2026-12-27T14:23:45.674Z"
 status: "active"
 ---
 

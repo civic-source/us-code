@@ -3,9 +3,9 @@ title: "Section 1011 - Termination of leases"
 usc_title: 30
 usc_section: "1011"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1011"
-generated_at: "2026-12-27T14:22:11.958Z"
+generated_at: "2026-12-27T14:23:34.027Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6e - Covered countermeasure process"
 usc_title: 42
 usc_section: "6e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6e"
-generated_at: "2026-12-27T14:22:34.060Z"
+generated_at: "2026-12-27T14:23:52.046Z"
 status: "active"
 ---
 

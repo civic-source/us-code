@@ -3,9 +3,9 @@ title: "Section 15751 - Authorization of appropriations"
 usc_title: 40
 usc_section: "15751"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15751"
-generated_at: "2026-12-27T14:22:24.643Z"
+generated_at: "2026-12-27T14:23:45.764Z"
 status: "active"
 ---
 

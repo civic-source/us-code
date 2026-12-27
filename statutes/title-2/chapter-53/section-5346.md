@@ -3,9 +3,9 @@ title: "Section 5346 - Transportation of official records and papers to House Me
 usc_title: 2
 usc_section: "5346"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5346"
-generated_at: "2026-12-27T14:21:45.205Z"
+generated_at: "2026-12-27T14:23:07.424Z"
 status: "active"
 ---
 

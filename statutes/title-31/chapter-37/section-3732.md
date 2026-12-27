@@ -3,9 +3,9 @@ title: "Section 3732 - False claims jurisdiction"
 usc_title: 31
 usc_section: "3732"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3732"
-generated_at: "2026-12-27T14:22:18.769Z"
+generated_at: "2026-12-27T14:23:42.196Z"
 status: "active"
 ---
 

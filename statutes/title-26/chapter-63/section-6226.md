@@ -3,9 +3,9 @@ title: "Section 6226 - Alternative to payment of imputed underpayment by partner
 usc_title: 26
 usc_section: "6226"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6226"
-generated_at: "2026-12-27T14:22:16.698Z"
+generated_at: "2026-12-27T14:23:38.598Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9653 - Repealed. Pub. L. 99–499, title V, § 511(b), Oct. 17, 
 usc_title: 42
 usc_section: "9653"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9653"
-generated_at: "2026-12-27T14:22:36.162Z"
+generated_at: "2026-12-27T14:23:54.063Z"
 status: "repealed"
 ---
 

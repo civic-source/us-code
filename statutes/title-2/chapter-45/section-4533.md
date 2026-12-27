@@ -3,9 +3,9 @@ title: "Section 4533 - Single per annum gross rates of pay for employees"
 usc_title: 2
 usc_section: "4533"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4533"
-generated_at: "2026-12-27T14:21:45.184Z"
+generated_at: "2026-12-27T14:23:07.403Z"
 status: "active"
 ---
 

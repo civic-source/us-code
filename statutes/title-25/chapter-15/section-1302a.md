@@ -3,9 +3,9 @@ title: "Section 1302a - Bureau of Prisons tribal prisoner program"
 usc_title: 25
 usc_section: "1302a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1302a"
-generated_at: "2026-12-27T14:22:07.176Z"
+generated_at: "2026-12-27T14:23:29.691Z"
 status: "active"
 ---
 

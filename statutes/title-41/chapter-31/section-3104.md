@@ -3,9 +3,9 @@ title: "Section 3104 - Small business concerns"
 usc_title: 41
 usc_section: "3104"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3104"
-generated_at: "2026-12-27T14:22:28.297Z"
+generated_at: "2026-12-27T14:23:54.674Z"
 status: "active"
 ---
 

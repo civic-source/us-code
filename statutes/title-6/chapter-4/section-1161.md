@@ -3,9 +3,9 @@ title: "Section 1161 - Railroad transportation security risk assessment and Nati
 usc_title: 6
 usc_section: "1161"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1161"
-generated_at: "2026-12-27T14:21:48.033Z"
+generated_at: "2026-12-27T14:23:10.673Z"
 status: "active"
 ---
 

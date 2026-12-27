@@ -3,9 +3,9 @@ title: "Section 303 - Policy on lands, wildlife and waterfowl refuges, and histo
 usc_title: 49
 usc_section: "303"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 303"
-generated_at: "2026-12-27T14:22:41.483Z"
+generated_at: "2026-12-27T14:23:58.974Z"
 status: "active"
 ---
 

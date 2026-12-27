@@ -3,9 +3,9 @@ title: "Section 5219a - Home Affordable Modification Program guidelines"
 usc_title: 12
 usc_section: "5219a"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5219a"
-generated_at: "2026-12-27T14:21:57.159Z"
+generated_at: "2026-12-27T14:23:19.263Z"
 status: "active"
 ---
 

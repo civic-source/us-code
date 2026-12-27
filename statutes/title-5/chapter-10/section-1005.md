@@ -3,9 +3,9 @@ title: "Section 1005 - Responsibilities of the President"
 usc_title: 5
 usc_section: "1005"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1005"
-generated_at: "2026-12-27T14:21:46.111Z"
+generated_at: "2026-12-27T14:23:08.301Z"
 status: "active"
 ---
 

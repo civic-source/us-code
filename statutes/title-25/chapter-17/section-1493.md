@@ -3,9 +3,9 @@ title: "Section 1493 - Loan refusal; conditions; prohibition against acquisition
 usc_title: 25
 usc_section: "1493"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1493"
-generated_at: "2026-12-27T14:22:07.181Z"
+generated_at: "2026-12-27T14:23:29.696Z"
 status: "active"
 ---
 

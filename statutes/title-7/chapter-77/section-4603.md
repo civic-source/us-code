@@ -3,9 +3,9 @@ title: "Section 4603 - Honey research, promotion, and consumer information order
 usc_title: 7
 usc_section: "4603"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4603"
-generated_at: "2026-12-27T14:21:49.597Z"
+generated_at: "2026-12-27T14:23:15.891Z"
 status: "active"
 ---
 

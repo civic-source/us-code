@@ -3,9 +3,9 @@ title: "Section 2652c - Assistant Secretary of State for Verification and Compli
 usc_title: 22
 usc_section: "2652c"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2652c"
-generated_at: "2026-12-27T14:22:10.059Z"
+generated_at: "2026-12-27T14:23:31.445Z"
 status: "active"
 ---
 

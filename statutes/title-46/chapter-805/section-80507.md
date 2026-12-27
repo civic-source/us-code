@@ -3,9 +3,9 @@ title: "Section 80507 - Employee protection"
 usc_title: 46
 usc_section: "80507"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 80507"
-generated_at: "2026-12-27T14:22:40.367Z"
+generated_at: "2026-12-27T14:24:00.237Z"
 status: "active"
 ---
 

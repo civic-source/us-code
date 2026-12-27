@@ -3,9 +3,9 @@ title: "Section 17702 - Transfer of Government-owned long-lines communication fa
 usc_title: 40
 usc_section: "17702"
 chapter: 177
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17702"
-generated_at: "2026-12-27T14:22:24.646Z"
+generated_at: "2026-12-27T14:23:45.768Z"
 status: "active"
 ---
 

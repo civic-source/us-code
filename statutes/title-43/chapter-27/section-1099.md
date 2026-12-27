@@ -3,9 +3,9 @@ title: "Section 1099 - Division into counties before opening to settlement; rese
 usc_title: 43
 usc_section: "1099"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1099"
-generated_at: "2026-12-27T14:22:28.999Z"
+generated_at: "2026-12-27T14:23:55.769Z"
 status: "active"
 ---
 

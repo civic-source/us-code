@@ -3,9 +3,9 @@ title: "Section 9405 - Imposition of additional sanctions with respect to person
 usc_title: 22
 usc_section: "9405"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9405"
-generated_at: "2026-12-27T14:22:10.358Z"
+generated_at: "2026-12-27T14:23:31.755Z"
 status: "active"
 ---
 

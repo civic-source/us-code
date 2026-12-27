@@ -3,9 +3,9 @@ title: "Section 3408 - Refund of processed wheat assessment"
 usc_title: 7
 usc_section: "3408"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3408"
-generated_at: "2026-12-27T14:21:49.584Z"
+generated_at: "2026-12-27T14:23:15.879Z"
 status: "active"
 ---
 

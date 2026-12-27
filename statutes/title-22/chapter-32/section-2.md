@@ -3,9 +3,9 @@ title: "Section 2 - Enforcement of nonproliferation treaties"
 usc_title: 22
 usc_section: "2"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2"
-generated_at: "2026-12-27T14:22:10.022Z"
+generated_at: "2026-12-27T14:23:31.406Z"
 status: "active"
 ---
 

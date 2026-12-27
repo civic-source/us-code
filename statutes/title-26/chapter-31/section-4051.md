@@ -3,9 +3,9 @@ title: "Section 4051 - Imposition of tax on heavy trucks and trailers sold at re
 usc_title: 26
 usc_section: "4051"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4051"
-generated_at: "2026-12-27T14:22:16.505Z"
+generated_at: "2026-12-27T14:23:38.399Z"
 status: "active"
 ---
 

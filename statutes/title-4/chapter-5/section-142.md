@@ -3,9 +3,9 @@ title: "Section 142 - Appointment of experts"
 usc_title: 4
 usc_section: "142"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 142"
-generated_at: "2026-12-27T14:21:44.458Z"
+generated_at: "2026-12-27T14:23:06.601Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410uuu - Manhattan Project National Historical Park"
 usc_title: 16
 usc_section: "410uuu"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410uuu"
-generated_at: "2026-12-27T14:22:04.708Z"
+generated_at: "2026-12-27T14:23:26.879Z"
 status: "active"
 ---
 

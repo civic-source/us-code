@@ -3,9 +3,9 @@ title: "Section 790 - Repealed. Pub. L. 102–569, title V, § 502(a), Oct. 29, 
 usc_title: 29
 usc_section: "790"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 790"
-generated_at: "2026-12-27T14:22:13.251Z"
+generated_at: "2026-12-27T14:23:34.627Z"
 status: "repealed"
 ---
 

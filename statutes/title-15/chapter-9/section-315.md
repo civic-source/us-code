@@ -3,9 +3,9 @@ title: "Section 315 - Changes or assignment to duty"
 usc_title: 15
 usc_section: "315"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 315"
-generated_at: "2026-12-27T14:21:58.444Z"
+generated_at: "2026-12-27T14:23:20.676Z"
 status: "active"
 ---
 

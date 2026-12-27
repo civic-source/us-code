@@ -3,9 +3,9 @@ title: "Section 2349a - Repealed. Pub. L. 112–239, div. A, title X, § 1076(g)
 usc_title: 10
 usc_section: "2349a"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2349a"
-generated_at: "2026-12-27T14:21:53.323Z"
+generated_at: "2026-12-27T14:23:13.545Z"
 status: "repealed"
 ---
 

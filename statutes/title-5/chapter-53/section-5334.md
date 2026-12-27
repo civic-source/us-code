@@ -3,9 +3,9 @@ title: "Section 5334 - Rate on change of position or type of appointment; regula
 usc_title: 5
 usc_section: "5334"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5334"
-generated_at: "2026-12-27T14:21:46.231Z"
+generated_at: "2026-12-27T14:23:08.433Z"
 status: "active"
 ---
 

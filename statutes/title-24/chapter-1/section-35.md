@@ -3,9 +3,9 @@ title: "Section 35 - Limitation of medical, surgical or hospital services"
 usc_title: 24
 usc_section: "35"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 35"
-generated_at: "2026-12-27T14:22:06.642Z"
+generated_at: "2026-12-27T14:23:28.803Z"
 status: "active"
 ---
 

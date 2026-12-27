@@ -3,9 +3,9 @@ title: "Section 360dd - Open protocols for investigations of drugs for rare dise
 usc_title: 21
 usc_section: "360dd"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 360dd"
-generated_at: "2026-12-27T14:22:08.306Z"
+generated_at: "2026-12-27T14:23:32.381Z"
 status: "active"
 ---
 

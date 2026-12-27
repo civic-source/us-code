@@ -3,9 +3,9 @@ title: "Section 3321 - Short title"
 usc_title: 25
 usc_section: "3321"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3321"
-generated_at: "2026-12-27T14:22:07.270Z"
+generated_at: "2026-12-27T14:23:29.778Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1007 - Authorization of appropriations"
 usc_title: 16
 usc_section: "1007"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1007"
-generated_at: "2026-12-27T14:22:05.011Z"
+generated_at: "2026-12-27T14:23:27.178Z"
 status: "active"
 ---
 

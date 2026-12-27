@@ -3,9 +3,9 @@ title: "Section 12392 - Enforcement of statutory rape laws"
 usc_title: 34
 usc_section: "12392"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12392"
-generated_at: "2026-12-27T14:22:20.110Z"
+generated_at: "2026-12-27T14:23:40.885Z"
 status: "active"
 ---
 

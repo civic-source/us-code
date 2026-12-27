@@ -3,9 +3,9 @@ title: "Section 2181 - Physical fitness of officers"
 usc_title: 14
 usc_section: "2181"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2181"
-generated_at: "2026-12-27T14:21:55.421Z"
+generated_at: "2026-12-27T14:23:17.832Z"
 status: "active"
 ---
 

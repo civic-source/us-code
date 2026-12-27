@@ -3,9 +3,9 @@ title: "Section 1130b - Authorization of appropriations"
 usc_title: 20
 usc_section: "1130b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1130b"
-generated_at: "2026-12-27T14:22:03.126Z"
+generated_at: "2026-12-27T14:23:25.293Z"
 status: "active"
 ---
 

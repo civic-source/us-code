@@ -3,9 +3,9 @@ title: "Section 36 - Purchase of books"
 usc_title: 43
 usc_section: "36"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 36"
-generated_at: "2026-12-27T14:22:28.895Z"
+generated_at: "2026-12-27T14:23:55.680Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2706 - Administrative provisions"
 usc_title: 44
 usc_section: "2706"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2706"
-generated_at: "2026-12-27T14:22:29.507Z"
+generated_at: "2026-12-27T14:23:55.259Z"
 status: "active"
 ---
 

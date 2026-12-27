@@ -3,9 +3,9 @@ title: "Section 2447e - Renumbered § 4425]"
 usc_title: 10
 usc_section: "2447e"
 chapter: 144
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2447e"
-generated_at: "2026-12-27T14:21:53.336Z"
+generated_at: "2026-12-27T14:23:13.560Z"
 status: "renumbered"
 ---
 

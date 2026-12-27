@@ -3,9 +3,9 @@ title: "Section 831n - Bonds for future construction; amount, terms, and conditi
 usc_title: 16
 usc_section: "831n"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831n"
-generated_at: "2026-12-27T14:22:04.979Z"
+generated_at: "2026-12-27T14:23:27.147Z"
 status: "active"
 ---
 

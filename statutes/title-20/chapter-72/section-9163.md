@@ -3,9 +3,9 @@ title: "Section 9163 - State and local initiatives"
 usc_title: 20
 usc_section: "9163"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9163"
-generated_at: "2026-12-27T14:22:03.362Z"
+generated_at: "2026-12-27T14:23:25.517Z"
 status: "active"
 ---
 

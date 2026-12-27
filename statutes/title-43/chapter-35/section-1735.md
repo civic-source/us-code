@@ -3,9 +3,9 @@ title: "Section 1735 - Forfeitures and deposits"
 usc_title: 43
 usc_section: "1735"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1735"
-generated_at: "2026-12-27T14:22:29.063Z"
+generated_at: "2026-12-27T14:23:55.831Z"
 status: "active"
 ---
 

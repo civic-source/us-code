@@ -3,9 +3,9 @@ title: "Section 1826h - Biennial report on international compliance"
 usc_title: 16
 usc_section: "1826h"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1826h"
-generated_at: "2026-12-27T14:22:05.153Z"
+generated_at: "2026-12-27T14:23:27.310Z"
 status: "active"
 ---
 

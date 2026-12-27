@@ -3,9 +3,9 @@ title: "Section 1337a - Repealed. Pub. L. 100–418, title I, § 1342(c), Aug. 2
 usc_title: 19
 usc_section: "1337a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1337a"
-generated_at: "2026-12-27T14:22:00.822Z"
+generated_at: "2026-12-27T14:23:23.159Z"
 status: "repealed"
 ---
 

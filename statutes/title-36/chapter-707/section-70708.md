@@ -3,9 +3,9 @@ title: "Section 70708 - Nonapplication of audit requirements"
 usc_title: 36
 usc_section: "70708"
 chapter: 707
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70708"
-generated_at: "2026-12-27T14:22:21.732Z"
+generated_at: "2026-12-27T14:23:45.218Z"
 status: "active"
 ---
 

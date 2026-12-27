@@ -3,9 +3,9 @@ title: "Section 2304 - Federal minimum standards for warranties"
 usc_title: 15
 usc_section: "2304"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2304"
-generated_at: "2026-12-27T14:21:58.712Z"
+generated_at: "2026-12-27T14:23:20.959Z"
 status: "active"
 ---
 

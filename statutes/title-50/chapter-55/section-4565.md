@@ -3,9 +3,9 @@ title: "Section 4565 - Authority to review certain mergers, acquisitions, and ta
 usc_title: 50
 usc_section: "4565"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4565"
-generated_at: "2026-12-27T14:22:38.943Z"
+generated_at: "2026-12-27T14:24:01.224Z"
 status: "active"
 ---
 

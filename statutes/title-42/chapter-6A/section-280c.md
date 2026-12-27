@@ -3,9 +3,9 @@ title: "Section 280c - Establishment of program"
 usc_title: 42
 usc_section: "280c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 280c"
-generated_at: "2026-12-27T14:22:34.153Z"
+generated_at: "2026-12-27T14:23:52.107Z"
 status: "active"
 ---
 

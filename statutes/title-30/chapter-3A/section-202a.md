@@ -3,9 +3,9 @@ title: "Section 202a - Consolidation of coal leases into logical mining unit"
 usc_title: 30
 usc_section: "202a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 202a"
-generated_at: "2026-12-27T14:22:11.921Z"
+generated_at: "2026-12-27T14:23:33.983Z"
 status: "active"
 ---
 

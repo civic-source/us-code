@@ -3,9 +3,9 @@ title: "Section 559c - Powers of officers and employees of Forest Service"
 usc_title: 16
 usc_section: "559c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 559c"
-generated_at: "2026-12-27T14:22:04.871Z"
+generated_at: "2026-12-27T14:23:27.040Z"
 status: "active"
 ---
 

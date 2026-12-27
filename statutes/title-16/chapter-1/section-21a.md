@@ -3,9 +3,9 @@ title: "Section 21a - Revision of boundaries; contiguous national forests; juris
 usc_title: 16
 usc_section: "21a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 21a"
-generated_at: "2026-12-27T14:22:04.605Z"
+generated_at: "2026-12-27T14:23:26.773Z"
 status: "active"
 ---
 

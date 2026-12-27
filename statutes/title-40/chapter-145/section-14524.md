@@ -3,9 +3,9 @@ title: "Section 14524 - Program development criteria"
 usc_title: 40
 usc_section: "14524"
 chapter: 145
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 14524"
-generated_at: "2026-12-27T14:22:24.637Z"
+generated_at: "2026-12-27T14:23:45.759Z"
 status: "active"
 ---
 

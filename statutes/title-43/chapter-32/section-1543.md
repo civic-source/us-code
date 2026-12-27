@@ -3,9 +3,9 @@ title: "Section 1543 - Lower Colorado River Basin Development Fund"
 usc_title: 43
 usc_section: "1543"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1543"
-generated_at: "2026-12-27T14:22:29.028Z"
+generated_at: "2026-12-27T14:23:55.797Z"
 status: "active"
 ---
 

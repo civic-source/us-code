@@ -3,9 +3,9 @@ title: "Section 2399d - Shipping differential"
 usc_title: 22
 usc_section: "2399d"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2399d"
-generated_at: "2026-12-27T14:22:10.016Z"
+generated_at: "2026-12-27T14:23:31.400Z"
 status: "active"
 ---
 

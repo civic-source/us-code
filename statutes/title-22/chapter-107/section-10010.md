@@ -3,9 +3,9 @@ title: "Section 10010 - Limitation on assistance to the Sudanese security and in
 usc_title: 22
 usc_section: "10010"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10010"
-generated_at: "2026-12-27T14:22:10.378Z"
+generated_at: "2026-12-27T14:23:31.779Z"
 status: "active"
 ---
 

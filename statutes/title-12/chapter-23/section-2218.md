@@ -3,9 +3,9 @@ title: "Section 2218 - Lines of insurance"
 usc_title: 12
 usc_section: "2218"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2218"
-generated_at: "2026-12-27T14:21:57.053Z"
+generated_at: "2026-12-27T14:23:19.153Z"
 status: "active"
 ---
 

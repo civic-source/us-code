@@ -3,9 +3,9 @@ title: "Section 144 - Certain balances counted toward reserves in dependencies a
 usc_title: 12
 usc_section: "144"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 144"
-generated_at: "2026-12-27T14:21:56.717Z"
+generated_at: "2026-12-27T14:23:18.817Z"
 status: "active"
 ---
 

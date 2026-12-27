@@ -3,9 +3,9 @@ title: "Section 620a - Priority to planning reports of certain additional partic
 usc_title: 43
 usc_section: "620a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 620a"
-generated_at: "2026-12-27T14:22:28.974Z"
+generated_at: "2026-12-27T14:23:55.748Z"
 status: "active"
 ---
 

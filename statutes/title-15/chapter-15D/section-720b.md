@@ -3,9 +3,9 @@ title: "Section 720b - Environmental reviews"
 usc_title: 15
 usc_section: "720b"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 720b"
-generated_at: "2026-12-27T14:21:58.567Z"
+generated_at: "2026-12-27T14:23:20.809Z"
 status: "active"
 ---
 

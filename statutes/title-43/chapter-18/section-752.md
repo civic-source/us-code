@@ -3,9 +3,9 @@ title: "Section 752 - Boundaries and contents of public lands; how ascertained"
 usc_title: 43
 usc_section: "752"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 752"
-generated_at: "2026-12-27T14:22:28.981Z"
+generated_at: "2026-12-27T14:23:55.755Z"
 status: "active"
 ---
 

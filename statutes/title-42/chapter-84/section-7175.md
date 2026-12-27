@@ -3,9 +3,9 @@ title: "Section 7175 - Right of Secretary to intervene in Commission proceedings
 usc_title: 42
 usc_section: "7175"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7175"
-generated_at: "2026-12-27T14:22:35.994Z"
+generated_at: "2026-12-27T14:23:53.878Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4174 - Contracts: acquisition, construction, or furnishing of te
 usc_title: 10
 usc_section: "4174"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4174"
-generated_at: "2026-12-27T14:21:53.550Z"
+generated_at: "2026-12-27T14:23:13.777Z"
 status: "active"
 ---
 

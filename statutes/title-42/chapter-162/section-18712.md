@@ -3,9 +3,9 @@ title: "Section 18712 - Electric grid reliability and resilience research, devel
 usc_title: 42
 usc_section: "18712"
 chapter: 162
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18712"
-generated_at: "2026-12-27T14:22:36.497Z"
+generated_at: "2026-12-27T14:23:54.403Z"
 status: "active"
 ---
 

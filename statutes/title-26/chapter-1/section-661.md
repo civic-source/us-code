@@ -3,9 +3,9 @@ title: "Section 661 - Deduction for estates and trusts accumulating income or di
 usc_title: 26
 usc_section: "661"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 661"
-generated_at: "2026-12-27T14:22:16.198Z"
+generated_at: "2026-12-27T14:23:38.112Z"
 status: "active"
 ---
 

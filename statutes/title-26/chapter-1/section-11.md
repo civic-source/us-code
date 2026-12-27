@@ -3,9 +3,9 @@ title: "Section 11 - Tax imposed"
 usc_title: 26
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 11"
-generated_at: "2026-12-27T14:22:15.670Z"
+generated_at: "2026-12-27T14:23:37.605Z"
 status: "active"
 ---
 

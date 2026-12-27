@@ -3,9 +3,9 @@ title: "Section 1348 - Repealed. Pub. L. 97–34, title I, § 101(c)(1), Aug. 13
 usc_title: 26
 usc_section: "1348"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1348"
-generated_at: "2026-12-27T14:22:16.367Z"
+generated_at: "2026-12-27T14:23:38.271Z"
 status: "repealed"
 ---
 

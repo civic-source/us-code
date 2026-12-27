@@ -3,9 +3,9 @@ title: "Section 11704 - Rights and remedies of persons injured by rail carriers"
 usc_title: 49
 usc_section: "11704"
 chapter: 117
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 11704"
-generated_at: "2026-12-27T14:22:41.606Z"
+generated_at: "2026-12-27T14:23:59.123Z"
 status: "active"
 ---
 

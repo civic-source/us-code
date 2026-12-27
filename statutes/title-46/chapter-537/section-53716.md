@@ -3,9 +3,9 @@ title: "Section 53716 - Deposit fund"
 usc_title: 46
 usc_section: "53716"
 chapter: 537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53716"
-generated_at: "2026-12-27T14:22:40.313Z"
+generated_at: "2026-12-27T14:24:00.183Z"
 status: "active"
 ---
 

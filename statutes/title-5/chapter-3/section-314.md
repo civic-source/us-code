@@ -3,9 +3,9 @@ title: "Section 314 - Statistical expertise"
 usc_title: 5
 usc_section: "314"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 314"
-generated_at: "2026-12-27T14:21:46.039Z"
+generated_at: "2026-12-27T14:23:08.235Z"
 status: "active"
 ---
 

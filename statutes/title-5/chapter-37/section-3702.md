@@ -3,9 +3,9 @@ title: "Section 3702 - General provisions"
 usc_title: 5
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3702"
-generated_at: "2026-12-27T14:21:46.179Z"
+generated_at: "2026-12-27T14:23:08.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2695a - Model guidelines for siting of school facilities"
 usc_title: 15
 usc_section: "2695a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2695a"
-generated_at: "2026-12-27T14:21:58.733Z"
+generated_at: "2026-12-27T14:23:20.982Z"
 status: "active"
 ---
 

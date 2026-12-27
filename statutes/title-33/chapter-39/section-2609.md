@@ -3,9 +3,9 @@ title: "Section 2609 - Penalties"
 usc_title: 33
 usc_section: "2609"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2609"
-generated_at: "2026-12-27T14:22:19.619Z"
+generated_at: "2026-12-27T14:23:41.692Z"
 status: "active"
 ---
 

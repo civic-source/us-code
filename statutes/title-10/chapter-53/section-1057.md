@@ -3,9 +3,9 @@ title: "Section 1057 - Use of armed forces insignia on State license plates"
 usc_title: 10
 usc_section: "1057"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1057"
-generated_at: "2026-12-27T14:21:53.044Z"
+generated_at: "2026-12-27T14:23:13.256Z"
 status: "active"
 ---
 

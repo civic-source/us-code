@@ -3,9 +3,9 @@ title: "Section 2a - Teacher science and technology enhancement Institute progra
 usc_title: 15
 usc_section: "2a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2a"
-generated_at: "2026-12-27T14:21:58.430Z"
+generated_at: "2026-12-27T14:23:20.659Z"
 status: "active"
 ---
 

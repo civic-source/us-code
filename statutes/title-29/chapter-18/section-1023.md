@@ -3,9 +3,9 @@ title: "Section 1023 - Annual reports"
 usc_title: 29
 usc_section: "1023"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1023"
-generated_at: "2026-12-27T14:22:13.282Z"
+generated_at: "2026-12-27T14:23:34.655Z"
 status: "active"
 ---
 

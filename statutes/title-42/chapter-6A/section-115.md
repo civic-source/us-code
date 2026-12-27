@@ -3,9 +3,9 @@ title: "Section 115 - Protecting patients and improving the accuracy of provider
 usc_title: 42
 usc_section: "115"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 115"
-generated_at: "2026-12-27T14:22:34.537Z"
+generated_at: "2026-12-27T14:23:52.406Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8702 - Definitions"
 usc_title: 40
 usc_section: "8702"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8702"
-generated_at: "2026-12-27T14:22:24.609Z"
+generated_at: "2026-12-27T14:23:45.731Z"
 status: "active"
 ---
 

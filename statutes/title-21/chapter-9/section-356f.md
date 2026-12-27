@@ -3,9 +3,9 @@ title: "Section 356f - Hospital repackaging of drugs in shortage"
 usc_title: 21
 usc_section: "356f"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 356f"
-generated_at: "2026-12-27T14:22:08.281Z"
+generated_at: "2026-12-27T14:23:32.357Z"
 status: "active"
 ---
 

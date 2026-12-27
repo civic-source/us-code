@@ -3,9 +3,9 @@ title: "Section 12331 - Purpose"
 usc_title: 42
 usc_section: "12331"
 chapter: 127
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12331"
-generated_at: "2026-12-27T14:22:36.275Z"
+generated_at: "2026-12-27T14:23:54.179Z"
 status: "active"
 ---
 

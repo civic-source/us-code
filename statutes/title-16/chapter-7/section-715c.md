@@ -3,9 +3,9 @@ title: "Section 715c - Areas recommended for approval; character"
 usc_title: 16
 usc_section: "715c"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 715c"
-generated_at: "2026-12-27T14:22:04.929Z"
+generated_at: "2026-12-27T14:23:27.098Z"
 status: "active"
 ---
 

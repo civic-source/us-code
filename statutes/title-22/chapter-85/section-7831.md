@@ -3,9 +3,9 @@ title: "Section 7831 - Report on United States humanitarian assistance"
 usc_title: 22
 usc_section: "7831"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7831"
-generated_at: "2026-12-27T14:22:10.307Z"
+generated_at: "2026-12-27T14:23:31.704Z"
 status: "active"
 ---
 

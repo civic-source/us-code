@@ -3,9 +3,9 @@ title: "Section 17o - Repealed or Omitted"
 usc_title: 16
 usc_section: "17o"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 17o"
-generated_at: "2026-12-27T14:22:04.604Z"
+generated_at: "2026-12-27T14:23:26.771Z"
 status: "repealed"
 ---
 

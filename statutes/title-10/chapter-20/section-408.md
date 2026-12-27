@@ -3,9 +3,9 @@ title: "Section 408 - Assistance in support of Department of Defense accounting 
 usc_title: 10
 usc_section: "408"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 408"
-generated_at: "2026-12-27T14:21:52.896Z"
+generated_at: "2026-12-27T14:23:13.095Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1708 - Prices for sales copies of publications; crediting of rec
 usc_title: 44
 usc_section: "1708"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1708"
-generated_at: "2026-12-27T14:22:29.485Z"
+generated_at: "2026-12-27T14:23:55.236Z"
 status: "active"
 ---
 

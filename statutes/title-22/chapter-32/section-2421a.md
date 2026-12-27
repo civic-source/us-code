@@ -3,9 +3,9 @@ title: "Section 2421a - Capital projects office within Agency for International 
 usc_title: 22
 usc_section: "2421a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2421a"
-generated_at: "2026-12-27T14:22:10.021Z"
+generated_at: "2026-12-27T14:23:31.404Z"
 status: "active"
 ---
 

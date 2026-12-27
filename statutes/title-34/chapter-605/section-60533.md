@@ -3,9 +3,9 @@ title: "Section 60533 - Bureau of Prisons policy on mentoring contacts"
 usc_title: 34
 usc_section: "60533"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60533"
-generated_at: "2026-12-27T14:22:20.188Z"
+generated_at: "2026-12-27T14:23:40.963Z"
 status: "active"
 ---
 

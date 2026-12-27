@@ -3,9 +3,9 @@ title: "Section 4101 - Definitions"
 usc_title: 5
 usc_section: "4101"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4101"
-generated_at: "2026-12-27T14:21:46.180Z"
+generated_at: "2026-12-27T14:23:08.378Z"
 status: "active"
 ---
 

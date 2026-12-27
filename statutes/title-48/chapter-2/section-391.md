@@ -3,9 +3,9 @@ title: "Section 391 - Repealed. May 4, 1934, ch. 211, § 1, 48 Stat. 663"
 usc_title: 48
 usc_section: "391"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 391"
-generated_at: "2026-12-27T14:22:39.629Z"
+generated_at: "2026-12-27T14:23:57.713Z"
 status: "repealed"
 ---
 

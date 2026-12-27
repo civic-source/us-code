@@ -3,9 +3,9 @@ title: "Section 3204 - Central registry"
 usc_title: 25
 usc_section: "3204"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3204"
-generated_at: "2026-12-27T14:22:07.267Z"
+generated_at: "2026-12-27T14:23:29.776Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40a - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862"
 usc_title: 27
 usc_section: "40a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 40a"
-generated_at: "2026-12-27T14:22:11.557Z"
+generated_at: "2026-12-27T14:23:33.738Z"
 status: "repealed"
 ---
 

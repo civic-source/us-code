@@ -3,9 +3,9 @@ title: "Section 437 - Repealed. Pub. L. 104–178, § 1(a), Aug. 6, 1996, 110 St
 usc_title: 18
 usc_section: "437"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 437"
-generated_at: "2026-12-27T14:22:01.651Z"
+generated_at: "2026-12-27T14:23:23.925Z"
 status: "repealed"
 ---
 

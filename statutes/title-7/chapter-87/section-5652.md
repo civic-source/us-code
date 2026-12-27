@@ -3,9 +3,9 @@ title: "Section 5652 - Relief from unfair trade practices"
 usc_title: 7
 usc_section: "5652"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5652"
-generated_at: "2026-12-27T14:21:49.611Z"
+generated_at: "2026-12-27T14:23:15.905Z"
 status: "active"
 ---
 

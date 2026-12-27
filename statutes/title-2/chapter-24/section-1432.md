@@ -3,9 +3,9 @@ title: "Section 1432 - Political affiliation and place of residence"
 usc_title: 2
 usc_section: "1432"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1432"
-generated_at: "2026-12-27T14:21:45.131Z"
+generated_at: "2026-12-27T14:23:07.354Z"
 status: "active"
 ---
 

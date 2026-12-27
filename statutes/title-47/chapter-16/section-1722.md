@@ -3,9 +3,9 @@ title: "Section 1722 - Sense of Congress"
 usc_title: 47
 usc_section: "1722"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1722"
-generated_at: "2026-12-27T14:22:39.440Z"
+generated_at: "2026-12-27T14:23:57.532Z"
 status: "active"
 ---
 

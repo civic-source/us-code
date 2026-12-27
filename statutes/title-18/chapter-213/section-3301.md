@@ -3,9 +3,9 @@ title: "Section 3301 - Securities fraud offenses"
 usc_title: 18
 usc_section: "3301"
 chapter: 213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3301"
-generated_at: "2026-12-27T14:22:01.829Z"
+generated_at: "2026-12-27T14:23:24.108Z"
 status: "active"
 ---
 

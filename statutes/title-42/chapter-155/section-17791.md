@@ -3,9 +3,9 @@ title: "Section 17791 - Repealed or Omitted"
 usc_title: 42
 usc_section: "17791"
 chapter: 155
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17791"
-generated_at: "2026-12-27T14:22:36.468Z"
+generated_at: "2026-12-27T14:23:54.374Z"
 status: "repealed"
 ---
 

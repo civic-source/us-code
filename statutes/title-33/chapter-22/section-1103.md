@@ -3,9 +3,9 @@ title: "Section 1103 - Executive responsibilities; utilization of staff, interag
 usc_title: 33
 usc_section: "1103"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1103"
-generated_at: "2026-12-27T14:22:19.462Z"
+generated_at: "2026-12-27T14:23:41.548Z"
 status: "active"
 ---
 

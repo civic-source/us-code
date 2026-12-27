@@ -3,9 +3,9 @@ title: "Section 9582 - Participation of Federal departments and agencies"
 usc_title: 15
 usc_section: "9582"
 chapter: 120
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9582"
-generated_at: "2026-12-27T14:21:58.882Z"
+generated_at: "2026-12-27T14:23:21.140Z"
 status: "active"
 ---
 

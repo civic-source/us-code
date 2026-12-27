@@ -3,9 +3,9 @@ title: "Section 40702 - Additional research and development initiative"
 usc_title: 51
 usc_section: "40702"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40702"
-generated_at: "2026-12-27T14:22:43.765Z"
+generated_at: "2026-12-27T14:24:03.046Z"
 status: "active"
 ---
 

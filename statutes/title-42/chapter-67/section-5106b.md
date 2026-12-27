@@ -3,9 +3,9 @@ title: "Section 5106b - Repealed. Pub. L. 104–235, title I, § 108, Oct. 3, 19
 usc_title: 42
 usc_section: "5106b"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5106b"
-generated_at: "2026-12-27T14:22:35.800Z"
+generated_at: "2026-12-27T14:23:53.684Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 80505 - Enforcement"
 usc_title: 46
 usc_section: "80505"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 80505"
-generated_at: "2026-12-27T14:22:40.367Z"
+generated_at: "2026-12-27T14:24:00.236Z"
 status: "active"
 ---
 

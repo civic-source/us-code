@@ -3,9 +3,9 @@ title: "Section 9709 - Coordinated education efforts"
 usc_title: 20
 usc_section: "9709"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9709"
-generated_at: "2026-12-27T14:22:03.376Z"
+generated_at: "2026-12-27T14:23:25.530Z"
 status: "active"
 ---
 

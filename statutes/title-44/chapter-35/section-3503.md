@@ -3,9 +3,9 @@ title: "Section 3503 - Office of Information and Regulatory Affairs"
 usc_title: 44
 usc_section: "3503"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3503"
-generated_at: "2026-12-27T14:22:29.519Z"
+generated_at: "2026-12-27T14:23:55.272Z"
 status: "active"
 ---
 

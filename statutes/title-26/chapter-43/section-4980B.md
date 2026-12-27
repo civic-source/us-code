@@ -3,9 +3,9 @@ title: "Section 4980B - Failure to satisfy continuation coverage requirements of
 usc_title: 26
 usc_section: "4980B"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4980B"
-generated_at: "2026-12-27T14:22:16.570Z"
+generated_at: "2026-12-27T14:23:38.461Z"
 status: "active"
 ---
 

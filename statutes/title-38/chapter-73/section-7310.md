@@ -3,9 +3,9 @@ title: "Section 7310 - Office of Women’s Health"
 usc_title: 38
 usc_section: "7310"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7310"
-generated_at: "2026-12-27T14:22:23.348Z"
+generated_at: "2026-12-27T14:23:44.771Z"
 status: "active"
 ---
 

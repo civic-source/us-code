@@ -3,9 +3,9 @@ title: "Section 3 - Repealed. Pub. L. 110–234, title VI, § 6002(b), May 22, 2
 usc_title: 7
 usc_section: "3"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3"
-generated_at: "2026-12-27T14:21:49.471Z"
+generated_at: "2026-12-27T14:23:15.764Z"
 status: "repealed"
 ---
 

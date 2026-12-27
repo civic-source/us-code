@@ -3,9 +3,9 @@ title: "Section 7271b - Repealed. Pub. L. 106–65, div. C, title XXXII, § 3294
 usc_title: 42
 usc_section: "7271b"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7271b"
-generated_at: "2026-12-27T14:22:36.000Z"
+generated_at: "2026-12-27T14:23:53.887Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15905 - Royalty relief for deep water production"
 usc_title: 42
 usc_section: "15905"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15905"
-generated_at: "2026-12-27T14:22:36.388Z"
+generated_at: "2026-12-27T14:23:54.290Z"
 status: "active"
 ---
 

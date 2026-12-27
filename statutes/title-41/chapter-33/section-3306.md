@@ -3,9 +3,9 @@ title: "Section 3306 - Planning and solicitation requirements"
 usc_title: 41
 usc_section: "3306"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3306"
-generated_at: "2026-12-27T14:22:28.300Z"
+generated_at: "2026-12-27T14:23:54.677Z"
 status: "active"
 ---
 

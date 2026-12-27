@@ -3,9 +3,9 @@ title: "Section 308 - United States Customs Service"
 usc_title: 31
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 308"
-generated_at: "2026-12-27T14:22:18.650Z"
+generated_at: "2026-12-27T14:23:42.077Z"
 status: "active"
 ---
 

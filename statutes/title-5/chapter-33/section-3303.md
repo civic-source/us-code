@@ -3,9 +3,9 @@ title: "Section 3303 - Competitive service; recommendations of Senators or Repre
 usc_title: 5
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3303"
-generated_at: "2026-12-27T14:21:46.153Z"
+generated_at: "2026-12-27T14:23:08.350Z"
 status: "active"
 ---
 

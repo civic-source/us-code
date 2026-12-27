@@ -3,9 +3,9 @@ title: "Section 17911 - National Institute for Standards and Technology testing"
 usc_title: 42
 usc_section: "17911"
 chapter: 156
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17911"
-generated_at: "2026-12-27T14:22:36.469Z"
+generated_at: "2026-12-27T14:23:54.375Z"
 status: "active"
 ---
 

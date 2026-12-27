@@ -3,9 +3,9 @@ title: "Section 30105 - Restriction on recovery by non-citizens and non-resident
 usc_title: 46
 usc_section: "30105"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30105"
-generated_at: "2026-12-27T14:22:40.237Z"
+generated_at: "2026-12-27T14:24:00.097Z"
 status: "active"
 ---
 

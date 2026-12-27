@@ -3,9 +3,9 @@ title: "Section 133a - Under Secretary of Defense for Research and Engineering"
 usc_title: 10
 usc_section: "133a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 133a"
-generated_at: "2026-12-27T14:21:52.804Z"
+generated_at: "2026-12-27T14:23:13.012Z"
 status: "active"
 ---
 

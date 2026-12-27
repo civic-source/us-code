@@ -3,9 +3,9 @@ title: "Section 1214 - Right to full and fair hearing"
 usc_title: 10
 usc_section: "1214"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1214"
-generated_at: "2026-12-27T14:21:53.141Z"
+generated_at: "2026-12-27T14:23:13.358Z"
 status: "active"
 ---
 

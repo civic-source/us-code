@@ -3,9 +3,9 @@ title: "Section 7264 - Repealed. Pub. L. 94–455, title XIX, § 1904(b)(9)(C)(i
 usc_title: 26
 usc_section: "7264"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7264"
-generated_at: "2026-12-27T14:22:16.794Z"
+generated_at: "2026-12-27T14:23:38.692Z"
 status: "repealed"
 ---
 

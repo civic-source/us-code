@@ -3,9 +3,9 @@ title: "Section 585 - Reserves for losses on loans of banks"
 usc_title: 26
 usc_section: "585"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 585"
-generated_at: "2026-12-27T14:22:16.183Z"
+generated_at: "2026-12-27T14:23:38.099Z"
 status: "active"
 ---
 

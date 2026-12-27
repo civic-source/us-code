@@ -3,9 +3,9 @@ title: "Section 1521 - Repealed. Pub. L. 103–182, title VI, § 618, Dec. 8, 19
 usc_title: 19
 usc_section: "1521"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1521"
-generated_at: "2026-12-27T14:22:00.855Z"
+generated_at: "2026-12-27T14:23:23.197Z"
 status: "repealed"
 ---
 

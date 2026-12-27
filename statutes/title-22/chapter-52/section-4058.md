@@ -3,9 +3,9 @@ title: "Section 4058 - Estimate of appropriations needed"
 usc_title: 22
 usc_section: "4058"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4058"
-generated_at: "2026-12-27T14:22:10.173Z"
+generated_at: "2026-12-27T14:23:31.568Z"
 status: "active"
 ---
 

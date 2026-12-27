@@ -3,9 +3,9 @@ title: "Section 158 - National minimum drinking age"
 usc_title: 23
 usc_section: "158"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 158"
-generated_at: "2026-12-27T14:22:07.678Z"
+generated_at: "2026-12-27T14:23:29.148Z"
 status: "active"
 ---
 

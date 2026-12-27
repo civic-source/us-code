@@ -3,9 +3,9 @@ title: "Section 47128 - State block grant program"
 usc_title: 49
 usc_section: "47128"
 chapter: 471
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47128"
-generated_at: "2026-12-27T14:22:42.019Z"
+generated_at: "2026-12-27T14:23:59.540Z"
 status: "active"
 ---
 

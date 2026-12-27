@@ -3,9 +3,9 @@ title: "Section 2105 - Personnel and services"
 usc_title: 44
 usc_section: "2105"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2105"
-generated_at: "2026-12-27T14:22:29.489Z"
+generated_at: "2026-12-27T14:23:55.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3334 - Cancellation and proceeds distribution of Treasury checks
 usc_title: 31
 usc_section: "3334"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3334"
-generated_at: "2026-12-27T14:22:18.741Z"
+generated_at: "2026-12-27T14:23:42.166Z"
 status: "active"
 ---
 

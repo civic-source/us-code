@@ -3,9 +3,9 @@ title: "Section 1021 - Congressional declarations"
 usc_title: 15
 usc_section: "1021"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1021"
-generated_at: "2026-12-27T14:21:58.578Z"
+generated_at: "2026-12-27T14:23:20.818Z"
 status: "active"
 ---
 

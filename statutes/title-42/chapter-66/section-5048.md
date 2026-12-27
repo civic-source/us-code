@@ -3,9 +3,9 @@ title: "Section 5048 - Joint funding; single non-Federal share requirement; gran
 usc_title: 42
 usc_section: "5048"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5048"
-generated_at: "2026-12-27T14:22:35.788Z"
+generated_at: "2026-12-27T14:23:53.670Z"
 status: "active"
 ---
 

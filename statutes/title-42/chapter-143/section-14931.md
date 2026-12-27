@@ -3,9 +3,9 @@ title: "Section 14931 - Adoptions of children immigrating to the United States"
 usc_title: 42
 usc_section: "14931"
 chapter: 143
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14931"
-generated_at: "2026-12-27T14:22:36.370Z"
+generated_at: "2026-12-27T14:23:54.275Z"
 status: "active"
 ---
 

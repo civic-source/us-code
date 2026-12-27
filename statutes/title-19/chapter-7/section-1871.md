@@ -3,9 +3,9 @@ title: "Section 1871 - Repealed. Pub. L. 93–618, title VI, § 602(d), Jan. 3, 
 usc_title: 19
 usc_section: "1871"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1871"
-generated_at: "2026-12-27T14:22:00.900Z"
+generated_at: "2026-12-27T14:23:23.247Z"
 status: "repealed"
 ---
 

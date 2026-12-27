@@ -3,9 +3,9 @@ title: "Section 1725A - Access to walk-in care"
 usc_title: 38
 usc_section: "1725A"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1725A"
-generated_at: "2026-12-27T14:22:23.133Z"
+generated_at: "2026-12-27T14:23:44.557Z"
 status: "active"
 ---
 

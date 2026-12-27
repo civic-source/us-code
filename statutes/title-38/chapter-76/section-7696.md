@@ -3,9 +3,9 @@ title: "Section 7696 - Term of obligated service"
 usc_title: 38
 usc_section: "7696"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7696"
-generated_at: "2026-12-27T14:22:23.380Z"
+generated_at: "2026-12-27T14:23:44.803Z"
 status: "active"
 ---
 

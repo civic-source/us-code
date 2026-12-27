@@ -3,9 +3,9 @@ title: "Section 7383e - Repealed. Pub. L. 114–113, div. M, title VII, § 701(e
 usc_title: 42
 usc_section: "7383e"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7383e"
-generated_at: "2026-12-27T14:22:36.008Z"
+generated_at: "2026-12-27T14:23:53.895Z"
 status: "repealed"
 ---
 

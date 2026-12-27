@@ -3,9 +3,9 @@ title: "Section 507 - Violation of Great Lakes Agreement"
 usc_title: 47
 usc_section: "507"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 507"
-generated_at: "2026-12-27T14:22:39.387Z"
+generated_at: "2026-12-27T14:23:57.479Z"
 status: "active"
 ---
 

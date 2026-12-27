@@ -3,9 +3,9 @@ title: "Section 20142 - Contracts regarding expendable launch vehicles"
 usc_title: 51
 usc_section: "20142"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20142"
-generated_at: "2026-12-27T14:22:43.747Z"
+generated_at: "2026-12-27T14:24:03.022Z"
 status: "active"
 ---
 

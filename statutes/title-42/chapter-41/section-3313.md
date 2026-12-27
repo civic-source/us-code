@@ -3,9 +3,9 @@ title: "Section 3313 - Omitted"
 usc_title: 42
 usc_section: "3313"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3313"
-generated_at: "2026-12-27T14:22:35.684Z"
+generated_at: "2026-12-27T14:23:53.564Z"
 status: "omitted"
 ---
 

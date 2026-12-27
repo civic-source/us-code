@@ -3,9 +3,9 @@ title: "Section 609 - Repealed. June 17, 1944, ch. 261, § 2(a), 58 Stat. 279"
 usc_title: 43
 usc_section: "609"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 609"
-generated_at: "2026-12-27T14:22:28.965Z"
+generated_at: "2026-12-27T14:23:55.736Z"
 status: "repealed"
 ---
 

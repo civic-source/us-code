@@ -3,9 +3,9 @@ title: "Section 3322 - Voluntary separation before resolution of personnel inves
 usc_title: 5
 usc_section: "3322"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3322"
-generated_at: "2026-12-27T14:21:46.159Z"
+generated_at: "2026-12-27T14:23:08.358Z"
 status: "active"
 ---
 

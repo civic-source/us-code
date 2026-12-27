@@ -3,9 +3,9 @@ title: "Section 201 - “Stockyard owner”; “stockyard services”; “market
 usc_title: 7
 usc_section: "201"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 201"
-generated_at: "2026-12-27T14:21:49.234Z"
+generated_at: "2026-12-27T14:23:15.524Z"
 status: "active"
 ---
 

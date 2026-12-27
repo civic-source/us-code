@@ -3,9 +3,9 @@ title: "Section 40503 - Refunds and waivers"
 usc_title: 46
 usc_section: "40503"
 chapter: 405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40503"
-generated_at: "2026-12-27T14:22:40.253Z"
+generated_at: "2026-12-27T14:24:00.120Z"
 status: "active"
 ---
 

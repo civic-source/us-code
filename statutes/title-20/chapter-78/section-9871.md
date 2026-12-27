@@ -3,9 +3,9 @@ title: "Section 9871 - Alignment of secondary school graduation requirements wit
 usc_title: 20
 usc_section: "9871"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9871"
-generated_at: "2026-12-27T14:22:03.378Z"
+generated_at: "2026-12-27T14:23:25.533Z"
 status: "active"
 ---
 

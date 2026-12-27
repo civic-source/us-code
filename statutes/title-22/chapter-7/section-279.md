@@ -3,9 +3,9 @@ title: "Section 279 - United States membership in the United Nations Food and Ag
 usc_title: 22
 usc_section: "279"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 279"
-generated_at: "2026-12-27T14:22:09.795Z"
+generated_at: "2026-12-27T14:23:31.146Z"
 status: "active"
 ---
 

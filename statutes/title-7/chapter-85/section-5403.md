@@ -3,9 +3,9 @@ title: "Section 5403 - Environmental Quality Policy Statement"
 usc_title: 7
 usc_section: "5403"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5403"
-generated_at: "2026-12-27T14:21:49.607Z"
+generated_at: "2026-12-27T14:23:15.901Z"
 status: "active"
 ---
 

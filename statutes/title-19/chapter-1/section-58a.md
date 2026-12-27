@@ -3,9 +3,9 @@ title: "Section 58a - Fees for services of customs officers"
 usc_title: 19
 usc_section: "58a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 58a"
-generated_at: "2026-12-27T14:22:00.795Z"
+generated_at: "2026-12-27T14:23:23.133Z"
 status: "active"
 ---
 

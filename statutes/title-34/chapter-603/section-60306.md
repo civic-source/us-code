@@ -3,9 +3,9 @@ title: "Section 60306 - Authorization of appropriations"
 usc_title: 34
 usc_section: "60306"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60306"
-generated_at: "2026-12-27T14:22:20.185Z"
+generated_at: "2026-12-27T14:23:40.961Z"
 status: "active"
 ---
 

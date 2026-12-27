@@ -3,9 +3,9 @@ title: "Section 6433 - Report of Commission"
 usc_title: 22
 usc_section: "6433"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6433"
-generated_at: "2026-12-27T14:22:10.259Z"
+generated_at: "2026-12-27T14:23:31.651Z"
 status: "active"
 ---
 

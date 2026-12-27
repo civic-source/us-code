@@ -3,9 +3,9 @@ title: "Section 41308 - State requirements for reporting missing children"
 usc_title: 34
 usc_section: "41308"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41308"
-generated_at: "2026-12-27T14:22:20.178Z"
+generated_at: "2026-12-27T14:23:40.954Z"
 status: "active"
 ---
 

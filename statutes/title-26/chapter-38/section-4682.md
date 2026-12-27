@@ -3,9 +3,9 @@ title: "Section 4682 - Definitions and special rules"
 usc_title: 26
 usc_section: "4682"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4682"
-generated_at: "2026-12-27T14:22:16.547Z"
+generated_at: "2026-12-27T14:23:38.437Z"
 status: "active"
 ---
 

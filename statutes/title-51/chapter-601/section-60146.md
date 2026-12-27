@@ -3,9 +3,9 @@ title: "Section 60146 - Radio frequency allocation"
 usc_title: 51
 usc_section: "60146"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60146"
-generated_at: "2026-12-27T14:22:43.790Z"
+generated_at: "2026-12-27T14:24:03.066Z"
 status: "active"
 ---
 

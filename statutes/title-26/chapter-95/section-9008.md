@@ -3,9 +3,9 @@ title: "Section 9008 - Payments for presidential nominating conventions"
 usc_title: 26
 usc_section: "9008"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9008"
-generated_at: "2026-12-27T14:22:16.861Z"
+generated_at: "2026-12-27T14:23:38.756Z"
 status: "active"
 ---
 

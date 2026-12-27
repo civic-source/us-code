@@ -3,9 +3,9 @@ title: "Section 541 - General franchise requirements"
 usc_title: 47
 usc_section: "541"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 541"
-generated_at: "2026-12-27T14:22:39.391Z"
+generated_at: "2026-12-27T14:23:57.483Z"
 status: "active"
 ---
 

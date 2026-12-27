@@ -3,9 +3,9 @@ title: "Section 7014 - Termination of authority"
 usc_title: 7
 usc_section: "7014"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7014"
-generated_at: "2026-12-27T14:21:49.654Z"
+generated_at: "2026-12-27T14:23:15.948Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40304 - Grants or contracts"
 usc_title: 51
 usc_section: "40304"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40304"
-generated_at: "2026-12-27T14:22:43.764Z"
+generated_at: "2026-12-27T14:24:03.044Z"
 status: "active"
 ---
 

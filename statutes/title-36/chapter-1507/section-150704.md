@@ -3,9 +3,9 @@ title: "Section 150704 - National officers"
 usc_title: 36
 usc_section: "150704"
 chapter: 1507
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150704"
-generated_at: "2026-12-27T14:22:21.757Z"
+generated_at: "2026-12-27T14:23:45.244Z"
 status: "active"
 ---
 

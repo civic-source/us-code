@@ -3,9 +3,9 @@ title: "Section 1680d - Infant and maternal mortality; fetal alcohol syndrome"
 usc_title: 25
 usc_section: "1680d"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1680d"
-generated_at: "2026-12-27T14:22:07.211Z"
+generated_at: "2026-12-27T14:23:29.724Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 720g - Study of alternative means of construction"
 usc_title: 15
 usc_section: "720g"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 720g"
-generated_at: "2026-12-27T14:21:58.568Z"
+generated_at: "2026-12-27T14:23:20.810Z"
 status: "active"
 ---
 

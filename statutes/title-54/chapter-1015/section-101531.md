@@ -3,9 +3,9 @@ title: "Section 101531 - Fee for use of transportation services"
 usc_title: 54
 usc_section: "101531"
 chapter: 1015
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101531"
-generated_at: "2026-12-27T14:22:43.572Z"
+generated_at: "2026-12-27T14:24:02.859Z"
 status: "active"
 ---
 

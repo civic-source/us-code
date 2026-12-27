@@ -3,9 +3,9 @@ title: "Section 20109 - Policy for order to active duty based upon determination
 usc_title: 10
 usc_section: "20109"
 chapter: 2003
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20109"
-generated_at: "2026-12-27T14:21:53.927Z"
+generated_at: "2026-12-27T14:23:14.163Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7 - Use of Government iron pier in Delaware Bay"
 usc_title: 33
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 7"
-generated_at: "2026-12-27T14:22:19.367Z"
+generated_at: "2026-12-27T14:23:41.450Z"
 status: "active"
 ---
 

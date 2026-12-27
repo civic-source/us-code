@@ -3,9 +3,9 @@ title: "Section 2410 - Actions affecting property on which United States has lie
 usc_title: 28
 usc_section: "2410"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2410"
-generated_at: "2026-12-27T14:22:12.488Z"
+generated_at: "2026-12-27T14:23:35.333Z"
 status: "active"
 ---
 

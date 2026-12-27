@@ -3,9 +3,9 @@ title: "Section 556f - Expenses of student interns"
 usc_title: 16
 usc_section: "556f"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 556f"
-generated_at: "2026-12-27T14:22:04.869Z"
+generated_at: "2026-12-27T14:23:27.039Z"
 status: "active"
 ---
 

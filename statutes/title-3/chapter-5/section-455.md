@@ -3,9 +3,9 @@ title: "Section 455 - Effect of failure to issue regulations"
 usc_title: 3
 usc_section: "455"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 455"
-generated_at: "2026-12-27T14:21:44.510Z"
+generated_at: "2026-12-27T14:23:06.737Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20215 - Recommendations for promotion by selection boards"
 usc_title: 10
 usc_section: "20215"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20215"
-generated_at: "2026-12-27T14:21:53.928Z"
+generated_at: "2026-12-27T14:23:14.164Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9543 - Duties"
 usc_title: 20
 usc_section: "9543"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9543"
-generated_at: "2026-12-27T14:22:03.368Z"
+generated_at: "2026-12-27T14:23:25.523Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20943 - Federal assistance in identification and location of sex
 usc_title: 34
 usc_section: "20943"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20943"
-generated_at: "2026-12-27T14:22:20.149Z"
+generated_at: "2026-12-27T14:23:40.924Z"
 status: "active"
 ---
 

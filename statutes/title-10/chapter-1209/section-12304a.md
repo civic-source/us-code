@@ -3,9 +3,9 @@ title: "Section 12304a - Army Reserve, Navy Reserve, Marine Corps Reserve, and A
 usc_title: 10
 usc_section: "12304a"
 chapter: 1209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12304a"
-generated_at: "2026-12-27T14:21:53.887Z"
+generated_at: "2026-12-27T14:23:14.122Z"
 status: "active"
 ---
 

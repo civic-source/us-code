@@ -3,9 +3,9 @@ title: "Section 9001 - Definitions"
 usc_title: 15
 usc_section: "9001"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9001"
-generated_at: "2026-12-27T14:21:58.854Z"
+generated_at: "2026-12-27T14:23:21.112Z"
 status: "active"
 ---
 

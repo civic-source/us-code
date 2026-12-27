@@ -3,9 +3,9 @@ title: "Section 101102 - Authority to accept and use funds to consolidate Federa
 usc_title: 54
 usc_section: "101102"
 chapter: 1011
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101102"
-generated_at: "2026-12-27T14:22:43.566Z"
+generated_at: "2026-12-27T14:24:02.846Z"
 status: "active"
 ---
 

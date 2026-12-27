@@ -3,9 +3,9 @@ title: "Section 6209a - Inspector General authorities"
 usc_title: 22
 usc_section: "6209a"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6209a"
-generated_at: "2026-12-27T14:22:10.253Z"
+generated_at: "2026-12-27T14:23:31.645Z"
 status: "active"
 ---
 

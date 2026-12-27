@@ -3,9 +3,9 @@ title: "Section 1154 - Consideration to be accorded time, place, and circumstanc
 usc_title: 38
 usc_section: "1154"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1154"
-generated_at: "2026-12-27T14:22:23.042Z"
+generated_at: "2026-12-27T14:23:44.472Z"
 status: "active"
 ---
 

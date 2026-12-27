@@ -3,9 +3,9 @@ title: "Section 11103 - Slop chests"
 usc_title: 46
 usc_section: "11103"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 11103"
-generated_at: "2026-12-27T14:22:40.214Z"
+generated_at: "2026-12-27T14:24:00.078Z"
 status: "active"
 ---
 

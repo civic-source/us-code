@@ -3,9 +3,9 @@ title: "Section 9251 - Suspension of sanctions and other measures"
 usc_title: 22
 usc_section: "9251"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9251"
-generated_at: "2026-12-27T14:22:10.353Z"
+generated_at: "2026-12-27T14:23:31.751Z"
 status: "active"
 ---
 

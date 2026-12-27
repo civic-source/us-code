@@ -3,9 +3,9 @@ title: "Section 339 - Repealed. Pub. L. 93–461, Oct. 20, 1974, 88 Stat. 1387"
 usc_title: 8
 usc_section: "339"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 339"
-generated_at: "2026-12-27T14:21:50.306Z"
+generated_at: "2026-12-27T14:23:10.144Z"
 status: "repealed"
 ---
 

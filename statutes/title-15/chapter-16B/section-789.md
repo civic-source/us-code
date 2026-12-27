@@ -3,9 +3,9 @@ title: "Section 789 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304(
 usc_title: 15
 usc_section: "789"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 789"
-generated_at: "2026-12-27T14:21:58.572Z"
+generated_at: "2026-12-27T14:23:20.815Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1334 - Apportionment of national acreage allotment"
 usc_title: 7
 usc_section: "1334"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1334"
-generated_at: "2026-12-27T14:21:49.310Z"
+generated_at: "2026-12-27T14:23:15.602Z"
 status: "active"
 ---
 

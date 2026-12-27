@@ -3,9 +3,9 @@ title: "Section 2155 - Omitted"
 usc_title: 7
 usc_section: "2155"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2155"
-generated_at: "2026-12-27T14:21:49.521Z"
+generated_at: "2026-12-27T14:23:15.814Z"
 status: "omitted"
 ---
 

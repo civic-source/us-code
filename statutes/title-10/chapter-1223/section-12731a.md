@@ -3,9 +3,9 @@ title: "Section 12731a - Temporary special retirement qualification authority"
 usc_title: 10
 usc_section: "12731a"
 chapter: 1223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12731a"
-generated_at: "2026-12-27T14:21:53.898Z"
+generated_at: "2026-12-27T14:23:14.133Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1085 - Definitions for student loan insurance program"
 usc_title: 20
 usc_section: "1085"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1085"
-generated_at: "2026-12-27T14:22:03.030Z"
+generated_at: "2026-12-27T14:23:25.222Z"
 status: "active"
 ---
 

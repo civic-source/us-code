@@ -3,9 +3,9 @@ title: "Section 5922 - Repealed. Pub. L. 107–171, title X, § 10705(b), May 13
 usc_title: 7
 usc_section: "5922"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5922"
-generated_at: "2026-12-27T14:21:49.618Z"
+generated_at: "2026-12-27T14:23:15.912Z"
 status: "repealed"
 ---
 

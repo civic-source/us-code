@@ -3,9 +3,9 @@ title: "Section 8524 - Repealed. Pub. L. 91–373, title I, § 107, Aug. 10, 197
 usc_title: 5
 usc_section: "8524"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8524"
-generated_at: "2026-12-27T14:21:46.429Z"
+generated_at: "2026-12-27T14:23:08.635Z"
 status: "repealed"
 ---
 

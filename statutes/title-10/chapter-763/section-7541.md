@@ -3,9 +3,9 @@ title: "Section 7541 - Army arsenals: treatment of unutilized or underutilized p
 usc_title: 10
 usc_section: "7541"
 chapter: 763
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7541"
-generated_at: "2026-12-27T14:21:53.685Z"
+generated_at: "2026-12-27T14:23:13.915Z"
 status: "active"
 ---
 

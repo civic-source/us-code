@@ -3,9 +3,9 @@ title: "Section 2903 - Japan-United States Friendship Commission"
 usc_title: 22
 usc_section: "2903"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2903"
-generated_at: "2026-12-27T14:22:10.123Z"
+generated_at: "2026-12-27T14:23:31.513Z"
 status: "active"
 ---
 

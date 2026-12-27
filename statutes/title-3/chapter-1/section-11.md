@@ -3,9 +3,9 @@ title: "Section 11 - Transmission of certificates by electors"
 usc_title: 3
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 11"
-generated_at: "2026-12-27T14:21:44.492Z"
+generated_at: "2026-12-27T14:23:06.709Z"
 status: "active"
 ---
 

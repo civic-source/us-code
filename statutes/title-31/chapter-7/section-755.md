@@ -3,9 +3,9 @@ title: "Section 755 - Judicial review"
 usc_title: 31
 usc_section: "755"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 755"
-generated_at: "2026-12-27T14:22:18.683Z"
+generated_at: "2026-12-27T14:23:42.107Z"
 status: "active"
 ---
 

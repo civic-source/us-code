@@ -3,9 +3,9 @@ title: "Section 2581 - General authority of Secretary of State"
 usc_title: 22
 usc_section: "2581"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2581"
-generated_at: "2026-12-27T14:22:10.044Z"
+generated_at: "2026-12-27T14:23:31.431Z"
 status: "active"
 ---
 

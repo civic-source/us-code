@@ -3,9 +3,9 @@ title: "Section 1132 - Civil aircraft accident investigations"
 usc_title: 49
 usc_section: "1132"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 1132"
-generated_at: "2026-12-27T14:22:41.509Z"
+generated_at: "2026-12-27T14:23:58.997Z"
 status: "active"
 ---
 

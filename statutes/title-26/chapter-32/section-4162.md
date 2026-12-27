@@ -3,9 +3,9 @@ title: "Section 4162 - Definitions; treatment of certain resales"
 usc_title: 26
 usc_section: "4162"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4162"
-generated_at: "2026-12-27T14:22:16.521Z"
+generated_at: "2026-12-27T14:23:38.412Z"
 status: "active"
 ---
 

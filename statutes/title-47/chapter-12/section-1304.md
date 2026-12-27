@@ -3,9 +3,9 @@ title: "Section 1304 - Encouraging State initiatives to improve broadband"
 usc_title: 47
 usc_section: "1304"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1304"
-generated_at: "2026-12-27T14:22:39.425Z"
+generated_at: "2026-12-27T14:23:57.517Z"
 status: "active"
 ---
 

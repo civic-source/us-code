@@ -3,9 +3,9 @@ title: "Section 1122 - Functions"
 usc_title: 41
 usc_section: "1122"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1122"
-generated_at: "2026-12-27T14:22:28.269Z"
+generated_at: "2026-12-27T14:23:54.652Z"
 status: "active"
 ---
 

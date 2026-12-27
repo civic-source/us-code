@@ -3,9 +3,9 @@ title: "Section 640a - Omitted"
 usc_title: 25
 usc_section: "640a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 640a"
-generated_at: "2026-12-27T14:22:07.157Z"
+generated_at: "2026-12-27T14:23:29.669Z"
 status: "omitted"
 ---
 

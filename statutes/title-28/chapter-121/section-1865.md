@@ -3,9 +3,9 @@ title: "Section 1865 - Qualifications for jury service"
 usc_title: 28
 usc_section: "1865"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1865"
-generated_at: "2026-12-27T14:22:12.458Z"
+generated_at: "2026-12-27T14:23:35.303Z"
 status: "active"
 ---
 

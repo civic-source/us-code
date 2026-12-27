@@ -3,9 +3,9 @@ title: "Section 6382 - Leave requirement"
 usc_title: 5
 usc_section: "6382"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6382"
-generated_at: "2026-12-27T14:21:46.313Z"
+generated_at: "2026-12-27T14:23:08.514Z"
 status: "active"
 ---
 

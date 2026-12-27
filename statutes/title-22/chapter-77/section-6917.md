@@ -3,9 +3,9 @@ title: "Section 6917 - Appropriations for the Commission"
 usc_title: 22
 usc_section: "6917"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6917"
-generated_at: "2026-12-27T14:22:10.275Z"
+generated_at: "2026-12-27T14:23:31.669Z"
 status: "active"
 ---
 

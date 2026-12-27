@@ -3,9 +3,9 @@ title: "Section 1433 - General authority"
 usc_title: 20
 usc_section: "1433"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1433"
-generated_at: "2026-12-27T14:22:03.178Z"
+generated_at: "2026-12-27T14:23:25.341Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 308d - Special pay: members of the Selected Reserve assigned to 
 usc_title: 37
 usc_section: "308d"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 308d"
-generated_at: "2026-12-27T14:22:22.057Z"
+generated_at: "2026-12-27T14:23:43.577Z"
 status: "active"
 ---
 

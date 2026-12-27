@@ -3,9 +3,9 @@ title: "Section 568b - Repealed. Aug. 25, 1950, ch. 781, § 3, 64 Stat. 473, eff
 usc_title: 16
 usc_section: "568b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 568b"
-generated_at: "2026-12-27T14:22:04.872Z"
+generated_at: "2026-12-27T14:23:27.042Z"
 status: "repealed"
 ---
 

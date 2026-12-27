@@ -3,9 +3,9 @@ title: "Section 102 - Dependent parents"
 usc_title: 38
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 102"
-generated_at: "2026-12-27T14:22:22.979Z"
+generated_at: "2026-12-27T14:23:44.421Z"
 status: "active"
 ---
 

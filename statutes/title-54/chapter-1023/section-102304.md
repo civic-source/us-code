@@ -3,9 +3,9 @@ title: "Section 102304 - National Park Service Advisory Council"
 usc_title: 54
 usc_section: "102304"
 chapter: 1023
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 102304"
-generated_at: "2026-12-27T14:22:43.583Z"
+generated_at: "2026-12-27T14:24:02.865Z"
 status: "active"
 ---
 

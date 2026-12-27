@@ -3,9 +3,9 @@ title: "Section 4572 - Rates of compensation paid by Secretary of Senate; applic
 usc_title: 2
 usc_section: "4572"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4572"
-generated_at: "2026-12-27T14:21:45.187Z"
+generated_at: "2026-12-27T14:23:07.406Z"
 status: "active"
 ---
 

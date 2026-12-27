@@ -3,9 +3,9 @@ title: "Section 5506 - Computation of extra pay based on standard or daylight sa
 usc_title: 5
 usc_section: "5506"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5506"
-generated_at: "2026-12-27T14:21:46.247Z"
+generated_at: "2026-12-27T14:23:08.446Z"
 status: "active"
 ---
 

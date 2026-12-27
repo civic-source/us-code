@@ -3,9 +3,9 @@ title: "Section 10314 - Construction"
 usc_title: 52
 usc_section: "10314"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 10314"
-generated_at: "2026-12-27T14:22:43.875Z"
+generated_at: "2026-12-27T14:24:02.661Z"
 status: "active"
 ---
 

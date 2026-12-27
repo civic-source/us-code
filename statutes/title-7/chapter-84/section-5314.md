@@ -3,9 +3,9 @@ title: "Section 5314 - Implementation of comprehensive plan"
 usc_title: 7
 usc_section: "5314"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5314"
-generated_at: "2026-12-27T14:21:49.606Z"
+generated_at: "2026-12-27T14:23:15.900Z"
 status: "active"
 ---
 

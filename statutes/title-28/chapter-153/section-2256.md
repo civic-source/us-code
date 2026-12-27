@@ -3,9 +3,9 @@ title: "Section 2256 - Omitted]"
 usc_title: 28
 usc_section: "2256"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2256"
-generated_at: "2026-12-27T14:22:12.483Z"
+generated_at: "2026-12-27T14:23:35.328Z"
 status: "omitted"
 ---
 

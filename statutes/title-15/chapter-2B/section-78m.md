@@ -3,9 +3,9 @@ title: "Section 78m - Periodical and other reports"
 usc_title: 15
 usc_section: "78m"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 78m"
-generated_at: "2026-12-27T14:21:58.347Z"
+generated_at: "2026-12-27T14:23:20.566Z"
 status: "active"
 ---
 

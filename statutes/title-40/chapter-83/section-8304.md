@@ -3,9 +3,9 @@ title: "Section 8304 - Priority projects"
 usc_title: 40
 usc_section: "8304"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8304"
-generated_at: "2026-12-27T14:22:24.608Z"
+generated_at: "2026-12-27T14:23:45.730Z"
 status: "active"
 ---
 

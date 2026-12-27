@@ -3,9 +3,9 @@ title: "Section 627 - Sale of unpatented and unentered land prohibited; suspensi
 usc_title: 43
 usc_section: "627"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 627"
-generated_at: "2026-12-27T14:22:28.977Z"
+generated_at: "2026-12-27T14:23:55.751Z"
 status: "active"
 ---
 

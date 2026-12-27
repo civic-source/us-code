@@ -3,9 +3,9 @@ title: "Section 6695B - Penalty for substantial misstatements on certification p
 usc_title: 26
 usc_section: "6695B"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6695B"
-generated_at: "2026-12-27T14:22:16.775Z"
+generated_at: "2026-12-27T14:23:38.675Z"
 status: "active"
 ---
 

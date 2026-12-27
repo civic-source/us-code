@@ -3,9 +3,9 @@ title: "Section 17198 - Geothermal workforce development"
 usc_title: 42
 usc_section: "17198"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17198"
-generated_at: "2026-12-27T14:22:36.455Z"
+generated_at: "2026-12-27T14:23:54.360Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3324 - Repealed. Pub. L. 113–187, § 7(a), Nov. 26, 2014, 128 
 usc_title: 44
 usc_section: "3324"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3324"
-generated_at: "2026-12-27T14:22:29.512Z"
+generated_at: "2026-12-27T14:23:55.264Z"
 status: "repealed"
 ---
 

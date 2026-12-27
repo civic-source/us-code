@@ -3,9 +3,9 @@ title: "Section 321m - Voluntary private sector preparedness accreditation and c
 usc_title: 6
 usc_section: "321m"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 321m"
-generated_at: "2026-12-27T14:21:47.966Z"
+generated_at: "2026-12-27T14:23:10.606Z"
 status: "active"
 ---
 

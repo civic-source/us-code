@@ -3,9 +3,9 @@ title: "Section 1159 - Misrepresentation of Indian produced goods and products"
 usc_title: 18
 usc_section: "1159"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1159"
-generated_at: "2026-12-27T14:22:01.716Z"
+generated_at: "2026-12-27T14:23:23.990Z"
 status: "active"
 ---
 

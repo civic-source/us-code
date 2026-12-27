@@ -3,9 +3,9 @@ title: "Section 2501a - Voluntary service programs"
 usc_title: 22
 usc_section: "2501a"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2501a"
-generated_at: "2026-12-27T14:22:10.033Z"
+generated_at: "2026-12-27T14:23:31.418Z"
 status: "active"
 ---
 

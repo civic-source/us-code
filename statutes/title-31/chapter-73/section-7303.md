@@ -3,9 +3,9 @@ title: "Section 7303 - Reports and public hearings on proposed uses of amounts"
 usc_title: 31
 usc_section: "7303"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7303"
-generated_at: "2026-12-27T14:22:18.839Z"
+generated_at: "2026-12-27T14:23:42.269Z"
 status: "active"
 ---
 

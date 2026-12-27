@@ -3,9 +3,9 @@ title: "Section 1795k - State and local tax exemption"
 usc_title: 12
 usc_section: "1795k"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1795k"
-generated_at: "2026-12-27T14:21:56.959Z"
+generated_at: "2026-12-27T14:23:19.058Z"
 status: "active"
 ---
 

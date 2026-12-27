@@ -3,9 +3,9 @@ title: "Section 21 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 21"
-generated_at: "2026-12-27T14:22:28.887Z"
+generated_at: "2026-12-27T14:23:55.677Z"
 status: "repealed"
 ---
 

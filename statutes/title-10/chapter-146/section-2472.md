@@ -3,9 +3,9 @@ title: "Section 2472 - Prohibition on management of depot employees by end stren
 usc_title: 10
 usc_section: "2472"
 chapter: 146
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2472"
-generated_at: "2026-12-27T14:21:53.343Z"
+generated_at: "2026-12-27T14:23:13.567Z"
 status: "active"
 ---
 

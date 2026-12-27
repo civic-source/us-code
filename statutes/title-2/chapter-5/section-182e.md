@@ -3,9 +3,9 @@ title: "Section 182e - Library of Congress National Collection Stewardship Fund"
 usc_title: 2
 usc_section: "182e"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 182e"
-generated_at: "2026-12-27T14:21:45.061Z"
+generated_at: "2026-12-27T14:23:07.285Z"
 status: "active"
 ---
 

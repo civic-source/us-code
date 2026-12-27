@@ -3,9 +3,9 @@ title: "Section 1993 - Repealed. Pub. L. 85–315, pt. III, § 122, Sept. 9, 195
 usc_title: 42
 usc_section: "1993"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1993"
-generated_at: "2026-12-27T14:22:35.512Z"
+generated_at: "2026-12-27T14:23:53.388Z"
 status: "repealed"
 ---
 

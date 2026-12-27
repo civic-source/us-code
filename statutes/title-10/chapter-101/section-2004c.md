@@ -3,9 +3,9 @@ title: "Section 2004c - Detail as students at schools for education required for
 usc_title: 10
 usc_section: "2004c"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2004c"
-generated_at: "2026-12-27T14:21:53.245Z"
+generated_at: "2026-12-27T14:23:13.466Z"
 status: "active"
 ---
 

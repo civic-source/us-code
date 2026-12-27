@@ -3,9 +3,9 @@ title: "Section 6698 - Failure to file partnership return"
 usc_title: 26
 usc_section: "6698"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6698"
-generated_at: "2026-12-27T14:22:16.775Z"
+generated_at: "2026-12-27T14:23:38.675Z"
 status: "active"
 ---
 

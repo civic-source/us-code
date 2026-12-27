@@ -3,9 +3,9 @@ title: "Section 3205 - General wilderness review"
 usc_title: 16
 usc_section: "3205"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3205"
-generated_at: "2026-12-27T14:22:05.211Z"
+generated_at: "2026-12-27T14:23:27.367Z"
 status: "active"
 ---
 

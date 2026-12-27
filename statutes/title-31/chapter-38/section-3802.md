@@ -3,9 +3,9 @@ title: "Section 3802 - False claims and statements; liability"
 usc_title: 31
 usc_section: "3802"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3802"
-generated_at: "2026-12-27T14:22:18.770Z"
+generated_at: "2026-12-27T14:23:42.198Z"
 status: "active"
 ---
 

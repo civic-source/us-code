@@ -3,9 +3,9 @@ title: "Section 1440g - Provision of information on military naturalization"
 usc_title: 8
 usc_section: "1440g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1440g"
-generated_at: "2026-12-27T14:21:50.454Z"
+generated_at: "2026-12-27T14:23:10.278Z"
 status: "active"
 ---
 

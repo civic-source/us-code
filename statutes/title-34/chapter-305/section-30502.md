@@ -3,9 +3,9 @@ title: "Section 30502 - Definitions"
 usc_title: 34
 usc_section: "30502"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 30502"
-generated_at: "2026-12-27T14:22:20.164Z"
+generated_at: "2026-12-27T14:23:40.939Z"
 status: "active"
 ---
 

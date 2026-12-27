@@ -3,9 +3,9 @@ title: "Section 168a - Printing of Constitution Annotated as Senate documents"
 usc_title: 2
 usc_section: "168a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 168a"
-generated_at: "2026-12-27T14:21:45.057Z"
+generated_at: "2026-12-27T14:23:07.281Z"
 status: "active"
 ---
 

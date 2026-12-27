@@ -3,9 +3,9 @@ title: "Section 308 - Assistant Secretaries; Deputy Assistant Secretaries"
 usc_title: 38
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 308"
-generated_at: "2026-12-27T14:22:22.995Z"
+generated_at: "2026-12-27T14:23:44.431Z"
 status: "active"
 ---
 

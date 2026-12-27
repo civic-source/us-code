@@ -3,9 +3,9 @@ title: "Section 252 - Medical examination of aliens"
 usc_title: 42
 usc_section: "252"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 252"
-generated_at: "2026-12-27T14:22:34.072Z"
+generated_at: "2026-12-27T14:23:52.056Z"
 status: "active"
 ---
 

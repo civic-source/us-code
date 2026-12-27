@@ -3,9 +3,9 @@ title: "Section 949s - Cruel or unusual punishments prohibited"
 usc_title: 10
 usc_section: "949s"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 949s"
-generated_at: "2026-12-27T14:21:53.022Z"
+generated_at: "2026-12-27T14:23:13.233Z"
 status: "active"
 ---
 

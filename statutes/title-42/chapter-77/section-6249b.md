@@ -3,9 +3,9 @@ title: "Section 6249b - Repealed. Pub. L. 106–469, title I, § 103(22), Nov. 9
 usc_title: 42
 usc_section: "6249b"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6249b"
-generated_at: "2026-12-27T14:22:35.898Z"
+generated_at: "2026-12-27T14:23:53.784Z"
 status: "repealed"
 ---
 

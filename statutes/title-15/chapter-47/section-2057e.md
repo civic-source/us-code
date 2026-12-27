@@ -3,9 +3,9 @@ title: "Section 2057e - Banning of crib bumpers"
 usc_title: 15
 usc_section: "2057e"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2057e"
-generated_at: "2026-12-27T14:21:58.689Z"
+generated_at: "2026-12-27T14:23:20.936Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 238l - Recovery"
 usc_title: 42
 usc_section: "238l"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 238l"
-generated_at: "2026-12-27T14:22:33.971Z"
+generated_at: "2026-12-27T14:23:51.999Z"
 status: "active"
 ---
 

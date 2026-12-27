@@ -3,9 +3,9 @@ title: "Section 142e - Disbursing Officer of the Library of Congress; disburseme
 usc_title: 2
 usc_section: "142e"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 142e"
-generated_at: "2026-12-27T14:21:45.052Z"
+generated_at: "2026-12-27T14:23:07.272Z"
 status: "active"
 ---
 

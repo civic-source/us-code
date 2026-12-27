@@ -3,9 +3,9 @@ title: "Section 4013a - Policy disclosures"
 usc_title: 42
 usc_section: "4013a"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4013a"
-generated_at: "2026-12-27T14:22:35.721Z"
+generated_at: "2026-12-27T14:23:53.602Z"
 status: "active"
 ---
 

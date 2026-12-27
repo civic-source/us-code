@@ -3,9 +3,9 @@ title: "Section 2315 - Testing of preparedness for emergencies involving nuclear
 usc_title: 50
 usc_section: "2315"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2315"
-generated_at: "2026-12-27T14:22:38.748Z"
+generated_at: "2026-12-27T14:24:01.033Z"
 status: "active"
 ---
 

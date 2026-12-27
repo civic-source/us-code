@@ -3,9 +3,9 @@ title: "Section 45b - Omitted"
 usc_title: 29
 usc_section: "45b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 45b"
-generated_at: "2026-12-27T14:22:13.178Z"
+generated_at: "2026-12-27T14:23:34.564Z"
 status: "omitted"
 ---
 

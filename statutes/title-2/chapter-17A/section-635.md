@@ -3,9 +3,9 @@ title: "Section 635 - Permissible revisions of concurrent resolutions on the bud
 usc_title: 2
 usc_section: "635"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 635"
-generated_at: "2026-12-27T14:21:45.089Z"
+generated_at: "2026-12-27T14:23:07.310Z"
 status: "active"
 ---
 

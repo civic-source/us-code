@@ -3,9 +3,9 @@ title: "Section 435 - Contracts in excess of specific appropriation"
 usc_title: 18
 usc_section: "435"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 435"
-generated_at: "2026-12-27T14:22:01.651Z"
+generated_at: "2026-12-27T14:23:23.925Z"
 status: "active"
 ---
 

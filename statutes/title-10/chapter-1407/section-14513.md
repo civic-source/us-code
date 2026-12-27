@@ -3,9 +3,9 @@ title: "Section 14513 - Failure of selection for promotion: transfer, retirement
 usc_title: 10
 usc_section: "14513"
 chapter: 1407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14513"
-generated_at: "2026-12-27T14:21:53.912Z"
+generated_at: "2026-12-27T14:23:14.148Z"
 status: "active"
 ---
 

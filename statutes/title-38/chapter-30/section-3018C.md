@@ -3,9 +3,9 @@ title: "Section 3018C - Opportunity for certain VEAP participants to enroll"
 usc_title: 38
 usc_section: "3018C"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3018C"
-generated_at: "2026-12-27T14:22:23.198Z"
+generated_at: "2026-12-27T14:23:44.621Z"
 status: "active"
 ---
 

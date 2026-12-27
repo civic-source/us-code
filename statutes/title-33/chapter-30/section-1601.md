@@ -3,9 +3,9 @@ title: "Section 1601 - Definitions"
 usc_title: 33
 usc_section: "1601"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1601"
-generated_at: "2026-12-27T14:22:19.556Z"
+generated_at: "2026-12-27T14:23:41.629Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 200402 - National Parks and Public Land Legacy Restoration Fund"
 usc_title: 54
 usc_section: "200402"
 chapter: 2004
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 200402"
-generated_at: "2026-12-27T14:22:43.596Z"
+generated_at: "2026-12-27T14:24:02.879Z"
 status: "active"
 ---
 

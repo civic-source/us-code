@@ -3,9 +3,9 @@ title: "Section 21501 - Findings"
 usc_title: 34
 usc_section: "21501"
 chapter: 215
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 21501"
-generated_at: "2026-12-27T14:22:20.155Z"
+generated_at: "2026-12-27T14:23:40.929Z"
 status: "active"
 ---
 

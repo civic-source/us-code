@@ -3,9 +3,9 @@ title: "Section 61 - Transferred"
 usc_title: 2
 usc_section: "61"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 61"
-generated_at: "2026-12-27T14:21:45.038Z"
+generated_at: "2026-12-27T14:23:07.254Z"
 status: "transferred"
 ---
 

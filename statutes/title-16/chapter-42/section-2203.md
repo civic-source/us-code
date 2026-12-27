@@ -3,9 +3,9 @@ title: "Section 2203 - Emergency watershed program"
 usc_title: 16
 usc_section: "2203"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2203"
-generated_at: "2026-12-27T14:22:05.189Z"
+generated_at: "2026-12-27T14:23:27.345Z"
 status: "active"
 ---
 

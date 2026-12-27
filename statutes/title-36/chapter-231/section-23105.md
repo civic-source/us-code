@@ -3,9 +3,9 @@ title: "Section 23105 - Powers"
 usc_title: 36
 usc_section: "23105"
 chapter: 231
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 23105"
-generated_at: "2026-12-27T14:22:21.705Z"
+generated_at: "2026-12-27T14:23:45.190Z"
 status: "active"
 ---
 

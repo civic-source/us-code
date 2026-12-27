@@ -3,9 +3,9 @@ title: "Section 141b - Collections, physical security, control, and preservation
 usc_title: 2
 usc_section: "141b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 141b"
-generated_at: "2026-12-27T14:21:45.052Z"
+generated_at: "2026-12-27T14:23:07.272Z"
 status: "active"
 ---
 

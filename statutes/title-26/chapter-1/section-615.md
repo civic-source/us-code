@@ -3,9 +3,9 @@ title: "Section 615 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(88), Oct
 usc_title: 26
 usc_section: "615"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 615"
-generated_at: "2026-12-27T14:22:16.193Z"
+generated_at: "2026-12-27T14:23:38.106Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10603 - Seaman’s duty to notify employer regarding illness, di
 usc_title: 46
 usc_section: "10603"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10603"
-generated_at: "2026-12-27T14:22:40.212Z"
+generated_at: "2026-12-27T14:24:00.076Z"
 status: "active"
 ---
 

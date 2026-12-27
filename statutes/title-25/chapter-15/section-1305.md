@@ -3,9 +3,9 @@ title: "Section 1305 - Tribal jurisdiction in Alaska"
 usc_title: 25
 usc_section: "1305"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1305"
-generated_at: "2026-12-27T14:22:07.178Z"
+generated_at: "2026-12-27T14:23:29.692Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3738a - Direct commissioning authority for individuals with crit
 usc_title: 14
 usc_section: "3738a"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3738a"
-generated_at: "2026-12-27T14:21:55.444Z"
+generated_at: "2026-12-27T14:23:17.854Z"
 status: "active"
 ---
 

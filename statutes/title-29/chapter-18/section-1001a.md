@@ -3,9 +3,9 @@ title: "Section 1001a - Additional Congressional findings and declaration of pol
 usc_title: 29
 usc_section: "1001a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1001a"
-generated_at: "2026-12-27T14:22:13.275Z"
+generated_at: "2026-12-27T14:23:34.648Z"
 status: "active"
 ---
 

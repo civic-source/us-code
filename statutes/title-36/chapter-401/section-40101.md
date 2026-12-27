@@ -3,9 +3,9 @@ title: "Section 40101 - Definition"
 usc_title: 36
 usc_section: "40101"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40101"
-generated_at: "2026-12-27T14:22:21.713Z"
+generated_at: "2026-12-27T14:23:45.202Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4332 - Cooperation of agencies; reports; availability of informa
 usc_title: 42
 usc_section: "4332"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4332"
-generated_at: "2026-12-27T14:22:35.750Z"
+generated_at: "2026-12-27T14:23:53.631Z"
 status: "active"
 ---
 

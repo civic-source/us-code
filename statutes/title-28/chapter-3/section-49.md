@@ -3,9 +3,9 @@ title: "Section 49 - Assignment of judges to division to appoint independent cou
 usc_title: 28
 usc_section: "49"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 49"
-generated_at: "2026-12-27T14:22:12.316Z"
+generated_at: "2026-12-27T14:23:35.156Z"
 status: "active"
 ---
 

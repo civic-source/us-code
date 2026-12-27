@@ -3,9 +3,9 @@ title: "Section 6309 - National transportation atlas database"
 usc_title: 49
 usc_section: "6309"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 6309"
-generated_at: "2026-12-27T14:22:41.590Z"
+generated_at: "2026-12-27T14:23:59.109Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 352a - Repealed. Pub. L. 85–699, title VI, § 601, Aug. 21, 19
 usc_title: 12
 usc_section: "352a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 352a"
-generated_at: "2026-12-27T14:21:56.738Z"
+generated_at: "2026-12-27T14:23:18.835Z"
 status: "repealed"
 ---
 

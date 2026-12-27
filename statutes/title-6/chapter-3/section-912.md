@@ -3,9 +3,9 @@ title: "Section 912 - Port Security Exercise Program"
 usc_title: 6
 usc_section: "912"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 912"
-generated_at: "2026-12-27T14:21:48.022Z"
+generated_at: "2026-12-27T14:23:10.662Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12108 - Authority to extend duration of vessel certificates"
 usc_title: 46
 usc_section: "12108"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12108"
-generated_at: "2026-12-27T14:22:40.218Z"
+generated_at: "2026-12-27T14:24:00.082Z"
 status: "active"
 ---
 

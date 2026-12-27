@@ -3,9 +3,9 @@ title: "Section 8123 - Physical examinations"
 usc_title: 5
 usc_section: "8123"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8123"
-generated_at: "2026-12-27T14:21:46.344Z"
+generated_at: "2026-12-27T14:23:08.546Z"
 status: "active"
 ---
 

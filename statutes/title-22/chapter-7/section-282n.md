@@ -3,9 +3,9 @@ title: "Section 282n - Authority to agree to amendments to Articles of Agreement
 usc_title: 22
 usc_section: "282n"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 282n"
-generated_at: "2026-12-27T14:22:09.797Z"
+generated_at: "2026-12-27T14:23:31.148Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2370 - Prohibitions against furnishing assistance"
 usc_title: 22
 usc_section: "2370"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2370"
-generated_at: "2026-12-27T14:22:09.994Z"
+generated_at: "2026-12-27T14:23:31.376Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1829a - Participation by State nonmember insured banks in lotter
 usc_title: 12
 usc_section: "1829a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1829a"
-generated_at: "2026-12-27T14:21:57.002Z"
+generated_at: "2026-12-27T14:23:19.103Z"
 status: "active"
 ---
 

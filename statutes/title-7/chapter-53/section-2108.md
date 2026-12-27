@@ -3,9 +3,9 @@ title: "Section 2108 - Suspension and termination of orders"
 usc_title: 7
 usc_section: "2108"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2108"
-generated_at: "2026-12-27T14:21:49.516Z"
+generated_at: "2026-12-27T14:23:15.810Z"
 status: "active"
 ---
 

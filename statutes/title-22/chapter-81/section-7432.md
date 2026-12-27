@@ -3,9 +3,9 @@ title: "Section 7432 - Definitions"
 usc_title: 22
 usc_section: "7432"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7432"
-generated_at: "2026-12-27T14:22:10.292Z"
+generated_at: "2026-12-27T14:23:31.686Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 170508 - Duty to maintain tax-exempt status"
 usc_title: 36
 usc_section: "170508"
 chapter: 1705
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170508"
-generated_at: "2026-12-27T14:22:21.785Z"
+generated_at: "2026-12-27T14:23:45.275Z"
 status: "active"
 ---
 

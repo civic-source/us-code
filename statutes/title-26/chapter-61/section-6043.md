@@ -3,9 +3,9 @@ title: "Section 6043 - Liquidating, etc., transactions"
 usc_title: 26
 usc_section: "6043"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6043"
-generated_at: "2026-12-27T14:22:16.648Z"
+generated_at: "2026-12-27T14:23:38.548Z"
 status: "active"
 ---
 

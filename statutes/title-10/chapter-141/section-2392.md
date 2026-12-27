@@ -3,9 +3,9 @@ title: "Section 2392 - Process for strategic basing actions for the Department o
 usc_title: 10
 usc_section: "2392"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2392"
-generated_at: "2026-12-27T14:21:53.332Z"
+generated_at: "2026-12-27T14:23:13.557Z"
 status: "active"
 ---
 

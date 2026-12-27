@@ -3,9 +3,9 @@ title: "Section 5918 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(4) [title
 usc_title: 20
 usc_section: "5918"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5918"
-generated_at: "2026-12-27T14:22:03.266Z"
+generated_at: "2026-12-27T14:23:25.424Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8135 - Applications with respect to projects; payments"
 usc_title: 38
 usc_section: "8135"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8135"
-generated_at: "2026-12-27T14:22:23.402Z"
+generated_at: "2026-12-27T14:23:44.826Z"
 status: "active"
 ---
 

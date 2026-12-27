@@ -3,9 +3,9 @@ title: "Section 107 - Acquisition of rights-of-way—Interstate System"
 usc_title: 23
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 107"
-generated_at: "2026-12-27T14:22:07.619Z"
+generated_at: "2026-12-27T14:23:29.091Z"
 status: "active"
 ---
 

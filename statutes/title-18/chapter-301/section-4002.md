@@ -3,9 +3,9 @@ title: "Section 4002 - Federal prisoners in State institutions; employment"
 usc_title: 18
 usc_section: "4002"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4002"
-generated_at: "2026-12-27T14:22:01.861Z"
+generated_at: "2026-12-27T14:23:24.141Z"
 status: "active"
 ---
 

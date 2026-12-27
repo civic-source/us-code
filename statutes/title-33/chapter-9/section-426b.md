@@ -3,9 +3,9 @@ title: "Section 426b - Applicability of existing laws; projects referred to Boar
 usc_title: 33
 usc_section: "426b"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426b"
-generated_at: "2026-12-27T14:22:19.387Z"
+generated_at: "2026-12-27T14:23:41.470Z"
 status: "active"
 ---
 

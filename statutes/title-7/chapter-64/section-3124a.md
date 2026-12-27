@@ -3,9 +3,9 @@ title: "Section 3124a - Federal-State partnership and coordination"
 usc_title: 7
 usc_section: "3124a"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3124a"
-generated_at: "2026-12-27T14:21:49.561Z"
+generated_at: "2026-12-27T14:23:15.854Z"
 status: "active"
 ---
 

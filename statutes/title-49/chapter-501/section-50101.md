@@ -3,9 +3,9 @@ title: "Section 50101 - Buying goods produced in the United States"
 usc_title: 49
 usc_section: "50101"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 50101"
-generated_at: "2026-12-27T14:22:42.046Z"
+generated_at: "2026-12-27T14:23:59.569Z"
 status: "active"
 ---
 

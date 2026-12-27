@@ -3,9 +3,9 @@ title: "Section 2351 - Enforcement of orders by district courts"
 usc_title: 28
 usc_section: "2351"
 chapter: 158
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2351"
-generated_at: "2026-12-27T14:22:12.486Z"
+generated_at: "2026-12-27T14:23:35.332Z"
 status: "active"
 ---
 

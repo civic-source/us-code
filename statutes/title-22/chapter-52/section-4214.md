@@ -3,9 +3,9 @@ title: "Section 4214 - Repealed. Pub. L. 105–277, div. G, subdiv. B, title XXI
 usc_title: 22
 usc_section: "4214"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4214"
-generated_at: "2026-12-27T14:22:10.189Z"
+generated_at: "2026-12-27T14:23:31.584Z"
 status: "repealed"
 ---
 

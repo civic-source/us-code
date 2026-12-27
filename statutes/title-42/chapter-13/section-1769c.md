@@ -3,9 +3,9 @@ title: "Section 1769c - Compliance and accountability"
 usc_title: 42
 usc_section: "1769c"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1769c"
-generated_at: "2026-12-27T14:22:35.443Z"
+generated_at: "2026-12-27T14:23:53.318Z"
 status: "active"
 ---
 

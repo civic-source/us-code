@@ -3,9 +3,9 @@ title: "Section 621 - Subjection of lands in State irrigation district to State 
 usc_title: 43
 usc_section: "621"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 621"
-generated_at: "2026-12-27T14:22:28.977Z"
+generated_at: "2026-12-27T14:23:55.750Z"
 status: "active"
 ---
 

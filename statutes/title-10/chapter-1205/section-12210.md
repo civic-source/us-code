@@ -3,9 +3,9 @@ title: "Section 12210 - Attending Physician to the Congress: reserve grade"
 usc_title: 10
 usc_section: "12210"
 chapter: 1205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12210"
-generated_at: "2026-12-27T14:21:53.882Z"
+generated_at: "2026-12-27T14:23:14.117Z"
 status: "active"
 ---
 

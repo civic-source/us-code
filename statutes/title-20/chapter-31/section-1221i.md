@@ -3,9 +3,9 @@ title: "Section 1221i - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) 
 usc_title: 20
 usc_section: "1221i"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1221i"
-generated_at: "2026-12-27T14:22:03.153Z"
+generated_at: "2026-12-27T14:23:25.319Z"
 status: "repealed"
 ---
 

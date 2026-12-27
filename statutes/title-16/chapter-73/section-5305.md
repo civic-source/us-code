@@ -3,9 +3,9 @@ title: "Section 5305 - Acceptance and use of donations"
 usc_title: 16
 usc_section: "5305"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5305"
-generated_at: "2026-12-27T14:22:05.282Z"
+generated_at: "2026-12-27T14:23:27.436Z"
 status: "active"
 ---
 

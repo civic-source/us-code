@@ -3,9 +3,9 @@ title: "Section 1490c - Mutual and self-help housing"
 usc_title: 42
 usc_section: "1490c"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1490c"
-generated_at: "2026-12-27T14:22:35.388Z"
+generated_at: "2026-12-27T14:23:53.263Z"
 status: "active"
 ---
 

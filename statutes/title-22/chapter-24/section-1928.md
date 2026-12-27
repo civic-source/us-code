@@ -3,9 +3,9 @@ title: "Section 1928 - North Atlantic Treaty Organization"
 usc_title: 22
 usc_section: "1928"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1928"
-generated_at: "2026-12-27T14:22:09.887Z"
+generated_at: "2026-12-27T14:23:31.250Z"
 status: "active"
 ---
 

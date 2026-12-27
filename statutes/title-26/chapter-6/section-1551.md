@@ -3,9 +3,9 @@ title: "Section 1551 - Repealed. Pub. L. 115–97, title I, § 13001(b)(5)(A), D
 usc_title: 26
 usc_section: "1551"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1551"
-generated_at: "2026-12-27T14:22:16.404Z"
+generated_at: "2026-12-27T14:23:38.305Z"
 status: "repealed"
 ---
 

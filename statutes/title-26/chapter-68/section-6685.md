@@ -3,9 +3,9 @@ title: "Section 6685 - Assessable penalty with respect to public inspection requ
 usc_title: 26
 usc_section: "6685"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6685"
-generated_at: "2026-12-27T14:22:16.772Z"
+generated_at: "2026-12-27T14:23:38.672Z"
 status: "active"
 ---
 

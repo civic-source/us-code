@@ -3,9 +3,9 @@ title: "Section 552 - Public information; agency rules, opinions, orders, record
 usc_title: 5
 usc_section: "552"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 552"
-generated_at: "2026-12-27T14:21:46.071Z"
+generated_at: "2026-12-27T14:23:08.259Z"
 status: "active"
 ---
 

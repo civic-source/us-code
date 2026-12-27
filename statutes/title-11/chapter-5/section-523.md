@@ -3,9 +3,9 @@ title: "Section 523 - Exceptions to discharge"
 usc_title: 11
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 523"
-generated_at: "2026-12-27T14:21:55.707Z"
+generated_at: "2026-12-27T14:23:17.541Z"
 status: "active"
 ---
 

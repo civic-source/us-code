@@ -3,9 +3,9 @@ title: "Section 373 - Repealed. Pub. L. 112–274, § 1(i), Jan. 14, 2013, 126 S
 usc_title: 35
 usc_section: "373"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 373"
-generated_at: "2026-12-27T14:22:18.186Z"
+generated_at: "2026-12-27T14:23:40.317Z"
 status: "repealed"
 ---
 

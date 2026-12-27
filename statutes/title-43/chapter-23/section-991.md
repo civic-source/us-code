@@ -3,9 +3,9 @@ title: "Section 991 - Title of purchasers of unconfirmed lands in Arkansas confi
 usc_title: 43
 usc_section: "991"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 991"
-generated_at: "2026-12-27T14:22:28.997Z"
+generated_at: "2026-12-27T14:23:55.767Z"
 status: "active"
 ---
 

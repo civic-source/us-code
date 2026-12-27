@@ -3,9 +3,9 @@ title: "Section 80105 - Canadian vessels aiding vessels in United States waters"
 usc_title: 46
 usc_section: "80105"
 chapter: 801
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 80105"
-generated_at: "2026-12-27T14:22:40.365Z"
+generated_at: "2026-12-27T14:24:00.235Z"
 status: "active"
 ---
 

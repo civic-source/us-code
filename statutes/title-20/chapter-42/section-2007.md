@@ -3,9 +3,9 @@ title: "Section 2007 - Stipends"
 usc_title: 20
 usc_section: "2007"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2007"
-generated_at: "2026-12-27T14:22:03.191Z"
+generated_at: "2026-12-27T14:23:25.354Z"
 status: "active"
 ---
 

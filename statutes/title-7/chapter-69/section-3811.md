@@ -3,9 +3,9 @@ title: "Section 3811 - Issuance of regulations; maintenance of rec­ords"
 usc_title: 7
 usc_section: "3811"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3811"
-generated_at: "2026-12-27T14:21:49.587Z"
+generated_at: "2026-12-27T14:23:15.881Z"
 status: "active"
 ---
 

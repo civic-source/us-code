@@ -3,9 +3,9 @@ title: "Section 723 - Emergency assistance pending implementation"
 usc_title: 45
 usc_section: "723"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 723"
-generated_at: "2026-12-27T14:22:29.256Z"
+generated_at: "2026-12-27T14:23:54.886Z"
 status: "active"
 ---
 

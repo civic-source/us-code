@@ -3,9 +3,9 @@ title: "Section 872 - Habeas corpus; mandamus; suit to restrain assessment or co
 usc_title: 48
 usc_section: "872"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 872"
-generated_at: "2026-12-27T14:22:39.639Z"
+generated_at: "2026-12-27T14:23:57.723Z"
 status: "active"
 ---
 

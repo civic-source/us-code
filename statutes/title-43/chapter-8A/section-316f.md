@@ -3,9 +3,9 @@ title: "Section 316f - Terms and conditions of lease"
 usc_title: 43
 usc_section: "316f"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 316f"
-generated_at: "2026-12-27T14:22:28.922Z"
+generated_at: "2026-12-27T14:23:55.695Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1087gg - Collection of defaulted loans: Perkins Loan Revolving F
 usc_title: 20
 usc_section: "1087gg"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1087gg"
-generated_at: "2026-12-27T14:22:03.058Z"
+generated_at: "2026-12-27T14:23:25.247Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20902 - Replacement of punch card or lever voting machines"
 usc_title: 52
 usc_section: "20902"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20902"
-generated_at: "2026-12-27T14:22:43.882Z"
+generated_at: "2026-12-27T14:24:02.672Z"
 status: "active"
 ---
 

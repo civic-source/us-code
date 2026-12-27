@@ -3,9 +3,9 @@ title: "Section 3911 - Regulations"
 usc_title: 33
 usc_section: "3911"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3911"
-generated_at: "2026-12-27T14:22:19.655Z"
+generated_at: "2026-12-27T14:23:41.728Z"
 status: "active"
 ---
 

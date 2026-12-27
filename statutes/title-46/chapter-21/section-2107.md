@@ -3,9 +3,9 @@ title: "Section 2107 - Civil penalty procedures"
 usc_title: 46
 usc_section: "2107"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 2107"
-generated_at: "2026-12-27T14:22:40.156Z"
+generated_at: "2026-12-27T14:24:00.016Z"
 status: "active"
 ---
 

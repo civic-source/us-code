@@ -3,9 +3,9 @@ title: "Section 2803 - National Geospatial Advisory Committee"
 usc_title: 43
 usc_section: "2803"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2803"
-generated_at: "2026-12-27T14:22:29.088Z"
+generated_at: "2026-12-27T14:23:55.857Z"
 status: "active"
 ---
 

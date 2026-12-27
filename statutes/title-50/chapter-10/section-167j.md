@@ -3,9 +3,9 @@ title: "Section 167j - Land conveyance in Potter County, Texas"
 usc_title: 50
 usc_section: "167j"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 167j"
-generated_at: "2026-12-27T14:22:38.640Z"
+generated_at: "2026-12-27T14:24:00.929Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1415 - Procedural safeguards"
 usc_title: 20
 usc_section: "1415"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1415"
-generated_at: "2026-12-27T14:22:03.174Z"
+generated_at: "2026-12-27T14:23:25.337Z"
 status: "active"
 ---
 

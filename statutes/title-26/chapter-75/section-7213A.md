@@ -3,9 +3,9 @@ title: "Section 7213A - Unauthorized inspection of returns or return information
 usc_title: 26
 usc_section: "7213A"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7213A"
-generated_at: "2026-12-27T14:22:16.793Z"
+generated_at: "2026-12-27T14:23:38.690Z"
 status: "active"
 ---
 

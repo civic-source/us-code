@@ -3,9 +3,9 @@ title: "Section 371 - Definitions"
 usc_title: 43
 usc_section: "371"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 371"
-generated_at: "2026-12-27T14:22:28.926Z"
+generated_at: "2026-12-27T14:23:55.698Z"
 status: "active"
 ---
 

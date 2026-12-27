@@ -3,9 +3,9 @@ title: "Section 1991 - Fees; persons appointed to execute process"
 usc_title: 42
 usc_section: "1991"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1991"
-generated_at: "2026-12-27T14:22:35.511Z"
+generated_at: "2026-12-27T14:23:53.387Z"
 status: "active"
 ---
 

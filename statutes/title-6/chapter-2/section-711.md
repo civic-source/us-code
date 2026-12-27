@@ -3,9 +3,9 @@ title: "Section 711 - Surge Capacity Force"
 usc_title: 6
 usc_section: "711"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 711"
-generated_at: "2026-12-27T14:21:48.016Z"
+generated_at: "2026-12-27T14:23:10.656Z"
 status: "active"
 ---
 

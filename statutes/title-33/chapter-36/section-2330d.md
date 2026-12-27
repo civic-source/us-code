@@ -3,9 +3,9 @@ title: "Section 2330d - Public recreational amenities in ecosystem restoration p
 usc_title: 33
 usc_section: "2330d"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2330d"
-generated_at: "2026-12-27T14:22:19.610Z"
+generated_at: "2026-12-27T14:23:41.683Z"
 status: "active"
 ---
 

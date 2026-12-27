@@ -3,9 +3,9 @@ title: "Section 254j - National Advisory Council on National Health Service Corp
 usc_title: 42
 usc_section: "254j"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 254j"
-generated_at: "2026-12-27T14:22:34.099Z"
+generated_at: "2026-12-27T14:23:52.072Z"
 status: "active"
 ---
 

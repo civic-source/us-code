@@ -3,9 +3,9 @@ title: "Section 3374 - Undefinitized contractual actions: allowable profit"
 usc_title: 10
 usc_section: "3374"
 chapter: 244
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3374"
-generated_at: "2026-12-27T14:21:53.490Z"
+generated_at: "2026-12-27T14:23:13.716Z"
 status: "active"
 ---
 

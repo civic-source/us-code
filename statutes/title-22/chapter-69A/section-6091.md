@@ -3,9 +3,9 @@ title: "Section 6091 - Exclusion from United States of aliens who have confiscat
 usc_title: 22
 usc_section: "6091"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6091"
-generated_at: "2026-12-27T14:22:10.240Z"
+generated_at: "2026-12-27T14:23:31.639Z"
 status: "active"
 ---
 

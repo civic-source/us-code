@@ -3,9 +3,9 @@ title: "Section 5392 - Establishment of special occupational pay systems"
 usc_title: 5
 usc_section: "5392"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5392"
-generated_at: "2026-12-27T14:21:46.245Z"
+generated_at: "2026-12-27T14:23:08.444Z"
 status: "active"
 ---
 

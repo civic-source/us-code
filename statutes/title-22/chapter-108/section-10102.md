@@ -3,9 +3,9 @@ title: "Section 10102 - Authorization of imposition of sanctions"
 usc_title: 22
 usc_section: "10102"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10102"
-generated_at: "2026-12-27T14:22:10.379Z"
+generated_at: "2026-12-27T14:23:31.779Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1282 - Federal share"
 usc_title: 33
 usc_section: "1282"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1282"
-generated_at: "2026-12-27T14:22:19.485Z"
+generated_at: "2026-12-27T14:23:41.572Z"
 status: "active"
 ---
 

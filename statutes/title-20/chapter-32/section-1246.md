@@ -3,9 +3,9 @@ title: "Section 1246 - Repealed. Pub. L. 91–230, title IV, § 401(f)(8), (g)(6
 usc_title: 20
 usc_section: "1246"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1246"
-generated_at: "2026-12-27T14:22:03.165Z"
+generated_at: "2026-12-27T14:23:25.329Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 199 - Joint Interagency Task Force 401"
 usc_title: 10
 usc_section: "199"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 199"
-generated_at: "2026-12-27T14:21:52.838Z"
+generated_at: "2026-12-27T14:23:13.048Z"
 status: "active"
 ---
 

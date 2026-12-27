@@ -3,9 +3,9 @@ title: "Section 51307 - Places of training"
 usc_title: 46
 usc_section: "51307"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51307"
-generated_at: "2026-12-27T14:22:40.278Z"
+generated_at: "2026-12-27T14:24:00.148Z"
 status: "active"
 ---
 

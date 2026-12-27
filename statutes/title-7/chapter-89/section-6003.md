@@ -3,9 +3,9 @@ title: "Section 6003 - Issuance of plans"
 usc_title: 7
 usc_section: "6003"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6003"
-generated_at: "2026-12-27T14:21:49.625Z"
+generated_at: "2026-12-27T14:23:15.919Z"
 status: "active"
 ---
 

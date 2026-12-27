@@ -3,9 +3,9 @@ title: "Section 2175a - Repealed. Pub. L. 97–113, title VII, § 734(a)(8), Dec
 usc_title: 22
 usc_section: "2175a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2175a"
-generated_at: "2026-12-27T14:22:09.942Z"
+generated_at: "2026-12-27T14:23:31.323Z"
 status: "repealed"
 ---
 

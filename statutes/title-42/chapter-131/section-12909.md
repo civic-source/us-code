@@ -3,9 +3,9 @@ title: "Section 12909 - Single room occupancy dwellings"
 usc_title: 42
 usc_section: "12909"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12909"
-generated_at: "2026-12-27T14:22:36.334Z"
+generated_at: "2026-12-27T14:23:54.239Z"
 status: "active"
 ---
 

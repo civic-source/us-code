@@ -3,9 +3,9 @@ title: "Section 163 - Jurisdiction by the United States; fugitives from justice"
 usc_title: 16
 usc_section: "163"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 163"
-generated_at: "2026-12-27T14:22:04.622Z"
+generated_at: "2026-12-27T14:23:26.794Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 84b - Omitted"
 usc_title: 2
 usc_section: "84b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 84b"
-generated_at: "2026-12-27T14:21:45.044Z"
+generated_at: "2026-12-27T14:23:07.262Z"
 status: "omitted"
 ---
 

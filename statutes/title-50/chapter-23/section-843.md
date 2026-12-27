@@ -3,9 +3,9 @@ title: "Section 843 - Application of Internal Security Act of 1950 to members of
 usc_title: 50
 usc_section: "843"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 843"
-generated_at: "2026-12-27T14:22:38.653Z"
+generated_at: "2026-12-27T14:24:00.947Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9073 - Procedures for providing payroll support"
 usc_title: 15
 usc_section: "9073"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9073"
-generated_at: "2026-12-27T14:21:58.871Z"
+generated_at: "2026-12-27T14:23:21.127Z"
 status: "active"
 ---
 

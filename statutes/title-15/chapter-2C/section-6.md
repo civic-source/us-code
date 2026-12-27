@@ -3,9 +3,9 @@ title: "Section 6 - Repealed. Pub. L. 109–58, title XII, § 1263, Aug. 8, 2005
 usc_title: 15
 usc_section: "6"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6"
-generated_at: "2026-12-27T14:21:58.390Z"
+generated_at: "2026-12-27T14:23:20.612Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 412 - Nondisclosure of lists of names and addresses"
 usc_title: 39
 usc_section: "412"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 412"
-generated_at: "2026-12-27T14:22:24.259Z"
+generated_at: "2026-12-27T14:23:45.418Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7613 - Relevance and merit of agricultural research, extension, 
 usc_title: 7
 usc_section: "7613"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7613"
-generated_at: "2026-12-27T14:21:49.679Z"
+generated_at: "2026-12-27T14:23:15.973Z"
 status: "active"
 ---
 

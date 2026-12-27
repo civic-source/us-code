@@ -3,9 +3,9 @@ title: "Section 1703 - Repealed. Pub. L. 93–435, § 5, Oct. 5, 1974, 88 Stat. 
 usc_title: 48
 usc_section: "1703"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1703"
-generated_at: "2026-12-27T14:22:39.673Z"
+generated_at: "2026-12-27T14:23:57.759Z"
 status: "repealed"
 ---
 

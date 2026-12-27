@@ -3,9 +3,9 @@ title: "Section 46107 - Enforcement by the Attorney General"
 usc_title: 49
 usc_section: "46107"
 chapter: 461
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 46107"
-generated_at: "2026-12-27T14:22:41.978Z"
+generated_at: "2026-12-27T14:23:59.499Z"
 status: "active"
 ---
 

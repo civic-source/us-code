@@ -3,9 +3,9 @@ title: "Section 10004 - Support for development programs"
 usc_title: 22
 usc_section: "10004"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10004"
-generated_at: "2026-12-27T14:22:10.378Z"
+generated_at: "2026-12-27T14:23:31.778Z"
 status: "active"
 ---
 

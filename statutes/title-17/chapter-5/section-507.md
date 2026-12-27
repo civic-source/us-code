@@ -3,9 +3,9 @@ title: "Section 507 - Limitations on actions"
 usc_title: 17
 usc_section: "507"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 507"
-generated_at: "2026-12-27T14:22:00.197Z"
+generated_at: "2026-12-27T14:23:22.432Z"
 status: "active"
 ---
 

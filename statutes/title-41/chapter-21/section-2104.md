@@ -3,9 +3,9 @@ title: "Section 2104 - Prohibition on former official’s acceptance of compensa
 usc_title: 41
 usc_section: "2104"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2104"
-generated_at: "2026-12-27T14:22:28.291Z"
+generated_at: "2026-12-27T14:23:54.669Z"
 status: "active"
 ---
 

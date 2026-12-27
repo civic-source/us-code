@@ -3,9 +3,9 @@ title: "Section 8929 - Report on non-compliance by the Russian Federation of its
 usc_title: 22
 usc_section: "8929"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8929"
-generated_at: "2026-12-27T14:22:10.344Z"
+generated_at: "2026-12-27T14:23:31.742Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14316 - Army National Guard and Air National Guard: appointment 
 usc_title: 10
 usc_section: "14316"
 chapter: 1405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14316"
-generated_at: "2026-12-27T14:21:53.909Z"
+generated_at: "2026-12-27T14:23:14.143Z"
 status: "active"
 ---
 

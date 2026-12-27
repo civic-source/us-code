@@ -3,9 +3,9 @@ title: "Section 2991 - Short title"
 usc_title: 42
 usc_section: "2991"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2991"
-generated_at: "2026-12-27T14:22:35.616Z"
+generated_at: "2026-12-27T14:23:53.494Z"
 status: "active"
 ---
 

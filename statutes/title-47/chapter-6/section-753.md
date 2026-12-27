@@ -3,9 +3,9 @@ title: "Section 753 - Implementation of policy"
 usc_title: 47
 usc_section: "753"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 753"
-generated_at: "2026-12-27T14:22:39.407Z"
+generated_at: "2026-12-27T14:23:57.499Z"
 status: "active"
 ---
 

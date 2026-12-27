@@ -3,9 +3,9 @@ title: "Section 31324 - Retention and examination of mortgages of vessels covere
 usc_title: 46
 usc_section: "31324"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31324"
-generated_at: "2026-12-27T14:22:40.247Z"
+generated_at: "2026-12-27T14:24:00.113Z"
 status: "active"
 ---
 

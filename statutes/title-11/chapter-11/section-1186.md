@@ -3,9 +3,9 @@ title: "Section 1186 - Property of the estate"
 usc_title: 11
 usc_section: "1186"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1186"
-generated_at: "2026-12-27T14:21:55.746Z"
+generated_at: "2026-12-27T14:23:17.583Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1384 - Allotment of funds"
 usc_title: 33
 usc_section: "1384"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1384"
-generated_at: "2026-12-27T14:22:19.545Z"
+generated_at: "2026-12-27T14:23:41.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 668 - Theft of major artwork"
 usc_title: 18
 usc_section: "668"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 668"
-generated_at: "2026-12-27T14:22:01.666Z"
+generated_at: "2026-12-27T14:23:23.940Z"
 status: "active"
 ---
 

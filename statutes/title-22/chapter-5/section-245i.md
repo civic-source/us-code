@@ -3,9 +3,9 @@ title: "Section 245i - Repealed. Joint Res. Nov. 4, 1939, ch. 2, § 19, 54 Stat.
 usc_title: 22
 usc_section: "245i"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 245i"
-generated_at: "2026-12-27T14:22:09.765Z"
+generated_at: "2026-12-27T14:23:31.111Z"
 status: "repealed"
 ---
 

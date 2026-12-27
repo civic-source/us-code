@@ -3,9 +3,9 @@ title: "Section 5343 - Prevailing rate determinations; wage schedules; night dif
 usc_title: 5
 usc_section: "5343"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5343"
-generated_at: "2026-12-27T14:21:46.234Z"
+generated_at: "2026-12-27T14:23:08.436Z"
 status: "active"
 ---
 

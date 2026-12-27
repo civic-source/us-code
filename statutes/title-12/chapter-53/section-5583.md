@@ -3,9 +3,9 @@ title: "Section 5583 - Savings provisions"
 usc_title: 12
 usc_section: "5583"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5583"
-generated_at: "2026-12-27T14:21:57.196Z"
+generated_at: "2026-12-27T14:23:19.301Z"
 status: "active"
 ---
 

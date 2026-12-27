@@ -3,9 +3,9 @@ title: "Section 1232b - Repealed. Pub. L. 115–282, title IV, § 402(e), Dec. 4
 usc_title: 33
 usc_section: "1232b"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1232b"
-generated_at: "2026-12-27T14:22:19.469Z"
+generated_at: "2026-12-27T14:23:41.555Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 331 - Evaluation of projects within an operational right-of-way"
 usc_title: 23
 usc_section: "331"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 331"
-generated_at: "2026-12-27T14:22:07.705Z"
+generated_at: "2026-12-27T14:23:29.175Z"
 status: "active"
 ---
 

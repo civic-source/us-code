@@ -3,9 +3,9 @@ title: "Section 7479 - Definitions"
 usc_title: 42
 usc_section: "7479"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7479"
-generated_at: "2026-12-27T14:22:36.039Z"
+generated_at: "2026-12-27T14:23:53.942Z"
 status: "active"
 ---
 

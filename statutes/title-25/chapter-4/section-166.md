@@ -3,9 +3,9 @@ title: "Section 166 - Applicability of chapter 10 of title 5"
 usc_title: 25
 usc_section: "166"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 166"
-generated_at: "2026-12-27T14:22:07.122Z"
+generated_at: "2026-12-27T14:23:29.633Z"
 status: "active"
 ---
 

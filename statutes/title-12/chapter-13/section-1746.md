@@ -3,9 +3,9 @@ title: "Section 1746 - Insurance on mortgages on large-scale housing projects"
 usc_title: 12
 usc_section: "1746"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1746"
-generated_at: "2026-12-27T14:21:56.908Z"
+generated_at: "2026-12-27T14:23:19.008Z"
 status: "active"
 ---
 

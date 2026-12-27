@@ -3,9 +3,9 @@ title: "Section 8781 - Implementation; penalties"
 usc_title: 22
 usc_section: "8781"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8781"
-generated_at: "2026-12-27T14:22:10.335Z"
+generated_at: "2026-12-27T14:23:31.733Z"
 status: "active"
 ---
 

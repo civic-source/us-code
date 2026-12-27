@@ -3,9 +3,9 @@ title: "Section 2401 - Definitions"
 usc_title: 43
 usc_section: "2401"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2401"
-generated_at: "2026-12-27T14:22:29.083Z"
+generated_at: "2026-12-27T14:23:55.853Z"
 status: "active"
 ---
 

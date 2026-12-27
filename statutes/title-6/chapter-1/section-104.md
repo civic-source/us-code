@@ -3,9 +3,9 @@ title: "Section 104 - National biodefense strategy"
 usc_title: 6
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 104"
-generated_at: "2026-12-27T14:21:47.920Z"
+generated_at: "2026-12-27T14:23:10.561Z"
 status: "active"
 ---
 

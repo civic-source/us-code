@@ -3,9 +3,9 @@ title: "Section 7953 - Availability of direct payments for peanuts"
 usc_title: 7
 usc_section: "7953"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7953"
-generated_at: "2026-12-27T14:21:49.697Z"
+generated_at: "2026-12-27T14:23:15.992Z"
 status: "active"
 ---
 

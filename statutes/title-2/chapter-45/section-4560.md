@@ -3,9 +3,9 @@ title: "Section 4560 - Deductions by Chief Administrative Officer in disbursemen
 usc_title: 2
 usc_section: "4560"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4560"
-generated_at: "2026-12-27T14:21:45.186Z"
+generated_at: "2026-12-27T14:23:07.405Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8720 - Definitions"
 usc_title: 10
 usc_section: "8720"
 chapter: 869
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8720"
-generated_at: "2026-12-27T14:21:53.776Z"
+generated_at: "2026-12-27T14:23:14.006Z"
 status: "active"
 ---
 

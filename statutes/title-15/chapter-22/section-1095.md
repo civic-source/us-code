@@ -3,9 +3,9 @@ title: "Section 1095 - Registration on principal register not precluded"
 usc_title: 15
 usc_section: "1095"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1095"
-generated_at: "2026-12-27T14:21:58.589Z"
+generated_at: "2026-12-27T14:23:20.830Z"
 status: "active"
 ---
 

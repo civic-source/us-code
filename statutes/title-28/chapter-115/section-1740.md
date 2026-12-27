@@ -3,9 +3,9 @@ title: "Section 1740 - Copies of consular papers"
 usc_title: 28
 usc_section: "1740"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1740"
-generated_at: "2026-12-27T14:22:12.454Z"
+generated_at: "2026-12-27T14:23:35.299Z"
 status: "active"
 ---
 

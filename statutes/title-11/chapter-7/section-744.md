@@ -3,9 +3,9 @@ title: "Section 744 - Executory contracts"
 usc_title: 11
 usc_section: "744"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 744"
-generated_at: "2026-12-27T14:21:55.724Z"
+generated_at: "2026-12-27T14:23:17.561Z"
 status: "active"
 ---
 

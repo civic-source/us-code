@@ -3,9 +3,9 @@ title: "Section 6161 - Senate Democratic Leadership Offices Funding and Authorit
 usc_title: 2
 usc_section: "6161"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6161"
-generated_at: "2026-12-27T14:21:45.216Z"
+generated_at: "2026-12-27T14:23:07.433Z"
 status: "active"
 ---
 

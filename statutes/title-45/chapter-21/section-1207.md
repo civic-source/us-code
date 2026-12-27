@@ -3,9 +3,9 @@ title: "Section 1207 - State operation"
 usc_title: 45
 usc_section: "1207"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 1207"
-generated_at: "2026-12-27T14:22:29.278Z"
+generated_at: "2026-12-27T14:23:54.908Z"
 status: "active"
 ---
 

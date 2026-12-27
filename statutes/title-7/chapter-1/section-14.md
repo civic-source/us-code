@@ -3,9 +3,9 @@ title: "Section 14 - Repealed. Pub. L. 99–641, title I, § 110(5), Nov. 10, 19
 usc_title: 7
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 14"
-generated_at: "2026-12-27T14:21:49.180Z"
+generated_at: "2026-12-27T14:23:15.472Z"
 status: "repealed"
 ---
 

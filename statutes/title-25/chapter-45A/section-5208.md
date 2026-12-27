@@ -3,9 +3,9 @@ title: "Section 5208 - Application of provisions to Osage County"
 usc_title: 25
 usc_section: "5208"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5208"
-generated_at: "2026-12-27T14:22:07.305Z"
+generated_at: "2026-12-27T14:23:29.814Z"
 status: "active"
 ---
 

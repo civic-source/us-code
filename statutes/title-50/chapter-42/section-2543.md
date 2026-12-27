@@ -3,9 +3,9 @@ title: "Section 2543 - Repealed. Pub. L. 113–66, div. C, title XXXI, § 3146(c
 usc_title: 50
 usc_section: "2543"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2543"
-generated_at: "2026-12-27T14:22:38.765Z"
+generated_at: "2026-12-27T14:24:01.049Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4101a - Technical Mapping Advisory Council"
 usc_title: 42
 usc_section: "4101a"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4101a"
-generated_at: "2026-12-27T14:22:35.733Z"
+generated_at: "2026-12-27T14:23:53.616Z"
 status: "active"
 ---
 

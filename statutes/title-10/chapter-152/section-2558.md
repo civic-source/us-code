@@ -3,9 +3,9 @@ title: "Section 2558 - National military associations: assistance at national co
 usc_title: 10
 usc_section: "2558"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2558"
-generated_at: "2026-12-27T14:21:53.354Z"
+generated_at: "2026-12-27T14:23:13.577Z"
 status: "active"
 ---
 

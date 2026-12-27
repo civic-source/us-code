@@ -3,9 +3,9 @@ title: "Section 1320e - Comparative clinical effectiveness research"
 usc_title: 42
 usc_section: "1320e"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1320e"
-generated_at: "2026-12-27T14:22:34.823Z"
+generated_at: "2026-12-27T14:23:52.694Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4959 - Repealed. Pub. L. 111–13, title II, § 2104, Apr. 21, 2
 usc_title: 42
 usc_section: "4959"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4959"
-generated_at: "2026-12-27T14:22:35.783Z"
+generated_at: "2026-12-27T14:23:53.665Z"
 status: "repealed"
 ---
 

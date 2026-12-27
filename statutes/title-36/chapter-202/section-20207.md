@@ -3,9 +3,9 @@ title: "Section 20207 - Restrictions"
 usc_title: 36
 usc_section: "20207"
 chapter: 202
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20207"
-generated_at: "2026-12-27T14:22:21.688Z"
+generated_at: "2026-12-27T14:23:45.172Z"
 status: "active"
 ---
 

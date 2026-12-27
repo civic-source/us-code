@@ -3,9 +3,9 @@ title: "Section 433 - Repealed. Pub. L. 112–81, div. A, title V, § 567(a), De
 usc_title: 24
 usc_section: "433"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 433"
-generated_at: "2026-12-27T14:22:06.665Z"
+generated_at: "2026-12-27T14:23:28.826Z"
 status: "repealed"
 ---
 

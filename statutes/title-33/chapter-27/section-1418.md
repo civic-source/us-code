@@ -3,9 +3,9 @@ title: "Section 1418 - Regulations"
 usc_title: 33
 usc_section: "1418"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1418"
-generated_at: "2026-12-27T14:22:19.550Z"
+generated_at: "2026-12-27T14:23:41.621Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12645 - Commissioned officers: retention until completion of req
 usc_title: 10
 usc_section: "12645"
 chapter: 1219
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12645"
-generated_at: "2026-12-27T14:21:53.894Z"
+generated_at: "2026-12-27T14:23:14.129Z"
 status: "active"
 ---
 

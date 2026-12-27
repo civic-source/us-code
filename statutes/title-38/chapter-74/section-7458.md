@@ -3,9 +3,9 @@ title: "Section 7458 - Recruitment and retention bonus pay"
 usc_title: 38
 usc_section: "7458"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7458"
-generated_at: "2026-12-27T14:22:23.371Z"
+generated_at: "2026-12-27T14:23:44.795Z"
 status: "active"
 ---
 

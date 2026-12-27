@@ -3,9 +3,9 @@ title: "Section 8174 - Submission of annual reviews of information technology"
 usc_title: 38
 usc_section: "8174"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8174"
-generated_at: "2026-12-27T14:22:23.408Z"
+generated_at: "2026-12-27T14:23:44.832Z"
 status: "active"
 ---
 

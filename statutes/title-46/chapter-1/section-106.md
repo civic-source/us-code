@@ -3,9 +3,9 @@ title: "Section 106 - Documented vessel"
 usc_title: 46
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 106"
-generated_at: "2026-12-27T14:22:40.144Z"
+generated_at: "2026-12-27T14:24:00.010Z"
 status: "active"
 ---
 

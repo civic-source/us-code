@@ -3,9 +3,9 @@ title: "Section 6707 - Authorization of appropriations"
 usc_title: 16
 usc_section: "6707"
 chapter: 86
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6707"
-generated_at: "2026-12-27T14:22:05.307Z"
+generated_at: "2026-12-27T14:23:27.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8078 - Bureau of Medicine and Surgery: Dental Corps; Chief; func
 usc_title: 10
 usc_section: "8078"
 chapter: 809
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8078"
-generated_at: "2026-12-27T14:21:53.712Z"
+generated_at: "2026-12-27T14:23:13.942Z"
 status: "active"
 ---
 

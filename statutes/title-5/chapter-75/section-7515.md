@@ -3,9 +3,9 @@ title: "Section 7515 - Discipline of supervisors based on retaliation against wh
 usc_title: 5
 usc_section: "7515"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 7515"
-generated_at: "2026-12-27T14:21:46.332Z"
+generated_at: "2026-12-27T14:23:08.535Z"
 status: "active"
 ---
 

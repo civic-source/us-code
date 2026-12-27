@@ -3,9 +3,9 @@ title: "Section 467c - Federal court jurisdiction of enforcement and injunction 
 usc_title: 21
 usc_section: "467c"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 467c"
-generated_at: "2026-12-27T14:22:08.380Z"
+generated_at: "2026-12-27T14:23:32.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3166 - Agency, Presidential, and Congressional actions"
 usc_title: 16
 usc_section: "3166"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3166"
-generated_at: "2026-12-27T14:22:05.206Z"
+generated_at: "2026-12-27T14:23:27.364Z"
 status: "active"
 ---
 

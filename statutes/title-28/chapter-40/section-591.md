@@ -3,9 +3,9 @@ title: "Section 591 - Applicability of provisions of this chapter"
 usc_title: 28
 usc_section: "591"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 591"
-generated_at: "2026-12-27T14:22:12.395Z"
+generated_at: "2026-12-27T14:23:35.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 720h - Clarification of ANGTA status and authorities"
 usc_title: 15
 usc_section: "720h"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 720h"
-generated_at: "2026-12-27T14:21:58.568Z"
+generated_at: "2026-12-27T14:23:20.810Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 24319 - Grant process and reporting"
 usc_title: 49
 usc_section: "24319"
 chapter: 243
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24319"
-generated_at: "2026-12-27T14:22:41.682Z"
+generated_at: "2026-12-27T14:23:59.200Z"
 status: "active"
 ---
 

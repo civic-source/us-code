@@ -3,9 +3,9 @@ title: "Section 262s - Multilateral development bank procurement"
 usc_title: 22
 usc_section: "262s"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 262s"
-generated_at: "2026-12-27T14:22:09.783Z"
+generated_at: "2026-12-27T14:23:31.133Z"
 status: "active"
 ---
 

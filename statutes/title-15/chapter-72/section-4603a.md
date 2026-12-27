@@ -3,9 +3,9 @@ title: "Section 4603a - Study and report by Semiconductor Technology Council"
 usc_title: 15
 usc_section: "4603a"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4603a"
-generated_at: "2026-12-27T14:21:58.777Z"
+generated_at: "2026-12-27T14:23:21.027Z"
 status: "active"
 ---
 

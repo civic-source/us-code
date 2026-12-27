@@ -3,9 +3,9 @@ title: "Section 7506 - Administration of real estate acquired by the United Stat
 usc_title: 26
 usc_section: "7506"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7506"
-generated_at: "2026-12-27T14:22:16.815Z"
+generated_at: "2026-12-27T14:23:38.714Z"
 status: "active"
 ---
 

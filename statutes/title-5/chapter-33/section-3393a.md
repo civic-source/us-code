@@ -3,9 +3,9 @@ title: "Section 3393a - Repealed. Pub. L. 107–296, title XIII, § 1321(a)(1)(B
 usc_title: 5
 usc_section: "3393a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3393a"
-generated_at: "2026-12-27T14:21:46.171Z"
+generated_at: "2026-12-27T14:23:08.370Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 457A - Nonqualified deferred compensation from certain tax indif
 usc_title: 26
 usc_section: "457A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 457A"
-generated_at: "2026-12-27T14:22:16.132Z"
+generated_at: "2026-12-27T14:23:38.050Z"
 status: "active"
 ---
 

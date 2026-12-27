@@ -3,9 +3,9 @@ title: "Section 1151 - Indian country defined"
 usc_title: 18
 usc_section: "1151"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1151"
-generated_at: "2026-12-27T14:22:01.715Z"
+generated_at: "2026-12-27T14:23:23.989Z"
 status: "active"
 ---
 

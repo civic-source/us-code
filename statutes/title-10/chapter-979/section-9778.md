@@ -3,9 +3,9 @@ title: "Section 9778 - Licenses: military reservations; erection and use of buil
 usc_title: 10
 usc_section: "9778"
 chapter: 979
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9778"
-generated_at: "2026-12-27T14:21:53.854Z"
+generated_at: "2026-12-27T14:23:14.089Z"
 status: "active"
 ---
 

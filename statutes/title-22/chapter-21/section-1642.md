@@ -3,9 +3,9 @@ title: "Section 1642 - Definitions"
 usc_title: 22
 usc_section: "1642"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1642"
-generated_at: "2026-12-27T14:22:09.876Z"
+generated_at: "2026-12-27T14:23:31.240Z"
 status: "active"
 ---
 

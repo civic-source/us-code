@@ -3,9 +3,9 @@ title: "Section 16 - Public disclosure of certain information on hospital financ
 usc_title: 42
 usc_section: "16"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16"
-generated_at: "2026-12-27T14:22:34.807Z"
+generated_at: "2026-12-27T14:23:52.678Z"
 status: "active"
 ---
 

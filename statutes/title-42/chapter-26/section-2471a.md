@@ -3,9 +3,9 @@ title: "Section 2471a - Transferred"
 usc_title: 42
 usc_section: "2471a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2471a"
-generated_at: "2026-12-27T14:22:35.601Z"
+generated_at: "2026-12-27T14:23:53.481Z"
 status: "transferred"
 ---
 

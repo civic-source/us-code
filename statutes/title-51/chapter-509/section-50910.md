@@ -3,9 +3,9 @@ title: "Section 50910 - Preemption of scheduled launches or reentries"
 usc_title: 51
 usc_section: "50910"
 chapter: 509
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50910"
-generated_at: "2026-12-27T14:22:43.781Z"
+generated_at: "2026-12-27T14:24:03.057Z"
 status: "active"
 ---
 

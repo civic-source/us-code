@@ -3,9 +3,9 @@ title: "Section 2455 - Appropriations"
 usc_title: 22
 usc_section: "2455"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2455"
-generated_at: "2026-12-27T14:22:10.029Z"
+generated_at: "2026-12-27T14:23:31.413Z"
 status: "active"
 ---
 

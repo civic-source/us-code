@@ -3,9 +3,9 @@ title: "Section 25a - Application of civil service laws"
 usc_title: 25
 usc_section: "25a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 25a"
-generated_at: "2026-12-27T14:22:07.108Z"
+generated_at: "2026-12-27T14:23:29.626Z"
 status: "active"
 ---
 

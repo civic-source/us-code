@@ -3,9 +3,9 @@ title: "Section 3500 - Purpose"
 usc_title: 38
 usc_section: "3500"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3500"
-generated_at: "2026-12-27T14:22:23.229Z"
+generated_at: "2026-12-27T14:23:44.650Z"
 status: "active"
 ---
 

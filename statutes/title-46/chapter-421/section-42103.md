@@ -3,9 +3,9 @@ title: "Section 42103 - No preference to Government-owned vessels"
 usc_title: 46
 usc_section: "42103"
 chapter: 421
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42103"
-generated_at: "2026-12-27T14:22:40.259Z"
+generated_at: "2026-12-27T14:24:00.127Z"
 status: "active"
 ---
 

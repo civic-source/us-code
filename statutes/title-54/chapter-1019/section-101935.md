@@ -3,9 +3,9 @@ title: "Section 101935 - Financial management"
 usc_title: 54
 usc_section: "101935"
 chapter: 1019
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101935"
-generated_at: "2026-12-27T14:22:43.576Z"
+generated_at: "2026-12-27T14:24:02.863Z"
 status: "active"
 ---
 

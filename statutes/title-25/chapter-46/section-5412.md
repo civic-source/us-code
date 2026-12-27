@@ -3,9 +3,9 @@ title: "Section 5412 - Indian Law Enforcement Foundation"
 usc_title: 25
 usc_section: "5412"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5412"
-generated_at: "2026-12-27T14:22:07.325Z"
+generated_at: "2026-12-27T14:23:29.832Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11109 - Attachment of wages"
 usc_title: 46
 usc_section: "11109"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 11109"
-generated_at: "2026-12-27T14:22:40.215Z"
+generated_at: "2026-12-27T14:24:00.078Z"
 status: "active"
 ---
 

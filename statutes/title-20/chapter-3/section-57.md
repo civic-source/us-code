@@ -3,9 +3,9 @@ title: "Section 57 - Disbursements"
 usc_title: 20
 usc_section: "57"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 57"
-generated_at: "2026-12-27T14:22:02.890Z"
+generated_at: "2026-12-27T14:23:25.090Z"
 status: "active"
 ---
 

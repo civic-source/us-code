@@ -3,9 +3,9 @@ title: "Section 562 - Appeals and waivers"
 usc_title: 14
 usc_section: "562"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 562"
-generated_at: "2026-12-27T14:21:55.391Z"
+generated_at: "2026-12-27T14:23:17.805Z"
 status: "active"
 ---
 

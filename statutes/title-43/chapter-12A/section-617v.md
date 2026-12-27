@@ -3,9 +3,9 @@ title: "Section 617v - Repealed. Pub. L. 85–900, § 17, Sept. 2, 1958, 72 Stat
 usc_title: 43
 usc_section: "617v"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 617v"
-generated_at: "2026-12-27T14:22:28.970Z"
+generated_at: "2026-12-27T14:23:55.743Z"
 status: "repealed"
 ---
 

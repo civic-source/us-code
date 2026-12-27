@@ -3,9 +3,9 @@ title: "Section 23101 - Organization"
 usc_title: 36
 usc_section: "23101"
 chapter: 231
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 23101"
-generated_at: "2026-12-27T14:22:21.704Z"
+generated_at: "2026-12-27T14:23:45.189Z"
 status: "active"
 ---
 

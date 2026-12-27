@@ -3,9 +3,9 @@ title: "Section 30701 - Competitiveness and international cooperation"
 usc_title: 51
 usc_section: "30701"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 30701"
-generated_at: "2026-12-27T14:22:43.758Z"
+generated_at: "2026-12-27T14:24:03.034Z"
 status: "active"
 ---
 

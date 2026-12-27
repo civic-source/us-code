@@ -3,9 +3,9 @@ title: "Section 754a - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV]
 usc_title: 33
 usc_section: "754a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 754a"
-generated_at: "2026-12-27T14:22:19.435Z"
+generated_at: "2026-12-27T14:23:41.520Z"
 status: "repealed"
 ---
 

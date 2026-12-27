@@ -3,9 +3,9 @@ title: "Section 8424 - Lump-sum benefits; designation of beneficiary; order of p
 usc_title: 5
 usc_section: "8424"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8424"
-generated_at: "2026-12-27T14:21:46.409Z"
+generated_at: "2026-12-27T14:23:08.612Z"
 status: "active"
 ---
 

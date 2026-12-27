@@ -3,9 +3,9 @@ title: "Section 8432c - Contributions of certain persons reemployed after servic
 usc_title: 5
 usc_section: "8432c"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8432c"
-generated_at: "2026-12-27T14:21:46.412Z"
+generated_at: "2026-12-27T14:23:08.615Z"
 status: "active"
 ---
 

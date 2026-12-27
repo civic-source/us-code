@@ -3,9 +3,9 @@ title: "Section 30126 - Prohibition of contributions by minors"
 usc_title: 52
 usc_section: "30126"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 30126"
-generated_at: "2026-12-27T14:22:43.905Z"
+generated_at: "2026-12-27T14:24:02.705Z"
 status: "active"
 ---
 

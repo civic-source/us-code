@@ -3,9 +3,9 @@ title: "Section 9832 - Repealed. Pub. L. 110–181, div. A, title III, § 375(c)
 usc_title: 10
 usc_section: "9832"
 chapter: 983
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9832"
-generated_at: "2026-12-27T14:21:53.856Z"
+generated_at: "2026-12-27T14:23:14.091Z"
 status: "repealed"
 ---
 

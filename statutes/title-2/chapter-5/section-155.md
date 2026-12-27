@@ -3,9 +3,9 @@ title: "Section 155 - Compensation and expenses of Library of Congress Trust Fun
 usc_title: 2
 usc_section: "155"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 155"
-generated_at: "2026-12-27T14:21:45.054Z"
+generated_at: "2026-12-27T14:23:07.274Z"
 status: "active"
 ---
 

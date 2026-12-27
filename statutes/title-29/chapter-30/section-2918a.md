@@ -3,9 +3,9 @@ title: "Section 2918a - Repealed. Pub. L. 113–128, title V, § 511(a), July 22
 usc_title: 29
 usc_section: "2918a"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2918a"
-generated_at: "2026-12-27T14:22:13.405Z"
+generated_at: "2026-12-27T14:23:34.760Z"
 status: "repealed"
 ---
 

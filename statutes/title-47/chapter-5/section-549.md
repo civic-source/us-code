@@ -3,9 +3,9 @@ title: "Section 549 - Competitive availability of navigation devices"
 usc_title: 47
 usc_section: "549"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 549"
-generated_at: "2026-12-27T14:22:39.394Z"
+generated_at: "2026-12-27T14:23:57.486Z"
 status: "active"
 ---
 

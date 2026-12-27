@@ -3,9 +3,9 @@ title: "Section 278t - Advanced communications research activities"
 usc_title: 15
 usc_section: "278t"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278t"
-generated_at: "2026-12-27T14:21:58.438Z"
+generated_at: "2026-12-27T14:23:20.671Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1518 - Custody of buildings; officers transferred"
 usc_title: 15
 usc_section: "1518"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1518"
-generated_at: "2026-12-27T14:21:58.622Z"
+generated_at: "2026-12-27T14:23:20.864Z"
 status: "active"
 ---
 

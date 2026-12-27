@@ -3,9 +3,9 @@ title: "Section 14 - Sale, etc., on agreement not to use goods of competitor"
 usc_title: 15
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 14"
-generated_at: "2026-12-27T14:21:58.285Z"
+generated_at: "2026-12-27T14:23:20.494Z"
 status: "active"
 ---
 

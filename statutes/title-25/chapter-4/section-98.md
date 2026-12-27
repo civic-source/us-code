@@ -3,9 +3,9 @@ title: "Section 98 - Purchase of supplies without authority"
 usc_title: 25
 usc_section: "98"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 98"
-generated_at: "2026-12-27T14:22:07.117Z"
+generated_at: "2026-12-27T14:23:29.629Z"
 status: "active"
 ---
 

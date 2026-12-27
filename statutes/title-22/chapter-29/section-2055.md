@@ -3,9 +3,9 @@ title: "Section 2055 - Duties of Secretary of State; establishment and operation
 usc_title: 22
 usc_section: "2055"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2055"
-generated_at: "2026-12-27T14:22:09.900Z"
+generated_at: "2026-12-27T14:23:31.263Z"
 status: "active"
 ---
 

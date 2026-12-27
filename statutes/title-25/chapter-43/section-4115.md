@@ -3,9 +3,9 @@ title: "Section 4115 - Environmental review"
 usc_title: 25
 usc_section: "4115"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4115"
-generated_at: "2026-12-27T14:22:07.286Z"
+generated_at: "2026-12-27T14:23:29.796Z"
 status: "active"
 ---
 

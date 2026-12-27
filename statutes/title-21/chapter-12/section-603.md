@@ -3,9 +3,9 @@ title: "Section 603 - Examination of animals prior to slaughter; use of humane m
 usc_title: 21
 usc_section: "603"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 603"
-generated_at: "2026-12-27T14:22:08.382Z"
+generated_at: "2026-12-27T14:23:32.463Z"
 status: "active"
 ---
 

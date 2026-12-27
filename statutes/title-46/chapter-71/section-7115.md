@@ -3,9 +3,9 @@ title: "Section 7115 - Repealed. Pub. L. 115–282, title VI, § 601(c)(2), Dec.
 usc_title: 46
 usc_section: "7115"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7115"
-generated_at: "2026-12-27T14:22:40.193Z"
+generated_at: "2026-12-27T14:24:00.053Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10507 - National Guard Bureau: assignment of officers of regular
 usc_title: 10
 usc_section: "10507"
 chapter: 1011
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10507"
-generated_at: "2026-12-27T14:21:53.871Z"
+generated_at: "2026-12-27T14:23:14.104Z"
 status: "active"
 ---
 

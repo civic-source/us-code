@@ -3,9 +3,9 @@ title: "Section 2154 - Compulsory retirement"
 usc_title: 14
 usc_section: "2154"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2154"
-generated_at: "2026-12-27T14:21:55.420Z"
+generated_at: "2026-12-27T14:23:17.831Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2733a - Medical malpractice claims by members of the uniformed s
 usc_title: 10
 usc_section: "2733a"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2733a"
-generated_at: "2026-12-27T14:21:53.416Z"
+generated_at: "2026-12-27T14:23:13.640Z"
 status: "active"
 ---
 

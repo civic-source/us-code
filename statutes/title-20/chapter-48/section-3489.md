@@ -3,9 +3,9 @@ title: "Section 3489 - General extension of authorizations"
 usc_title: 20
 usc_section: "3489"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3489"
-generated_at: "2026-12-27T14:22:03.232Z"
+generated_at: "2026-12-27T14:23:25.391Z"
 status: "active"
 ---
 

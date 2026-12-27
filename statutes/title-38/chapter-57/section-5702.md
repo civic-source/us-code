@@ -3,9 +3,9 @@ title: "Section 5702 - Furnishing of records"
 usc_title: 38
 usc_section: "5702"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5702"
-generated_at: "2026-12-27T14:22:23.325Z"
+generated_at: "2026-12-27T14:23:44.747Z"
 status: "active"
 ---
 

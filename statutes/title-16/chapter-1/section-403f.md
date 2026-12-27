@@ -3,9 +3,9 @@ title: "Section 403f - Great Smoky Mountains National Park; extension of boundar
 usc_title: 16
 usc_section: "403f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 403f"
-generated_at: "2026-12-27T14:22:04.653Z"
+generated_at: "2026-12-27T14:23:26.828Z"
 status: "active"
 ---
 

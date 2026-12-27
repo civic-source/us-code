@@ -3,9 +3,9 @@ title: "Section 2902 - Definitions"
 usc_title: 25
 usc_section: "2902"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2902"
-generated_at: "2026-12-27T14:22:07.259Z"
+generated_at: "2026-12-27T14:23:29.768Z"
 status: "active"
 ---
 

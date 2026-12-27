@@ -3,9 +3,9 @@ title: "Section 6625 - Receipts from sales of items by Sergeant at Arms and Door
 usc_title: 2
 usc_section: "6625"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6625"
-generated_at: "2026-12-27T14:21:45.227Z"
+generated_at: "2026-12-27T14:23:07.444Z"
 status: "active"
 ---
 

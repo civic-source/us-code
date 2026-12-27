@@ -3,9 +3,9 @@ title: "Section 4199 - Penalty for failure to give bond and for embezzlement"
 usc_title: 22
 usc_section: "4199"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4199"
-generated_at: "2026-12-27T14:22:10.189Z"
+generated_at: "2026-12-27T14:23:31.583Z"
 status: "active"
 ---
 

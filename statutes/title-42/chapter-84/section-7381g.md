@@ -3,9 +3,9 @@ title: "Section 7381g - Definitions"
 usc_title: 42
 usc_section: "7381g"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7381g"
-generated_at: "2026-12-27T14:22:36.006Z"
+generated_at: "2026-12-27T14:23:53.893Z"
 status: "active"
 ---
 

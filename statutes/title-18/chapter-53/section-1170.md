@@ -3,9 +3,9 @@ title: "Section 1170 - Illegal trafficking in Native American human remains and 
 usc_title: 18
 usc_section: "1170"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1170"
-generated_at: "2026-12-27T14:22:01.718Z"
+generated_at: "2026-12-27T14:23:23.992Z"
 status: "active"
 ---
 

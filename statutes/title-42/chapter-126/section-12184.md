@@ -3,9 +3,9 @@ title: "Section 12184 - Prohibition of discrimination in specified public transp
 usc_title: 42
 usc_section: "12184"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12184"
-generated_at: "2026-12-27T14:22:36.271Z"
+generated_at: "2026-12-27T14:23:54.175Z"
 status: "active"
 ---
 

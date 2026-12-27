@@ -3,9 +3,9 @@ title: "Section 191c - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561"
 usc_title: 50
 usc_section: "191c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 191c"
-generated_at: "2026-12-27T14:22:38.641Z"
+generated_at: "2026-12-27T14:24:00.931Z"
 status: "repealed"
 ---
 

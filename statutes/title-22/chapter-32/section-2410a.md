@@ -3,9 +3,9 @@ title: "Section 2410a - Repealed. Pub. L. 97–113, title VII, § 734(a)(15), De
 usc_title: 22
 usc_section: "2410a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2410a"
-generated_at: "2026-12-27T14:22:10.018Z"
+generated_at: "2026-12-27T14:23:31.402Z"
 status: "repealed"
 ---
 

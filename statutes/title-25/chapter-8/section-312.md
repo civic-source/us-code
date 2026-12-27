@@ -3,9 +3,9 @@ title: "Section 312 - Rights-of-way for railway, telegraph, and telephone lines;
 usc_title: 25
 usc_section: "312"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 312"
-generated_at: "2026-12-27T14:22:07.128Z"
+generated_at: "2026-12-27T14:23:29.640Z"
 status: "active"
 ---
 

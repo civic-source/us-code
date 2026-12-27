@@ -3,9 +3,9 @@ title: "Section 3805 - Judicial review"
 usc_title: 31
 usc_section: "3805"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3805"
-generated_at: "2026-12-27T14:22:18.771Z"
+generated_at: "2026-12-27T14:23:42.199Z"
 status: "active"
 ---
 

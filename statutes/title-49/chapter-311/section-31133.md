@@ -3,9 +3,9 @@ title: "Section 31133 - General powers of the Secretary of Transportation"
 usc_title: 49
 usc_section: "31133"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31133"
-generated_at: "2026-12-27T14:22:41.735Z"
+generated_at: "2026-12-27T14:23:59.255Z"
 status: "active"
 ---
 

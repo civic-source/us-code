@@ -3,9 +3,9 @@ title: "Section 1911 - Consultation of Secretary of Agriculture with farmers, fa
 usc_title: 7
 usc_section: "1911"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1911"
-generated_at: "2026-12-27T14:21:49.424Z"
+generated_at: "2026-12-27T14:23:15.717Z"
 status: "active"
 ---
 

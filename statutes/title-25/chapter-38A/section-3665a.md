@@ -3,9 +3,9 @@ title: "Section 3665a - Office of Tribal Justice"
 usc_title: 25
 usc_section: "3665a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3665a"
-generated_at: "2026-12-27T14:22:07.277Z"
+generated_at: "2026-12-27T14:23:29.787Z"
 status: "active"
 ---
 

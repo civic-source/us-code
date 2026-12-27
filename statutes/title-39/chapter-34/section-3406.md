@@ -3,9 +3,9 @@ title: "Section 3406 - Balloting materials under the Uniformed and Overseas Citi
 usc_title: 39
 usc_section: "3406"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3406"
-generated_at: "2026-12-27T14:22:24.278Z"
+generated_at: "2026-12-27T14:23:45.442Z"
 status: "active"
 ---
 

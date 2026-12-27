@@ -3,9 +3,9 @@ title: "Section 5103 - Repealed. Pub. L. 104–235, title I, § 103, Oct. 3, 199
 usc_title: 42
 usc_section: "5103"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5103"
-generated_at: "2026-12-27T14:22:35.794Z"
+generated_at: "2026-12-27T14:23:53.676Z"
 status: "repealed"
 ---
 

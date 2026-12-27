@@ -3,9 +3,9 @@ title: "Section 60301 - Definitions"
 usc_title: 51
 usc_section: "60301"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60301"
-generated_at: "2026-12-27T14:22:43.791Z"
+generated_at: "2026-12-27T14:24:03.067Z"
 status: "active"
 ---
 

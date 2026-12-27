@@ -3,9 +3,9 @@ title: "Section 9875 - Application and description of activities; requirements"
 usc_title: 42
 usc_section: "9875"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9875"
-generated_at: "2026-12-27T14:22:36.194Z"
+generated_at: "2026-12-27T14:23:54.096Z"
 status: "active"
 ---
 

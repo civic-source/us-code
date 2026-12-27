@@ -3,9 +3,9 @@ title: "Section 106A - Rights of certain authors to attribution and integrity"
 usc_title: 17
 usc_section: "106A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 106A"
-generated_at: "2026-12-27T14:22:00.162Z"
+generated_at: "2026-12-27T14:23:22.395Z"
 status: "active"
 ---
 

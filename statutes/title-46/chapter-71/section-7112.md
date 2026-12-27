@@ -3,9 +3,9 @@ title: "Section 7112 - Licenses of masters or mates as pilots"
 usc_title: 46
 usc_section: "7112"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7112"
-generated_at: "2026-12-27T14:22:40.192Z"
+generated_at: "2026-12-27T14:24:00.053Z"
 status: "active"
 ---
 

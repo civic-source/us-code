@@ -3,9 +3,9 @@ title: "Section 8551 - General provisions"
 usc_title: 22
 usc_section: "8551"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8551"
-generated_at: "2026-12-27T14:22:10.325Z"
+generated_at: "2026-12-27T14:23:31.721Z"
 status: "active"
 ---
 

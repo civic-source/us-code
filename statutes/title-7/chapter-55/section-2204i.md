@@ -3,9 +3,9 @@ title: "Section 2204i - Reports on land access and farmland ownership data colle
 usc_title: 7
 usc_section: "2204i"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2204i"
-generated_at: "2026-12-27T14:21:49.526Z"
+generated_at: "2026-12-27T14:23:15.819Z"
 status: "active"
 ---
 

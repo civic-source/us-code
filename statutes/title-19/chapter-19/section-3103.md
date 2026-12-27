@@ -3,9 +3,9 @@ title: "Section 3103 - Investigation of foreign telecommunications trade barrier
 usc_title: 19
 usc_section: "3103"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3103"
-generated_at: "2026-12-27T14:22:01.004Z"
+generated_at: "2026-12-27T14:23:23.357Z"
 status: "active"
 ---
 

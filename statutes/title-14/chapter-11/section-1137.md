@@ -3,9 +3,9 @@ title: "Section 1137 - Contracting for major acquisitions programs"
 usc_title: 14
 usc_section: "1137"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1137"
-generated_at: "2026-12-27T14:21:55.406Z"
+generated_at: "2026-12-27T14:23:17.817Z"
 status: "active"
 ---
 

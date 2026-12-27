@@ -3,9 +3,9 @@ title: "Section 8503 - Federal pilots authorized"
 usc_title: 46
 usc_section: "8503"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 8503"
-generated_at: "2026-12-27T14:22:40.203Z"
+generated_at: "2026-12-27T14:24:00.064Z"
 status: "active"
 ---
 

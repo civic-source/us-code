@@ -3,9 +3,9 @@ title: "Section 960 - Tax liability"
 usc_title: 28
 usc_section: "960"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 960"
-generated_at: "2026-12-27T14:22:12.419Z"
+generated_at: "2026-12-27T14:23:35.263Z"
 status: "active"
 ---
 

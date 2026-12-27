@@ -3,9 +3,9 @@ title: "Section 3830a - Repealed. Pub. L. 107–171, title I, § 1613(j)(3), tit
 usc_title: 16
 usc_section: "3830a"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3830a"
-generated_at: "2026-12-27T14:22:05.232Z"
+generated_at: "2026-12-27T14:23:27.388Z"
 status: "repealed"
 ---
 

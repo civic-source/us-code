@@ -3,9 +3,9 @@ title: "Section 40726 - DNA identification of missing persons"
 usc_title: 34
 usc_section: "40726"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40726"
-generated_at: "2026-12-27T14:22:20.173Z"
+generated_at: "2026-12-27T14:23:40.949Z"
 status: "active"
 ---
 

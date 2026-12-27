@@ -3,9 +3,9 @@ title: "Section 1053a - Repealed. Pub. L. 113–66, div. A, title VI, § 621(c)(
 usc_title: 10
 usc_section: "1053a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1053a"
-generated_at: "2026-12-27T14:21:53.043Z"
+generated_at: "2026-12-27T14:23:13.255Z"
 status: "repealed"
 ---
 

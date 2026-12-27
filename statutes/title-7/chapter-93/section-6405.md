@@ -3,9 +3,9 @@ title: "Section 6405 - Findings and issuance of orders"
 usc_title: 7
 usc_section: "6405"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6405"
-generated_at: "2026-12-27T14:21:49.634Z"
+generated_at: "2026-12-27T14:23:15.929Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3656 - Uniform application of standards and rates"
 usc_title: 22
 usc_section: "3656"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3656"
-generated_at: "2026-12-27T14:22:10.142Z"
+generated_at: "2026-12-27T14:23:31.536Z"
 status: "active"
 ---
 

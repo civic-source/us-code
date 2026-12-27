@@ -3,9 +3,9 @@ title: "Section 19281 - Foundation for Energy Security and Innovation"
 usc_title: 42
 usc_section: "19281"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19281"
-generated_at: "2026-12-27T14:22:36.526Z"
+generated_at: "2026-12-27T14:23:54.431Z"
 status: "active"
 ---
 

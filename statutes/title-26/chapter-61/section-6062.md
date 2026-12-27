@@ -3,9 +3,9 @@ title: "Section 6062 - Signing of corporation returns"
 usc_title: 26
 usc_section: "6062"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6062"
-generated_at: "2026-12-27T14:22:16.664Z"
+generated_at: "2026-12-27T14:23:38.563Z"
 status: "active"
 ---
 

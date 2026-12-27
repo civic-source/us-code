@@ -3,9 +3,9 @@ title: "Section 735 - Relationship to other laws"
 usc_title: 31
 usc_section: "735"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 735"
-generated_at: "2026-12-27T14:22:18.682Z"
+generated_at: "2026-12-27T14:23:42.106Z"
 status: "active"
 ---
 

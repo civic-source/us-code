@@ -3,9 +3,9 @@ title: "Section 5907 - Effective date"
 usc_title: 49
 usc_section: "5907"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5907"
-generated_at: "2026-12-27T14:22:41.587Z"
+generated_at: "2026-12-27T14:23:59.103Z"
 status: "active"
 ---
 

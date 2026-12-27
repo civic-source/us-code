@@ -3,9 +3,9 @@ title: "Section 711 - Repealed. Pub. L. 116–260, div. O, title X, § 1002(5), 
 usc_title: 18
 usc_section: "711"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 711"
-generated_at: "2026-12-27T14:22:01.669Z"
+generated_at: "2026-12-27T14:23:23.943Z"
 status: "repealed"
 ---
 

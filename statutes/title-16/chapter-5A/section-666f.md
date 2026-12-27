@@ -3,9 +3,9 @@ title: "Section 666f - Wildlife conservation and agricultural, industrial, recre
 usc_title: 16
 usc_section: "666f"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 666f"
-generated_at: "2026-12-27T14:22:04.899Z"
+generated_at: "2026-12-27T14:23:27.068Z"
 status: "active"
 ---
 

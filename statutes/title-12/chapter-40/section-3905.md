@@ -3,9 +3,9 @@ title: "Section 3905 - Accounting for fees on international loans"
 usc_title: 12
 usc_section: "3905"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3905"
-generated_at: "2026-12-27T14:21:57.108Z"
+generated_at: "2026-12-27T14:23:19.211Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11 - Restriction on officers, clerks, and employees"
 usc_title: 43
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 11"
-generated_at: "2026-12-27T14:22:28.886Z"
+generated_at: "2026-12-27T14:23:55.676Z"
 status: "active"
 ---
 

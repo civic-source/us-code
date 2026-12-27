@@ -3,9 +3,9 @@ title: "Section 1829 - International monitoring and compliance"
 usc_title: 16
 usc_section: "1829"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1829"
-generated_at: "2026-12-27T14:22:05.155Z"
+generated_at: "2026-12-27T14:23:27.312Z"
 status: "active"
 ---
 

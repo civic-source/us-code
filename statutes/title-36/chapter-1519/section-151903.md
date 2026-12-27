@@ -3,9 +3,9 @@ title: "Section 151903 - Membership"
 usc_title: 36
 usc_section: "151903"
 chapter: 1519
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 151903"
-generated_at: "2026-12-27T14:22:21.766Z"
+generated_at: "2026-12-27T14:23:45.252Z"
 status: "active"
 ---
 

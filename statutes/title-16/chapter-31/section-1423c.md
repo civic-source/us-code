@@ -3,9 +3,9 @@ title: "Section 1423c - Cooperative management agreement; authority to delegate 
 usc_title: 16
 usc_section: "1423c"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1423c"
-generated_at: "2026-12-27T14:22:05.085Z"
+generated_at: "2026-12-27T14:23:27.260Z"
 status: "active"
 ---
 

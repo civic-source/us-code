@@ -3,9 +3,9 @@ title: "Section 8454 - Medical examination"
 usc_title: 5
 usc_section: "8454"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8454"
-generated_at: "2026-12-27T14:21:46.421Z"
+generated_at: "2026-12-27T14:23:08.623Z"
 status: "active"
 ---
 

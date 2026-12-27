@@ -3,9 +3,9 @@ title: "Section 3162a - Security Executive Agent"
 usc_title: 50
 usc_section: "3162a"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3162a"
-generated_at: "2026-12-27T14:22:38.836Z"
+generated_at: "2026-12-27T14:24:01.117Z"
 status: "active"
 ---
 

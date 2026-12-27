@@ -3,9 +3,9 @@ title: "Section 2508 - Counterclaim or set-off; registration of judgment"
 usc_title: 28
 usc_section: "2508"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2508"
-generated_at: "2026-12-27T14:22:12.493Z"
+generated_at: "2026-12-27T14:23:35.339Z"
 status: "active"
 ---
 

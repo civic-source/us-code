@@ -3,9 +3,9 @@ title: "Section 2201 - Performance standards"
 usc_title: 21
 usc_section: "2201"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2201"
-generated_at: "2026-12-27T14:22:08.449Z"
+generated_at: "2026-12-27T14:23:32.533Z"
 status: "active"
 ---
 

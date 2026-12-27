@@ -3,9 +3,9 @@ title: "Section 2352 - Form of papers filed"
 usc_title: 7
 usc_section: "2352"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2352"
-generated_at: "2026-12-27T14:21:49.543Z"
+generated_at: "2026-12-27T14:23:15.837Z"
 status: "active"
 ---
 

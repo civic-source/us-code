@@ -3,9 +3,9 @@ title: "Section 2799aa - Nuclear enrichment transfers"
 usc_title: 22
 usc_section: "2799aa"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2799aa"
-generated_at: "2026-12-27T14:22:10.120Z"
+generated_at: "2026-12-27T14:23:31.511Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1032 - Concealment of assets from conservator, receiver, or liqu
 usc_title: 18
 usc_section: "1032"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1032"
-generated_at: "2026-12-27T14:22:01.708Z"
+generated_at: "2026-12-27T14:23:23.984Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2302 - Omitted"
 usc_title: 33
 usc_section: "2302"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2302"
-generated_at: "2026-12-27T14:22:19.596Z"
+generated_at: "2026-12-27T14:23:41.670Z"
 status: "omitted"
 ---
 

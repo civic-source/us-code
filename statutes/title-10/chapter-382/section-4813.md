@@ -3,9 +3,9 @@ title: "Section 4813 - National defense program for analysis of the technology a
 usc_title: 10
 usc_section: "4813"
 chapter: 382
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4813"
-generated_at: "2026-12-27T14:21:53.588Z"
+generated_at: "2026-12-27T14:23:13.816Z"
 status: "active"
 ---
 

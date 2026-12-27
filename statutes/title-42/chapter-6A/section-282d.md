@@ -3,9 +3,9 @@ title: "Section 282d - Transferred"
 usc_title: 42
 usc_section: "282d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 282d"
-generated_at: "2026-12-27T14:22:34.252Z"
+generated_at: "2026-12-27T14:23:52.143Z"
 status: "transferred"
 ---
 

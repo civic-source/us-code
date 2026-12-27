@@ -3,9 +3,9 @@ title: "Section 12746 - Participation by States and local governments"
 usc_title: 42
 usc_section: "12746"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12746"
-generated_at: "2026-12-27T14:22:36.322Z"
+generated_at: "2026-12-27T14:23:54.224Z"
 status: "active"
 ---
 

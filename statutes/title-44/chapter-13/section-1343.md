@@ -3,9 +3,9 @@ title: "Section 1343 - Statistical Abstract of the United States"
 usc_title: 44
 usc_section: "1343"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1343"
-generated_at: "2026-12-27T14:22:29.483Z"
+generated_at: "2026-12-27T14:23:55.234Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3349 - Reporting of vacancies"
 usc_title: 5
 usc_section: "3349"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3349"
-generated_at: "2026-12-27T14:21:46.166Z"
+generated_at: "2026-12-27T14:23:08.366Z"
 status: "active"
 ---
 

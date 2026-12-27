@@ -3,9 +3,9 @@ title: "Section 835g - Relocation of Indian cemeteries"
 usc_title: 16
 usc_section: "835g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 835g"
-generated_at: "2026-12-27T14:22:04.989Z"
+generated_at: "2026-12-27T14:23:27.157Z"
 status: "active"
 ---
 

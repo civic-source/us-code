@@ -3,9 +3,9 @@ title: "Section 706a - Geneva distinctive emblems"
 usc_title: 18
 usc_section: "706a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 706a"
-generated_at: "2026-12-27T14:22:01.668Z"
+generated_at: "2026-12-27T14:23:23.942Z"
 status: "active"
 ---
 

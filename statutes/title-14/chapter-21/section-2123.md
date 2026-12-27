@@ -3,9 +3,9 @@ title: "Section 2123 - Promotions; acceptance; oath of office"
 usc_title: 14
 usc_section: "2123"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2123"
-generated_at: "2026-12-27T14:21:55.417Z"
+generated_at: "2026-12-27T14:23:17.828Z"
 status: "active"
 ---
 

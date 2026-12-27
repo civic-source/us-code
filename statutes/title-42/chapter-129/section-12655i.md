@@ -3,9 +3,9 @@ title: "Section 12655i - Age and citizenship criteria for enrollment"
 usc_title: 42
 usc_section: "12655i"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12655i"
-generated_at: "2026-12-27T14:22:36.311Z"
+generated_at: "2026-12-27T14:23:54.215Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 460ffff - Definitions"
 usc_title: 16
 usc_section: "460ffff"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460ffff"
-generated_at: "2026-12-27T14:22:04.826Z"
+generated_at: "2026-12-27T14:23:26.996Z"
 status: "active"
 ---
 

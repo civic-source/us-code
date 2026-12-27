@@ -3,9 +3,9 @@ title: "Section 921 - Petition and proceedings relating to petition"
 usc_title: 11
 usc_section: "921"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 921"
-generated_at: "2026-12-27T14:21:55.729Z"
+generated_at: "2026-12-27T14:23:17.566Z"
 status: "active"
 ---
 

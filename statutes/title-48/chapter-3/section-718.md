@@ -3,9 +3,9 @@ title: "Section 718 - Omitted"
 usc_title: 48
 usc_section: "718"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 718"
-generated_at: "2026-12-27T14:22:39.632Z"
+generated_at: "2026-12-27T14:23:57.717Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17701 - Definitions"
 usc_title: 40
 usc_section: "17701"
 chapter: 177
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17701"
-generated_at: "2026-12-27T14:22:24.646Z"
+generated_at: "2026-12-27T14:23:45.768Z"
 status: "active"
 ---
 

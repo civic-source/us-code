@@ -3,9 +3,9 @@ title: "Section 1705 - Penalties"
 usc_title: 50
 usc_section: "1705"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1705"
-generated_at: "2026-12-27T14:22:38.707Z"
+generated_at: "2026-12-27T14:24:00.994Z"
 status: "active"
 ---
 

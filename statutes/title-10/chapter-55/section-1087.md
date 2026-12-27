@@ -3,9 +3,9 @@ title: "Section 1087 - Programing facilities for certain members, former members
 usc_title: 10
 usc_section: "1087"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1087"
-generated_at: "2026-12-27T14:21:53.100Z"
+generated_at: "2026-12-27T14:23:13.313Z"
 status: "active"
 ---
 

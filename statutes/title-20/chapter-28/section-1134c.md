@@ -3,9 +3,9 @@ title: "Section 1134c - Fellowship conditions"
 usc_title: 20
 usc_section: "1134c"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1134c"
-generated_at: "2026-12-27T14:22:03.131Z"
+generated_at: "2026-12-27T14:23:25.296Z"
 status: "active"
 ---
 

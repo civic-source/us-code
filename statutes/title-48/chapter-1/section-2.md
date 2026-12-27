@@ -3,9 +3,9 @@ title: "Section 2 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 48
 usc_section: "2"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2"
-generated_at: "2026-12-27T14:22:39.623Z"
+generated_at: "2026-12-27T14:23:57.708Z"
 status: "repealed"
 ---
 

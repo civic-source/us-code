@@ -3,9 +3,9 @@ title: "Section 139F - Certain amounts received by wrongfully incarcerated indiv
 usc_title: 26
 usc_section: "139F"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 139F"
-generated_at: "2026-12-27T14:22:15.845Z"
+generated_at: "2026-12-27T14:23:37.776Z"
 status: "active"
 ---
 

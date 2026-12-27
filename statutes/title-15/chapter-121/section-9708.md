@@ -3,9 +3,9 @@ title: "Section 9708 - Interagency Committee on Water Management and Infrastruct
 usc_title: 15
 usc_section: "9708"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9708"
-generated_at: "2026-12-27T14:21:58.883Z"
+generated_at: "2026-12-27T14:23:21.142Z"
 status: "active"
 ---
 

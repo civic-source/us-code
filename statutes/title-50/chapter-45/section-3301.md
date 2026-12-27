@@ -3,9 +3,9 @@ title: "Section 3301 - Multiyear national intelligence program"
 usc_title: 50
 usc_section: "3301"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3301"
-generated_at: "2026-12-27T14:22:38.843Z"
+generated_at: "2026-12-27T14:24:01.124Z"
 status: "active"
 ---
 

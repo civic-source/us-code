@@ -3,9 +3,9 @@ title: "Section 765e - Repealed. Pub. L. 115–141, div. P, title IV, § 402(a),
 usc_title: 47
 usc_section: "765e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 765e"
-generated_at: "2026-12-27T14:22:39.411Z"
+generated_at: "2026-12-27T14:23:57.500Z"
 status: "repealed"
 ---
 

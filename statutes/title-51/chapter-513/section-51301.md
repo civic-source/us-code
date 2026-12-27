@@ -3,9 +3,9 @@ title: "Section 51301 - Definitions"
 usc_title: 51
 usc_section: "51301"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 51301"
-generated_at: "2026-12-27T14:22:43.787Z"
+generated_at: "2026-12-27T14:24:03.063Z"
 status: "active"
 ---
 

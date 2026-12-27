@@ -3,9 +3,9 @@ title: "Section 252 - U.S. Immigration and Customs Enforcement"
 usc_title: 6
 usc_section: "252"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 252"
-generated_at: "2026-12-27T14:21:47.953Z"
+generated_at: "2026-12-27T14:23:10.594Z"
 status: "active"
 ---
 

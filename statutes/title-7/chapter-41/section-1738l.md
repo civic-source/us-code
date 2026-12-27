@@ -3,9 +3,9 @@ title: "Section 1738l - Encouraging multilateral debt donations"
 usc_title: 7
 usc_section: "1738l"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1738l"
-generated_at: "2026-12-27T14:21:49.417Z"
+generated_at: "2026-12-27T14:23:15.710Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6111 - Compensation of President pro tempore of Senate"
 usc_title: 2
 usc_section: "6111"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6111"
-generated_at: "2026-12-27T14:21:45.211Z"
+generated_at: "2026-12-27T14:23:07.430Z"
 status: "active"
 ---
 

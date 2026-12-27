@@ -3,9 +3,9 @@ title: "Section 7215 - Offenses with respect to collected taxes"
 usc_title: 26
 usc_section: "7215"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7215"
-generated_at: "2026-12-27T14:22:16.793Z"
+generated_at: "2026-12-27T14:23:38.690Z"
 status: "active"
 ---
 

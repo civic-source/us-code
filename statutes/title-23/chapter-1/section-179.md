@@ -3,9 +3,9 @@ title: "Section 179 - Low-carbon transportation materials grants"
 usc_title: 23
 usc_section: "179"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 179"
-generated_at: "2026-12-27T14:22:07.687Z"
+generated_at: "2026-12-27T14:23:29.157Z"
 status: "active"
 ---
 

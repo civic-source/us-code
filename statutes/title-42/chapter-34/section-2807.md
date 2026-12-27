@@ -3,9 +3,9 @@ title: "Section 2807 - Repealed. Pub. L. 89–750, title III, § 315, Nov. 3, 19
 usc_title: 42
 usc_section: "2807"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2807"
-generated_at: "2026-12-27T14:22:35.612Z"
+generated_at: "2026-12-27T14:23:53.490Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 824s - Transmission infrastructure investment"
 usc_title: 16
 usc_section: "824s"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 824s"
-generated_at: "2026-12-27T14:22:04.972Z"
+generated_at: "2026-12-27T14:23:27.140Z"
 status: "active"
 ---
 

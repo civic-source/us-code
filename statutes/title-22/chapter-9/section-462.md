@@ -3,9 +3,9 @@ title: "Section 462 - Compelling foreign vessels to depart"
 usc_title: 22
 usc_section: "462"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 462"
-generated_at: "2026-12-27T14:22:09.841Z"
+generated_at: "2026-12-27T14:23:31.200Z"
 status: "active"
 ---
 

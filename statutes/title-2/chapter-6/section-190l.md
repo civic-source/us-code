@@ -3,9 +3,9 @@ title: "Section 190l - Private claims pending before Congress; taking of testimo
 usc_title: 2
 usc_section: "190l"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 190l"
-generated_at: "2026-12-27T14:21:45.063Z"
+generated_at: "2026-12-27T14:23:07.288Z"
 status: "active"
 ---
 

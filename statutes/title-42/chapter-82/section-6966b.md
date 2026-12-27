@@ -3,9 +3,9 @@ title: "Section 6966b - Use of granular mine tailings"
 usc_title: 42
 usc_section: "6966b"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6966b"
-generated_at: "2026-12-27T14:22:35.975Z"
+generated_at: "2026-12-27T14:23:53.862Z"
 status: "active"
 ---
 

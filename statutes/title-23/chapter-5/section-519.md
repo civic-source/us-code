@@ -3,9 +3,9 @@ title: "Section 519 - Infrastructure development"
 usc_title: 23
 usc_section: "519"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 519"
-generated_at: "2026-12-27T14:22:07.734Z"
+generated_at: "2026-12-27T14:23:29.203Z"
 status: "active"
 ---
 

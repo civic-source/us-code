@@ -3,9 +3,9 @@ title: "Section 1563 - Consideration of proposals from Members of Congress for h
 usc_title: 10
 usc_section: "1563"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1563"
-generated_at: "2026-12-27T14:21:53.203Z"
+generated_at: "2026-12-27T14:23:13.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 601 - Mississippi River; regulation of reservoirs at headwaters"
 usc_title: 33
 usc_section: "601"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 601"
-generated_at: "2026-12-27T14:22:19.410Z"
+generated_at: "2026-12-27T14:23:41.494Z"
 status: "active"
 ---
 

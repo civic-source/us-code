@@ -3,9 +3,9 @@ title: "Section 4565a - Enhanced intelligence community support to secure United
 usc_title: 50
 usc_section: "4565a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4565a"
-generated_at: "2026-12-27T14:22:38.949Z"
+generated_at: "2026-12-27T14:24:01.229Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17933 - Education on health information privacy"
 usc_title: 42
 usc_section: "17933"
 chapter: 156
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17933"
-generated_at: "2026-12-27T14:22:36.470Z"
+generated_at: "2026-12-27T14:23:54.375Z"
 status: "active"
 ---
 

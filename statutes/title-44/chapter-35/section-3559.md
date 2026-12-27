@@ -3,9 +3,9 @@ title: "Section 3559 - Federal websites required to be mobile friendly"
 usc_title: 44
 usc_section: "3559"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3559"
-generated_at: "2026-12-27T14:22:29.532Z"
+generated_at: "2026-12-27T14:23:55.288Z"
 status: "active"
 ---
 

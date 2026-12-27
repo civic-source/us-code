@@ -3,9 +3,9 @@ title: "Section 8043 - Commandant of the Marine Corps"
 usc_title: 10
 usc_section: "8043"
 chapter: 806
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8043"
-generated_at: "2026-12-27T14:21:53.708Z"
+generated_at: "2026-12-27T14:23:13.936Z"
 status: "active"
 ---
 

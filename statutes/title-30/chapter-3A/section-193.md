@@ -3,9 +3,9 @@ title: "Section 193 - Disposition of deposits of coal, and so forth"
 usc_title: 30
 usc_section: "193"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 193"
-generated_at: "2026-12-27T14:22:11.920Z"
+generated_at: "2026-12-27T14:23:33.976Z"
 status: "active"
 ---
 

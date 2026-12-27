@@ -3,9 +3,9 @@ title: "Section 5176 - Repealed. Pub. L. 106–390, title I, § 104(c)(2), Oct. 
 usc_title: 42
 usc_section: "5176"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5176"
-generated_at: "2026-12-27T14:22:35.823Z"
+generated_at: "2026-12-27T14:23:53.705Z"
 status: "repealed"
 ---
 

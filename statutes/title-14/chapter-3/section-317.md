@@ -3,9 +3,9 @@ title: "Section 317 - Special Advisor to Commandant for Tribal and Native Hawaii
 usc_title: 14
 usc_section: "317"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 317"
-generated_at: "2026-12-27T14:21:55.377Z"
+generated_at: "2026-12-27T14:23:17.787Z"
 status: "active"
 ---
 

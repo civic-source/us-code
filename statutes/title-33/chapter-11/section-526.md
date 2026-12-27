@@ -3,9 +3,9 @@ title: "Section 526 - Repealed. Pub. L. 100–17, title I, § 135(e), Apr. 2, 19
 usc_title: 33
 usc_section: "526"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 526"
-generated_at: "2026-12-27T14:22:19.400Z"
+generated_at: "2026-12-27T14:23:41.484Z"
 status: "repealed"
 ---
 

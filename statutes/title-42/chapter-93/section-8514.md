@@ -3,9 +3,9 @@ title: "Section 8514 - Judicial review"
 usc_title: 42
 usc_section: "8514"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8514"
-generated_at: "2026-12-27T14:22:36.123Z"
+generated_at: "2026-12-27T14:23:54.024Z"
 status: "active"
 ---
 

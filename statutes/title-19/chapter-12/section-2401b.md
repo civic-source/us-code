@@ -3,9 +3,9 @@ title: "Section 2401b - Determinations by Secretary of Agriculture"
 usc_title: 19
 usc_section: "2401b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2401b"
-generated_at: "2026-12-27T14:22:00.959Z"
+generated_at: "2026-12-27T14:23:23.310Z"
 status: "active"
 ---
 

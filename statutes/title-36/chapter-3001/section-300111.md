@@ -3,9 +3,9 @@ title: "Section 300111 - Authority of the Comptroller General of the United Stat
 usc_title: 36
 usc_section: "300111"
 chapter: 3001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 300111"
-generated_at: "2026-12-27T14:22:21.815Z"
+generated_at: "2026-12-27T14:23:45.303Z"
 status: "active"
 ---
 

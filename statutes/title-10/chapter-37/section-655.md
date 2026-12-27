@@ -3,9 +3,9 @@ title: "Section 655 - Designation of persons having interest in status of a miss
 usc_title: 10
 usc_section: "655"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 655"
-generated_at: "2026-12-27T14:21:52.950Z"
+generated_at: "2026-12-27T14:23:13.158Z"
 status: "active"
 ---
 

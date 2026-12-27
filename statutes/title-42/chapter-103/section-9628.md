@@ -3,9 +3,9 @@ title: "Section 9628 - State response programs"
 usc_title: 42
 usc_section: "9628"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9628"
-generated_at: "2026-12-27T14:22:36.161Z"
+generated_at: "2026-12-27T14:23:54.062Z"
 status: "active"
 ---
 

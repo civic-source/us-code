@@ -3,9 +3,9 @@ title: "Section 1600j - Federal leases"
 usc_title: 43
 usc_section: "1600j"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1600j"
-generated_at: "2026-12-27T14:22:29.034Z"
+generated_at: "2026-12-27T14:23:55.802Z"
 status: "active"
 ---
 

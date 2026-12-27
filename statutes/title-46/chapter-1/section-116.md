@@ -3,9 +3,9 @@ title: "Section 116 - Vessel of the United States"
 usc_title: 46
 usc_section: "116"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 116"
-generated_at: "2026-12-27T14:22:40.145Z"
+generated_at: "2026-12-27T14:24:00.011Z"
 status: "active"
 ---
 

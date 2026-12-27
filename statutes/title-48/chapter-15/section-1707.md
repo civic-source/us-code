@@ -3,9 +3,9 @@ title: "Section 1707 - Payment of rents, royalties, and fees to local government
 usc_title: 48
 usc_section: "1707"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1707"
-generated_at: "2026-12-27T14:22:39.674Z"
+generated_at: "2026-12-27T14:23:57.760Z"
 status: "active"
 ---
 

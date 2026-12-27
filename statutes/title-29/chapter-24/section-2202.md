@@ -3,9 +3,9 @@ title: "Section 2202 - Repealed. Pub. L. 105–394, title IV, § 401, Nov. 13, 1
 usc_title: 29
 usc_section: "2202"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2202"
-generated_at: "2026-12-27T14:22:13.396Z"
+generated_at: "2026-12-27T14:23:34.751Z"
 status: "repealed"
 ---
 

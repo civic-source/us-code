@@ -3,9 +3,9 @@ title: "Section 603 - Process for establishing motor vehicle pools and transport
 usc_title: 40
 usc_section: "603"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 603"
-generated_at: "2026-12-27T14:22:24.559Z"
+generated_at: "2026-12-27T14:23:45.683Z"
 status: "active"
 ---
 

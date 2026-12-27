@@ -3,9 +3,9 @@ title: "Section 278f - Fire Research Center"
 usc_title: 15
 usc_section: "278f"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278f"
-generated_at: "2026-12-27T14:21:58.429Z"
+generated_at: "2026-12-27T14:23:20.657Z"
 status: "active"
 ---
 

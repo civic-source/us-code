@@ -3,9 +3,9 @@ title: "Section 1304 - Contract clauses and certifications"
 usc_title: 41
 usc_section: "1304"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1304"
-generated_at: "2026-12-27T14:22:28.272Z"
+generated_at: "2026-12-27T14:23:54.656Z"
 status: "active"
 ---
 

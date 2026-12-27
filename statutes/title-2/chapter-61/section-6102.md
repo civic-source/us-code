@@ -3,9 +3,9 @@ title: "Section 6102 - Expense allowance of Majority and Minority Leaders of Sen
 usc_title: 2
 usc_section: "6102"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6102"
-generated_at: "2026-12-27T14:21:45.210Z"
+generated_at: "2026-12-27T14:23:07.430Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1736u - Cooperator market development program"
 usc_title: 7
 usc_section: "1736u"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1736u"
-generated_at: "2026-12-27T14:21:49.415Z"
+generated_at: "2026-12-27T14:23:15.708Z"
 status: "active"
 ---
 

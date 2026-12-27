@@ -3,9 +3,9 @@ title: "Section 53510 - Tax treatment of qualified withdrawals and basis of prop
 usc_title: 46
 usc_section: "53510"
 chapter: 535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53510"
-generated_at: "2026-12-27T14:22:40.304Z"
+generated_at: "2026-12-27T14:24:00.171Z"
 status: "active"
 ---
 

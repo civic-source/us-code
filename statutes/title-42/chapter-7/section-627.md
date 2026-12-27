@@ -3,9 +3,9 @@ title: "Section 627 - Kinship navigators"
 usc_title: 42
 usc_section: "627"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 627"
-generated_at: "2026-12-27T14:22:34.682Z"
+generated_at: "2026-12-27T14:23:52.552Z"
 status: "active"
 ---
 

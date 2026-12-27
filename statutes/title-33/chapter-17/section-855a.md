@@ -3,9 +3,9 @@ title: "Section 855a - Repealed. Pub. L. 85–857, § 14(79), Sept. 2, 1958, 72 
 usc_title: 33
 usc_section: "855a"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 855a"
-generated_at: "2026-12-27T14:22:19.438Z"
+generated_at: "2026-12-27T14:23:41.524Z"
 status: "repealed"
 ---
 

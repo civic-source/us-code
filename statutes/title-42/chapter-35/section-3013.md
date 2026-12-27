@@ -3,9 +3,9 @@ title: "Section 3013 - Federal agency consultation"
 usc_title: 42
 usc_section: "3013"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3013"
-generated_at: "2026-12-27T14:22:35.631Z"
+generated_at: "2026-12-27T14:23:53.512Z"
 status: "active"
 ---
 

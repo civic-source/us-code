@@ -3,9 +3,9 @@ title: "Section 61101 - Bridging Immigration-related Deficits Experienced Nation
 usc_title: 34
 usc_section: "61101"
 chapter: 611
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 61101"
-generated_at: "2026-12-27T14:22:20.190Z"
+generated_at: "2026-12-27T14:23:40.965Z"
 status: "active"
 ---
 

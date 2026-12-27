@@ -3,9 +3,9 @@ title: "Section 30508 - Restrictions"
 usc_title: 36
 usc_section: "30508"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 30508"
-generated_at: "2026-12-27T14:22:21.709Z"
+generated_at: "2026-12-27T14:23:45.194Z"
 status: "active"
 ---
 

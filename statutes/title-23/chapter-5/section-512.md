@@ -3,9 +3,9 @@ title: "Section 512 - National ITS program plan"
 usc_title: 23
 usc_section: "512"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 512"
-generated_at: "2026-12-27T14:22:07.729Z"
+generated_at: "2026-12-27T14:23:29.200Z"
 status: "active"
 ---
 

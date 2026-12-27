@@ -3,9 +3,9 @@ title: "Section 733 - Repealed. Pub. L. 90–575, title II, § 291(b)(1), Oct. 1
 usc_title: 20
 usc_section: "733"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 733"
-generated_at: "2026-12-27T14:22:02.928Z"
+generated_at: "2026-12-27T14:23:25.122Z"
 status: "repealed"
 ---
 

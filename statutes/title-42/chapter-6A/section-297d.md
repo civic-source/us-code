@@ -3,9 +3,9 @@ title: "Section 297d - Allotments and payments of Federal capital contributions"
 usc_title: 42
 usc_section: "297d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 297d"
-generated_at: "2026-12-27T14:22:34.393Z"
+generated_at: "2026-12-27T14:23:52.261Z"
 status: "active"
 ---
 

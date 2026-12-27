@@ -3,9 +3,9 @@ title: "Section 1701v - Congressional findings and declaration for improved arch
 usc_title: 12
 usc_section: "1701v"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1701v"
-generated_at: "2026-12-27T14:21:56.823Z"
+generated_at: "2026-12-27T14:23:18.924Z"
 status: "active"
 ---
 

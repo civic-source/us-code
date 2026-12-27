@@ -3,9 +3,9 @@ title: "Section 385 - Default of contestee"
 usc_title: 2
 usc_section: "385"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 385"
-generated_at: "2026-12-27T14:21:45.078Z"
+generated_at: "2026-12-27T14:23:07.299Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2204 - General duties of Secretary; advisory functions; research
 usc_title: 7
 usc_section: "2204"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2204"
-generated_at: "2026-12-27T14:21:49.522Z"
+generated_at: "2026-12-27T14:23:15.816Z"
 status: "active"
 ---
 

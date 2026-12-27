@@ -3,9 +3,9 @@ title: "Section 3329 - Withholding checks to be sent to foreign countries"
 usc_title: 31
 usc_section: "3329"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3329"
-generated_at: "2026-12-27T14:22:18.736Z"
+generated_at: "2026-12-27T14:23:42.164Z"
 status: "active"
 ---
 

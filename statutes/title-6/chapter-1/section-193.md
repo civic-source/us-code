@@ -3,9 +3,9 @@ title: "Section 193 - Technology clearinghouse to encourage and support innovati
 usc_title: 6
 usc_section: "193"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 193"
-generated_at: "2026-12-27T14:21:47.940Z"
+generated_at: "2026-12-27T14:23:10.582Z"
 status: "active"
 ---
 

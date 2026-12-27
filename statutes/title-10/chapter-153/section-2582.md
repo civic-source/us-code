@@ -3,9 +3,9 @@ title: "Section 2582 - Repealed. Pub. L. 112–81, div. A, title X, § 1061(19)(
 usc_title: 10
 usc_section: "2582"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2582"
-generated_at: "2026-12-27T14:21:53.360Z"
+generated_at: "2026-12-27T14:23:13.585Z"
 status: "repealed"
 ---
 

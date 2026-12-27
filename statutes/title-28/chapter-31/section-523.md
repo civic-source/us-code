@@ -3,9 +3,9 @@ title: "Section 523 - Requisitions"
 usc_title: 28
 usc_section: "523"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 523"
-generated_at: "2026-12-27T14:22:12.377Z"
+generated_at: "2026-12-27T14:23:35.221Z"
 status: "active"
 ---
 

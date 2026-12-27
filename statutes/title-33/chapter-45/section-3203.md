@@ -3,9 +3,9 @@ title: "Section 3203 - Tsunami forecasting and warning program"
 usc_title: 33
 usc_section: "3203"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3203"
-generated_at: "2026-12-27T14:22:19.637Z"
+generated_at: "2026-12-27T14:23:41.711Z"
 status: "active"
 ---
 

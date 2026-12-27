@@ -3,9 +3,9 @@ title: "Section 1450 - Functions and duties of clerks and records of declaration
 usc_title: 8
 usc_section: "1450"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1450"
-generated_at: "2026-12-27T14:21:50.456Z"
+generated_at: "2026-12-27T14:23:10.280Z"
 status: "active"
 ---
 

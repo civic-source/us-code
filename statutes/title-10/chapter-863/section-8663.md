@@ -3,9 +3,9 @@ title: "Section 8663 - Number in service in time of peace"
 usc_title: 10
 usc_section: "8663"
 chapter: 863
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8663"
-generated_at: "2026-12-27T14:21:53.766Z"
+generated_at: "2026-12-27T14:23:13.997Z"
 status: "active"
 ---
 

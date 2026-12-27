@@ -3,9 +3,9 @@ title: "Section 364 - Obtaining credit"
 usc_title: 11
 usc_section: "364"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 364"
-generated_at: "2026-12-27T14:21:55.692Z"
+generated_at: "2026-12-27T14:23:17.530Z"
 status: "active"
 ---
 

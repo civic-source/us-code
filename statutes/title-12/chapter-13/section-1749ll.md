@@ -3,9 +3,9 @@ title: "Section 1749ll - Repealed. Pub. L. 101–235, title I, § 133(a), Dec. 1
 usc_title: 12
 usc_section: "1749ll"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1749ll"
-generated_at: "2026-12-27T14:21:56.914Z"
+generated_at: "2026-12-27T14:23:19.015Z"
 status: "repealed"
 ---
 

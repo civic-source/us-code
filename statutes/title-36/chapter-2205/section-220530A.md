@@ -3,9 +3,9 @@ title: "Section 220530A - Annual report on equal treatment of athletes"
 usc_title: 36
 usc_section: "220530A"
 chapter: 2205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 220530A"
-generated_at: "2026-12-27T14:22:21.805Z"
+generated_at: "2026-12-27T14:23:45.293Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20102 - Definitions"
 usc_title: 49
 usc_section: "20102"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20102"
-generated_at: "2026-12-27T14:22:41.629Z"
+generated_at: "2026-12-27T14:23:59.149Z"
 status: "active"
 ---
 

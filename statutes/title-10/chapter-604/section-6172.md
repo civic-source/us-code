@@ -3,9 +3,9 @@ title: "Section 6172 - Classification of defense environmental cleanup as capita
 usc_title: 10
 usc_section: "6172"
 chapter: 604
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6172"
-generated_at: "2026-12-27T14:21:53.627Z"
+generated_at: "2026-12-27T14:23:13.856Z"
 status: "active"
 ---
 

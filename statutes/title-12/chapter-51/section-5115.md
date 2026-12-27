@@ -3,9 +3,9 @@ title: "Section 5115 - Reports and recommendations to Congress"
 usc_title: 12
 usc_section: "5115"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5115"
-generated_at: "2026-12-27T14:21:57.157Z"
+generated_at: "2026-12-27T14:23:19.261Z"
 status: "active"
 ---
 

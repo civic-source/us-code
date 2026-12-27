@@ -3,9 +3,9 @@ title: "Section 399a - Office of the Chief Scientist"
 usc_title: 21
 usc_section: "399a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 399a"
-generated_at: "2026-12-27T14:22:08.375Z"
+generated_at: "2026-12-27T14:23:32.455Z"
 status: "active"
 ---
 

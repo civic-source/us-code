@@ -3,9 +3,9 @@ title: "Section 4104 - Waiver of matching funds requirements in Indian housing p
 usc_title: 25
 usc_section: "4104"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4104"
-generated_at: "2026-12-27T14:22:07.284Z"
+generated_at: "2026-12-27T14:23:29.794Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 541 - Repealed. Pub. L. 96–470, title I, § 110, Oct. 19, 1980
 usc_title: 48
 usc_section: "541"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 541"
-generated_at: "2026-12-27T14:22:39.631Z"
+generated_at: "2026-12-27T14:23:57.716Z"
 status: "repealed"
 ---
 

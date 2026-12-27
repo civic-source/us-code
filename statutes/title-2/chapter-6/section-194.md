@@ -3,9 +3,9 @@ title: "Section 194 - Certification of failure to testify or produce; grand jury
 usc_title: 2
 usc_section: "194"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 194"
-generated_at: "2026-12-27T14:21:45.064Z"
+generated_at: "2026-12-27T14:23:07.288Z"
 status: "active"
 ---
 

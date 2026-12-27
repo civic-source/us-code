@@ -3,9 +3,9 @@ title: "Section 306 - Special pay: officers holding positions of unusual respons
 usc_title: 37
 usc_section: "306"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 306"
-generated_at: "2026-12-27T14:22:22.052Z"
+generated_at: "2026-12-27T14:23:43.572Z"
 status: "active"
 ---
 

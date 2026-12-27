@@ -3,9 +3,9 @@ title: "Section 13c - Source of funds to pay cost of lunches for nonboarding pub
 usc_title: 25
 usc_section: "13c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 13c"
-generated_at: "2026-12-27T14:22:07.107Z"
+generated_at: "2026-12-27T14:23:29.624Z"
 status: "active"
 ---
 

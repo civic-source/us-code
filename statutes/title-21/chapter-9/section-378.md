@@ -3,9 +3,9 @@ title: "Section 378 - Advertising of foods"
 usc_title: 21
 usc_section: "378"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 378"
-generated_at: "2026-12-27T14:22:08.329Z"
+generated_at: "2026-12-27T14:23:32.407Z"
 status: "active"
 ---
 

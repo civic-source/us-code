@@ -3,9 +3,9 @@ title: "Section 6884 - Cooperation and coordination"
 usc_title: 16
 usc_section: "6884"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6884"
-generated_at: "2026-12-27T14:22:05.314Z"
+generated_at: "2026-12-27T14:23:27.467Z"
 status: "active"
 ---
 

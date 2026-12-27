@@ -3,9 +3,9 @@ title: "Section 18632 - Energy Innovation Hubs"
 usc_title: 42
 usc_section: "18632"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18632"
-generated_at: "2026-12-27T14:22:36.491Z"
+generated_at: "2026-12-27T14:23:54.397Z"
 status: "active"
 ---
 

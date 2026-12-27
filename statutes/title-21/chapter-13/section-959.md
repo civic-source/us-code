@@ -3,9 +3,9 @@ title: "Section 959 - Possession, manufacture, or distribution of controlled sub
 usc_title: 21
 usc_section: "959"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 959"
-generated_at: "2026-12-27T14:22:08.422Z"
+generated_at: "2026-12-27T14:23:32.504Z"
 status: "active"
 ---
 

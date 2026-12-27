@@ -3,9 +3,9 @@ title: "Section 2166 - Regional development in Africa"
 usc_title: 22
 usc_section: "2166"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2166"
-generated_at: "2026-12-27T14:22:09.941Z"
+generated_at: "2026-12-27T14:23:31.321Z"
 status: "active"
 ---
 

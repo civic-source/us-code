@@ -3,9 +3,9 @@ title: "Section 2141 - Revocation of commissions during first five years of comm
 usc_title: 14
 usc_section: "2141"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2141"
-generated_at: "2026-12-27T14:21:55.418Z"
+generated_at: "2026-12-27T14:23:17.829Z"
 status: "active"
 ---
 

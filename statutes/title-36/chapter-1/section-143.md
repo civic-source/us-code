@@ -3,9 +3,9 @@ title: "Section 143 - Wright Brothers Day"
 usc_title: 36
 usc_section: "143"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 143"
-generated_at: "2026-12-27T14:22:21.670Z"
+generated_at: "2026-12-27T14:23:45.152Z"
 status: "active"
 ---
 

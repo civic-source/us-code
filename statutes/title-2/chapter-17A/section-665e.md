@@ -3,9 +3,9 @@ title: "Section 665e - Repealed. Pub. L. 105–33, title X, § 10118(a), Aug. 5,
 usc_title: 2
 usc_section: "665e"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 665e"
-generated_at: "2026-12-27T14:21:45.095Z"
+generated_at: "2026-12-27T14:23:07.319Z"
 status: "repealed"
 ---
 

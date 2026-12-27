@@ -3,9 +3,9 @@ title: "Section 966 - Departure of vessel forbidden for false statements"
 usc_title: 18
 usc_section: "966"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 966"
-generated_at: "2026-12-27T14:22:01.696Z"
+generated_at: "2026-12-27T14:23:23.970Z"
 status: "active"
 ---
 

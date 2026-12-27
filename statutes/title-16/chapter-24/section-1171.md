@@ -3,9 +3,9 @@ title: "Section 1171 - Seizure and forfeiture of vessels"
 usc_title: 16
 usc_section: "1171"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1171"
-generated_at: "2026-12-27T14:22:05.039Z"
+generated_at: "2026-12-27T14:23:27.204Z"
 status: "active"
 ---
 

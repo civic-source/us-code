@@ -3,9 +3,9 @@ title: "Section 57304 - Eligible acquisition dates"
 usc_title: 46
 usc_section: "57304"
 chapter: 573
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 57304"
-generated_at: "2026-12-27T14:22:40.339Z"
+generated_at: "2026-12-27T14:24:00.206Z"
 status: "active"
 ---
 

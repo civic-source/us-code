@@ -3,9 +3,9 @@ title: "Section 396 - Inspection of livestock, hides, animal products, etc.; pla
 usc_title: 7
 usc_section: "396"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 396"
-generated_at: "2026-12-27T14:21:49.250Z"
+generated_at: "2026-12-27T14:23:15.542Z"
 status: "active"
 ---
 

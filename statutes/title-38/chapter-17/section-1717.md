@@ -3,9 +3,9 @@ title: "Section 1717 - Home health services; invalid lifts and other devices"
 usc_title: 38
 usc_section: "1717"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1717"
-generated_at: "2026-12-27T14:22:23.116Z"
+generated_at: "2026-12-27T14:23:44.539Z"
 status: "active"
 ---
 

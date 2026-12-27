@@ -3,9 +3,9 @@ title: "Section 3130 - Annual public debt report"
 usc_title: 31
 usc_section: "3130"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3130"
-generated_at: "2026-12-27T14:22:18.731Z"
+generated_at: "2026-12-27T14:23:42.158Z"
 status: "active"
 ---
 

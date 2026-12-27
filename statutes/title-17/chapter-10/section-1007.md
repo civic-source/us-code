@@ -3,9 +3,9 @@ title: "Section 1007 - Procedures for distributing royalty payments"
 usc_title: 17
 usc_section: "1007"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 1007"
-generated_at: "2026-12-27T14:22:00.207Z"
+generated_at: "2026-12-27T14:23:22.440Z"
 status: "active"
 ---
 

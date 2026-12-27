@@ -3,9 +3,9 @@ title: "Section 1712 - Contrary stipulations void"
 usc_title: 15
 usc_section: "1712"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1712"
-generated_at: "2026-12-27T14:21:58.677Z"
+generated_at: "2026-12-27T14:23:20.922Z"
 status: "active"
 ---
 

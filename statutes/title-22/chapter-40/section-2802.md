@@ -3,9 +3,9 @@ title: "Section 2802 - Federal recognition"
 usc_title: 22
 usc_section: "2802"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2802"
-generated_at: "2026-12-27T14:22:10.122Z"
+generated_at: "2026-12-27T14:23:31.512Z"
 status: "active"
 ---
 

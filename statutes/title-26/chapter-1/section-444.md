@@ -3,9 +3,9 @@ title: "Section 444 - Election of taxable year other than required taxable year"
 usc_title: 26
 usc_section: "444"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 444"
-generated_at: "2026-12-27T14:22:16.118Z"
+generated_at: "2026-12-27T14:23:38.038Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3719 - Reduction of oil spills from single hull non-self-propell
 usc_title: 46
 usc_section: "3719"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3719"
-generated_at: "2026-12-27T14:22:40.176Z"
+generated_at: "2026-12-27T14:24:00.041Z"
 status: "active"
 ---
 

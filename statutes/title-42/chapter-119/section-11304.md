@@ -3,9 +3,9 @@ title: "Section 11304 - Evaluation by Comptroller General"
 usc_title: 42
 usc_section: "11304"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11304"
-generated_at: "2026-12-27T14:22:36.239Z"
+generated_at: "2026-12-27T14:23:54.144Z"
 status: "active"
 ---
 

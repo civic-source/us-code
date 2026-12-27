@@ -3,9 +3,9 @@ title: "Section 13574 - Air quality enhancement program"
 usc_title: 42
 usc_section: "13574"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13574"
-generated_at: "2026-12-27T14:22:36.357Z"
+generated_at: "2026-12-27T14:23:54.259Z"
 status: "active"
 ---
 

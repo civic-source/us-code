@@ -3,9 +3,9 @@ title: "Section 450jj - Jefferson National Expansion Memorial; authorization"
 usc_title: 16
 usc_section: "450jj"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 450jj"
-generated_at: "2026-12-27T14:22:04.746Z"
+generated_at: "2026-12-27T14:23:26.916Z"
 status: "active"
 ---
 

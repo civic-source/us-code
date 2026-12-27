@@ -3,9 +3,9 @@ title: "Section 51506 - Conditions to receiving payments and use of vessels"
 usc_title: 46
 usc_section: "51506"
 chapter: 515
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51506"
-generated_at: "2026-12-27T14:22:40.285Z"
+generated_at: "2026-12-27T14:24:00.154Z"
 status: "active"
 ---
 

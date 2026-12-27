@@ -3,9 +3,9 @@ title: "Section 1272 - Current inclusion in income of original issue discount"
 usc_title: 26
 usc_section: "1272"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1272"
-generated_at: "2026-12-27T14:22:16.354Z"
+generated_at: "2026-12-27T14:23:38.261Z"
 status: "active"
 ---
 

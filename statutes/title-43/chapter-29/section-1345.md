@@ -3,9 +3,9 @@ title: "Section 1345 - Coordination and consultation with affected State and loc
 usc_title: 43
 usc_section: "1345"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1345"
-generated_at: "2026-12-27T14:22:29.010Z"
+generated_at: "2026-12-27T14:23:55.782Z"
 status: "active"
 ---
 

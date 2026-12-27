@@ -3,9 +3,9 @@ title: "Section 762 - Emergency management performance grants program"
 usc_title: 6
 usc_section: "762"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 762"
-generated_at: "2026-12-27T14:21:48.018Z"
+generated_at: "2026-12-27T14:23:10.658Z"
 status: "active"
 ---
 

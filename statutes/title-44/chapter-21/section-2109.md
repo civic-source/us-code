@@ -3,9 +3,9 @@ title: "Section 2109 - Preservation, arrangement, duplication, exhibition of rec
 usc_title: 44
 usc_section: "2109"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2109"
-generated_at: "2026-12-27T14:22:29.500Z"
+generated_at: "2026-12-27T14:23:55.251Z"
 status: "active"
 ---
 

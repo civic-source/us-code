@@ -3,9 +3,9 @@ title: "Section 12303 - Ready Reserve: members not assigned to, or participating
 usc_title: 10
 usc_section: "12303"
 chapter: 1209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12303"
-generated_at: "2026-12-27T14:21:53.885Z"
+generated_at: "2026-12-27T14:23:14.121Z"
 status: "active"
 ---
 

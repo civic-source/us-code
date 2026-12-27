@@ -3,9 +3,9 @@ title: "Section 498 - Transfer of management and operation of works to water use
 usc_title: 43
 usc_section: "498"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 498"
-generated_at: "2026-12-27T14:22:28.957Z"
+generated_at: "2026-12-27T14:23:55.729Z"
 status: "active"
 ---
 

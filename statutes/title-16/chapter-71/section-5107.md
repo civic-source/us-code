@@ -3,9 +3,9 @@ title: "Section 5107 - Financial assistance"
 usc_title: 16
 usc_section: "5107"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5107"
-generated_at: "2026-12-27T14:22:05.279Z"
+generated_at: "2026-12-27T14:23:27.433Z"
 status: "active"
 ---
 

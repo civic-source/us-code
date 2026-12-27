@@ -3,9 +3,9 @@ title: "Section 4104A - Collaborative veterans’ training, mentoring, and place
 usc_title: 38
 usc_section: "4104A"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 4104A"
-generated_at: "2026-12-27T14:22:23.289Z"
+generated_at: "2026-12-27T14:23:44.711Z"
 status: "active"
 ---
 

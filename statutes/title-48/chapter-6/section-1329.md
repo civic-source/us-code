@@ -3,9 +3,9 @@ title: "Section 1329 - Repealed. Sept. 26, 1950, ch. 1049, § 13(1), 64 Stat. 10
 usc_title: 48
 usc_section: "1329"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1329"
-generated_at: "2026-12-27T14:22:39.647Z"
+generated_at: "2026-12-27T14:23:57.732Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6504 - Three-year prohibition on new contracts in case of breach
 usc_title: 41
 usc_section: "6504"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6504"
-generated_at: "2026-12-27T14:22:28.323Z"
+generated_at: "2026-12-27T14:23:54.701Z"
 status: "active"
 ---
 

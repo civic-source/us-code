@@ -3,9 +3,9 @@ title: "Section 202 - Control; rules and regulations; fish and game; leases; aut
 usc_title: 16
 usc_section: "202"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 202"
-generated_at: "2026-12-27T14:22:04.625Z"
+generated_at: "2026-12-27T14:23:26.797Z"
 status: "active"
 ---
 

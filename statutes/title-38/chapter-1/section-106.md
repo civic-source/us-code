@@ -3,9 +3,9 @@ title: "Section 106 - Certain service deemed to be active service"
 usc_title: 38
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 106"
-generated_at: "2026-12-27T14:22:22.981Z"
+generated_at: "2026-12-27T14:23:44.423Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 456 - Repealed. Pub. L. 94–283, title I, § 111, May 11, 1976,
 usc_title: 2
 usc_section: "456"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 456"
-generated_at: "2026-12-27T14:21:45.080Z"
+generated_at: "2026-12-27T14:23:07.301Z"
 status: "repealed"
 ---
 

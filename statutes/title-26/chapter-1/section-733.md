@@ -3,9 +3,9 @@ title: "Section 733 - Basis of distributee partner’s interest"
 usc_title: 26
 usc_section: "733"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 733"
-generated_at: "2026-12-27T14:22:16.211Z"
+generated_at: "2026-12-27T14:23:38.124Z"
 status: "active"
 ---
 

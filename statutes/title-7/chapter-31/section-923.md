@@ -3,9 +3,9 @@ title: "Section 923 - State regulation of telephone service"
 usc_title: 7
 usc_section: "923"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 923"
-generated_at: "2026-12-27T14:21:49.285Z"
+generated_at: "2026-12-27T14:23:15.577Z"
 status: "active"
 ---
 

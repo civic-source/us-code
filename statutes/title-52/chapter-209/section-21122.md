@@ -3,9 +3,9 @@ title: "Section 21122 - Activities under Program"
 usc_title: 52
 usc_section: "21122"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 21122"
-generated_at: "2026-12-27T14:22:43.889Z"
+generated_at: "2026-12-27T14:24:02.682Z"
 status: "active"
 ---
 

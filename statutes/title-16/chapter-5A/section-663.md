@@ -3,9 +3,9 @@ title: "Section 663 - Impoundment or diversion of waters"
 usc_title: 16
 usc_section: "663"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 663"
-generated_at: "2026-12-27T14:22:04.897Z"
+generated_at: "2026-12-27T14:23:27.066Z"
 status: "active"
 ---
 

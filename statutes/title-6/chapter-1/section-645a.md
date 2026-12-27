@@ -3,9 +3,9 @@ title: "Section 645a - Human trafficking assessment"
 usc_title: 6
 usc_section: "645a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 645a"
-generated_at: "2026-12-27T14:21:47.999Z"
+generated_at: "2026-12-27T14:23:10.639Z"
 status: "active"
 ---
 

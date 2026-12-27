@@ -3,9 +3,9 @@ title: "Section 6050U - Charges or payments for qualified long-term care insuran
 usc_title: 26
 usc_section: "6050U"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050U"
-generated_at: "2026-12-27T14:22:16.658Z"
+generated_at: "2026-12-27T14:23:38.558Z"
 status: "active"
 ---
 

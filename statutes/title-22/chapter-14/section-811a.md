@@ -3,9 +3,9 @@ title: "Section 811a - Repealed. Pub. L. 103–236, title I, § 162(a), Apr. 30,
 usc_title: 22
 usc_section: "811a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 811a"
-generated_at: "2026-12-27T14:22:09.846Z"
+generated_at: "2026-12-27T14:23:31.207Z"
 status: "repealed"
 ---
 

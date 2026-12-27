@@ -3,9 +3,9 @@ title: "Section 5a - Transfer of New Communities Fund assets and liabilities"
 usc_title: 12
 usc_section: "5a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5a"
-generated_at: "2026-12-27T14:21:56.813Z"
+generated_at: "2026-12-27T14:23:18.914Z"
 status: "active"
 ---
 

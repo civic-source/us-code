@@ -3,9 +3,9 @@ title: "Section 221 - Requirements with respect to administering polygraph exami
 usc_title: 6
 usc_section: "221"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 221"
-generated_at: "2026-12-27T14:21:47.949Z"
+generated_at: "2026-12-27T14:23:10.590Z"
 status: "active"
 ---
 

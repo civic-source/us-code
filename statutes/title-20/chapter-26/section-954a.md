@@ -3,9 +3,9 @@ title: "Section 954a - Access to the arts through support of education"
 usc_title: 20
 usc_section: "954a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 954a"
-generated_at: "2026-12-27T14:22:02.942Z"
+generated_at: "2026-12-27T14:23:25.132Z"
 status: "active"
 ---
 

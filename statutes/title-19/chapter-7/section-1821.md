@@ -3,9 +3,9 @@ title: "Section 1821 - Basic authority for trade agreements"
 usc_title: 19
 usc_section: "1821"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1821"
-generated_at: "2026-12-27T14:22:00.899Z"
+generated_at: "2026-12-27T14:23:23.246Z"
 status: "active"
 ---
 

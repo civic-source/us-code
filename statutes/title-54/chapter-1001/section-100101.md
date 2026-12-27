@@ -3,9 +3,9 @@ title: "Section 100101 - Promotion and regulation"
 usc_title: 54
 usc_section: "100101"
 chapter: 1001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100101"
-generated_at: "2026-12-27T14:22:43.558Z"
+generated_at: "2026-12-27T14:24:02.837Z"
 status: "active"
 ---
 

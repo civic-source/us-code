@@ -3,9 +3,9 @@ title: "Section 40314 - Effect on other laws"
 usc_title: 34
 usc_section: "40314"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40314"
-generated_at: "2026-12-27T14:22:20.168Z"
+generated_at: "2026-12-27T14:23:40.943Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 663 - Inspection of accounts, books, etc., of railroad receiving
 usc_title: 45
 usc_section: "663"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 663"
-generated_at: "2026-12-27T14:22:29.251Z"
+generated_at: "2026-12-27T14:23:54.881Z"
 status: "active"
 ---
 

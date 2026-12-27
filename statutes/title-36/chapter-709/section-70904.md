@@ -3,9 +3,9 @@ title: "Section 70904 - Governing body"
 usc_title: 36
 usc_section: "70904"
 chapter: 709
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70904"
-generated_at: "2026-12-27T14:22:21.733Z"
+generated_at: "2026-12-27T14:23:45.218Z"
 status: "active"
 ---
 

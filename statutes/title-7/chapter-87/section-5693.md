@@ -3,9 +3,9 @@ title: "Section 5693 - Duties of Foreign Agricultural Service"
 usc_title: 7
 usc_section: "5693"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5693"
-generated_at: "2026-12-27T14:21:49.613Z"
+generated_at: "2026-12-27T14:23:15.907Z"
 status: "active"
 ---
 

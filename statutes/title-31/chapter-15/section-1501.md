@@ -3,9 +3,9 @@ title: "Section 1501 - Documentary evidence requirement for Government obligatio
 usc_title: 31
 usc_section: "1501"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1501"
-generated_at: "2026-12-27T14:22:18.715Z"
+generated_at: "2026-12-27T14:23:42.139Z"
 status: "active"
 ---
 

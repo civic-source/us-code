@@ -3,9 +3,9 @@ title: "Section 779f - Repealed. Pub. L. 99–659, title III, § 309, Nov. 14, 1
 usc_title: 16
 usc_section: "779f"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 779f"
-generated_at: "2026-12-27T14:22:04.957Z"
+generated_at: "2026-12-27T14:23:27.125Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3747 - Date of rank upon promotion; entitlement to pay"
 usc_title: 14
 usc_section: "3747"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3747"
-generated_at: "2026-12-27T14:21:55.445Z"
+generated_at: "2026-12-27T14:23:17.855Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20943 - Membership of Standards Board"
 usc_title: 52
 usc_section: "20943"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20943"
-generated_at: "2026-12-27T14:22:43.884Z"
+generated_at: "2026-12-27T14:24:02.674Z"
 status: "active"
 ---
 

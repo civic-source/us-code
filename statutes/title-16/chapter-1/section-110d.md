@@ -3,9 +3,9 @@ title: "Section 110d - Mount Rainier National Park Boundary Adjustment"
 usc_title: 16
 usc_section: "110d"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 110d"
-generated_at: "2026-12-27T14:22:04.617Z"
+generated_at: "2026-12-27T14:23:26.789Z"
 status: "active"
 ---
 

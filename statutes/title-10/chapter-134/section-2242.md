@@ -3,9 +3,9 @@ title: "Section 2242 - Authority to use appropriated funds for certain investiga
 usc_title: 10
 usc_section: "2242"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2242"
-generated_at: "2026-12-27T14:21:53.304Z"
+generated_at: "2026-12-27T14:23:13.527Z"
 status: "active"
 ---
 

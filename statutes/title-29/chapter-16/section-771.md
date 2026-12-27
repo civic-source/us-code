@@ -3,9 +3,9 @@ title: "Section 771 - Declaration of purpose and competitive basis of grants and
 usc_title: 29
 usc_section: "771"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 771"
-generated_at: "2026-12-27T14:22:13.248Z"
+generated_at: "2026-12-27T14:23:34.623Z"
 status: "active"
 ---
 

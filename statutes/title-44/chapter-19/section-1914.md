@@ -3,9 +3,9 @@ title: "Section 1914 - Implementation of depository library program by Director 
 usc_title: 44
 usc_section: "1914"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1914"
-generated_at: "2026-12-27T14:22:29.487Z"
+generated_at: "2026-12-27T14:23:55.239Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1338 - Patents, plant variety protection, copyrights, mask works
 usc_title: 28
 usc_section: "1338"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1338"
-generated_at: "2026-12-27T14:22:12.429Z"
+generated_at: "2026-12-27T14:23:35.273Z"
 status: "active"
 ---
 

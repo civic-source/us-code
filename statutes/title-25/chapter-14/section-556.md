@@ -3,9 +3,9 @@ title: "Section 556 - Omitted"
 usc_title: 25
 usc_section: "556"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 556"
-generated_at: "2026-12-27T14:22:07.153Z"
+generated_at: "2026-12-27T14:23:29.665Z"
 status: "omitted"
 ---
 

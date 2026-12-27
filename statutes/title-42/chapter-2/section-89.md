@@ -3,9 +3,9 @@ title: "Section 89 - Quarantine warehouses; erection"
 usc_title: 42
 usc_section: "89"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 89"
-generated_at: "2026-12-27T14:22:33.886Z"
+generated_at: "2026-12-27T14:23:51.961Z"
 status: "active"
 ---
 

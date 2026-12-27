@@ -3,9 +3,9 @@ title: "Section 426i - Shore damage prevention or mitigation"
 usc_title: 33
 usc_section: "426i"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426i"
-generated_at: "2026-12-27T14:22:19.389Z"
+generated_at: "2026-12-27T14:23:41.472Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5918 - Repealed. Pub. L. 104–106, div. D, title XLIII, § 4304
 usc_title: 42
 usc_section: "5918"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5918"
-generated_at: "2026-12-27T14:22:35.886Z"
+generated_at: "2026-12-27T14:23:53.770Z"
 status: "repealed"
 ---
 

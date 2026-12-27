@@ -3,9 +3,9 @@ title: "Section 2497a - Agricultural Disaster Relief Trust Fund"
 usc_title: 19
 usc_section: "2497a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2497a"
-generated_at: "2026-12-27T14:22:00.977Z"
+generated_at: "2026-12-27T14:23:23.328Z"
 status: "active"
 ---
 

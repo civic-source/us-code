@@ -3,9 +3,9 @@ title: "Section 33 - Authorization; construction, operation, and maintenance, ap
 usc_title: 22
 usc_section: "33"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 33"
-generated_at: "2026-12-27T14:22:09.793Z"
+generated_at: "2026-12-27T14:23:31.143Z"
 status: "active"
 ---
 

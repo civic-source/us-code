@@ -3,9 +3,9 @@ title: "Section 2102 - Limited definitions"
 usc_title: 46
 usc_section: "2102"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 2102"
-generated_at: "2026-12-27T14:22:40.155Z"
+generated_at: "2026-12-27T14:24:00.015Z"
 status: "active"
 ---
 

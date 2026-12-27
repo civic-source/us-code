@@ -3,9 +3,9 @@ title: "Section 4352 - Authority of Institute; time; records of recipients; acce
 usc_title: 18
 usc_section: "4352"
 chapter: 319
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4352"
-generated_at: "2026-12-27T14:22:01.875Z"
+generated_at: "2026-12-27T14:23:24.157Z"
 status: "active"
 ---
 

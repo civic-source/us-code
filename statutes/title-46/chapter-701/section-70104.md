@@ -3,9 +3,9 @@ title: "Section 70104 - Transportation security incident response"
 usc_title: 46
 usc_section: "70104"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70104"
-generated_at: "2026-12-27T14:22:40.355Z"
+generated_at: "2026-12-27T14:24:00.225Z"
 status: "active"
 ---
 

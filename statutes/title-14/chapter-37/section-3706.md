@@ -3,9 +3,9 @@ title: "Section 3706 - Temporary members of the Reserve; eligibility and compens
 usc_title: 14
 usc_section: "3706"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3706"
-generated_at: "2026-12-27T14:21:55.442Z"
+generated_at: "2026-12-27T14:23:17.852Z"
 status: "active"
 ---
 

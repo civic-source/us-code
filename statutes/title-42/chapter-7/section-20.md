@@ -3,9 +3,9 @@ title: "Section 20 - Repealed. Pub. L. 97–35, title XXI, § 2113(k), Aug. 13, 
 usc_title: 42
 usc_section: "20"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 20"
-generated_at: "2026-12-27T14:22:34.819Z"
+generated_at: "2026-12-27T14:23:52.690Z"
 status: "repealed"
 ---
 

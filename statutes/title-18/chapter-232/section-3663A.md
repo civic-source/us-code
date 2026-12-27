@@ -3,9 +3,9 @@ title: "Section 3663A - Mandatory restitution to victims of certain crimes"
 usc_title: 18
 usc_section: "3663A"
 chapter: 232
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3663A"
-generated_at: "2026-12-27T14:22:01.856Z"
+generated_at: "2026-12-27T14:23:24.136Z"
 status: "active"
 ---
 

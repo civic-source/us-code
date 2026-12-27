@@ -3,9 +3,9 @@ title: "Section 2335 - Coastal aquatic habitat management"
 usc_title: 33
 usc_section: "2335"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2335"
-generated_at: "2026-12-27T14:22:19.611Z"
+generated_at: "2026-12-27T14:23:41.684Z"
 status: "active"
 ---
 

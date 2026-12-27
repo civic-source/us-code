@@ -3,9 +3,9 @@ title: "Section 233 - Penalty for violations"
 usc_title: 15
 usc_section: "233"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 233"
-generated_at: "2026-12-27T14:21:58.423Z"
+generated_at: "2026-12-27T14:23:20.647Z"
 status: "active"
 ---
 

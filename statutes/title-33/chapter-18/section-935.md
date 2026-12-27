@@ -3,9 +3,9 @@ title: "Section 935 - Substitution of carrier for employer"
 usc_title: 33
 usc_section: "935"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 935"
-generated_at: "2026-12-27T14:22:19.457Z"
+generated_at: "2026-12-27T14:23:41.544Z"
 status: "active"
 ---
 

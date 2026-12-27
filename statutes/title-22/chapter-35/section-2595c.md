@@ -3,9 +3,9 @@ title: "Section 2595c - Definitions"
 usc_title: 22
 usc_section: "2595c"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2595c"
-generated_at: "2026-12-27T14:22:10.049Z"
+generated_at: "2026-12-27T14:23:31.434Z"
 status: "active"
 ---
 

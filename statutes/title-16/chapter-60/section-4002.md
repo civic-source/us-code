@@ -3,9 +3,9 @@ title: "Section 4002 - Congressional statement of purpose"
 usc_title: 16
 usc_section: "4002"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4002"
-generated_at: "2026-12-27T14:22:05.259Z"
+generated_at: "2026-12-27T14:23:27.414Z"
 status: "active"
 ---
 

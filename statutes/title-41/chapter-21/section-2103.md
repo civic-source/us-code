@@ -3,9 +3,9 @@ title: "Section 2103 - Actions required of procurement officers when contacted r
 usc_title: 41
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2103"
-generated_at: "2026-12-27T14:22:28.291Z"
+generated_at: "2026-12-27T14:23:54.669Z"
 status: "active"
 ---
 

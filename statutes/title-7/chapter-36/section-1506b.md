@@ -3,9 +3,9 @@ title: "Section 1506b - Omitted"
 usc_title: 7
 usc_section: "1506b"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1506b"
-generated_at: "2026-12-27T14:21:49.359Z"
+generated_at: "2026-12-27T14:23:15.652Z"
 status: "omitted"
 ---
 

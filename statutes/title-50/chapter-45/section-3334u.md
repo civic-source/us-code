@@ -3,9 +3,9 @@ title: "Section 3334u - Notification of referral to Department of Justice"
 usc_title: 50
 usc_section: "3334u"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3334u"
-generated_at: "2026-12-27T14:22:38.853Z"
+generated_at: "2026-12-27T14:24:01.133Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 45 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff.
 usc_title: 8
 usc_section: "45"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 45"
-generated_at: "2026-12-27T14:21:50.302Z"
+generated_at: "2026-12-27T14:23:10.142Z"
 status: "repealed"
 ---
 

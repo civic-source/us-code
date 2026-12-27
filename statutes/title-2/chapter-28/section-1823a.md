@@ -3,9 +3,9 @@ title: "Section 1823a - Acquisition of real property for Library of Congress"
 usc_title: 2
 usc_section: "1823a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1823a"
-generated_at: "2026-12-27T14:21:45.144Z"
+generated_at: "2026-12-27T14:23:07.364Z"
 status: "active"
 ---
 

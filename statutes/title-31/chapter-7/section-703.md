@@ -3,9 +3,9 @@ title: "Section 703 - Comptroller General and Deputy Comptroller General"
 usc_title: 31
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 703"
-generated_at: "2026-12-27T14:22:18.673Z"
+generated_at: "2026-12-27T14:23:42.097Z"
 status: "active"
 ---
 

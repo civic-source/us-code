@@ -3,9 +3,9 @@ title: "Section 2042 - Withdrawal"
 usc_title: 28
 usc_section: "2042"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2042"
-generated_at: "2026-12-27T14:22:12.466Z"
+generated_at: "2026-12-27T14:23:35.314Z"
 status: "active"
 ---
 

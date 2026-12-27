@@ -3,9 +3,9 @@ title: "Section 4224 - Review of plans"
 usc_title: 25
 usc_section: "4224"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4224"
-generated_at: "2026-12-27T14:22:07.295Z"
+generated_at: "2026-12-27T14:23:29.803Z"
 status: "active"
 ---
 

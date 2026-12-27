@@ -3,9 +3,9 @@ title: "Section 931 - Navigable rivers as public highways"
 usc_title: 43
 usc_section: "931"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 931"
-generated_at: "2026-12-27T14:22:28.992Z"
+generated_at: "2026-12-27T14:23:55.762Z"
 status: "active"
 ---
 

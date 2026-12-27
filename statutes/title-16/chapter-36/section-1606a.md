@@ -3,9 +3,9 @@ title: "Section 1606a - Reforestation Trust Fund"
 usc_title: 16
 usc_section: "1606a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1606a"
-generated_at: "2026-12-27T14:22:05.115Z"
+generated_at: "2026-12-27T14:23:27.290Z"
 status: "active"
 ---
 

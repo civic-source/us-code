@@ -3,9 +3,9 @@ title: "Section 3045 - Computation of retired pay"
 usc_title: 33
 usc_section: "3045"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3045"
-generated_at: "2026-12-27T14:22:19.634Z"
+generated_at: "2026-12-27T14:23:41.708Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8108 - Contributions to local authorities"
 usc_title: 38
 usc_section: "8108"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8108"
-generated_at: "2026-12-27T14:22:23.386Z"
+generated_at: "2026-12-27T14:23:44.809Z"
 status: "active"
 ---
 

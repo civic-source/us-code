@@ -3,9 +3,9 @@ title: "Section 1341 - Authorization of Secretary"
 usc_title: 25
 usc_section: "1341"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1341"
-generated_at: "2026-12-27T14:22:07.179Z"
+generated_at: "2026-12-27T14:23:29.694Z"
 status: "active"
 ---
 

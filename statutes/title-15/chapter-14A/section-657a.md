@@ -3,9 +3,9 @@ title: "Section 657a - HUBZone program"
 usc_title: 15
 usc_section: "657a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 657a"
-generated_at: "2026-12-27T14:21:58.525Z"
+generated_at: "2026-12-27T14:23:20.764Z"
 status: "active"
 ---
 

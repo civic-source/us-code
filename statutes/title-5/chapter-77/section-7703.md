@@ -3,9 +3,9 @@ title: "Section 7703 - Judicial review of decisions of the Merit Systems Protect
 usc_title: 5
 usc_section: "7703"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 7703"
-generated_at: "2026-12-27T14:21:46.335Z"
+generated_at: "2026-12-27T14:23:08.537Z"
 status: "active"
 ---
 

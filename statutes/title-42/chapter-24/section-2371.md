@@ -3,9 +3,9 @@ title: "Section 2371 - Transfer of utilities"
 usc_title: 42
 usc_section: "2371"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2371"
-generated_at: "2026-12-27T14:22:35.598Z"
+generated_at: "2026-12-27T14:23:53.478Z"
 status: "active"
 ---
 

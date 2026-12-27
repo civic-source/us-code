@@ -3,9 +3,9 @@ title: "Section 212 - Refusal or neglect of employees to perform duties"
 usc_title: 13
 usc_section: "212"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 212"
-generated_at: "2026-12-27T14:21:55.508Z"
+generated_at: "2026-12-27T14:23:17.279Z"
 status: "active"
 ---
 

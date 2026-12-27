@@ -3,9 +3,9 @@ title: "Section 1835 - Orders to preserve confidentiality"
 usc_title: 18
 usc_section: "1835"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1835"
-generated_at: "2026-12-27T14:22:01.743Z"
+generated_at: "2026-12-27T14:23:24.020Z"
 status: "active"
 ---
 

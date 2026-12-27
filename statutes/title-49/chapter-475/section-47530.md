@@ -3,9 +3,9 @@ title: "Section 47530 - Nonapplication of sections 47528(a)–(d) and 47529 to a
 usc_title: 49
 usc_section: "47530"
 chapter: 475
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 47530"
-generated_at: "2026-12-27T14:22:42.036Z"
+generated_at: "2026-12-27T14:23:59.556Z"
 status: "active"
 ---
 

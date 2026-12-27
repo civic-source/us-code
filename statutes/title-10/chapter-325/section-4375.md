@@ -3,9 +3,9 @@ title: "Section 4375 - Breach of significant cost growth threshold or critical c
 usc_title: 10
 usc_section: "4375"
 chapter: 325
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4375"
-generated_at: "2026-12-27T14:21:53.565Z"
+generated_at: "2026-12-27T14:23:13.793Z"
 status: "active"
 ---
 

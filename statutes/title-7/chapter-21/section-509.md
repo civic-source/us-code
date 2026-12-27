@@ -3,9 +3,9 @@ title: "Section 509 - Repealed. Pub. L. 104–127, title II, § 262, Apr. 4, 199
 usc_title: 7
 usc_section: "509"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 509"
-generated_at: "2026-12-27T14:21:49.260Z"
+generated_at: "2026-12-27T14:23:15.551Z"
 status: "repealed"
 ---
 

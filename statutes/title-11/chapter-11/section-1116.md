@@ -3,9 +3,9 @@ title: "Section 1116 - Duties of trustee or debtor in possession in small busine
 usc_title: 11
 usc_section: "1116"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1116"
-generated_at: "2026-12-27T14:21:55.737Z"
+generated_at: "2026-12-27T14:23:17.571Z"
 status: "active"
 ---
 

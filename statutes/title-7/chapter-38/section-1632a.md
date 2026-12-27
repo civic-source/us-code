@@ -3,9 +3,9 @@ title: "Section 1632a - Agricultural marketing resource center pilot project"
 usc_title: 7
 usc_section: "1632a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1632a"
-generated_at: "2026-12-27T14:21:49.387Z"
+generated_at: "2026-12-27T14:23:15.679Z"
 status: "active"
 ---
 

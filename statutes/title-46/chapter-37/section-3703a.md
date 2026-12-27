@@ -3,9 +3,9 @@ title: "Section 3703a - Tank vessel construction standards"
 usc_title: 46
 usc_section: "3703a"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3703a"
-generated_at: "2026-12-27T14:22:40.173Z"
+generated_at: "2026-12-27T14:24:00.038Z"
 status: "active"
 ---
 

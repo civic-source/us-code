@@ -3,9 +3,9 @@ title: "Section 537 - Reasonable needs of the business"
 usc_title: 26
 usc_section: "537"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 537"
-generated_at: "2026-12-27T14:22:16.176Z"
+generated_at: "2026-12-27T14:23:38.091Z"
 status: "active"
 ---
 

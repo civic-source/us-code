@@ -3,9 +3,9 @@ title: "Section 10224 - Delegation of functions"
 usc_title: 34
 usc_section: "10224"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10224"
-generated_at: "2026-12-27T14:22:20.031Z"
+generated_at: "2026-12-27T14:23:40.796Z"
 status: "active"
 ---
 

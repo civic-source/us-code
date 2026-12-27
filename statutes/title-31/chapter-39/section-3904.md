@@ -3,9 +3,9 @@ title: "Section 3904 - Limitations on discount payments"
 usc_title: 31
 usc_section: "3904"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3904"
-generated_at: "2026-12-27T14:22:18.776Z"
+generated_at: "2026-12-27T14:23:42.202Z"
 status: "active"
 ---
 

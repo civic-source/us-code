@@ -3,9 +3,9 @@ title: "Section 484 - Limitation on visitorial powers"
 usc_title: 12
 usc_section: "484"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 484"
-generated_at: "2026-12-27T14:21:56.750Z"
+generated_at: "2026-12-27T14:23:18.850Z"
 status: "active"
 ---
 

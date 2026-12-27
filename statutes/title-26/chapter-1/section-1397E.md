@@ -3,9 +3,9 @@ title: "Section 1397E - Repealed. Pub. L. 115–97, title I, § 13404(c)(1), Dec
 usc_title: 26
 usc_section: "1397E"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1397E"
-generated_at: "2026-12-27T14:22:16.383Z"
+generated_at: "2026-12-27T14:23:38.286Z"
 status: "repealed"
 ---
 

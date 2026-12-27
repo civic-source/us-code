@@ -3,9 +3,9 @@ title: "Section 144 - Entries on land withdrawn as valuable for oil or gas valid
 usc_title: 43
 usc_section: "144"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 144"
-generated_at: "2026-12-27T14:22:28.914Z"
+generated_at: "2026-12-27T14:23:55.687Z"
 status: "active"
 ---
 

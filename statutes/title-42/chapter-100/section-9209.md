@@ -3,9 +3,9 @@ title: "Section 9209 - Utilization of capabilities and facilities"
 usc_title: 42
 usc_section: "9209"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9209"
-generated_at: "2026-12-27T14:22:36.139Z"
+generated_at: "2026-12-27T14:23:54.043Z"
 status: "active"
 ---
 

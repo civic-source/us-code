@@ -3,9 +3,9 @@ title: "Section 715l - Repealed. June 22, 1942, ch. 436, 56 Stat. 381"
 usc_title: 15
 usc_section: "715l"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 715l"
-generated_at: "2026-12-27T14:21:58.560Z"
+generated_at: "2026-12-27T14:23:20.801Z"
 status: "repealed"
 ---
 

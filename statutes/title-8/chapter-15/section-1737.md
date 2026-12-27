@@ -3,9 +3,9 @@ title: "Section 1737 - Tracking system for stolen passports"
 usc_title: 8
 usc_section: "1737"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1737"
-generated_at: "2026-12-27T14:21:50.479Z"
+generated_at: "2026-12-27T14:23:10.301Z"
 status: "active"
 ---
 

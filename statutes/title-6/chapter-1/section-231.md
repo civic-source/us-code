@@ -3,9 +3,9 @@ title: "Section 231 - Transfer of certain agricultural inspection functions of t
 usc_title: 6
 usc_section: "231"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 231"
-generated_at: "2026-12-27T14:21:47.950Z"
+generated_at: "2026-12-27T14:23:10.591Z"
 status: "active"
 ---
 

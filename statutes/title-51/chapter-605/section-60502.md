@@ -3,9 +3,9 @@ title: "Section 60502 - Transitioning experimental research into operational ser
 usc_title: 51
 usc_section: "60502"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60502"
-generated_at: "2026-12-27T14:22:43.792Z"
+generated_at: "2026-12-27T14:24:03.068Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4028a - Per diem allowance for newly hired members of the Foreig
 usc_title: 22
 usc_section: "4028a"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4028a"
-generated_at: "2026-12-27T14:22:10.166Z"
+generated_at: "2026-12-27T14:23:31.560Z"
 status: "active"
 ---
 

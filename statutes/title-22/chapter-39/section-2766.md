@@ -3,9 +3,9 @@ title: "Section 2766 - Security assistance surveys"
 usc_title: 22
 usc_section: "2766"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2766"
-generated_at: "2026-12-27T14:22:10.102Z"
+generated_at: "2026-12-27T14:23:31.490Z"
 status: "active"
 ---
 

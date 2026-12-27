@@ -3,9 +3,9 @@ title: "Section 13901 - Requirements for registration"
 usc_title: 49
 usc_section: "13901"
 chapter: 139
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13901"
-generated_at: "2026-12-27T14:22:41.613Z"
+generated_at: "2026-12-27T14:23:59.130Z"
 status: "active"
 ---
 

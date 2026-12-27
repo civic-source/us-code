@@ -3,9 +3,9 @@ title: "Section 9088 - Duty assignments after officer training course"
 usc_title: 10
 usc_section: "9088"
 chapter: 908
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9088"
-generated_at: "2026-12-27T14:21:53.816Z"
+generated_at: "2026-12-27T14:23:14.050Z"
 status: "active"
 ---
 

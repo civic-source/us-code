@@ -3,9 +3,9 @@ title: "Section 6806 - Occupational tax stamps"
 usc_title: 26
 usc_section: "6806"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6806"
-generated_at: "2026-12-27T14:22:16.786Z"
+generated_at: "2026-12-27T14:23:38.684Z"
 status: "active"
 ---
 

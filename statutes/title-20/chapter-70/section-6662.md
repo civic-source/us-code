@@ -3,9 +3,9 @@ title: "Section 6662 - Presidential and Congressional Academies for American His
 usc_title: 20
 usc_section: "6662"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6662"
-generated_at: "2026-12-27T14:22:03.297Z"
+generated_at: "2026-12-27T14:23:25.454Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 777d - Certification of funds deducted for expenses and amounts 
 usc_title: 16
 usc_section: "777d"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 777d"
-generated_at: "2026-12-27T14:22:04.954Z"
+generated_at: "2026-12-27T14:23:27.122Z"
 status: "active"
 ---
 

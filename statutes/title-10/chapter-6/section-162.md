@@ -3,9 +3,9 @@ title: "Section 162 - Combatant commands: assigned forces; chain of command"
 usc_title: 10
 usc_section: "162"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 162"
-generated_at: "2026-12-27T14:21:52.821Z"
+generated_at: "2026-12-27T14:23:13.028Z"
 status: "active"
 ---
 

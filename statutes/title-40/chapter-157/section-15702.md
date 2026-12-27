@@ -3,9 +3,9 @@ title: "Section 15702 - Distressed counties and areas"
 usc_title: 40
 usc_section: "15702"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15702"
-generated_at: "2026-12-27T14:22:24.642Z"
+generated_at: "2026-12-27T14:23:45.763Z"
 status: "active"
 ---
 

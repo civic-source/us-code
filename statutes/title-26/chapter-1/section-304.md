@@ -3,9 +3,9 @@ title: "Section 304 - Redemption through use of related corporations"
 usc_title: 26
 usc_section: "304"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 304"
-generated_at: "2026-12-27T14:22:15.989Z"
+generated_at: "2026-12-27T14:23:37.915Z"
 status: "active"
 ---
 

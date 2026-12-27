@@ -3,9 +3,9 @@ title: "Section 523 - Storage and transportation of water for irrigation distric
 usc_title: 43
 usc_section: "523"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 523"
-generated_at: "2026-12-27T14:22:28.961Z"
+generated_at: "2026-12-27T14:23:55.732Z"
 status: "active"
 ---
 

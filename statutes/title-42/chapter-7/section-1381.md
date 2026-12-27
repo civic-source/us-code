@@ -3,9 +3,9 @@ title: "Section 1381 - Statement of purpose; authorization of appropriations"
 usc_title: 42
 usc_section: "1381"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1381"
-generated_at: "2026-12-27T14:22:34.832Z"
+generated_at: "2026-12-27T14:23:52.703Z"
 status: "active"
 ---
 

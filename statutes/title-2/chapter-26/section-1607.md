@@ -3,9 +3,9 @@ title: "Section 1607 - Rules of construction"
 usc_title: 2
 usc_section: "1607"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1607"
-generated_at: "2026-12-27T14:21:45.136Z"
+generated_at: "2026-12-27T14:23:07.358Z"
 status: "active"
 ---
 

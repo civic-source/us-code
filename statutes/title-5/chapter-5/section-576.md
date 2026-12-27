@@ -3,9 +3,9 @@ title: "Section 576 - Enforcement of arbitration agreements"
 usc_title: 5
 usc_section: "576"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 576"
-generated_at: "2026-12-27T14:21:46.086Z"
+generated_at: "2026-12-27T14:23:08.276Z"
 status: "active"
 ---
 

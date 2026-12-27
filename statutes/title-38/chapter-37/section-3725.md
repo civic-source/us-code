@@ -3,9 +3,9 @@ title: "Section 3725 - Repealed. Pub. L. 105–368, title VI, § 602(a)(1), Nov.
 usc_title: 38
 usc_section: "3725"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3725"
-generated_at: "2026-12-27T14:22:23.271Z"
+generated_at: "2026-12-27T14:23:44.695Z"
 status: "repealed"
 ---
 

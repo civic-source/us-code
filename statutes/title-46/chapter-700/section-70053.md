@@ -3,9 +3,9 @@ title: "Section 70053 - Enforcement provisions"
 usc_title: 46
 usc_section: "70053"
 chapter: 700
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70053"
-generated_at: "2026-12-27T14:22:40.353Z"
+generated_at: "2026-12-27T14:24:00.222Z"
 status: "active"
 ---
 

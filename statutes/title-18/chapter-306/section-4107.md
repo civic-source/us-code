@@ -3,9 +3,9 @@ title: "Section 4107 - Verification of consent of offender to transfer from the 
 usc_title: 18
 usc_section: "4107"
 chapter: 306
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4107"
-generated_at: "2026-12-27T14:22:01.868Z"
+generated_at: "2026-12-27T14:23:24.148Z"
 status: "active"
 ---
 

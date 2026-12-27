@@ -3,9 +3,9 @@ title: "Section 8736 - Payments in lieu of loan deficiency payments for grazed a
 usc_title: 7
 usc_section: "8736"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8736"
-generated_at: "2026-12-27T14:21:49.720Z"
+generated_at: "2026-12-27T14:23:16.017Z"
 status: "active"
 ---
 

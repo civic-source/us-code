@@ -3,9 +3,9 @@ title: "Section 14508 - Removal from the reserve active-status list for years of
 usc_title: 10
 usc_section: "14508"
 chapter: 1407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14508"
-generated_at: "2026-12-27T14:21:53.911Z"
+generated_at: "2026-12-27T14:23:14.147Z"
 status: "active"
 ---
 

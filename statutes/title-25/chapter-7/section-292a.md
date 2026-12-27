@@ -3,9 +3,9 @@ title: "Section 292a - Discontinuance of boarding and day schools having small a
 usc_title: 25
 usc_section: "292a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 292a"
-generated_at: "2026-12-27T14:22:07.126Z"
+generated_at: "2026-12-27T14:23:29.637Z"
 status: "active"
 ---
 

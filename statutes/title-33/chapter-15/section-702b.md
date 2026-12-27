@@ -3,9 +3,9 @@ title: "Section 702b - Local contribution toward cost of flood control work"
 usc_title: 33
 usc_section: "702b"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 702b"
-generated_at: "2026-12-27T14:22:19.430Z"
+generated_at: "2026-12-27T14:23:41.516Z"
 status: "active"
 ---
 

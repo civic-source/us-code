@@ -3,9 +3,9 @@ title: "Section 682 - Definitions"
 usc_title: 2
 usc_section: "682"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 682"
-generated_at: "2026-12-27T14:21:45.096Z"
+generated_at: "2026-12-27T14:23:07.320Z"
 status: "active"
 ---
 

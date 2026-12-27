@@ -3,9 +3,9 @@ title: "Section 153507 - Restrictions"
 usc_title: 36
 usc_section: "153507"
 chapter: 1535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 153507"
-generated_at: "2026-12-27T14:22:21.775Z"
+generated_at: "2026-12-27T14:23:45.262Z"
 status: "active"
 ---
 

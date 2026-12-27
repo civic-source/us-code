@@ -3,9 +3,9 @@ title: "Section 118 - Contributions to the capital of a corporation"
 usc_title: 26
 usc_section: "118"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 118"
-generated_at: "2026-12-27T14:22:15.830Z"
+generated_at: "2026-12-27T14:23:37.761Z"
 status: "active"
 ---
 

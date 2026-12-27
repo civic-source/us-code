@@ -3,9 +3,9 @@ title: "Section 5306 - Definitions"
 usc_title: 22
 usc_section: "5306"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5306"
-generated_at: "2026-12-27T14:22:10.210Z"
+generated_at: "2026-12-27T14:23:31.608Z"
 status: "active"
 ---
 

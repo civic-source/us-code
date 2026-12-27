@@ -3,9 +3,9 @@ title: "Section 316 - Consent by United States to conveyance of property"
 usc_title: 23
 usc_section: "316"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 316"
-generated_at: "2026-12-27T14:22:07.700Z"
+generated_at: "2026-12-27T14:23:29.170Z"
 status: "active"
 ---
 

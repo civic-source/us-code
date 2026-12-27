@@ -3,9 +3,9 @@ title: "Section 2279b - Department of Agriculture educational, training, and pro
 usc_title: 7
 usc_section: "2279b"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2279b"
-generated_at: "2026-12-27T14:21:49.539Z"
+generated_at: "2026-12-27T14:23:15.834Z"
 status: "active"
 ---
 

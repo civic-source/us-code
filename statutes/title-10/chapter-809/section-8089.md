@@ -3,9 +3,9 @@ title: "Section 8089 - Office of the Judge Advocate General: Deputy Judge Advoca
 usc_title: 10
 usc_section: "8089"
 chapter: 809
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8089"
-generated_at: "2026-12-27T14:21:53.714Z"
+generated_at: "2026-12-27T14:23:13.944Z"
 status: "active"
 ---
 

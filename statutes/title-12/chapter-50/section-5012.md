@@ -3,9 +3,9 @@ title: "Section 5012 - Effect on other law"
 usc_title: 12
 usc_section: "5012"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5012"
-generated_at: "2026-12-27T14:21:57.155Z"
+generated_at: "2026-12-27T14:23:19.259Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6303a - Whole-school reform strategy"
 usc_title: 20
 usc_section: "6303a"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6303a"
-generated_at: "2026-12-27T14:22:03.272Z"
+generated_at: "2026-12-27T14:23:25.430Z"
 status: "active"
 ---
 

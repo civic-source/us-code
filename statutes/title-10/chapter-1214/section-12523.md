@@ -3,9 +3,9 @@ title: "Section 12523 - Risk insured"
 usc_title: 10
 usc_section: "12523"
 chapter: 1214
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12523"
-generated_at: "2026-12-27T14:21:53.892Z"
+generated_at: "2026-12-27T14:23:14.127Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9277 - Medal of honor; Air Force cross; distinguished-service cr
 usc_title: 10
 usc_section: "9277"
 chapter: 937
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9277"
-generated_at: "2026-12-27T14:21:53.822Z"
+generated_at: "2026-12-27T14:23:14.056Z"
 status: "active"
 ---
 

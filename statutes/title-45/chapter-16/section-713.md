@@ -3,9 +3,9 @@ title: "Section 713 - Access to information"
 usc_title: 45
 usc_section: "713"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 713"
-generated_at: "2026-12-27T14:22:29.253Z"
+generated_at: "2026-12-27T14:23:54.883Z"
 status: "active"
 ---
 

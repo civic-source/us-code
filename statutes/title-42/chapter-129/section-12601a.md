@@ -3,9 +3,9 @@ title: "Section 12601a - Transfer of funds; notice to Congress"
 usc_title: 42
 usc_section: "12601a"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12601a"
-generated_at: "2026-12-27T14:22:36.292Z"
+generated_at: "2026-12-27T14:23:54.194Z"
 status: "active"
 ---
 

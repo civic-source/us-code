@@ -3,9 +3,9 @@ title: "Section 9504 - Reports"
 usc_title: 40
 usc_section: "9504"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 9504"
-generated_at: "2026-12-27T14:22:24.621Z"
+generated_at: "2026-12-27T14:23:45.740Z"
 status: "active"
 ---
 

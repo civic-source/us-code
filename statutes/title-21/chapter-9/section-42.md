@@ -3,9 +3,9 @@ title: "Section 42 - Authority to assess and use human generic drug fees"
 usc_title: 21
 usc_section: "42"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 42"
-generated_at: "2026-12-27T14:22:08.349Z"
+generated_at: "2026-12-27T14:23:32.428Z"
 status: "active"
 ---
 

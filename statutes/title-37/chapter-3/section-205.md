@@ -3,9 +3,9 @@ title: "Section 205 - Computation: service creditable"
 usc_title: 37
 usc_section: "205"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 205"
-generated_at: "2026-12-27T14:22:22.027Z"
+generated_at: "2026-12-27T14:23:43.550Z"
 status: "active"
 ---
 

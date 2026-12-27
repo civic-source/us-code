@@ -3,9 +3,9 @@ title: "Section 4141 - Authority"
 usc_title: 12
 usc_section: "4141"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4141"
-generated_at: "2026-12-27T14:21:57.117Z"
+generated_at: "2026-12-27T14:23:19.219Z"
 status: "active"
 ---
 

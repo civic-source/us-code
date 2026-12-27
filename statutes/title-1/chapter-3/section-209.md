@@ -3,9 +3,9 @@ title: "Section 209 - Copies of Supplements to Code of Laws of United States and
 usc_title: 1
 usc_section: "209"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "1 U.S.C. § 209"
-generated_at: "2026-12-27T14:21:44.551Z"
+generated_at: "2026-12-27T14:23:06.634Z"
 status: "active"
 ---
 

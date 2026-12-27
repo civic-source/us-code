@@ -3,9 +3,9 @@ title: "Section 1379c - Marketing certificates"
 usc_title: 7
 usc_section: "1379c"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1379c"
-generated_at: "2026-12-27T14:21:49.325Z"
+generated_at: "2026-12-27T14:23:15.617Z"
 status: "active"
 ---
 

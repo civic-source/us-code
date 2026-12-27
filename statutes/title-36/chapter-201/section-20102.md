@@ -3,9 +3,9 @@ title: "Section 20102 - Purposes"
 usc_title: 36
 usc_section: "20102"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20102"
-generated_at: "2026-12-27T14:22:21.687Z"
+generated_at: "2026-12-27T14:23:45.170Z"
 status: "active"
 ---
 

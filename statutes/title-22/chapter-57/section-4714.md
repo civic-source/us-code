@@ -3,9 +3,9 @@ title: "Section 4714 - Feasibility study of training programs in sizable Hispani
 usc_title: 22
 usc_section: "4714"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4714"
-generated_at: "2026-12-27T14:22:10.199Z"
+generated_at: "2026-12-27T14:23:31.594Z"
 status: "active"
 ---
 

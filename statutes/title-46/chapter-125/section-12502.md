@@ -3,9 +3,9 @@ title: "Section 12502 - Identification numbers, signal letters, and markings"
 usc_title: 46
 usc_section: "12502"
 chapter: 125
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12502"
-generated_at: "2026-12-27T14:22:40.228Z"
+generated_at: "2026-12-27T14:24:00.089Z"
 status: "active"
 ---
 

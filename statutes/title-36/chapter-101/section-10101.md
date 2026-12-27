@@ -3,9 +3,9 @@ title: "Section 10101 - Audits"
 usc_title: 36
 usc_section: "10101"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 10101"
-generated_at: "2026-12-27T14:22:21.679Z"
+generated_at: "2026-12-27T14:23:45.168Z"
 status: "active"
 ---
 

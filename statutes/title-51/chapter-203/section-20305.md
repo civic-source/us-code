@@ -3,9 +3,9 @@ title: "Section 20305 - National Academies decadal surveys"
 usc_title: 51
 usc_section: "20305"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20305"
-generated_at: "2026-12-27T14:22:43.754Z"
+generated_at: "2026-12-27T14:24:03.030Z"
 status: "active"
 ---
 

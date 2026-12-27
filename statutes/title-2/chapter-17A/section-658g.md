@@ -3,9 +3,9 @@ title: "Section 658g - Clarification of application"
 usc_title: 2
 usc_section: "658g"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 658g"
-generated_at: "2026-12-27T14:21:45.094Z"
+generated_at: "2026-12-27T14:23:07.318Z"
 status: "active"
 ---
 

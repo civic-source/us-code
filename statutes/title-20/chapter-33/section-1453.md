@@ -3,9 +3,9 @@ title: "Section 1453 - Applications"
 usc_title: 20
 usc_section: "1453"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1453"
-generated_at: "2026-12-27T14:22:03.181Z"
+generated_at: "2026-12-27T14:23:25.345Z"
 status: "active"
 ---
 

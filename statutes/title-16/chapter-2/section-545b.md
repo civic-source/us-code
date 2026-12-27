@@ -3,9 +3,9 @@ title: "Section 545b - Opal Creek Wilderness and Scenic Recreation Area"
 usc_title: 16
 usc_section: "545b"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 545b"
-generated_at: "2026-12-27T14:22:04.865Z"
+generated_at: "2026-12-27T14:23:27.035Z"
 status: "active"
 ---
 

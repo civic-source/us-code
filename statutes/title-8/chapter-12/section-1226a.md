@@ -3,9 +3,9 @@ title: "Section 1226a - Mandatory detention of suspected terrorists; habeas corp
 usc_title: 8
 usc_section: "1226a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1226a"
-generated_at: "2026-12-27T14:21:50.397Z"
+generated_at: "2026-12-27T14:23:10.223Z"
 status: "active"
 ---
 

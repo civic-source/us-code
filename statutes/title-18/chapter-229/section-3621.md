@@ -3,9 +3,9 @@ title: "Section 3621 - Imprisonment of a convicted person"
 usc_title: 18
 usc_section: "3621"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3621"
-generated_at: "2026-12-27T14:22:01.850Z"
+generated_at: "2026-12-27T14:23:24.129Z"
 status: "active"
 ---
 

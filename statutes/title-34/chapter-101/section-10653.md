@@ -3,9 +3,9 @@ title: "Section 10653 - Creation of a TBI and PTSD training for first responders
 usc_title: 34
 usc_section: "10653"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10653"
-generated_at: "2026-12-27T14:22:20.070Z"
+generated_at: "2026-12-27T14:23:40.840Z"
 status: "active"
 ---
 

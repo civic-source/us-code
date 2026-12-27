@@ -3,9 +3,9 @@ title: "Section 11242 - Grants for technical assistance and training"
 usc_title: 34
 usc_section: "11242"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 11242"
-generated_at: "2026-12-27T14:22:20.089Z"
+generated_at: "2026-12-27T14:23:40.860Z"
 status: "active"
 ---
 

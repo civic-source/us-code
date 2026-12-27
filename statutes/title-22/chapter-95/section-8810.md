@@ -3,9 +3,9 @@ title: "Section 8810 - Applicability to certain natural gas projects"
 usc_title: 22
 usc_section: "8810"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8810"
-generated_at: "2026-12-27T14:22:10.339Z"
+generated_at: "2026-12-27T14:23:31.737Z"
 status: "active"
 ---
 

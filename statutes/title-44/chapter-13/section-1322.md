@@ -3,9 +3,9 @@ title: "Section 1322 - Immigration and Naturalization Service: report"
 usc_title: 44
 usc_section: "1322"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1322"
-generated_at: "2026-12-27T14:22:29.482Z"
+generated_at: "2026-12-27T14:23:55.232Z"
 status: "active"
 ---
 

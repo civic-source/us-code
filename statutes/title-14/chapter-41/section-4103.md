@@ -3,9 +3,9 @@ title: "Section 4103 - Limitation on rights of members of the Auxiliary and temp
 usc_title: 14
 usc_section: "4103"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 4103"
-generated_at: "2026-12-27T14:21:55.448Z"
+generated_at: "2026-12-27T14:23:17.858Z"
 status: "active"
 ---
 

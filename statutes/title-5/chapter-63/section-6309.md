@@ -3,9 +3,9 @@ title: "Section 6309 - Repealed. Pub. L. 94–183, § 2(26), Dec. 31, 1975, 89 S
 usc_title: 5
 usc_section: "6309"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6309"
-generated_at: "2026-12-27T14:21:46.305Z"
+generated_at: "2026-12-27T14:23:08.508Z"
 status: "repealed"
 ---
 

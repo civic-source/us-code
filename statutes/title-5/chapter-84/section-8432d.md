@@ -3,9 +3,9 @@ title: "Section 8432d - Qualified Roth contribution program"
 usc_title: 5
 usc_section: "8432d"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8432d"
-generated_at: "2026-12-27T14:21:46.412Z"
+generated_at: "2026-12-27T14:23:08.615Z"
 status: "active"
 ---
 

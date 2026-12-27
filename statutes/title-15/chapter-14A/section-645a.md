@@ -3,9 +3,9 @@ title: "Section 645a - Annual report on suspensions and debarments proposed by S
 usc_title: 15
 usc_section: "645a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 645a"
-generated_at: "2026-12-27T14:21:58.516Z"
+generated_at: "2026-12-27T14:23:20.754Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 422f - Proposals for projects previously authorized; waiver of r
 usc_title: 43
 usc_section: "422f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 422f"
-generated_at: "2026-12-27T14:22:28.950Z"
+generated_at: "2026-12-27T14:23:55.721Z"
 status: "active"
 ---
 

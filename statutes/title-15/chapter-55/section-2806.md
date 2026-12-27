@@ -3,9 +3,9 @@ title: "Section 2806 - Relationship of statutory provisions to State and local l
 usc_title: 15
 usc_section: "2806"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2806"
-generated_at: "2026-12-27T14:21:58.738Z"
+generated_at: "2026-12-27T14:23:20.986Z"
 status: "active"
 ---
 

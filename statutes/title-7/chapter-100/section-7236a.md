@@ -3,9 +3,9 @@ title: "Section 7236a - Special competitive provisions for extra long staple cot
 usc_title: 7
 usc_section: "7236a"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7236a"
-generated_at: "2026-12-27T14:21:49.661Z"
+generated_at: "2026-12-27T14:23:15.956Z"
 status: "active"
 ---
 

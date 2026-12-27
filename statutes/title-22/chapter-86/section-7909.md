@@ -3,9 +3,9 @@ title: "Section 7909 - Authorization for the Clean Technology Fund"
 usc_title: 22
 usc_section: "7909"
 chapter: 86
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7909"
-generated_at: "2026-12-27T14:22:10.309Z"
+generated_at: "2026-12-27T14:23:31.705Z"
 status: "active"
 ---
 

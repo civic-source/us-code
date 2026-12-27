@@ -3,9 +3,9 @@ title: "Section 2747 - Awards and insignia for excellence in service or conduct"
 usc_title: 14
 usc_section: "2747"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2747"
-generated_at: "2026-12-27T14:21:55.433Z"
+generated_at: "2026-12-27T14:23:17.845Z"
 status: "active"
 ---
 

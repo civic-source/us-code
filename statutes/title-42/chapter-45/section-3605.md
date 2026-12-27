@@ -3,9 +3,9 @@ title: "Section 3605 - Discrimination in residential real estate-related transac
 usc_title: 42
 usc_section: "3605"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3605"
-generated_at: "2026-12-27T14:22:35.700Z"
+generated_at: "2026-12-27T14:23:53.583Z"
 status: "active"
 ---
 

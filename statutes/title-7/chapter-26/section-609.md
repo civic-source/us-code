@@ -3,9 +3,9 @@ title: "Section 609 - Processing tax; methods of computation; rate; what constit
 usc_title: 7
 usc_section: "609"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 609"
-generated_at: "2026-12-27T14:21:49.271Z"
+generated_at: "2026-12-27T14:23:15.563Z"
 status: "active"
 ---
 

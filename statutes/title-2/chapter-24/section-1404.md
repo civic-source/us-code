@@ -3,9 +3,9 @@ title: "Section 1404 - Repealed. Pub. L. 115–397, title I, § 101(c)(1), Dec. 
 usc_title: 2
 usc_section: "1404"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1404"
-generated_at: "2026-12-27T14:21:45.129Z"
+generated_at: "2026-12-27T14:23:07.351Z"
 status: "repealed"
 ---
 

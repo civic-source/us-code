@@ -3,9 +3,9 @@ title: "Section 5508 - Officer entitled to leave; effect on pay status"
 usc_title: 5
 usc_section: "5508"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5508"
-generated_at: "2026-12-27T14:21:46.247Z"
+generated_at: "2026-12-27T14:23:08.447Z"
 status: "active"
 ---
 

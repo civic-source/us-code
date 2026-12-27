@@ -3,9 +3,9 @@ title: "Section 6804a - Availability of Federal, State, and local recreation pas
 usc_title: 16
 usc_section: "6804a"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6804a"
-generated_at: "2026-12-27T14:22:05.311Z"
+generated_at: "2026-12-27T14:23:27.464Z"
 status: "active"
 ---
 

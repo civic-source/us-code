@@ -3,9 +3,9 @@ title: "Section 2123 - Executive Director and staff of Oversight Board"
 usc_title: 48
 usc_section: "2123"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2123"
-generated_at: "2026-12-27T14:22:39.737Z"
+generated_at: "2026-12-27T14:23:57.822Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 304 - Repealed. Pub. L. 109–8, title VIII, § 802(d)(3), Apr. 
 usc_title: 11
 usc_section: "304"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 304"
-generated_at: "2026-12-27T14:21:55.681Z"
+generated_at: "2026-12-27T14:23:17.519Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 543 - Special attorneys"
 usc_title: 28
 usc_section: "543"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 543"
-generated_at: "2026-12-27T14:22:12.387Z"
+generated_at: "2026-12-27T14:23:35.232Z"
 status: "active"
 ---
 

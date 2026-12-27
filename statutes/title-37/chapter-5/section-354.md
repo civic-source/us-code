@@ -3,9 +3,9 @@ title: "Section 354 - Special pay: 15-year career status bonus for members enter
 usc_title: 37
 usc_section: "354"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 354"
-generated_at: "2026-12-27T14:22:22.077Z"
+generated_at: "2026-12-27T14:23:43.597Z"
 status: "active"
 ---
 

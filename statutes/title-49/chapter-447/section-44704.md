@@ -3,9 +3,9 @@ title: "Section 44704 - Type certificates, production certificates, airworthines
 usc_title: 49
 usc_section: "44704"
 chapter: 447
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44704"
-generated_at: "2026-12-27T14:22:41.906Z"
+generated_at: "2026-12-27T14:23:59.427Z"
 status: "active"
 ---
 

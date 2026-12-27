@@ -3,9 +3,9 @@ title: "Section 405 - Use of Department of Defense funds for United States share
 usc_title: 10
 usc_section: "405"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 405"
-generated_at: "2026-12-27T14:21:52.895Z"
+generated_at: "2026-12-27T14:23:13.094Z"
 status: "active"
 ---
 

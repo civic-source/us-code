@@ -3,9 +3,9 @@ title: "Section 5057 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 2
 usc_title: 20
 usc_section: "5057"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5057"
-generated_at: "2026-12-27T14:22:03.255Z"
+generated_at: "2026-12-27T14:23:25.415Z"
 status: "repealed"
 ---
 

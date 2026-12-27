@@ -3,9 +3,9 @@ title: "Section 7511f - NOx and VOC study"
 usc_title: 42
 usc_section: "7511f"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7511f"
-generated_at: "2026-12-27T14:22:36.045Z"
+generated_at: "2026-12-27T14:23:53.948Z"
 status: "active"
 ---
 

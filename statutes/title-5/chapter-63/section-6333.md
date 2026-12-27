@@ -3,9 +3,9 @@ title: "Section 6333 - Receipt and use of transferred leave"
 usc_title: 5
 usc_section: "6333"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6333"
-generated_at: "2026-12-27T14:21:46.309Z"
+generated_at: "2026-12-27T14:23:08.512Z"
 status: "active"
 ---
 

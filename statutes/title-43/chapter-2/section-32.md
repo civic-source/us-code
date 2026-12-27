@@ -3,9 +3,9 @@ title: "Section 32 - Acting Director"
 usc_title: 43
 usc_section: "32"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 32"
-generated_at: "2026-12-27T14:22:28.894Z"
+generated_at: "2026-12-27T14:23:55.680Z"
 status: "active"
 ---
 

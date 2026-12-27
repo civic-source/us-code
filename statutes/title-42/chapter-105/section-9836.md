@@ -3,9 +3,9 @@ title: "Section 9836 - Designation of Head Start agencies"
 usc_title: 42
 usc_section: "9836"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9836"
-generated_at: "2026-12-27T14:22:36.173Z"
+generated_at: "2026-12-27T14:23:54.076Z"
 status: "active"
 ---
 

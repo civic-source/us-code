@@ -3,9 +3,9 @@ title: "Section 1963 - Registration of judgments for enforcement in other distri
 usc_title: 28
 usc_section: "1963"
 chapter: 125
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1963"
-generated_at: "2026-12-27T14:22:12.465Z"
+generated_at: "2026-12-27T14:23:35.313Z"
 status: "active"
 ---
 

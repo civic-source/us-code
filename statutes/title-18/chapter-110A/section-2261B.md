@@ -3,9 +3,9 @@ title: "Section 2261B - Enhanced penalty for stalkers of children"
 usc_title: 18
 usc_section: "2261B"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2261B"
-generated_at: "2026-12-27T14:22:01.771Z"
+generated_at: "2026-12-27T14:23:24.047Z"
 status: "active"
 ---
 

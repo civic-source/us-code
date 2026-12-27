@@ -3,9 +3,9 @@ title: "Section 963 - Courts defined"
 usc_title: 28
 usc_section: "963"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 963"
-generated_at: "2026-12-27T14:22:12.420Z"
+generated_at: "2026-12-27T14:23:35.263Z"
 status: "active"
 ---
 

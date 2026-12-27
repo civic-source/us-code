@@ -3,9 +3,9 @@ title: "Section 1395fff - Prospective payment for home health services"
 usc_title: 42
 usc_section: "1395fff"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395fff"
-generated_at: "2026-12-27T14:22:35.170Z"
+generated_at: "2026-12-27T14:23:53.040Z"
 status: "active"
 ---
 

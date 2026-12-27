@@ -3,9 +3,9 @@ title: "Section 6128 - Plutonium pit production capacity"
 usc_title: 10
 usc_section: "6128"
 chapter: 602
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6128"
-generated_at: "2026-12-27T14:21:53.624Z"
+generated_at: "2026-12-27T14:23:13.852Z"
 status: "active"
 ---
 

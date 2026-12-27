@@ -3,9 +3,9 @@ title: "Section 167 - Definitions"
 usc_title: 50
 usc_section: "167"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 167"
-generated_at: "2026-12-27T14:22:38.638Z"
+generated_at: "2026-12-27T14:24:00.928Z"
 status: "active"
 ---
 

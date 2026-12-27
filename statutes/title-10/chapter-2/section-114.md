@@ -3,9 +3,9 @@ title: "Section 114 - Annual authorization of appropriations"
 usc_title: 10
 usc_section: "114"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 114"
-generated_at: "2026-12-27T14:21:52.781Z"
+generated_at: "2026-12-27T14:23:12.985Z"
 status: "active"
 ---
 

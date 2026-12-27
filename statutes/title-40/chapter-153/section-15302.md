@@ -3,9 +3,9 @@ title: "Section 15302 - Decisions"
 usc_title: 40
 usc_section: "15302"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15302"
-generated_at: "2026-12-27T14:22:24.640Z"
+generated_at: "2026-12-27T14:23:45.761Z"
 status: "active"
 ---
 

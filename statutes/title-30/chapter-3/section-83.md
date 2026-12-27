@@ -3,9 +3,9 @@ title: "Section 83 - Homestead or desert-land and other entries"
 usc_title: 30
 usc_section: "83"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 83"
-generated_at: "2026-12-27T14:22:11.913Z"
+generated_at: "2026-12-27T14:23:33.968Z"
 status: "active"
 ---
 

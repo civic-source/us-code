@@ -3,9 +3,9 @@ title: "Section 4817 - Industrial Base Fund"
 usc_title: 10
 usc_section: "4817"
 chapter: 382
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4817"
-generated_at: "2026-12-27T14:21:53.589Z"
+generated_at: "2026-12-27T14:23:13.817Z"
 status: "active"
 ---
 

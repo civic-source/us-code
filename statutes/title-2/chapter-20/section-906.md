@@ -3,9 +3,9 @@ title: "Section 906 - General and special sequestration rules"
 usc_title: 2
 usc_section: "906"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 906"
-generated_at: "2026-12-27T14:21:45.112Z"
+generated_at: "2026-12-27T14:23:07.333Z"
 status: "active"
 ---
 

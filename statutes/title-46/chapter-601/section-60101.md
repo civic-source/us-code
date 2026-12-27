@@ -3,9 +3,9 @@ title: "Section 60101 - Boarding arriving vessels before inspection"
 usc_title: 46
 usc_section: "60101"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 60101"
-generated_at: "2026-12-27T14:22:40.343Z"
+generated_at: "2026-12-27T14:24:00.210Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3806 - Collection of civil penalties and assessments"
 usc_title: 31
 usc_section: "3806"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3806"
-generated_at: "2026-12-27T14:22:18.772Z"
+generated_at: "2026-12-27T14:23:42.199Z"
 status: "active"
 ---
 

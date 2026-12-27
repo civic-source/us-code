@@ -3,9 +3,9 @@ title: "Section 12622 - Annual report"
 usc_title: 34
 usc_section: "12622"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12622"
-generated_at: "2026-12-27T14:22:20.124Z"
+generated_at: "2026-12-27T14:23:40.896Z"
 status: "active"
 ---
 

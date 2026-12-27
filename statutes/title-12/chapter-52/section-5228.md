@@ -3,9 +3,9 @@ title: "Section 5228 - Funding"
 usc_title: 12
 usc_section: "5228"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5228"
-generated_at: "2026-12-27T14:21:57.162Z"
+generated_at: "2026-12-27T14:23:19.266Z"
 status: "active"
 ---
 

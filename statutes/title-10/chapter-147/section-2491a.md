@@ -3,9 +3,9 @@ title: "Section 2491a - Department of Defense golf courses: limitation on use of
 usc_title: 10
 usc_section: "2491a"
 chapter: 147
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2491a"
-generated_at: "2026-12-27T14:21:53.350Z"
+generated_at: "2026-12-27T14:23:13.573Z"
 status: "active"
 ---
 

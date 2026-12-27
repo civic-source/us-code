@@ -3,9 +3,9 @@ title: "Section 136x - Severability"
 usc_title: 7
 usc_section: "136x"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 136x"
-generated_at: "2026-12-27T14:21:49.225Z"
+generated_at: "2026-12-27T14:23:15.517Z"
 status: "active"
 ---
 

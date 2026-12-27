@@ -3,9 +3,9 @@ title: "Section 6714 - Compliance agreements"
 usc_title: 31
 usc_section: "6714"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6714"
-generated_at: "2026-12-27T14:22:18.833Z"
+generated_at: "2026-12-27T14:23:42.263Z"
 status: "active"
 ---
 

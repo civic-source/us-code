@@ -3,9 +3,9 @@ title: "Section 3001 - Purposes"
 usc_title: 19
 usc_section: "3001"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3001"
-generated_at: "2026-12-27T14:22:01.002Z"
+generated_at: "2026-12-27T14:23:23.355Z"
 status: "active"
 ---
 

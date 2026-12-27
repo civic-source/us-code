@@ -3,9 +3,9 @@ title: "Section 1155 - Statement of benefits"
 usc_title: 10
 usc_section: "1155"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1155"
-generated_at: "2026-12-27T14:21:53.130Z"
+generated_at: "2026-12-27T14:23:13.344Z"
 status: "active"
 ---
 

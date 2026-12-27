@@ -3,9 +3,9 @@ title: "Section 2313a - Engineering and environmental innovations of national si
 usc_title: 33
 usc_section: "2313a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2313a"
-generated_at: "2026-12-27T14:22:19.599Z"
+generated_at: "2026-12-27T14:23:41.672Z"
 status: "active"
 ---
 

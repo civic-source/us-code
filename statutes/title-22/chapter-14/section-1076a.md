@@ -3,9 +3,9 @@ title: "Section 1076a - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 1
 usc_title: 22
 usc_section: "1076a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1076a"
-generated_at: "2026-12-27T14:22:09.849Z"
+generated_at: "2026-12-27T14:23:31.211Z"
 status: "repealed"
 ---
 

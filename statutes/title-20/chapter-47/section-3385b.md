@@ -3,9 +3,9 @@ title: "Section 3385b - Repealed. Pub. L. 100–297, title V, § 5352(4), Apr. 2
 usc_title: 20
 usc_section: "3385b"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3385b"
-generated_at: "2026-12-27T14:22:03.218Z"
+generated_at: "2026-12-27T14:23:25.380Z"
 status: "repealed"
 ---
 

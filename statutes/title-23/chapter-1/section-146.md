@@ -3,9 +3,9 @@ title: "Section 146 - Carpool and vanpool projects"
 usc_title: 23
 usc_section: "146"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 146"
-generated_at: "2026-12-27T14:22:07.669Z"
+generated_at: "2026-12-27T14:23:29.139Z"
 status: "active"
 ---
 

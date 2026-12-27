@@ -3,9 +3,9 @@ title: "Section 1390 - Assistance to ports to reduce impacts of vessel traffic a
 usc_title: 16
 usc_section: "1390"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1390"
-generated_at: "2026-12-27T14:22:05.079Z"
+generated_at: "2026-12-27T14:23:27.254Z"
 status: "active"
 ---
 

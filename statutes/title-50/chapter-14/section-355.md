@@ -3,9 +3,9 @@ title: "Section 355 - Repealed. Aug. 9, 1955, ch. 656, title III, § 307, 69 Sta
 usc_title: 50
 usc_section: "355"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 355"
-generated_at: "2026-12-27T14:22:38.643Z"
+generated_at: "2026-12-27T14:24:00.938Z"
 status: "repealed"
 ---
 

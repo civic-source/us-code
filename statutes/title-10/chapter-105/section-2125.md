@@ -3,9 +3,9 @@ title: "Section 2125 - Members of the program: exclusion from authorized strengt
 usc_title: 10
 usc_section: "2125"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2125"
-generated_at: "2026-12-27T14:21:53.261Z"
+generated_at: "2026-12-27T14:23:13.481Z"
 status: "active"
 ---
 

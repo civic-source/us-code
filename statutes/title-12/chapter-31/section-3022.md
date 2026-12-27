@@ -3,9 +3,9 @@ title: "Section 3022 - Authorization of additional appropriations; restrictions 
 usc_title: 12
 usc_section: "3022"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3022"
-generated_at: "2026-12-27T14:21:57.087Z"
+generated_at: "2026-12-27T14:23:19.188Z"
 status: "active"
 ---
 

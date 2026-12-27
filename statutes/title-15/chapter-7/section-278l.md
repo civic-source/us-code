@@ -3,9 +3,9 @@ title: "Section 278l - Assistance to State technology programs"
 usc_title: 15
 usc_section: "278l"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 278l"
-generated_at: "2026-12-27T14:21:58.435Z"
+generated_at: "2026-12-27T14:23:20.668Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7486 - Academy of Health Sciences: admission of civilians in phy
 usc_title: 10
 usc_section: "7486"
 chapter: 757
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7486"
-generated_at: "2026-12-27T14:21:53.684Z"
+generated_at: "2026-12-27T14:23:13.914Z"
 status: "active"
 ---
 

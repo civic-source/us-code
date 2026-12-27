@@ -3,9 +3,9 @@ title: "Section 2524a - Repealed. Pub. L. 111–84, div. C, title XXXI, § 3113(
 usc_title: 50
 usc_section: "2524a"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2524a"
-generated_at: "2026-12-27T14:22:38.764Z"
+generated_at: "2026-12-27T14:24:01.048Z"
 status: "repealed"
 ---
 

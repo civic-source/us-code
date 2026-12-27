@@ -3,9 +3,9 @@ title: "Section 328a - Active Guard and Reserve duty: State disaster response du
 usc_title: 32
 usc_section: "328a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 328a"
-generated_at: "2026-12-27T14:22:18.275Z"
+generated_at: "2026-12-27T14:23:40.416Z"
 status: "active"
 ---
 

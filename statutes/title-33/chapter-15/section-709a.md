@@ -3,9 +3,9 @@ title: "Section 709a - Information on floods and flood damage"
 usc_title: 33
 usc_section: "709a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 709a"
-generated_at: "2026-12-27T14:22:19.433Z"
+generated_at: "2026-12-27T14:23:41.518Z"
 status: "active"
 ---
 

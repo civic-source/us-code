@@ -3,9 +3,9 @@ title: "Section 137 - Adoption assistance programs"
 usc_title: 26
 usc_section: "137"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 137"
-generated_at: "2026-12-27T14:22:15.843Z"
+generated_at: "2026-12-27T14:23:37.774Z"
 status: "active"
 ---
 

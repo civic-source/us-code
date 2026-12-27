@@ -3,9 +3,9 @@ title: "Section 172 - Tenure and salaries of judges"
 usc_title: 28
 usc_section: "172"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 172"
-generated_at: "2026-12-27T14:22:12.346Z"
+generated_at: "2026-12-27T14:23:35.188Z"
 status: "active"
 ---
 

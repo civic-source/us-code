@@ -3,9 +3,9 @@ title: "Section 4665 - Transferred"
 usc_title: 20
 usc_section: "4665"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4665"
-generated_at: "2026-12-27T14:22:03.253Z"
+generated_at: "2026-12-27T14:23:25.413Z"
 status: "transferred"
 ---
 

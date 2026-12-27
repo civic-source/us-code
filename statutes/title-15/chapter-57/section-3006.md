@@ -3,9 +3,9 @@ title: "Section 3006 - Civil action"
 usc_title: 15
 usc_section: "3006"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3006"
-generated_at: "2026-12-27T14:21:58.741Z"
+generated_at: "2026-12-27T14:23:20.990Z"
 status: "active"
 ---
 

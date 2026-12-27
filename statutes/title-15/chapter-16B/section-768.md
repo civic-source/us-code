@@ -3,9 +3,9 @@ title: "Section 768 - Repealed. Pub. L. 95–91, title VII, § 709(a)(1), Aug. 4
 usc_title: 15
 usc_section: "768"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 768"
-generated_at: "2026-12-27T14:21:58.571Z"
+generated_at: "2026-12-27T14:23:20.813Z"
 status: "repealed"
 ---
 

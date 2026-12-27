@@ -3,9 +3,9 @@ title: "Section 296j - Advanced education nursing grants"
 usc_title: 42
 usc_section: "296j"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 296j"
-generated_at: "2026-12-27T14:22:34.388Z"
+generated_at: "2026-12-27T14:23:52.258Z"
 status: "active"
 ---
 

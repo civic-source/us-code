@@ -3,9 +3,9 @@ title: "Section 3032k - Community innovations for aging in place"
 usc_title: 42
 usc_section: "3032k"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3032k"
-generated_at: "2026-12-27T14:22:35.655Z"
+generated_at: "2026-12-27T14:23:53.534Z"
 status: "active"
 ---
 

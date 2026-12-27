@@ -3,9 +3,9 @@ title: "Section 9705 - Transfers"
 usc_title: 26
 usc_section: "9705"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9705"
-generated_at: "2026-12-27T14:22:16.879Z"
+generated_at: "2026-12-27T14:23:38.776Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 171 - Armed Forces Policy Council"
 usc_title: 10
 usc_section: "171"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 171"
-generated_at: "2026-12-27T14:21:52.827Z"
+generated_at: "2026-12-27T14:23:13.034Z"
 status: "active"
 ---
 

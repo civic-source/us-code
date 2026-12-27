@@ -3,9 +3,9 @@ title: "Section 1205 - Transmittal of information to Congress"
 usc_title: 5
 usc_section: "1205"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1205"
-generated_at: "2026-12-27T14:21:46.119Z"
+generated_at: "2026-12-27T14:23:08.311Z"
 status: "active"
 ---
 

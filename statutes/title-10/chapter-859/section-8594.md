@@ -3,9 +3,9 @@ title: "Section 8594 - Marine Corps University: acceptance of grants for faculty
 usc_title: 10
 usc_section: "8594"
 chapter: 859
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8594"
-generated_at: "2026-12-27T14:21:53.759Z"
+generated_at: "2026-12-27T14:23:13.991Z"
 status: "active"
 ---
 

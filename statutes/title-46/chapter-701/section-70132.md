@@ -3,9 +3,9 @@ title: "Section 70132 - Credentialing standards, training, and certification for
 usc_title: 46
 usc_section: "70132"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70132"
-generated_at: "2026-12-27T14:22:40.362Z"
+generated_at: "2026-12-27T14:24:00.232Z"
 status: "active"
 ---
 

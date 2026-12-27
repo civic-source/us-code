@@ -3,9 +3,9 @@ title: "Section 2907 - Operation of branch facilities by minorities and women"
 usc_title: 12
 usc_section: "2907"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2907"
-generated_at: "2026-12-27T14:21:57.085Z"
+generated_at: "2026-12-27T14:23:19.186Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 53a - Additional portion of Benton Harbor Canal, abandoned as na
 usc_title: 33
 usc_section: "53a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 53a"
-generated_at: "2026-12-27T14:22:19.369Z"
+generated_at: "2026-12-27T14:23:41.452Z"
 status: "active"
 ---
 

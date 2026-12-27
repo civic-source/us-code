@@ -3,9 +3,9 @@ title: "Section 971 - C–TPAT program management"
 usc_title: 6
 usc_section: "971"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 971"
-generated_at: "2026-12-27T14:21:48.026Z"
+generated_at: "2026-12-27T14:23:10.666Z"
 status: "active"
 ---
 

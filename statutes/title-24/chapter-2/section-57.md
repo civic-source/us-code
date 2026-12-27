@@ -3,9 +3,9 @@ title: "Section 57 - Repealed. Pub. L. 101–189, div. A, title III, § 347(2), 
 usc_title: 24
 usc_section: "57"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 57"
-generated_at: "2026-12-27T14:22:06.643Z"
+generated_at: "2026-12-27T14:23:28.803Z"
 status: "repealed"
 ---
 

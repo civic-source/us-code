@@ -3,9 +3,9 @@ title: "Section 67 - 2-percent floor on miscellaneous itemized deductions"
 usc_title: 26
 usc_section: "67"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 67"
-generated_at: "2026-12-27T14:22:15.796Z"
+generated_at: "2026-12-27T14:23:37.727Z"
 status: "active"
 ---
 

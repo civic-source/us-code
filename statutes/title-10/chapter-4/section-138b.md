@@ -3,9 +3,9 @@ title: "Section 138b - Repealed. Pub. L. 113–291, div. A, title IX, § 901(h)(
 usc_title: 10
 usc_section: "138b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 138b"
-generated_at: "2026-12-27T14:21:52.810Z"
+generated_at: "2026-12-27T14:23:13.018Z"
 status: "repealed"
 ---
 

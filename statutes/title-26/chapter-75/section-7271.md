@@ -3,9 +3,9 @@ title: "Section 7271 - Penalties for offenses relating to stamps"
 usc_title: 26
 usc_section: "7271"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7271"
-generated_at: "2026-12-27T14:22:16.795Z"
+generated_at: "2026-12-27T14:23:38.692Z"
 status: "active"
 ---
 

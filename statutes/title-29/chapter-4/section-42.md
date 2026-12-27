@@ -3,9 +3,9 @@ title: "Section 42 - Repealed. Pub. L. 90–391, § 13, July 7, 1968, 82 Stat. 3
 usc_title: 29
 usc_section: "42"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 42"
-generated_at: "2026-12-27T14:22:13.177Z"
+generated_at: "2026-12-27T14:23:34.563Z"
 status: "repealed"
 ---
 

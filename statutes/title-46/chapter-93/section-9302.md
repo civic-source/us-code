@@ -3,9 +3,9 @@ title: "Section 9302 - Great Lakes pilots required"
 usc_title: 46
 usc_section: "9302"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 9302"
-generated_at: "2026-12-27T14:22:40.206Z"
+generated_at: "2026-12-27T14:24:00.069Z"
 status: "active"
 ---
 

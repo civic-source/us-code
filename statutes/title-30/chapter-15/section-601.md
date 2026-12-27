@@ -3,9 +3,9 @@ title: "Section 601 - Rules and regulations governing disposal of materials; pay
 usc_title: 30
 usc_section: "601"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 601"
-generated_at: "2026-12-27T14:22:11.933Z"
+generated_at: "2026-12-27T14:23:33.997Z"
 status: "active"
 ---
 

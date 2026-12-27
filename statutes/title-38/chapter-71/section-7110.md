@@ -3,9 +3,9 @@ title: "Section 7110 - Repealed. Pub. L. 103–271, § 7(b)(2), July 1, 1994, 10
 usc_title: 38
 usc_section: "7110"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7110"
-generated_at: "2026-12-27T14:22:23.337Z"
+generated_at: "2026-12-27T14:23:44.761Z"
 status: "repealed"
 ---
 

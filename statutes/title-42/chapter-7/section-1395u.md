@@ -3,9 +3,9 @@ title: "Section 1395u - Provisions relating to the administration of part B"
 usc_title: 42
 usc_section: "1395u"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395u"
-generated_at: "2026-12-27T14:22:34.944Z"
+generated_at: "2026-12-27T14:23:52.816Z"
 status: "active"
 ---
 

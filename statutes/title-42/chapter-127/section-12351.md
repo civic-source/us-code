@@ -3,9 +3,9 @@ title: "Section 12351 - Findings and purpose"
 usc_title: 42
 usc_section: "12351"
 chapter: 127
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12351"
-generated_at: "2026-12-27T14:22:36.276Z"
+generated_at: "2026-12-27T14:23:54.181Z"
 status: "active"
 ---
 

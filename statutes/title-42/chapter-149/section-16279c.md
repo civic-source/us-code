@@ -3,9 +3,9 @@ title: "Section 16279c - Organization and administration of programs"
 usc_title: 42
 usc_section: "16279c"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16279c"
-generated_at: "2026-12-27T14:22:36.412Z"
+generated_at: "2026-12-27T14:23:54.318Z"
 status: "active"
 ---
 

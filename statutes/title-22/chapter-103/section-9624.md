@@ -3,9 +3,9 @@ title: "Section 9624 - Termination"
 usc_title: 22
 usc_section: "9624"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9624"
-generated_at: "2026-12-27T14:22:10.370Z"
+generated_at: "2026-12-27T14:23:31.770Z"
 status: "active"
 ---
 

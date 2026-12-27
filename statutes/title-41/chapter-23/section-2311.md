@@ -3,9 +3,9 @@ title: "Section 2311 - Enhanced transparency on interagency contracting and othe
 usc_title: 41
 usc_section: "2311"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2311"
-generated_at: "2026-12-27T14:22:28.294Z"
+generated_at: "2026-12-27T14:23:54.672Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20903 - Reports not evidence in civil actions for damages"
 usc_title: 49
 usc_section: "20903"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20903"
-generated_at: "2026-12-27T14:22:41.652Z"
+generated_at: "2026-12-27T14:23:59.169Z"
 status: "active"
 ---
 

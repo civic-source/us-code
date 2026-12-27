@@ -3,9 +3,9 @@ title: "Section 2614 - Prohibited acts"
 usc_title: 15
 usc_section: "2614"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2614"
-generated_at: "2026-12-27T14:21:58.724Z"
+generated_at: "2026-12-27T14:23:20.973Z"
 status: "active"
 ---
 

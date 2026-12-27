@@ -3,9 +3,9 @@ title: "Section 2562 - Presumption of validity; defenses"
 usc_title: 7
 usc_section: "2562"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2562"
-generated_at: "2026-12-27T14:21:49.546Z"
+generated_at: "2026-12-27T14:23:15.840Z"
 status: "active"
 ---
 

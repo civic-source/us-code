@@ -3,9 +3,9 @@ title: "Section 2114 - Administration"
 usc_title: 16
 usc_section: "2114"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2114"
-generated_at: "2026-12-27T14:22:05.188Z"
+generated_at: "2026-12-27T14:23:27.345Z"
 status: "active"
 ---
 

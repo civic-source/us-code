@@ -3,9 +3,9 @@ title: "Section 3422 - Participation of United States personnel in the Multinati
 usc_title: 22
 usc_section: "3422"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3422"
-generated_at: "2026-12-27T14:22:10.137Z"
+generated_at: "2026-12-27T14:23:31.531Z"
 status: "active"
 ---
 

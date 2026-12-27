@@ -3,9 +3,9 @@ title: "Section 14001 - Applicability of this part"
 usc_title: 10
 usc_section: "14001"
 chapter: 1401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14001"
-generated_at: "2026-12-27T14:21:53.904Z"
+generated_at: "2026-12-27T14:23:14.137Z"
 status: "active"
 ---
 

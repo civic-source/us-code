@@ -3,9 +3,9 @@ title: "Section 4042 - Office of Special Trustee for American Indians"
 usc_title: 25
 usc_section: "4042"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4042"
-generated_at: "2026-12-27T14:22:07.282Z"
+generated_at: "2026-12-27T14:23:29.792Z"
 status: "active"
 ---
 

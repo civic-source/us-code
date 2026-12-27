@@ -3,9 +3,9 @@ title: "Section 2353 - Repealed. Pub. L. 97–35, title XXV, § 2526, Aug. 13, 1
 usc_title: 19
 usc_section: "2353"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2353"
-generated_at: "2026-12-27T14:22:00.955Z"
+generated_at: "2026-12-27T14:23:23.306Z"
 status: "repealed"
 ---
 

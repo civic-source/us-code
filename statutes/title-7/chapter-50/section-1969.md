@@ -3,9 +3,9 @@ title: "Section 1969 - Repealed. Pub. L. 93–24, § 1, Apr. 20, 1973, 87 Stat. 
 usc_title: 7
 usc_section: "1969"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1969"
-generated_at: "2026-12-27T14:21:49.442Z"
+generated_at: "2026-12-27T14:23:15.736Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3628 - Repealed. Pub. L. 109–435, title II, § 201(b), Dec. 20
 usc_title: 39
 usc_section: "3628"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3628"
-generated_at: "2026-12-27T14:22:24.280Z"
+generated_at: "2026-12-27T14:23:45.444Z"
 status: "repealed"
 ---
 

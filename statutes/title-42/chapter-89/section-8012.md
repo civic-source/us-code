@@ -3,9 +3,9 @@ title: "Section 8012 - Hope for elderly independence"
 usc_title: 42
 usc_section: "8012"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8012"
-generated_at: "2026-12-27T14:22:36.097Z"
+generated_at: "2026-12-27T14:23:53.998Z"
 status: "active"
 ---
 

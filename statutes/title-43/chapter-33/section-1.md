@@ -3,9 +3,9 @@ title: "Section 1 - Alaska Native Vietnam era veterans land allotment"
 usc_title: 43
 usc_section: "1"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-27T14:22:29.050Z"
+generated_at: "2026-12-27T14:23:55.820Z"
 status: "active"
 ---
 

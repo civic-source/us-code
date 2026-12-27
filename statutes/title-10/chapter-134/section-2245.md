@@ -3,9 +3,9 @@ title: "Section 2245 - Use of aircraft for proficiency flying: limitation"
 usc_title: 10
 usc_section: "2245"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2245"
-generated_at: "2026-12-27T14:21:53.304Z"
+generated_at: "2026-12-27T14:23:13.527Z"
 status: "active"
 ---
 

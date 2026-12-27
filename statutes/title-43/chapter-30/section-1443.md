@@ -3,9 +3,9 @@ title: "Section 1443 - Cancellation of leases of public lands used as airports m
 usc_title: 43
 usc_section: "1443"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1443"
-generated_at: "2026-12-27T14:22:29.014Z"
+generated_at: "2026-12-27T14:23:55.786Z"
 status: "active"
 ---
 

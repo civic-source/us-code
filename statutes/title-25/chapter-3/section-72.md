@@ -3,9 +3,9 @@ title: "Section 72 - Repealed. Pub. L. 117–317, § 2(1), Dec. 27, 2022, 136 St
 usc_title: 25
 usc_section: "72"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 72"
-generated_at: "2026-12-27T14:22:07.116Z"
+generated_at: "2026-12-27T14:23:29.628Z"
 status: "repealed"
 ---
 

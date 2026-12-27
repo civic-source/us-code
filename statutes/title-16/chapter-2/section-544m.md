@@ -3,9 +3,9 @@ title: "Section 544m - Enforcement"
 usc_title: 16
 usc_section: "544m"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 544m"
-generated_at: "2026-12-27T14:22:04.864Z"
+generated_at: "2026-12-27T14:23:27.034Z"
 status: "active"
 ---
 

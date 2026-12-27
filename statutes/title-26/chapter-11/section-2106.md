@@ -3,9 +3,9 @@ title: "Section 2106 - Taxable estate"
 usc_title: 26
 usc_section: "2106"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2106"
-generated_at: "2026-12-27T14:22:16.423Z"
+generated_at: "2026-12-27T14:23:38.324Z"
 status: "active"
 ---
 

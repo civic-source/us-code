@@ -3,9 +3,9 @@ title: "Section 3904a - Additional reserve requirements"
 usc_title: 12
 usc_section: "3904a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3904a"
-generated_at: "2026-12-27T14:21:57.107Z"
+generated_at: "2026-12-27T14:23:19.210Z"
 status: "active"
 ---
 

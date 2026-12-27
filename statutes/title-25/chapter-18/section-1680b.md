@@ -3,9 +3,9 @@ title: "Section 1680b - National Health Service Corps"
 usc_title: 25
 usc_section: "1680b"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1680b"
-generated_at: "2026-12-27T14:22:07.211Z"
+generated_at: "2026-12-27T14:23:29.724Z"
 status: "active"
 ---
 

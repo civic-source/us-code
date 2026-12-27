@@ -3,9 +3,9 @@ title: "Section 71 - Future treaties with Indian tribes"
 usc_title: 25
 usc_section: "71"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 71"
-generated_at: "2026-12-27T14:22:07.116Z"
+generated_at: "2026-12-27T14:23:29.628Z"
 status: "active"
 ---
 

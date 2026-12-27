@@ -3,9 +3,9 @@ title: "Section 3255 - Restrictions on lobbying activities"
 usc_title: 29
 usc_section: "3255"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3255"
-generated_at: "2026-12-27T14:22:13.439Z"
+generated_at: "2026-12-27T14:23:34.792Z"
 status: "active"
 ---
 

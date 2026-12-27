@@ -3,9 +3,9 @@ title: "Section 1465 - Congressional findings and declaration of purposes"
 usc_title: 22
 usc_section: "1465"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1465"
-generated_at: "2026-12-27T14:22:09.862Z"
+generated_at: "2026-12-27T14:23:31.222Z"
 status: "active"
 ---
 

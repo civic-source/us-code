@@ -3,9 +3,9 @@ title: "Section 3902 - Definitions"
 usc_title: 16
 usc_section: "3902"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3902"
-generated_at: "2026-12-27T14:22:05.257Z"
+generated_at: "2026-12-27T14:23:27.411Z"
 status: "active"
 ---
 

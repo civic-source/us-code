@@ -3,9 +3,9 @@ title: "Section 203 - Federal lands transportation program"
 usc_title: 23
 usc_section: "203"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 203"
-generated_at: "2026-12-27T14:22:07.690Z"
+generated_at: "2026-12-27T14:23:29.162Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 920a - Art. 120a. Mails: deposit of obscene matter"
 usc_title: 10
 usc_section: "920a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 920a"
-generated_at: "2026-12-27T14:21:53.010Z"
+generated_at: "2026-12-27T14:23:13.221Z"
 status: "active"
 ---
 

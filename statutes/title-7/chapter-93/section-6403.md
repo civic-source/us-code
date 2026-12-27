@@ -3,9 +3,9 @@ title: "Section 6403 - Authority to issue orders"
 usc_title: 7
 usc_section: "6403"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6403"
-generated_at: "2026-12-27T14:21:49.633Z"
+generated_at: "2026-12-27T14:23:15.928Z"
 status: "active"
 ---
 

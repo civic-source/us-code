@@ -3,9 +3,9 @@ title: "Section 1c - Prevention of traumatic brain injury"
 usc_title: 42
 usc_section: "1c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1c"
-generated_at: "2026-12-27T14:22:34.150Z"
+generated_at: "2026-12-27T14:23:52.106Z"
 status: "active"
 ---
 

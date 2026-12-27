@@ -3,9 +3,9 @@ title: "Section 1201 - Kidnapping"
 usc_title: 18
 usc_section: "1201"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1201"
-generated_at: "2026-12-27T14:22:01.718Z"
+generated_at: "2026-12-27T14:23:23.992Z"
 status: "active"
 ---
 

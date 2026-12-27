@@ -3,9 +3,9 @@ title: "Section 27 - Required coverage for reconstructive surgery following mast
 usc_title: 42
 usc_section: "27"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 27"
-generated_at: "2026-12-27T14:22:34.530Z"
+generated_at: "2026-12-27T14:23:52.399Z"
 status: "active"
 ---
 

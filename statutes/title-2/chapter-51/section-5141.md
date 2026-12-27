@@ -3,9 +3,9 @@ title: "Section 5141 - Additional employees in offices of House Minority Leader,
 usc_title: 2
 usc_section: "5141"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5141"
-generated_at: "2026-12-27T14:21:45.201Z"
+generated_at: "2026-12-27T14:23:07.421Z"
 status: "active"
 ---
 

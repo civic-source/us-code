@@ -3,9 +3,9 @@ title: "Section 292g - Risk-based premiums"
 usc_title: 42
 usc_section: "292g"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 292g"
-generated_at: "2026-12-27T14:22:34.366Z"
+generated_at: "2026-12-27T14:23:52.235Z"
 status: "active"
 ---
 

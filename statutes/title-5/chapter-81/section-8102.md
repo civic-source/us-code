@@ -3,9 +3,9 @@ title: "Section 8102 - Compensation for disability or death of employee"
 usc_title: 5
 usc_section: "8102"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8102"
-generated_at: "2026-12-27T14:21:46.338Z"
+generated_at: "2026-12-27T14:23:08.541Z"
 status: "active"
 ---
 

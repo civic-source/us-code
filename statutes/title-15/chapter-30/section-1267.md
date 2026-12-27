@@ -3,9 +3,9 @@ title: "Section 1267 - Injunctions; criminal contempt; trial by court or jury"
 usc_title: 15
 usc_section: "1267"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1267"
-generated_at: "2026-12-27T14:21:58.604Z"
+generated_at: "2026-12-27T14:23:20.848Z"
 status: "active"
 ---
 

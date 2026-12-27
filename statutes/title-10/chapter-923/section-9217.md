@@ -3,9 +3,9 @@ title: "Section 9217 - Duties: chaplains; assistance required of commanding offi
 usc_title: 10
 usc_section: "9217"
 chapter: 923
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9217"
-generated_at: "2026-12-27T14:21:53.819Z"
+generated_at: "2026-12-27T14:23:14.053Z"
 status: "active"
 ---
 

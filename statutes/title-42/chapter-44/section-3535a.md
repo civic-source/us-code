@@ -3,9 +3,9 @@ title: "Section 3535a - Working capital fund"
 usc_title: 42
 usc_section: "3535a"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3535a"
-generated_at: "2026-12-27T14:22:35.696Z"
+generated_at: "2026-12-27T14:23:53.578Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1722 - Sale of public lands subject to unintentional trespass"
 usc_title: 43
 usc_section: "1722"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1722"
-generated_at: "2026-12-27T14:22:29.059Z"
+generated_at: "2026-12-27T14:23:55.829Z"
 status: "active"
 ---
 

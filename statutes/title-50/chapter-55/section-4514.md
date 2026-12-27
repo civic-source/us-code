@@ -3,9 +3,9 @@ title: "Section 4514 - Limitation on actions without congressional authorization
 usc_title: 50
 usc_section: "4514"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4514"
-generated_at: "2026-12-27T14:22:38.931Z"
+generated_at: "2026-12-27T14:24:01.212Z"
 status: "active"
 ---
 

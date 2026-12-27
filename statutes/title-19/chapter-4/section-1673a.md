@@ -3,9 +3,9 @@ title: "Section 1673a - Procedures for initiating an antidumping duty investigat
 usc_title: 19
 usc_section: "1673a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1673a"
-generated_at: "2026-12-27T14:22:00.879Z"
+generated_at: "2026-12-27T14:23:23.225Z"
 status: "active"
 ---
 

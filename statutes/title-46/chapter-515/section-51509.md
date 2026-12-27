@@ -3,9 +3,9 @@ title: "Section 51509 - Student incentive payment agreements"
 usc_title: 46
 usc_section: "51509"
 chapter: 515
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51509"
-generated_at: "2026-12-27T14:22:40.285Z"
+generated_at: "2026-12-27T14:24:00.155Z"
 status: "active"
 ---
 

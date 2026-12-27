@@ -3,9 +3,9 @@ title: "Section 10907 - Permission to make complaint"
 usc_title: 46
 usc_section: "10907"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10907"
-generated_at: "2026-12-27T14:22:40.214Z"
+generated_at: "2026-12-27T14:24:00.077Z"
 status: "active"
 ---
 

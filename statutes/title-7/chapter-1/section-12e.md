@@ -3,9 +3,9 @@ title: "Section 12e - Repealed. Pub. L. 106–554, § 1(a)(5) [title I, § 123(a
 usc_title: 7
 usc_section: "12e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 12e"
-generated_at: "2026-12-27T14:21:49.178Z"
+generated_at: "2026-12-27T14:23:15.470Z"
 status: "repealed"
 ---
 

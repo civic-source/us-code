@@ -3,9 +3,9 @@ title: "Section 9816 - Preventing surprise medical bills"
 usc_title: 26
 usc_section: "9816"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9816"
-generated_at: "2026-12-27T14:22:16.887Z"
+generated_at: "2026-12-27T14:23:38.781Z"
 status: "active"
 ---
 

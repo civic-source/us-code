@@ -3,9 +3,9 @@ title: "Section 2201 - Transfers of spoils of war"
 usc_title: 50
 usc_section: "2201"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2201"
-generated_at: "2026-12-27T14:22:38.746Z"
+generated_at: "2026-12-27T14:24:01.031Z"
 status: "active"
 ---
 

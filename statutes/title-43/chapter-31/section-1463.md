@@ -3,9 +3,9 @@ title: "Section 1463 - Disposition of receipts"
 usc_title: 43
 usc_section: "1463"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1463"
-generated_at: "2026-12-27T14:22:29.018Z"
+generated_at: "2026-12-27T14:23:55.790Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2318 - Aviation cadets; benefits"
 usc_title: 14
 usc_section: "2318"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2318"
-generated_at: "2026-12-27T14:21:55.424Z"
+generated_at: "2026-12-27T14:23:17.837Z"
 status: "active"
 ---
 

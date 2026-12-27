@@ -3,9 +3,9 @@ title: "Section 1353 - Federal purchase and disposition of oil and gas"
 usc_title: 43
 usc_section: "1353"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1353"
-generated_at: "2026-12-27T14:22:29.012Z"
+generated_at: "2026-12-27T14:23:55.784Z"
 status: "active"
 ---
 

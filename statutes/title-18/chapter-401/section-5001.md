@@ -3,9 +3,9 @@ title: "Section 5001 - Surrender to State authorities; expenses"
 usc_title: 18
 usc_section: "5001"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 5001"
-generated_at: "2026-12-27T14:22:01.875Z"
+generated_at: "2026-12-27T14:23:24.158Z"
 status: "active"
 ---
 

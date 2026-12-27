@@ -3,9 +3,9 @@ title: "Section 3742 - Trust responsibility"
 usc_title: 25
 usc_section: "3742"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3742"
-generated_at: "2026-12-27T14:22:07.279Z"
+generated_at: "2026-12-27T14:23:29.789Z"
 status: "active"
 ---
 

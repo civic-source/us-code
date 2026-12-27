@@ -3,9 +3,9 @@ title: "Section 887 - Repealed. June 21, 1955, ch. 172, § 5(1), (2), 69 Stat. 1
 usc_title: 33
 usc_section: "887"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 887"
-generated_at: "2026-12-27T14:22:19.444Z"
+generated_at: "2026-12-27T14:23:41.530Z"
 status: "repealed"
 ---
 

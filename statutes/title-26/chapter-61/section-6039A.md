@@ -3,9 +3,9 @@ title: "Section 6039A - Repealed. Pub. L. 96–223, title IV, § 401(a), Apr. 2,
 usc_title: 26
 usc_section: "6039A"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6039A"
-generated_at: "2026-12-27T14:22:16.642Z"
+generated_at: "2026-12-27T14:23:38.544Z"
 status: "repealed"
 ---
 

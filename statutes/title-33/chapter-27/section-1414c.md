@@ -3,9 +3,9 @@ title: "Section 1414c - Prohibition on disposal of sewage sludge at landfills on
 usc_title: 33
 usc_section: "1414c"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1414c"
-generated_at: "2026-12-27T14:22:19.549Z"
+generated_at: "2026-12-27T14:23:41.620Z"
 status: "active"
 ---
 

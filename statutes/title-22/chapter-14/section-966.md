@@ -3,9 +3,9 @@ title: "Section 966 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17,
 usc_title: 22
 usc_section: "966"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 966"
-generated_at: "2026-12-27T14:22:09.848Z"
+generated_at: "2026-12-27T14:23:31.210Z"
 status: "repealed"
 ---
 

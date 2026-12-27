@@ -3,9 +3,9 @@ title: "Section 1668 - Reporting duties of Governor and transfer of functions fr
 usc_title: 48
 usc_section: "1668"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1668"
-generated_at: "2026-12-27T14:22:39.671Z"
+generated_at: "2026-12-27T14:23:57.756Z"
 status: "active"
 ---
 

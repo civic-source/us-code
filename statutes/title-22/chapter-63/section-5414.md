@@ -3,9 +3,9 @@ title: "Section 5414 - Debt-for-equity swaps and other special techniques"
 usc_title: 22
 usc_section: "5414"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5414"
-generated_at: "2026-12-27T14:22:10.212Z"
+generated_at: "2026-12-27T14:23:31.610Z"
 status: "active"
 ---
 

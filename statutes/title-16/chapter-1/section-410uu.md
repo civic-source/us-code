@@ -3,9 +3,9 @@ title: "Section 410uu - Renaming"
 usc_title: 16
 usc_section: "410uu"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410uu"
-generated_at: "2026-12-27T14:22:04.683Z"
+generated_at: "2026-12-27T14:23:26.857Z"
 status: "active"
 ---
 

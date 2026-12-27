@@ -3,9 +3,9 @@ title: "Section 5725 - Secretary of State report regarding the autonomy of Hong 
 usc_title: 22
 usc_section: "5725"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5725"
-generated_at: "2026-12-27T14:22:10.223Z"
+generated_at: "2026-12-27T14:23:31.619Z"
 status: "active"
 ---
 

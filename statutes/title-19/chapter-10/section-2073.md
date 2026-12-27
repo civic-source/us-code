@@ -3,9 +3,9 @@ title: "Section 2073 - Transfer of personnel, etc., to Service"
 usc_title: 19
 usc_section: "2073"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2073"
-generated_at: "2026-12-27T14:22:00.905Z"
+generated_at: "2026-12-27T14:23:23.252Z"
 status: "active"
 ---
 

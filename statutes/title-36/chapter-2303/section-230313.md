@@ -3,9 +3,9 @@ title: "Section 230313 - Termination of existence and distribution of assets"
 usc_title: 36
 usc_section: "230313"
 chapter: 2303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 230313"
-generated_at: "2026-12-27T14:22:21.810Z"
+generated_at: "2026-12-27T14:23:45.298Z"
 status: "active"
 ---
 

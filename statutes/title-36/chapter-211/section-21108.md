@@ -3,9 +3,9 @@ title: "Section 21108 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "21108"
 chapter: 211
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21108"
-generated_at: "2026-12-27T14:22:21.694Z"
+generated_at: "2026-12-27T14:23:45.178Z"
 status: "active"
 ---
 

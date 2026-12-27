@@ -3,9 +3,9 @@ title: "Section 888 - Repealed. Pub. L. 106–185, § 2(c)(3), Apr. 25, 2000, 11
 usc_title: 21
 usc_section: "888"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 888"
-generated_at: "2026-12-27T14:22:08.420Z"
+generated_at: "2026-12-27T14:23:32.502Z"
 status: "repealed"
 ---
 

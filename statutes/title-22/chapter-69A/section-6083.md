@@ -3,9 +3,9 @@ title: "Section 6083 - Proof of ownership of claims to confiscated property"
 usc_title: 22
 usc_section: "6083"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6083"
-generated_at: "2026-12-27T14:22:10.239Z"
+generated_at: "2026-12-27T14:23:31.639Z"
 status: "active"
 ---
 

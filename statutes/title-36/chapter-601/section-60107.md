@@ -3,9 +3,9 @@ title: "Section 60107 - Restrictions"
 usc_title: 36
 usc_section: "60107"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 60107"
-generated_at: "2026-12-27T14:22:21.727Z"
+generated_at: "2026-12-27T14:23:45.212Z"
 status: "active"
 ---
 

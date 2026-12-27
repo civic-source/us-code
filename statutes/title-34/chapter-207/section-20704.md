@@ -3,9 +3,9 @@ title: "Section 20704 - Grant accountability"
 usc_title: 34
 usc_section: "20704"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20704"
-generated_at: "2026-12-27T14:22:20.143Z"
+generated_at: "2026-12-27T14:23:40.918Z"
 status: "active"
 ---
 

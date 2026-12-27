@@ -3,9 +3,9 @@ title: "Section 40725 - National Matches and small-arms firing school"
 usc_title: 36
 usc_section: "40725"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40725"
-generated_at: "2026-12-27T14:22:21.722Z"
+generated_at: "2026-12-27T14:23:45.207Z"
 status: "active"
 ---
 

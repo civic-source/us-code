@@ -3,9 +3,9 @@ title: "Section 62 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 42
 usc_section: "62"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 62"
-generated_at: "2026-12-27T14:22:33.884Z"
+generated_at: "2026-12-27T14:23:51.960Z"
 status: "repealed"
 ---
 

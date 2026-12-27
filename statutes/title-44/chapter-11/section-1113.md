@@ -3,9 +3,9 @@ title: "Section 1113 - Annual reports: exclusion of irrelevant matter"
 usc_title: 44
 usc_section: "1113"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1113"
-generated_at: "2026-12-27T14:22:29.479Z"
+generated_at: "2026-12-27T14:23:55.229Z"
 status: "active"
 ---
 

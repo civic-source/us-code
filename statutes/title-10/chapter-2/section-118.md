@@ -3,9 +3,9 @@ title: "Section 118 - Materiel readiness metrics and materiel readiness objectiv
 usc_title: 10
 usc_section: "118"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 118"
-generated_at: "2026-12-27T14:21:52.787Z"
+generated_at: "2026-12-27T14:23:12.991Z"
 status: "active"
 ---
 

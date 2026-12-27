@@ -3,9 +3,9 @@ title: "Section 938 - Claims for damage to property of the United States"
 usc_title: 14
 usc_section: "938"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 938"
-generated_at: "2026-12-27T14:21:55.398Z"
+generated_at: "2026-12-27T14:23:17.812Z"
 status: "active"
 ---
 

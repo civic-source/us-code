@@ -3,9 +3,9 @@ title: "Section 1399 - Omitted"
 usc_title: 50
 usc_section: "1399"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1399"
-generated_at: "2026-12-27T14:22:38.658Z"
+generated_at: "2026-12-27T14:24:00.951Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 313 - Federal Insurance Office"
 usc_title: 31
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 313"
-generated_at: "2026-12-27T14:22:18.652Z"
+generated_at: "2026-12-27T14:23:42.080Z"
 status: "active"
 ---
 

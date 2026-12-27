@@ -3,9 +3,9 @@ title: "Section 613 - Evaluation of temporary assistance for needy families and 
 usc_title: 42
 usc_section: "613"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 613"
-generated_at: "2026-12-27T14:22:34.676Z"
+generated_at: "2026-12-27T14:23:52.546Z"
 status: "active"
 ---
 

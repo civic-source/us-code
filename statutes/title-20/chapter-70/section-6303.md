@@ -3,9 +3,9 @@ title: "Section 6303 - School improvement"
 usc_title: 20
 usc_section: "6303"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6303"
-generated_at: "2026-12-27T14:22:03.271Z"
+generated_at: "2026-12-27T14:23:25.429Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 16132 - National grant, rebate, and loan programs"
 usc_title: 42
 usc_section: "16132"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16132"
-generated_at: "2026-12-27T14:22:36.398Z"
+generated_at: "2026-12-27T14:23:54.304Z"
 status: "active"
 ---
 

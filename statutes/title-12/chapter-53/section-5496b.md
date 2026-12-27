@@ -3,9 +3,9 @@ title: "Section 5496b - GAO study of financial regulations"
 usc_title: 12
 usc_section: "5496b"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5496b"
-generated_at: "2026-12-27T14:21:57.189Z"
+generated_at: "2026-12-27T14:23:19.293Z"
 status: "active"
 ---
 

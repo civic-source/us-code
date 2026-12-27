@@ -3,9 +3,9 @@ title: "Section 2172 - Repealed. Pub. L. 95–424, title I, § 102(g)(1)(A), Oct
 usc_title: 22
 usc_section: "2172"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2172"
-generated_at: "2026-12-27T14:22:09.941Z"
+generated_at: "2026-12-27T14:23:31.322Z"
 status: "repealed"
 ---
 

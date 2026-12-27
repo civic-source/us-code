@@ -3,9 +3,9 @@ title: "Section 1378a - Report on aliens detained"
 usc_title: 8
 usc_section: "1378a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1378a"
-generated_at: "2026-12-27T14:21:50.445Z"
+generated_at: "2026-12-27T14:23:10.268Z"
 status: "active"
 ---
 

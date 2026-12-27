@@ -3,9 +3,9 @@ title: "Section 850 - Art. 50. Admissibility of sworn testimony from records of 
 usc_title: 10
 usc_section: "850"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 850"
-generated_at: "2026-12-27T14:21:52.991Z"
+generated_at: "2026-12-27T14:23:13.199Z"
 status: "active"
 ---
 

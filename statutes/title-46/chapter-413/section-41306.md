@@ -3,9 +3,9 @@ title: "Section 41306 - Injunctive relief sought by complainants"
 usc_title: 46
 usc_section: "41306"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 41306"
-generated_at: "2026-12-27T14:22:40.257Z"
+generated_at: "2026-12-27T14:24:00.126Z"
 status: "active"
 ---
 

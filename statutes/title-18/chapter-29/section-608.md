@@ -3,9 +3,9 @@ title: "Section 608 - Absent uniformed services voters and overseas voters"
 usc_title: 18
 usc_section: "608"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 608"
-generated_at: "2026-12-27T14:22:01.661Z"
+generated_at: "2026-12-27T14:23:23.935Z"
 status: "active"
 ---
 

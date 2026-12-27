@@ -3,9 +3,9 @@ title: "Section 4226 - Repealed. Pub. L. 94–455, title XIX, § 1904(a)(4), Oct
 usc_title: 26
 usc_section: "4226"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4226"
-generated_at: "2026-12-27T14:22:16.526Z"
+generated_at: "2026-12-27T14:23:38.417Z"
 status: "repealed"
 ---
 

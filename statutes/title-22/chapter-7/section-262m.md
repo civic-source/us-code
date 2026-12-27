@@ -3,9 +3,9 @@ title: "Section 262m - Congressional findings and policies for multilateral deve
 usc_title: 22
 usc_section: "262m"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 262m"
-generated_at: "2026-12-27T14:22:09.771Z"
+generated_at: "2026-12-27T14:23:31.119Z"
 status: "active"
 ---
 

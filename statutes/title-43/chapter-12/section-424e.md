@@ -3,9 +3,9 @@ title: "Section 424e - Authority of Secretary of the Interior; rules and regulat
 usc_title: 43
 usc_section: "424e"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 424e"
-generated_at: "2026-12-27T14:22:28.952Z"
+generated_at: "2026-12-27T14:23:55.723Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 77b - Repealed. Pub. L. 89–509, pt. I, § 5, July 19, 1966, 80
 usc_title: 20
 usc_section: "77b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 77b"
-generated_at: "2026-12-27T14:22:02.903Z"
+generated_at: "2026-12-27T14:23:25.096Z"
 status: "repealed"
 ---
 

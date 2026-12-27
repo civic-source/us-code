@@ -3,9 +3,9 @@ title: "Section 3908 - Technical assistance"
 usc_title: 19
 usc_section: "3908"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3908"
-generated_at: "2026-12-27T14:22:01.080Z"
+generated_at: "2026-12-27T14:23:23.423Z"
 status: "active"
 ---
 

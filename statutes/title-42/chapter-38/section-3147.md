@@ -3,9 +3,9 @@ title: "Section 3147 - Grants for training, research, and technical assistance"
 usc_title: 42
 usc_section: "3147"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3147"
-generated_at: "2026-12-27T14:22:35.677Z"
+generated_at: "2026-12-27T14:23:53.556Z"
 status: "active"
 ---
 

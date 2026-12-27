@@ -3,9 +3,9 @@ title: "Section 3249 - Advocates for competition"
 usc_title: 10
 usc_section: "3249"
 chapter: 223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3249"
-generated_at: "2026-12-27T14:21:53.485Z"
+generated_at: "2026-12-27T14:23:13.709Z"
 status: "active"
 ---
 

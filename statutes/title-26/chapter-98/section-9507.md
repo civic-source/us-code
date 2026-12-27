@@ -3,9 +3,9 @@ title: "Section 9507 - Hazardous Substance Superfund"
 usc_title: 26
 usc_section: "9507"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9507"
-generated_at: "2026-12-27T14:22:16.875Z"
+generated_at: "2026-12-27T14:23:38.772Z"
 status: "active"
 ---
 

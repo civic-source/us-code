@@ -3,9 +3,9 @@ title: "Section 3373 - Assignment of employees to State or local governments"
 usc_title: 5
 usc_section: "3373"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3373"
-generated_at: "2026-12-27T14:21:46.168Z"
+generated_at: "2026-12-27T14:23:08.368Z"
 status: "active"
 ---
 

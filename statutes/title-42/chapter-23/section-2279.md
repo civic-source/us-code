@@ -3,9 +3,9 @@ title: "Section 2279 - Applicability of other laws"
 usc_title: 42
 usc_section: "2279"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2279"
-generated_at: "2026-12-27T14:22:35.585Z"
+generated_at: "2026-12-27T14:23:53.462Z"
 status: "active"
 ---
 

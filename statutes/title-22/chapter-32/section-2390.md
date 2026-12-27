@@ -3,9 +3,9 @@ title: "Section 2390 - Terms of detail or assignment of personnel"
 usc_title: 22
 usc_section: "2390"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2390"
-generated_at: "2026-12-27T14:22:10.008Z"
+generated_at: "2026-12-27T14:23:31.393Z"
 status: "active"
 ---
 

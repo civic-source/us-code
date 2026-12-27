@@ -3,9 +3,9 @@ title: "Section 13368 - Ownership of coalbed methane"
 usc_title: 42
 usc_section: "13368"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13368"
-generated_at: "2026-12-27T14:22:36.346Z"
+generated_at: "2026-12-27T14:23:54.251Z"
 status: "active"
 ---
 

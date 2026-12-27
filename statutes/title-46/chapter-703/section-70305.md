@@ -3,9 +3,9 @@ title: "Section 70305 - Suspension of passenger services"
 usc_title: 46
 usc_section: "70305"
 chapter: 703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70305"
-generated_at: "2026-12-27T14:22:40.362Z"
+generated_at: "2026-12-27T14:24:00.232Z"
 status: "active"
 ---
 

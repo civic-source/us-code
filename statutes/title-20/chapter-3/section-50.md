@@ -3,9 +3,9 @@ title: "Section 50 - Reception and arrangement of specimens and objects of art"
 usc_title: 20
 usc_section: "50"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 50"
-generated_at: "2026-12-27T14:22:02.888Z"
+generated_at: "2026-12-27T14:23:25.089Z"
 status: "active"
 ---
 

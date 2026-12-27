@@ -3,9 +3,9 @@ title: "Section 2566 - Hubert H. Humphrey Institute of Public Affairs; grants fo
 usc_title: 20
 usc_section: "2566"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2566"
-generated_at: "2026-12-27T14:22:03.210Z"
+generated_at: "2026-12-27T14:23:25.370Z"
 status: "active"
 ---
 

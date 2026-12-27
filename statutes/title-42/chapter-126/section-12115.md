@@ -3,9 +3,9 @@ title: "Section 12115 - Posting notices"
 usc_title: 42
 usc_section: "12115"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12115"
-generated_at: "2026-12-27T14:22:36.268Z"
+generated_at: "2026-12-27T14:23:54.172Z"
 status: "active"
 ---
 

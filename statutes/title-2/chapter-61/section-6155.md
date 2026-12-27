@@ -3,9 +3,9 @@ title: "Section 6155 - Payment of expenses of Conference of Majority and Confere
 usc_title: 2
 usc_section: "6155"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6155"
-generated_at: "2026-12-27T14:21:45.215Z"
+generated_at: "2026-12-27T14:23:07.433Z"
 status: "active"
 ---
 

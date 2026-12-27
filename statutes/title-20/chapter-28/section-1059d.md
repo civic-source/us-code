@@ -3,9 +3,9 @@ title: "Section 1059d - Alaska Native and Native Hawaiian-serving institutions"
 usc_title: 20
 usc_section: "1059d"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1059d"
-generated_at: "2026-12-27T14:22:02.974Z"
+generated_at: "2026-12-27T14:23:25.166Z"
 status: "active"
 ---
 

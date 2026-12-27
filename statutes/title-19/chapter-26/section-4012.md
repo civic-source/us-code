@@ -3,9 +3,9 @@ title: "Section 4012 - Relationship of the Agreement to United States and State 
 usc_title: 19
 usc_section: "4012"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4012"
-generated_at: "2026-12-27T14:22:01.080Z"
+generated_at: "2026-12-27T14:23:23.424Z"
 status: "active"
 ---
 

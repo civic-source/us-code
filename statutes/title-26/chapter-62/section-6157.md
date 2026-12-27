@@ -3,9 +3,9 @@ title: "Section 6157 - Payment of Federal unemployment tax on quarterly or other
 usc_title: 26
 usc_section: "6157"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6157"
-generated_at: "2026-12-27T14:22:16.687Z"
+generated_at: "2026-12-27T14:23:38.587Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 249 - Hate crime acts"
 usc_title: 18
 usc_section: "249"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 249"
-generated_at: "2026-12-27T14:22:01.647Z"
+generated_at: "2026-12-27T14:23:23.921Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6401 - Repealed. Pub. L. 99–58, title I, § 104(c)(3), July 2,
 usc_title: 42
 usc_section: "6401"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6401"
-generated_at: "2026-12-27T14:22:35.935Z"
+generated_at: "2026-12-27T14:23:53.822Z"
 status: "repealed"
 ---
 

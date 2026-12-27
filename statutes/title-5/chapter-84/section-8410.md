@@ -3,9 +3,9 @@ title: "Section 8410 - Eligibility for annuity"
 usc_title: 5
 usc_section: "8410"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8410"
-generated_at: "2026-12-27T14:21:46.402Z"
+generated_at: "2026-12-27T14:23:08.605Z"
 status: "active"
 ---
 

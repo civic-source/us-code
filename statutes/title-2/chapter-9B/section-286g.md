@@ -3,9 +3,9 @@ title: "Section 286g - Repealed. Pub. L. 104–186, title II, § 208, Aug. 20, 1
 usc_title: 2
 usc_section: "286g"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 286g"
-generated_at: "2026-12-27T14:21:45.067Z"
+generated_at: "2026-12-27T14:23:07.292Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3932 - Creation of corporations"
 usc_title: 42
 usc_section: "3932"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3932"
-generated_at: "2026-12-27T14:22:35.716Z"
+generated_at: "2026-12-27T14:23:53.596Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18043 - Funding for the territories"
 usc_title: 42
 usc_section: "18043"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18043"
-generated_at: "2026-12-27T14:22:36.478Z"
+generated_at: "2026-12-27T14:23:54.384Z"
 status: "active"
 ---
 

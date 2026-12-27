@@ -3,9 +3,9 @@ title: "Section 50111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "50111"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 50111"
-generated_at: "2026-12-27T14:22:21.725Z"
+generated_at: "2026-12-27T14:23:45.211Z"
 status: "active"
 ---
 

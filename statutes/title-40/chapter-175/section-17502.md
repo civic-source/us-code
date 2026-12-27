@@ -3,9 +3,9 @@ title: "Section 17502 - Monitoring system"
 usc_title: 40
 usc_section: "17502"
 chapter: 175
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17502"
-generated_at: "2026-12-27T14:22:24.645Z"
+generated_at: "2026-12-27T14:23:45.767Z"
 status: "active"
 ---
 

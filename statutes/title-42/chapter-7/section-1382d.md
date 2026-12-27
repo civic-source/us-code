@@ -3,9 +3,9 @@ title: "Section 1382d - Rehabilitation services for blind and disabled individua
 usc_title: 42
 usc_section: "1382d"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1382d"
-generated_at: "2026-12-27T14:22:34.842Z"
+generated_at: "2026-12-27T14:23:52.713Z"
 status: "active"
 ---
 

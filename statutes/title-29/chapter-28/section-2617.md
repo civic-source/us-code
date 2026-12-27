@@ -3,9 +3,9 @@ title: "Section 2617 - Enforcement"
 usc_title: 29
 usc_section: "2617"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 2617"
-generated_at: "2026-12-27T14:22:13.401Z"
+generated_at: "2026-12-27T14:23:34.756Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7305a - Purpose"
 usc_title: 20
 usc_section: "7305a"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7305a"
-generated_at: "2026-12-27T14:22:03.317Z"
+generated_at: "2026-12-27T14:23:25.475Z"
 status: "active"
 ---
 

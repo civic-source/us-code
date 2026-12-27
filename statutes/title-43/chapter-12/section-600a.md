@@ -3,9 +3,9 @@ title: "Section 600a - Arch Hurley Conservancy District project, New Mexico"
 usc_title: 43
 usc_section: "600a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 600a"
-generated_at: "2026-12-27T14:22:28.964Z"
+generated_at: "2026-12-27T14:23:55.735Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 346b - Consolidation of Zion National Park and Zion National Mon
 usc_title: 16
 usc_section: "346b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 346b"
-generated_at: "2026-12-27T14:22:04.644Z"
+generated_at: "2026-12-27T14:23:26.815Z"
 status: "active"
 ---
 

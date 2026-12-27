@@ -3,9 +3,9 @@ title: "Section 6718 - Investigations and reviews"
 usc_title: 31
 usc_section: "6718"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6718"
-generated_at: "2026-12-27T14:22:18.834Z"
+generated_at: "2026-12-27T14:23:42.263Z"
 status: "active"
 ---
 

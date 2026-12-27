@@ -3,9 +3,9 @@ title: "Section 804 - Project works affecting navigable waters; requirements ins
 usc_title: 16
 usc_section: "804"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 804"
-generated_at: "2026-12-27T14:22:04.961Z"
+generated_at: "2026-12-27T14:23:27.129Z"
 status: "active"
 ---
 

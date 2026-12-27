@@ -3,9 +3,9 @@ title: "Section 15942 - NEPA review"
 usc_title: 42
 usc_section: "15942"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15942"
-generated_at: "2026-12-27T14:22:36.392Z"
+generated_at: "2026-12-27T14:23:54.298Z"
 status: "active"
 ---
 

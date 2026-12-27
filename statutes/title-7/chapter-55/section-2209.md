@@ -3,9 +3,9 @@ title: "Section 2209 - Additional statement of expenditures"
 usc_title: 7
 usc_section: "2209"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2209"
-generated_at: "2026-12-27T14:21:49.528Z"
+generated_at: "2026-12-27T14:23:15.821Z"
 status: "active"
 ---
 

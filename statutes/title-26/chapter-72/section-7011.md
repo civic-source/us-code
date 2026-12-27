@@ -3,9 +3,9 @@ title: "Section 7011 - Registration—persons paying a special tax"
 usc_title: 26
 usc_section: "7011"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7011"
-generated_at: "2026-12-27T14:22:16.789Z"
+generated_at: "2026-12-27T14:23:38.686Z"
 status: "active"
 ---
 

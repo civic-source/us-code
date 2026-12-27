@@ -3,9 +3,9 @@ title: "Section 134b - Repealed. Pub. L. 111–84, div. A, title IX, § 905(a)(1
 usc_title: 10
 usc_section: "134b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 134b"
-generated_at: "2026-12-27T14:21:52.806Z"
+generated_at: "2026-12-27T14:23:13.014Z"
 status: "repealed"
 ---
 

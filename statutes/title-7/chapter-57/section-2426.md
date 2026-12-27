@@ -3,9 +3,9 @@ title: "Section 2426 - Confidential status of application"
 usc_title: 7
 usc_section: "2426"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2426"
-generated_at: "2026-12-27T14:21:49.544Z"
+generated_at: "2026-12-27T14:23:15.838Z"
 status: "active"
 ---
 

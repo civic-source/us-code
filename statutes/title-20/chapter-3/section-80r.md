@@ -3,9 +3,9 @@ title: "Section 80r - Findings"
 usc_title: 20
 usc_section: "80r"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 80r"
-generated_at: "2026-12-27T14:22:02.908Z"
+generated_at: "2026-12-27T14:23:25.101Z"
 status: "active"
 ---
 

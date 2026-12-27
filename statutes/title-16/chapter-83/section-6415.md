@@ -3,9 +3,9 @@ title: "Section 6415 - Definitions"
 usc_title: 16
 usc_section: "6415"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6415"
-generated_at: "2026-12-27T14:22:05.295Z"
+generated_at: "2026-12-27T14:23:27.448Z"
 status: "active"
 ---
 

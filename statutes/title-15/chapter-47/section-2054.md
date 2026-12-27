@@ -3,9 +3,9 @@ title: "Section 2054 - Product safety information and research"
 usc_title: 15
 usc_section: "2054"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2054"
-generated_at: "2026-12-27T14:21:58.684Z"
+generated_at: "2026-12-27T14:23:20.929Z"
 status: "active"
 ---
 

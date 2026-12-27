@@ -3,9 +3,9 @@ title: "Section 280m - Young women’s breast health awareness and support of yo
 usc_title: 42
 usc_section: "280m"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 280m"
-generated_at: "2026-12-27T14:22:34.240Z"
+generated_at: "2026-12-27T14:23:52.136Z"
 status: "active"
 ---
 

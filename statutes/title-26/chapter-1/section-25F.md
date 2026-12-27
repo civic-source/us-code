@@ -3,9 +3,9 @@ title: "Section 25F - Qualified elementary and secondary education scholarships"
 usc_title: 26
 usc_section: "25F"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 25F"
-generated_at: "2026-12-27T14:22:15.688Z"
+generated_at: "2026-12-27T14:23:37.622Z"
 status: "active"
 ---
 

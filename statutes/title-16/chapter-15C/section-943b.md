@@ -3,9 +3,9 @@ title: "Section 943b - Definitions"
 usc_title: 16
 usc_section: "943b"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 943b"
-generated_at: "2026-12-27T14:22:05.002Z"
+generated_at: "2026-12-27T14:23:27.169Z"
 status: "active"
 ---
 

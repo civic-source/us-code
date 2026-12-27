@@ -3,9 +3,9 @@ title: "Section 263A - Capitalization and inclusion in inventory costs of certai
 usc_title: 26
 usc_section: "263A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 263A"
-generated_at: "2026-12-27T14:22:15.966Z"
+generated_at: "2026-12-27T14:23:37.893Z"
 status: "active"
 ---
 

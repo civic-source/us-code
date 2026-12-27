@@ -3,9 +3,9 @@ title: "Section 7913 - Closure of Federal land to hunting, fishing, and recreati
 usc_title: 16
 usc_section: "7913"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7913"
-generated_at: "2026-12-27T14:22:05.328Z"
+generated_at: "2026-12-27T14:23:27.480Z"
 status: "active"
 ---
 

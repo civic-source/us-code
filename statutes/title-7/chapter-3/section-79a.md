@@ -3,9 +3,9 @@ title: "Section 79a - Weighing authority"
 usc_title: 7
 usc_section: "79a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 79a"
-generated_at: "2026-12-27T14:21:49.192Z"
+generated_at: "2026-12-27T14:23:15.483Z"
 status: "active"
 ---
 

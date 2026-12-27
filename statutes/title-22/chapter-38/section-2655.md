@@ -3,9 +3,9 @@ title: "Section 2655 - Repealed. Pub. L. 103–236, title I, § 162(a), (p), Apr
 usc_title: 22
 usc_section: "2655"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2655"
-generated_at: "2026-12-27T14:22:10.059Z"
+generated_at: "2026-12-27T14:23:31.445Z"
 status: "repealed"
 ---
 

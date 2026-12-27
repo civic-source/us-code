@@ -3,9 +3,9 @@ title: "Section 10705 - Democratic and economic development and prosperity initi
 usc_title: 22
 usc_section: "10705"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10705"
-generated_at: "2026-12-27T14:22:10.389Z"
+generated_at: "2026-12-27T14:23:31.788Z"
 status: "active"
 ---
 

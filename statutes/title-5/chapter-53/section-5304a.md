@@ -3,9 +3,9 @@ title: "Section 5304a - Authority to fix an alternative level of comparability p
 usc_title: 5
 usc_section: "5304a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5304a"
-generated_at: "2026-12-27T14:21:46.205Z"
+generated_at: "2026-12-27T14:23:08.405Z"
 status: "active"
 ---
 

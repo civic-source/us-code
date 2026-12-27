@@ -3,9 +3,9 @@ title: "Section 6307f - Required disclosures for judges and referees"
 usc_title: 15
 usc_section: "6307f"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6307f"
-generated_at: "2026-12-27T14:21:58.803Z"
+generated_at: "2026-12-27T14:23:21.054Z"
 status: "active"
 ---
 

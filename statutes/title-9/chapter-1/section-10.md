@@ -3,9 +3,9 @@ title: "Section 10 - Same; vacation; grounds; rehearing"
 usc_title: 9
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "9 U.S.C. § 10"
-generated_at: "2026-12-27T14:21:47.609Z"
+generated_at: "2026-12-27T14:23:14.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 502 - Rental of property for Forest Service; forage, care, and h
 usc_title: 16
 usc_section: "502"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 502"
-generated_at: "2026-12-27T14:22:04.845Z"
+generated_at: "2026-12-27T14:23:27.013Z"
 status: "active"
 ---
 

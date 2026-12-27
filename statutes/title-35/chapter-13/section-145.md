@@ -3,9 +3,9 @@ title: "Section 145 - Civil action to obtain patent"
 usc_title: 35
 usc_section: "145"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 145"
-generated_at: "2026-12-27T14:22:18.166Z"
+generated_at: "2026-12-27T14:23:40.296Z"
 status: "active"
 ---
 

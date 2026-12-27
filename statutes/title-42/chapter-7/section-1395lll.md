@@ -3,9 +3,9 @@ title: "Section 1395lll - Standardized post-acute care (PAC) assessment data for
 usc_title: 42
 usc_section: "1395lll"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395lll"
-generated_at: "2026-12-27T14:22:35.177Z"
+generated_at: "2026-12-27T14:23:53.045Z"
 status: "active"
 ---
 

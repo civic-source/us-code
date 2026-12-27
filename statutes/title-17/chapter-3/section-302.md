@@ -3,9 +3,9 @@ title: "Section 302 - Duration of copyright: Works created on or after January 1
 usc_title: 17
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 302"
-generated_at: "2026-12-27T14:22:00.190Z"
+generated_at: "2026-12-27T14:23:22.425Z"
 status: "active"
 ---
 

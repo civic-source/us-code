@@ -3,9 +3,9 @@ title: "Section 852 - Selections to supply deficiencies of school lands"
 usc_title: 43
 usc_section: "852"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 852"
-generated_at: "2026-12-27T14:22:28.983Z"
+generated_at: "2026-12-27T14:23:55.757Z"
 status: "active"
 ---
 

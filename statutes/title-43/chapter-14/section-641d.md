@@ -3,9 +3,9 @@ title: "Section 641d - Effective date of quitclaim; administration of lands reli
 usc_title: 43
 usc_section: "641d"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 641d"
-generated_at: "2026-12-27T14:22:28.978Z"
+generated_at: "2026-12-27T14:23:55.751Z"
 status: "active"
 ---
 

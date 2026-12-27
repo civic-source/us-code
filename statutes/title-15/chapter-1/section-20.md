@@ -3,9 +3,9 @@ title: "Section 20 - Repealed. Pub. L. 101–588, § 3, Nov. 16, 1990, 104 Stat.
 usc_title: 15
 usc_section: "20"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 20"
-generated_at: "2026-12-27T14:21:58.288Z"
+generated_at: "2026-12-27T14:23:20.498Z"
 status: "repealed"
 ---
 

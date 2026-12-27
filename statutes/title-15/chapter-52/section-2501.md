@@ -3,9 +3,9 @@ title: "Section 2501 - Congressional findings and policy"
 usc_title: 15
 usc_section: "2501"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2501"
-generated_at: "2026-12-27T14:21:58.714Z"
+generated_at: "2026-12-27T14:23:20.961Z"
 status: "active"
 ---
 

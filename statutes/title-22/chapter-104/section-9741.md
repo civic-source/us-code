@@ -3,9 +3,9 @@ title: "Section 9741 - Recovering assets stolen from the Venezuelan people"
 usc_title: 22
 usc_section: "9741"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9741"
-generated_at: "2026-12-27T14:22:10.374Z"
+generated_at: "2026-12-27T14:23:31.775Z"
 status: "active"
 ---
 

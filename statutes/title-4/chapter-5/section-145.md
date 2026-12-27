@@ -3,9 +3,9 @@ title: "Section 145 - Printing and distribution"
 usc_title: 4
 usc_section: "145"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 145"
-generated_at: "2026-12-27T14:21:44.458Z"
+generated_at: "2026-12-27T14:23:06.602Z"
 status: "active"
 ---
 

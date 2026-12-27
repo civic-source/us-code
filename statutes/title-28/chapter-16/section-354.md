@@ -3,9 +3,9 @@ title: "Section 354 - Action by judicial council"
 usc_title: 28
 usc_section: "354"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 354"
-generated_at: "2026-12-27T14:22:12.353Z"
+generated_at: "2026-12-27T14:23:35.196Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5502 - Unauthorized office; prohibition on use of funds"
 usc_title: 5
 usc_section: "5502"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5502"
-generated_at: "2026-12-27T14:21:46.246Z"
+generated_at: "2026-12-27T14:23:08.446Z"
 status: "active"
 ---
 

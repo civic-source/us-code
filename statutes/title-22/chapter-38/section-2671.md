@@ -3,9 +3,9 @@ title: "Section 2671 - Emergency expenditures"
 usc_title: 22
 usc_section: "2671"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2671"
-generated_at: "2026-12-27T14:22:10.070Z"
+generated_at: "2026-12-27T14:23:31.459Z"
 status: "active"
 ---
 

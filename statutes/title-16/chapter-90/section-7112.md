@@ -3,9 +3,9 @@ title: "Section 7112 - Payments to States and counties"
 usc_title: 16
 usc_section: "7112"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7112"
-generated_at: "2026-12-27T14:22:05.318Z"
+generated_at: "2026-12-27T14:23:27.470Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9035 - Deputy Chiefs of Staff and Assistant Chiefs of Staff"
 usc_title: 10
 usc_section: "9035"
 chapter: 905
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9035"
-generated_at: "2026-12-27T14:21:53.809Z"
+generated_at: "2026-12-27T14:23:14.040Z"
 status: "active"
 ---
 

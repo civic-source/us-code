@@ -3,9 +3,9 @@ title: "Section 6105 - Confidentiality of information arising under treaty oblig
 usc_title: 26
 usc_section: "6105"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6105"
-generated_at: "2026-12-27T14:22:16.682Z"
+generated_at: "2026-12-27T14:23:38.582Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6751 - National Association of Registered Agents and Brokers"
 usc_title: 15
 usc_section: "6751"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6751"
-generated_at: "2026-12-27T14:21:58.812Z"
+generated_at: "2026-12-27T14:23:21.067Z"
 status: "active"
 ---
 

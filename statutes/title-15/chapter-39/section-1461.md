@@ -3,9 +3,9 @@ title: "Section 1461 - Effect upon State law"
 usc_title: 15
 usc_section: "1461"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1461"
-generated_at: "2026-12-27T14:21:58.615Z"
+generated_at: "2026-12-27T14:23:20.857Z"
 status: "active"
 ---
 

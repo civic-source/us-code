@@ -3,9 +3,9 @@ title: "Section 2309 - Audit of financial transactions"
 usc_title: 36
 usc_section: "2309"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 2309"
-generated_at: "2026-12-27T14:22:21.678Z"
+generated_at: "2026-12-27T14:23:45.167Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46 - Repealed. July 28, 1956, ch. 772, title III, § 301(a)(2), 
 usc_title: 48
 usc_section: "46"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 46"
-generated_at: "2026-12-27T14:22:39.624Z"
+generated_at: "2026-12-27T14:23:57.709Z"
 status: "repealed"
 ---
 

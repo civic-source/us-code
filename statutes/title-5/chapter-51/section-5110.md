@@ -3,9 +3,9 @@ title: "Section 5110 - Review of classification of positions"
 usc_title: 5
 usc_section: "5110"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5110"
-generated_at: "2026-12-27T14:21:46.198Z"
+generated_at: "2026-12-27T14:23:08.398Z"
 status: "active"
 ---
 

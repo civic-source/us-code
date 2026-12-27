@@ -3,9 +3,9 @@ title: "Section 168 - Integration of planning and environmental review"
 usc_title: 23
 usc_section: "168"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 168"
-generated_at: "2026-12-27T14:22:07.682Z"
+generated_at: "2026-12-27T14:23:29.153Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1092e - College access initiative"
 usc_title: 20
 usc_section: "1092e"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1092e"
-generated_at: "2026-12-27T14:22:03.107Z"
+generated_at: "2026-12-27T14:23:25.273Z"
 status: "active"
 ---
 

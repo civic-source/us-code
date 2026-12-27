@@ -3,9 +3,9 @@ title: "Section 1 - Repealed. Pub. L. 93–516, title II, § 205, Dec. 7, 1974, 
 usc_title: 20
 usc_section: "1"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1"
-generated_at: "2026-12-27T14:22:02.916Z"
+generated_at: "2026-12-27T14:23:25.108Z"
 status: "repealed"
 ---
 

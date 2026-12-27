@@ -3,9 +3,9 @@ title: "Section 6814 - Limitation on use of fees for employee bonuses"
 usc_title: 16
 usc_section: "6814"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6814"
-generated_at: "2026-12-27T14:22:05.313Z"
+generated_at: "2026-12-27T14:23:27.466Z"
 status: "active"
 ---
 

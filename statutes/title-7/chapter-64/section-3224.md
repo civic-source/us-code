@@ -3,9 +3,9 @@ title: "Section 3224 - Repealed. Pub. L. 104–127, title VIII, § 873, Apr. 4, 
 usc_title: 7
 usc_section: "3224"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3224"
-generated_at: "2026-12-27T14:21:49.575Z"
+generated_at: "2026-12-27T14:23:15.869Z"
 status: "repealed"
 ---
 

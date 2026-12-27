@@ -3,9 +3,9 @@ title: "Section 8455 - Midshipmen: allotment upon redistricting of Congressional
 usc_title: 10
 usc_section: "8455"
 chapter: 853
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8455"
-generated_at: "2026-12-27T14:21:53.747Z"
+generated_at: "2026-12-27T14:23:13.979Z"
 status: "active"
 ---
 

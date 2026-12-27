@@ -3,9 +3,9 @@ title: "Section 2 - Repealed. S. Res. 274, § 2(a), Nov. 14, 1979"
 usc_title: 2
 usc_section: "2"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2"
-generated_at: "2026-12-27T14:21:45.062Z"
+generated_at: "2026-12-27T14:23:07.287Z"
 status: "repealed"
 ---
 

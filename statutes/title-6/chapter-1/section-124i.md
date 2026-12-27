@@ -3,9 +3,9 @@ title: "Section 124i - Homeland Security Information Sharing Fellows Program"
 usc_title: 6
 usc_section: "124i"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 124i"
-generated_at: "2026-12-27T14:21:47.933Z"
+generated_at: "2026-12-27T14:23:10.574Z"
 status: "active"
 ---
 

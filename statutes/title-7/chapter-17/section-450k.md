@@ -3,9 +3,9 @@ title: "Section 450k - Transferred"
 usc_title: 7
 usc_section: "450k"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 450k"
-generated_at: "2026-12-27T14:21:49.253Z"
+generated_at: "2026-12-27T14:23:15.545Z"
 status: "transferred"
 ---
 

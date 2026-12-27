@@ -3,9 +3,9 @@ title: "Section 1302 - Determining amounts appropriated"
 usc_title: 31
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1302"
-generated_at: "2026-12-27T14:22:18.707Z"
+generated_at: "2026-12-27T14:23:42.130Z"
 status: "active"
 ---
 

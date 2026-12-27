@@ -3,9 +3,9 @@ title: "Section 8522 - Sale of assets accruing to the Fund"
 usc_title: 38
 usc_section: "8522"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8522"
-generated_at: "2026-12-27T14:22:23.412Z"
+generated_at: "2026-12-27T14:23:44.835Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 705 - Inspector General for the Government Accountability Office
 usc_title: 31
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 705"
-generated_at: "2026-12-27T14:22:18.674Z"
+generated_at: "2026-12-27T14:23:42.097Z"
 status: "active"
 ---
 

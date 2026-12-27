@@ -3,9 +3,9 @@ title: "Section 708 - Department of Health and Human Services"
 usc_title: 14
 usc_section: "708"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 708"
-generated_at: "2026-12-27T14:21:55.393Z"
+generated_at: "2026-12-27T14:23:17.807Z"
 status: "active"
 ---
 

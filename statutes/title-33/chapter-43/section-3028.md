@@ -3,9 +3,9 @@ title: "Section 3028 - Positions of importance and responsibility"
 usc_title: 33
 usc_section: "3028"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3028"
-generated_at: "2026-12-27T14:22:19.633Z"
+generated_at: "2026-12-27T14:23:41.706Z"
 status: "active"
 ---
 

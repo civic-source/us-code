@@ -3,9 +3,9 @@ title: "Section 7231d - Applications and requirements"
 usc_title: 20
 usc_section: "7231d"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7231d"
-generated_at: "2026-12-27T14:22:03.312Z"
+generated_at: "2026-12-27T14:23:25.470Z"
 status: "active"
 ---
 

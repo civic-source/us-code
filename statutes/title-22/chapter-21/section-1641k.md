@@ -3,9 +3,9 @@ title: "Section 1641k - Prohibition against payment of award to collaborators or
 usc_title: 22
 usc_section: "1641k"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1641k"
-generated_at: "2026-12-27T14:22:09.876Z"
+generated_at: "2026-12-27T14:23:31.240Z"
 status: "active"
 ---
 

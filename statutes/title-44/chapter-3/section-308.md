@@ -3,9 +3,9 @@ title: "Section 308 - Disbursing officer; deputy disbursing officer; certifying 
 usc_title: 44
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 308"
-generated_at: "2026-12-27T14:22:29.471Z"
+generated_at: "2026-12-27T14:23:55.210Z"
 status: "active"
 ---
 

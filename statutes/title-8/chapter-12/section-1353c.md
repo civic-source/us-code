@@ -3,9 +3,9 @@ title: "Section 1353c - Immigration officials; service in foreign contiguous ter
 usc_title: 8
 usc_section: "1353c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1353c"
-generated_at: "2026-12-27T14:21:50.433Z"
+generated_at: "2026-12-27T14:23:10.257Z"
 status: "active"
 ---
 

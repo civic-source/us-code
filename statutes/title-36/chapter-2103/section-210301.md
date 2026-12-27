@@ -3,9 +3,9 @@ title: "Section 210301 - Definition"
 usc_title: 36
 usc_section: "210301"
 chapter: 2103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 210301"
-generated_at: "2026-12-27T14:22:21.794Z"
+generated_at: "2026-12-27T14:23:45.281Z"
 status: "active"
 ---
 

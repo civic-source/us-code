@@ -3,9 +3,9 @@ title: "Section 7116 - Local educational agency applications"
 usc_title: 20
 usc_section: "7116"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7116"
-generated_at: "2026-12-27T14:22:03.305Z"
+generated_at: "2026-12-27T14:23:25.462Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14003 - Reserve active-status lists: position of officers on the
 usc_title: 10
 usc_section: "14003"
 chapter: 1401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14003"
-generated_at: "2026-12-27T14:21:53.904Z"
+generated_at: "2026-12-27T14:23:14.138Z"
 status: "active"
 ---
 

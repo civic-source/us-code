@@ -3,9 +3,9 @@ title: "Section 273 - Pan American Institute of Geography and History; authoriza
 usc_title: 22
 usc_section: "273"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 273"
-generated_at: "2026-12-27T14:22:09.787Z"
+generated_at: "2026-12-27T14:23:31.136Z"
 status: "active"
 ---
 

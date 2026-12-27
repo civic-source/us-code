@@ -3,9 +3,9 @@ title: "Section 1026 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, ef
 usc_title: 7
 usc_section: "1026"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1026"
-generated_at: "2026-12-27T14:21:49.299Z"
+generated_at: "2026-12-27T14:23:15.590Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14502 - Measurement"
 usc_title: 46
 usc_section: "14502"
 chapter: 145
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 14502"
-generated_at: "2026-12-27T14:22:40.234Z"
+generated_at: "2026-12-27T14:24:00.094Z"
 status: "active"
 ---
 

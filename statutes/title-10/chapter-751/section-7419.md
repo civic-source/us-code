@@ -3,9 +3,9 @@ title: "Section 7419 - Recruit basic training: separate housing for male and fem
 usc_title: 10
 usc_section: "7419"
 chapter: 751
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7419"
-generated_at: "2026-12-27T14:21:53.672Z"
+generated_at: "2026-12-27T14:23:13.899Z"
 status: "active"
 ---
 

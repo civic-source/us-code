@@ -3,9 +3,9 @@ title: "Section 3864 - Assumption of uninsurable risk on certain contracts"
 usc_title: 10
 usc_section: "3864"
 chapter: 281
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3864"
-generated_at: "2026-12-27T14:21:53.518Z"
+generated_at: "2026-12-27T14:23:13.743Z"
 status: "active"
 ---
 

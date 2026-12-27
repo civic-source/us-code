@@ -3,9 +3,9 @@ title: "Section 166a - Equal access to Congressional Research Service Reports"
 usc_title: 2
 usc_section: "166a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 166a"
-generated_at: "2026-12-27T14:21:45.056Z"
+generated_at: "2026-12-27T14:23:07.276Z"
 status: "active"
 ---
 

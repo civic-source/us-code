@@ -3,9 +3,9 @@ title: "Section 4501 - Compensation of Members of Congress"
 usc_title: 2
 usc_section: "4501"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4501"
-generated_at: "2026-12-27T14:21:45.181Z"
+generated_at: "2026-12-27T14:23:07.400Z"
 status: "active"
 ---
 

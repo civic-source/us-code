@@ -3,9 +3,9 @@ title: "Section 7506 - Limitations on certain Federal assistance"
 usc_title: 42
 usc_section: "7506"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7506"
-generated_at: "2026-12-27T14:22:36.041Z"
+generated_at: "2026-12-27T14:23:53.944Z"
 status: "active"
 ---
 

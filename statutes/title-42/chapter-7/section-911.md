@@ -3,9 +3,9 @@ title: "Section 911 - Budgetary treatment of trust fund operations"
 usc_title: 42
 usc_section: "911"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 911"
-generated_at: "2026-12-27T14:22:34.754Z"
+generated_at: "2026-12-27T14:23:52.624Z"
 status: "active"
 ---
 

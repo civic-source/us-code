@@ -3,9 +3,9 @@ title: "Section 24304 - Employee stock ownership plans"
 usc_title: 49
 usc_section: "24304"
 chapter: 243
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24304"
-generated_at: "2026-12-27T14:22:41.675Z"
+generated_at: "2026-12-27T14:23:59.193Z"
 status: "active"
 ---
 

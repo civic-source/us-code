@@ -3,9 +3,9 @@ title: "Section 189 - Repealed. Pub. L. 99–514, title VIII, § 803(b)(1), Oct.
 usc_title: 26
 usc_section: "189"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 189"
-generated_at: "2026-12-27T14:22:15.941Z"
+generated_at: "2026-12-27T14:23:37.869Z"
 status: "repealed"
 ---
 

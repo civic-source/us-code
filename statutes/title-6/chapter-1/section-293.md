@@ -3,9 +3,9 @@ title: "Section 293 - Authority to conduct a demonstration project relating to d
 usc_title: 6
 usc_section: "293"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 293"
-generated_at: "2026-12-27T14:21:47.957Z"
+generated_at: "2026-12-27T14:23:10.597Z"
 status: "active"
 ---
 

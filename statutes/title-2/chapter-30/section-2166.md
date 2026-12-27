@@ -3,9 +3,9 @@ title: "Section 2166 - Repealed. Pub. L. 110–437, title IV, § 422(a), Oct. 20
 usc_title: 2
 usc_section: "2166"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2166"
-generated_at: "2026-12-27T14:21:45.170Z"
+generated_at: "2026-12-27T14:23:07.391Z"
 status: "repealed"
 ---
 

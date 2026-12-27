@@ -3,9 +3,9 @@ title: "Section 1279 - Withdrawal of public lands from entry, sale, or other dis
 usc_title: 16
 usc_section: "1279"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1279"
-generated_at: "2026-12-27T14:22:05.065Z"
+generated_at: "2026-12-27T14:23:27.240Z"
 status: "active"
 ---
 

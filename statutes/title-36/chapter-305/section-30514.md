@@ -3,9 +3,9 @@ title: "Section 30514 - Distribution of assets on dissolution or final liquidati
 usc_title: 36
 usc_section: "30514"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 30514"
-generated_at: "2026-12-27T14:22:21.710Z"
+generated_at: "2026-12-27T14:23:45.195Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2310 - Cost sharing for Territories and Indian tribes"
 usc_title: 33
 usc_section: "2310"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2310"
-generated_at: "2026-12-27T14:22:19.598Z"
+generated_at: "2026-12-27T14:23:41.671Z"
 status: "active"
 ---
 

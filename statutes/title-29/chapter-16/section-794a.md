@@ -3,9 +3,9 @@ title: "Section 794a - Remedies and attorney fees"
 usc_title: 29
 usc_section: "794a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 794a"
-generated_at: "2026-12-27T14:22:13.256Z"
+generated_at: "2026-12-27T14:23:34.632Z"
 status: "active"
 ---
 

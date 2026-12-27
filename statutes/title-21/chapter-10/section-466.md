@@ -3,9 +3,9 @@ title: "Section 466 - Imports"
 usc_title: 21
 usc_section: "466"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 466"
-generated_at: "2026-12-27T14:22:08.379Z"
+generated_at: "2026-12-27T14:23:32.460Z"
 status: "active"
 ---
 

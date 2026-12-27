@@ -3,9 +3,9 @@ title: "Section 12 - Repealed. Oct. 25, 1951, ch. 562, § 1(16), 65 Stat. 638"
 usc_title: 30
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 12"
-generated_at: "2026-12-27T14:22:11.907Z"
+generated_at: "2026-12-27T14:23:33.961Z"
 status: "repealed"
 ---
 

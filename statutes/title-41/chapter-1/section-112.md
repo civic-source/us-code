@@ -3,9 +3,9 @@ title: "Section 112 - Procurement system"
 usc_title: 41
 usc_section: "112"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 112"
-generated_at: "2026-12-27T14:22:28.265Z"
+generated_at: "2026-12-27T14:23:54.649Z"
 status: "active"
 ---
 

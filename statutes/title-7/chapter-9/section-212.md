@@ -3,9 +3,9 @@ title: "Section 212 - Prescribing rates and practices to prevent discrimination 
 usc_title: 7
 usc_section: "212"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 212"
-generated_at: "2026-12-27T14:21:49.235Z"
+generated_at: "2026-12-27T14:23:15.525Z"
 status: "active"
 ---
 

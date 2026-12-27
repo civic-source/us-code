@@ -3,9 +3,9 @@ title: "Section 1475 - Death gratuity: death of members on active duty or inacti
 usc_title: 10
 usc_section: "1475"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1475"
-generated_at: "2026-12-27T14:21:53.179Z"
+generated_at: "2026-12-27T14:23:13.397Z"
 status: "active"
 ---
 

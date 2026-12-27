@@ -3,9 +3,9 @@ title: "Section 1505 - Authorization to act in a foreign country"
 usc_title: 11
 usc_section: "1505"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1505"
-generated_at: "2026-12-27T14:21:55.757Z"
+generated_at: "2026-12-27T14:23:17.593Z"
 status: "active"
 ---
 

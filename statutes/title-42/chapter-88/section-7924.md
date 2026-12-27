@@ -3,9 +3,9 @@ title: "Section 7924 - Reports to Congress"
 usc_title: 42
 usc_section: "7924"
 chapter: 88
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7924"
-generated_at: "2026-12-27T14:22:36.094Z"
+generated_at: "2026-12-27T14:23:53.995Z"
 status: "active"
 ---
 

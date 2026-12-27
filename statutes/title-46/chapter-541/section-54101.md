@@ -3,9 +3,9 @@ title: "Section 54101 - Assistance for small shipyards"
 usc_title: 46
 usc_section: "54101"
 chapter: 541
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 54101"
-generated_at: "2026-12-27T14:22:40.318Z"
+generated_at: "2026-12-27T14:24:00.189Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1661 - Islands of eastern Samoa"
 usc_title: 48
 usc_section: "1661"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1661"
-generated_at: "2026-12-27T14:22:39.670Z"
+generated_at: "2026-12-27T14:23:57.756Z"
 status: "active"
 ---
 

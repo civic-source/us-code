@@ -3,9 +3,9 @@ title: "Section 1331 - Congressional declaration of policy and purpose"
 usc_title: 15
 usc_section: "1331"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1331"
-generated_at: "2026-12-27T14:21:58.610Z"
+generated_at: "2026-12-27T14:23:20.852Z"
 status: "active"
 ---
 

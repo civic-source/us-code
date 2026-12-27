@@ -3,9 +3,9 @@ title: "Section 341 - General enumeration of powers"
 usc_title: 12
 usc_section: "341"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 341"
-generated_at: "2026-12-27T14:21:56.736Z"
+generated_at: "2026-12-27T14:23:18.833Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 241 - Penalty for selling lime in unmarked barrels and container
 usc_title: 15
 usc_section: "241"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 241"
-generated_at: "2026-12-27T14:21:58.424Z"
+generated_at: "2026-12-27T14:23:20.648Z"
 status: "active"
 ---
 

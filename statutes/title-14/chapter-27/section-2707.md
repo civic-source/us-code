@@ -3,9 +3,9 @@ title: "Section 2707 - Protection of uniform"
 usc_title: 14
 usc_section: "2707"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2707"
-generated_at: "2026-12-27T14:21:55.430Z"
+generated_at: "2026-12-27T14:23:17.843Z"
 status: "active"
 ---
 

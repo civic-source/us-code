@@ -3,9 +3,9 @@ title: "Section 31104 - Venue"
 usc_title: 46
 usc_section: "31104"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31104"
-generated_at: "2026-12-27T14:22:40.244Z"
+generated_at: "2026-12-27T14:24:00.109Z"
 status: "active"
 ---
 

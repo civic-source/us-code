@@ -3,9 +3,9 @@ title: "Section 2546 - Technical assistance"
 usc_title: 19
 usc_section: "2546"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2546"
-generated_at: "2026-12-27T14:22:00.984Z"
+generated_at: "2026-12-27T14:23:23.334Z"
 status: "active"
 ---
 

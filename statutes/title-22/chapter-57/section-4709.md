@@ -3,9 +3,9 @@ title: "Section 4709 - General authorities"
 usc_title: 22
 usc_section: "4709"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4709"
-generated_at: "2026-12-27T14:22:10.199Z"
+generated_at: "2026-12-27T14:23:31.594Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 295 - Placement of positions in compensation schedules"
 usc_title: 2
 usc_section: "295"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 295"
-generated_at: "2026-12-27T14:21:45.074Z"
+generated_at: "2026-12-27T14:23:07.295Z"
 status: "active"
 ---
 

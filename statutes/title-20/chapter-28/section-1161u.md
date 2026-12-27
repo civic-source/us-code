@@ -3,9 +3,9 @@ title: "Section 1161u - Sustainability planning grants authorized"
 usc_title: 20
 usc_section: "1161u"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1161u"
-generated_at: "2026-12-27T14:22:03.148Z"
+generated_at: "2026-12-27T14:23:25.314Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 176a - Confidential nature of information furnished Bureau"
 usc_title: 15
 usc_section: "176a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 176a"
-generated_at: "2026-12-27T14:21:58.419Z"
+generated_at: "2026-12-27T14:23:20.642Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 521 - Fishing industry; associations authorized; “aquatic prod
 usc_title: 15
 usc_section: "521"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 521"
-generated_at: "2026-12-27T14:21:58.449Z"
+generated_at: "2026-12-27T14:23:20.681Z"
 status: "active"
 ---
 

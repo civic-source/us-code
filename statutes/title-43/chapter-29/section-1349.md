@@ -3,9 +3,9 @@ title: "Section 1349 - Citizens suits, jurisdiction and judicial review"
 usc_title: 43
 usc_section: "1349"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1349"
-generated_at: "2026-12-27T14:22:29.011Z"
+generated_at: "2026-12-27T14:23:55.783Z"
 status: "active"
 ---
 

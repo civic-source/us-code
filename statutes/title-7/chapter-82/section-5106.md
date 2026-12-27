@@ -3,9 +3,9 @@ title: "Section 5106 - Authorization of appropriations"
 usc_title: 7
 usc_section: "5106"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5106"
-generated_at: "2026-12-27T14:21:49.604Z"
+generated_at: "2026-12-27T14:23:15.899Z"
 status: "active"
 ---
 

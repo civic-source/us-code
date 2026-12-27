@@ -3,9 +3,9 @@ title: "Section 2252 - Transfer from Capitol Guide Service"
 usc_title: 2
 usc_section: "2252"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2252"
-generated_at: "2026-12-27T14:21:45.173Z"
+generated_at: "2026-12-27T14:23:07.394Z"
 status: "active"
 ---
 

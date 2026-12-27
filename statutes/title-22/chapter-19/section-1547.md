@@ -3,9 +3,9 @@ title: "Section 1547 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(4), 
 usc_title: 22
 usc_section: "1547"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1547"
-generated_at: "2026-12-27T14:22:09.868Z"
+generated_at: "2026-12-27T14:23:31.229Z"
 status: "repealed"
 ---
 

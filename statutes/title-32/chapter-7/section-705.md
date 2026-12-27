@@ -3,9 +3,9 @@ title: "Section 705 - Purchase of uniforms and equipment by officers of National
 usc_title: 32
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 705"
-generated_at: "2026-12-27T14:22:18.285Z"
+generated_at: "2026-12-27T14:23:40.421Z"
 status: "active"
 ---
 

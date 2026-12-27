@@ -3,9 +3,9 @@ title: "Section 7621 - Internal revenue districts"
 usc_title: 26
 usc_section: "7621"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7621"
-generated_at: "2026-12-27T14:22:16.830Z"
+generated_at: "2026-12-27T14:23:38.727Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2202c - Repealed. Pub. L. 115–334, title V, § 5411(23), Dec. 
 usc_title: 12
 usc_section: "2202c"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2202c"
-generated_at: "2026-12-27T14:21:57.051Z"
+generated_at: "2026-12-27T14:23:19.152Z"
 status: "repealed"
 ---
 

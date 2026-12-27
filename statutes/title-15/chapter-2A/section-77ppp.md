@@ -3,9 +3,9 @@ title: "Section 77ppp - Directions and waivers by bondholders; prohibition of im
 usc_title: 15
 usc_section: "77ppp"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 77ppp"
-generated_at: "2026-12-27T14:21:58.325Z"
+generated_at: "2026-12-27T14:23:20.541Z"
 status: "active"
 ---
 

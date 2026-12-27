@@ -3,9 +3,9 @@ title: "Section 6302 - Contracts for fuel made by Secretary of the Army"
 usc_title: 41
 usc_section: "6302"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6302"
-generated_at: "2026-12-27T14:22:28.317Z"
+generated_at: "2026-12-27T14:23:54.699Z"
 status: "active"
 ---
 

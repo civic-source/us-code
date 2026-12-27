@@ -3,9 +3,9 @@ title: "Section 8314 - Enforcement"
 usc_title: 7
 usc_section: "8314"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8314"
-generated_at: "2026-12-27T14:21:49.712Z"
+generated_at: "2026-12-27T14:23:16.007Z"
 status: "active"
 ---
 

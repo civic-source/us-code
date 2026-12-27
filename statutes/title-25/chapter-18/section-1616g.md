@@ -3,9 +3,9 @@ title: "Section 1616g - INMED program"
 usc_title: 25
 usc_section: "1616g"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1616g"
-generated_at: "2026-12-27T14:22:07.189Z"
+generated_at: "2026-12-27T14:23:29.701Z"
 status: "active"
 ---
 

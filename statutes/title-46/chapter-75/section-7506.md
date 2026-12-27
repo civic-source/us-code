@@ -3,9 +3,9 @@ title: "Section 7506 - Convention tonnage for licenses, certificates, and docume
 usc_title: 46
 usc_section: "7506"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7506"
-generated_at: "2026-12-27T14:22:40.197Z"
+generated_at: "2026-12-27T14:24:00.057Z"
 status: "active"
 ---
 

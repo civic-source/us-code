@@ -3,9 +3,9 @@ title: "Section 4106 - Information from Secretary"
 usc_title: 12
 usc_section: "4106"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4106"
-generated_at: "2026-12-27T14:21:57.114Z"
+generated_at: "2026-12-27T14:23:19.215Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2911 - Proliferation Security Initiative improvements and author
 usc_title: 50
 usc_section: "2911"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2911"
-generated_at: "2026-12-27T14:22:38.770Z"
+generated_at: "2026-12-27T14:24:01.053Z"
 status: "active"
 ---
 

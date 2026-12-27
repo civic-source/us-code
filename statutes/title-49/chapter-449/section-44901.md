@@ -3,9 +3,9 @@ title: "Section 44901 - Screening passengers and property"
 usc_title: 49
 usc_section: "44901"
 chapter: 449
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44901"
-generated_at: "2026-12-27T14:22:41.941Z"
+generated_at: "2026-12-27T14:23:59.462Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7971 - Short title"
 usc_title: 20
 usc_section: "7971"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7971"
-generated_at: "2026-12-27T14:22:03.352Z"
+generated_at: "2026-12-27T14:23:25.509Z"
 status: "active"
 ---
 

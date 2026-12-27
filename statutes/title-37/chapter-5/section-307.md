@@ -3,9 +3,9 @@ title: "Section 307 - Special pay: special duty assignment pay for enlisted memb
 usc_title: 37
 usc_section: "307"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 307"
-generated_at: "2026-12-27T14:22:22.053Z"
+generated_at: "2026-12-27T14:23:43.572Z"
 status: "active"
 ---
 

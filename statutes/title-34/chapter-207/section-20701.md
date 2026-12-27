@@ -3,9 +3,9 @@ title: "Section 20701 - Prevention of domestic trafficking in persons"
 usc_title: 34
 usc_section: "20701"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20701"
-generated_at: "2026-12-27T14:22:20.141Z"
+generated_at: "2026-12-27T14:23:40.916Z"
 status: "active"
 ---
 

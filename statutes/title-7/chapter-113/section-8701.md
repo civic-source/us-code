@@ -3,9 +3,9 @@ title: "Section 8701 - Definition of Secretary"
 usc_title: 7
 usc_section: "8701"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8701"
-generated_at: "2026-12-27T14:21:49.716Z"
+generated_at: "2026-12-27T14:23:16.012Z"
 status: "active"
 ---
 

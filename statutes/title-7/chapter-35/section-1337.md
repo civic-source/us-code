@@ -3,9 +3,9 @@ title: "Section 1337 - Repealed. Pub. L. 87–703, title III, § 317, Sept. 27, 
 usc_title: 7
 usc_section: "1337"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1337"
-generated_at: "2026-12-27T14:21:49.313Z"
+generated_at: "2026-12-27T14:23:15.605Z"
 status: "repealed"
 ---
 

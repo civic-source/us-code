@@ -3,9 +3,9 @@ title: "Section 59mm - Coalbank Slough deemed not navigable waters of the United
 usc_title: 33
 usc_section: "59mm"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59mm"
-generated_at: "2026-12-27T14:22:19.373Z"
+generated_at: "2026-12-27T14:23:41.456Z"
 status: "active"
 ---
 

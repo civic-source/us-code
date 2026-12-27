@@ -3,9 +3,9 @@ title: "Section 110103 - Purposes"
 usc_title: 36
 usc_section: "110103"
 chapter: 1101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 110103"
-generated_at: "2026-12-27T14:22:21.739Z"
+generated_at: "2026-12-27T14:23:45.225Z"
 status: "active"
 ---
 

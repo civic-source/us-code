@@ -3,9 +3,9 @@ title: "Section 220710 - Service of process"
 usc_title: 36
 usc_section: "220710"
 chapter: 2207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 220710"
-generated_at: "2026-12-27T14:22:21.807Z"
+generated_at: "2026-12-27T14:23:45.295Z"
 status: "active"
 ---
 

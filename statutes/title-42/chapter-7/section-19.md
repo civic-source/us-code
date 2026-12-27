@@ -3,9 +3,9 @@ title: "Section 19 - Omitted"
 usc_title: 42
 usc_section: "19"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19"
-generated_at: "2026-12-27T14:22:34.819Z"
+generated_at: "2026-12-27T14:23:52.690Z"
 status: "omitted"
 ---
 

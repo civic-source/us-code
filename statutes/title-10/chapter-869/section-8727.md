@@ -3,9 +3,9 @@ title: "Section 8727 - Cooperative or unit plans in the naval petroleum reserves
 usc_title: 10
 usc_section: "8727"
 chapter: 869
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8727"
-generated_at: "2026-12-27T14:21:53.780Z"
+generated_at: "2026-12-27T14:23:14.012Z"
 status: "active"
 ---
 

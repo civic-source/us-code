@@ -3,9 +3,9 @@ title: "Section 1602 - Basic pay"
 usc_title: 10
 usc_section: "1602"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1602"
-generated_at: "2026-12-27T14:21:53.217Z"
+generated_at: "2026-12-27T14:23:13.437Z"
 status: "active"
 ---
 

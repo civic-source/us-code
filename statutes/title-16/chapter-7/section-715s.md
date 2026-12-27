@@ -3,9 +3,9 @@ title: "Section 715s - Participation of local governments in revenue from areas 
 usc_title: 16
 usc_section: "715s"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 715s"
-generated_at: "2026-12-27T14:22:04.931Z"
+generated_at: "2026-12-27T14:23:27.099Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3330g - DOD use of shared talent pools and structured assessment
 usc_title: 5
 usc_section: "3330g"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3330g"
-generated_at: "2026-12-27T14:21:46.163Z"
+generated_at: "2026-12-27T14:23:08.363Z"
 status: "active"
 ---
 

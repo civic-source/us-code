@@ -3,9 +3,9 @@ title: "Section 6412 - Floor stocks refunds"
 usc_title: 26
 usc_section: "6412"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6412"
-generated_at: "2026-12-27T14:22:16.719Z"
+generated_at: "2026-12-27T14:23:38.618Z"
 status: "active"
 ---
 

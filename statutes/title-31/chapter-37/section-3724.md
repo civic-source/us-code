@@ -3,9 +3,9 @@ title: "Section 3724 - Claims for damages caused by investigative or law enforce
 usc_title: 31
 usc_section: "3724"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3724"
-generated_at: "2026-12-27T14:22:18.765Z"
+generated_at: "2026-12-27T14:23:42.193Z"
 status: "active"
 ---
 

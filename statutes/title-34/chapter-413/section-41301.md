@@ -3,9 +3,9 @@ title: "Section 41301 - Report to Congress on sexual exploitation of children"
 usc_title: 34
 usc_section: "41301"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41301"
-generated_at: "2026-12-27T14:22:20.177Z"
+generated_at: "2026-12-27T14:23:40.953Z"
 status: "active"
 ---
 

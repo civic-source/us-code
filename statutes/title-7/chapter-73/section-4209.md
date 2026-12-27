@@ -3,9 +3,9 @@ title: "Section 4209 - Prohibition on maintenance of actions"
 usc_title: 7
 usc_section: "4209"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4209"
-generated_at: "2026-12-27T14:21:49.590Z"
+generated_at: "2026-12-27T14:23:15.884Z"
 status: "active"
 ---
 

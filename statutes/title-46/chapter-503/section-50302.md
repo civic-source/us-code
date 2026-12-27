@@ -3,9 +3,9 @@ title: "Section 50302 - Port development"
 usc_title: 46
 usc_section: "50302"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50302"
-generated_at: "2026-12-27T14:22:40.271Z"
+generated_at: "2026-12-27T14:24:00.137Z"
 status: "active"
 ---
 

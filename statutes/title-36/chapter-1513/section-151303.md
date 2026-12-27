@@ -3,9 +3,9 @@ title: "Section 151303 - Board of directors"
 usc_title: 36
 usc_section: "151303"
 chapter: 1513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 151303"
-generated_at: "2026-12-27T14:22:21.761Z"
+generated_at: "2026-12-27T14:23:45.248Z"
 status: "active"
 ---
 

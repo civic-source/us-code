@@ -3,9 +3,9 @@ title: "Section 474 - Surveys; plats and field notes; maps; effect under Act Jun
 usc_title: 16
 usc_section: "474"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 474"
-generated_at: "2026-12-27T14:22:04.836Z"
+generated_at: "2026-12-27T14:23:27.006Z"
 status: "active"
 ---
 

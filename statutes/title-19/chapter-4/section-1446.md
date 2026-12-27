@@ -3,9 +3,9 @@ title: "Section 1446 - Supplies and stores retained on board"
 usc_title: 19
 usc_section: "1446"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1446"
-generated_at: "2026-12-27T14:22:00.832Z"
+generated_at: "2026-12-27T14:23:23.175Z"
 status: "active"
 ---
 

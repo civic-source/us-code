@@ -3,9 +3,9 @@ title: "Section 882 - Tax on income of foreign corporations connected with Unite
 usc_title: 26
 usc_section: "882"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 882"
-generated_at: "2026-12-27T14:22:16.269Z"
+generated_at: "2026-12-27T14:23:38.178Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153710 - Service of process"
 usc_title: 36
 usc_section: "153710"
 chapter: 1537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 153710"
-generated_at: "2026-12-27T14:22:21.777Z"
+generated_at: "2026-12-27T14:23:45.264Z"
 status: "active"
 ---
 

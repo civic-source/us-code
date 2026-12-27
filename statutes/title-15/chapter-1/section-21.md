@@ -3,9 +3,9 @@ title: "Section 21 - Enforcement provisions"
 usc_title: 15
 usc_section: "21"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 21"
-generated_at: "2026-12-27T14:21:58.288Z"
+generated_at: "2026-12-27T14:23:20.498Z"
 status: "active"
 ---
 

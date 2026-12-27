@@ -3,9 +3,9 @@ title: "Section 100503 - Five-year strategic plans"
 usc_title: 54
 usc_section: "100503"
 chapter: 1005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100503"
-generated_at: "2026-12-27T14:22:43.560Z"
+generated_at: "2026-12-27T14:24:02.839Z"
 status: "active"
 ---
 

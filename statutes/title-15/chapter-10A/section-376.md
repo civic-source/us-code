@@ -3,9 +3,9 @@ title: "Section 376 - Reports to State tobacco tax administrator"
 usc_title: 15
 usc_section: "376"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 376"
-generated_at: "2026-12-27T14:21:58.447Z"
+generated_at: "2026-12-27T14:23:20.679Z"
 status: "active"
 ---
 

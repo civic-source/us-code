@@ -3,9 +3,9 @@ title: "Section 11152 - Reports and memoranda of understanding"
 usc_title: 42
 usc_section: "11152"
 chapter: 117
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11152"
-generated_at: "2026-12-27T14:22:36.235Z"
+generated_at: "2026-12-27T14:23:54.140Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8706 - Termination of insurance; assignment of ownership"
 usc_title: 5
 usc_section: "8706"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8706"
-generated_at: "2026-12-27T14:21:46.432Z"
+generated_at: "2026-12-27T14:23:08.639Z"
 status: "active"
 ---
 

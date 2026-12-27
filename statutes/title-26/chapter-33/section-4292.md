@@ -3,9 +3,9 @@ title: "Section 4292 - Repealed. Pub. L. 94–455, title XIX, § 1904(a)(9), Oct
 usc_title: 26
 usc_section: "4292"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4292"
-generated_at: "2026-12-27T14:22:16.534Z"
+generated_at: "2026-12-27T14:23:38.426Z"
 status: "repealed"
 ---
 

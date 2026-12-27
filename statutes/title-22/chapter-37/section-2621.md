@@ -3,9 +3,9 @@ title: "Section 2621 - Definitions"
 usc_title: 22
 usc_section: "2621"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2621"
-generated_at: "2026-12-27T14:22:10.051Z"
+generated_at: "2026-12-27T14:23:31.436Z"
 status: "active"
 ---
 

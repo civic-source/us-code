@@ -3,9 +3,9 @@ title: "Section 1857k - Transferred"
 usc_title: 42
 usc_section: "1857k"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1857k"
-generated_at: "2026-12-27T14:22:35.465Z"
+generated_at: "2026-12-27T14:23:53.343Z"
 status: "transferred"
 ---
 

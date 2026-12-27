@@ -3,9 +3,9 @@ title: "Section 1720E - Nasopharyngeal radium irradiation"
 usc_title: 38
 usc_section: "1720E"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1720E"
-generated_at: "2026-12-27T14:22:23.122Z"
+generated_at: "2026-12-27T14:23:44.545Z"
 status: "active"
 ---
 

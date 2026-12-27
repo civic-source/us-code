@@ -3,9 +3,9 @@ title: "Section 469i - Repealed. Pub. L. 91–483, § 1(4), Oct. 21, 1970, 84 St
 usc_title: 16
 usc_section: "469i"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 469i"
-generated_at: "2026-12-27T14:22:04.829Z"
+generated_at: "2026-12-27T14:23:26.999Z"
 status: "repealed"
 ---
 

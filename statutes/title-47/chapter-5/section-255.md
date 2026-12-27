@@ -3,9 +3,9 @@ title: "Section 255 - Access by persons with disabilities"
 usc_title: 47
 usc_section: "255"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 255"
-generated_at: "2026-12-27T14:22:39.344Z"
+generated_at: "2026-12-27T14:23:57.437Z"
 status: "active"
 ---
 

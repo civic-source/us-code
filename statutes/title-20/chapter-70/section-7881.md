@@ -3,9 +3,9 @@ title: "Section 7881 - Participation by private school children and teachers"
 usc_title: 20
 usc_section: "7881"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7881"
-generated_at: "2026-12-27T14:22:03.346Z"
+generated_at: "2026-12-27T14:23:25.503Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 811 - Repealed. May 26, 1949, ch. 143, § 5, 63 Stat. 111"
 usc_title: 22
 usc_section: "811"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 811"
-generated_at: "2026-12-27T14:22:09.846Z"
+generated_at: "2026-12-27T14:23:31.207Z"
 status: "repealed"
 ---
 

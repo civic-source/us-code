@@ -3,9 +3,9 @@ title: "Section 174 - Advisory personnel: research and development"
 usc_title: 10
 usc_section: "174"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 174"
-generated_at: "2026-12-27T14:21:52.828Z"
+generated_at: "2026-12-27T14:23:13.036Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 84 - Repealed. Pub. L. 86–649, title II, § 202(b), July 14, 1
 usc_title: 43
 usc_section: "84"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 84"
-generated_at: "2026-12-27T14:22:28.909Z"
+generated_at: "2026-12-27T14:23:55.684Z"
 status: "repealed"
 ---
 

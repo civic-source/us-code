@@ -3,9 +3,9 @@ title: "Section 630 - Discharge of commissioned officers with less than six year
 usc_title: 10
 usc_section: "630"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 630"
-generated_at: "2026-12-27T14:21:52.944Z"
+generated_at: "2026-12-27T14:23:13.151Z"
 status: "active"
 ---
 

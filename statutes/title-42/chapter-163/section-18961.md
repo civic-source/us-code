@@ -3,9 +3,9 @@ title: "Section 18961 - National Supply Chain Database"
 usc_title: 42
 usc_section: "18961"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18961"
-generated_at: "2026-12-27T14:22:36.510Z"
+generated_at: "2026-12-27T14:23:54.416Z"
 status: "active"
 ---
 

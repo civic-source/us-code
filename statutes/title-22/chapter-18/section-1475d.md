@@ -3,9 +3,9 @@ title: "Section 1475d - Compensation for disability or death"
 usc_title: 22
 usc_section: "1475d"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1475d"
-generated_at: "2026-12-27T14:22:09.866Z"
+generated_at: "2026-12-27T14:23:31.227Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 228 - Omitted"
 usc_title: 45
 usc_section: "228"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 228"
-generated_at: "2026-12-27T14:22:29.216Z"
+generated_at: "2026-12-27T14:23:54.848Z"
 status: "omitted"
 ---
 

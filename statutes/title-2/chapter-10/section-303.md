@@ -3,9 +3,9 @@ title: "Section 303 - Dual compensation"
 usc_title: 2
 usc_section: "303"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 303"
-generated_at: "2026-12-27T14:21:45.075Z"
+generated_at: "2026-12-27T14:23:07.295Z"
 status: "active"
 ---
 

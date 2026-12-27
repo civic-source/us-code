@@ -3,9 +3,9 @@ title: "Section 2173 - Education loan repayment program: commissioned officers i
 usc_title: 10
 usc_section: "2173"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2173"
-generated_at: "2026-12-27T14:21:53.269Z"
+generated_at: "2026-12-27T14:23:13.491Z"
 status: "active"
 ---
 

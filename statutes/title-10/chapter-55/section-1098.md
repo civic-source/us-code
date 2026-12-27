@@ -3,9 +3,9 @@ title: "Section 1098 - Incentives for participation in cost-effective health car
 usc_title: 10
 usc_section: "1098"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1098"
-generated_at: "2026-12-27T14:21:53.110Z"
+generated_at: "2026-12-27T14:23:13.325Z"
 status: "active"
 ---
 

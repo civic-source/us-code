@@ -3,9 +3,9 @@ title: "Section 1506 - Authorization of appropriations"
 usc_title: 41
 usc_section: "1506"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1506"
-generated_at: "2026-12-27T14:22:28.277Z"
+generated_at: "2026-12-27T14:23:54.660Z"
 status: "active"
 ---
 

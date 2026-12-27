@@ -3,9 +3,9 @@ title: "Section 10805 - Prohibition on transfers of funds involving the Russian 
 usc_title: 22
 usc_section: "10805"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 10805"
-generated_at: "2026-12-27T14:22:10.391Z"
+generated_at: "2026-12-27T14:23:31.790Z"
 status: "active"
 ---
 

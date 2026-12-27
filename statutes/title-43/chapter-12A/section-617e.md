@@ -3,9 +3,9 @@ title: "Section 617e - Uses to be made of dam and reservoir; title in whom; leas
 usc_title: 43
 usc_section: "617e"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 617e"
-generated_at: "2026-12-27T14:22:28.968Z"
+generated_at: "2026-12-27T14:23:55.742Z"
 status: "active"
 ---
 

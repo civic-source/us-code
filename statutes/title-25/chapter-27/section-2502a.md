@@ -3,9 +3,9 @@ title: "Section 2502a - Retrocession or re-assumption of Indian education funds"
 usc_title: 25
 usc_section: "2502a"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2502a"
-generated_at: "2026-12-27T14:22:07.248Z"
+generated_at: "2026-12-27T14:23:29.759Z"
 status: "active"
 ---
 

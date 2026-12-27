@@ -3,9 +3,9 @@ title: "Section 165 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(13), 
 usc_title: 50
 usc_section: "165"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 165"
-generated_at: "2026-12-27T14:22:38.637Z"
+generated_at: "2026-12-27T14:24:00.927Z"
 status: "repealed"
 ---
 

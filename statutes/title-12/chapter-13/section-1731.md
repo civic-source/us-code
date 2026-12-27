@@ -3,9 +3,9 @@ title: "Section 1731 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, ef
 usc_title: 12
 usc_section: "1731"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1731"
-generated_at: "2026-12-27T14:21:56.900Z"
+generated_at: "2026-12-27T14:23:19.000Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 526 - Authority of Attorney General to investigate United States
 usc_title: 28
 usc_section: "526"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 526"
-generated_at: "2026-12-27T14:22:12.380Z"
+generated_at: "2026-12-27T14:23:35.224Z"
 status: "active"
 ---
 

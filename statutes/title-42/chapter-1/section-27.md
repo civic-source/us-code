@@ -3,9 +3,9 @@ title: "Section 27 - Definitions"
 usc_title: 42
 usc_section: "27"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 27"
-generated_at: "2026-12-27T14:22:33.884Z"
+generated_at: "2026-12-27T14:23:51.959Z"
 status: "active"
 ---
 

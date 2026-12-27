@@ -3,9 +3,9 @@ title: "Section 620 - Federal Judicial Center"
 usc_title: 28
 usc_section: "620"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 620"
-generated_at: "2026-12-27T14:22:12.408Z"
+generated_at: "2026-12-27T14:23:35.251Z"
 status: "active"
 ---
 

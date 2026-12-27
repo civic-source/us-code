@@ -3,9 +3,9 @@ title: "Section 10 - Loan forgiveness for teachers"
 usc_title: 20
 usc_section: "10"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 10"
-generated_at: "2026-12-27T14:22:03.024Z"
+generated_at: "2026-12-27T14:23:25.216Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 111 - Procurement"
 usc_title: 41
 usc_section: "111"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 111"
-generated_at: "2026-12-27T14:22:28.265Z"
+generated_at: "2026-12-27T14:23:54.649Z"
 status: "active"
 ---
 

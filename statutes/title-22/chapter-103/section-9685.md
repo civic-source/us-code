@@ -3,9 +3,9 @@ title: "Section 9685 - Transitional authorities"
 usc_title: 22
 usc_section: "9685"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9685"
-generated_at: "2026-12-27T14:22:10.373Z"
+generated_at: "2026-12-27T14:23:31.773Z"
 status: "active"
 ---
 

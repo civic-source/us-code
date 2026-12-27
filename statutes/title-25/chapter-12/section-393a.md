@@ -3,9 +3,9 @@ title: "Section 393a - Lands of Five Civilized Tribes"
 usc_title: 25
 usc_section: "393a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 393a"
-generated_at: "2026-12-27T14:22:07.140Z"
+generated_at: "2026-12-27T14:23:29.656Z"
 status: "active"
 ---
 

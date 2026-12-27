@@ -3,9 +3,9 @@ title: "Section 1772 - Vegetation managment,1 1 So in original. Probably should 
 usc_title: 43
 usc_section: "1772"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1772"
-generated_at: "2026-12-27T14:22:29.070Z"
+generated_at: "2026-12-27T14:23:55.838Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2249 - Certified copies of indictment, plea and judgment; duty o
 usc_title: 28
 usc_section: "2249"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2249"
-generated_at: "2026-12-27T14:22:12.474Z"
+generated_at: "2026-12-27T14:23:35.319Z"
 status: "active"
 ---
 

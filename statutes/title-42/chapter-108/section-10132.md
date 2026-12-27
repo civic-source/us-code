@@ -3,9 +3,9 @@ title: "Section 10132 - Recommendation of candidate sites for site characterizat
 usc_title: 42
 usc_section: "10132"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10132"
-generated_at: "2026-12-27T14:22:36.202Z"
+generated_at: "2026-12-27T14:23:54.106Z"
 status: "active"
 ---
 

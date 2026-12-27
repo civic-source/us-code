@@ -3,9 +3,9 @@ title: "Section 2106b - Use of money collected from States for fire suppression 
 usc_title: 16
 usc_section: "2106b"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2106b"
-generated_at: "2026-12-27T14:22:05.186Z"
+generated_at: "2026-12-27T14:23:27.342Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6039L - Information required from qualified opportunity zone bus
 usc_title: 26
 usc_section: "6039L"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6039L"
-generated_at: "2026-12-27T14:22:16.644Z"
+generated_at: "2026-12-27T14:23:38.547Z"
 status: "active"
 ---
 

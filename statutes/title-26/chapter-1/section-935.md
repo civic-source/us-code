@@ -3,9 +3,9 @@ title: "Section 935 - Repealed. Pub. L. 99–514, title XII, § 1272(d)(2), Oct.
 usc_title: 26
 usc_section: "935"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 935"
-generated_at: "2026-12-27T14:22:16.292Z"
+generated_at: "2026-12-27T14:23:38.202Z"
 status: "repealed"
 ---
 

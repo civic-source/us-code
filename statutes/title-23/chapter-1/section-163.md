@@ -3,9 +3,9 @@ title: "Section 163 - Safety incentives to prevent operation of motor vehicles b
 usc_title: 23
 usc_section: "163"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 163"
-generated_at: "2026-12-27T14:22:07.679Z"
+generated_at: "2026-12-27T14:23:29.150Z"
 status: "active"
 ---
 

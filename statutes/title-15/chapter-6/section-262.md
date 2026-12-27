@@ -3,9 +3,9 @@ title: "Section 262 - Duty to observe standard time of zones"
 usc_title: 15
 usc_section: "262"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 262"
-generated_at: "2026-12-27T14:21:58.425Z"
+generated_at: "2026-12-27T14:23:20.651Z"
 status: "active"
 ---
 

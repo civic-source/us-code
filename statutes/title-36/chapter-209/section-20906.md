@@ -3,9 +3,9 @@ title: "Section 20906 - Powers"
 usc_title: 36
 usc_section: "20906"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20906"
-generated_at: "2026-12-27T14:22:21.692Z"
+generated_at: "2026-12-27T14:23:45.175Z"
 status: "active"
 ---
 

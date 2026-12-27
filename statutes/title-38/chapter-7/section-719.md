@@ -3,9 +3,9 @@ title: "Section 719 - Reduction of benefits of employees convicted of certain cr
 usc_title: 38
 usc_section: "719"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 719"
-generated_at: "2026-12-27T14:22:23.017Z"
+generated_at: "2026-12-27T14:23:44.451Z"
 status: "active"
 ---
 

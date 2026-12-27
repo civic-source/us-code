@@ -3,9 +3,9 @@ title: "Section 3408 - Employee organization representation"
 usc_title: 5
 usc_section: "3408"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3408"
-generated_at: "2026-12-27T14:21:46.172Z"
+generated_at: "2026-12-27T14:23:08.372Z"
 status: "active"
 ---
 

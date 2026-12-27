@@ -3,9 +3,9 @@ title: "Section 8303 - Office of Volunteers for Prosperity"
 usc_title: 22
 usc_section: "8303"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8303"
-generated_at: "2026-12-27T14:22:10.315Z"
+generated_at: "2026-12-27T14:23:31.712Z"
 status: "active"
 ---
 

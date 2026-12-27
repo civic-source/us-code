@@ -3,9 +3,9 @@ title: "Section 1728a - President’s Emergency Food Assistance Fund"
 usc_title: 7
 usc_section: "1728a"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1728a"
-generated_at: "2026-12-27T14:21:49.407Z"
+generated_at: "2026-12-27T14:23:15.700Z"
 status: "active"
 ---
 

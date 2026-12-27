@@ -3,9 +3,9 @@ title: "Section 6408 - Market survey and consumer protection"
 usc_title: 15
 usc_section: "6408"
 chapter: 90
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6408"
-generated_at: "2026-12-27T14:21:58.804Z"
+generated_at: "2026-12-27T14:23:21.056Z"
 status: "active"
 ---
 

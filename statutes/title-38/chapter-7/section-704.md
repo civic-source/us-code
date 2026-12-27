@@ -3,9 +3,9 @@ title: "Section 704 - Waiver of pay limitation for certain employees"
 usc_title: 38
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 704"
-generated_at: "2026-12-27T14:22:23.015Z"
+generated_at: "2026-12-27T14:23:44.446Z"
 status: "active"
 ---
 

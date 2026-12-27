@@ -3,9 +3,9 @@ title: "Section 354 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [t
 usc_title: 20
 usc_section: "354"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 354"
-generated_at: "2026-12-27T14:22:02.923Z"
+generated_at: "2026-12-27T14:23:25.117Z"
 status: "repealed"
 ---
 

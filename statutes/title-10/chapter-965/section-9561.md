@@ -3,9 +3,9 @@ title: "Section 9561 - Rations"
 usc_title: 10
 usc_section: "9561"
 chapter: 965
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9561"
-generated_at: "2026-12-27T14:21:53.848Z"
+generated_at: "2026-12-27T14:23:14.083Z"
 status: "active"
 ---
 

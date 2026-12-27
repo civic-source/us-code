@@ -3,9 +3,9 @@ title: "Section 7717 - Personnel outside the United States"
 usc_title: 22
 usc_section: "7717"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7717"
-generated_at: "2026-12-27T14:22:10.305Z"
+generated_at: "2026-12-27T14:23:31.701Z"
 status: "active"
 ---
 

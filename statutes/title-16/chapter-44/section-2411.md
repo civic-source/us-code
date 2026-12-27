@@ -3,9 +3,9 @@ title: "Section 2411 - Federal agency cooperation"
 usc_title: 16
 usc_section: "2411"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2411"
-generated_at: "2026-12-27T14:22:05.191Z"
+generated_at: "2026-12-27T14:23:27.348Z"
 status: "active"
 ---
 

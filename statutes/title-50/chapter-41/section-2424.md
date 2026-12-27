@@ -3,9 +3,9 @@ title: "Section 2424 - Procedures relating to access by individuals to classifie
 usc_title: 50
 usc_section: "2424"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2424"
-generated_at: "2026-12-27T14:22:38.759Z"
+generated_at: "2026-12-27T14:24:01.043Z"
 status: "active"
 ---
 

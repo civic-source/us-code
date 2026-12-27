@@ -3,9 +3,9 @@ title: "Section 2152 - Assistance for victims of torture"
 usc_title: 22
 usc_section: "2152"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2152"
-generated_at: "2026-12-27T14:22:09.936Z"
+generated_at: "2026-12-27T14:23:31.304Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 413 - Special provisions concerning the Department of Justice"
 usc_title: 5
 usc_section: "413"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 413"
-generated_at: "2026-12-27T14:21:46.051Z"
+generated_at: "2026-12-27T14:23:08.244Z"
 status: "active"
 ---
 

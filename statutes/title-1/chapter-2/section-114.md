@@ -3,9 +3,9 @@ title: "Section 114 - Sealing of instruments"
 usc_title: 1
 usc_section: "114"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "1 U.S.C. § 114"
-generated_at: "2026-12-27T14:21:44.551Z"
+generated_at: "2026-12-27T14:23:06.632Z"
 status: "active"
 ---
 

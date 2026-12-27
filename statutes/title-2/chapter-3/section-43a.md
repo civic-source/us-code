@@ -3,9 +3,9 @@ title: "Section 43a - Omitted"
 usc_title: 2
 usc_section: "43a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 43a"
-generated_at: "2026-12-27T14:21:45.028Z"
+generated_at: "2026-12-27T14:23:07.246Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3079c - Eligibility of former officers to compete for certain po
 usc_title: 33
 usc_section: "3079c"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3079c"
-generated_at: "2026-12-27T14:22:19.636Z"
+generated_at: "2026-12-27T14:23:41.710Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 894d - Applicability of policies to crews of vessels secured by 
 usc_title: 33
 usc_section: "894d"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 894d"
-generated_at: "2026-12-27T14:22:19.448Z"
+generated_at: "2026-12-27T14:23:41.534Z"
 status: "active"
 ---
 

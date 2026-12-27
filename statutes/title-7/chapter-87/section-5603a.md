@@ -3,9 +3,9 @@ title: "Section 5603a - Global market strategy"
 usc_title: 7
 usc_section: "5603a"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5603a"
-generated_at: "2026-12-27T14:21:49.608Z"
+generated_at: "2026-12-27T14:23:15.903Z"
 status: "active"
 ---
 

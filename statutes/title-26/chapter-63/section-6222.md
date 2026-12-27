@@ -3,9 +3,9 @@ title: "Section 6222 - Partner’s return must be consistent with partnership re
 usc_title: 26
 usc_section: "6222"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6222"
-generated_at: "2026-12-27T14:22:16.697Z"
+generated_at: "2026-12-27T14:23:38.597Z"
 status: "active"
 ---
 

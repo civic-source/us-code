@@ -3,9 +3,9 @@ title: "Section 40104 - Reports filed with the Commission"
 usc_title: 46
 usc_section: "40104"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40104"
-generated_at: "2026-12-27T14:22:40.251Z"
+generated_at: "2026-12-27T14:24:00.118Z"
 status: "active"
 ---
 

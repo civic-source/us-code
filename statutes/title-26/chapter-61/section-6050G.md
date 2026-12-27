@@ -3,9 +3,9 @@ title: "Section 6050G - Returns relating to certain railroad retirement benefits
 usc_title: 26
 usc_section: "6050G"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050G"
-generated_at: "2026-12-27T14:22:16.655Z"
+generated_at: "2026-12-27T14:23:38.555Z"
 status: "active"
 ---
 

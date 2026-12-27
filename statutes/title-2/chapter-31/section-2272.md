@@ -3,9 +3,9 @@ title: "Section 2272 - Acceptance of volunteer services"
 usc_title: 2
 usc_section: "2272"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2272"
-generated_at: "2026-12-27T14:21:45.173Z"
+generated_at: "2026-12-27T14:23:07.394Z"
 status: "active"
 ---
 

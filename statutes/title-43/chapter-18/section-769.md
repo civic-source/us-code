@@ -3,9 +3,9 @@ title: "Section 769 - Repealed. Apr. 29, 1950, ch. 134, § 4, 64 Stat. 93"
 usc_title: 43
 usc_section: "769"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 769"
-generated_at: "2026-12-27T14:22:28.982Z"
+generated_at: "2026-12-27T14:23:55.755Z"
 status: "repealed"
 ---
 

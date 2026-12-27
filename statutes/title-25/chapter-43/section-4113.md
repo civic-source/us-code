@@ -3,9 +3,9 @@ title: "Section 4113 - Review of plans"
 usc_title: 25
 usc_section: "4113"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4113"
-generated_at: "2026-12-27T14:22:07.285Z"
+generated_at: "2026-12-27T14:23:29.795Z"
 status: "active"
 ---
 

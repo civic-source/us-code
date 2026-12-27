@@ -3,9 +3,9 @@ title: "Section 2435 - Commercial agreements"
 usc_title: 19
 usc_section: "2435"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2435"
-generated_at: "2026-12-27T14:22:00.969Z"
+generated_at: "2026-12-27T14:23:23.320Z"
 status: "active"
 ---
 

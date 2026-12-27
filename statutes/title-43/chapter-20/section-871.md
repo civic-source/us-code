@@ -3,9 +3,9 @@ title: "Section 871 - Certain grants and laws unaffected"
 usc_title: 43
 usc_section: "871"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 871"
-generated_at: "2026-12-27T14:22:28.990Z"
+generated_at: "2026-12-27T14:23:55.760Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1591 - Reimbursement for travel and transportation expenses when
 usc_title: 10
 usc_section: "1591"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1591"
-generated_at: "2026-12-27T14:21:53.212Z"
+generated_at: "2026-12-27T14:23:13.431Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 267 - Losses, expenses, and interest with respect to transaction
 usc_title: 26
 usc_section: "267"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 267"
-generated_at: "2026-12-27T14:22:15.970Z"
+generated_at: "2026-12-27T14:23:37.899Z"
 status: "active"
 ---
 

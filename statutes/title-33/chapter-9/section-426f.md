@@ -3,9 +3,9 @@ title: "Section 426f - Reimbursements"
 usc_title: 33
 usc_section: "426f"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426f"
-generated_at: "2026-12-27T14:22:19.388Z"
+generated_at: "2026-12-27T14:23:41.471Z"
 status: "active"
 ---
 

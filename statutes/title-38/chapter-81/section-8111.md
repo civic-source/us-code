@@ -3,9 +3,9 @@ title: "Section 8111 - Sharing of Department of Veterans Affairs and Department 
 usc_title: 38
 usc_section: "8111"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8111"
-generated_at: "2026-12-27T14:22:23.388Z"
+generated_at: "2026-12-27T14:23:44.812Z"
 status: "active"
 ---
 

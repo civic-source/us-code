@@ -3,9 +3,9 @@ title: "Section 5683 - Penalty and forfeiture for removal of liquors under impro
 usc_title: 26
 usc_section: "5683"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5683"
-generated_at: "2026-12-27T14:22:16.617Z"
+generated_at: "2026-12-27T14:23:38.518Z"
 status: "active"
 ---
 

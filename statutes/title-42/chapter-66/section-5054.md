@@ -3,9 +3,9 @@ title: "Section 5054 - Distribution of benefits between rural and urban areas"
 usc_title: 42
 usc_section: "5054"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5054"
-generated_at: "2026-12-27T14:22:35.788Z"
+generated_at: "2026-12-27T14:23:53.671Z"
 status: "active"
 ---
 

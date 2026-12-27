@@ -3,9 +3,9 @@ title: "Section 1079c - Provisional coverage for emerging services and supplies"
 usc_title: 10
 usc_section: "1079c"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1079c"
-generated_at: "2026-12-27T14:21:53.097Z"
+generated_at: "2026-12-27T14:23:13.310Z"
 status: "active"
 ---
 

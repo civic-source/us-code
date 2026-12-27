@@ -3,9 +3,9 @@ title: "Section 516 - Effect upon enlisted status of acceptance of appointment a
 usc_title: 10
 usc_section: "516"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 516"
-generated_at: "2026-12-27T14:21:52.918Z"
+generated_at: "2026-12-27T14:23:13.122Z"
 status: "active"
 ---
 

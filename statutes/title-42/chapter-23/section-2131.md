@@ -3,9 +3,9 @@ title: "Section 2131 - License required"
 usc_title: 42
 usc_section: "2131"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2131"
-generated_at: "2026-12-27T14:22:35.553Z"
+generated_at: "2026-12-27T14:23:53.430Z"
 status: "active"
 ---
 

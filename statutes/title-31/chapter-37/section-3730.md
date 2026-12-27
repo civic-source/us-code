@@ -3,9 +3,9 @@ title: "Section 3730 - Civil actions for false claims"
 usc_title: 31
 usc_section: "3730"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3730"
-generated_at: "2026-12-27T14:22:18.767Z"
+generated_at: "2026-12-27T14:23:42.195Z"
 status: "active"
 ---
 

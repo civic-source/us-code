@@ -3,9 +3,9 @@ title: "Section 170 - Charitable, etc., contributions and gifts"
 usc_title: 26
 usc_section: "170"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 170"
-generated_at: "2026-12-27T14:22:15.917Z"
+generated_at: "2026-12-27T14:23:37.846Z"
 status: "active"
 ---
 

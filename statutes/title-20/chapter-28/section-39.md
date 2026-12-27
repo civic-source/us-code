@@ -3,9 +3,9 @@ title: "Section 39 - Repealed. Pub. L. 102–325, title IV, § 406(g)(1), July 2
 usc_title: 20
 usc_section: "39"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 39"
-generated_at: "2026-12-27T14:22:03.003Z"
+generated_at: "2026-12-27T14:23:25.194Z"
 status: "repealed"
 ---
 

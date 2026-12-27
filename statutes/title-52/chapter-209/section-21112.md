@@ -3,9 +3,9 @@ title: "Section 21112 - Establishment of State-based administrative complaint pr
 usc_title: 52
 usc_section: "21112"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 21112"
-generated_at: "2026-12-27T14:22:43.889Z"
+generated_at: "2026-12-27T14:24:02.682Z"
 status: "active"
 ---
 

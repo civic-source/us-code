@@ -3,9 +3,9 @@ title: "Section 455a - State taxation; lands of desert-land entryman"
 usc_title: 43
 usc_section: "455a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 455a"
-generated_at: "2026-12-27T14:22:28.953Z"
+generated_at: "2026-12-27T14:23:55.725Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9111 - Assistance for providers of transportation services affec
 usc_title: 15
 usc_section: "9111"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9111"
-generated_at: "2026-12-27T14:21:58.873Z"
+generated_at: "2026-12-27T14:23:21.129Z"
 status: "active"
 ---
 

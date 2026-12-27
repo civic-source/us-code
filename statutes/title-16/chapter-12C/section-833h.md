@@ -3,9 +3,9 @@ title: "Section 833h - Personnel; appointment and compensation"
 usc_title: 16
 usc_section: "833h"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 833h"
-generated_at: "2026-12-27T14:22:04.986Z"
+generated_at: "2026-12-27T14:23:27.154Z"
 status: "active"
 ---
 

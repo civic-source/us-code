@@ -3,9 +3,9 @@ title: "Section 3202 - Beneficiary country"
 usc_title: 19
 usc_section: "3202"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3202"
-generated_at: "2026-12-27T14:22:01.005Z"
+generated_at: "2026-12-27T14:23:23.358Z"
 status: "active"
 ---
 

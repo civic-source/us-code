@@ -3,9 +3,9 @@ title: "Section 3214 - Mailing privilege of former President; surviving spouse o
 usc_title: 39
 usc_section: "3214"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3214"
-generated_at: "2026-12-27T14:22:24.276Z"
+generated_at: "2026-12-27T14:23:45.440Z"
 status: "active"
 ---
 

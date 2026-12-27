@@ -3,9 +3,9 @@ title: "Section 64 - Repealed. Pub. L. 86–230, § 7, Sept. 8, 1959, 73 Stat. 4
 usc_title: 12
 usc_section: "64"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 64"
-generated_at: "2026-12-27T14:21:56.711Z"
+generated_at: "2026-12-27T14:23:18.812Z"
 status: "repealed"
 ---
 

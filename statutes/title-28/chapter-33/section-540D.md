@@ -3,9 +3,9 @@ title: "Section 540D - Multidisciplinary teams"
 usc_title: 28
 usc_section: "540D"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 540D"
-generated_at: "2026-12-27T14:22:12.386Z"
+generated_at: "2026-12-27T14:23:35.231Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60304 - Presidential suspension of tonnage taxes and light money
 usc_title: 46
 usc_section: "60304"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 60304"
-generated_at: "2026-12-27T14:22:40.345Z"
+generated_at: "2026-12-27T14:24:00.212Z"
 status: "active"
 ---
 

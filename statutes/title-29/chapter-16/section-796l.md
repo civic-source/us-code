@@ -3,9 +3,9 @@ title: "Section 796l - Authorization of appropriations"
 usc_title: 29
 usc_section: "796l"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 796l"
-generated_at: "2026-12-27T14:22:13.267Z"
+generated_at: "2026-12-27T14:23:34.641Z"
 status: "active"
 ---
 

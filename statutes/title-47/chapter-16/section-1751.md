@@ -3,9 +3,9 @@ title: "Section 1751 - Definitions"
 usc_title: 47
 usc_section: "1751"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1751"
-generated_at: "2026-12-27T14:22:39.443Z"
+generated_at: "2026-12-27T14:23:57.534Z"
 status: "active"
 ---
 

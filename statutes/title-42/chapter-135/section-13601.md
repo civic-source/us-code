@@ -3,9 +3,9 @@ title: "Section 13601 - Compliance by owners as condition of Federal assistance"
 usc_title: 42
 usc_section: "13601"
 chapter: 135
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13601"
-generated_at: "2026-12-27T14:22:36.357Z"
+generated_at: "2026-12-27T14:23:54.259Z"
 status: "active"
 ---
 

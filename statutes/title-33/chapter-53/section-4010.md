@@ -3,9 +3,9 @@ title: "Section 4010 - Hypoxia or harmful algal bloom of national significance"
 usc_title: 33
 usc_section: "4010"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 4010"
-generated_at: "2026-12-27T14:22:19.657Z"
+generated_at: "2026-12-27T14:23:41.731Z"
 status: "active"
 ---
 

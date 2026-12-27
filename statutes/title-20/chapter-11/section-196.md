@@ -3,9 +3,9 @@ title: "Section 196 - Concessions, fees, and voluntary services"
 usc_title: 20
 usc_section: "196"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 196"
-generated_at: "2026-12-27T14:22:02.919Z"
+generated_at: "2026-12-27T14:23:25.110Z"
 status: "active"
 ---
 

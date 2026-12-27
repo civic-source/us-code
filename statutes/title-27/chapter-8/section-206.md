@@ -3,9 +3,9 @@ title: "Section 206 - Bulk sales and bottling"
 usc_title: 27
 usc_section: "206"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 206"
-generated_at: "2026-12-27T14:22:11.560Z"
+generated_at: "2026-12-27T14:23:33.743Z"
 status: "active"
 ---
 

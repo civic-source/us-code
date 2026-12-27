@@ -3,9 +3,9 @@ title: "Section 5203 - Purpose"
 usc_title: 7
 usc_section: "5203"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5203"
-generated_at: "2026-12-27T14:21:49.605Z"
+generated_at: "2026-12-27T14:23:15.899Z"
 status: "active"
 ---
 

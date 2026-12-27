@@ -3,9 +3,9 @@ title: "Section 16762 - Transferred"
 usc_title: 42
 usc_section: "16762"
 chapter: 150
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16762"
-generated_at: "2026-12-27T14:22:36.437Z"
+generated_at: "2026-12-27T14:23:54.343Z"
 status: "transferred"
 ---
 

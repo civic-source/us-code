@@ -3,9 +3,9 @@ title: "Section 272 - Citizenship and Immigration Services Ombudsman"
 usc_title: 6
 usc_section: "272"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 272"
-generated_at: "2026-12-27T14:21:47.955Z"
+generated_at: "2026-12-27T14:23:10.596Z"
 status: "active"
 ---
 

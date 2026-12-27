@@ -3,9 +3,9 @@ title: "Section 831k - Transmission lines; construction or lease; sale of power 
 usc_title: 16
 usc_section: "831k"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831k"
-generated_at: "2026-12-27T14:22:04.979Z"
+generated_at: "2026-12-27T14:23:27.146Z"
 status: "active"
 ---
 

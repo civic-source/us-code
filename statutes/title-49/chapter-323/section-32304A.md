@@ -3,9 +3,9 @@ title: "Section 32304A - Consumer tire information and standards"
 usc_title: 49
 usc_section: "32304A"
 chapter: 323
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 32304A"
-generated_at: "2026-12-27T14:22:41.762Z"
+generated_at: "2026-12-27T14:23:59.283Z"
 status: "active"
 ---
 

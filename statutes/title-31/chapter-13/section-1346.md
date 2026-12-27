@@ -3,9 +3,9 @@ title: "Section 1346 - Commissions, councils, boards, and inter­agency and simi
 usc_title: 31
 usc_section: "1346"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1346"
-generated_at: "2026-12-27T14:22:18.713Z"
+generated_at: "2026-12-27T14:23:42.137Z"
 status: "active"
 ---
 

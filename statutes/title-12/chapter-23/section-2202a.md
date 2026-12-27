@@ -3,9 +3,9 @@ title: "Section 2202a - Restructuring distressed loans"
 usc_title: 12
 usc_section: "2202a"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2202a"
-generated_at: "2026-12-27T14:21:57.051Z"
+generated_at: "2026-12-27T14:23:19.151Z"
 status: "active"
 ---
 

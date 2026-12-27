@@ -3,9 +3,9 @@ title: "Section 4532 - Special rules for automotive goods"
 usc_title: 19
 usc_section: "4532"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4532"
-generated_at: "2026-12-27T14:22:01.103Z"
+generated_at: "2026-12-27T14:23:23.447Z"
 status: "active"
 ---
 

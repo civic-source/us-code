@@ -3,9 +3,9 @@ title: "Section 9845 - Repealed. Pub. L. 103–252, title I, § 117, May 18, 199
 usc_title: 42
 usc_section: "9845"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9845"
-generated_at: "2026-12-27T14:22:36.182Z"
+generated_at: "2026-12-27T14:23:54.086Z"
 status: "repealed"
 ---
 

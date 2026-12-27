@@ -3,9 +3,9 @@ title: "Section 8911 - Advisory committee"
 usc_title: 5
 usc_section: "8911"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8911"
-generated_at: "2026-12-27T14:21:46.449Z"
+generated_at: "2026-12-27T14:23:08.655Z"
 status: "active"
 ---
 

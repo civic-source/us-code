@@ -3,9 +3,9 @@ title: "Section 453 - Definitions"
 usc_title: 21
 usc_section: "453"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 453"
-generated_at: "2026-12-27T14:22:08.377Z"
+generated_at: "2026-12-27T14:23:32.458Z"
 status: "active"
 ---
 

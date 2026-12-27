@@ -3,9 +3,9 @@ title: "Section 6371g - Allocation of grants"
 usc_title: 42
 usc_section: "6371g"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6371g"
-generated_at: "2026-12-27T14:22:35.930Z"
+generated_at: "2026-12-27T14:23:53.817Z"
 status: "active"
 ---
 

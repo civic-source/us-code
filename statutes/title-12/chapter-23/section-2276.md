@@ -3,9 +3,9 @@ title: "Section 2276 - Access to and examination by Comptroller General of books
 usc_title: 12
 usc_section: "2276"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2276"
-generated_at: "2026-12-27T14:21:57.060Z"
+generated_at: "2026-12-27T14:23:19.162Z"
 status: "active"
 ---
 

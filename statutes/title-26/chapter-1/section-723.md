@@ -3,9 +3,9 @@ title: "Section 723 - Basis of property contributed to partnership"
 usc_title: 26
 usc_section: "723"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 723"
-generated_at: "2026-12-27T14:22:16.210Z"
+generated_at: "2026-12-27T14:23:38.123Z"
 status: "active"
 ---
 

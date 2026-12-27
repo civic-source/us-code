@@ -3,9 +3,9 @@ title: "Section 615 - Inspection of carcasses, meat of which is intended for exp
 usc_title: 21
 usc_section: "615"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 615"
-generated_at: "2026-12-27T14:22:08.384Z"
+generated_at: "2026-12-27T14:23:32.465Z"
 status: "active"
 ---
 

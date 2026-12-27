@@ -3,9 +3,9 @@ title: "Section 3707 - Tanker minimum standards"
 usc_title: 46
 usc_section: "3707"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3707"
-generated_at: "2026-12-27T14:22:40.174Z"
+generated_at: "2026-12-27T14:24:00.039Z"
 status: "active"
 ---
 

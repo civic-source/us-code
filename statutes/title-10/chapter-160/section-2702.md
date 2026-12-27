@@ -3,9 +3,9 @@ title: "Section 2702 - Research, development, and demonstration program"
 usc_title: 10
 usc_section: "2702"
 chapter: 160
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2702"
-generated_at: "2026-12-27T14:21:53.408Z"
+generated_at: "2026-12-27T14:23:13.633Z"
 status: "active"
 ---
 

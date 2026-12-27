@@ -3,9 +3,9 @@ title: "Section 85 - Unemployment compensation"
 usc_title: 26
 usc_section: "85"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 85"
-generated_at: "2026-12-27T14:22:15.809Z"
+generated_at: "2026-12-27T14:23:37.740Z"
 status: "active"
 ---
 

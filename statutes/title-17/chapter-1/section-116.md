@@ -3,9 +3,9 @@ title: "Section 116 - Negotiated licenses for public performances by means of co
 usc_title: 17
 usc_section: "116"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 116"
-generated_at: "2026-12-27T14:22:00.181Z"
+generated_at: "2026-12-27T14:23:22.416Z"
 status: "active"
 ---
 

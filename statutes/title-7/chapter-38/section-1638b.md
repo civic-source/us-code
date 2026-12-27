@@ -3,9 +3,9 @@ title: "Section 1638b - Enforcement"
 usc_title: 7
 usc_section: "1638b"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1638b"
-generated_at: "2026-12-27T14:21:49.393Z"
+generated_at: "2026-12-27T14:23:15.685Z"
 status: "active"
 ---
 

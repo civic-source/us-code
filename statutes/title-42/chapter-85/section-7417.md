@@ -3,9 +3,9 @@ title: "Section 7417 - Advisory committees"
 usc_title: 42
 usc_section: "7417"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7417"
-generated_at: "2026-12-27T14:22:36.033Z"
+generated_at: "2026-12-27T14:23:53.936Z"
 status: "active"
 ---
 

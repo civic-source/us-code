@@ -3,9 +3,9 @@ title: "Section 7604 - Citizen suits"
 usc_title: 42
 usc_section: "7604"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7604"
-generated_at: "2026-12-27T14:22:36.066Z"
+generated_at: "2026-12-27T14:23:53.969Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 825p - Jurisdiction of offenses; enforcement of liabilities and 
 usc_title: 16
 usc_section: "825p"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 825p"
-generated_at: "2026-12-27T14:22:04.974Z"
+generated_at: "2026-12-27T14:23:27.142Z"
 status: "active"
 ---
 

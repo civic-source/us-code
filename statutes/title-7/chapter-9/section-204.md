@@ -3,9 +3,9 @@ title: "Section 204 - Bond and suspension of registrants"
 usc_title: 7
 usc_section: "204"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 204"
-generated_at: "2026-12-27T14:21:49.234Z"
+generated_at: "2026-12-27T14:23:15.524Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 294c - Education and training relating to geriatrics"
 usc_title: 42
 usc_section: "294c"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 294c"
-generated_at: "2026-12-27T14:22:34.374Z"
+generated_at: "2026-12-27T14:23:52.243Z"
 status: "active"
 ---
 

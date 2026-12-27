@@ -3,9 +3,9 @@ title: "Section 7501 - Definitions"
 usc_title: 16
 usc_section: "7501"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7501"
-generated_at: "2026-12-27T14:22:05.323Z"
+generated_at: "2026-12-27T14:23:27.476Z"
 status: "active"
 ---
 

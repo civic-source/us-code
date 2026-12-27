@@ -3,9 +3,9 @@ title: "Section 6404 - Agency requirements"
 usc_title: 31
 usc_section: "6404"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6404"
-generated_at: "2026-12-27T14:22:18.828Z"
+generated_at: "2026-12-27T14:23:42.257Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 55317 - Repealed. Pub. L. 113–67, div. A, title VI, § 602(a),
 usc_title: 46
 usc_section: "55317"
 chapter: 553
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 55317"
-generated_at: "2026-12-27T14:22:40.326Z"
+generated_at: "2026-12-27T14:24:00.197Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5301 - Representatives’ and Delegates’ salaries payable mont
 usc_title: 2
 usc_section: "5301"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5301"
-generated_at: "2026-12-27T14:21:45.202Z"
+generated_at: "2026-12-27T14:23:07.422Z"
 status: "active"
 ---
 

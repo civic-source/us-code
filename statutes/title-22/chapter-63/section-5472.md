@@ -3,9 +3,9 @@ title: "Section 5472 - Report on confidence building measures by Poland and Hung
 usc_title: 22
 usc_section: "5472"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5472"
-generated_at: "2026-12-27T14:22:10.216Z"
+generated_at: "2026-12-27T14:23:31.612Z"
 status: "active"
 ---
 

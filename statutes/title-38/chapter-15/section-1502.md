@@ -3,9 +3,9 @@ title: "Section 1502 - Determinations with respect to disability"
 usc_title: 38
 usc_section: "1502"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1502"
-generated_at: "2026-12-27T14:22:23.059Z"
+generated_at: "2026-12-27T14:23:44.489Z"
 status: "active"
 ---
 

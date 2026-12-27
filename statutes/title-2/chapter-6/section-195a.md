@@ -3,9 +3,9 @@ title: "Section 195a - Restriction on payment of witness fees or travel and subs
 usc_title: 2
 usc_section: "195a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 195a"
-generated_at: "2026-12-27T14:21:45.064Z"
+generated_at: "2026-12-27T14:23:07.288Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 106 - Commandant defined"
 usc_title: 14
 usc_section: "106"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 106"
-generated_at: "2026-12-27T14:21:55.372Z"
+generated_at: "2026-12-27T14:23:17.783Z"
 status: "active"
 ---
 

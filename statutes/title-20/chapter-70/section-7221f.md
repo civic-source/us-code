@@ -3,9 +3,9 @@ title: "Section 7221f - Solicitation of input from charter school operators"
 usc_title: 20
 usc_section: "7221f"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7221f"
-generated_at: "2026-12-27T14:22:03.311Z"
+generated_at: "2026-12-27T14:23:25.469Z"
 status: "active"
 ---
 

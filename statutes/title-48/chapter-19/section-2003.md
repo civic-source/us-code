@@ -3,9 +3,9 @@ title: "Section 2003 - Conference"
 usc_title: 48
 usc_section: "2003"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2003"
-generated_at: "2026-12-27T14:22:39.736Z"
+generated_at: "2026-12-27T14:23:57.821Z"
 status: "active"
 ---
 

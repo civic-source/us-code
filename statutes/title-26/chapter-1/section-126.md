@@ -3,9 +3,9 @@ title: "Section 126 - Certain cost-sharing payments"
 usc_title: 26
 usc_section: "126"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 126"
-generated_at: "2026-12-27T14:22:15.835Z"
+generated_at: "2026-12-27T14:23:37.766Z"
 status: "active"
 ---
 

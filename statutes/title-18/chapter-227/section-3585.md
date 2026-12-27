@@ -3,9 +3,9 @@ title: "Section 3585 - Calculation of a term of imprisonment"
 usc_title: 18
 usc_section: "3585"
 chapter: 227
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3585"
-generated_at: "2026-12-27T14:22:01.843Z"
+generated_at: "2026-12-27T14:23:24.125Z"
 status: "active"
 ---
 

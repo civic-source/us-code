@@ -3,9 +3,9 @@ title: "Section 8105 - Waiver"
 usc_title: 41
 usc_section: "8105"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8105"
-generated_at: "2026-12-27T14:22:28.329Z"
+generated_at: "2026-12-27T14:23:54.708Z"
 status: "active"
 ---
 

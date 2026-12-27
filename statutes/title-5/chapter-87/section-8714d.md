@@ -3,9 +3,9 @@ title: "Section 8714d - Option to receive “living benefits”"
 usc_title: 5
 usc_section: "8714d"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8714d"
-generated_at: "2026-12-27T14:21:46.436Z"
+generated_at: "2026-12-27T14:23:08.643Z"
 status: "active"
 ---
 

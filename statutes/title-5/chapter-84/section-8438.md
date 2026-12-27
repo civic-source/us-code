@@ -3,9 +3,9 @@ title: "Section 8438 - Investment of Thrift Savings Fund"
 usc_title: 5
 usc_section: "8438"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8438"
-generated_at: "2026-12-27T14:21:46.416Z"
+generated_at: "2026-12-27T14:23:08.618Z"
 status: "active"
 ---
 

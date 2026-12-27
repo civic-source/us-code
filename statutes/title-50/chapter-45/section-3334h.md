@@ -3,9 +3,9 @@ title: "Section 3334h - Data collection on attrition in intelligence community"
 usc_title: 50
 usc_section: "3334h"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3334h"
-generated_at: "2026-12-27T14:22:38.850Z"
+generated_at: "2026-12-27T14:24:01.131Z"
 status: "active"
 ---
 

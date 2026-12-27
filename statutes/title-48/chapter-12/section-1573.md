@@ -3,9 +3,9 @@ title: "Section 1573 - Time, frequency, and duration of regular sessions; specia
 usc_title: 48
 usc_section: "1573"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1573"
-generated_at: "2026-12-27T14:22:39.665Z"
+generated_at: "2026-12-27T14:23:57.751Z"
 status: "active"
 ---
 

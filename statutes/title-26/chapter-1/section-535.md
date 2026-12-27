@@ -3,9 +3,9 @@ title: "Section 535 - Accumulated taxable income"
 usc_title: 26
 usc_section: "535"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 535"
-generated_at: "2026-12-27T14:22:16.175Z"
+generated_at: "2026-12-27T14:23:38.090Z"
 status: "active"
 ---
 

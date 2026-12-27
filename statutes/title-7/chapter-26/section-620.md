@@ -3,9 +3,9 @@ title: "Section 620 - Falsely ascribing deductions or charges to taxes; penalty"
 usc_title: 7
 usc_section: "620"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 620"
-generated_at: "2026-12-27T14:21:49.279Z"
+generated_at: "2026-12-27T14:23:15.571Z"
 status: "active"
 ---
 

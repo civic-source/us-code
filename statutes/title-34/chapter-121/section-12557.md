@@ -3,9 +3,9 @@ title: "Section 12557 - Police Corps training"
 usc_title: 34
 usc_section: "12557"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12557"
-generated_at: "2026-12-27T14:22:20.121Z"
+generated_at: "2026-12-27T14:23:40.893Z"
 status: "active"
 ---
 

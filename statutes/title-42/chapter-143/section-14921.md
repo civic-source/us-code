@@ -3,9 +3,9 @@ title: "Section 14921 - Accreditation or approval required in order to provide a
 usc_title: 42
 usc_section: "14921"
 chapter: 143
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14921"
-generated_at: "2026-12-27T14:22:36.369Z"
+generated_at: "2026-12-27T14:23:54.274Z"
 status: "active"
 ---
 

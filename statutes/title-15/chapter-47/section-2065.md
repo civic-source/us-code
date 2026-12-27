@@ -3,9 +3,9 @@ title: "Section 2065 - Inspection and recordkeeping"
 usc_title: 15
 usc_section: "2065"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2065"
-generated_at: "2026-12-27T14:21:58.692Z"
+generated_at: "2026-12-27T14:23:20.940Z"
 status: "active"
 ---
 

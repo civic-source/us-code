@@ -3,9 +3,9 @@ title: "Section 11503 - Interaction with other Federal programs"
 usc_title: 42
 usc_section: "11503"
 chapter: 120
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11503"
-generated_at: "2026-12-27T14:22:36.257Z"
+generated_at: "2026-12-27T14:23:54.160Z"
 status: "active"
 ---
 

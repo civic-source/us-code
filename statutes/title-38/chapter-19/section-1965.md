@@ -3,9 +3,9 @@ title: "Section 1965 - Definitions"
 usc_title: 38
 usc_section: "1965"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1965"
-generated_at: "2026-12-27T14:22:23.155Z"
+generated_at: "2026-12-27T14:23:44.576Z"
 status: "active"
 ---
 

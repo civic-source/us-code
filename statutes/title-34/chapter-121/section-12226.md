@@ -3,9 +3,9 @@ title: "Section 12226 - Reports"
 usc_title: 34
 usc_section: "12226"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12226"
-generated_at: "2026-12-27T14:22:20.103Z"
+generated_at: "2026-12-27T14:23:40.877Z"
 status: "active"
 ---
 

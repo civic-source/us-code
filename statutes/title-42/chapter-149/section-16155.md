@@ -3,9 +3,9 @@ title: "Section 16155 - Hydrogen and Fuel Cell Technical Task Force"
 usc_title: 42
 usc_section: "16155"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16155"
-generated_at: "2026-12-27T14:22:36.400Z"
+generated_at: "2026-12-27T14:23:54.306Z"
 status: "active"
 ---
 

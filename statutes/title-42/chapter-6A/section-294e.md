@@ -3,9 +3,9 @@ title: "Section 294e - Allied health and other disciplines"
 usc_title: 42
 usc_section: "294e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 294e"
-generated_at: "2026-12-27T14:22:34.375Z"
+generated_at: "2026-12-27T14:23:52.244Z"
 status: "active"
 ---
 

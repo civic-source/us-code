@@ -3,9 +3,9 @@ title: "Section 1011l - Diploma mills"
 usc_title: 20
 usc_section: "1011l"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1011l"
-generated_at: "2026-12-27T14:22:02.957Z"
+generated_at: "2026-12-27T14:23:25.149Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7433 - Grants to reduce air pollution at ports"
 usc_title: 42
 usc_section: "7433"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7433"
-generated_at: "2026-12-27T14:22:36.037Z"
+generated_at: "2026-12-27T14:23:53.939Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7529 - Notification of suspected identity theft"
 usc_title: 26
 usc_section: "7529"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7529"
-generated_at: "2026-12-27T14:22:16.824Z"
+generated_at: "2026-12-27T14:23:38.721Z"
 status: "active"
 ---
 

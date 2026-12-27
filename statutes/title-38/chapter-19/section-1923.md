@@ -3,9 +3,9 @@ title: "Section 1923 - Veterans’ Special Life Insurance"
 usc_title: 38
 usc_section: "1923"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1923"
-generated_at: "2026-12-27T14:22:23.151Z"
+generated_at: "2026-12-27T14:23:44.573Z"
 status: "active"
 ---
 

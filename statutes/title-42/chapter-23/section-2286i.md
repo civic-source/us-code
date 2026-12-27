@@ -3,9 +3,9 @@ title: "Section 2286i - Annual authorization of appropriations"
 usc_title: 42
 usc_section: "2286i"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2286i"
-generated_at: "2026-12-27T14:22:35.588Z"
+generated_at: "2026-12-27T14:23:53.465Z"
 status: "active"
 ---
 

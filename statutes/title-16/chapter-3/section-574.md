@@ -3,9 +3,9 @@ title: "Section 574 - Damages caused private property in protection, administrat
 usc_title: 16
 usc_section: "574"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 574"
-generated_at: "2026-12-27T14:22:04.873Z"
+generated_at: "2026-12-27T14:23:27.043Z"
 status: "active"
 ---
 

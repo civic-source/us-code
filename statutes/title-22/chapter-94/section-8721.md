@@ -3,9 +3,9 @@ title: "Section 8721 - Imposition of sanctions with respect to the provision of 
 usc_title: 22
 usc_section: "8721"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8721"
-generated_at: "2026-12-27T14:22:10.332Z"
+generated_at: "2026-12-27T14:23:31.728Z"
 status: "active"
 ---
 

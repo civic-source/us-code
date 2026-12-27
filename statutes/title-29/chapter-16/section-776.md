@@ -3,9 +3,9 @@ title: "Section 776 - Measuring of project outcomes and performance"
 usc_title: 29
 usc_section: "776"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 776"
-generated_at: "2026-12-27T14:22:13.250Z"
+generated_at: "2026-12-27T14:23:34.625Z"
 status: "active"
 ---
 

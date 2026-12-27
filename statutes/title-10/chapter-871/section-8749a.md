@@ -3,9 +3,9 @@ title: "Section 8749a - Civil service mariners of Military Sealift Command: alco
 usc_title: 10
 usc_section: "8749a"
 chapter: 871
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8749a"
-generated_at: "2026-12-27T14:21:53.784Z"
+generated_at: "2026-12-27T14:23:14.017Z"
 status: "active"
 ---
 

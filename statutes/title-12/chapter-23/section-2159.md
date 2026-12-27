@@ -3,9 +3,9 @@ title: "Section 2159 - Purchase and sale of obligations"
 usc_title: 12
 usc_section: "2159"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2159"
-generated_at: "2026-12-27T14:21:57.049Z"
+generated_at: "2026-12-27T14:23:19.149Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4905 - Noise emission standards for products distributed in comm
 usc_title: 42
 usc_section: "4905"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4905"
-generated_at: "2026-12-27T14:22:35.776Z"
+generated_at: "2026-12-27T14:23:53.660Z"
 status: "active"
 ---
 

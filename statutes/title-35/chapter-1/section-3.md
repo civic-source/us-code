@@ -3,9 +3,9 @@ title: "Section 3 - Officers and employees"
 usc_title: 35
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 3"
-generated_at: "2026-12-27T14:22:18.144Z"
+generated_at: "2026-12-27T14:23:40.272Z"
 status: "active"
 ---
 

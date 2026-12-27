@@ -3,9 +3,9 @@ title: "Section 22711 - Liability for acts of officials, representatives, and ag
 usc_title: 36
 usc_section: "22711"
 chapter: 227
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22711"
-generated_at: "2026-12-27T14:22:21.703Z"
+generated_at: "2026-12-27T14:23:45.188Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 77dd - Powers and duties of Corporation, generally"
 usc_title: 15
 usc_section: "77dd"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 77dd"
-generated_at: "2026-12-27T14:21:58.322Z"
+generated_at: "2026-12-27T14:23:20.536Z"
 status: "active"
 ---
 

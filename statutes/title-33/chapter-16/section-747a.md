@@ -3,9 +3,9 @@ title: "Section 747a - Repealed. July 1, 1944, ch. 373, title XIII, § 1313, 58 
 usc_title: 33
 usc_section: "747a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 747a"
-generated_at: "2026-12-27T14:22:19.435Z"
+generated_at: "2026-12-27T14:23:41.520Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3913 - Protection of persons secondarily liable"
 usc_title: 50
 usc_section: "3913"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3913"
-generated_at: "2026-12-27T14:22:38.902Z"
+generated_at: "2026-12-27T14:24:01.182Z"
 status: "active"
 ---
 

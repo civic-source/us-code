@@ -3,9 +3,9 @@ title: "Section 2009d - Rural Development Trust Fund"
 usc_title: 7
 usc_section: "2009d"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2009d"
-generated_at: "2026-12-27T14:21:49.462Z"
+generated_at: "2026-12-27T14:23:15.753Z"
 status: "active"
 ---
 

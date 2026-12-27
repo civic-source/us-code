@@ -3,9 +3,9 @@ title: "Section 1980 - Option to receive accelerated death benefit"
 usc_title: 38
 usc_section: "1980"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1980"
-generated_at: "2026-12-27T14:22:23.161Z"
+generated_at: "2026-12-27T14:23:44.583Z"
 status: "active"
 ---
 

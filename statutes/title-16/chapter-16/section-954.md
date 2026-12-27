@@ -3,9 +3,9 @@ title: "Section 954 - Repealed. Pub. L. 92–471, title II, § 203(b), Oct. 9, 1
 usc_title: 16
 usc_section: "954"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 954"
-generated_at: "2026-12-27T14:22:05.003Z"
+generated_at: "2026-12-27T14:23:27.170Z"
 status: "repealed"
 ---
 

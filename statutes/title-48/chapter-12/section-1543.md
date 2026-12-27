@@ -3,9 +3,9 @@ title: "Section 1543 - United States citizenship requirement for government offi
 usc_title: 48
 usc_section: "1543"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1543"
-generated_at: "2026-12-27T14:22:39.664Z"
+generated_at: "2026-12-27T14:23:57.750Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 362 - Basis to corporations"
 usc_title: 26
 usc_section: "362"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 362"
-generated_at: "2026-12-27T14:22:16.008Z"
+generated_at: "2026-12-27T14:23:37.932Z"
 status: "active"
 ---
 

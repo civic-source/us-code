@@ -3,9 +3,9 @@ title: "Section 9620 - Federal facilities"
 usc_title: 42
 usc_section: "9620"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9620"
-generated_at: "2026-12-27T14:22:36.157Z"
+generated_at: "2026-12-27T14:23:54.059Z"
 status: "active"
 ---
 

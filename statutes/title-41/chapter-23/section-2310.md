@@ -3,9 +3,9 @@ title: "Section 2310 - Performance-based contracts or task orders for services t
 usc_title: 41
 usc_section: "2310"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2310"
-generated_at: "2026-12-27T14:22:28.294Z"
+generated_at: "2026-12-27T14:23:54.672Z"
 status: "active"
 ---
 

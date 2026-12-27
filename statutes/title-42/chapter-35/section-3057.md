@@ -3,9 +3,9 @@ title: "Section 3057 - Statement of purpose"
 usc_title: 42
 usc_section: "3057"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3057"
-generated_at: "2026-12-27T14:22:35.662Z"
+generated_at: "2026-12-27T14:23:53.543Z"
 status: "active"
 ---
 

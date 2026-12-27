@@ -3,9 +3,9 @@ title: "Section 2285 - Environmental Protection and Mitigation Fund"
 usc_title: 33
 usc_section: "2285"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2285"
-generated_at: "2026-12-27T14:22:19.595Z"
+generated_at: "2026-12-27T14:23:41.668Z"
 status: "active"
 ---
 

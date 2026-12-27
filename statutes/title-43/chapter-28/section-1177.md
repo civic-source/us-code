@@ -3,9 +3,9 @@ title: "Section 1177 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21
 usc_title: 43
 usc_section: "1177"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1177"
-generated_at: "2026-12-27T14:22:29.000Z"
+generated_at: "2026-12-27T14:23:55.770Z"
 status: "repealed"
 ---
 

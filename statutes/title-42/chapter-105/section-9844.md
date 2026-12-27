@@ -3,9 +3,9 @@ title: "Section 9844 - Research, demonstrations, and evaluation"
 usc_title: 42
 usc_section: "9844"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9844"
-generated_at: "2026-12-27T14:22:36.181Z"
+generated_at: "2026-12-27T14:23:54.085Z"
 status: "active"
 ---
 

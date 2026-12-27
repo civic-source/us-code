@@ -3,9 +3,9 @@ title: "Section 5533 - Dual pay from more than one position; limitations; except
 usc_title: 5
 usc_section: "5533"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5533"
-generated_at: "2026-12-27T14:21:46.253Z"
+generated_at: "2026-12-27T14:23:08.452Z"
 status: "active"
 ---
 

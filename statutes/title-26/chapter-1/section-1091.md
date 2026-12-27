@@ -3,9 +3,9 @@ title: "Section 1091 - Loss from wash sales of stock or securities"
 usc_title: 26
 usc_section: "1091"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1091"
-generated_at: "2026-12-27T14:22:16.330Z"
+generated_at: "2026-12-27T14:23:38.238Z"
 status: "active"
 ---
 

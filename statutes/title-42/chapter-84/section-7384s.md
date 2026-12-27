@@ -3,9 +3,9 @@ title: "Section 7384s - Compensation and benefits to be provided"
 usc_title: 42
 usc_section: "7384s"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7384s"
-generated_at: "2026-12-27T14:22:36.010Z"
+generated_at: "2026-12-27T14:23:53.897Z"
 status: "active"
 ---
 

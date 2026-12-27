@@ -3,9 +3,9 @@ title: "Section 4303 - Management actions"
 usc_title: 16
 usc_section: "4303"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4303"
-generated_at: "2026-12-27T14:22:05.265Z"
+generated_at: "2026-12-27T14:23:27.419Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4131 - House Recording Studio; Senate Recording Studio and Senat
 usc_title: 2
 usc_section: "4131"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4131"
-generated_at: "2026-12-27T14:21:45.177Z"
+generated_at: "2026-12-27T14:23:07.396Z"
 status: "active"
 ---
 

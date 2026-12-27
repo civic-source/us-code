@@ -3,9 +3,9 @@ title: "Section 6403 - Guidance applying data standards for grant reporting"
 usc_title: 31
 usc_section: "6403"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6403"
-generated_at: "2026-12-27T14:22:18.828Z"
+generated_at: "2026-12-27T14:23:42.257Z"
 status: "active"
 ---
 

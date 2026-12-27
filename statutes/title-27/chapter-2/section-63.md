@@ -3,9 +3,9 @@ title: "Section 63 - Repealed. June 19, 1934, ch. 657, § 3, 48 Stat. 1116"
 usc_title: 27
 usc_section: "63"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 63"
-generated_at: "2026-12-27T14:22:11.557Z"
+generated_at: "2026-12-27T14:23:33.739Z"
 status: "repealed"
 ---
 

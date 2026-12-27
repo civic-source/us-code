@@ -3,9 +3,9 @@ title: "Section 2571 - Interchange of supplies and services"
 usc_title: 10
 usc_section: "2571"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2571"
-generated_at: "2026-12-27T14:21:53.356Z"
+generated_at: "2026-12-27T14:23:13.579Z"
 status: "active"
 ---
 

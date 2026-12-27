@@ -3,9 +3,9 @@ title: "Section 917 - Prohibition on restricting water and waste facility servic
 usc_title: 7
 usc_section: "917"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 917"
-generated_at: "2026-12-27T14:21:49.284Z"
+generated_at: "2026-12-27T14:23:15.576Z"
 status: "active"
 ---
 

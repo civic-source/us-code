@@ -3,9 +3,9 @@ title: "Section 1006 - Technical requirements and standards; extension of compli
 usc_title: 47
 usc_section: "1006"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1006"
-generated_at: "2026-12-27T14:22:39.422Z"
+generated_at: "2026-12-27T14:23:57.514Z"
 status: "active"
 ---
 

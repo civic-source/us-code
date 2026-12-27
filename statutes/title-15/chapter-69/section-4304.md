@@ -3,9 +3,9 @@ title: "Section 4304 - Award of costs, including attorney’s fees, to substanti
 usc_title: 15
 usc_section: "4304"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4304"
-generated_at: "2026-12-27T14:21:58.774Z"
+generated_at: "2026-12-27T14:23:21.024Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 323 - Investment of operating cash"
 usc_title: 31
 usc_section: "323"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 323"
-generated_at: "2026-12-27T14:22:18.655Z"
+generated_at: "2026-12-27T14:23:42.083Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1618 - Revocation of reserved rights; excepted reserve; acquisit
 usc_title: 43
 usc_section: "1618"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1618"
-generated_at: "2026-12-27T14:22:29.044Z"
+generated_at: "2026-12-27T14:23:55.815Z"
 status: "active"
 ---
 

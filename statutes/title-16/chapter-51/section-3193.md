@@ -3,9 +3,9 @@ title: "Section 3193 - Use of cabins and other sites of occupancy on conservatio
 usc_title: 16
 usc_section: "3193"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3193"
-generated_at: "2026-12-27T14:22:05.210Z"
+generated_at: "2026-12-27T14:23:27.366Z"
 status: "active"
 ---
 

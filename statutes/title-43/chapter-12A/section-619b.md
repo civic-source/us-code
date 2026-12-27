@@ -3,9 +3,9 @@ title: "Section 619b - Reimbursement of funds advanced by non-Federal purchasers
 usc_title: 43
 usc_section: "619b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 619b"
-generated_at: "2026-12-27T14:22:28.973Z"
+generated_at: "2026-12-27T14:23:55.747Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3524 - Effect of subsequent employment with the Government"
 usc_title: 5
 usc_section: "3524"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3524"
-generated_at: "2026-12-27T14:21:46.176Z"
+generated_at: "2026-12-27T14:23:08.374Z"
 status: "active"
 ---
 

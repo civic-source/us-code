@@ -3,9 +3,9 @@ title: "Section 1831bb - Capital requirements for certain acquisition, developme
 usc_title: 12
 usc_section: "1831bb"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1831bb"
-generated_at: "2026-12-27T14:21:57.017Z"
+generated_at: "2026-12-27T14:23:19.117Z"
 status: "active"
 ---
 

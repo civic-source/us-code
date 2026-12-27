@@ -3,9 +3,9 @@ title: "Section 432 - Repealed. Pub. L. 86–252, § 1, Sept. 9, 1959, 73 Stat. 
 usc_title: 48
 usc_section: "432"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 432"
-generated_at: "2026-12-27T14:22:39.629Z"
+generated_at: "2026-12-27T14:23:57.714Z"
 status: "repealed"
 ---
 

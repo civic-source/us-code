@@ -3,9 +3,9 @@ title: "Section 1901 - Short title, findings, and purposes"
 usc_title: 50
 usc_section: "1901"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1901"
-generated_at: "2026-12-27T14:22:38.731Z"
+generated_at: "2026-12-27T14:24:01.016Z"
 status: "active"
 ---
 

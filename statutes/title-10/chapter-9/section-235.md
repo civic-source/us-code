@@ -3,9 +3,9 @@ title: "Section 235 - Repealed. Pub. L. 117–81, div. A, title VIII, § 815(b)(
 usc_title: 10
 usc_section: "235"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 235"
-generated_at: "2026-12-27T14:21:52.857Z"
+generated_at: "2026-12-27T14:23:13.056Z"
 status: "repealed"
 ---
 

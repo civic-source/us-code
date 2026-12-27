@@ -3,9 +3,9 @@ title: "Section 9123 - Relinquishment or surrender of license"
 usc_title: 42
 usc_section: "9123"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9123"
-generated_at: "2026-12-27T14:22:36.137Z"
+generated_at: "2026-12-27T14:23:54.040Z"
 status: "active"
 ---
 

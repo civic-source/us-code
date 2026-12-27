@@ -3,9 +3,9 @@ title: "Section 15 - Protection of social security and medicare trust funds"
 usc_title: 42
 usc_section: "15"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-12-27T14:22:34.807Z"
+generated_at: "2026-12-27T14:23:52.678Z"
 status: "active"
 ---
 

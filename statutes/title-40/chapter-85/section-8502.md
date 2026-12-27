@@ -3,9 +3,9 @@ title: "Section 8502 - National Capital Service Director"
 usc_title: 40
 usc_section: "8502"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8502"
-generated_at: "2026-12-27T14:22:24.608Z"
+generated_at: "2026-12-27T14:23:45.731Z"
 status: "active"
 ---
 

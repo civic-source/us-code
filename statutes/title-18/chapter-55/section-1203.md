@@ -3,9 +3,9 @@ title: "Section 1203 - Hostage taking"
 usc_title: 18
 usc_section: "1203"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1203"
-generated_at: "2026-12-27T14:22:01.719Z"
+generated_at: "2026-12-27T14:23:23.993Z"
 status: "active"
 ---
 

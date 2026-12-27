@@ -3,9 +3,9 @@ title: "Section 951 - Establishment; organization; administration"
 usc_title: 10
 usc_section: "951"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 951"
-generated_at: "2026-12-27T14:21:53.026Z"
+generated_at: "2026-12-27T14:23:13.235Z"
 status: "active"
 ---
 

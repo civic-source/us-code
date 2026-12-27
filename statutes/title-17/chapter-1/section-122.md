@@ -3,9 +3,9 @@ title: "Section 122 - Limitations on exclusive rights: Secondary transmissions o
 usc_title: 17
 usc_section: "122"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 122"
-generated_at: "2026-12-27T14:22:00.187Z"
+generated_at: "2026-12-27T14:23:22.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8903a - Additional health benefits plans"
 usc_title: 5
 usc_section: "8903a"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8903a"
-generated_at: "2026-12-27T14:21:46.441Z"
+generated_at: "2026-12-27T14:23:08.648Z"
 status: "active"
 ---
 

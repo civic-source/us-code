@@ -3,9 +3,9 @@ title: "Section 2751 - Need for international defense cooperation and military e
 usc_title: 22
 usc_section: "2751"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2751"
-generated_at: "2026-12-27T14:22:10.090Z"
+generated_at: "2026-12-27T14:23:31.478Z"
 status: "active"
 ---
 

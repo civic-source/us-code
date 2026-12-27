@@ -3,9 +3,9 @@ title: "Section 9487 - Air War College: acceptance of grants for faculty researc
 usc_title: 10
 usc_section: "9487"
 chapter: 957
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9487"
-generated_at: "2026-12-27T14:21:53.845Z"
+generated_at: "2026-12-27T14:23:14.079Z"
 status: "active"
 ---
 

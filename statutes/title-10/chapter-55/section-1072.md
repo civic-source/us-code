@@ -3,9 +3,9 @@ title: "Section 1072 - Definitions"
 usc_title: 10
 usc_section: "1072"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1072"
-generated_at: "2026-12-27T14:21:53.062Z"
+generated_at: "2026-12-27T14:23:13.273Z"
 status: "active"
 ---
 

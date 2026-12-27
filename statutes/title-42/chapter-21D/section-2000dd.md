@@ -3,9 +3,9 @@ title: "Section 2000dd - Prohibition on cruel, inhuman, or degrading treatment o
 usc_title: 42
 usc_section: "2000dd"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2000dd"
-generated_at: "2026-12-27T14:22:35.528Z"
+generated_at: "2026-12-27T14:23:53.406Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9229 - Command: commissioned officers in certain designated cate
 usc_title: 10
 usc_section: "9229"
 chapter: 925
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9229"
-generated_at: "2026-12-27T14:21:53.819Z"
+generated_at: "2026-12-27T14:23:14.053Z"
 status: "active"
 ---
 

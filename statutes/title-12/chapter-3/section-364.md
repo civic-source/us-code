@@ -3,9 +3,9 @@ title: "Section 364 - Omitted"
 usc_title: 12
 usc_section: "364"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 364"
-generated_at: "2026-12-27T14:21:56.740Z"
+generated_at: "2026-12-27T14:23:18.837Z"
 status: "omitted"
 ---
 

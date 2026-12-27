@@ -3,9 +3,9 @@ title: "Section 7625 - Ordnance property: officers of armed forces; civilian emp
 usc_title: 10
 usc_section: "7625"
 chapter: 769
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7625"
-generated_at: "2026-12-27T14:21:53.690Z"
+generated_at: "2026-12-27T14:23:13.920Z"
 status: "active"
 ---
 

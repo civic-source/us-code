@@ -3,9 +3,9 @@ title: "Section 1640 - Relinquishment of selections partly within conservation u
 usc_title: 43
 usc_section: "1640"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1640"
-generated_at: "2026-12-27T14:22:29.054Z"
+generated_at: "2026-12-27T14:23:55.825Z"
 status: "active"
 ---
 

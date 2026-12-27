@@ -3,9 +3,9 @@ title: "Section 12o - San Joaquin Area Water Recycling and Reuse Project"
 usc_title: 43
 usc_section: "12o"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 12o"
-generated_at: "2026-12-27T14:22:28.936Z"
+generated_at: "2026-12-27T14:23:55.712Z"
 status: "active"
 ---
 

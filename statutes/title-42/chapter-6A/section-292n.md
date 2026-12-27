@@ -3,9 +3,9 @@ title: "Section 292n - Additional requirements for institutions and lenders"
 usc_title: 42
 usc_section: "292n"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 292n"
-generated_at: "2026-12-27T14:22:34.367Z"
+generated_at: "2026-12-27T14:23:52.236Z"
 status: "active"
 ---
 

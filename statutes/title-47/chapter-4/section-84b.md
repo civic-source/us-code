@@ -3,9 +3,9 @@ title: "Section 84b - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 47
 usc_section: "84b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 84b"
-generated_at: "2026-12-27T14:22:39.315Z"
+generated_at: "2026-12-27T14:23:57.408Z"
 status: "repealed"
 ---
 

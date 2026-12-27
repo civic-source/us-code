@@ -3,9 +3,9 @@ title: "Section 4315 - Offenses; punishment; forfeitures of property"
 usc_title: 50
 usc_section: "4315"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4315"
-generated_at: "2026-12-27T14:22:38.924Z"
+generated_at: "2026-12-27T14:24:01.205Z"
 status: "active"
 ---
 

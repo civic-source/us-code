@@ -3,9 +3,9 @@ title: "Section 100 - Maryland"
 usc_title: 28
 usc_section: "100"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 100"
-generated_at: "2026-12-27T14:22:12.320Z"
+generated_at: "2026-12-27T14:23:35.160Z"
 status: "active"
 ---
 

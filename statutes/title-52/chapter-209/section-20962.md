@@ -3,9 +3,9 @@ title: "Section 20962 - Process for adoption"
 usc_title: 52
 usc_section: "20962"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20962"
-generated_at: "2026-12-27T14:22:43.884Z"
+generated_at: "2026-12-27T14:24:02.675Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 438 - Repealed. Pub. L. 88–448, title IV, § 402(a)(26), Aug. 
 usc_title: 7
 usc_section: "438"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 438"
-generated_at: "2026-12-27T14:21:49.253Z"
+generated_at: "2026-12-27T14:23:15.544Z"
 status: "repealed"
 ---
 

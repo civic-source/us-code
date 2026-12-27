@@ -3,9 +3,9 @@ title: "Section 9203 - Comprehensive program management plan"
 usc_title: 42
 usc_section: "9203"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9203"
-generated_at: "2026-12-27T14:22:36.138Z"
+generated_at: "2026-12-27T14:23:54.042Z"
 status: "active"
 ---
 

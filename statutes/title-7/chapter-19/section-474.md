@@ -3,9 +3,9 @@ title: "Section 474 - Powers of Secretary of Agriculture; appropriation"
 usc_title: 7
 usc_section: "474"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 474"
-generated_at: "2026-12-27T14:21:49.255Z"
+generated_at: "2026-12-27T14:23:15.547Z"
 status: "active"
 ---
 

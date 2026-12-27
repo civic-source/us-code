@@ -3,9 +3,9 @@ title: "Section 24905 - Northeast Corridor Commission; Safety Committee"
 usc_title: 49
 usc_section: "24905"
 chapter: 249
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 24905"
-generated_at: "2026-12-27T14:22:41.689Z"
+generated_at: "2026-12-27T14:23:59.207Z"
 status: "active"
 ---
 

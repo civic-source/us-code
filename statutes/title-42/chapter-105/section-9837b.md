@@ -3,9 +3,9 @@ title: "Section 9837b - Head Start collaboration; State early education and care
 usc_title: 42
 usc_section: "9837b"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9837b"
-generated_at: "2026-12-27T14:22:36.177Z"
+generated_at: "2026-12-27T14:23:54.080Z"
 status: "active"
 ---
 

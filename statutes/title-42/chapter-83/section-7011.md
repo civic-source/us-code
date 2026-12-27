@@ -3,9 +3,9 @@ title: "Section 7011 - Repealed. Pub. L. 102–486, title I, § 143(a), Oct. 24,
 usc_title: 42
 usc_section: "7011"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7011"
-generated_at: "2026-12-27T14:22:35.986Z"
+generated_at: "2026-12-27T14:23:53.871Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7111 - Congressional findings"
 usc_title: 42
 usc_section: "7111"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7111"
-generated_at: "2026-12-27T14:22:35.986Z"
+generated_at: "2026-12-27T14:23:53.871Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 612 - Unpatented mining claims"
 usc_title: 30
 usc_section: "612"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 612"
-generated_at: "2026-12-27T14:22:11.936Z"
+generated_at: "2026-12-27T14:23:33.998Z"
 status: "active"
 ---
 

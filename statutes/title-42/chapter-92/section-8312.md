@@ -3,9 +3,9 @@ title: "Section 8312 - Repealed. Pub. L. 100–42, § 1(a)(1), May 21, 1987, 101
 usc_title: 42
 usc_section: "8312"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8312"
-generated_at: "2026-12-27T14:22:36.114Z"
+generated_at: "2026-12-27T14:23:54.017Z"
 status: "repealed"
 ---
 

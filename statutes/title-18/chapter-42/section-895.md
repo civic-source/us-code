@@ -3,9 +3,9 @@ title: "Section 895 - Repealed. Pub. L. 91–452, title II, § 223(a), Oct. 15, 
 usc_title: 18
 usc_section: "895"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 895"
-generated_at: "2026-12-27T14:22:01.682Z"
+generated_at: "2026-12-27T14:23:23.955Z"
 status: "repealed"
 ---
 

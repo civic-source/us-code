@@ -3,9 +3,9 @@ title: "Section 3403 - Task and delivery order contracts: general authority"
 usc_title: 10
 usc_section: "3403"
 chapter: 245
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3403"
-generated_at: "2026-12-27T14:21:53.491Z"
+generated_at: "2026-12-27T14:23:13.717Z"
 status: "active"
 ---
 

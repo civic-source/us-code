@@ -3,9 +3,9 @@ title: "Section 151 - Definitions; treatment of references to provisions in part
 usc_title: 42
 usc_section: "151"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 151"
-generated_at: "2026-12-27T14:22:35.047Z"
+generated_at: "2026-12-27T14:23:52.914Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1414 - Repealed. Pub. L. 105–42, § 6(c), Aug. 15, 1997, 111 S
 usc_title: 16
 usc_section: "1414"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1414"
-generated_at: "2026-12-27T14:22:05.082Z"
+generated_at: "2026-12-27T14:23:27.257Z"
 status: "repealed"
 ---
 

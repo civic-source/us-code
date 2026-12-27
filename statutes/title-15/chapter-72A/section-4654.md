@@ -3,9 +3,9 @@ title: "Section 4654 - Department of Commerce study on status of microelectronic
 usc_title: 15
 usc_section: "4654"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4654"
-generated_at: "2026-12-27T14:21:58.780Z"
+generated_at: "2026-12-27T14:23:21.032Z"
 status: "active"
 ---
 

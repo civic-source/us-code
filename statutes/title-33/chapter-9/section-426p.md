@@ -3,9 +3,9 @@ title: "Section 426p - Corps of Engineers"
 usc_title: 33
 usc_section: "426p"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426p"
-generated_at: "2026-12-27T14:22:19.390Z"
+generated_at: "2026-12-27T14:23:41.473Z"
 status: "active"
 ---
 

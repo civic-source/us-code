@@ -3,9 +3,9 @@ title: "Section 2901 - Commission of an officer"
 usc_title: 5
 usc_section: "2901"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2901"
-generated_at: "2026-12-27T14:21:46.134Z"
+generated_at: "2026-12-27T14:23:08.332Z"
 status: "active"
 ---
 

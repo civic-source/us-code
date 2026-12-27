@@ -3,9 +3,9 @@ title: "Section 1603 - Secure and Trusted Communications Networks Reimbursement 
 usc_title: 47
 usc_section: "1603"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1603"
-generated_at: "2026-12-27T14:22:39.434Z"
+generated_at: "2026-12-27T14:23:57.526Z"
 status: "active"
 ---
 

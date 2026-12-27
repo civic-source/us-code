@@ -3,9 +3,9 @@ title: "Section 8105 - Bioenergy program for advanced biofuels"
 usc_title: 7
 usc_section: "8105"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8105"
-generated_at: "2026-12-27T14:21:49.704Z"
+generated_at: "2026-12-27T14:23:15.999Z"
 status: "active"
 ---
 

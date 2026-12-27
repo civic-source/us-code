@@ -3,9 +3,9 @@ title: "Section 2701a - Education allowance for dependents of Department of Stat
 usc_title: 22
 usc_section: "2701a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2701a"
-generated_at: "2026-12-27T14:22:10.076Z"
+generated_at: "2026-12-27T14:23:31.465Z"
 status: "active"
 ---
 

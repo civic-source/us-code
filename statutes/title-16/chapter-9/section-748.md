@@ -3,9 +3,9 @@ title: "Section 748 - Expenditure of appropriations for propagation of food fish
 usc_title: 16
 usc_section: "748"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 748"
-generated_at: "2026-12-27T14:22:04.943Z"
+generated_at: "2026-12-27T14:23:27.111Z"
 status: "active"
 ---
 

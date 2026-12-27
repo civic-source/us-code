@@ -3,9 +3,9 @@ title: "Section 1475h - Overseas public diplomacy grants"
 usc_title: 22
 usc_section: "1475h"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1475h"
-generated_at: "2026-12-27T14:22:09.867Z"
+generated_at: "2026-12-27T14:23:31.228Z"
 status: "active"
 ---
 

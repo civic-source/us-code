@@ -3,9 +3,9 @@ title: "Section 2106 - Repealed. Pub. L. 108–83, title I, § 3(a)(3), Sept. 30
 usc_title: 2
 usc_section: "2106"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2106"
-generated_at: "2026-12-27T14:21:45.167Z"
+generated_at: "2026-12-27T14:23:07.388Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 309a - Reports related to spectrum auctions"
 usc_title: 47
 usc_section: "309a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 309a"
-generated_at: "2026-12-27T14:22:39.358Z"
+generated_at: "2026-12-27T14:23:57.451Z"
 status: "active"
 ---
 

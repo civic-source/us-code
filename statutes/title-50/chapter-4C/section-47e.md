@@ -3,9 +3,9 @@ title: "Section 47e - Certification of award; approval; payment"
 usc_title: 50
 usc_section: "47e"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 47e"
-generated_at: "2026-12-27T14:22:38.615Z"
+generated_at: "2026-12-27T14:24:00.918Z"
 status: "active"
 ---
 

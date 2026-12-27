@@ -3,9 +3,9 @@ title: "Section 3315a - Repealed. Pub. L. 93–416, § 22(c), Sept. 7, 1974, 88 
 usc_title: 5
 usc_section: "3315a"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3315a"
-generated_at: "2026-12-27T14:21:46.157Z"
+generated_at: "2026-12-27T14:23:08.357Z"
 status: "repealed"
 ---
 

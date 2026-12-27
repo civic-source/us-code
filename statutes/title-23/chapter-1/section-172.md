@@ -3,9 +3,9 @@ title: "Section 172 - Wildlife-vehicle collision reduction and habitat connectiv
 usc_title: 23
 usc_section: "172"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 172"
-generated_at: "2026-12-27T14:22:07.683Z"
+generated_at: "2026-12-27T14:23:29.154Z"
 status: "active"
 ---
 

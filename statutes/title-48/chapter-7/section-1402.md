@@ -3,9 +3,9 @@ title: "Section 1402 - Extension of industrial alcohol and internal revenue laws
 usc_title: 48
 usc_section: "1402"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1402"
-generated_at: "2026-12-27T14:22:39.650Z"
+generated_at: "2026-12-27T14:23:57.735Z"
 status: "active"
 ---
 

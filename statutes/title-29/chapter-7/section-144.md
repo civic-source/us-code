@@ -3,9 +3,9 @@ title: "Section 144 - Separability"
 usc_title: 29
 usc_section: "144"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 144"
-generated_at: "2026-12-27T14:22:13.192Z"
+generated_at: "2026-12-27T14:23:34.571Z"
 status: "active"
 ---
 

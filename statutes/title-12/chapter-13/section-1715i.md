@@ -3,9 +3,9 @@ title: "Section 1715i - Repealed. Pub. L. 86–372, title I, § 108, Sept. 23, 1
 usc_title: 12
 usc_section: "1715i"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1715i"
-generated_at: "2026-12-27T14:21:56.854Z"
+generated_at: "2026-12-27T14:23:18.955Z"
 status: "repealed"
 ---
 

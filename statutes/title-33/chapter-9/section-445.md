@@ -3,9 +3,9 @@ title: "Section 445 - Equipment and marking of boats or scows"
 usc_title: 33
 usc_section: "445"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 445"
-generated_at: "2026-12-27T14:22:19.391Z"
+generated_at: "2026-12-27T14:23:41.474Z"
 status: "active"
 ---
 

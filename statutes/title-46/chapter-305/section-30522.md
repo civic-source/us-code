@@ -3,9 +3,9 @@ title: "Section 30522 - Loss by fire"
 usc_title: 46
 usc_section: "30522"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30522"
-generated_at: "2026-12-27T14:22:40.238Z"
+generated_at: "2026-12-27T14:24:00.099Z"
 status: "active"
 ---
 

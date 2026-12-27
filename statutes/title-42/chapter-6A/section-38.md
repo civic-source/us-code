@@ -3,9 +3,9 @@ title: "Section 38 - Authorization for appropriations"
 usc_title: 42
 usc_section: "38"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 38"
-generated_at: "2026-12-27T14:22:34.553Z"
+generated_at: "2026-12-27T14:23:52.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10702 - Authority for rail carriers to establish rates, classifi
 usc_title: 49
 usc_section: "10702"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 10702"
-generated_at: "2026-12-27T14:22:41.595Z"
+generated_at: "2026-12-27T14:23:59.114Z"
 status: "active"
 ---
 

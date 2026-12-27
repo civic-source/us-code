@@ -3,9 +3,9 @@ title: "Section 7101 - Issuing and classifying licenses and certificates of regi
 usc_title: 46
 usc_section: "7101"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7101"
-generated_at: "2026-12-27T14:22:40.191Z"
+generated_at: "2026-12-27T14:24:00.051Z"
 status: "active"
 ---
 

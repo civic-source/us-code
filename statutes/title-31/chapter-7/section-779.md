@@ -3,9 +3,9 @@ title: "Section 779 - Use of appropriations"
 usc_title: 31
 usc_section: "779"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 779"
-generated_at: "2026-12-27T14:22:18.686Z"
+generated_at: "2026-12-27T14:23:42.114Z"
 status: "active"
 ---
 

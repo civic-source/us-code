@@ -3,9 +3,9 @@ title: "Section 3047 - Retired rank and pay held pursuant to other laws unaffect
 usc_title: 33
 usc_section: "3047"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3047"
-generated_at: "2026-12-27T14:22:19.634Z"
+generated_at: "2026-12-27T14:23:41.708Z"
 status: "active"
 ---
 

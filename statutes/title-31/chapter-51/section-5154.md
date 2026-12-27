@@ -3,9 +3,9 @@ title: "Section 5154 - State taxation"
 usc_title: 31
 usc_section: "5154"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5154"
-generated_at: "2026-12-27T14:22:18.796Z"
+generated_at: "2026-12-27T14:23:42.224Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1601 - Determination of communications equipment or services pos
 usc_title: 47
 usc_section: "1601"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1601"
-generated_at: "2026-12-27T14:22:39.433Z"
+generated_at: "2026-12-27T14:23:57.525Z"
 status: "active"
 ---
 

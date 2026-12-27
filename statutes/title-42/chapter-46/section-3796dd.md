@@ -3,9 +3,9 @@ title: "Section 3796dd - Transferred"
 usc_title: 42
 usc_section: "3796dd"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3796dd"
-generated_at: "2026-12-27T14:22:35.711Z"
+generated_at: "2026-12-27T14:23:53.592Z"
 status: "transferred"
 ---
 

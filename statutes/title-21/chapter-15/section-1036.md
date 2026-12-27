@@ -3,9 +3,9 @@ title: "Section 1036 - Pasteurization and labeling of egg products at official p
 usc_title: 21
 usc_section: "1036"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1036"
-generated_at: "2026-12-27T14:22:08.426Z"
+generated_at: "2026-12-27T14:23:32.508Z"
 status: "active"
 ---
 

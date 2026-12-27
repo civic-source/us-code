@@ -3,9 +3,9 @@ title: "Section 3207 - Character investigations"
 usc_title: 25
 usc_section: "3207"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3207"
-generated_at: "2026-12-27T14:22:07.268Z"
+generated_at: "2026-12-27T14:23:29.776Z"
 status: "active"
 ---
 

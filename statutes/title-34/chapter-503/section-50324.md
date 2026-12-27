@@ -3,9 +3,9 @@ title: "Section 50324 - Presentation of State and Local Law Enforcement Badges"
 usc_title: 34
 usc_section: "50324"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50324"
-generated_at: "2026-12-27T14:22:20.182Z"
+generated_at: "2026-12-27T14:23:40.958Z"
 status: "active"
 ---
 

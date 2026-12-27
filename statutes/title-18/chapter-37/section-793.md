@@ -3,9 +3,9 @@ title: "Section 793 - Gathering, transmitting or losing defense information"
 usc_title: 18
 usc_section: "793"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 793"
-generated_at: "2026-12-27T14:22:01.670Z"
+generated_at: "2026-12-27T14:23:23.945Z"
 status: "active"
 ---
 

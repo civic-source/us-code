@@ -3,9 +3,9 @@ title: "Section 130308 - Records and inspection"
 usc_title: 36
 usc_section: "130308"
 chapter: 1303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 130308"
-generated_at: "2026-12-27T14:22:21.744Z"
+generated_at: "2026-12-27T14:23:45.230Z"
 status: "active"
 ---
 

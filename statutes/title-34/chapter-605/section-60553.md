@@ -3,9 +3,9 @@ title: "Section 60553 - Addressing the needs of children of incarcerated parents
 usc_title: 34
 usc_section: "60553"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60553"
-generated_at: "2026-12-27T14:22:20.189Z"
+generated_at: "2026-12-27T14:23:40.964Z"
 status: "active"
 ---
 

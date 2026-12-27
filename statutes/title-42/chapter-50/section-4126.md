@@ -3,9 +3,9 @@ title: "Section 4126 - Administrative expenses"
 usc_title: 42
 usc_section: "4126"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4126"
-generated_at: "2026-12-27T14:22:35.737Z"
+generated_at: "2026-12-27T14:23:53.621Z"
 status: "active"
 ---
 

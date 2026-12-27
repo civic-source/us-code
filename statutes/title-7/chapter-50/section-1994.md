@@ -3,9 +3,9 @@ title: "Section 1994 - Maximum amounts for loans authorized; long-term cost proj
 usc_title: 7
 usc_section: "1994"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1994"
-generated_at: "2026-12-27T14:21:49.451Z"
+generated_at: "2026-12-27T14:23:15.745Z"
 status: "active"
 ---
 

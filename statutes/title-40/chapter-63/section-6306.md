@@ -3,9 +3,9 @@ title: "Section 6306 - Policing of buildings and grounds"
 usc_title: 40
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 6306"
-generated_at: "2026-12-27T14:22:24.595Z"
+generated_at: "2026-12-27T14:23:45.718Z"
 status: "active"
 ---
 

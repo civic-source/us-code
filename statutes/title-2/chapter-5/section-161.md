@@ -3,9 +3,9 @@ title: "Section 161 - Tax exemption of gifts, etc., to Library of Congress"
 usc_title: 2
 usc_section: "161"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 161"
-generated_at: "2026-12-27T14:21:45.055Z"
+generated_at: "2026-12-27T14:23:07.274Z"
 status: "active"
 ---
 

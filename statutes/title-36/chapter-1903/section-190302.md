@@ -3,9 +3,9 @@ title: "Section 190302 - Organization"
 usc_title: 36
 usc_section: "190302"
 chapter: 1903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 190302"
-generated_at: "2026-12-27T14:22:21.787Z"
+generated_at: "2026-12-27T14:23:45.277Z"
 status: "active"
 ---
 

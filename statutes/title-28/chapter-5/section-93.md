@@ -3,9 +3,9 @@ title: "Section 93 - Illinois"
 usc_title: 28
 usc_section: "93"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 93"
-generated_at: "2026-12-27T14:22:12.319Z"
+generated_at: "2026-12-27T14:23:35.159Z"
 status: "active"
 ---
 

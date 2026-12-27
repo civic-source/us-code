@@ -3,9 +3,9 @@ title: "Section 9009 - Reports to Congress; regulations"
 usc_title: 26
 usc_section: "9009"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9009"
-generated_at: "2026-12-27T14:22:16.861Z"
+generated_at: "2026-12-27T14:23:38.757Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7641 - Anti-poaching programs"
 usc_title: 16
 usc_section: "7641"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7641"
-generated_at: "2026-12-27T14:22:05.325Z"
+generated_at: "2026-12-27T14:23:27.477Z"
 status: "active"
 ---
 

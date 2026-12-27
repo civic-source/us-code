@@ -3,9 +3,9 @@ title: "Section 1704a - Agreements for use of foreign currencies; reports to Con
 usc_title: 7
 usc_section: "1704a"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1704a"
-generated_at: "2026-12-27T14:21:49.401Z"
+generated_at: "2026-12-27T14:23:15.694Z"
 status: "active"
 ---
 

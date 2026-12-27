@@ -3,9 +3,9 @@ title: "Section 4562 - Territorial application of chapter"
 usc_title: 50
 usc_section: "4562"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4562"
-generated_at: "2026-12-27T14:22:38.942Z"
+generated_at: "2026-12-27T14:24:01.223Z"
 status: "active"
 ---
 

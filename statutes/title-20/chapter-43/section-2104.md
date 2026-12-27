@@ -3,9 +3,9 @@ title: "Section 2104 - Functions of Center"
 usc_title: 20
 usc_section: "2104"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2104"
-generated_at: "2026-12-27T14:22:03.192Z"
+generated_at: "2026-12-27T14:23:25.356Z"
 status: "active"
 ---
 

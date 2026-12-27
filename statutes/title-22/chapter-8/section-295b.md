@@ -3,9 +3,9 @@ title: "Section 295b - Omitted"
 usc_title: 22
 usc_section: "295b"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 295b"
-generated_at: "2026-12-27T14:22:09.838Z"
+generated_at: "2026-12-27T14:23:31.196Z"
 status: "omitted"
 ---
 

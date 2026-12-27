@@ -3,9 +3,9 @@ title: "Section 2185 - Trade credit insurance program for Poland"
 usc_title: 22
 usc_section: "2185"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2185"
-generated_at: "2026-12-27T14:22:09.944Z"
+generated_at: "2026-12-27T14:23:31.325Z"
 status: "active"
 ---
 

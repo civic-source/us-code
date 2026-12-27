@@ -3,9 +3,9 @@ title: "Section 687c - Alaskan land leases for fur farming; citizenship; acreage
 usc_title: 43
 usc_section: "687c"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 687c"
-generated_at: "2026-12-27T14:22:28.979Z"
+generated_at: "2026-12-27T14:23:55.753Z"
 status: "active"
 ---
 

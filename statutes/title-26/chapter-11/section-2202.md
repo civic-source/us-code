@@ -3,9 +3,9 @@ title: "Section 2202 - Repealed. Pub. L. 94–455, title XIX, § 1902(a)(8), Oct
 usc_title: 26
 usc_section: "2202"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2202"
-generated_at: "2026-12-27T14:22:16.425Z"
+generated_at: "2026-12-27T14:23:38.326Z"
 status: "repealed"
 ---
 

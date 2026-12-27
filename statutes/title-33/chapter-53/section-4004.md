@@ -3,9 +3,9 @@ title: "Section 4004 - Northern Gulf of Mexico hypoxia"
 usc_title: 33
 usc_section: "4004"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 4004"
-generated_at: "2026-12-27T14:22:19.656Z"
+generated_at: "2026-12-27T14:23:41.730Z"
 status: "active"
 ---
 

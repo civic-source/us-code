@@ -3,9 +3,9 @@ title: "Section 8502 - Committee for Purchase From People Who Are Blind or Sever
 usc_title: 41
 usc_section: "8502"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8502"
-generated_at: "2026-12-27T14:22:28.335Z"
+generated_at: "2026-12-27T14:23:54.717Z"
 status: "active"
 ---
 

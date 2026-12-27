@@ -3,9 +3,9 @@ title: "Section 3373 - Repealed. Pub. L. 119–60, div. A, title VIII, § 811(a)
 usc_title: 10
 usc_section: "3373"
 chapter: 244
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3373"
-generated_at: "2026-12-27T14:21:53.490Z"
+generated_at: "2026-12-27T14:23:13.716Z"
 status: "repealed"
 ---
 

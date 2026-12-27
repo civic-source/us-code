@@ -3,9 +3,9 @@ title: "Section 953 - National Foundation on the Arts and the Humanities"
 usc_title: 20
 usc_section: "953"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 953"
-generated_at: "2026-12-27T14:22:02.940Z"
+generated_at: "2026-12-27T14:23:25.131Z"
 status: "active"
 ---
 

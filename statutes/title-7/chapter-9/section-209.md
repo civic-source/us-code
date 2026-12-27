@@ -3,9 +3,9 @@ title: "Section 209 - Liability to individuals for violations; enforcement gener
 usc_title: 7
 usc_section: "209"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 209"
-generated_at: "2026-12-27T14:21:49.235Z"
+generated_at: "2026-12-27T14:23:15.524Z"
 status: "active"
 ---
 

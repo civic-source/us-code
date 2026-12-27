@@ -3,9 +3,9 @@ title: "Section 567a - Flood and pollution control compacts between certain Stat
 usc_title: 33
 usc_section: "567a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 567a"
-generated_at: "2026-12-27T14:22:19.405Z"
+generated_at: "2026-12-27T14:23:41.489Z"
 status: "active"
 ---
 

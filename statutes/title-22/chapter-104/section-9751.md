@@ -3,9 +3,9 @@ title: "Section 9751 - Developing and implementing a coordinated sanctions strat
 usc_title: 22
 usc_section: "9751"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9751"
-generated_at: "2026-12-27T14:22:10.374Z"
+generated_at: "2026-12-27T14:23:31.775Z"
 status: "active"
 ---
 

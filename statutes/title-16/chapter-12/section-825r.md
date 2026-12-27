@@ -3,9 +3,9 @@ title: "Section 825r - Separability"
 usc_title: 16
 usc_section: "825r"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 825r"
-generated_at: "2026-12-27T14:22:04.975Z"
+generated_at: "2026-12-27T14:23:27.142Z"
 status: "active"
 ---
 

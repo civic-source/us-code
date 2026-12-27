@@ -3,9 +3,9 @@ title: "Section 702l - Repeal of inconsistent laws"
 usc_title: 33
 usc_section: "702l"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 702l"
-generated_at: "2026-12-27T14:22:19.432Z"
+generated_at: "2026-12-27T14:23:41.517Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 660 - Cybersecurity plans"
 usc_title: 6
 usc_section: "660"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 660"
-generated_at: "2026-12-27T14:21:48.005Z"
+generated_at: "2026-12-27T14:23:10.646Z"
 status: "active"
 ---
 

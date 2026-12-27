@@ -3,9 +3,9 @@ title: "Section 449 - American republics"
 usc_title: 22
 usc_section: "449"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 449"
-generated_at: "2026-12-27T14:22:09.841Z"
+generated_at: "2026-12-27T14:23:31.199Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 814 - Citations and orders"
 usc_title: 30
 usc_section: "814"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 814"
-generated_at: "2026-12-27T14:22:11.941Z"
+generated_at: "2026-12-27T14:23:34.003Z"
 status: "active"
 ---
 

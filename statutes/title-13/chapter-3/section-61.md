@@ -3,9 +3,9 @@ title: "Section 61 - Collection and publication"
 usc_title: 13
 usc_section: "61"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 61"
-generated_at: "2026-12-27T14:21:55.502Z"
+generated_at: "2026-12-27T14:23:17.275Z"
 status: "active"
 ---
 

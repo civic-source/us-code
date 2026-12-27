@@ -3,9 +3,9 @@ title: "Section 2109 - Air traffic controller; Secretary"
 usc_title: 5
 usc_section: "2109"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2109"
-generated_at: "2026-12-27T14:21:46.129Z"
+generated_at: "2026-12-27T14:23:08.327Z"
 status: "active"
 ---
 

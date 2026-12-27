@@ -3,9 +3,9 @@ title: "Section 80a - Display of contributions of Armed Forces"
 usc_title: 20
 usc_section: "80a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 80a"
-generated_at: "2026-12-27T14:22:02.904Z"
+generated_at: "2026-12-27T14:23:25.097Z"
 status: "active"
 ---
 

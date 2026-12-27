@@ -3,9 +3,9 @@ title: "Section 11408a - Use of FMHA inventory for transitional housing for home
 usc_title: 42
 usc_section: "11408a"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11408a"
-generated_at: "2026-12-27T14:22:36.250Z"
+generated_at: "2026-12-27T14:23:54.154Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3071a - Applicability of certain provisions of title 37"
 usc_title: 33
 usc_section: "3071a"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3071a"
-generated_at: "2026-12-27T14:22:19.635Z"
+generated_at: "2026-12-27T14:23:41.709Z"
 status: "active"
 ---
 

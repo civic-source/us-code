@@ -3,9 +3,9 @@ title: "Section 1594 - Contracts for construction"
 usc_title: 42
 usc_section: "1594"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1594"
-generated_at: "2026-12-27T14:22:35.406Z"
+generated_at: "2026-12-27T14:23:53.280Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7443B - Repealed. Pub. L. 110–458, title I, § 108(l), Dec. 23
 usc_title: 26
 usc_section: "7443B"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7443B"
-generated_at: "2026-12-27T14:22:16.805Z"
+generated_at: "2026-12-27T14:23:38.704Z"
 status: "repealed"
 ---
 

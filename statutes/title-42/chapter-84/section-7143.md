@@ -3,9 +3,9 @@ title: "Section 7143 - Repealed. Pub. L. 106–65, div. C, title XXXII, § 3294(
 usc_title: 42
 usc_section: "7143"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7143"
-generated_at: "2026-12-27T14:22:35.989Z"
+generated_at: "2026-12-27T14:23:53.874Z"
 status: "repealed"
 ---
 

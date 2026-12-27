@@ -3,9 +3,9 @@ title: "Section 119 - Benefit of earlier filing date; right of priority"
 usc_title: 35
 usc_section: "119"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 119"
-generated_at: "2026-12-27T14:22:18.162Z"
+generated_at: "2026-12-27T14:23:40.285Z"
 status: "active"
 ---
 

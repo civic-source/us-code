@@ -3,9 +3,9 @@ title: "Section 10142 - Duties and functions of Director"
 usc_title: 34
 usc_section: "10142"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10142"
-generated_at: "2026-12-27T14:22:20.025Z"
+generated_at: "2026-12-27T14:23:40.786Z"
 status: "active"
 ---
 

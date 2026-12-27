@@ -3,9 +3,9 @@ title: "Section 49106 - Metropolitan Washington Airports Authority"
 usc_title: 49
 usc_section: "49106"
 chapter: 491
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 49106"
-generated_at: "2026-12-27T14:22:42.044Z"
+generated_at: "2026-12-27T14:23:59.566Z"
 status: "active"
 ---
 

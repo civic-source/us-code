@@ -3,9 +3,9 @@ title: "Section 36 - Eligibility of scholars"
 usc_title: 20
 usc_section: "36"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 36"
-generated_at: "2026-12-27T14:22:03.002Z"
+generated_at: "2026-12-27T14:23:25.194Z"
 status: "active"
 ---
 

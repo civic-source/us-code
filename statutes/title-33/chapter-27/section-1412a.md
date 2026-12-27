@@ -3,9 +3,9 @@ title: "Section 1412a - Emergency dumping of industrial waste"
 usc_title: 33
 usc_section: "1412a"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1412a"
-generated_at: "2026-12-27T14:22:19.547Z"
+generated_at: "2026-12-27T14:23:41.618Z"
 status: "active"
 ---
 

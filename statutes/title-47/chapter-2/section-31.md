@@ -3,9 +3,9 @@ title: "Section 31 - Summary trials"
 usc_title: 47
 usc_section: "31"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 31"
-generated_at: "2026-12-27T14:22:39.314Z"
+generated_at: "2026-12-27T14:23:57.408Z"
 status: "active"
 ---
 

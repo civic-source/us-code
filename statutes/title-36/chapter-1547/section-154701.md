@@ -3,9 +3,9 @@ title: "Section 154701 - Definition"
 usc_title: 36
 usc_section: "154701"
 chapter: 1547
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 154701"
-generated_at: "2026-12-27T14:22:21.780Z"
+generated_at: "2026-12-27T14:23:45.268Z"
 status: "active"
 ---
 

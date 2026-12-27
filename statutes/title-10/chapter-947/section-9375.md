@@ -3,9 +3,9 @@ title: "Section 9375 - Production of supplies and munitions: hours and pay of la
 usc_title: 10
 usc_section: "9375"
 chapter: 947
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9375"
-generated_at: "2026-12-27T14:21:53.830Z"
+generated_at: "2026-12-27T14:23:14.064Z"
 status: "active"
 ---
 

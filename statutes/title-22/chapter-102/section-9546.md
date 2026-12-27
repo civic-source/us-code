@@ -3,9 +3,9 @@ title: "Section 9546 - Ukranian energy security"
 usc_title: 22
 usc_section: "9546"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9546"
-generated_at: "2026-12-27T14:22:10.366Z"
+generated_at: "2026-12-27T14:23:31.766Z"
 status: "active"
 ---
 

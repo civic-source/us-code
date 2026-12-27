@@ -3,9 +3,9 @@ title: "Section 719 - Research projects; transactions other than contracts and g
 usc_title: 14
 usc_section: "719"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 719"
-generated_at: "2026-12-27T14:21:55.394Z"
+generated_at: "2026-12-27T14:23:17.808Z"
 status: "active"
 ---
 

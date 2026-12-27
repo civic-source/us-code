@@ -3,9 +3,9 @@ title: "Section 8104 - Employee sanctions and remedies"
 usc_title: 41
 usc_section: "8104"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 8104"
-generated_at: "2026-12-27T14:22:28.329Z"
+generated_at: "2026-12-27T14:23:54.707Z"
 status: "active"
 ---
 

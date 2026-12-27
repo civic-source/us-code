@@ -3,9 +3,9 @@ title: "Section 1831v - Authority of State insurance regulator and Securities an
 usc_title: 12
 usc_section: "1831v"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1831v"
-generated_at: "2026-12-27T14:21:57.016Z"
+generated_at: "2026-12-27T14:23:19.116Z"
 status: "active"
 ---
 

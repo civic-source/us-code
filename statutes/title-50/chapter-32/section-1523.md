@@ -3,9 +3,9 @@ title: "Section 1523 - Annual report on chemical and biological warfare defense"
 usc_title: 50
 usc_section: "1523"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1523"
-generated_at: "2026-12-27T14:22:38.664Z"
+generated_at: "2026-12-27T14:24:00.957Z"
 status: "active"
 ---
 

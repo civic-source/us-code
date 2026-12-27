@@ -3,9 +3,9 @@ title: "Section 7325 - Personal property valued at $100,000 or less"
 usc_title: 26
 usc_section: "7325"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7325"
-generated_at: "2026-12-27T14:22:16.796Z"
+generated_at: "2026-12-27T14:23:38.693Z"
 status: "active"
 ---
 

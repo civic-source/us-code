@@ -3,9 +3,9 @@ title: "Section 1461 - Repealed. Aug. 2, 1954, ch. 649, title III, § 313, 68 St
 usc_title: 42
 usc_section: "1461"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1461"
-generated_at: "2026-12-27T14:22:35.373Z"
+generated_at: "2026-12-27T14:23:53.245Z"
 status: "repealed"
 ---
 

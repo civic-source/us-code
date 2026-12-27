@@ -3,9 +3,9 @@ title: "Section 2303 - Death from non-service-connected disability; plot allowan
 usc_title: 38
 usc_section: "2303"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 2303"
-generated_at: "2026-12-27T14:22:23.179Z"
+generated_at: "2026-12-27T14:23:44.602Z"
 status: "active"
 ---
 

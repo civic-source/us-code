@@ -3,9 +3,9 @@ title: "Section 4211 - Acquisition strategy"
 usc_title: 10
 usc_section: "4211"
 chapter: 322
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4211"
-generated_at: "2026-12-27T14:21:53.555Z"
+generated_at: "2026-12-27T14:23:13.782Z"
 status: "active"
 ---
 

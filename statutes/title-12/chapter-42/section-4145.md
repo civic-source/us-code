@@ -3,9 +3,9 @@ title: "Section 4145 - Delivery of assistance through intermediaries"
 usc_title: 12
 usc_section: "4145"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4145"
-generated_at: "2026-12-27T14:21:57.118Z"
+generated_at: "2026-12-27T14:23:19.219Z"
 status: "active"
 ---
 

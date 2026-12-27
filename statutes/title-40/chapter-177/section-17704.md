@@ -3,9 +3,9 @@ title: "Section 17704 - Contents of agreements for transfer"
 usc_title: 40
 usc_section: "17704"
 chapter: 177
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17704"
-generated_at: "2026-12-27T14:22:24.647Z"
+generated_at: "2026-12-27T14:23:45.768Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 454 - Travel and transportation: pilot programs"
 usc_title: 37
 usc_section: "454"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 454"
-generated_at: "2026-12-27T14:22:22.096Z"
+generated_at: "2026-12-27T14:23:43.635Z"
 status: "active"
 ---
 

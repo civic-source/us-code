@@ -3,9 +3,9 @@ title: "Section 8415 - Reserve student aviation pilots; reserve aviation pilots:
 usc_title: 10
 usc_section: "8415"
 chapter: 851
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8415"
-generated_at: "2026-12-27T14:21:53.744Z"
+generated_at: "2026-12-27T14:23:13.976Z"
 status: "active"
 ---
 

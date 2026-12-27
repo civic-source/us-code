@@ -3,9 +3,9 @@ title: "Section 1313 - Releasing property from attachment"
 usc_title: 40
 usc_section: "1313"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 1313"
-generated_at: "2026-12-27T14:22:24.568Z"
+generated_at: "2026-12-27T14:23:45.696Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9584 - Authorization of appropriations"
 usc_title: 20
 usc_section: "9584"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9584"
-generated_at: "2026-12-27T14:22:03.371Z"
+generated_at: "2026-12-27T14:23:25.526Z"
 status: "active"
 ---
 

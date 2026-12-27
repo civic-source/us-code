@@ -3,9 +3,9 @@ title: "Section 293c - Omitted"
 usc_title: 2
 usc_section: "293c"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 293c"
-generated_at: "2026-12-27T14:21:45.074Z"
+generated_at: "2026-12-27T14:23:07.294Z"
 status: "omitted"
 ---
 

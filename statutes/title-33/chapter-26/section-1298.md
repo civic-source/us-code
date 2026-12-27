@@ -3,9 +3,9 @@ title: "Section 1298 - Cost effectiveness"
 usc_title: 33
 usc_section: "1298"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1298"
-generated_at: "2026-12-27T14:22:19.493Z"
+generated_at: "2026-12-27T14:23:41.581Z"
 status: "active"
 ---
 

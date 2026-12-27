@@ -3,9 +3,9 @@ title: "Section 2507b - Sexual assault policy"
 usc_title: 22
 usc_section: "2507b"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2507b"
-generated_at: "2026-12-27T14:22:10.037Z"
+generated_at: "2026-12-27T14:23:31.424Z"
 status: "active"
 ---
 

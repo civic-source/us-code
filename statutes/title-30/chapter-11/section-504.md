@@ -3,9 +3,9 @@ title: "Section 504 - Power to make arrangements respecting atomic energy materi
 usc_title: 30
 usc_section: "504"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 504"
-generated_at: "2026-12-27T14:22:11.930Z"
+generated_at: "2026-12-27T14:23:33.994Z"
 status: "active"
 ---
 

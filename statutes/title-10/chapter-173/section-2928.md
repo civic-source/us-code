@@ -3,9 +3,9 @@ title: "Section 2928 - Programs on reduction of fuel reliance and promotion of e
 usc_title: 10
 usc_section: "2928"
 chapter: 173
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2928"
-generated_at: "2026-12-27T14:21:53.469Z"
+generated_at: "2026-12-27T14:23:13.694Z"
 status: "active"
 ---
 

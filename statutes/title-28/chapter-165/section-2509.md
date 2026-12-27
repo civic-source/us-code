@@ -3,9 +3,9 @@ title: "Section 2509 - Congressional reference cases"
 usc_title: 28
 usc_section: "2509"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2509"
-generated_at: "2026-12-27T14:22:12.493Z"
+generated_at: "2026-12-27T14:23:35.339Z"
 status: "active"
 ---
 

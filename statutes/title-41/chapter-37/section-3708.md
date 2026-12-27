@@ -3,9 +3,9 @@ title: "Section 3708 - Protests"
 usc_title: 41
 usc_section: "3708"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3708"
-generated_at: "2026-12-27T14:22:28.305Z"
+generated_at: "2026-12-27T14:23:54.688Z"
 status: "active"
 ---
 

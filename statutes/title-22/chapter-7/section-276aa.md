@@ -3,9 +3,9 @@ title: "Section 276aa - Establishment of the Kermit Roosevelt fund; creation and
 usc_title: 22
 usc_section: "276aa"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 276aa"
-generated_at: "2026-12-27T14:22:09.789Z"
+generated_at: "2026-12-27T14:23:31.139Z"
 status: "active"
 ---
 

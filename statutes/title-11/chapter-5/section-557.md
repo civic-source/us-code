@@ -3,9 +3,9 @@ title: "Section 557 - Expedited determination of interests in, and abandonment o
 usc_title: 11
 usc_section: "557"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 557"
-generated_at: "2026-12-27T14:21:55.718Z"
+generated_at: "2026-12-27T14:23:17.555Z"
 status: "active"
 ---
 

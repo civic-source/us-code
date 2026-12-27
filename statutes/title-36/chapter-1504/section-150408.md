@@ -3,9 +3,9 @@ title: "Section 150408 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "150408"
 chapter: 1504
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 150408"
-generated_at: "2026-12-27T14:22:21.752Z"
+generated_at: "2026-12-27T14:23:45.242Z"
 status: "active"
 ---
 

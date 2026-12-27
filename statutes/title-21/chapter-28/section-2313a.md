@@ -3,9 +3,9 @@ title: "Section 2313a - Designation of transactions of sanctioned persons as of 
 usc_title: 21
 usc_section: "2313a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2313a"
-generated_at: "2026-12-27T14:22:08.453Z"
+generated_at: "2026-12-27T14:23:32.537Z"
 status: "active"
 ---
 

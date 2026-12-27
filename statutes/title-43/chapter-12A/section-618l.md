@@ -3,9 +3,9 @@ title: "Section 618l - Repealed. Aug. 30, 1954, ch. 1076, § 1(22), 68 Stat. 968
 usc_title: 43
 usc_section: "618l"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 618l"
-generated_at: "2026-12-27T14:22:28.971Z"
+generated_at: "2026-12-27T14:23:55.745Z"
 status: "repealed"
 ---
 

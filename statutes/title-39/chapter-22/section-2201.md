@@ -3,9 +3,9 @@ title: "Section 2201 - No postal equipment or supplies manufactured by convict l
 usc_title: 39
 usc_section: "2201"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 2201"
-generated_at: "2026-12-27T14:22:24.267Z"
+generated_at: "2026-12-27T14:23:45.427Z"
 status: "active"
 ---
 

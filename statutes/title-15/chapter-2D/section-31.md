@@ -3,9 +3,9 @@ title: "Section 31 - Accountants and auditors"
 usc_title: 15
 usc_section: "31"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 31"
-generated_at: "2026-12-27T14:21:58.402Z"
+generated_at: "2026-12-27T14:23:20.626Z"
 status: "active"
 ---
 

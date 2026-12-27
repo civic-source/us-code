@@ -3,9 +3,9 @@ title: "Section 1127 - Precedence of the award of the Purple Heart"
 usc_title: 10
 usc_section: "1127"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1127"
-generated_at: "2026-12-27T14:21:53.117Z"
+generated_at: "2026-12-27T14:23:13.332Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 205e - Functions and powers of Board"
 usc_title: 15
 usc_section: "205e"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 205e"
-generated_at: "2026-12-27T14:21:58.421Z"
+generated_at: "2026-12-27T14:23:20.645Z"
 status: "active"
 ---
 

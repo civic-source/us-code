@@ -3,9 +3,9 @@ title: "Section 2347g - Records regarding foreign participants"
 usc_title: 22
 usc_section: "2347g"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2347g"
-generated_at: "2026-12-27T14:22:09.986Z"
+generated_at: "2026-12-27T14:23:31.367Z"
 status: "active"
 ---
 

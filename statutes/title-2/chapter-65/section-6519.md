@@ -3,9 +3,9 @@ title: "Section 6519 - McCain-Mansfield and SFC Sean Cooley and SPC Christopher 
 usc_title: 2
 usc_section: "6519"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6519"
-generated_at: "2026-12-27T14:21:45.222Z"
+generated_at: "2026-12-27T14:23:07.439Z"
 status: "active"
 ---
 

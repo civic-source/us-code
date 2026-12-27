@@ -3,9 +3,9 @@ title: "Section 9410 - State requirements"
 usc_title: 20
 usc_section: "9410"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9410"
-generated_at: "2026-12-27T14:22:03.365Z"
+generated_at: "2026-12-27T14:23:25.520Z"
 status: "active"
 ---
 

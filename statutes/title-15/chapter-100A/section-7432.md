@@ -3,9 +3,9 @@ title: "Section 7432 - National cybersecurity challenges"
 usc_title: 15
 usc_section: "7432"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7432"
-generated_at: "2026-12-27T14:21:58.829Z"
+generated_at: "2026-12-27T14:23:21.085Z"
 status: "active"
 ---
 

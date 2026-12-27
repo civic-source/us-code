@@ -3,9 +3,9 @@ title: "Section 9858f - Criminal background checks"
 usc_title: 42
 usc_section: "9858f"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9858f"
-generated_at: "2026-12-27T14:22:36.190Z"
+generated_at: "2026-12-27T14:23:54.091Z"
 status: "active"
 ---
 

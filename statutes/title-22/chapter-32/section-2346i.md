@@ -3,9 +3,9 @@ title: "Section 2346i - Repealed. Pub. L. 99–83, title II, § 201(a), Aug. 8, 
 usc_title: 22
 usc_section: "2346i"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2346i"
-generated_at: "2026-12-27T14:22:09.985Z"
+generated_at: "2026-12-27T14:23:31.366Z"
 status: "repealed"
 ---
 

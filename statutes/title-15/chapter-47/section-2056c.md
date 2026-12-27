@@ -3,9 +3,9 @@ title: "Section 2056c - Sulfur content in drywall standard"
 usc_title: 15
 usc_section: "2056c"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2056c"
-generated_at: "2026-12-27T14:21:58.687Z"
+generated_at: "2026-12-27T14:23:20.934Z"
 status: "active"
 ---
 

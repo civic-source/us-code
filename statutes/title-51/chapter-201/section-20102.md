@@ -3,9 +3,9 @@ title: "Section 20102 - Congressional declaration of policy and purpose"
 usc_title: 51
 usc_section: "20102"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20102"
-generated_at: "2026-12-27T14:22:43.738Z"
+generated_at: "2026-12-27T14:24:03.013Z"
 status: "active"
 ---
 

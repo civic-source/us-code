@@ -3,9 +3,9 @@ title: "Section 2662 - Transferred"
 usc_title: 22
 usc_section: "2662"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2662"
-generated_at: "2026-12-27T14:22:10.068Z"
+generated_at: "2026-12-27T14:23:31.454Z"
 status: "transferred"
 ---
 

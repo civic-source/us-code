@@ -3,9 +3,9 @@ title: "Section 8342 - Lump-sum benefits; designation of beneficiary; order of p
 usc_title: 5
 usc_section: "8342"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8342"
-generated_at: "2026-12-27T14:21:46.390Z"
+generated_at: "2026-12-27T14:23:08.591Z"
 status: "active"
 ---
 

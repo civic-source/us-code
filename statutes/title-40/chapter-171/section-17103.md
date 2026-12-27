@@ -3,9 +3,9 @@ title: "Section 17103 - Commercial standards for passenger safety devices"
 usc_title: 40
 usc_section: "17103"
 chapter: 171
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17103"
-generated_at: "2026-12-27T14:22:24.644Z"
+generated_at: "2026-12-27T14:23:45.765Z"
 status: "active"
 ---
 

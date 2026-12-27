@@ -3,9 +3,9 @@ title: "Section 4342 - Establishment; membership; Chairman; appointments"
 usc_title: 42
 usc_section: "4342"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4342"
-generated_at: "2026-12-27T14:22:35.752Z"
+generated_at: "2026-12-27T14:23:53.633Z"
 status: "active"
 ---
 

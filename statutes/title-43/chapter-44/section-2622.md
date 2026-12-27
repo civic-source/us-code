@@ -3,9 +3,9 @@ title: "Section 2622 - Appraisal of land and timber; manner and frequency; compu
 usc_title: 43
 usc_section: "2622"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2622"
-generated_at: "2026-12-27T14:22:29.087Z"
+generated_at: "2026-12-27T14:23:55.856Z"
 status: "active"
 ---
 

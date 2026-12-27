@@ -3,9 +3,9 @@ title: "Section 4012 - Authority for payment of claims for interest owed"
 usc_title: 25
 usc_section: "4012"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4012"
-generated_at: "2026-12-27T14:22:07.282Z"
+generated_at: "2026-12-27T14:23:29.792Z"
 status: "active"
 ---
 

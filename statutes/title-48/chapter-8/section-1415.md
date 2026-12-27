@@ -3,9 +3,9 @@ title: "Section 1415 - Restrictions upon exportation"
 usc_title: 48
 usc_section: "1415"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1415"
-generated_at: "2026-12-27T14:22:39.652Z"
+generated_at: "2026-12-27T14:23:57.737Z"
 status: "active"
 ---
 

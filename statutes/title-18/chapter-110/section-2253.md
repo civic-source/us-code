@@ -3,9 +3,9 @@ title: "Section 2253 - Criminal forfeiture"
 usc_title: 18
 usc_section: "2253"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2253"
-generated_at: "2026-12-27T14:22:01.766Z"
+generated_at: "2026-12-27T14:23:24.042Z"
 status: "active"
 ---
 

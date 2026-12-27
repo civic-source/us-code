@@ -3,9 +3,9 @@ title: "Section 7673 - Allocation of funds"
 usc_title: 22
 usc_section: "7673"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7673"
-generated_at: "2026-12-27T14:22:10.302Z"
+generated_at: "2026-12-27T14:23:31.698Z"
 status: "active"
 ---
 

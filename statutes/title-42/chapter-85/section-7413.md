@@ -3,9 +3,9 @@ title: "Section 7413 - Federal enforcement"
 usc_title: 42
 usc_section: "7413"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7413"
-generated_at: "2026-12-27T14:22:36.031Z"
+generated_at: "2026-12-27T14:23:53.934Z"
 status: "active"
 ---
 

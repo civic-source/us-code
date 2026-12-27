@@ -3,9 +3,9 @@ title: "Section 1301 - Charge of property transferred to the Federal Government"
 usc_title: 40
 usc_section: "1301"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 1301"
-generated_at: "2026-12-27T14:22:24.563Z"
+generated_at: "2026-12-27T14:23:45.691Z"
 status: "active"
 ---
 

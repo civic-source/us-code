@@ -3,9 +3,9 @@ title: "Section 1637 - Purpose"
 usc_title: 7
 usc_section: "1637"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1637"
-generated_at: "2026-12-27T14:21:49.391Z"
+generated_at: "2026-12-27T14:23:15.684Z"
 status: "active"
 ---
 

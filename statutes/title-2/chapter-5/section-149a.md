@@ -3,9 +3,9 @@ title: "Section 149a - Permitting use of proceeds from disposition of surplus or
 usc_title: 2
 usc_section: "149a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 149a"
-generated_at: "2026-12-27T14:21:45.054Z"
+generated_at: "2026-12-27T14:23:07.273Z"
 status: "active"
 ---
 

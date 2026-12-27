@@ -3,9 +3,9 @@ title: "Section 2757 - Repealed. Pub. L. 90–575, title I, § 131(a), Oct. 16, 
 usc_title: 42
 usc_section: "2757"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2757"
-generated_at: "2026-12-27T14:22:35.611Z"
+generated_at: "2026-12-27T14:23:53.489Z"
 status: "repealed"
 ---
 

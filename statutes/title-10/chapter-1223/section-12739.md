@@ -3,9 +3,9 @@ title: "Section 12739 - Computation of retired pay"
 usc_title: 10
 usc_section: "12739"
 chapter: 1223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12739"
-generated_at: "2026-12-27T14:21:53.901Z"
+generated_at: "2026-12-27T14:23:14.136Z"
 status: "active"
 ---
 

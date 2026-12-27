@@ -3,9 +3,9 @@ title: "Section 55 - Fees and charges for cotton classing and related services; 
 usc_title: 7
 usc_section: "55"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 55"
-generated_at: "2026-12-27T14:21:49.187Z"
+generated_at: "2026-12-27T14:23:15.479Z"
 status: "active"
 ---
 

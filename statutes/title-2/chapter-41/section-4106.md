@@ -3,9 +3,9 @@ title: "Section 4106 - Stationery rooms of House and Senate; specification of cl
 usc_title: 2
 usc_section: "4106"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4106"
-generated_at: "2026-12-27T14:21:45.174Z"
+generated_at: "2026-12-27T14:23:07.395Z"
 status: "active"
 ---
 

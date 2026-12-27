@@ -3,9 +3,9 @@ title: "Section 593 - Duties of the division of the court"
 usc_title: 28
 usc_section: "593"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 593"
-generated_at: "2026-12-27T14:22:12.396Z"
+generated_at: "2026-12-27T14:23:35.243Z"
 status: "active"
 ---
 

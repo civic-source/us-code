@@ -3,9 +3,9 @@ title: "Section 210 - Precedence of chapter"
 usc_title: 35
 usc_section: "210"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 210"
-generated_at: "2026-12-27T14:22:18.174Z"
+generated_at: "2026-12-27T14:23:40.304Z"
 status: "active"
 ---
 

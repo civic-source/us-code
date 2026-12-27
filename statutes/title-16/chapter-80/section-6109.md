@@ -3,9 +3,9 @@ title: "Section 6109 - Authorization of appropriations"
 usc_title: 16
 usc_section: "6109"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6109"
-generated_at: "2026-12-27T14:22:05.289Z"
+generated_at: "2026-12-27T14:23:27.442Z"
 status: "active"
 ---
 

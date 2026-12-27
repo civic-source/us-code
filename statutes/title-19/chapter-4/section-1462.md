@@ -3,9 +3,9 @@ title: "Section 1462 - Forfeiture 1 1 See Codification note below."
 usc_title: 19
 usc_section: "1462"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1462"
-generated_at: "2026-12-27T14:22:00.834Z"
+generated_at: "2026-12-27T14:23:23.177Z"
 status: "active"
 ---
 

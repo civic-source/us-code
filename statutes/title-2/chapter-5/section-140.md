@@ -3,9 +3,9 @@ title: "Section 140 - Employees; fitness"
 usc_title: 2
 usc_section: "140"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 140"
-generated_at: "2026-12-27T14:21:45.051Z"
+generated_at: "2026-12-27T14:23:07.271Z"
 status: "active"
 ---
 

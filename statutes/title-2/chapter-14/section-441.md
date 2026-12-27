@@ -3,9 +3,9 @@ title: "Section 441 - Repealed. Pub. L. 94–283, title I, § 112(1), May 11, 19
 usc_title: 2
 usc_section: "441"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 441"
-generated_at: "2026-12-27T14:21:45.079Z"
+generated_at: "2026-12-27T14:23:07.300Z"
 status: "repealed"
 ---
 

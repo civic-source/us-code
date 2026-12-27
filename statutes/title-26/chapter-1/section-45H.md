@@ -3,9 +3,9 @@ title: "Section 45H - Credit for production of low sulfur diesel fuel"
 usc_title: 26
 usc_section: "45H"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 45H"
-generated_at: "2026-12-27T14:22:15.739Z"
+generated_at: "2026-12-27T14:23:37.672Z"
 status: "active"
 ---
 

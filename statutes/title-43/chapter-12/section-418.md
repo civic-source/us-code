@@ -3,9 +3,9 @@ title: "Section 418 - Private lands within project; agreement as to disposal of 
 usc_title: 43
 usc_section: "418"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 418"
-generated_at: "2026-12-27T14:22:28.943Z"
+generated_at: "2026-12-27T14:23:55.719Z"
 status: "active"
 ---
 

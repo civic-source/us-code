@@ -3,9 +3,9 @@ title: "Section 7518 - Tax incentives relating to merchant marine capital constr
 usc_title: 26
 usc_section: "7518"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7518"
-generated_at: "2026-12-27T14:22:16.820Z"
+generated_at: "2026-12-27T14:23:38.717Z"
 status: "active"
 ---
 

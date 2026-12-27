@@ -3,9 +3,9 @@ title: "Section 119 - Meals or lodging furnished for the convenience of the empl
 usc_title: 26
 usc_section: "119"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 119"
-generated_at: "2026-12-27T14:22:15.830Z"
+generated_at: "2026-12-27T14:23:37.761Z"
 status: "active"
 ---
 

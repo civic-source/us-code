@@ -3,9 +3,9 @@ title: "Section 2509 - Presidential powers and authorities"
 usc_title: 22
 usc_section: "2509"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2509"
-generated_at: "2026-12-27T14:22:10.038Z"
+generated_at: "2026-12-27T14:23:31.425Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 874 - Repealed. Pub. L. 107–372, title II, § 271(5), Dec. 19,
 usc_title: 33
 usc_section: "874"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 874"
-generated_at: "2026-12-27T14:22:19.441Z"
+generated_at: "2026-12-27T14:23:41.527Z"
 status: "repealed"
 ---
 

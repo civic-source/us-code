@@ -3,9 +3,9 @@ title: "Section 1881 - Award of National Medal of Science"
 usc_title: 42
 usc_section: "1881"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1881"
-generated_at: "2026-12-27T14:22:35.490Z"
+generated_at: "2026-12-27T14:23:53.368Z"
 status: "active"
 ---
 

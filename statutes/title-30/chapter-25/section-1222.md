@@ -3,9 +3,9 @@ title: "Section 1222 - Research funds to institutes"
 usc_title: 30
 usc_section: "1222"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1222"
-generated_at: "2026-12-27T14:22:11.961Z"
+generated_at: "2026-12-27T14:23:34.030Z"
 status: "active"
 ---
 

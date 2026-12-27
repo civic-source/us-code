@@ -3,9 +3,9 @@ title: "Section 5337 - Repealed. Pub. L. 95–454, title VIII, § 801(a)(2), Oct
 usc_title: 5
 usc_section: "5337"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5337"
-generated_at: "2026-12-27T14:21:46.233Z"
+generated_at: "2026-12-27T14:23:08.435Z"
 status: "repealed"
 ---
 

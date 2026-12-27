@@ -3,9 +3,9 @@ title: "Section 6307 - Sick leave; accrual and accumulation"
 usc_title: 5
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6307"
-generated_at: "2026-12-27T14:21:46.304Z"
+generated_at: "2026-12-27T14:23:08.507Z"
 status: "active"
 ---
 

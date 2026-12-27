@@ -3,9 +3,9 @@ title: "Section 1232i - Limitations on withholding of Federal assistance"
 usc_title: 20
 usc_section: "1232i"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1232i"
-generated_at: "2026-12-27T14:22:03.163Z"
+generated_at: "2026-12-27T14:23:25.326Z"
 status: "active"
 ---
 

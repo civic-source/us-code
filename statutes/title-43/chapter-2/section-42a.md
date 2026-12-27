@@ -3,9 +3,9 @@ title: "Section 42a - Use of receipts from sale of maps for map printing and dis
 usc_title: 43
 usc_section: "42a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 42a"
-generated_at: "2026-12-27T14:22:28.896Z"
+generated_at: "2026-12-27T14:23:55.681Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 201 - Bribery of public officials and witnesses"
 usc_title: 18
 usc_section: "201"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 201"
-generated_at: "2026-12-27T14:22:01.632Z"
+generated_at: "2026-12-27T14:23:23.905Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 251 - Appointment and number of judges; offices"
 usc_title: 28
 usc_section: "251"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 251"
-generated_at: "2026-12-27T14:22:12.348Z"
+generated_at: "2026-12-27T14:23:35.190Z"
 status: "active"
 ---
 

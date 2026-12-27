@@ -3,9 +3,9 @@ title: "Section 706 - Return of arms and equipment upon relief from Federal serv
 usc_title: 32
 usc_section: "706"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 706"
-generated_at: "2026-12-27T14:22:18.285Z"
+generated_at: "2026-12-27T14:23:40.422Z"
 status: "active"
 ---
 

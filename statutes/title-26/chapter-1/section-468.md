@@ -3,9 +3,9 @@ title: "Section 468 - Special rules for mining and solid waste reclamation and c
 usc_title: 26
 usc_section: "468"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 468"
-generated_at: "2026-12-27T14:22:16.141Z"
+generated_at: "2026-12-27T14:23:38.058Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2259A - Assessments in child pornography cases"
 usc_title: 18
 usc_section: "2259A"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2259A"
-generated_at: "2026-12-27T14:22:01.770Z"
+generated_at: "2026-12-27T14:23:24.046Z"
 status: "active"
 ---
 

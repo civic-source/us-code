@@ -3,9 +3,9 @@ title: "Section 186 - Repealed. Pub. L. 103–325, title VI, § 602(e)(32)–(35
 usc_title: 12
 usc_section: "186"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 186"
-generated_at: "2026-12-27T14:21:56.718Z"
+generated_at: "2026-12-27T14:23:18.819Z"
 status: "repealed"
 ---
 

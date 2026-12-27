@@ -3,9 +3,9 @@ title: "Section 19341 - Applied laboratories infrastructure restoration and mode
 usc_title: 42
 usc_section: "19341"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19341"
-generated_at: "2026-12-27T14:22:36.529Z"
+generated_at: "2026-12-27T14:23:54.434Z"
 status: "active"
 ---
 

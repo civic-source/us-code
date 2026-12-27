@@ -3,9 +3,9 @@ title: "Section 2281c - Continuing authority programs"
 usc_title: 33
 usc_section: "2281c"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2281c"
-generated_at: "2026-12-27T14:22:19.590Z"
+generated_at: "2026-12-27T14:23:41.663Z"
 status: "active"
 ---
 

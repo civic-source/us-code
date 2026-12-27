@@ -3,9 +3,9 @@ title: "Section 8906 - Enhanced security cooperation with Ukraine and other coun
 usc_title: 22
 usc_section: "8906"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8906"
-generated_at: "2026-12-27T14:22:10.340Z"
+generated_at: "2026-12-27T14:23:31.738Z"
 status: "active"
 ---
 

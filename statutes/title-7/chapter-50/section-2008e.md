@@ -3,9 +3,9 @@ title: "Section 2008e - Prohibition under rural development programs"
 usc_title: 7
 usc_section: "2008e"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2008e"
-generated_at: "2026-12-27T14:21:49.457Z"
+generated_at: "2026-12-27T14:23:15.750Z"
 status: "active"
 ---
 

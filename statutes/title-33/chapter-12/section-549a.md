@@ -3,9 +3,9 @@ title: "Section 549a - Review of navigation, flood control, and water supply pro
 usc_title: 33
 usc_section: "549a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 549a"
-generated_at: "2026-12-27T14:22:19.403Z"
+generated_at: "2026-12-27T14:23:41.487Z"
 status: "active"
 ---
 

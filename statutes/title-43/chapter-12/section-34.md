@@ -3,9 +3,9 @@ title: "Section 34 - North Bay Water Reuse Program"
 usc_title: 43
 usc_section: "34"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 34"
-generated_at: "2026-12-27T14:22:28.938Z"
+generated_at: "2026-12-27T14:23:55.714Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1393 - Repealed. Pub. L. 93–492, title I, § 107(b), Oct. 27, 
 usc_title: 15
 usc_section: "1393"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1393"
-generated_at: "2026-12-27T14:21:58.613Z"
+generated_at: "2026-12-27T14:23:20.855Z"
 status: "repealed"
 ---
 

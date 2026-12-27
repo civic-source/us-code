@@ -3,9 +3,9 @@ title: "Section 2428 - Interagency coordination and cooperation"
 usc_title: 43
 usc_section: "2428"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2428"
-generated_at: "2026-12-27T14:22:29.085Z"
+generated_at: "2026-12-27T14:23:55.855Z"
 status: "active"
 ---
 

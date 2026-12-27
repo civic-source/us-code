@@ -3,9 +3,9 @@ title: "Section 2901 - Work-life policies and programs"
 usc_title: 14
 usc_section: "2901"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2901"
-generated_at: "2026-12-27T14:21:55.437Z"
+generated_at: "2026-12-27T14:23:17.848Z"
 status: "active"
 ---
 

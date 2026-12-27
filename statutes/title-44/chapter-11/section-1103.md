@@ -3,9 +3,9 @@ title: "Section 1103 - Certificate of necessity; estimate of cost"
 usc_title: 44
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 1103"
-generated_at: "2026-12-27T14:22:29.479Z"
+generated_at: "2026-12-27T14:23:55.228Z"
 status: "active"
 ---
 

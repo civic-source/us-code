@@ -3,9 +3,9 @@ title: "Section 1476 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII
 usc_title: 22
 usc_section: "1476"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1476"
-generated_at: "2026-12-27T14:22:09.867Z"
+generated_at: "2026-12-27T14:23:31.228Z"
 status: "repealed"
 ---
 

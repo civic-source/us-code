@@ -3,9 +3,9 @@ title: "Section 1104 - Sharing of health-care resources with the Department of V
 usc_title: 10
 usc_section: "1104"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1104"
-generated_at: "2026-12-27T14:21:53.111Z"
+generated_at: "2026-12-27T14:23:13.326Z"
 status: "active"
 ---
 

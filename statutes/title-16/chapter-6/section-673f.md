@@ -3,9 +3,9 @@ title: "Section 673f - Repealed. Pub. L. 105–362, title IX, § 901(b)(1), Nov.
 usc_title: 16
 usc_section: "673f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 673f"
-generated_at: "2026-12-27T14:22:04.917Z"
+generated_at: "2026-12-27T14:23:27.086Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 669d - Apportionment; certification to States and Secretary of t
 usc_title: 16
 usc_section: "669d"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 669d"
-generated_at: "2026-12-27T14:22:04.908Z"
+generated_at: "2026-12-27T14:23:27.077Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 157b - Additional lands within park boundaries"
 usc_title: 16
 usc_section: "157b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 157b"
-generated_at: "2026-12-27T14:22:04.620Z"
+generated_at: "2026-12-27T14:23:26.792Z"
 status: "active"
 ---
 

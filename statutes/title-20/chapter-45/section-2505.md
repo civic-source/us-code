@@ -3,9 +3,9 @@ title: "Section 2505 - Grants or contracts"
 usc_title: 20
 usc_section: "2505"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2505"
-generated_at: "2026-12-27T14:22:03.209Z"
+generated_at: "2026-12-27T14:23:25.369Z"
 status: "active"
 ---
 

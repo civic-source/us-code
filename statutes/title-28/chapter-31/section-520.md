@@ -3,9 +3,9 @@ title: "Section 520 - Transmission of petitions in United States Court of Federa
 usc_title: 28
 usc_section: "520"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 520"
-generated_at: "2026-12-27T14:22:12.376Z"
+generated_at: "2026-12-27T14:23:35.220Z"
 status: "active"
 ---
 

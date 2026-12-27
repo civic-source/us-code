@@ -3,9 +3,9 @@ title: "Section 152 - Reports; records for public inspection"
 usc_title: 15
 usc_section: "152"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 152"
-generated_at: "2026-12-27T14:21:58.418Z"
+generated_at: "2026-12-27T14:23:20.641Z"
 status: "active"
 ---
 

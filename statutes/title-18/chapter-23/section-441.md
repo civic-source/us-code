@@ -3,9 +3,9 @@ title: "Section 441 - Postal supply contracts"
 usc_title: 18
 usc_section: "441"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 441"
-generated_at: "2026-12-27T14:22:01.652Z"
+generated_at: "2026-12-27T14:23:23.926Z"
 status: "active"
 ---
 

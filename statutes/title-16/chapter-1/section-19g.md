@@ -3,9 +3,9 @@ title: "Section 19g - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat
 usc_title: 16
 usc_section: "19g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 19g"
-generated_at: "2026-12-27T14:22:04.605Z"
+generated_at: "2026-12-27T14:23:26.772Z"
 status: "repealed"
 ---
 

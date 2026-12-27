@@ -3,9 +3,9 @@ title: "Section 2126 - Members of the program: service credit"
 usc_title: 10
 usc_section: "2126"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2126"
-generated_at: "2026-12-27T14:21:53.261Z"
+generated_at: "2026-12-27T14:23:13.481Z"
 status: "active"
 ---
 

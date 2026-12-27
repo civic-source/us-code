@@ -3,9 +3,9 @@ title: "Section 3720 - Collection of payments"
 usc_title: 31
 usc_section: "3720"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3720"
-generated_at: "2026-12-27T14:22:18.762Z"
+generated_at: "2026-12-27T14:23:42.190Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40901 - License requirement"
 usc_title: 46
 usc_section: "40901"
 chapter: 409
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40901"
-generated_at: "2026-12-27T14:22:40.254Z"
+generated_at: "2026-12-27T14:24:00.121Z"
 status: "active"
 ---
 

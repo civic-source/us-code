@@ -3,9 +3,9 @@ title: "Section 1854 - Repealed. Sept. 30, 1950, ch. 1125 § 9, 64 Stat. 1111"
 usc_title: 42
 usc_section: "1854"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1854"
-generated_at: "2026-12-27T14:22:35.463Z"
+generated_at: "2026-12-27T14:23:53.341Z"
 status: "repealed"
 ---
 

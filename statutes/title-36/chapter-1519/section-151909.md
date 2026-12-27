@@ -3,9 +3,9 @@ title: "Section 151909 - Service of process"
 usc_title: 36
 usc_section: "151909"
 chapter: 1519
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 151909"
-generated_at: "2026-12-27T14:22:21.766Z"
+generated_at: "2026-12-27T14:23:45.253Z"
 status: "active"
 ---
 

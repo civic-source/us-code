@@ -3,9 +3,9 @@ title: "Section 147 - Disposition of proceeds of sale of withdrawn lands"
 usc_title: 43
 usc_section: "147"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 147"
-generated_at: "2026-12-27T14:22:28.914Z"
+generated_at: "2026-12-27T14:23:55.688Z"
 status: "active"
 ---
 

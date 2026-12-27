@@ -3,9 +3,9 @@ title: "Section 6312 - Local educational agency plans"
 usc_title: 20
 usc_section: "6312"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6312"
-generated_at: "2026-12-27T14:22:03.275Z"
+generated_at: "2026-12-27T14:23:25.433Z"
 status: "active"
 ---
 

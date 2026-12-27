@@ -3,9 +3,9 @@ title: "Section 2865 - Work in Process Curve charts and outlay tables for milita
 usc_title: 10
 usc_section: "2865"
 chapter: 169
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2865"
-generated_at: "2026-12-27T14:21:53.445Z"
+generated_at: "2026-12-27T14:23:13.671Z"
 status: "active"
 ---
 

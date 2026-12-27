@@ -3,9 +3,9 @@ title: "Section 6391 - Prohibited actions"
 usc_title: 42
 usc_section: "6391"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6391"
-generated_at: "2026-12-27T14:22:35.934Z"
+generated_at: "2026-12-27T14:23:53.821Z"
 status: "active"
 ---
 

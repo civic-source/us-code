@@ -3,9 +3,9 @@ title: "Section 121 - Exclusion of gain from sale of principal residence"
 usc_title: 26
 usc_section: "121"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 121"
-generated_at: "2026-12-27T14:22:15.831Z"
+generated_at: "2026-12-27T14:23:37.762Z"
 status: "active"
 ---
 

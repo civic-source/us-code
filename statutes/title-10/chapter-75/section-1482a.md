@@ -3,9 +3,9 @@ title: "Section 1482a - Expenses incident to death: civilian employees serving w
 usc_title: 10
 usc_section: "1482a"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1482a"
-generated_at: "2026-12-27T14:21:53.184Z"
+generated_at: "2026-12-27T14:23:13.402Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2101a - State-wide assessment and strategies for forest resource
 usc_title: 16
 usc_section: "2101a"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2101a"
-generated_at: "2026-12-27T14:22:05.182Z"
+generated_at: "2026-12-27T14:23:27.338Z"
 status: "active"
 ---
 

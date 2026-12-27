@@ -3,9 +3,9 @@ title: "Section 302l - Special pay: accession bonus for dental specialist office
 usc_title: 37
 usc_section: "302l"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 302l"
-generated_at: "2026-12-27T14:22:22.049Z"
+generated_at: "2026-12-27T14:23:43.568Z"
 status: "active"
 ---
 

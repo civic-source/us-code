@@ -3,9 +3,9 @@ title: "Section 7385f - Claims not assignable or transferable; choice of remedie
 usc_title: 42
 usc_section: "7385f"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7385f"
-generated_at: "2026-12-27T14:22:36.012Z"
+generated_at: "2026-12-27T14:23:53.899Z"
 status: "active"
 ---
 

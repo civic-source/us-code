@@ -3,9 +3,9 @@ title: "Section 9321 - Mandatory retirement: Superintendent of the United States
 usc_title: 10
 usc_section: "9321"
 chapter: 941
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9321"
-generated_at: "2026-12-27T14:21:53.825Z"
+generated_at: "2026-12-27T14:23:14.059Z"
 status: "active"
 ---
 

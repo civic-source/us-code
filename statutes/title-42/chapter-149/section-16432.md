@@ -3,9 +3,9 @@ title: "Section 16432 - Study on the benefits of economic dispatch"
 usc_title: 42
 usc_section: "16432"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16432"
-generated_at: "2026-12-27T14:22:36.429Z"
+generated_at: "2026-12-27T14:23:54.335Z"
 status: "active"
 ---
 

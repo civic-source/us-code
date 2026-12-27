@@ -3,9 +3,9 @@ title: "Section 7384 - Findings; sense of Congress"
 usc_title: 42
 usc_section: "7384"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7384"
-generated_at: "2026-12-27T14:22:36.008Z"
+generated_at: "2026-12-27T14:23:53.895Z"
 status: "active"
 ---
 

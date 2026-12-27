@@ -3,9 +3,9 @@ title: "Section 0a - Transferred"
 usc_title: 42
 usc_section: "0a"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 0a"
-generated_at: "2026-12-27T14:22:35.712Z"
+generated_at: "2026-12-27T14:23:53.592Z"
 status: "transferred"
 ---
 

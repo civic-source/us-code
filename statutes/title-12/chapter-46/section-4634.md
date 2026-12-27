@@ -3,9 +3,9 @@ title: "Section 4634 - Judicial review"
 usc_title: 12
 usc_section: "4634"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4634"
-generated_at: "2026-12-27T14:21:57.139Z"
+generated_at: "2026-12-27T14:23:19.243Z"
 status: "active"
 ---
 

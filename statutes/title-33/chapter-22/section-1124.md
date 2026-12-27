@@ -3,9 +3,9 @@ title: "Section 1124 - Program or project grants and contracts"
 usc_title: 33
 usc_section: "1124"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1124"
-generated_at: "2026-12-27T14:22:19.464Z"
+generated_at: "2026-12-27T14:23:41.551Z"
 status: "active"
 ---
 

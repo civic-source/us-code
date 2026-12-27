@@ -3,9 +3,9 @@ title: "Section 4361 - Supervision of public business of Gallaudet University"
 usc_title: 20
 usc_section: "4361"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4361"
-generated_at: "2026-12-27T14:22:03.247Z"
+generated_at: "2026-12-27T14:23:25.407Z"
 status: "active"
 ---
 

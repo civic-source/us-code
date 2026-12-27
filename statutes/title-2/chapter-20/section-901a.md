@@ -3,9 +3,9 @@ title: "Section 901a - Enforcement of budget goal"
 usc_title: 2
 usc_section: "901a"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 901a"
-generated_at: "2026-12-27T14:21:45.104Z"
+generated_at: "2026-12-27T14:23:07.328Z"
 status: "active"
 ---
 

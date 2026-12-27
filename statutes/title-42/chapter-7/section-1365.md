@@ -3,9 +3,9 @@ title: "Section 1365 - Repealed. Pub. L. 86–442, § 1, Apr. 22, 1960, 74 Stat.
 usc_title: 42
 usc_section: "1365"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1365"
-generated_at: "2026-12-27T14:22:34.831Z"
+generated_at: "2026-12-27T14:23:52.703Z"
 status: "repealed"
 ---
 

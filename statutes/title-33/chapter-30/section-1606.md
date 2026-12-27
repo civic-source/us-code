@@ -3,9 +3,9 @@ title: "Section 1606 - Special rules for ships of war, vessels proceeding under 
 usc_title: 33
 usc_section: "1606"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1606"
-generated_at: "2026-12-27T14:22:19.558Z"
+generated_at: "2026-12-27T14:23:41.630Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4194 - Lists and returns of seamen and vessels, etc."
 usc_title: 22
 usc_section: "4194"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4194"
-generated_at: "2026-12-27T14:22:10.188Z"
+generated_at: "2026-12-27T14:23:31.583Z"
 status: "active"
 ---
 

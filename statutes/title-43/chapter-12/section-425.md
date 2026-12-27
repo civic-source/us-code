@@ -3,9 +3,9 @@ title: "Section 425 - Exemption of lands owned by States, etc., from acreage lim
 usc_title: 43
 usc_section: "425"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 425"
-generated_at: "2026-12-27T14:22:28.952Z"
+generated_at: "2026-12-27T14:23:55.723Z"
 status: "active"
 ---
 

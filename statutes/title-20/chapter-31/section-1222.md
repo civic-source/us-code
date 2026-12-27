@@ -3,9 +3,9 @@ title: "Section 1222 - Repealed. Pub. L. 93–380, title V, § 506(a)(1)(B), Aug
 usc_title: 20
 usc_section: "1222"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1222"
-generated_at: "2026-12-27T14:22:03.154Z"
+generated_at: "2026-12-27T14:23:25.319Z"
 status: "repealed"
 ---
 

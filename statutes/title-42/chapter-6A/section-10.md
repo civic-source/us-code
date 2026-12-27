@@ -3,9 +3,9 @@ title: "Section 10 - Coordination of preparedness for and response to all-hazard
 usc_title: 42
 usc_section: "10"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10"
-generated_at: "2026-12-27T14:22:34.542Z"
+generated_at: "2026-12-27T14:23:52.411Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2008 - Procedures for waiver of Federal law"
 usc_title: 43
 usc_section: "2008"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2008"
-generated_at: "2026-12-27T14:22:29.078Z"
+generated_at: "2026-12-27T14:23:55.848Z"
 status: "active"
 ---
 

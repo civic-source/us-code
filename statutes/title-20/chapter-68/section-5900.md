@@ -3,9 +3,9 @@ title: "Section 5900 - Repealed. Pub. L. 106–113, div. B, § 1000(a)(4) [title
 usc_title: 20
 usc_section: "5900"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5900"
-generated_at: "2026-12-27T14:22:03.265Z"
+generated_at: "2026-12-27T14:23:25.423Z"
 status: "repealed"
 ---
 

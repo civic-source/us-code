@@ -3,9 +3,9 @@ title: "Section 1007 - Penalties"
 usc_title: 15
 usc_section: "1007"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1007"
-generated_at: "2026-12-27T14:21:58.577Z"
+generated_at: "2026-12-27T14:23:20.818Z"
 status: "active"
 ---
 

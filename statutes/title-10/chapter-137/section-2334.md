@@ -3,9 +3,9 @@ title: "Section 2334 - Repealed. Pub. L. 116–283, div. A, title XVIII, § 1881
 usc_title: 10
 usc_section: "2334"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2334"
-generated_at: "2026-12-27T14:21:53.320Z"
+generated_at: "2026-12-27T14:23:13.542Z"
 status: "repealed"
 ---
 

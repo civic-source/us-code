@@ -3,9 +3,9 @@ title: "Section 1265 - Omitted"
 usc_title: 50
 usc_section: "1265"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1265"
-generated_at: "2026-12-27T14:22:38.657Z"
+generated_at: "2026-12-27T14:24:00.950Z"
 status: "omitted"
 ---
 

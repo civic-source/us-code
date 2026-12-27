@@ -3,9 +3,9 @@ title: "Section 5812 - Program coordination, implementation, and oversight"
 usc_title: 22
 usc_section: "5812"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5812"
-generated_at: "2026-12-27T14:22:10.227Z"
+generated_at: "2026-12-27T14:23:31.624Z"
 status: "active"
 ---
 

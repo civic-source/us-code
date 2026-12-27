@@ -3,9 +3,9 @@ title: "Section 8283a - Repealed. Pub. L. 99–412, title II, § 201(a), Aug. 28
 usc_title: 42
 usc_section: "8283a"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8283a"
-generated_at: "2026-12-27T14:22:36.111Z"
+generated_at: "2026-12-27T14:23:54.014Z"
 status: "repealed"
 ---
 

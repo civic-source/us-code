@@ -3,9 +3,9 @@ title: "Section 1330 - Revocation of an order of confirmation"
 usc_title: 11
 usc_section: "1330"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1330"
-generated_at: "2026-12-27T14:21:55.757Z"
+generated_at: "2026-12-27T14:23:17.593Z"
 status: "active"
 ---
 

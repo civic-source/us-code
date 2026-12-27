@@ -3,9 +3,9 @@ title: "Section 503 - Participation in field exercises"
 usc_title: 32
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 503"
-generated_at: "2026-12-27T14:22:18.278Z"
+generated_at: "2026-12-27T14:23:40.419Z"
 status: "active"
 ---
 

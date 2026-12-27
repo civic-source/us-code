@@ -3,9 +3,9 @@ title: "Section 819 - Repealed. Aug. 26, 1935, ch. 687, title II, § 212, 49 Sta
 usc_title: 16
 usc_section: "819"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 819"
-generated_at: "2026-12-27T14:22:04.963Z"
+generated_at: "2026-12-27T14:23:27.131Z"
 status: "repealed"
 ---
 

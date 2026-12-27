@@ -3,9 +3,9 @@ title: "Section 5105 - Research and assistance activities"
 usc_title: 42
 usc_section: "5105"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5105"
-generated_at: "2026-12-27T14:22:35.794Z"
+generated_at: "2026-12-27T14:23:53.677Z"
 status: "active"
 ---
 

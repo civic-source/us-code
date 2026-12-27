@@ -3,9 +3,9 @@ title: "Section 5335 - Prohibition on concealment of the source of assets in mon
 usc_title: 31
 usc_section: "5335"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5335"
-generated_at: "2026-12-27T14:22:18.815Z"
+generated_at: "2026-12-27T14:23:42.242Z"
 status: "active"
 ---
 

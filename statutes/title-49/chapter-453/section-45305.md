@@ -3,9 +3,9 @@ title: "Section 45305 - Registration, certification, and related fees"
 usc_title: 49
 usc_section: "45305"
 chapter: 453
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 45305"
-generated_at: "2026-12-27T14:22:41.975Z"
+generated_at: "2026-12-27T14:23:59.496Z"
 status: "active"
 ---
 

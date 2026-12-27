@@ -3,9 +3,9 @@ title: "Section 1083a - Consumer education information"
 usc_title: 20
 usc_section: "1083a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1083a"
-generated_at: "2026-12-27T14:22:03.030Z"
+generated_at: "2026-12-27T14:23:25.221Z"
 status: "active"
 ---
 

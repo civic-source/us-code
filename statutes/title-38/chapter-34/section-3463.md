@@ -3,9 +3,9 @@ title: "Section 3463 - Vacant]"
 usc_title: 38
 usc_section: "3463"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3463"
-generated_at: "2026-12-27T14:22:23.224Z"
+generated_at: "2026-12-27T14:23:44.645Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 642 - Broadband maps"
 usc_title: 47
 usc_section: "642"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 642"
-generated_at: "2026-12-27T14:22:39.404Z"
+generated_at: "2026-12-27T14:23:57.497Z"
 status: "active"
 ---
 

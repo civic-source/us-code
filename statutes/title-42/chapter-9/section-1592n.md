@@ -3,9 +3,9 @@ title: "Section 1592n - Definitions"
 usc_title: 42
 usc_section: "1592n"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1592n"
-generated_at: "2026-12-27T14:22:35.406Z"
+generated_at: "2026-12-27T14:23:53.279Z"
 status: "active"
 ---
 

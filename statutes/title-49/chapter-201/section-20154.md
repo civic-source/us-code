@@ -3,9 +3,9 @@ title: "Section 20154 - Repealed. Pub. L. 114–94, div. A, title XI, § 11301(c
 usc_title: 49
 usc_section: "20154"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20154"
-generated_at: "2026-12-27T14:22:41.643Z"
+generated_at: "2026-12-27T14:23:59.160Z"
 status: "repealed"
 ---
 

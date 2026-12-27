@@ -3,9 +3,9 @@ title: "Section 582 - Bad debts, losses, and gains with respect to securities he
 usc_title: 26
 usc_section: "582"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 582"
-generated_at: "2026-12-27T14:22:16.181Z"
+generated_at: "2026-12-27T14:23:38.096Z"
 status: "active"
 ---
 

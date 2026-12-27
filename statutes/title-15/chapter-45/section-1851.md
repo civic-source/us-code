@@ -3,9 +3,9 @@ title: "Section 1851 - Reports to Congress; recommendations"
 usc_title: 15
 usc_section: "1851"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1851"
-generated_at: "2026-12-27T14:21:58.681Z"
+generated_at: "2026-12-27T14:23:20.926Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1722B - Copayments: waiver of collection of copayments for teleh
 usc_title: 38
 usc_section: "1722B"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1722B"
-generated_at: "2026-12-27T14:22:23.132Z"
+generated_at: "2026-12-27T14:23:44.556Z"
 status: "active"
 ---
 

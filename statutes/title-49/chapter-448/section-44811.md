@@ -3,9 +3,9 @@ title: "Section 44811 - Beyond visual line of sight operations for unmanned airc
 usc_title: 49
 usc_section: "44811"
 chapter: 448
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44811"
-generated_at: "2026-12-27T14:22:41.940Z"
+generated_at: "2026-12-27T14:23:59.461Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6871 - Claims for income, estate, gift, and certain excise taxes
 usc_title: 26
 usc_section: "6871"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6871"
-generated_at: "2026-12-27T14:22:16.788Z"
+generated_at: "2026-12-27T14:23:38.685Z"
 status: "active"
 ---
 

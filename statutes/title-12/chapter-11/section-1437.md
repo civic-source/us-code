@@ -3,9 +3,9 @@ title: "Section 1437 - Repealed. Pub. L. 101–73, title VII, § 703(a), Aug. 9,
 usc_title: 12
 usc_section: "1437"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1437"
-generated_at: "2026-12-27T14:21:56.782Z"
+generated_at: "2026-12-27T14:23:18.883Z"
 status: "repealed"
 ---
 

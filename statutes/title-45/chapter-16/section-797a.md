@@ -3,9 +3,9 @@ title: "Section 797a - Termination allowance"
 usc_title: 45
 usc_section: "797a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 797a"
-generated_at: "2026-12-27T14:22:29.264Z"
+generated_at: "2026-12-27T14:23:54.894Z"
 status: "active"
 ---
 

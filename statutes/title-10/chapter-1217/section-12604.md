@@ -3,9 +3,9 @@ title: "Section 12604 - Billeting in Department of Defense facilities: Reserves 
 usc_title: 10
 usc_section: "12604"
 chapter: 1217
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12604"
-generated_at: "2026-12-27T14:21:53.893Z"
+generated_at: "2026-12-27T14:23:14.128Z"
 status: "active"
 ---
 

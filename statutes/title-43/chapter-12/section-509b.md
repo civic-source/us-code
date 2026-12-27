@@ -3,9 +3,9 @@ title: "Section 509b - Additional project benefits through the construction of n
 usc_title: 43
 usc_section: "509b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 509b"
-generated_at: "2026-12-27T14:22:28.960Z"
+generated_at: "2026-12-27T14:23:55.731Z"
 status: "active"
 ---
 

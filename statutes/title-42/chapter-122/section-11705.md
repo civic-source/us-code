@@ -3,9 +3,9 @@ title: "Section 11705 - Native Hawaiian health care systems"
 usc_title: 42
 usc_section: "11705"
 chapter: 122
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11705"
-generated_at: "2026-12-27T14:22:36.259Z"
+generated_at: "2026-12-27T14:23:54.161Z"
 status: "active"
 ---
 

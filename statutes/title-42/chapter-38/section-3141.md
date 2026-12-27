@@ -3,9 +3,9 @@ title: "Section 3141 - Grants for public works and economic development"
 usc_title: 42
 usc_section: "3141"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3141"
-generated_at: "2026-12-27T14:22:35.676Z"
+generated_at: "2026-12-27T14:23:53.555Z"
 status: "active"
 ---
 

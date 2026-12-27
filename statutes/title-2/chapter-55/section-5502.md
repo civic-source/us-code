@@ -3,9 +3,9 @@ title: "Section 5502 - House emergency operations positions"
 usc_title: 2
 usc_section: "5502"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5502"
-generated_at: "2026-12-27T14:21:45.205Z"
+generated_at: "2026-12-27T14:23:07.425Z"
 status: "active"
 ---
 

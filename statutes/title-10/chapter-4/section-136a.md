@@ -3,9 +3,9 @@ title: "Section 136a - Repealed. Pub. L. 111–383, div. A, title IX, § 901(b)(
 usc_title: 10
 usc_section: "136a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 136a"
-generated_at: "2026-12-27T14:21:52.806Z"
+generated_at: "2026-12-27T14:23:13.014Z"
 status: "repealed"
 ---
 

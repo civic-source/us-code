@@ -3,9 +3,9 @@ title: "Section 266a - Transferred"
 usc_title: 22
 usc_section: "266a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 266a"
-generated_at: "2026-12-27T14:22:09.784Z"
+generated_at: "2026-12-27T14:23:31.134Z"
 status: "transferred"
 ---
 

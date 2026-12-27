@@ -3,9 +3,9 @@ title: "Section 460 - Application to other courts"
 usc_title: 28
 usc_section: "460"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 460"
-generated_at: "2026-12-27T14:22:12.362Z"
+generated_at: "2026-12-27T14:23:35.209Z"
 status: "active"
 ---
 

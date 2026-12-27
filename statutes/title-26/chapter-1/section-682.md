@@ -3,9 +3,9 @@ title: "Section 682 - Repealed. Pub. L. 115–97, title I, § 11051(b)(1)(C), De
 usc_title: 26
 usc_section: "682"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 682"
-generated_at: "2026-12-27T14:22:16.204Z"
+generated_at: "2026-12-27T14:23:38.117Z"
 status: "repealed"
 ---
 

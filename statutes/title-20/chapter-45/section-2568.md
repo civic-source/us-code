@@ -3,9 +3,9 @@ title: "Section 2568 - Payments to Humphrey Institute and Dirksen Center; proced
 usc_title: 20
 usc_section: "2568"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2568"
-generated_at: "2026-12-27T14:22:03.210Z"
+generated_at: "2026-12-27T14:23:25.371Z"
 status: "active"
 ---
 

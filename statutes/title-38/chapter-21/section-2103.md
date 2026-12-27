@@ -3,9 +3,9 @@ title: "Section 2103 - Furnishing of plans and specifications"
 usc_title: 38
 usc_section: "2103"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 2103"
-generated_at: "2026-12-27T14:22:23.177Z"
+generated_at: "2026-12-27T14:23:44.600Z"
 status: "active"
 ---
 

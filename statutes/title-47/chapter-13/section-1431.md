@@ -3,9 +3,9 @@ title: "Section 1431 - Public safety roaming and priority access"
 usc_title: 47
 usc_section: "1431"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1431"
-generated_at: "2026-12-27T14:22:39.430Z"
+generated_at: "2026-12-27T14:23:57.521Z"
 status: "active"
 ---
 

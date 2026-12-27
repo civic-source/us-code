@@ -3,9 +3,9 @@ title: "Section 194 - Treatment of reforestation expenditures"
 usc_title: 26
 usc_section: "194"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 194"
-generated_at: "2026-12-27T14:22:15.942Z"
+generated_at: "2026-12-27T14:23:37.870Z"
 status: "active"
 ---
 

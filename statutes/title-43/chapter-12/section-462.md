@@ -3,9 +3,9 @@ title: "Section 462 - Classification of irrigable lands and equitable apportionm
 usc_title: 43
 usc_section: "462"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 462"
-generated_at: "2026-12-27T14:22:28.954Z"
+generated_at: "2026-12-27T14:23:55.725Z"
 status: "active"
 ---
 

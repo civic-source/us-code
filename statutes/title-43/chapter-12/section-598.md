@@ -3,9 +3,9 @@ title: "Section 598 - Salt River project, Arizona; sale of water power"
 usc_title: 43
 usc_section: "598"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 598"
-generated_at: "2026-12-27T14:22:28.964Z"
+generated_at: "2026-12-27T14:23:55.735Z"
 status: "active"
 ---
 

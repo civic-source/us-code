@@ -3,9 +3,9 @@ title: "Section 9203 - NIST support for research and standards on generative adv
 usc_title: 15
 usc_section: "9203"
 chapter: 117
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9203"
-generated_at: "2026-12-27T14:21:58.874Z"
+generated_at: "2026-12-27T14:23:21.133Z"
 status: "active"
 ---
 

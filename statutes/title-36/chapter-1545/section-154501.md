@@ -3,9 +3,9 @@ title: "Section 154501 - Definition"
 usc_title: 36
 usc_section: "154501"
 chapter: 1545
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 154501"
-generated_at: "2026-12-27T14:22:21.779Z"
+generated_at: "2026-12-27T14:23:45.267Z"
 status: "active"
 ---
 

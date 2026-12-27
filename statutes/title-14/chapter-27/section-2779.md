@@ -3,9 +3,9 @@ title: "Section 2779 - Transportation to and from certain places of employment"
 usc_title: 14
 usc_section: "2779"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2779"
-generated_at: "2026-12-27T14:21:55.437Z"
+generated_at: "2026-12-27T14:23:17.848Z"
 status: "active"
 ---
 

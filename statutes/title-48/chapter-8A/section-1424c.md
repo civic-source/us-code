@@ -3,9 +3,9 @@ title: "Section 1424c - Review of claims respecting land on Guam"
 usc_title: 48
 usc_section: "1424c"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1424c"
-generated_at: "2026-12-27T14:22:39.659Z"
+generated_at: "2026-12-27T14:23:57.744Z"
 status: "active"
 ---
 

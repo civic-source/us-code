@@ -3,9 +3,9 @@ title: "Section 9513 - Contracts for the inclusion or incorporation of defense f
 usc_title: 10
 usc_section: "9513"
 chapter: 961
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9513"
-generated_at: "2026-12-27T14:21:53.846Z"
+generated_at: "2026-12-27T14:23:14.081Z"
 status: "active"
 ---
 

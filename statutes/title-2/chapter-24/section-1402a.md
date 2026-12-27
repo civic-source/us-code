@@ -3,9 +3,9 @@ title: "Section 1402a - Preliminary review of claims"
 usc_title: 2
 usc_section: "1402a"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1402a"
-generated_at: "2026-12-27T14:21:45.128Z"
+generated_at: "2026-12-27T14:23:07.351Z"
 status: "active"
 ---
 

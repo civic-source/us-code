@@ -3,9 +3,9 @@ title: "Section 6345 - CHP Technical Assistance Partnership Program"
 usc_title: 42
 usc_section: "6345"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6345"
-generated_at: "2026-12-27T14:22:35.927Z"
+generated_at: "2026-12-27T14:23:53.811Z"
 status: "active"
 ---
 

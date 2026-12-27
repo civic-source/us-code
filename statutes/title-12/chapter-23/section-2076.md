@@ -3,9 +3,9 @@ title: "Section 2076 - Other services"
 usc_title: 12
 usc_section: "2076"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2076"
-generated_at: "2026-12-27T14:21:57.041Z"
+generated_at: "2026-12-27T14:23:19.143Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1855nnn - Repealed. Pub. L. 91–606, title III, § 302(3), Dec.
 usc_title: 42
 usc_section: "1855nnn"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1855nnn"
-generated_at: "2026-12-27T14:22:35.463Z"
+generated_at: "2026-12-27T14:23:53.341Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1493 - Repealed. July 28, 1953, ch. 253, § 8, 67 Stat. 226]"
 usc_title: 28
 usc_section: "1493"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1493"
-generated_at: "2026-12-27T14:22:12.442Z"
+generated_at: "2026-12-27T14:23:35.286Z"
 status: "repealed"
 ---
 

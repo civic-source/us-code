@@ -3,9 +3,9 @@ title: "Section 308 - Cooperation with Federal and State agencies and foreign co
 usc_title: 23
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 308"
-generated_at: "2026-12-27T14:22:07.699Z"
+generated_at: "2026-12-27T14:23:29.169Z"
 status: "active"
 ---
 

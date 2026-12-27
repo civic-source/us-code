@@ -3,9 +3,9 @@ title: "Section 7723 - Advisory committee on Arlington National Cemetery"
 usc_title: 10
 usc_section: "7723"
 chapter: 776
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7723"
-generated_at: "2026-12-27T14:21:53.695Z"
+generated_at: "2026-12-27T14:23:13.924Z"
 status: "active"
 ---
 

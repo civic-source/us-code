@@ -3,9 +3,9 @@ title: "Section 4225 - Rights of declarants; participation in actions, awards"
 usc_title: 12
 usc_section: "4225"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4225"
-generated_at: "2026-12-27T14:21:57.119Z"
+generated_at: "2026-12-27T14:23:19.221Z"
 status: "active"
 ---
 

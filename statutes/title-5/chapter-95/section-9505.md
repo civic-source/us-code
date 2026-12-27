@@ -3,9 +3,9 @@ title: "Section 9505 - Performance awards for senior executives"
 usc_title: 5
 usc_section: "9505"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9505"
-generated_at: "2026-12-27T14:21:46.455Z"
+generated_at: "2026-12-27T14:23:08.660Z"
 status: "active"
 ---
 

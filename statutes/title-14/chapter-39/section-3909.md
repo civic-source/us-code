@@ -3,9 +3,9 @@ title: "Section 3909 - Aircraft deemed public aircraft"
 usc_title: 14
 usc_section: "3909"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3909"
-generated_at: "2026-12-27T14:21:55.447Z"
+generated_at: "2026-12-27T14:23:17.857Z"
 status: "active"
 ---
 

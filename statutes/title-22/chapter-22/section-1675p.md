@@ -3,9 +3,9 @@ title: "Section 1675p - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(9)�
 usc_title: 22
 usc_section: "1675p"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1675p"
-generated_at: "2026-12-27T14:22:09.879Z"
+generated_at: "2026-12-27T14:23:31.244Z"
 status: "repealed"
 ---
 

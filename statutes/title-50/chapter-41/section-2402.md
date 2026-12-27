@@ -3,9 +3,9 @@ title: "Section 2402 - Administrator for Nuclear Security"
 usc_title: 50
 usc_section: "2402"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2402"
-generated_at: "2026-12-27T14:22:38.756Z"
+generated_at: "2026-12-27T14:24:01.038Z"
 status: "active"
 ---
 

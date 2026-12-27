@@ -3,9 +3,9 @@ title: "Section 6272 - Reprogramming"
 usc_title: 10
 usc_section: "6272"
 chapter: 607
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6272"
-generated_at: "2026-12-27T14:21:53.635Z"
+generated_at: "2026-12-27T14:23:13.861Z"
 status: "active"
 ---
 

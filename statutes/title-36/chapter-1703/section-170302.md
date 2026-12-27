@@ -3,9 +3,9 @@ title: "Section 170302 - Organization"
 usc_title: 36
 usc_section: "170302"
 chapter: 1703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170302"
-generated_at: "2026-12-27T14:22:21.783Z"
+generated_at: "2026-12-27T14:23:45.273Z"
 status: "active"
 ---
 

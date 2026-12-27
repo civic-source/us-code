@@ -3,9 +3,9 @@ title: "Section 1405i - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 S
 usc_title: 48
 usc_section: "1405i"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1405i"
-generated_at: "2026-12-27T14:22:39.650Z"
+generated_at: "2026-12-27T14:23:57.735Z"
 status: "repealed"
 ---
 

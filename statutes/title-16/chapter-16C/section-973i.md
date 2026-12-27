@@ -3,9 +3,9 @@ title: "Section 973i - Findings by Secretary"
 usc_title: 16
 usc_section: "973i"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 973i"
-generated_at: "2026-12-27T14:22:05.007Z"
+generated_at: "2026-12-27T14:23:27.175Z"
 status: "active"
 ---
 

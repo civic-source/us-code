@@ -3,9 +3,9 @@ title: "Section 40504 - Shipping exchange registry"
 usc_title: 46
 usc_section: "40504"
 chapter: 405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40504"
-generated_at: "2026-12-27T14:22:40.253Z"
+generated_at: "2026-12-27T14:24:00.120Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 244 - Quality and value standards"
 usc_title: 7
 usc_section: "244"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 244"
-generated_at: "2026-12-27T14:21:49.239Z"
+generated_at: "2026-12-27T14:23:15.530Z"
 status: "active"
 ---
 

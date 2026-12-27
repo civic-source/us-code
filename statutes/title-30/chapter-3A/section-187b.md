@@ -3,9 +3,9 @@ title: "Section 187b - Oil or gas leases; written relinquishment of rights; rele
 usc_title: 30
 usc_section: "187b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 187b"
-generated_at: "2026-12-27T14:22:11.917Z"
+generated_at: "2026-12-27T14:23:33.973Z"
 status: "active"
 ---
 

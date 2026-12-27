@@ -3,9 +3,9 @@ title: "Section 2704 - Limits on liability"
 usc_title: 33
 usc_section: "2704"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2704"
-generated_at: "2026-12-27T14:22:19.621Z"
+generated_at: "2026-12-27T14:23:41.694Z"
 status: "active"
 ---
 

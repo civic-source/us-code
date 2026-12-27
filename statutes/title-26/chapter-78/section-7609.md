@@ -3,9 +3,9 @@ title: "Section 7609 - Special procedures for third-party summonses"
 usc_title: 26
 usc_section: "7609"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7609"
-generated_at: "2026-12-27T14:22:16.827Z"
+generated_at: "2026-12-27T14:23:38.724Z"
 status: "active"
 ---
 

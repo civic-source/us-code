@@ -3,9 +3,9 @@ title: "Section 1868 - Semiannual compilation and report of expenditures"
 usc_title: 2
 usc_section: "1868"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1868"
-generated_at: "2026-12-27T14:21:45.148Z"
+generated_at: "2026-12-27T14:23:07.368Z"
 status: "active"
 ---
 

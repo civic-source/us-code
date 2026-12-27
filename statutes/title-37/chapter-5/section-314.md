@@ -3,9 +3,9 @@ title: "Section 314 - Special pay or bonus: qualified members extending duty at 
 usc_title: 37
 usc_section: "314"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 314"
-generated_at: "2026-12-27T14:22:22.064Z"
+generated_at: "2026-12-27T14:23:43.587Z"
 status: "active"
 ---
 

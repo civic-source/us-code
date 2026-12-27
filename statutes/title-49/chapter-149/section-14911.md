@@ -3,9 +3,9 @@ title: "Section 14911 - Punishment of corporation for violations committed by ce
 usc_title: 49
 usc_section: "14911"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 14911"
-generated_at: "2026-12-27T14:22:41.626Z"
+generated_at: "2026-12-27T14:23:59.145Z"
 status: "active"
 ---
 

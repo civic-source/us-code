@@ -3,9 +3,9 @@ title: "Section 509 - Voluntary extension of enlistments: periods and benefits"
 usc_title: 10
 usc_section: "509"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 509"
-generated_at: "2026-12-27T14:21:52.917Z"
+generated_at: "2026-12-27T14:23:13.119Z"
 status: "active"
 ---
 

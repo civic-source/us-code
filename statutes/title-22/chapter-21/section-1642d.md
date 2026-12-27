@@ -3,9 +3,9 @@ title: "Section 1642d - Nationality requirements"
 usc_title: 22
 usc_section: "1642d"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1642d"
-generated_at: "2026-12-27T14:22:09.877Z"
+generated_at: "2026-12-27T14:23:31.240Z"
 status: "active"
 ---
 

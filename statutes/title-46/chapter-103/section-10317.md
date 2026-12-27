@@ -3,9 +3,9 @@ title: "Section 10317 - Loss of lien and right to wages"
 usc_title: 46
 usc_section: "10317"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10317"
-generated_at: "2026-12-27T14:22:40.210Z"
+generated_at: "2026-12-27T14:24:00.074Z"
 status: "active"
 ---
 

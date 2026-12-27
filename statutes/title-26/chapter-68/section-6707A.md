@@ -3,9 +3,9 @@ title: "Section 6707A - Penalty for failure to include reportable transaction in
 usc_title: 26
 usc_section: "6707A"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6707A"
-generated_at: "2026-12-27T14:22:16.777Z"
+generated_at: "2026-12-27T14:23:38.677Z"
 status: "active"
 ---
 

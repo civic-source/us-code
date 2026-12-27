@@ -3,9 +3,9 @@ title: "Section 897 - Patents to purchasers from railroads; purchase money"
 usc_title: 43
 usc_section: "897"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 897"
-generated_at: "2026-12-27T14:22:28.991Z"
+generated_at: "2026-12-27T14:23:55.761Z"
 status: "active"
 ---
 

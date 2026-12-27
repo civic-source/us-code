@@ -3,9 +3,9 @@ title: "Section 1712 - Land use plans"
 usc_title: 43
 usc_section: "1712"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1712"
-generated_at: "2026-12-27T14:22:29.057Z"
+generated_at: "2026-12-27T14:23:55.827Z"
 status: "active"
 ---
 

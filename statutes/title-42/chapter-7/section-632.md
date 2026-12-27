@@ -3,9 +3,9 @@ title: "Section 632 - Repealed. Pub. L. 100–485, title II, § 202(a), Oct. 13,
 usc_title: 42
 usc_section: "632"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 632"
-generated_at: "2026-12-27T14:22:34.691Z"
+generated_at: "2026-12-27T14:23:52.561Z"
 status: "repealed"
 ---
 

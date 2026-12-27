@@ -3,9 +3,9 @@ title: "Section 616mmm - Omitted"
 usc_title: 43
 usc_section: "616mmm"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 616mmm"
-generated_at: "2026-12-27T14:22:28.967Z"
+generated_at: "2026-12-27T14:23:55.741Z"
 status: "omitted"
 ---
 

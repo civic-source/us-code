@@ -3,9 +3,9 @@ title: "Section 412a - Exemption from taxation of lands subject to restrictions 
 usc_title: 25
 usc_section: "412a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 412a"
-generated_at: "2026-12-27T14:22:07.143Z"
+generated_at: "2026-12-27T14:23:29.658Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 792 - Coal conversion and allocation"
 usc_title: 15
 usc_section: "792"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 792"
-generated_at: "2026-12-27T14:21:58.573Z"
+generated_at: "2026-12-27T14:23:20.816Z"
 status: "active"
 ---
 

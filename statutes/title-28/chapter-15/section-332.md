@@ -3,9 +3,9 @@ title: "Section 332 - Judicial councils of circuits"
 usc_title: 28
 usc_section: "332"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 332"
-generated_at: "2026-12-27T14:22:12.351Z"
+generated_at: "2026-12-27T14:23:35.194Z"
 status: "active"
 ---
 

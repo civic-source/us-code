@@ -3,9 +3,9 @@ title: "Section 5352 - Program authorization"
 usc_title: 31
 usc_section: "5352"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5352"
-generated_at: "2026-12-27T14:22:18.818Z"
+generated_at: "2026-12-27T14:23:42.244Z"
 status: "active"
 ---
 

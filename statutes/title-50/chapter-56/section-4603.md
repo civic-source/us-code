@@ -3,9 +3,9 @@ title: "Section 4603 - Repealed. Pub. L. 115–232, div. A, title XVII, § 1766(
 usc_title: 50
 usc_section: "4603"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4603"
-generated_at: "2026-12-27T14:22:38.955Z"
+generated_at: "2026-12-27T14:24:01.234Z"
 status: "repealed"
 ---
 

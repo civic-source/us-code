@@ -3,9 +3,9 @@ title: "Section 3532 - Setting aside verdict of guilty; judgment notwithstanding
 usc_title: 18
 usc_section: "3532"
 chapter: 225
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3532"
-generated_at: "2026-12-27T14:22:01.836Z"
+generated_at: "2026-12-27T14:23:24.115Z"
 status: "active"
 ---
 

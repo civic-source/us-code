@@ -3,9 +3,9 @@ title: "Section 812 - Definition of company’s share and policyholder’s share
 usc_title: 26
 usc_section: "812"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 812"
-generated_at: "2026-12-27T14:22:16.219Z"
+generated_at: "2026-12-27T14:23:38.134Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 29 - Condensed and simplified versions of House precedents; othe
 usc_title: 2
 usc_section: "29"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 29"
-generated_at: "2026-12-27T14:21:45.026Z"
+generated_at: "2026-12-27T14:23:07.242Z"
 status: "active"
 ---
 

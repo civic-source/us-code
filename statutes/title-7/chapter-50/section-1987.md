@@ -3,9 +3,9 @@ title: "Section 1987 - Debt adjustment and credit counseling; “summary period�
 usc_title: 7
 usc_section: "1987"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1987"
-generated_at: "2026-12-27T14:21:49.449Z"
+generated_at: "2026-12-27T14:23:15.742Z"
 status: "active"
 ---
 

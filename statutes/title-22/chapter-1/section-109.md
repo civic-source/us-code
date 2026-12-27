@@ -3,9 +3,9 @@ title: "Section 109 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 22
 usc_section: "109"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 109"
-generated_at: "2026-12-27T14:22:09.761Z"
+generated_at: "2026-12-27T14:23:31.105Z"
 status: "repealed"
 ---
 

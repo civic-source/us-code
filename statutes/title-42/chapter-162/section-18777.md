@@ -3,9 +3,9 @@ title: "Section 18777 - Harmonization of efforts and data"
 usc_title: 42
 usc_section: "18777"
 chapter: 162
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18777"
-generated_at: "2026-12-27T14:22:36.504Z"
+generated_at: "2026-12-27T14:23:54.409Z"
 status: "active"
 ---
 

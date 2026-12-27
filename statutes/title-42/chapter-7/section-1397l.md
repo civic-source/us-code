@@ -3,9 +3,9 @@ title: "Section 1397l - Establishment and support of elder abuse, neglect, and e
 usc_title: 42
 usc_section: "1397l"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1397l"
-generated_at: "2026-12-27T14:22:35.293Z"
+generated_at: "2026-12-27T14:23:53.164Z"
 status: "active"
 ---
 

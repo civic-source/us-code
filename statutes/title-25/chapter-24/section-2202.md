@@ -3,9 +3,9 @@ title: "Section 2202 - Other applicable provisions"
 usc_title: 25
 usc_section: "2202"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2202"
-generated_at: "2026-12-27T14:22:07.236Z"
+generated_at: "2026-12-27T14:23:29.748Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 410g - Rules and regulations governing reservation rights"
 usc_title: 16
 usc_section: "410g"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 410g"
-generated_at: "2026-12-27T14:22:04.662Z"
+generated_at: "2026-12-27T14:23:26.836Z"
 status: "active"
 ---
 

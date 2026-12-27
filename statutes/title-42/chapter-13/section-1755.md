@@ -3,9 +3,9 @@ title: "Section 1755 - Direct expenditures for agricultural commodities and othe
 usc_title: 42
 usc_section: "1755"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1755"
-generated_at: "2026-12-27T14:22:35.414Z"
+generated_at: "2026-12-27T14:23:53.288Z"
 status: "active"
 ---
 

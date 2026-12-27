@@ -3,9 +3,9 @@ title: "Section 4114 - Philippines"
 usc_title: 50
 usc_section: "4114"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4114"
-generated_at: "2026-12-27T14:22:38.914Z"
+generated_at: "2026-12-27T14:24:01.196Z"
 status: "active"
 ---
 

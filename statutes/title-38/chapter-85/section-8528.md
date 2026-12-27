@@ -3,9 +3,9 @@ title: "Section 8528 - Investment of the Fund"
 usc_title: 38
 usc_section: "8528"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 8528"
-generated_at: "2026-12-27T14:22:23.413Z"
+generated_at: "2026-12-27T14:23:44.836Z"
 status: "active"
 ---
 

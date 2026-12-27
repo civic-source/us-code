@@ -3,9 +3,9 @@ title: "Section 51304 - Additional appointments from particular areas"
 usc_title: 46
 usc_section: "51304"
 chapter: 513
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51304"
-generated_at: "2026-12-27T14:22:40.278Z"
+generated_at: "2026-12-27T14:24:00.147Z"
 status: "active"
 ---
 

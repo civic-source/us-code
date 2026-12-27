@@ -3,9 +3,9 @@ title: "Section 831m - Allocation and charge of value and cost of plants to part
 usc_title: 16
 usc_section: "831m"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831m"
-generated_at: "2026-12-27T14:22:04.979Z"
+generated_at: "2026-12-27T14:23:27.147Z"
 status: "active"
 ---
 

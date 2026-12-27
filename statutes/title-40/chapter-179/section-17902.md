@@ -3,9 +3,9 @@ title: "Section 17902 - Sale of electric energy"
 usc_title: 40
 usc_section: "17902"
 chapter: 179
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17902"
-generated_at: "2026-12-27T14:22:24.647Z"
+generated_at: "2026-12-27T14:23:45.769Z"
 status: "active"
 ---
 

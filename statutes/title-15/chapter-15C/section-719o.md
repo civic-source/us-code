@@ -3,9 +3,9 @@ title: "Section 719o - Civil rights; affirmative action of Federal officers and 
 usc_title: 15
 usc_section: "719o"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 719o"
-generated_at: "2026-12-27T14:21:58.566Z"
+generated_at: "2026-12-27T14:23:20.808Z"
 status: "active"
 ---
 

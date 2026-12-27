@@ -3,9 +3,9 @@ title: "Section 4014 - Reporting requirement; amendment of certificate; revocati
 usc_title: 15
 usc_section: "4014"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4014"
-generated_at: "2026-12-27T14:21:58.769Z"
+generated_at: "2026-12-27T14:23:21.019Z"
 status: "active"
 ---
 

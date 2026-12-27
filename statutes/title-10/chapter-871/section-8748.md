@@ -3,9 +3,9 @@ title: "Section 8748 - Naval War College and Marine Corps University: civilian f
 usc_title: 10
 usc_section: "8748"
 chapter: 871
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8748"
-generated_at: "2026-12-27T14:21:53.784Z"
+generated_at: "2026-12-27T14:23:14.016Z"
 status: "active"
 ---
 

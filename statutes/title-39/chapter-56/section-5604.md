@@ -3,9 +3,9 @@ title: "Section 5604 - Fines on ocean carriers"
 usc_title: 39
 usc_section: "5604"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 5604"
-generated_at: "2026-12-27T14:22:24.292Z"
+generated_at: "2026-12-27T14:23:45.451Z"
 status: "active"
 ---
 

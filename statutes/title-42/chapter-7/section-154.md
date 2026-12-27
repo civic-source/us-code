@@ -3,9 +3,9 @@ title: "Section 154 - Improved Medicare prescription drug plan and MA–PD plan 
 usc_title: 42
 usc_section: "154"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 154"
-generated_at: "2026-12-27T14:22:35.048Z"
+generated_at: "2026-12-27T14:23:52.915Z"
 status: "active"
 ---
 

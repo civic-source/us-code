@@ -3,9 +3,9 @@ title: "Section 3151 - Omitted"
 usc_title: 16
 usc_section: "3151"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3151"
-generated_at: "2026-12-27T14:22:05.205Z"
+generated_at: "2026-12-27T14:23:27.362Z"
 status: "omitted"
 ---
 

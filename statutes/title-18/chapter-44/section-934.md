@@ -3,9 +3,9 @@ title: "Section 934 - Forfeiture and fines"
 usc_title: 18
 usc_section: "934"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 934"
-generated_at: "2026-12-27T14:22:01.695Z"
+generated_at: "2026-12-27T14:23:23.968Z"
 status: "active"
 ---
 

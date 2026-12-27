@@ -3,9 +3,9 @@ title: "Section 114 - Leif Erikson Day"
 usc_title: 36
 usc_section: "114"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 114"
-generated_at: "2026-12-27T14:22:21.665Z"
+generated_at: "2026-12-27T14:23:45.148Z"
 status: "active"
 ---
 

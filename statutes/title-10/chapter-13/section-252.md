@@ -3,9 +3,9 @@ title: "Section 252 - Use of militia and armed forces to enforce Federal authori
 usc_title: 10
 usc_section: "252"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 252"
-generated_at: "2026-12-27T14:21:52.863Z"
+generated_at: "2026-12-27T14:23:13.060Z"
 status: "active"
 ---
 

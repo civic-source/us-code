@@ -3,9 +3,9 @@ title: "Section 1072b - Agency Operating Fund"
 usc_title: 20
 usc_section: "1072b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1072b"
-generated_at: "2026-12-27T14:22:03.007Z"
+generated_at: "2026-12-27T14:23:25.198Z"
 status: "active"
 ---
 

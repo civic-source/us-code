@@ -3,9 +3,9 @@ title: "Section 740 - Repealed. Pub. L. 95–164, title III, § 306(a), Nov. 9, 
 usc_title: 30
 usc_section: "740"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 740"
-generated_at: "2026-12-27T14:22:11.938Z"
+generated_at: "2026-12-27T14:23:34.000Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 776 - Repealed. Pub. L. 105–28, § 2(b)(2), July 18, 1997, 111
 usc_title: 15
 usc_section: "776"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 776"
-generated_at: "2026-12-27T14:21:58.571Z"
+generated_at: "2026-12-27T14:23:20.813Z"
 status: "repealed"
 ---
 

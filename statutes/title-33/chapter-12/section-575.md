@@ -3,9 +3,9 @@ title: "Section 575 - Availability of appropriations for expenses incident to op
 usc_title: 33
 usc_section: "575"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 575"
-generated_at: "2026-12-27T14:22:19.406Z"
+generated_at: "2026-12-27T14:23:41.490Z"
 status: "active"
 ---
 

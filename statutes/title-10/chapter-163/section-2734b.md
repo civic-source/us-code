@@ -3,9 +3,9 @@ title: "Section 2734b - Property loss; personal injury or death: incident to act
 usc_title: 10
 usc_section: "2734b"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2734b"
-generated_at: "2026-12-27T14:21:53.418Z"
+generated_at: "2026-12-27T14:23:13.641Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2141 - Licensing by Nuclear Regulatory Commission of distributio
 usc_title: 42
 usc_section: "2141"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2141"
-generated_at: "2026-12-27T14:22:35.556Z"
+generated_at: "2026-12-27T14:23:53.433Z"
 status: "active"
 ---
 

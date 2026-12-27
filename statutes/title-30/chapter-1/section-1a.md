@@ -3,9 +3,9 @@ title: "Section 1a - Transfer of activities, employees, records, etc., from Bure
 usc_title: 30
 usc_section: "1a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1a"
-generated_at: "2026-12-27T14:22:11.906Z"
+generated_at: "2026-12-27T14:23:33.960Z"
 status: "active"
 ---
 

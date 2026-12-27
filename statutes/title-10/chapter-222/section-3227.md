@@ -3,9 +3,9 @@ title: "Section 3227 - Guidelines and collection method for acquisition of cost 
 usc_title: 10
 usc_section: "3227"
 chapter: 222
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3227"
-generated_at: "2026-12-27T14:21:53.483Z"
+generated_at: "2026-12-27T14:23:13.708Z"
 status: "active"
 ---
 

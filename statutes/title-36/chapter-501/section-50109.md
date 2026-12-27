@@ -3,9 +3,9 @@ title: "Section 50109 - Records and inspection"
 usc_title: 36
 usc_section: "50109"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 50109"
-generated_at: "2026-12-27T14:22:21.725Z"
+generated_at: "2026-12-27T14:23:45.210Z"
 status: "active"
 ---
 

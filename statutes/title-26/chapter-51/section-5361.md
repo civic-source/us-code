@@ -3,9 +3,9 @@ title: "Section 5361 - Bonded wine cellar operations"
 usc_title: 26
 usc_section: "5361"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5361"
-generated_at: "2026-12-27T14:22:16.605Z"
+generated_at: "2026-12-27T14:23:38.508Z"
 status: "active"
 ---
 

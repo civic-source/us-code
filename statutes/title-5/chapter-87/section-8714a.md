@@ -3,9 +3,9 @@ title: "Section 8714a - Optional insurance"
 usc_title: 5
 usc_section: "8714a"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8714a"
-generated_at: "2026-12-27T14:21:46.435Z"
+generated_at: "2026-12-27T14:23:08.642Z"
 status: "active"
 ---
 

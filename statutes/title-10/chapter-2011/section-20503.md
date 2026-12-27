@@ -3,9 +3,9 @@ title: "Section 20503 - Removal of officer: action by Secretary upon recommendat
 usc_title: 10
 usc_section: "20503"
 chapter: 2011
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20503"
-generated_at: "2026-12-27T14:21:53.931Z"
+generated_at: "2026-12-27T14:23:14.167Z"
 status: "active"
 ---
 

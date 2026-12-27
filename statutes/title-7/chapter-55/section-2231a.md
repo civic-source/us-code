@@ -3,9 +3,9 @@ title: "Section 2231a - Reimbursement of employees for costs of State licenses a
 usc_title: 7
 usc_section: "2231a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2231a"
-generated_at: "2026-12-27T14:21:49.532Z"
+generated_at: "2026-12-27T14:23:15.826Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1324c - Penalties for document fraud"
 usc_title: 8
 usc_section: "1324c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1324c"
-generated_at: "2026-12-27T14:21:50.430Z"
+generated_at: "2026-12-27T14:23:10.254Z"
 status: "active"
 ---
 

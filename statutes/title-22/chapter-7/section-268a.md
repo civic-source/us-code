@@ -3,9 +3,9 @@ title: "Section 268a - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 St
 usc_title: 22
 usc_section: "268a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 268a"
-generated_at: "2026-12-27T14:22:09.785Z"
+generated_at: "2026-12-27T14:23:31.134Z"
 status: "repealed"
 ---
 

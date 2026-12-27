@@ -3,9 +3,9 @@ title: "Section 6521 - Mitigation of effect of limitation in case of related tax
 usc_title: 26
 usc_section: "6521"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6521"
-generated_at: "2026-12-27T14:22:16.751Z"
+generated_at: "2026-12-27T14:23:38.650Z"
 status: "active"
 ---
 

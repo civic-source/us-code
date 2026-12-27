@@ -3,9 +3,9 @@ title: "Section 702e - Maps for project; preparation"
 usc_title: 33
 usc_section: "702e"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 702e"
-generated_at: "2026-12-27T14:22:19.431Z"
+generated_at: "2026-12-27T14:23:41.516Z"
 status: "active"
 ---
 

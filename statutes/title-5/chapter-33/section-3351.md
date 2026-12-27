@@ -3,9 +3,9 @@ title: "Section 3351 - Preference eligibles; transfer; physical qualifications; 
 usc_title: 5
 usc_section: "3351"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3351"
-generated_at: "2026-12-27T14:21:46.167Z"
+generated_at: "2026-12-27T14:23:08.366Z"
 status: "active"
 ---
 

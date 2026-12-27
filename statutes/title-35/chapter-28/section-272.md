@@ -3,9 +3,9 @@ title: "Section 272 - Temporary presence in the United States"
 usc_title: 35
 usc_section: "272"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 272"
-generated_at: "2026-12-27T14:22:18.177Z"
+generated_at: "2026-12-27T14:23:40.307Z"
 status: "active"
 ---
 

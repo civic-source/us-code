@@ -3,9 +3,9 @@ title: "Section 1525 - Cooperation and direct communication between the court an
 usc_title: 11
 usc_section: "1525"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1525"
-generated_at: "2026-12-27T14:21:55.758Z"
+generated_at: "2026-12-27T14:23:17.594Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4835 - Relation to other proceedings"
 usc_title: 22
 usc_section: "4835"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4835"
-generated_at: "2026-12-27T14:22:10.203Z"
+generated_at: "2026-12-27T14:23:31.600Z"
 status: "active"
 ---
 

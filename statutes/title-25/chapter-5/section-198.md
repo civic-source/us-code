@@ -3,9 +3,9 @@ title: "Section 198 - Contagious and infectious diseases; quarantine"
 usc_title: 25
 usc_section: "198"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 198"
-generated_at: "2026-12-27T14:22:07.123Z"
+generated_at: "2026-12-27T14:23:29.635Z"
 status: "active"
 ---
 

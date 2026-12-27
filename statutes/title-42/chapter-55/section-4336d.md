@@ -3,9 +3,9 @@ title: "Section 4336d - E-NEPA"
 usc_title: 42
 usc_section: "4336d"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4336d"
-generated_at: "2026-12-27T14:22:35.751Z"
+generated_at: "2026-12-27T14:23:53.632Z"
 status: "active"
 ---
 

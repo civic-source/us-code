@@ -3,9 +3,9 @@ title: "Section 596 - Repealed. Pub. L. 104–188, title I, § 1616(b)(8), (9), 
 usc_title: 26
 usc_section: "596"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 596"
-generated_at: "2026-12-27T14:22:16.186Z"
+generated_at: "2026-12-27T14:23:38.102Z"
 status: "repealed"
 ---
 

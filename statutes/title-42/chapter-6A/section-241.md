@@ -3,9 +3,9 @@ title: "Section 241 - Research and investigations generally"
 usc_title: 42
 usc_section: "241"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 241"
-generated_at: "2026-12-27T14:22:33.976Z"
+generated_at: "2026-12-27T14:23:52.002Z"
 status: "active"
 ---
 

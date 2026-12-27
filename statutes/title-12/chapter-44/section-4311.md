@@ -3,9 +3,9 @@ title: "Section 4311 - Credit unions"
 usc_title: 12
 usc_section: "4311"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4311"
-generated_at: "2026-12-27T14:21:57.121Z"
+generated_at: "2026-12-27T14:23:19.223Z"
 status: "active"
 ---
 

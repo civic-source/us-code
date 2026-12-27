@@ -3,9 +3,9 @@ title: "Section 1044a - Authority to act as notary"
 usc_title: 10
 usc_section: "1044a"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1044a"
-generated_at: "2026-12-27T14:21:53.039Z"
+generated_at: "2026-12-27T14:23:13.251Z"
 status: "active"
 ---
 

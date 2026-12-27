@@ -3,9 +3,9 @@ title: "Section 13335 - Coal refinery program"
 usc_title: 42
 usc_section: "13335"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13335"
-generated_at: "2026-12-27T14:22:36.344Z"
+generated_at: "2026-12-27T14:23:54.249Z"
 status: "active"
 ---
 

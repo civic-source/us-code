@@ -3,9 +3,9 @@ title: "Section 2107 - Conservation, restoration, replication, or replacement of
 usc_title: 2
 usc_section: "2107"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2107"
-generated_at: "2026-12-27T14:21:45.167Z"
+generated_at: "2026-12-27T14:23:07.389Z"
 status: "active"
 ---
 

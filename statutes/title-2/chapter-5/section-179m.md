@@ -3,9 +3,9 @@ title: "Section 179m - Duties of Librarian of Congress"
 usc_title: 2
 usc_section: "179m"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 179m"
-generated_at: "2026-12-27T14:21:45.059Z"
+generated_at: "2026-12-27T14:23:07.283Z"
 status: "active"
 ---
 

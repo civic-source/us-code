@@ -3,9 +3,9 @@ title: "Section 9511 - Establishment"
 usc_title: 20
 usc_section: "9511"
 chapter: 76
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9511"
-generated_at: "2026-12-27T14:22:03.366Z"
+generated_at: "2026-12-27T14:23:25.521Z"
 status: "active"
 ---
 

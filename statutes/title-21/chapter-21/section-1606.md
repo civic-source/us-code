@@ -3,9 +3,9 @@ title: "Section 1606 - Subsequent impleader of dismissed biomaterials supplier"
 usc_title: 21
 usc_section: "1606"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1606"
-generated_at: "2026-12-27T14:22:08.438Z"
+generated_at: "2026-12-27T14:23:32.521Z"
 status: "active"
 ---
 

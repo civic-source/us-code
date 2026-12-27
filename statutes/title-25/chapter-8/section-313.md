@@ -3,9 +3,9 @@ title: "Section 313 - Width of rights-of-way"
 usc_title: 25
 usc_section: "313"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 313"
-generated_at: "2026-12-27T14:22:07.128Z"
+generated_at: "2026-12-27T14:23:29.640Z"
 status: "active"
 ---
 

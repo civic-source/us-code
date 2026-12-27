@@ -3,9 +3,9 @@ title: "Section 1754 - Foreign currencies"
 usc_title: 22
 usc_section: "1754"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1754"
-generated_at: "2026-12-27T14:22:09.882Z"
+generated_at: "2026-12-27T14:23:31.247Z"
 status: "active"
 ---
 

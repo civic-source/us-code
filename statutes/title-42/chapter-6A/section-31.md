@@ -3,9 +3,9 @@ title: "Section 31 - Identification and initial health evaluation of screening-e
 usc_title: 42
 usc_section: "31"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 31"
-generated_at: "2026-12-27T14:22:34.557Z"
+generated_at: "2026-12-27T14:23:52.427Z"
 status: "active"
 ---
 

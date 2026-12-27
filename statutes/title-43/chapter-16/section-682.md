@@ -3,9 +3,9 @@ title: "Section 682 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21,
 usc_title: 43
 usc_section: "682"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 682"
-generated_at: "2026-12-27T14:22:28.979Z"
+generated_at: "2026-12-27T14:23:55.752Z"
 status: "repealed"
 ---
 

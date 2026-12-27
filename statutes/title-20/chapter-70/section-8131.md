@@ -3,9 +3,9 @@ title: "Section 8131 - Repealed. Pub. L. 107–110, title X, § 1011(5)(A), Jan.
 usc_title: 20
 usc_section: "8131"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 8131"
-generated_at: "2026-12-27T14:22:03.353Z"
+generated_at: "2026-12-27T14:23:25.510Z"
 status: "repealed"
 ---
 

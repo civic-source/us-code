@@ -3,9 +3,9 @@ title: "Section 81t - Separability"
 usc_title: 19
 usc_section: "81t"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 81t"
-generated_at: "2026-12-27T14:22:00.803Z"
+generated_at: "2026-12-27T14:23:23.142Z"
 status: "active"
 ---
 

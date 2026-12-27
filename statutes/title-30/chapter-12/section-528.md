@@ -3,9 +3,9 @@ title: "Section 528 - Waiver and relinquishment of mineral rights"
 usc_title: 30
 usc_section: "528"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 528"
-generated_at: "2026-12-27T14:22:11.931Z"
+generated_at: "2026-12-27T14:23:33.995Z"
 status: "active"
 ---
 

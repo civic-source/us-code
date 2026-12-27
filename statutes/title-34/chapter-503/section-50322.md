@@ -3,9 +3,9 @@ title: "Section 50322 - Nominations"
 usc_title: 34
 usc_section: "50322"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50322"
-generated_at: "2026-12-27T14:22:20.181Z"
+generated_at: "2026-12-27T14:23:40.958Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9814 - Training and technical assistance"
 usc_title: 42
 usc_section: "9814"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9814"
-generated_at: "2026-12-27T14:22:36.167Z"
+generated_at: "2026-12-27T14:23:54.071Z"
 status: "active"
 ---
 

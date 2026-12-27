@@ -3,9 +3,9 @@ title: "Section 3722 - Transferred"
 usc_title: 42
 usc_section: "3722"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3722"
-generated_at: "2026-12-27T14:22:35.706Z"
+generated_at: "2026-12-27T14:23:53.588Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6249c - Contracts for which implementing legislation is needed"
 usc_title: 42
 usc_section: "6249c"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6249c"
-generated_at: "2026-12-27T14:22:35.898Z"
+generated_at: "2026-12-27T14:23:53.784Z"
 status: "active"
 ---
 

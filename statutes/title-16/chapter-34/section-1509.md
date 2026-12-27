@@ -3,9 +3,9 @@ title: "Section 1509 - Repealed. Pub. L. 95–313, § 16(a)(7), formerly § 13(a
 usc_title: 16
 usc_section: "1509"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1509"
-generated_at: "2026-12-27T14:22:05.104Z"
+generated_at: "2026-12-27T14:23:27.279Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 42501 - Definitions"
 usc_title: 46
 usc_section: "42501"
 chapter: 425
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42501"
-generated_at: "2026-12-27T14:22:40.264Z"
+generated_at: "2026-12-27T14:24:00.130Z"
 status: "active"
 ---
 

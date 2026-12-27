@@ -3,9 +3,9 @@ title: "Section 2655 - Rural firefighters and emergency medical service assistan
 usc_title: 7
 usc_section: "2655"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2655"
-generated_at: "2026-12-27T14:21:49.549Z"
+generated_at: "2026-12-27T14:23:15.843Z"
 status: "active"
 ---
 

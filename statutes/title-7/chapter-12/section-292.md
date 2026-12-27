@@ -3,9 +3,9 @@ title: "Section 292 - Monopolizing or restraining trade and unduly enhancing pri
 usc_title: 7
 usc_section: "292"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 292"
-generated_at: "2026-12-27T14:21:49.240Z"
+generated_at: "2026-12-27T14:23:15.532Z"
 status: "active"
 ---
 

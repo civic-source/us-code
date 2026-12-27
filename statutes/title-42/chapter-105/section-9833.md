@@ -3,9 +3,9 @@ title: "Section 9833 - Financial assistance for Head Start programs"
 usc_title: 42
 usc_section: "9833"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9833"
-generated_at: "2026-12-27T14:22:36.170Z"
+generated_at: "2026-12-27T14:23:54.074Z"
 status: "active"
 ---
 

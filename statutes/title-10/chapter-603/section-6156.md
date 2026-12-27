@@ -3,9 +3,9 @@ title: "Section 6156 - Acceleration of replacement of cesium blood irradiation s
 usc_title: 10
 usc_section: "6156"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6156"
-generated_at: "2026-12-27T14:21:53.626Z"
+generated_at: "2026-12-27T14:23:13.855Z"
 status: "active"
 ---
 

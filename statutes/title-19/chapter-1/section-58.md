@@ -3,9 +3,9 @@ title: "Section 58 - Repealed. Pub. L. 95–410, title II, § 214(a), Oct. 3, 19
 usc_title: 19
 usc_section: "58"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 58"
-generated_at: "2026-12-27T14:22:00.795Z"
+generated_at: "2026-12-27T14:23:23.133Z"
 status: "repealed"
 ---
 

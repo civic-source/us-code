@@ -3,9 +3,9 @@ title: "Section 5961a - Requirement for on-site managers"
 usc_title: 22
 usc_section: "5961a"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5961a"
-generated_at: "2026-12-27T14:22:10.234Z"
+generated_at: "2026-12-27T14:23:31.633Z"
 status: "active"
 ---
 

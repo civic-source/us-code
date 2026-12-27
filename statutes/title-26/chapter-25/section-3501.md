@@ -3,9 +3,9 @@ title: "Section 3501 - Collection and payment of taxes"
 usc_title: 26
 usc_section: "3501"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3501"
-generated_at: "2026-12-27T14:22:16.498Z"
+generated_at: "2026-12-27T14:23:38.392Z"
 status: "active"
 ---
 

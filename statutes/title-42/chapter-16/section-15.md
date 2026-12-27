@@ -3,9 +3,9 @@ title: "Section 15 - Twenty-first century graduate education"
 usc_title: 42
 usc_section: "15"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-12-27T14:22:35.482Z"
+generated_at: "2026-12-27T14:23:53.357Z"
 status: "active"
 ---
 

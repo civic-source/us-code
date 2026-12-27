@@ -3,9 +3,9 @@ title: "Section 8104 - Vocational rehabilitation"
 usc_title: 5
 usc_section: "8104"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8104"
-generated_at: "2026-12-27T14:21:46.339Z"
+generated_at: "2026-12-27T14:23:08.542Z"
 status: "active"
 ---
 

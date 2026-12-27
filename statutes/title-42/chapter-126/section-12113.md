@@ -3,9 +3,9 @@ title: "Section 12113 - Defenses"
 usc_title: 42
 usc_section: "12113"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12113"
-generated_at: "2026-12-27T14:22:36.267Z"
+generated_at: "2026-12-27T14:23:54.172Z"
 status: "active"
 ---
 

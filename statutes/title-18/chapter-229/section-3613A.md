@@ -3,9 +3,9 @@ title: "Section 3613A - Effect of default"
 usc_title: 18
 usc_section: "3613A"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3613A"
-generated_at: "2026-12-27T14:22:01.850Z"
+generated_at: "2026-12-27T14:23:24.129Z"
 status: "active"
 ---
 

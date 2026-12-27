@@ -3,9 +3,9 @@ title: "Section 1008 - Notification of Secretary of the Interior of approval of 
 usc_title: 16
 usc_section: "1008"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1008"
-generated_at: "2026-12-27T14:22:05.011Z"
+generated_at: "2026-12-27T14:23:27.178Z"
 status: "active"
 ---
 

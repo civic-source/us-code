@@ -3,9 +3,9 @@ title: "Section 1997j - Disclaimer respecting private litigation"
 usc_title: 42
 usc_section: "1997j"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1997j"
-generated_at: "2026-12-27T14:22:35.514Z"
+generated_at: "2026-12-27T14:23:53.390Z"
 status: "active"
 ---
 

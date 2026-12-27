@@ -3,9 +3,9 @@ title: "Section 1060 - Special allocation rules for certain asset acquisitions"
 usc_title: 26
 usc_section: "1060"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1060"
-generated_at: "2026-12-27T14:22:16.328Z"
+generated_at: "2026-12-27T14:23:38.236Z"
 status: "active"
 ---
 

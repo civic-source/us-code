@@ -3,9 +3,9 @@ title: "Section 3508 - Crime scene preservation training for passenger vessel cr
 usc_title: 46
 usc_section: "3508"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 3508"
-generated_at: "2026-12-27T14:22:40.171Z"
+generated_at: "2026-12-27T14:24:00.036Z"
 status: "active"
 ---
 

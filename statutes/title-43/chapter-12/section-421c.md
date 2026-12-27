@@ -3,9 +3,9 @@ title: "Section 421c - Conditions of loan for distribution and drainage systems;
 usc_title: 43
 usc_section: "421c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 421c"
-generated_at: "2026-12-27T14:22:28.943Z"
+generated_at: "2026-12-27T14:23:55.720Z"
 status: "active"
 ---
 

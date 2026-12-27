@@ -3,9 +3,9 @@ title: "Section 634a - Repealed. Pub. L. 86–3, § 14(e), Mar. 18, 1959, 73 Sta
 usc_title: 48
 usc_section: "634a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 634a"
-generated_at: "2026-12-27T14:22:39.632Z"
+generated_at: "2026-12-27T14:23:57.717Z"
 status: "repealed"
 ---
 

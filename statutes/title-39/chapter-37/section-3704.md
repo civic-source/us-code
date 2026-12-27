@@ -3,9 +3,9 @@ title: "Section 3704 - Postal Service program for other Government agencies"
 usc_title: 39
 usc_section: "3704"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3704"
-generated_at: "2026-12-27T14:22:24.288Z"
+generated_at: "2026-12-27T14:23:45.448Z"
 status: "active"
 ---
 

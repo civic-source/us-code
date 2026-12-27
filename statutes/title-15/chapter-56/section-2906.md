@@ -3,9 +3,9 @@ title: "Section 2906 - Annual report"
 usc_title: 15
 usc_section: "2906"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2906"
-generated_at: "2026-12-27T14:21:58.740Z"
+generated_at: "2026-12-27T14:23:20.988Z"
 status: "active"
 ---
 

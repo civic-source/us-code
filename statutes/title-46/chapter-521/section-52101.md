@@ -3,9 +3,9 @@ title: "Section 52101 - Reemployment rights for certain merchant seamen"
 usc_title: 46
 usc_section: "52101"
 chapter: 521
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 52101"
-generated_at: "2026-12-27T14:22:40.288Z"
+generated_at: "2026-12-27T14:24:00.158Z"
 status: "active"
 ---
 

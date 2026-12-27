@@ -3,9 +3,9 @@ title: "Section 151 - Deposits in bank by disbursing agents"
 usc_title: 25
 usc_section: "151"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 151"
-generated_at: "2026-12-27T14:22:07.120Z"
+generated_at: "2026-12-27T14:23:29.632Z"
 status: "active"
 ---
 

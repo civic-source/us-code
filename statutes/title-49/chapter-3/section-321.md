@@ -3,9 +3,9 @@ title: "Section 321 - Definitions"
 usc_title: 49
 usc_section: "321"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 321"
-generated_at: "2026-12-27T14:22:41.488Z"
+generated_at: "2026-12-27T14:23:58.979Z"
 status: "active"
 ---
 

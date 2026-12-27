@@ -3,9 +3,9 @@ title: "Section 577h - Authorization of appropriations; limitation on amount for
 usc_title: 16
 usc_section: "577h"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 577h"
-generated_at: "2026-12-27T14:22:04.874Z"
+generated_at: "2026-12-27T14:23:27.044Z"
 status: "active"
 ---
 

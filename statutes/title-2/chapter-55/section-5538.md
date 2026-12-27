@@ -3,9 +3,9 @@ title: "Section 5538 - Net Expenses of Telecommunications Revolving Fund"
 usc_title: 2
 usc_section: "5538"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5538"
-generated_at: "2026-12-27T14:21:45.207Z"
+generated_at: "2026-12-27T14:23:07.427Z"
 status: "active"
 ---
 

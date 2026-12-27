@@ -3,9 +3,9 @@ title: "Section 2430h - Enterprise for the Americas Board"
 usc_title: 22
 usc_section: "2430h"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2430h"
-generated_at: "2026-12-27T14:22:10.023Z"
+generated_at: "2026-12-27T14:23:31.408Z"
 status: "active"
 ---
 

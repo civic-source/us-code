@@ -3,9 +3,9 @@ title: "Section 2213 - Flood control and other purposes"
 usc_title: 33
 usc_section: "2213"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2213"
-generated_at: "2026-12-27T14:22:19.576Z"
+generated_at: "2026-12-27T14:23:41.649Z"
 status: "active"
 ---
 

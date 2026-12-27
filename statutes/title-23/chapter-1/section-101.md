@@ -3,9 +3,9 @@ title: "Section 101 - Definitions and declaration of policy"
 usc_title: 23
 usc_section: "101"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 101"
-generated_at: "2026-12-27T14:22:07.598Z"
+generated_at: "2026-12-27T14:23:29.070Z"
 status: "active"
 ---
 

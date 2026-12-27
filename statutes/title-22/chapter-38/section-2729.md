@@ -3,9 +3,9 @@ title: "Section 2729 - State Department records of overseas deaths of United Sta
 usc_title: 22
 usc_section: "2729"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2729"
-generated_at: "2026-12-27T14:22:10.085Z"
+generated_at: "2026-12-27T14:23:31.473Z"
 status: "active"
 ---
 

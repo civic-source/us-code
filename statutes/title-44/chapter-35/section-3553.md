@@ -3,9 +3,9 @@ title: "Section 3553 - Authority and functions of the Director and the Secretary
 usc_title: 44
 usc_section: "3553"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3553"
-generated_at: "2026-12-27T14:22:29.530Z"
+generated_at: "2026-12-27T14:23:55.286Z"
 status: "active"
 ---
 

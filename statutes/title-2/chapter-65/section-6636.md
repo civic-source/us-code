@@ -3,9 +3,9 @@ title: "Section 6636 - Senate Computer Center"
 usc_title: 2
 usc_section: "6636"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6636"
-generated_at: "2026-12-27T14:21:45.229Z"
+generated_at: "2026-12-27T14:23:07.445Z"
 status: "active"
 ---
 

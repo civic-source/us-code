@@ -3,9 +3,9 @@ title: "Section 5563 - Allotments; continuance, suspension, initiation, resumpti
 usc_title: 5
 usc_section: "5563"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5563"
-generated_at: "2026-12-27T14:21:46.266Z"
+generated_at: "2026-12-27T14:23:08.468Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2103 - Ensuring efficient and effective communications during a 
 usc_title: 21
 usc_section: "2103"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2103"
-generated_at: "2026-12-27T14:22:08.449Z"
+generated_at: "2026-12-27T14:23:32.532Z"
 status: "active"
 ---
 

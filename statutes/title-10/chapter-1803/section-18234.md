@@ -3,9 +3,9 @@ title: "Section 18234 - Location and use"
 usc_title: 10
 usc_section: "18234"
 chapter: 1803
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 18234"
-generated_at: "2026-12-27T14:21:53.924Z"
+generated_at: "2026-12-27T14:23:14.159Z"
 status: "active"
 ---
 

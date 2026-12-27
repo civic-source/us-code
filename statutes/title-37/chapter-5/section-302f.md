@@ -3,9 +3,9 @@ title: "Section 302f - Special pay: reserve, recalled, or retained health care o
 usc_title: 37
 usc_section: "302f"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 302f"
-generated_at: "2026-12-27T14:22:22.047Z"
+generated_at: "2026-12-27T14:23:43.566Z"
 status: "active"
 ---
 

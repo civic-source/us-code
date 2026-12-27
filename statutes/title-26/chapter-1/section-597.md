@@ -3,9 +3,9 @@ title: "Section 597 - Treatment of transactions in which Federal financial assis
 usc_title: 26
 usc_section: "597"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 597"
-generated_at: "2026-12-27T14:22:16.186Z"
+generated_at: "2026-12-27T14:23:38.102Z"
 status: "active"
 ---
 

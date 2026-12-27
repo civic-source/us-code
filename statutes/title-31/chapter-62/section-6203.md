@@ -3,9 +3,9 @@ title: "Section 6203 - Printing and distribution of reports and machine-readable
 usc_title: 31
 usc_section: "6203"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6203"
-generated_at: "2026-12-27T14:22:18.826Z"
+generated_at: "2026-12-27T14:23:42.253Z"
 status: "active"
 ---
 

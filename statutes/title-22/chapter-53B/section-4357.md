@@ -3,9 +3,9 @@ title: "Section 4357 - Definitions"
 usc_title: 22
 usc_section: "4357"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4357"
-generated_at: "2026-12-27T14:22:10.195Z"
+generated_at: "2026-12-27T14:23:31.589Z"
 status: "active"
 ---
 

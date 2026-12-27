@@ -3,9 +3,9 @@ title: "Section 1308 - Filing of prepetition tax returns"
 usc_title: 11
 usc_section: "1308"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1308"
-generated_at: "2026-12-27T14:21:55.754Z"
+generated_at: "2026-12-27T14:23:17.590Z"
 status: "active"
 ---
 

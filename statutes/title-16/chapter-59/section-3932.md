@@ -3,9 +3,9 @@ title: "Section 3932 - Reports to Congress"
 usc_title: 16
 usc_section: "3932"
 chapter: 59
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3932"
-generated_at: "2026-12-27T14:22:05.258Z"
+generated_at: "2026-12-27T14:23:27.412Z"
 status: "active"
 ---
 

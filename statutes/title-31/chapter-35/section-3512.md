@@ -3,9 +3,9 @@ title: "Section 3512 - Executive agency accounting and other financial managemen
 usc_title: 31
 usc_section: "3512"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3512"
-generated_at: "2026-12-27T14:22:18.746Z"
+generated_at: "2026-12-27T14:23:42.170Z"
 status: "active"
 ---
 

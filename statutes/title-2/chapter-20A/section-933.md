@@ -3,9 +3,9 @@ title: "Section 933 - PAYGO estimates and PAYGO scorecards"
 usc_title: 2
 usc_section: "933"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 933"
-generated_at: "2026-12-27T14:21:45.116Z"
+generated_at: "2026-12-27T14:23:07.337Z"
 status: "active"
 ---
 

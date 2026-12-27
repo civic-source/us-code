@@ -3,9 +3,9 @@ title: "Section 152 - Appointment of bankruptcy judges"
 usc_title: 28
 usc_section: "152"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 152"
-generated_at: "2026-12-27T14:22:12.341Z"
+generated_at: "2026-12-27T14:23:35.183Z"
 status: "active"
 ---
 

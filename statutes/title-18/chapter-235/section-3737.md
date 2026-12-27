@@ -3,9 +3,9 @@ title: "Section 3737 - Record—(Rule)"
 usc_title: 18
 usc_section: "3737"
 chapter: 235
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3737"
-generated_at: "2026-12-27T14:22:01.859Z"
+generated_at: "2026-12-27T14:23:24.138Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1401 - Rate of tax"
 usc_title: 26
 usc_section: "1401"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1401"
-generated_at: "2026-12-27T14:22:16.386Z"
+generated_at: "2026-12-27T14:23:38.289Z"
 status: "active"
 ---
 

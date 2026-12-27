@@ -3,9 +3,9 @@ title: "Section 200 - Report of offense or case of Indian incarcerated in agency
 usc_title: 25
 usc_section: "200"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 200"
-generated_at: "2026-12-27T14:22:07.123Z"
+generated_at: "2026-12-27T14:23:29.635Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7255 - Milk manufacturing marketing adjustment"
 usc_title: 7
 usc_section: "7255"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7255"
-generated_at: "2026-12-27T14:21:49.662Z"
+generated_at: "2026-12-27T14:23:15.957Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 50503 - Blue Alert Coordinator; guidelines"
 usc_title: 34
 usc_section: "50503"
 chapter: 505
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50503"
-generated_at: "2026-12-27T14:22:20.182Z"
+generated_at: "2026-12-27T14:23:40.958Z"
 status: "active"
 ---
 

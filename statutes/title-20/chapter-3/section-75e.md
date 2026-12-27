@@ -3,9 +3,9 @@ title: "Section 75e - Powers of Board"
 usc_title: 20
 usc_section: "75e"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 75e"
-generated_at: "2026-12-27T14:22:02.896Z"
+generated_at: "2026-12-27T14:23:25.092Z"
 status: "active"
 ---
 

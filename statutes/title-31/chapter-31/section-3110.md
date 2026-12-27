@@ -3,9 +3,9 @@ title: "Section 3110 - Sale of obligations of governments of foreign countries"
 usc_title: 31
 usc_section: "3110"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3110"
-generated_at: "2026-12-27T14:22:18.728Z"
+generated_at: "2026-12-27T14:23:42.155Z"
 status: "active"
 ---
 

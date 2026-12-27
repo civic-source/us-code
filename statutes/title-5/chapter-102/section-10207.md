@@ -3,9 +3,9 @@ title: "Section 10207 - Promotions"
 usc_title: 5
 usc_section: "10207"
 chapter: 102
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 10207"
-generated_at: "2026-12-27T14:21:46.462Z"
+generated_at: "2026-12-27T14:23:08.669Z"
 status: "active"
 ---
 

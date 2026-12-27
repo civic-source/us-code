@@ -3,9 +3,9 @@ title: "Section 2002 - Acquisition of buildings and facilities for use in emerge
 usc_title: 2
 usc_section: "2002"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2002"
-generated_at: "2026-12-27T14:21:45.160Z"
+generated_at: "2026-12-27T14:23:07.379Z"
 status: "active"
 ---
 

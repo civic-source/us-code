@@ -3,9 +3,9 @@ title: "Section 14514 - Reciprocity for foreign vessels"
 usc_title: 46
 usc_section: "14514"
 chapter: 145
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 14514"
-generated_at: "2026-12-27T14:22:40.234Z"
+generated_at: "2026-12-27T14:24:00.095Z"
 status: "active"
 ---
 

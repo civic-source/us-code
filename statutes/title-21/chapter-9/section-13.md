@@ -3,9 +3,9 @@ title: "Section 13 - Reauthorization; reporting requirements"
 usc_title: 21
 usc_section: "13"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 13"
-generated_at: "2026-12-27T14:22:08.345Z"
+generated_at: "2026-12-27T14:23:32.425Z"
 status: "active"
 ---
 

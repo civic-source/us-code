@@ -3,9 +3,9 @@ title: "Section 3117 - Authorization of appropriations"
 usc_title: 25
 usc_section: "3117"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3117"
-generated_at: "2026-12-27T14:22:07.267Z"
+generated_at: "2026-12-27T14:23:29.775Z"
 status: "active"
 ---
 

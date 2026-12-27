@@ -3,9 +3,9 @@ title: "Section 4111 - Acceptance of contributions, awards, and other payments"
 usc_title: 5
 usc_section: "4111"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4111"
-generated_at: "2026-12-27T14:21:46.184Z"
+generated_at: "2026-12-27T14:23:08.382Z"
 status: "active"
 ---
 

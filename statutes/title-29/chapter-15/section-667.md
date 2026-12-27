@@ -3,9 +3,9 @@ title: "Section 667 - State jurisdiction and plans"
 usc_title: 29
 usc_section: "667"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 667"
-generated_at: "2026-12-27T14:22:13.232Z"
+generated_at: "2026-12-27T14:23:34.609Z"
 status: "active"
 ---
 

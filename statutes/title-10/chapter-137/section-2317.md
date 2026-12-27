@@ -3,9 +3,9 @@ title: "Section 2317 - Repealed. Pub. L. 103–160, div. A, title VIII, § 821(a
 usc_title: 10
 usc_section: "2317"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2317"
-generated_at: "2026-12-27T14:21:53.319Z"
+generated_at: "2026-12-27T14:23:13.541Z"
 status: "repealed"
 ---
 

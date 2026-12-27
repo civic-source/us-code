@@ -3,9 +3,9 @@ title: "Section 213a - Authority to designate additional passport acceptance age
 usc_title: 22
 usc_section: "213a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 213a"
-generated_at: "2026-12-27T14:22:09.764Z"
+generated_at: "2026-12-27T14:23:31.109Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12910 - Grants for community residences and services"
 usc_title: 42
 usc_section: "12910"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12910"
-generated_at: "2026-12-27T14:22:36.334Z"
+generated_at: "2026-12-27T14:23:54.239Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9009a - Grants for shuttered venue operators"
 usc_title: 15
 usc_section: "9009a"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9009a"
-generated_at: "2026-12-27T14:21:58.857Z"
+generated_at: "2026-12-27T14:23:21.114Z"
 status: "active"
 ---
 

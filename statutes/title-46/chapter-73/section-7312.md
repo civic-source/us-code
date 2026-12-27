@@ -3,9 +3,9 @@ title: "Section 7312 - Scale of employment"
 usc_title: 46
 usc_section: "7312"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7312"
-generated_at: "2026-12-27T14:22:40.195Z"
+generated_at: "2026-12-27T14:24:00.055Z"
 status: "active"
 ---
 

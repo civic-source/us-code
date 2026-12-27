@@ -3,9 +3,9 @@ title: "Section 140511 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "140511"
 chapter: 1405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 140511"
-generated_at: "2026-12-27T14:22:21.748Z"
+generated_at: "2026-12-27T14:23:45.238Z"
 status: "active"
 ---
 

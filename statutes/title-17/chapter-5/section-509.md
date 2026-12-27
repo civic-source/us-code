@@ -3,9 +3,9 @@ title: "Section 509 - Repealed. Pub. L. 110–403, title II, § 201(b)(1), Oct. 
 usc_title: 17
 usc_section: "509"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 509"
-generated_at: "2026-12-27T14:22:00.197Z"
+generated_at: "2026-12-27T14:23:22.432Z"
 status: "repealed"
 ---
 

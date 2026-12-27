@@ -3,9 +3,9 @@ title: "Section 1703 - Terms and conditions of sales"
 usc_title: 7
 usc_section: "1703"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1703"
-generated_at: "2026-12-27T14:21:49.399Z"
+generated_at: "2026-12-27T14:23:15.690Z"
 status: "active"
 ---
 

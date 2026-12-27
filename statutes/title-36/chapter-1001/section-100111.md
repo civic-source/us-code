@@ -3,9 +3,9 @@ title: "Section 100111 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "100111"
 chapter: 1001
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 100111"
-generated_at: "2026-12-27T14:22:21.739Z"
+generated_at: "2026-12-27T14:23:45.225Z"
 status: "active"
 ---
 

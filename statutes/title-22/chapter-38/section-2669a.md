@@ -3,9 +3,9 @@ title: "Section 2669a - Diplomatic Telecommunications Service"
 usc_title: 22
 usc_section: "2669a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2669a"
-generated_at: "2026-12-27T14:22:10.069Z"
+generated_at: "2026-12-27T14:23:31.458Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2321 - Judicial review of Board’s orders and decisions; proced
 usc_title: 28
 usc_section: "2321"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2321"
-generated_at: "2026-12-27T14:22:12.484Z"
+generated_at: "2026-12-27T14:23:35.329Z"
 status: "active"
 ---
 

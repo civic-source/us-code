@@ -3,9 +3,9 @@ title: "Section 467d - National inventory of dams and low-head dams"
 usc_title: 33
 usc_section: "467d"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 467d"
-generated_at: "2026-12-27T14:22:19.393Z"
+generated_at: "2026-12-27T14:23:41.477Z"
 status: "active"
 ---
 

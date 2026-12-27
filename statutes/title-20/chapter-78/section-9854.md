@@ -3,9 +3,9 @@ title: "Section 9854 - Repealed. Pub. L. 111–358, title X, § 1002(a)(3), Jan.
 usc_title: 20
 usc_section: "9854"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9854"
-generated_at: "2026-12-27T14:22:03.377Z"
+generated_at: "2026-12-27T14:23:25.533Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1736o - Food for progress"
 usc_title: 7
 usc_section: "1736o"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1736o"
-generated_at: "2026-12-27T14:21:49.413Z"
+generated_at: "2026-12-27T14:23:15.706Z"
 status: "active"
 ---
 

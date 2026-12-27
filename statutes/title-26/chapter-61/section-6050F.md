@@ -3,9 +3,9 @@ title: "Section 6050F - Returns relating to social security benefits"
 usc_title: 26
 usc_section: "6050F"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050F"
-generated_at: "2026-12-27T14:22:16.654Z"
+generated_at: "2026-12-27T14:23:38.554Z"
 status: "active"
 ---
 

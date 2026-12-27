@@ -3,9 +3,9 @@ title: "Section 14106 - Communication with board by officers under consideration
 usc_title: 10
 usc_section: "14106"
 chapter: 1403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 14106"
-generated_at: "2026-12-27T14:21:53.905Z"
+generated_at: "2026-12-27T14:23:14.139Z"
 status: "active"
 ---
 

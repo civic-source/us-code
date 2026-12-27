@@ -3,9 +3,9 @@ title: "Section 410 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff
 usc_title: 22
 usc_section: "410"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 410"
-generated_at: "2026-12-27T14:22:09.840Z"
+generated_at: "2026-12-27T14:23:31.198Z"
 status: "repealed"
 ---
 

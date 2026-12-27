@@ -3,9 +3,9 @@ title: "Section 8513a - Imposition of sanctions with respect to the financial se
 usc_title: 22
 usc_section: "8513a"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8513a"
-generated_at: "2026-12-27T14:22:10.322Z"
+generated_at: "2026-12-27T14:23:31.718Z"
 status: "active"
 ---
 

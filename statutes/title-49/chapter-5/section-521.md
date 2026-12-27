@@ -3,9 +3,9 @@ title: "Section 521 - Civil penalties"
 usc_title: 49
 usc_section: "521"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 521"
-generated_at: "2026-12-27T14:22:41.501Z"
+generated_at: "2026-12-27T14:23:58.988Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3102 - Naming or designating buildings"
 usc_title: 40
 usc_section: "3102"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3102"
-generated_at: "2026-12-27T14:22:24.569Z"
+generated_at: "2026-12-27T14:23:45.698Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4631 - Federal share of costs"
 usc_title: 42
 usc_section: "4631"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4631"
-generated_at: "2026-12-27T14:22:35.767Z"
+generated_at: "2026-12-27T14:23:53.651Z"
 status: "active"
 ---
 

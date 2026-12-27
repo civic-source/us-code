@@ -3,9 +3,9 @@ title: "Section 3101 - Public debt limit"
 usc_title: 31
 usc_section: "3101"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3101"
-generated_at: "2026-12-27T14:22:18.722Z"
+generated_at: "2026-12-27T14:23:42.148Z"
 status: "active"
 ---
 

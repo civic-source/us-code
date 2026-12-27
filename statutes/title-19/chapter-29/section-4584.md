@@ -3,9 +3,9 @@ title: "Section 4584 - Requests for review of determinations by competent invest
 usc_title: 19
 usc_section: "4584"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4584"
-generated_at: "2026-12-27T14:22:01.107Z"
+generated_at: "2026-12-27T14:23:23.452Z"
 status: "active"
 ---
 

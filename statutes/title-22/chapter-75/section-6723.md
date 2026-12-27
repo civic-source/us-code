@@ -3,9 +3,9 @@ title: "Section 6723 - Authority to conduct inspections"
 usc_title: 22
 usc_section: "6723"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6723"
-generated_at: "2026-12-27T14:22:10.267Z"
+generated_at: "2026-12-27T14:23:31.660Z"
 status: "active"
 ---
 

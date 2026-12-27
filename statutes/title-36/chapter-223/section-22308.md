@@ -3,9 +3,9 @@ title: "Section 22308 - Principal office"
 usc_title: 36
 usc_section: "22308"
 chapter: 223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22308"
-generated_at: "2026-12-27T14:22:21.700Z"
+generated_at: "2026-12-27T14:23:45.184Z"
 status: "active"
 ---
 

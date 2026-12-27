@@ -3,9 +3,9 @@ title: "Section 644a - Small Business Procurement Advisory Council"
 usc_title: 15
 usc_section: "644a"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 644a"
-generated_at: "2026-12-27T14:21:58.515Z"
+generated_at: "2026-12-27T14:23:20.753Z"
 status: "active"
 ---
 

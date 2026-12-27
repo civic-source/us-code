@@ -3,9 +3,9 @@ title: "Section 6616 - Loans to economically disadvantaged rural communities"
 usc_title: 7
 usc_section: "6616"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6616"
-generated_at: "2026-12-27T14:21:49.640Z"
+generated_at: "2026-12-27T14:23:15.935Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3453 - Preference for commercial products and commercial service
 usc_title: 10
 usc_section: "3453"
 chapter: 247
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3453"
-generated_at: "2026-12-27T14:21:53.493Z"
+generated_at: "2026-12-27T14:23:13.719Z"
 status: "active"
 ---
 

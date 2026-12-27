@@ -3,9 +3,9 @@ title: "Section 905 - Exempt programs and activities"
 usc_title: 2
 usc_section: "905"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 905"
-generated_at: "2026-12-27T14:21:45.110Z"
+generated_at: "2026-12-27T14:23:07.331Z"
 status: "active"
 ---
 

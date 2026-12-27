@@ -3,9 +3,9 @@ title: "Section 360aa - Recommendations for investigations of drugs for rare dis
 usc_title: 21
 usc_section: "360aa"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 360aa"
-generated_at: "2026-12-27T14:22:08.302Z"
+generated_at: "2026-12-27T14:23:32.380Z"
 status: "active"
 ---
 

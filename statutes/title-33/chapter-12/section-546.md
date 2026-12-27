@@ -3,9 +3,9 @@ title: "Section 546 - Investigation of stream flow and watersheds; surveys in co
 usc_title: 33
 usc_section: "546"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 546"
-generated_at: "2026-12-27T14:22:19.402Z"
+generated_at: "2026-12-27T14:23:41.487Z"
 status: "active"
 ---
 

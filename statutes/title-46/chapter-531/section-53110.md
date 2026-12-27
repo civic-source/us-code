@@ -3,9 +3,9 @@ title: "Section 53110 - Regulations"
 usc_title: 46
 usc_section: "53110"
 chapter: 531
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53110"
-generated_at: "2026-12-27T14:22:40.294Z"
+generated_at: "2026-12-27T14:24:00.164Z"
 status: "active"
 ---
 

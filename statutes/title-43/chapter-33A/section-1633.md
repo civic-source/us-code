@@ -3,9 +3,9 @@ title: "Section 1633 - Administrative provisions"
 usc_title: 43
 usc_section: "1633"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1633"
-generated_at: "2026-12-27T14:22:29.051Z"
+generated_at: "2026-12-27T14:23:55.822Z"
 status: "active"
 ---
 

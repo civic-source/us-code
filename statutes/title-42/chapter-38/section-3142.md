@@ -3,9 +3,9 @@ title: "Section 3142 - Base closings and realignments"
 usc_title: 42
 usc_section: "3142"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3142"
-generated_at: "2026-12-27T14:22:35.676Z"
+generated_at: "2026-12-27T14:23:53.555Z"
 status: "active"
 ---
 

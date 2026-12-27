@@ -3,9 +3,9 @@ title: "Section 692 - Income taxes of members of Armed Forces, astronauts, and v
 usc_title: 26
 usc_section: "692"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 692"
-generated_at: "2026-12-27T14:22:16.206Z"
+generated_at: "2026-12-27T14:23:38.119Z"
 status: "active"
 ---
 

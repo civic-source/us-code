@@ -3,9 +3,9 @@ title: "Section 2282a - Planning"
 usc_title: 33
 usc_section: "2282a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2282a"
-generated_at: "2026-12-27T14:22:19.591Z"
+generated_at: "2026-12-27T14:23:41.664Z"
 status: "active"
 ---
 

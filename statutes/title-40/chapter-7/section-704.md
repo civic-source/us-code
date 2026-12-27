@@ -3,9 +3,9 @@ title: "Section 704 - Other methods of disposal"
 usc_title: 40
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 704"
-generated_at: "2026-12-27T14:22:24.561Z"
+generated_at: "2026-12-27T14:23:45.690Z"
 status: "active"
 ---
 

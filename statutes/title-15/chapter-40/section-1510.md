@@ -3,9 +3,9 @@ title: "Section 1510 - Clerical assistants"
 usc_title: 15
 usc_section: "1510"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1510"
-generated_at: "2026-12-27T14:21:58.617Z"
+generated_at: "2026-12-27T14:23:20.860Z"
 status: "active"
 ---
 

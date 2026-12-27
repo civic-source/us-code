@@ -3,9 +3,9 @@ title: "Section 470ll - Annual report to Congress"
 usc_title: 16
 usc_section: "470ll"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 470ll"
-generated_at: "2026-12-27T14:22:04.832Z"
+generated_at: "2026-12-27T14:23:27.002Z"
 status: "active"
 ---
 

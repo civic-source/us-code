@@ -3,9 +3,9 @@ title: "Section 1545 - Lease and sale of public property; conveyance of title in
 usc_title: 48
 usc_section: "1545"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1545"
-generated_at: "2026-12-27T14:22:39.664Z"
+generated_at: "2026-12-27T14:23:57.750Z"
 status: "active"
 ---
 

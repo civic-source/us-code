@@ -3,9 +3,9 @@ title: "Section 477 - Use of timber and stone by settlers"
 usc_title: 16
 usc_section: "477"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 477"
-generated_at: "2026-12-27T14:22:04.836Z"
+generated_at: "2026-12-27T14:23:27.006Z"
 status: "active"
 ---
 

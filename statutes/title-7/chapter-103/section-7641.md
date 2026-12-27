@@ -3,9 +3,9 @@ title: "Section 7641 - Patent Culture Collection fees"
 usc_title: 7
 usc_section: "7641"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7641"
-generated_at: "2026-12-27T14:21:49.683Z"
+generated_at: "2026-12-27T14:23:15.978Z"
 status: "active"
 ---
 

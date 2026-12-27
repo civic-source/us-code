@@ -3,9 +3,9 @@ title: "Section 372 - Conspiracy to impede or injure officer"
 usc_title: 18
 usc_section: "372"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 372"
-generated_at: "2026-12-27T14:22:01.650Z"
+generated_at: "2026-12-27T14:23:23.924Z"
 status: "active"
 ---
 

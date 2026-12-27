@@ -3,9 +3,9 @@ title: "Section 8819 - Review; reorganization"
 usc_title: 42
 usc_section: "8819"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8819"
-generated_at: "2026-12-27T14:22:36.131Z"
+generated_at: "2026-12-27T14:23:54.035Z"
 status: "active"
 ---
 

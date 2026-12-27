@@ -3,9 +3,9 @@ title: "Section 2296c - Border control assistance"
 usc_title: 22
 usc_section: "2296c"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2296c"
-generated_at: "2026-12-27T14:22:09.971Z"
+generated_at: "2026-12-27T14:23:31.352Z"
 status: "active"
 ---
 

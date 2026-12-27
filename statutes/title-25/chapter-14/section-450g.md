@@ -3,9 +3,9 @@ title: "Section 450g - Repealed or Transferred. Pub. L. 100–472, title II, § 
 usc_title: 25
 usc_section: "450g"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 450g"
-generated_at: "2026-12-27T14:22:07.146Z"
+generated_at: "2026-12-27T14:23:29.662Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11a - Disposition of HUD-owned properties"
 usc_title: 12
 usc_section: "11a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 11a"
-generated_at: "2026-12-27T14:21:56.881Z"
+generated_at: "2026-12-27T14:23:18.982Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 136u - State cooperation, aid, and training"
 usc_title: 7
 usc_section: "136u"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 136u"
-generated_at: "2026-12-27T14:21:49.213Z"
+generated_at: "2026-12-27T14:23:15.505Z"
 status: "active"
 ---
 

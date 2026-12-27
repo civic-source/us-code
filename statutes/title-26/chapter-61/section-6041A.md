@@ -3,9 +3,9 @@ title: "Section 6041A - Returns regarding payments of remuneration for services 
 usc_title: 26
 usc_section: "6041A"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6041A"
-generated_at: "2026-12-27T14:22:16.647Z"
+generated_at: "2026-12-27T14:23:38.548Z"
 status: "active"
 ---
 

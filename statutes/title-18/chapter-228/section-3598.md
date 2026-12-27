@@ -3,9 +3,9 @@ title: "Section 3598 - Special provisions for Indian country"
 usc_title: 18
 usc_section: "3598"
 chapter: 228
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3598"
-generated_at: "2026-12-27T14:22:01.847Z"
+generated_at: "2026-12-27T14:23:24.126Z"
 status: "active"
 ---
 

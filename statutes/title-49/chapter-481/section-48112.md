@@ -3,9 +3,9 @@ title: "Section 48112 - Repealed. Pub. L. 115–254, div. B, title I, § 115, Oc
 usc_title: 49
 usc_section: "48112"
 chapter: 481
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 48112"
-generated_at: "2026-12-27T14:22:42.042Z"
+generated_at: "2026-12-27T14:23:59.564Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 882 - Surveyed lands taxable notwithstanding lien; provisos"
 usc_title: 43
 usc_section: "882"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 882"
-generated_at: "2026-12-27T14:22:28.990Z"
+generated_at: "2026-12-27T14:23:55.760Z"
 status: "active"
 ---
 

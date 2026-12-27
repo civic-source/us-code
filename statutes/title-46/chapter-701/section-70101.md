@@ -3,9 +3,9 @@ title: "Section 70101 - Definitions"
 usc_title: 46
 usc_section: "70101"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70101"
-generated_at: "2026-12-27T14:22:40.353Z"
+generated_at: "2026-12-27T14:24:00.223Z"
 status: "active"
 ---
 

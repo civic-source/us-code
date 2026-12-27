@@ -3,9 +3,9 @@ title: "Section 1901 - Approval of Compact of Free Association"
 usc_title: 48
 usc_section: "1901"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1901"
-generated_at: "2026-12-27T14:22:39.687Z"
+generated_at: "2026-12-27T14:23:57.772Z"
 status: "active"
 ---
 

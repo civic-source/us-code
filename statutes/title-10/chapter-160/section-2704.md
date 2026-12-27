@@ -3,9 +3,9 @@ title: "Section 2704 - Commonly found unregulated hazardous substances"
 usc_title: 10
 usc_section: "2704"
 chapter: 160
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2704"
-generated_at: "2026-12-27T14:21:53.409Z"
+generated_at: "2026-12-27T14:23:13.634Z"
 status: "active"
 ---
 

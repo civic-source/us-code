@@ -3,9 +3,9 @@ title: "Section 256 - Authorization of appropriations"
 usc_title: 7
 usc_section: "256"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 256"
-generated_at: "2026-12-27T14:21:49.240Z"
+generated_at: "2026-12-27T14:23:15.531Z"
 status: "active"
 ---
 

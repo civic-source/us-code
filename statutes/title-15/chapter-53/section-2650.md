@@ -3,9 +3,9 @@ title: "Section 2650 - Asbestos contractors and local educational agencies"
 usc_title: 15
 usc_section: "2650"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2650"
-generated_at: "2026-12-27T14:21:58.730Z"
+generated_at: "2026-12-27T14:23:20.979Z"
 status: "active"
 ---
 

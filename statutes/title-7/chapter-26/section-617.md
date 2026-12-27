@@ -3,9 +3,9 @@ title: "Section 617 - Refund on goods exported; bond to suspend tax on commodity
 usc_title: 7
 usc_section: "617"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 617"
-generated_at: "2026-12-27T14:21:49.278Z"
+generated_at: "2026-12-27T14:23:15.570Z"
 status: "active"
 ---
 

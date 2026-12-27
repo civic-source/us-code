@@ -3,9 +3,9 @@ title: "Section 9704 - Pilot projects for managerial accountability and flexibil
 usc_title: 31
 usc_section: "9704"
 chapter: 97
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9704"
-generated_at: "2026-12-27T14:22:18.850Z"
+generated_at: "2026-12-27T14:23:42.277Z"
 status: "active"
 ---
 

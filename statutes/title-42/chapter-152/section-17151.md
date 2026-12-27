@@ -3,9 +3,9 @@ title: "Section 17151 - Definitions"
 usc_title: 42
 usc_section: "17151"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17151"
-generated_at: "2026-12-27T14:22:36.452Z"
+generated_at: "2026-12-27T14:23:54.355Z"
 status: "active"
 ---
 

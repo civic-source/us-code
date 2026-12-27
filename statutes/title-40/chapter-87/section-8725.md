@@ -3,9 +3,9 @@ title: "Section 8725 - Recommendations on platting and subdividing land"
 usc_title: 40
 usc_section: "8725"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8725"
-generated_at: "2026-12-27T14:22:24.611Z"
+generated_at: "2026-12-27T14:23:45.733Z"
 status: "active"
 ---
 

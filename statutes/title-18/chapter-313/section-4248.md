@@ -3,9 +3,9 @@ title: "Section 4248 - Civil commitment of a sexually dangerous person"
 usc_title: 18
 usc_section: "4248"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4248"
-generated_at: "2026-12-27T14:22:01.874Z"
+generated_at: "2026-12-27T14:23:24.156Z"
 status: "active"
 ---
 

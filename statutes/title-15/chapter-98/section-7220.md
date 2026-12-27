@@ -3,9 +3,9 @@ title: "Section 7220 - Definitions"
 usc_title: 15
 usc_section: "7220"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7220"
-generated_at: "2026-12-27T14:21:58.824Z"
+generated_at: "2026-12-27T14:23:21.079Z"
 status: "active"
 ---
 

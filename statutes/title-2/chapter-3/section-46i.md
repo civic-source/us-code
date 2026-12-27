@@ -3,9 +3,9 @@ title: "Section 46i - Repealed. Pub. L. 104–186, title II, § 203(18)(C), Aug.
 usc_title: 2
 usc_section: "46i"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 46i"
-generated_at: "2026-12-27T14:21:45.035Z"
+generated_at: "2026-12-27T14:23:07.249Z"
 status: "repealed"
 ---
 

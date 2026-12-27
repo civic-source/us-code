@@ -3,9 +3,9 @@ title: "Section 2303 - Repealed. Pub. L. 104–164, title I, § 104(b)(2)(A), Ju
 usc_title: 22
 usc_section: "2303"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2303"
-generated_at: "2026-12-27T14:22:09.972Z"
+generated_at: "2026-12-27T14:23:31.355Z"
 status: "repealed"
 ---
 

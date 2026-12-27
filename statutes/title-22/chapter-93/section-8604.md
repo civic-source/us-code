@@ -3,9 +3,9 @@ title: "Section 8604 - Reports required"
 usc_title: 22
 usc_section: "8604"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8604"
-generated_at: "2026-12-27T14:22:10.328Z"
+generated_at: "2026-12-27T14:23:31.724Z"
 status: "active"
 ---
 

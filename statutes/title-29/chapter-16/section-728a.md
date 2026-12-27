@@ -3,9 +3,9 @@ title: "Section 728a - Training and services for employers"
 usc_title: 29
 usc_section: "728a"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 728a"
-generated_at: "2026-12-27T14:22:13.241Z"
+generated_at: "2026-12-27T14:23:34.617Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1329a - Discontinuance of acreage allotments on corn"
 usc_title: 7
 usc_section: "1329a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1329a"
-generated_at: "2026-12-27T14:21:49.309Z"
+generated_at: "2026-12-27T14:23:15.601Z"
 status: "active"
 ---
 

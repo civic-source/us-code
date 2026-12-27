@@ -3,9 +3,9 @@ title: "Section 4902 - John W. McCormack Residential Page School"
 usc_title: 2
 usc_section: "4902"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4902"
-generated_at: "2026-12-27T14:21:45.199Z"
+generated_at: "2026-12-27T14:23:07.419Z"
 status: "active"
 ---
 

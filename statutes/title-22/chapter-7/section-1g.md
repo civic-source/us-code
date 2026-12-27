@@ -3,9 +3,9 @@ title: "Section 1g - Additional increase in quota of United States; condition"
 usc_title: 22
 usc_section: "1g"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1g"
-generated_at: "2026-12-27T14:22:09.806Z"
+generated_at: "2026-12-27T14:23:31.159Z"
 status: "active"
 ---
 

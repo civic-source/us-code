@@ -3,9 +3,9 @@ title: "Section 957 - National Council on the Humanities"
 usc_title: 20
 usc_section: "957"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 957"
-generated_at: "2026-12-27T14:22:02.944Z"
+generated_at: "2026-12-27T14:23:25.135Z"
 status: "active"
 ---
 

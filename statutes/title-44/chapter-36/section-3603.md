@@ -3,9 +3,9 @@ title: "Section 3603 - Chief Information Officers Council"
 usc_title: 44
 usc_section: "3603"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3603"
-generated_at: "2026-12-27T14:22:29.536Z"
+generated_at: "2026-12-27T14:23:55.291Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2279e - Civil penalty"
 usc_title: 7
 usc_section: "2279e"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2279e"
-generated_at: "2026-12-27T14:21:49.540Z"
+generated_at: "2026-12-27T14:23:15.834Z"
 status: "active"
 ---
 

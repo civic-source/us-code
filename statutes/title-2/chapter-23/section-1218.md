@@ -3,9 +3,9 @@ title: "Section 1218 - Repealed. Pub. L. 104–1, title V, § 504(a)(2), (5), Ja
 usc_title: 2
 usc_section: "1218"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1218"
-generated_at: "2026-12-27T14:21:45.120Z"
+generated_at: "2026-12-27T14:23:07.341Z"
 status: "repealed"
 ---
 

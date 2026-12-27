@@ -3,9 +3,9 @@ title: "Section 8341 - Survivor annuities"
 usc_title: 5
 usc_section: "8341"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8341"
-generated_at: "2026-12-27T14:21:46.387Z"
+generated_at: "2026-12-27T14:23:08.588Z"
 status: "active"
 ---
 

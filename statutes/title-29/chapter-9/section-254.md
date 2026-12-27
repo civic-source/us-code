@@ -3,9 +3,9 @@ title: "Section 254 - Relief from liability and punishment under the Fair Labor 
 usc_title: 29
 usc_section: "254"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 254"
-generated_at: "2026-12-27T14:22:13.211Z"
+generated_at: "2026-12-27T14:23:34.590Z"
 status: "active"
 ---
 

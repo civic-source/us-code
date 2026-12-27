@@ -3,9 +3,9 @@ title: "Section 4711 - Repealed. Pub. L. 107–228, div. A, title VI, § 671(1),
 usc_title: 15
 usc_section: "4711"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4711"
-generated_at: "2026-12-27T14:21:58.782Z"
+generated_at: "2026-12-27T14:23:21.033Z"
 status: "repealed"
 ---
 

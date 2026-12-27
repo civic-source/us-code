@@ -3,9 +3,9 @@ title: "Section 1734 - Hospital and nursing home care and medical services in th
 usc_title: 38
 usc_section: "1734"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1734"
-generated_at: "2026-12-27T14:22:23.137Z"
+generated_at: "2026-12-27T14:23:44.561Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 195b - National Biosurveillance Integration Center"
 usc_title: 6
 usc_section: "195b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 195b"
-generated_at: "2026-12-27T14:21:47.942Z"
+generated_at: "2026-12-27T14:23:10.583Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1366 - Construction of references to laws of the United States o
 usc_title: 28
 usc_section: "1366"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1366"
-generated_at: "2026-12-27T14:22:12.432Z"
+generated_at: "2026-12-27T14:23:35.279Z"
 status: "active"
 ---
 

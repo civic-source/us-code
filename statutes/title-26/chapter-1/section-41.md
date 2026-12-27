@@ -3,9 +3,9 @@ title: "Section 41 - Credit for increasing research activities"
 usc_title: 26
 usc_section: "41"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 41"
-generated_at: "2026-12-27T14:22:15.714Z"
+generated_at: "2026-12-27T14:23:37.648Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9304 - Surety corporations"
 usc_title: 31
 usc_section: "9304"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9304"
-generated_at: "2026-12-27T14:22:18.848Z"
+generated_at: "2026-12-27T14:23:42.275Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 525 - Special agents of the Coast Guard Investigative Service la
 usc_title: 14
 usc_section: "525"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 525"
-generated_at: "2026-12-27T14:21:55.388Z"
+generated_at: "2026-12-27T14:23:17.798Z"
 status: "active"
 ---
 

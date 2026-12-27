@@ -3,9 +3,9 @@ title: "Section 1120 - Presumption of service connection for certain diseases as
 usc_title: 38
 usc_section: "1120"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1120"
-generated_at: "2026-12-27T14:22:23.040Z"
+generated_at: "2026-12-27T14:23:44.469Z"
 status: "active"
 ---
 

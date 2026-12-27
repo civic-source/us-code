@@ -3,9 +3,9 @@ title: "Section 167 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Sta
 usc_title: 24
 usc_section: "167"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 167"
-generated_at: "2026-12-27T14:22:06.645Z"
+generated_at: "2026-12-27T14:23:28.805Z"
 status: "repealed"
 ---
 

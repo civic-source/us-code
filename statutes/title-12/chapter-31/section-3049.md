@@ -3,9 +3,9 @@ title: "Section 3049 - Authorization of appropriations for administration; avail
 usc_title: 12
 usc_section: "3049"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3049"
-generated_at: "2026-12-27T14:21:57.088Z"
+generated_at: "2026-12-27T14:23:19.189Z"
 status: "active"
 ---
 

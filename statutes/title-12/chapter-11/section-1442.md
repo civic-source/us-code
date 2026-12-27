@@ -3,9 +3,9 @@ title: "Section 1442 - Member financial information"
 usc_title: 12
 usc_section: "1442"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1442"
-generated_at: "2026-12-27T14:21:56.789Z"
+generated_at: "2026-12-27T14:23:18.889Z"
 status: "active"
 ---
 

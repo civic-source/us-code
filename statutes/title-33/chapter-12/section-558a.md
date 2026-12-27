@@ -3,9 +3,9 @@ title: "Section 558a - Repealed. Oct. 31, 1951, ch. 654, § 1(56), 65 Stat. 703"
 usc_title: 33
 usc_section: "558a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 558a"
-generated_at: "2026-12-27T14:22:19.404Z"
+generated_at: "2026-12-27T14:23:41.488Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153 - Reservation of lands in North Dakota"
 usc_title: 43
 usc_section: "153"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 153"
-generated_at: "2026-12-27T14:22:28.914Z"
+generated_at: "2026-12-27T14:23:55.688Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3321 - Disbursing authority in the executive branch"
 usc_title: 31
 usc_section: "3321"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3321"
-generated_at: "2026-12-27T14:22:18.733Z"
+generated_at: "2026-12-27T14:23:42.160Z"
 status: "active"
 ---
 

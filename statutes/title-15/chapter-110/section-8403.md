@@ -3,9 +3,9 @@ title: "Section 8403 - Negative option marketing on the Internet"
 usc_title: 15
 usc_section: "8403"
 chapter: 110
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8403"
-generated_at: "2026-12-27T14:21:58.844Z"
+generated_at: "2026-12-27T14:23:21.101Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5302 - Definitions"
 usc_title: 15
 usc_section: "5302"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 5302"
-generated_at: "2026-12-27T14:21:58.789Z"
+generated_at: "2026-12-27T14:23:21.041Z"
 status: "active"
 ---
 

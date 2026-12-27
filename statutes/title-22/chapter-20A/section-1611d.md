@@ -3,9 +3,9 @@ title: "Section 1611d - Omitted"
 usc_title: 22
 usc_section: "1611d"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1611d"
-generated_at: "2026-12-27T14:22:09.869Z"
+generated_at: "2026-12-27T14:23:31.230Z"
 status: "omitted"
 ---
 

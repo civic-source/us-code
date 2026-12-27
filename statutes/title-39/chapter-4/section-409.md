@@ -3,9 +3,9 @@ title: "Section 409 - Suits by and against the Postal Service"
 usc_title: 39
 usc_section: "409"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 409"
-generated_at: "2026-12-27T14:22:24.258Z"
+generated_at: "2026-12-27T14:23:45.417Z"
 status: "active"
 ---
 

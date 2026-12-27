@@ -3,9 +3,9 @@ title: "Section 703 - Repealed. Pub. L. 115–141, div. P, title IV, § 402(b), 
 usc_title: 47
 usc_section: "703"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 703"
-generated_at: "2026-12-27T14:22:39.406Z"
+generated_at: "2026-12-27T14:23:57.498Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 13454 - Advanced buildings for 2005"
 usc_title: 42
 usc_section: "13454"
 chapter: 134
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13454"
-generated_at: "2026-12-27T14:22:36.350Z"
+generated_at: "2026-12-27T14:23:54.255Z"
 status: "active"
 ---
 

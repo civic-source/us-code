@@ -3,9 +3,9 @@ title: "Section 8747 - Transportation of dependents and household effects of civ
 usc_title: 10
 usc_section: "8747"
 chapter: 871
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8747"
-generated_at: "2026-12-27T14:21:53.784Z"
+generated_at: "2026-12-27T14:23:14.016Z"
 status: "active"
 ---
 

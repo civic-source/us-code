@@ -3,9 +3,9 @@ title: "Section 22102 - Purposes"
 usc_title: 36
 usc_section: "22102"
 chapter: 221
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22102"
-generated_at: "2026-12-27T14:22:21.699Z"
+generated_at: "2026-12-27T14:23:45.182Z"
 status: "active"
 ---
 

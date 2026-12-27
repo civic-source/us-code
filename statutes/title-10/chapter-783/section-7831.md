@@ -3,9 +3,9 @@ title: "Section 7831 - Custody of departmental records and property"
 usc_title: 10
 usc_section: "7831"
 chapter: 783
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7831"
-generated_at: "2026-12-27T14:21:53.698Z"
+generated_at: "2026-12-27T14:23:13.927Z"
 status: "active"
 ---
 

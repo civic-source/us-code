@@ -3,9 +3,9 @@ title: "Section 59 - Repealed. Pub. L. 101–510, div. A, title XV, § 1532(b)(2
 usc_title: 24
 usc_section: "59"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 59"
-generated_at: "2026-12-27T14:22:06.643Z"
+generated_at: "2026-12-27T14:23:28.804Z"
 status: "repealed"
 ---
 

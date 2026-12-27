@@ -3,9 +3,9 @@ title: "Section 2011 - CIARDS system"
 usc_title: 50
 usc_section: "2011"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2011"
-generated_at: "2026-12-27T14:22:38.736Z"
+generated_at: "2026-12-27T14:24:01.021Z"
 status: "active"
 ---
 

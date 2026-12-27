@@ -3,9 +3,9 @@ title: "Section 2328 - Repealed. Pub. L. 115–224, title I, § 117, July 31, 20
 usc_title: 20
 usc_section: "2328"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2328"
-generated_at: "2026-12-27T14:22:03.202Z"
+generated_at: "2026-12-27T14:23:25.363Z"
 status: "repealed"
 ---
 

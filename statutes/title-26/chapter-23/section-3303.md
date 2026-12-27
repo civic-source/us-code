@@ -3,9 +3,9 @@ title: "Section 3303 - Conditions of additional credit allowance"
 usc_title: 26
 usc_section: "3303"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3303"
-generated_at: "2026-12-27T14:22:16.469Z"
+generated_at: "2026-12-27T14:23:38.365Z"
 status: "active"
 ---
 

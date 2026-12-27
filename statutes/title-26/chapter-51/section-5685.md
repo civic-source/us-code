@@ -3,9 +3,9 @@ title: "Section 5685 - Penalty and forfeiture relating to possession of devices 
 usc_title: 26
 usc_section: "5685"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5685"
-generated_at: "2026-12-27T14:22:16.617Z"
+generated_at: "2026-12-27T14:23:38.518Z"
 status: "active"
 ---
 

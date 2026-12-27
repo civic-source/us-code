@@ -3,9 +3,9 @@ title: "Section 279c - Congressional authority necessary for acceptance of new o
 usc_title: 22
 usc_section: "279c"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 279c"
-generated_at: "2026-12-27T14:22:09.795Z"
+generated_at: "2026-12-27T14:23:31.146Z"
 status: "active"
 ---
 

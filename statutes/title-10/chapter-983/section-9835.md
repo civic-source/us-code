@@ -3,9 +3,9 @@ title: "Section 9835 - Repealed. Pub. L. 107–314, div. A, title X, § 1006(c)(
 usc_title: 10
 usc_section: "9835"
 chapter: 983
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9835"
-generated_at: "2026-12-27T14:21:53.856Z"
+generated_at: "2026-12-27T14:23:14.091Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7118 - Prevention of unfair labor practices"
 usc_title: 5
 usc_section: "7118"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 7118"
-generated_at: "2026-12-27T14:21:46.321Z"
+generated_at: "2026-12-27T14:23:08.522Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 250 - Medical care and treatment of Federal prisoners"
 usc_title: 42
 usc_section: "250"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 250"
-generated_at: "2026-12-27T14:22:34.071Z"
+generated_at: "2026-12-27T14:23:52.055Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1457 - Rendition of technical and other services to foreign gove
 usc_title: 22
 usc_section: "1457"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1457"
-generated_at: "2026-12-27T14:22:09.859Z"
+generated_at: "2026-12-27T14:23:31.219Z"
 status: "active"
 ---
 

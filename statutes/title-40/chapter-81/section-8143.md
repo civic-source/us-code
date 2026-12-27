@@ -3,9 +3,9 @@ title: "Section 8143 - Heat"
 usc_title: 40
 usc_section: "8143"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8143"
-generated_at: "2026-12-27T14:22:24.606Z"
+generated_at: "2026-12-27T14:23:45.729Z"
 status: "active"
 ---
 

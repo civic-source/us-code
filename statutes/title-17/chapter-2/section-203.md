@@ -3,9 +3,9 @@ title: "Section 203 - Termination of transfers and licenses granted by the autho
 usc_title: 17
 usc_section: "203"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 203"
-generated_at: "2026-12-27T14:22:00.188Z"
+generated_at: "2026-12-27T14:23:22.424Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 161b - “Indian Money, Proceeds of Labor” fund; separate acco
 usc_title: 25
 usc_section: "161b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 161b"
-generated_at: "2026-12-27T14:22:07.121Z"
+generated_at: "2026-12-27T14:23:29.633Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 610 - Courts defined"
 usc_title: 28
 usc_section: "610"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 610"
-generated_at: "2026-12-27T14:22:12.406Z"
+generated_at: "2026-12-27T14:23:35.250Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 170311 - Service of process"
 usc_title: 36
 usc_section: "170311"
 chapter: 1703
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 170311"
-generated_at: "2026-12-27T14:22:21.784Z"
+generated_at: "2026-12-27T14:23:45.274Z"
 status: "active"
 ---
 

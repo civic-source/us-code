@@ -3,9 +3,9 @@ title: "Section 4318 - Commercial risk assessment targeting and trade alerts"
 usc_title: 19
 usc_section: "4318"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4318"
-generated_at: "2026-12-27T14:22:01.093Z"
+generated_at: "2026-12-27T14:23:23.437Z"
 status: "active"
 ---
 

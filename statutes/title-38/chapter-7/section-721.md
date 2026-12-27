@@ -3,9 +3,9 @@ title: "Section 721 - Recoupment of bonuses or awards paid to employees of Depar
 usc_title: 38
 usc_section: "721"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 721"
-generated_at: "2026-12-27T14:22:23.017Z"
+generated_at: "2026-12-27T14:23:44.451Z"
 status: "active"
 ---
 

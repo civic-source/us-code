@@ -3,9 +3,9 @@ title: "Section 50111 - Issuance of rules"
 usc_title: 34
 usc_section: "50111"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50111"
-generated_at: "2026-12-27T14:22:20.181Z"
+generated_at: "2026-12-27T14:23:40.957Z"
 status: "active"
 ---
 

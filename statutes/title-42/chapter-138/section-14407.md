@@ -3,9 +3,9 @@ title: "Section 14407 - Application to District of Columbia"
 usc_title: 42
 usc_section: "14407"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14407"
-generated_at: "2026-12-27T14:22:36.366Z"
+generated_at: "2026-12-27T14:23:54.271Z"
 status: "active"
 ---
 

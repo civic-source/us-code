@@ -3,9 +3,9 @@ title: "Section 25 - Declaration in lieu of oath"
 usc_title: 35
 usc_section: "25"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 25"
-generated_at: "2026-12-27T14:22:18.148Z"
+generated_at: "2026-12-27T14:23:40.276Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1716 - Presumption of death or detention"
 usc_title: 42
 usc_section: "1716"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1716"
-generated_at: "2026-12-27T14:22:35.411Z"
+generated_at: "2026-12-27T14:23:53.285Z"
 status: "active"
 ---
 

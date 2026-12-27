@@ -3,9 +3,9 @@ title: "Section 9371 - Air University and Space Delta 13: civilian faculty membe
 usc_title: 10
 usc_section: "9371"
 chapter: 947
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9371"
-generated_at: "2026-12-27T14:21:53.830Z"
+generated_at: "2026-12-27T14:23:14.063Z"
 status: "active"
 ---
 

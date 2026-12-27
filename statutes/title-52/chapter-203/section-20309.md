@@ -3,9 +3,9 @@ title: "Section 20309 - Effect on certain other laws"
 usc_title: 52
 usc_section: "20309"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20309"
-generated_at: "2026-12-27T14:22:43.879Z"
+generated_at: "2026-12-27T14:24:02.667Z"
 status: "active"
 ---
 

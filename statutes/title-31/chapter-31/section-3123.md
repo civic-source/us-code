@@ -3,9 +3,9 @@ title: "Section 3123 - Payment of obligations and interest on the public debt"
 usc_title: 31
 usc_section: "3123"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3123"
-generated_at: "2026-12-27T14:22:18.730Z"
+generated_at: "2026-12-27T14:23:42.157Z"
 status: "active"
 ---
 

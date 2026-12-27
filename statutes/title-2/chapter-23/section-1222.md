@@ -3,9 +3,9 @@ title: "Section 1222 - Repealed. Pub. L. 102–392, title III, § 316(b), Oct. 6
 usc_title: 2
 usc_section: "1222"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1222"
-generated_at: "2026-12-27T14:21:45.120Z"
+generated_at: "2026-12-27T14:23:07.341Z"
 status: "repealed"
 ---
 

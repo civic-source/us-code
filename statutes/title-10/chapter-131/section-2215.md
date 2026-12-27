@@ -3,9 +3,9 @@ title: "Section 2215 - Transfer of funds to other departments and agencies: limi
 usc_title: 10
 usc_section: "2215"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2215"
-generated_at: "2026-12-27T14:21:53.278Z"
+generated_at: "2026-12-27T14:23:13.500Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11902 - Authority to make grants"
 usc_title: 42
 usc_section: "11902"
 chapter: 124
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11902"
-generated_at: "2026-12-27T14:22:36.263Z"
+generated_at: "2026-12-27T14:23:54.167Z"
 status: "active"
 ---
 

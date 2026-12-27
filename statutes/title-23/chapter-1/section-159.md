@@ -3,9 +3,9 @@ title: "Section 159 - Revocation or suspension of drivers’ licenses of individ
 usc_title: 23
 usc_section: "159"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 159"
-generated_at: "2026-12-27T14:22:07.678Z"
+generated_at: "2026-12-27T14:23:29.149Z"
 status: "active"
 ---
 

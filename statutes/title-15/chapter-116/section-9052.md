@@ -3,9 +3,9 @@ title: "Section 9052 - Optional temporary relief from current expected credit lo
 usc_title: 15
 usc_section: "9052"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 9052"
-generated_at: "2026-12-27T14:21:58.867Z"
+generated_at: "2026-12-27T14:23:21.123Z"
 status: "active"
 ---
 

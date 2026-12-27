@@ -3,9 +3,9 @@ title: "Section 3614a - Rules to implement subchapter"
 usc_title: 42
 usc_section: "3614a"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3614a"
-generated_at: "2026-12-27T14:22:35.704Z"
+generated_at: "2026-12-27T14:23:53.586Z"
 status: "active"
 ---
 

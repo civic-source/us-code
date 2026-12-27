@@ -3,9 +3,9 @@ title: "Section 30303 - Amount and apportionment of recovery"
 usc_title: 46
 usc_section: "30303"
 chapter: 303
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 30303"
-generated_at: "2026-12-27T14:22:40.237Z"
+generated_at: "2026-12-27T14:24:00.098Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2922h - Repealed. Pub. L. 118–159, div. A, title III, § 315(a
 usc_title: 10
 usc_section: "2922h"
 chapter: 173
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2922h"
-generated_at: "2026-12-27T14:21:53.467Z"
+generated_at: "2026-12-27T14:23:13.692Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11273 - Authorization of appropriations"
 usc_title: 42
 usc_section: "11273"
 chapter: 118
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11273"
-generated_at: "2026-12-27T14:22:36.237Z"
+generated_at: "2026-12-27T14:23:54.142Z"
 status: "active"
 ---
 

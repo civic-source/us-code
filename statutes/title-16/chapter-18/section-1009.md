@@ -3,9 +3,9 @@ title: "Section 1009 - Joint investigations and surveys by Secretary of the Army
 usc_title: 16
 usc_section: "1009"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1009"
-generated_at: "2026-12-27T14:22:05.011Z"
+generated_at: "2026-12-27T14:23:27.178Z"
 status: "active"
 ---
 

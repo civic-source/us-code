@@ -3,9 +3,9 @@ title: "Section 545 - Smuggling goods into the United States"
 usc_title: 18
 usc_section: "545"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 545"
-generated_at: "2026-12-27T14:22:01.658Z"
+generated_at: "2026-12-27T14:23:23.932Z"
 status: "active"
 ---
 

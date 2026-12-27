@@ -3,9 +3,9 @@ title: "Section 1847 - Penalties"
 usc_title: 12
 usc_section: "1847"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1847"
-generated_at: "2026-12-27T14:21:57.028Z"
+generated_at: "2026-12-27T14:23:19.130Z"
 status: "active"
 ---
 

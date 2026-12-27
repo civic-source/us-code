@@ -3,9 +3,9 @@ title: "Section 2943 - Leasing and hiring of quarters; rental of in­adequate ho
 usc_title: 14
 usc_section: "2943"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2943"
-generated_at: "2026-12-27T14:21:55.440Z"
+generated_at: "2026-12-27T14:23:17.850Z"
 status: "active"
 ---
 

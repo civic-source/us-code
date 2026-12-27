@@ -3,9 +3,9 @@ title: "Section 3601 - Administration of tariff-rate quotas"
 usc_title: 19
 usc_section: "3601"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3601"
-generated_at: "2026-12-27T14:22:01.021Z"
+generated_at: "2026-12-27T14:23:23.374Z"
 status: "active"
 ---
 

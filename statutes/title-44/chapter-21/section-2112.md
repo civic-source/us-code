@@ -3,9 +3,9 @@ title: "Section 2112 - Presidential archival depository"
 usc_title: 44
 usc_section: "2112"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2112"
-generated_at: "2026-12-27T14:22:29.502Z"
+generated_at: "2026-12-27T14:23:55.252Z"
 status: "active"
 ---
 

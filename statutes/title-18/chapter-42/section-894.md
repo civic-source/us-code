@@ -3,9 +3,9 @@ title: "Section 894 - Collection of extensions of credit by extortionate means"
 usc_title: 18
 usc_section: "894"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 894"
-generated_at: "2026-12-27T14:22:01.681Z"
+generated_at: "2026-12-27T14:23:23.955Z"
 status: "active"
 ---
 

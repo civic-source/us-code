@@ -3,9 +3,9 @@ title: "Section 16 - Voluntary application and use of adopted standards and impl
 usc_title: 42
 usc_section: "16"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16"
-generated_at: "2026-12-27T14:22:34.551Z"
+generated_at: "2026-12-27T14:23:52.420Z"
 status: "active"
 ---
 

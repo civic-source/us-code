@@ -3,9 +3,9 @@ title: "Section 644 - Repealed. Pub. L. 103–337, div. A, title XVI, § 1622(b)
 usc_title: 10
 usc_section: "644"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 644"
-generated_at: "2026-12-27T14:21:52.948Z"
+generated_at: "2026-12-27T14:23:13.155Z"
 status: "repealed"
 ---
 

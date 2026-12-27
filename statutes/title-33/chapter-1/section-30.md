@@ -3,9 +3,9 @@ title: "Section 30 - Grand River, Missouri, above Brunswick"
 usc_title: 33
 usc_section: "30"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 30"
-generated_at: "2026-12-27T14:22:19.368Z"
+generated_at: "2026-12-27T14:23:41.451Z"
 status: "active"
 ---
 

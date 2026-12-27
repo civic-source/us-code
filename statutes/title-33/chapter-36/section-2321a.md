@@ -3,9 +3,9 @@ title: "Section 2321a - Hydroelectric power project uprating"
 usc_title: 33
 usc_section: "2321a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2321a"
-generated_at: "2026-12-27T14:22:19.601Z"
+generated_at: "2026-12-27T14:23:41.675Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1153 - Prohibition on overhaul, repair, and maintenance of Coast
 usc_title: 14
 usc_section: "1153"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1153"
-generated_at: "2026-12-27T14:21:55.406Z"
+generated_at: "2026-12-27T14:23:17.818Z"
 status: "active"
 ---
 

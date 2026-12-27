@@ -3,9 +3,9 @@ title: "Section 12321 - Confidentiality of abused person’s address"
 usc_title: 34
 usc_section: "12321"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12321"
-generated_at: "2026-12-27T14:22:20.108Z"
+generated_at: "2026-12-27T14:23:40.882Z"
 status: "active"
 ---
 

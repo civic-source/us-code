@@ -3,9 +3,9 @@ title: "Section 7285 - Practice and registration fees"
 usc_title: 38
 usc_section: "7285"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7285"
-generated_at: "2026-12-27T14:22:23.341Z"
+generated_at: "2026-12-27T14:23:44.765Z"
 status: "active"
 ---
 

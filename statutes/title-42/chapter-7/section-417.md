@@ -3,9 +3,9 @@ title: "Section 417 - Benefits for veterans"
 usc_title: 42
 usc_section: "417"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 417"
-generated_at: "2026-12-27T14:22:34.630Z"
+generated_at: "2026-12-27T14:23:52.500Z"
 status: "active"
 ---
 

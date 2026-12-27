@@ -3,9 +3,9 @@ title: "Section 956 - Deserters, prisoners, members absent without leave: expens
 usc_title: 10
 usc_section: "956"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 956"
-generated_at: "2026-12-27T14:21:53.026Z"
+generated_at: "2026-12-27T14:23:13.235Z"
 status: "active"
 ---
 

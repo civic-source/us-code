@@ -3,9 +3,9 @@ title: "Section 355 - Purchase and sale of obligations of National, State, and m
 usc_title: 12
 usc_section: "355"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 355"
-generated_at: "2026-12-27T14:21:56.739Z"
+generated_at: "2026-12-27T14:23:18.836Z"
 status: "active"
 ---
 

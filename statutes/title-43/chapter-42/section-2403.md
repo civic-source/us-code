@@ -3,9 +3,9 @@ title: "Section 2403 - Rural water programs assessment"
 usc_title: 43
 usc_section: "2403"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2403"
-generated_at: "2026-12-27T14:22:29.083Z"
+generated_at: "2026-12-27T14:23:55.853Z"
 status: "active"
 ---
 

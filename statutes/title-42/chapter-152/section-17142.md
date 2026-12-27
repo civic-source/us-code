@@ -3,9 +3,9 @@ title: "Section 17142 - Procurement and acquisition of alternative fuels"
 usc_title: 42
 usc_section: "17142"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17142"
-generated_at: "2026-12-27T14:22:36.451Z"
+generated_at: "2026-12-27T14:23:54.355Z"
 status: "active"
 ---
 

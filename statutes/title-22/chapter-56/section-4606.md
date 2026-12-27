@@ -3,9 +3,9 @@ title: "Section 4606 - Officers and employees"
 usc_title: 22
 usc_section: "4606"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4606"
-generated_at: "2026-12-27T14:22:10.198Z"
+generated_at: "2026-12-27T14:23:31.592Z"
 status: "active"
 ---
 

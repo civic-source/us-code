@@ -3,9 +3,9 @@ title: "Section 103 - Special provisions relating to marriages"
 usc_title: 38
 usc_section: "103"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 103"
-generated_at: "2026-12-27T14:22:22.980Z"
+generated_at: "2026-12-27T14:23:44.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 383 - Special limitations on certain excess credits, etc."
 usc_title: 26
 usc_section: "383"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 383"
-generated_at: "2026-12-27T14:22:16.016Z"
+generated_at: "2026-12-27T14:23:37.940Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9233 - Requirement of exemplary conduct"
 usc_title: 10
 usc_section: "9233"
 chapter: 925
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9233"
-generated_at: "2026-12-27T14:21:53.819Z"
+generated_at: "2026-12-27T14:23:14.054Z"
 status: "active"
 ---
 

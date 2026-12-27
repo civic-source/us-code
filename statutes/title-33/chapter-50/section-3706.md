@@ -3,9 +3,9 @@ title: "Section 3706 - NSF ocean acidification activities"
 usc_title: 33
 usc_section: "3706"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3706"
-generated_at: "2026-12-27T14:22:19.651Z"
+generated_at: "2026-12-27T14:23:41.724Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40701 - Organization"
 usc_title: 36
 usc_section: "40701"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40701"
-generated_at: "2026-12-27T14:22:21.716Z"
+generated_at: "2026-12-27T14:23:45.206Z"
 status: "active"
 ---
 

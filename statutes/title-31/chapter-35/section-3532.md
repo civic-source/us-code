@@ -3,9 +3,9 @@ title: "Section 3532 - Notification of account deficiencies"
 usc_title: 31
 usc_section: "3532"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3532"
-generated_at: "2026-12-27T14:22:18.752Z"
+generated_at: "2026-12-27T14:23:42.177Z"
 status: "active"
 ---
 

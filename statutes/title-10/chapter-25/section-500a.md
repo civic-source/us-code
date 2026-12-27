@@ -3,9 +3,9 @@ title: "Section 500a - Guidance on electromagnetic spectrum operations mission a
 usc_title: 10
 usc_section: "500a"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 500a"
-generated_at: "2026-12-27T14:21:52.912Z"
+generated_at: "2026-12-27T14:23:13.113Z"
 status: "active"
 ---
 

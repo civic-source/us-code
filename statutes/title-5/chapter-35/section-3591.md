@@ -3,9 +3,9 @@ title: "Section 3591 - Definitions"
 usc_title: 5
 usc_section: "3591"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3591"
-generated_at: "2026-12-27T14:21:46.178Z"
+generated_at: "2026-12-27T14:23:08.376Z"
 status: "active"
 ---
 

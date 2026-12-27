@@ -3,9 +3,9 @@ title: "Section 225b - Development of plan for mental health system for the Dist
 usc_title: 24
 usc_section: "225b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 225b"
-generated_at: "2026-12-27T14:22:06.648Z"
+generated_at: "2026-12-27T14:23:28.809Z"
 status: "active"
 ---
 

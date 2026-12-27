@@ -3,9 +3,9 @@ title: "Section 80a - Repealed. Apr. 24, 1944, ch. 177, § 4, 58 Stat. 215"
 usc_title: 43
 usc_section: "80a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 80a"
-generated_at: "2026-12-27T14:22:28.908Z"
+generated_at: "2026-12-27T14:23:55.684Z"
 status: "repealed"
 ---
 

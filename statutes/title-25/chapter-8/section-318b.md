@@ -3,9 +3,9 @@ title: "Section 318b - Repealed. Pub. L. 85–767, § 2[19], [23], Aug. 27, 1958
 usc_title: 25
 usc_section: "318b"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 318b"
-generated_at: "2026-12-27T14:22:07.129Z"
+generated_at: "2026-12-27T14:23:29.640Z"
 status: "repealed"
 ---
 

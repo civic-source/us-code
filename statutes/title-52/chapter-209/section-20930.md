@@ -3,9 +3,9 @@ title: "Section 20930 - Authorization of appropriations"
 usc_title: 52
 usc_section: "20930"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20930"
-generated_at: "2026-12-27T14:22:43.883Z"
+generated_at: "2026-12-27T14:24:02.674Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1108 - Preparation and submission of appropriations requests to 
 usc_title: 31
 usc_section: "1108"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1108"
-generated_at: "2026-12-27T14:22:18.693Z"
+generated_at: "2026-12-27T14:23:42.122Z"
 status: "active"
 ---
 

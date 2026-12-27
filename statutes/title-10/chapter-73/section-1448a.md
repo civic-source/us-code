@@ -3,9 +3,9 @@ title: "Section 1448a - Election to discontinue participation: one-year opportun
 usc_title: 10
 usc_section: "1448a"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1448a"
-generated_at: "2026-12-27T14:21:53.171Z"
+generated_at: "2026-12-27T14:23:13.389Z"
 status: "active"
 ---
 

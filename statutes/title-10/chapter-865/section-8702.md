@@ -3,9 +3,9 @@ title: "Section 8702 - Acquisition and transfer of vessels and equipment"
 usc_title: 10
 usc_section: "8702"
 chapter: 865
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8702"
-generated_at: "2026-12-27T14:21:53.775Z"
+generated_at: "2026-12-27T14:23:14.005Z"
 status: "active"
 ---
 

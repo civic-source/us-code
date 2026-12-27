@@ -3,9 +3,9 @@ title: "Section 1758b - Local school wellness policy"
 usc_title: 42
 usc_section: "1758b"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1758b"
-generated_at: "2026-12-27T14:22:35.421Z"
+generated_at: "2026-12-27T14:23:53.298Z"
 status: "active"
 ---
 

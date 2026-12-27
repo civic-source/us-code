@@ -3,9 +3,9 @@ title: "Section 3315 - Registers; preference eligibles furloughed or separated"
 usc_title: 5
 usc_section: "3315"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3315"
-generated_at: "2026-12-27T14:21:46.157Z"
+generated_at: "2026-12-27T14:23:08.357Z"
 status: "active"
 ---
 

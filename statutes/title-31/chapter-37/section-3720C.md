@@ -3,9 +3,9 @@ title: "Section 3720C - Debt Collection Improvement Account"
 usc_title: 31
 usc_section: "3720C"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3720C"
-generated_at: "2026-12-27T14:22:18.763Z"
+generated_at: "2026-12-27T14:23:42.191Z"
 status: "active"
 ---
 

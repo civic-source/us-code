@@ -3,9 +3,9 @@ title: "Section 1677n - Antidumping petitions by third countries"
 usc_title: 19
 usc_section: "1677n"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1677n"
-generated_at: "2026-12-27T14:22:00.895Z"
+generated_at: "2026-12-27T14:23:23.242Z"
 status: "active"
 ---
 

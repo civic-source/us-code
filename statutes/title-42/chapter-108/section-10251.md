@@ -3,9 +3,9 @@ title: "Section 10251 - Authorization of appropriations"
 usc_title: 42
 usc_section: "10251"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10251"
-generated_at: "2026-12-27T14:22:36.211Z"
+generated_at: "2026-12-27T14:23:54.115Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 430 - Adjustment of contribution and benefit base"
 usc_title: 42
 usc_section: "430"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 430"
-generated_at: "2026-12-27T14:22:34.651Z"
+generated_at: "2026-12-27T14:23:52.521Z"
 status: "active"
 ---
 

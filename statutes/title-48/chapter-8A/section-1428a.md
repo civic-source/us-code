@@ -3,9 +3,9 @@ title: "Section 1428a - Submission of plan for use of funds; contents of plan; t
 usc_title: 48
 usc_section: "1428a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1428a"
-generated_at: "2026-12-27T14:22:39.659Z"
+generated_at: "2026-12-27T14:23:57.744Z"
 status: "active"
 ---
 

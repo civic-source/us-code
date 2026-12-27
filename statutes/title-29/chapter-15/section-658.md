@@ -3,9 +3,9 @@ title: "Section 658 - Citations"
 usc_title: 29
 usc_section: "658"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 658"
-generated_at: "2026-12-27T14:22:13.231Z"
+generated_at: "2026-12-27T14:23:34.608Z"
 status: "active"
 ---
 

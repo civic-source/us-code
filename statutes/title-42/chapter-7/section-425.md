@@ -3,9 +3,9 @@ title: "Section 425 - Additional rules relating to benefits based on disability"
 usc_title: 42
 usc_section: "425"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 425"
-generated_at: "2026-12-27T14:22:34.646Z"
+generated_at: "2026-12-27T14:23:52.516Z"
 status: "active"
 ---
 

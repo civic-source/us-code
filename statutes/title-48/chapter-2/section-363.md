@@ -3,9 +3,9 @@ title: "Section 363 - Repealed. June 14, 1926, ch. 578, § 5, as added June 4, 1
 usc_title: 48
 usc_section: "363"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 363"
-generated_at: "2026-12-27T14:22:39.628Z"
+generated_at: "2026-12-27T14:23:57.713Z"
 status: "repealed"
 ---
 

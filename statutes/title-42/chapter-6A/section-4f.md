@@ -3,9 +3,9 @@ title: "Section 4f - Research relating to preterm labor and delivery and the car
 usc_title: 42
 usc_section: "4f"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4f"
-generated_at: "2026-12-27T14:22:34.025Z"
+generated_at: "2026-12-27T14:23:52.022Z"
 status: "active"
 ---
 

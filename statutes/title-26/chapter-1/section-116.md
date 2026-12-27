@@ -3,9 +3,9 @@ title: "Section 116 - Repealed. Pub. L. 99–514, title VI, § 612(a), Oct. 22, 
 usc_title: 26
 usc_section: "116"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 116"
-generated_at: "2026-12-27T14:22:15.829Z"
+generated_at: "2026-12-27T14:23:37.760Z"
 status: "repealed"
 ---
 

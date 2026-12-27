@@ -3,9 +3,9 @@ title: "Section 618b - Reduction of payments and transfers where revenue is insu
 usc_title: 43
 usc_section: "618b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 618b"
-generated_at: "2026-12-27T14:22:28.970Z"
+generated_at: "2026-12-27T14:23:55.744Z"
 status: "active"
 ---
 

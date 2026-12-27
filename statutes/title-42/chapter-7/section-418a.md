@@ -3,9 +3,9 @@ title: "Section 418a - Voluntary agreements for coverage of Indian tribal counci
 usc_title: 42
 usc_section: "418a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 418a"
-generated_at: "2026-12-27T14:22:34.636Z"
+generated_at: "2026-12-27T14:23:52.506Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2143 - Regular lieutenants; separation for failure of selection 
 usc_title: 14
 usc_section: "2143"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2143"
-generated_at: "2026-12-27T14:21:55.418Z"
+generated_at: "2026-12-27T14:23:17.829Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8262d - Energy audit teams"
 usc_title: 42
 usc_section: "8262d"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8262d"
-generated_at: "2026-12-27T14:22:36.109Z"
+generated_at: "2026-12-27T14:23:54.012Z"
 status: "active"
 ---
 

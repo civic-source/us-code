@@ -3,9 +3,9 @@ title: "Section 278a - Annual report to Congress; examination of books and accou
 usc_title: 22
 usc_section: "278a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 278a"
-generated_at: "2026-12-27T14:22:09.795Z"
+generated_at: "2026-12-27T14:23:31.146Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 617c - Condition precedent to taking effect of provisions"
 usc_title: 43
 usc_section: "617c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 617c"
-generated_at: "2026-12-27T14:22:28.968Z"
+generated_at: "2026-12-27T14:23:55.742Z"
 status: "active"
 ---
 

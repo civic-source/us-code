@@ -3,9 +3,9 @@ title: "Section 397 - Advances by Government for completion of projects initiate
 usc_title: 43
 usc_section: "397"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 397"
-generated_at: "2026-12-27T14:22:28.941Z"
+generated_at: "2026-12-27T14:23:55.717Z"
 status: "active"
 ---
 

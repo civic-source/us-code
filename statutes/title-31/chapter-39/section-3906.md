@@ -3,9 +3,9 @@ title: "Section 3906 - Repealed. Pub. L. 105–362, title XIII, § 1301(c)(1), N
 usc_title: 31
 usc_section: "3906"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3906"
-generated_at: "2026-12-27T14:22:18.777Z"
+generated_at: "2026-12-27T14:23:42.202Z"
 status: "repealed"
 ---
 

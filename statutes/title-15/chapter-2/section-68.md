@@ -3,9 +3,9 @@ title: "Section 68 - Definitions"
 usc_title: 15
 usc_section: "68"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 68"
-generated_at: "2026-12-27T14:21:58.303Z"
+generated_at: "2026-12-27T14:23:20.517Z"
 status: "active"
 ---
 

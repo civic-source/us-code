@@ -3,9 +3,9 @@ title: "Section 2508 - Emergency leave retention authority"
 usc_title: 14
 usc_section: "2508"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2508"
-generated_at: "2026-12-27T14:21:55.425Z"
+generated_at: "2026-12-27T14:23:17.839Z"
 status: "active"
 ---
 

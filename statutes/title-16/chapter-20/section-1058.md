@@ -3,9 +3,9 @@ title: "Section 1058 - Limitation on appropriations and expenditures; charges fo
 usc_title: 16
 usc_section: "1058"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1058"
-generated_at: "2026-12-27T14:22:05.014Z"
+generated_at: "2026-12-27T14:23:27.181Z"
 status: "active"
 ---
 

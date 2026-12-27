@@ -3,9 +3,9 @@ title: "Section 6306 - Transportation statistical collection, analysis, and diss
 usc_title: 49
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 6306"
-generated_at: "2026-12-27T14:22:41.589Z"
+generated_at: "2026-12-27T14:23:59.108Z"
 status: "active"
 ---
 

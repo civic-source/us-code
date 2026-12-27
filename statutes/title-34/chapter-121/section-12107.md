@@ -3,9 +3,9 @@ title: "Section 12107 - Accountability"
 usc_title: 34
 usc_section: "12107"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 12107"
-generated_at: "2026-12-27T14:22:20.099Z"
+generated_at: "2026-12-27T14:23:40.873Z"
 status: "active"
 ---
 

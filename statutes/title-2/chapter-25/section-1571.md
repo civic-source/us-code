@@ -3,9 +3,9 @@ title: "Section 1571 - Judicial review"
 usc_title: 2
 usc_section: "1571"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1571"
-generated_at: "2026-12-27T14:21:45.134Z"
+generated_at: "2026-12-27T14:23:07.356Z"
 status: "active"
 ---
 

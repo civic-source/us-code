@@ -3,9 +3,9 @@ title: "Section 16 - Employment by Federal Government"
 usc_title: 42
 usc_section: "16"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16"
-generated_at: "2026-12-27T14:22:35.524Z"
+generated_at: "2026-12-27T14:23:53.400Z"
 status: "active"
 ---
 

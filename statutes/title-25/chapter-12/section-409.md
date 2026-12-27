@@ -3,9 +3,9 @@ title: "Section 409 - Sale of lands within reclamation projects"
 usc_title: 25
 usc_section: "409"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 409"
-generated_at: "2026-12-27T14:22:07.142Z"
+generated_at: "2026-12-27T14:23:29.658Z"
 status: "active"
 ---
 

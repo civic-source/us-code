@@ -3,9 +3,9 @@ title: "Section 7106 - Delegation of supervision of assistance"
 usc_title: 31
 usc_section: "7106"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7106"
-generated_at: "2026-12-27T14:22:18.838Z"
+generated_at: "2026-12-27T14:23:42.268Z"
 status: "active"
 ---
 

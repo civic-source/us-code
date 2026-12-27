@@ -3,9 +3,9 @@ title: "Section 701 - Members of the Army, Navy, Air Force, Marine Corps, and Sp
 usc_title: 37
 usc_section: "701"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 701"
-generated_at: "2026-12-27T14:22:22.106Z"
+generated_at: "2026-12-27T14:23:43.644Z"
 status: "active"
 ---
 

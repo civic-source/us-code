@@ -3,9 +3,9 @@ title: "Section 315k - Cooperation with governmental departments; coordination o
 usc_title: 43
 usc_section: "315k"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 315k"
-generated_at: "2026-12-27T14:22:28.921Z"
+generated_at: "2026-12-27T14:23:55.693Z"
 status: "active"
 ---
 

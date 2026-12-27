@@ -3,9 +3,9 @@ title: "Section 457 - Deferred compensation plans of State and local governments
 usc_title: 26
 usc_section: "457"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 457"
-generated_at: "2026-12-27T14:22:16.130Z"
+generated_at: "2026-12-27T14:23:38.047Z"
 status: "active"
 ---
 

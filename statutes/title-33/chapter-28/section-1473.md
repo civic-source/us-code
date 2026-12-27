@@ -3,9 +3,9 @@ title: "Section 1473 - Consultations and determinations respecting creation of h
 usc_title: 33
 usc_section: "1473"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1473"
-generated_at: "2026-12-27T14:22:19.551Z"
+generated_at: "2026-12-27T14:23:41.623Z"
 status: "active"
 ---
 

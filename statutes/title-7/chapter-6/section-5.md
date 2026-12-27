@@ -3,9 +3,9 @@ title: "Section 5 - Minimum requirements for training of maintenance applicators
 usc_title: 7
 usc_section: "5"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-12-27T14:21:49.215Z"
+generated_at: "2026-12-27T14:23:15.506Z"
 status: "active"
 ---
 

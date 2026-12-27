@@ -3,9 +3,9 @@ title: "Section 1184a - Philippine Traders as nonimmigrants"
 usc_title: 8
 usc_section: "1184a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1184a"
-generated_at: "2026-12-27T14:21:50.383Z"
+generated_at: "2026-12-27T14:23:10.209Z"
 status: "active"
 ---
 

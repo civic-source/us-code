@@ -3,9 +3,9 @@ title: "Section 2312 - Contingency Contracting Corps"
 usc_title: 41
 usc_section: "2312"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2312"
-generated_at: "2026-12-27T14:22:28.295Z"
+generated_at: "2026-12-27T14:23:54.672Z"
 status: "active"
 ---
 

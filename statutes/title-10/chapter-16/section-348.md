@@ -3,9 +3,9 @@ title: "Section 348 - Aviation Leadership Program"
 usc_title: 10
 usc_section: "348"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 348"
-generated_at: "2026-12-27T14:21:52.882Z"
+generated_at: "2026-12-27T14:23:13.081Z"
 status: "active"
 ---
 

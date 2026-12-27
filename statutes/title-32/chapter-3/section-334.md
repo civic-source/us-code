@@ -3,9 +3,9 @@ title: "Section 334 - Repealed. Pub. L. 97–124, § 3, Dec. 29, 1981, 95 Stat. 
 usc_title: 32
 usc_section: "334"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 334"
-generated_at: "2026-12-27T14:22:18.276Z"
+generated_at: "2026-12-27T14:23:40.417Z"
 status: "repealed"
 ---
 

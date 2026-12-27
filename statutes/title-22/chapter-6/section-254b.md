@@ -3,9 +3,9 @@ title: "Section 254b - Privileges and immunities of mission of nonparty to Vienn
 usc_title: 22
 usc_section: "254b"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 254b"
-generated_at: "2026-12-27T14:22:09.766Z"
+generated_at: "2026-12-27T14:23:31.112Z"
 status: "active"
 ---
 

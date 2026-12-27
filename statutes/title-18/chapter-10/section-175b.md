@@ -3,9 +3,9 @@ title: "Section 175b - Possession by restricted persons"
 usc_title: 18
 usc_section: "175b"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 175b"
-generated_at: "2026-12-27T14:22:01.631Z"
+generated_at: "2026-12-27T14:23:23.904Z"
 status: "active"
 ---
 

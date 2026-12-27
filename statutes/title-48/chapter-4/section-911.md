@@ -3,9 +3,9 @@ title: "Section 911 - Legislative authorization to create authorities"
 usc_title: 48
 usc_section: "911"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 911"
-generated_at: "2026-12-27T14:22:39.639Z"
+generated_at: "2026-12-27T14:23:57.729Z"
 status: "active"
 ---
 

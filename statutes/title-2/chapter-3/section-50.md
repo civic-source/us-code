@@ -3,9 +3,9 @@ title: "Section 50 - Transferred"
 usc_title: 2
 usc_section: "50"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 50"
-generated_at: "2026-12-27T14:21:45.035Z"
+generated_at: "2026-12-27T14:23:07.249Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 411 - Repealed. Pub. L. 86–613, § 19, formerly § 18, July 12
 usc_title: 15
 usc_section: "411"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 411"
-generated_at: "2026-12-27T14:21:58.448Z"
+generated_at: "2026-12-27T14:23:20.681Z"
 status: "repealed"
 ---
 

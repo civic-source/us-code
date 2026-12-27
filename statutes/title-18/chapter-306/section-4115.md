@@ -3,9 +3,9 @@ title: "Section 4115 - Execution of sentences imposing an obligation to make res
 usc_title: 18
 usc_section: "4115"
 chapter: 306
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4115"
-generated_at: "2026-12-27T14:22:01.868Z"
+generated_at: "2026-12-27T14:23:24.149Z"
 status: "active"
 ---
 

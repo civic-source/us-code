@@ -3,9 +3,9 @@ title: "Section 161 - Effect of partial invalidity of chapter"
 usc_title: 45
 usc_section: "161"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 161"
-generated_at: "2026-12-27T14:22:29.215Z"
+generated_at: "2026-12-27T14:23:54.847Z"
 status: "active"
 ---
 

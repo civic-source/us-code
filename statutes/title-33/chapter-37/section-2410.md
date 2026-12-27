@@ -3,9 +3,9 @@ title: "Section 2410 - Repealed. Pub. L. 111–281, title X, § 1048, Oct. 15, 2
 usc_title: 33
 usc_section: "2410"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2410"
-generated_at: "2026-12-27T14:22:19.618Z"
+generated_at: "2026-12-27T14:23:41.691Z"
 status: "repealed"
 ---
 

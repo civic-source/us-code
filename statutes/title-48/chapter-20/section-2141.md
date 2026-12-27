@@ -3,9 +3,9 @@ title: "Section 2141 - Approval of Fiscal Plans"
 usc_title: 48
 usc_section: "2141"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 2141"
-generated_at: "2026-12-27T14:22:39.738Z"
+generated_at: "2026-12-27T14:23:57.823Z"
 status: "active"
 ---
 

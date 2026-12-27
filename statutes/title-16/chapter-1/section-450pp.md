@@ -3,9 +3,9 @@ title: "Section 450pp - Roger Williams National Memorial; acquisition of site"
 usc_title: 16
 usc_section: "450pp"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 450pp"
-generated_at: "2026-12-27T14:22:04.748Z"
+generated_at: "2026-12-27T14:23:26.920Z"
 status: "active"
 ---
 

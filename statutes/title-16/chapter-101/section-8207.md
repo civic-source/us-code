@@ -3,9 +3,9 @@ title: "Section 8207 - Coordination with States and Indian Tribes"
 usc_title: 16
 usc_section: "8207"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 8207"
-generated_at: "2026-12-27T14:22:05.334Z"
+generated_at: "2026-12-27T14:23:27.484Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1601a - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, e
 usc_title: 19
 usc_section: "1601a"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1601a"
-generated_at: "2026-12-27T14:22:00.865Z"
+generated_at: "2026-12-27T14:23:23.210Z"
 status: "repealed"
 ---
 

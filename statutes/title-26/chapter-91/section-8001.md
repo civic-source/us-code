@@ -3,9 +3,9 @@ title: "Section 8001 - Authorization"
 usc_title: 26
 usc_section: "8001"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 8001"
-generated_at: "2026-12-27T14:22:16.858Z"
+generated_at: "2026-12-27T14:23:38.754Z"
 status: "active"
 ---
 

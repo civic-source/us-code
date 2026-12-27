@@ -3,9 +3,9 @@ title: "Section 2709 - Termination or suspension of orders"
 usc_title: 7
 usc_section: "2709"
 chapter: 60
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2709"
-generated_at: "2026-12-27T14:21:49.552Z"
+generated_at: "2026-12-27T14:23:15.846Z"
 status: "active"
 ---
 

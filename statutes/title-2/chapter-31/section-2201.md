@@ -3,9 +3,9 @@ title: "Section 2201 - Designation of facility as Capitol Visitor Center; purpos
 usc_title: 2
 usc_section: "2201"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2201"
-generated_at: "2026-12-27T14:21:45.171Z"
+generated_at: "2026-12-27T14:23:07.393Z"
 status: "active"
 ---
 

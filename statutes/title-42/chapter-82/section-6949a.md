@@ -3,9 +3,9 @@ title: "Section 6949a - Adequacy of certain guidelines and criteria"
 usc_title: 42
 usc_section: "6949a"
 chapter: 82
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6949a"
-generated_at: "2026-12-27T14:22:35.972Z"
+generated_at: "2026-12-27T14:23:53.860Z"
 status: "active"
 ---
 

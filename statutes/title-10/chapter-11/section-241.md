@@ -3,9 +3,9 @@ title: "Section 241 - Reference to chapters 1003, 1005, and 1007"
 usc_title: 10
 usc_section: "241"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 241"
-generated_at: "2026-12-27T14:21:52.862Z"
+generated_at: "2026-12-27T14:23:13.060Z"
 status: "active"
 ---
 

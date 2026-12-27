@@ -3,9 +3,9 @@ title: "Section 2345 - Export control programs"
 usc_title: 50
 usc_section: "2345"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2345"
-generated_at: "2026-12-27T14:22:38.750Z"
+generated_at: "2026-12-27T14:24:01.034Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9102 - Standards for tank vessels of the United States"
 usc_title: 46
 usc_section: "9102"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 9102"
-generated_at: "2026-12-27T14:22:40.205Z"
+generated_at: "2026-12-27T14:24:00.069Z"
 status: "active"
 ---
 

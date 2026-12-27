@@ -3,9 +3,9 @@ title: "Section 2996d - Officers and employees"
 usc_title: 42
 usc_section: "2996d"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2996d"
-generated_at: "2026-12-27T14:22:35.622Z"
+generated_at: "2026-12-27T14:23:53.500Z"
 status: "active"
 ---
 

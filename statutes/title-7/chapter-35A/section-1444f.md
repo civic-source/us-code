@@ -3,9 +3,9 @@ title: "Section 1444f - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(C), A
 usc_title: 7
 usc_section: "1444f"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1444f"
-generated_at: "2026-12-27T14:21:49.346Z"
+generated_at: "2026-12-27T14:23:15.638Z"
 status: "repealed"
 ---
 

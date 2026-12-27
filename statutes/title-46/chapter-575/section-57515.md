@@ -3,9 +3,9 @@ title: "Section 57515 - Awarding of charters"
 usc_title: 46
 usc_section: "57515"
 chapter: 575
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 57515"
-generated_at: "2026-12-27T14:22:40.341Z"
+generated_at: "2026-12-27T14:24:00.208Z"
 status: "active"
 ---
 

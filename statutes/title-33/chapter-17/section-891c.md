@@ -3,9 +3,9 @@ title: "Section 891c - Design of NOAA vessels"
 usc_title: 33
 usc_section: "891c"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 891c"
-generated_at: "2026-12-27T14:22:19.444Z"
+generated_at: "2026-12-27T14:23:41.530Z"
 status: "active"
 ---
 

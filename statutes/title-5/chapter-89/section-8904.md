@@ -3,9 +3,9 @@ title: "Section 8904 - Types of benefits"
 usc_title: 5
 usc_section: "8904"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8904"
-generated_at: "2026-12-27T14:21:46.442Z"
+generated_at: "2026-12-27T14:23:08.649Z"
 status: "active"
 ---
 

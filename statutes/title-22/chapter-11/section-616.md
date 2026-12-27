@@ -3,9 +3,9 @@ title: "Section 616 - Public examination of official records; transmittal of rec
 usc_title: 22
 usc_section: "616"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 616"
-generated_at: "2026-12-27T14:22:09.844Z"
+generated_at: "2026-12-27T14:23:31.205Z"
 status: "active"
 ---
 

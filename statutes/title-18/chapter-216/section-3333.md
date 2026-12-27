@@ -3,9 +3,9 @@ title: "Section 3333 - Reports"
 usc_title: 18
 usc_section: "3333"
 chapter: 216
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3333"
-generated_at: "2026-12-27T14:22:01.830Z"
+generated_at: "2026-12-27T14:23:24.109Z"
 status: "active"
 ---
 

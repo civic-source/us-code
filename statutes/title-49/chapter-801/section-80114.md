@@ -3,9 +3,9 @@ title: "Section 80114 - Lost, stolen, and destroyed negotiable bills"
 usc_title: 49
 usc_section: "80114"
 chapter: 801
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 80114"
-generated_at: "2026-12-27T14:22:42.080Z"
+generated_at: "2026-12-27T14:23:59.603Z"
 status: "active"
 ---
 

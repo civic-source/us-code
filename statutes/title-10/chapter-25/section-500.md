@@ -3,9 +3,9 @@ title: "Section 500 - Electromagnetic Spectrum Operations Executive Committee"
 usc_title: 10
 usc_section: "500"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 500"
-generated_at: "2026-12-27T14:21:52.912Z"
+generated_at: "2026-12-27T14:23:13.112Z"
 status: "active"
 ---
 

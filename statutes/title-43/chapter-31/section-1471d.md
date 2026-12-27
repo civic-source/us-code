@@ -3,9 +3,9 @@ title: "Section 1471d - Availability of appropriations for transportation, repri
 usc_title: 43
 usc_section: "1471d"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1471d"
-generated_at: "2026-12-27T14:22:29.019Z"
+generated_at: "2026-12-27T14:23:55.791Z"
 status: "active"
 ---
 

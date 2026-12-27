@@ -3,9 +3,9 @@ title: "Section 7432 - Clean heavy-duty vehicles"
 usc_title: 42
 usc_section: "7432"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7432"
-generated_at: "2026-12-27T14:22:36.037Z"
+generated_at: "2026-12-27T14:23:53.939Z"
 status: "active"
 ---
 

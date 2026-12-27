@@ -3,9 +3,9 @@ title: "Section 12105 - Issuance of documentation"
 usc_title: 46
 usc_section: "12105"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12105"
-generated_at: "2026-12-27T14:22:40.218Z"
+generated_at: "2026-12-27T14:24:00.081Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4502 - Payment"
 usc_title: 41
 usc_section: "4502"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 4502"
-generated_at: "2026-12-27T14:22:28.310Z"
+generated_at: "2026-12-27T14:23:54.693Z"
 status: "active"
 ---
 

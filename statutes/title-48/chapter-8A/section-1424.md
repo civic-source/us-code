@@ -3,9 +3,9 @@ title: "Section 1424 - District Court of Guam; local courts; jurisdiction"
 usc_title: 48
 usc_section: "1424"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1424"
-generated_at: "2026-12-27T14:22:39.657Z"
+generated_at: "2026-12-27T14:23:57.743Z"
 status: "active"
 ---
 

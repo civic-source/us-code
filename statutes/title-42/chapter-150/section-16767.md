@@ -3,9 +3,9 @@ title: "Section 16767 - Repealed or Omitted"
 usc_title: 42
 usc_section: "16767"
 chapter: 150
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16767"
-generated_at: "2026-12-27T14:22:36.437Z"
+generated_at: "2026-12-27T14:23:54.343Z"
 status: "repealed"
 ---
 

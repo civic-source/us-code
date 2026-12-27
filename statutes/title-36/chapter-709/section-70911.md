@@ -3,9 +3,9 @@ title: "Section 70911 - Records and inspection"
 usc_title: 36
 usc_section: "70911"
 chapter: 709
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70911"
-generated_at: "2026-12-27T14:22:21.734Z"
+generated_at: "2026-12-27T14:23:45.220Z"
 status: "active"
 ---
 

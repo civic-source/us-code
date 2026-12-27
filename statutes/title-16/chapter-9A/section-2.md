@@ -3,9 +3,9 @@ title: "Section 2 - Establishment of fish hatchery in Montana"
 usc_title: 16
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-12-27T14:22:04.948Z"
+generated_at: "2026-12-27T14:23:27.114Z"
 status: "active"
 ---
 

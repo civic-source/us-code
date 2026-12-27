@@ -3,9 +3,9 @@ title: "Section 346 - Consolidation and co-location of offices"
 usc_title: 6
 usc_section: "346"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 346"
-generated_at: "2026-12-27T14:21:47.970Z"
+generated_at: "2026-12-27T14:23:10.610Z"
 status: "active"
 ---
 

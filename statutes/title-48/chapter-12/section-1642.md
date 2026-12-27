@@ -3,9 +3,9 @@ title: "Section 1642 - Use of certain proceeds for expenditure; income tax oblig
 usc_title: 48
 usc_section: "1642"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1642"
-generated_at: "2026-12-27T14:22:39.670Z"
+generated_at: "2026-12-27T14:23:57.755Z"
 status: "active"
 ---
 

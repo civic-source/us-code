@@ -3,9 +3,9 @@ title: "Section 2112 - Authority to change working hours"
 usc_title: 46
 usc_section: "2112"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 2112"
-generated_at: "2026-12-27T14:22:40.157Z"
+generated_at: "2026-12-27T14:24:00.017Z"
 status: "active"
 ---
 

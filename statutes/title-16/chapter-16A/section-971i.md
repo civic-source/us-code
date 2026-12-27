@@ -3,9 +3,9 @@ title: "Section 971i - Research on Atlantic highly migratory species"
 usc_title: 16
 usc_section: "971i"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 971i"
-generated_at: "2026-12-27T14:22:05.006Z"
+generated_at: "2026-12-27T14:23:27.173Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2607 - Prohibition against kickbacks and unearned fees"
 usc_title: 12
 usc_section: "2607"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2607"
-generated_at: "2026-12-27T14:21:57.077Z"
+generated_at: "2026-12-27T14:23:19.180Z"
 status: "active"
 ---
 

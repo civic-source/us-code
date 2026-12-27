@@ -3,9 +3,9 @@ title: "Section 3505 - Savings provisions"
 usc_title: 20
 usc_section: "3505"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3505"
-generated_at: "2026-12-27T14:22:03.232Z"
+generated_at: "2026-12-27T14:23:25.392Z"
 status: "active"
 ---
 

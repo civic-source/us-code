@@ -3,9 +3,9 @@ title: "Section 1976 - Injunctive relief for persons against threatened loss or 
 usc_title: 12
 usc_section: "1976"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1976"
-generated_at: "2026-12-27T14:21:57.035Z"
+generated_at: "2026-12-27T14:23:19.137Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 673d - Restoration and conservation of elk in California"
 usc_title: 16
 usc_section: "673d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 673d"
-generated_at: "2026-12-27T14:22:04.917Z"
+generated_at: "2026-12-27T14:23:27.085Z"
 status: "active"
 ---
 

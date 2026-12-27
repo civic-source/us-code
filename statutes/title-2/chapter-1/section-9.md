@@ -3,9 +3,9 @@ title: "Section 9 - Voting for Representatives"
 usc_title: 2
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 9"
-generated_at: "2026-12-27T14:21:45.025Z"
+generated_at: "2026-12-27T14:23:07.240Z"
 status: "active"
 ---
 

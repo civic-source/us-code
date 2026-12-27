@@ -3,9 +3,9 @@ title: "Section 5546 - Pay for Sunday and holiday work"
 usc_title: 5
 usc_section: "5546"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5546"
-generated_at: "2026-12-27T14:21:46.260Z"
+generated_at: "2026-12-27T14:23:08.462Z"
 status: "active"
 ---
 

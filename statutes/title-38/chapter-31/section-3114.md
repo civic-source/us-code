@@ -3,9 +3,9 @@ title: "Section 3114 - Vocational rehabilitation outside the United States"
 usc_title: 38
 usc_section: "3114"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3114"
-generated_at: "2026-12-27T14:22:23.207Z"
+generated_at: "2026-12-27T14:23:44.630Z"
 status: "active"
 ---
 

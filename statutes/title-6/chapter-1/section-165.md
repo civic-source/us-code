@@ -3,9 +3,9 @@ title: "Section 165 - National Law Enforcement and Corrections Technology Center
 usc_title: 6
 usc_section: "165"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 165"
-generated_at: "2026-12-27T14:21:47.938Z"
+generated_at: "2026-12-27T14:23:10.579Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 59c - East River, New York"
 usc_title: 33
 usc_section: "59c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59c"
-generated_at: "2026-12-27T14:22:19.369Z"
+generated_at: "2026-12-27T14:23:41.452Z"
 status: "active"
 ---
 

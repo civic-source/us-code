@@ -3,9 +3,9 @@ title: "Section 5306 - Private enterprise participation in metropolitan planning
 usc_title: 49
 usc_section: "5306"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 5306"
-generated_at: "2026-12-27T14:22:41.541Z"
+generated_at: "2026-12-27T14:23:59.030Z"
 status: "active"
 ---
 

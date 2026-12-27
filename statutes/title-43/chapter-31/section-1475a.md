@@ -3,9 +3,9 @@ title: "Section 1475a - Participation of non-Federal entities in contract negoti
 usc_title: 43
 usc_section: "1475a"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1475a"
-generated_at: "2026-12-27T14:22:29.022Z"
+generated_at: "2026-12-27T14:23:55.794Z"
 status: "active"
 ---
 

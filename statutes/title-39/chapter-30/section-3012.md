@@ -3,9 +3,9 @@ title: "Section 3012 - Civil penalties"
 usc_title: 39
 usc_section: "3012"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3012"
-generated_at: "2026-12-27T14:22:24.272Z"
+generated_at: "2026-12-27T14:23:45.436Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 356i - Prompt reports of marketing status"
 usc_title: 21
 usc_section: "356i"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 356i"
-generated_at: "2026-12-27T14:22:08.281Z"
+generated_at: "2026-12-27T14:23:32.358Z"
 status: "active"
 ---
 

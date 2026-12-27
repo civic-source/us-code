@@ -3,9 +3,9 @@ title: "Section 1183a - Requirements for sponsor’s affidavit of support"
 usc_title: 8
 usc_section: "1183a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1183a"
-generated_at: "2026-12-27T14:21:50.376Z"
+generated_at: "2026-12-27T14:23:10.202Z"
 status: "active"
 ---
 

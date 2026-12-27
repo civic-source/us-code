@@ -3,9 +3,9 @@ title: "Section 110 - Review by court of appeals of issuance or denial of tempor
 usc_title: 29
 usc_section: "110"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 110"
-generated_at: "2026-12-27T14:22:13.191Z"
+generated_at: "2026-12-27T14:23:34.570Z"
 status: "active"
 ---
 

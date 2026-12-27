@@ -3,9 +3,9 @@ title: "Section 1154 - Discovery and use of cockpit and surface vehicle recordin
 usc_title: 49
 usc_section: "1154"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 1154"
-generated_at: "2026-12-27T14:22:41.513Z"
+generated_at: "2026-12-27T14:23:59.001Z"
 status: "active"
 ---
 

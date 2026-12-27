@@ -3,9 +3,9 @@ title: "Section 53408 - Regulatory relief"
 usc_title: 46
 usc_section: "53408"
 chapter: 534
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53408"
-generated_at: "2026-12-27T14:22:40.302Z"
+generated_at: "2026-12-27T14:24:00.168Z"
 status: "active"
 ---
 

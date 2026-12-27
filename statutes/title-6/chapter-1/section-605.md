@@ -3,9 +3,9 @@ title: "Section 605 - State Homeland Security Grant Program"
 usc_title: 6
 usc_section: "605"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 605"
-generated_at: "2026-12-27T14:21:47.996Z"
+generated_at: "2026-12-27T14:23:10.636Z"
 status: "active"
 ---
 

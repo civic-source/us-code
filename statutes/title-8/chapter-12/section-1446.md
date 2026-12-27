@@ -3,9 +3,9 @@ title: "Section 1446 - Investigation of applicants; examination of applications"
 usc_title: 8
 usc_section: "1446"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1446"
-generated_at: "2026-12-27T14:21:50.455Z"
+generated_at: "2026-12-27T14:23:10.279Z"
 status: "active"
 ---
 

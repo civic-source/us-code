@@ -3,9 +3,9 @@ title: "Section 2131 - Travel Promotion Act of 2009"
 usc_title: 22
 usc_section: "2131"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2131"
-generated_at: "2026-12-27T14:22:09.904Z"
+generated_at: "2026-12-27T14:23:31.268Z"
 status: "active"
 ---
 

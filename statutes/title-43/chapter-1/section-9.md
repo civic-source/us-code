@@ -3,9 +3,9 @@ title: "Section 9 - Repealed. June 17, 1948, ch. 496, § 2(b), 62 Stat. 476"
 usc_title: 43
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 9"
-generated_at: "2026-12-27T14:22:28.886Z"
+generated_at: "2026-12-27T14:23:55.676Z"
 status: "repealed"
 ---
 

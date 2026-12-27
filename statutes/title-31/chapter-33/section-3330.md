@@ -3,9 +3,9 @@ title: "Section 3330 - Payment of Department of Veterans Affairs checks for the 
 usc_title: 31
 usc_section: "3330"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3330"
-generated_at: "2026-12-27T14:22:18.739Z"
+generated_at: "2026-12-27T14:23:42.164Z"
 status: "active"
 ---
 

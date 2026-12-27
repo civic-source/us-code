@@ -3,9 +3,9 @@ title: "Section 2992b - Administration"
 usc_title: 42
 usc_section: "2992b"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2992b"
-generated_at: "2026-12-27T14:22:35.620Z"
+generated_at: "2026-12-27T14:23:53.498Z"
 status: "active"
 ---
 

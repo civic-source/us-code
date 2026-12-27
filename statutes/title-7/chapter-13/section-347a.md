@@ -3,9 +3,9 @@ title: "Section 347a - Disadvantaged agricultural areas"
 usc_title: 7
 usc_section: "347a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 347a"
-generated_at: "2026-12-27T14:21:49.245Z"
+generated_at: "2026-12-27T14:23:15.537Z"
 status: "active"
 ---
 

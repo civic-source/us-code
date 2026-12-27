@@ -3,9 +3,9 @@ title: "Section 500 - Deflection of current; liability to riparian owners"
 usc_title: 33
 usc_section: "500"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 500"
-generated_at: "2026-12-27T14:22:19.398Z"
+generated_at: "2026-12-27T14:23:41.482Z"
 status: "active"
 ---
 

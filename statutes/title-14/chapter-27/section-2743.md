@@ -3,9 +3,9 @@ title: "Section 2743 - Posthumous awards"
 usc_title: 14
 usc_section: "2743"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2743"
-generated_at: "2026-12-27T14:21:55.432Z"
+generated_at: "2026-12-27T14:23:17.845Z"
 status: "active"
 ---
 

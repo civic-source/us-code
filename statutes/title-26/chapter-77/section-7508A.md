@@ -3,9 +3,9 @@ title: "Section 7508A - Authority to postpone certain deadlines by reason of Fed
 usc_title: 26
 usc_section: "7508A"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7508A"
-generated_at: "2026-12-27T14:22:16.818Z"
+generated_at: "2026-12-27T14:23:38.715Z"
 status: "active"
 ---
 

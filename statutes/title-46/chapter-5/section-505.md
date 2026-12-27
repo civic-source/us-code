@@ -3,9 +3,9 @@ title: "Section 505 - Penalty for violating regulation or order"
 usc_title: 46
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 505"
-generated_at: "2026-12-27T14:22:40.146Z"
+generated_at: "2026-12-27T14:24:00.012Z"
 status: "active"
 ---
 

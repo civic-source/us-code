@@ -3,9 +3,9 @@ title: "Section 1395kkk - Repealed. Pub. L. 115–123, div. E, title XI, § 5200
 usc_title: 42
 usc_section: "1395kkk"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395kkk"
-generated_at: "2026-12-27T14:22:35.177Z"
+generated_at: "2026-12-27T14:23:53.045Z"
 status: "repealed"
 ---
 

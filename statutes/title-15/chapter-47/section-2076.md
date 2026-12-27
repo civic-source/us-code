@@ -3,9 +3,9 @@ title: "Section 2076 - Additional functions of Consumer Product Safety Commissio
 usc_title: 15
 usc_section: "2076"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2076"
-generated_at: "2026-12-27T14:21:58.695Z"
+generated_at: "2026-12-27T14:23:20.943Z"
 status: "active"
 ---
 

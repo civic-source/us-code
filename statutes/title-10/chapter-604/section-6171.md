@@ -3,9 +3,9 @@ title: "Section 6171 - Defense environmental cleanup account 1 1 So in original.
 usc_title: 10
 usc_section: "6171"
 chapter: 604
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6171"
-generated_at: "2026-12-27T14:21:53.627Z"
+generated_at: "2026-12-27T14:23:13.855Z"
 status: "active"
 ---
 

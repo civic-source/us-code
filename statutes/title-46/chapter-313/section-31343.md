@@ -3,9 +3,9 @@ title: "Section 31343 - Recording and discharging notices of claim of maritime l
 usc_title: 46
 usc_section: "31343"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31343"
-generated_at: "2026-12-27T14:22:40.249Z"
+generated_at: "2026-12-27T14:24:00.116Z"
 status: "active"
 ---
 

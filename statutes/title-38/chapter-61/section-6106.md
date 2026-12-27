@@ -3,9 +3,9 @@ title: "Section 6106 - Misuse of benefits by fiduciaries"
 usc_title: 38
 usc_section: "6106"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 6106"
-generated_at: "2026-12-27T14:22:23.330Z"
+generated_at: "2026-12-27T14:23:44.752Z"
 status: "active"
 ---
 

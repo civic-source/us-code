@@ -3,9 +3,9 @@ title: "Section 205 - Appointment and tenure of office of Surgeon General; rever
 usc_title: 42
 usc_section: "205"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 205"
-generated_at: "2026-12-27T14:22:33.941Z"
+generated_at: "2026-12-27T14:23:51.980Z"
 status: "active"
 ---
 

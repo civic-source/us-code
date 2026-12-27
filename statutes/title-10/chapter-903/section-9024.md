@@ -3,9 +3,9 @@ title: "Section 9024 - Director of Small Business Programs"
 usc_title: 10
 usc_section: "9024"
 chapter: 903
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9024"
-generated_at: "2026-12-27T14:21:53.807Z"
+generated_at: "2026-12-27T14:23:14.038Z"
 status: "active"
 ---
 

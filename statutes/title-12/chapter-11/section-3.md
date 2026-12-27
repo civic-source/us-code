@@ -3,9 +3,9 @@ title: "Section 3 - RTC and FDIC properties"
 usc_title: 12
 usc_section: "3"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3"
-generated_at: "2026-12-27T14:21:56.787Z"
+generated_at: "2026-12-27T14:23:18.888Z"
 status: "active"
 ---
 

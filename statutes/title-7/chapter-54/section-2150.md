@@ -3,9 +3,9 @@ title: "Section 2150 - Repealed. Pub. L. 94–279, § 14, Apr. 22, 1976, 90 Stat
 usc_title: 7
 usc_section: "2150"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2150"
-generated_at: "2026-12-27T14:21:49.520Z"
+generated_at: "2026-12-27T14:23:15.814Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5350 - Delivery of reports of disbursements"
 usc_title: 2
 usc_section: "5350"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5350"
-generated_at: "2026-12-27T14:21:45.205Z"
+generated_at: "2026-12-27T14:23:07.425Z"
 status: "active"
 ---
 

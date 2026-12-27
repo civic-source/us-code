@@ -3,9 +3,9 @@ title: "Section 58105 - Preferences for cargo in which charterer has interest"
 usc_title: 46
 usc_section: "58105"
 chapter: 581
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 58105"
-generated_at: "2026-12-27T14:22:40.343Z"
+generated_at: "2026-12-27T14:24:00.210Z"
 status: "active"
 ---
 

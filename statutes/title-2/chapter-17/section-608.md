@@ -3,9 +3,9 @@ title: "Section 608 - Lump-sum payments to enhance staff recruitment and to rewa
 usc_title: 2
 usc_section: "608"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 608"
-generated_at: "2026-12-27T14:21:45.084Z"
+generated_at: "2026-12-27T14:23:07.306Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1605 - Disclosure and enforcement"
 usc_title: 2
 usc_section: "1605"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1605"
-generated_at: "2026-12-27T14:21:45.136Z"
+generated_at: "2026-12-27T14:23:07.358Z"
 status: "active"
 ---
 

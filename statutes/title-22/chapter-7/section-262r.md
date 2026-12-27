@@ -3,9 +3,9 @@ title: "Section 262r - Annual report by Chairman of National Advisory Council on
 usc_title: 22
 usc_section: "262r"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 262r"
-generated_at: "2026-12-27T14:22:09.778Z"
+generated_at: "2026-12-27T14:23:31.131Z"
 status: "active"
 ---
 

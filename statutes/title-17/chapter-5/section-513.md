@@ -3,9 +3,9 @@ title: "Section 513 - Determination of reasonable license fees for individual pr
 usc_title: 17
 usc_section: "513"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "17 U.S.C. § 513"
-generated_at: "2026-12-27T14:22:00.198Z"
+generated_at: "2026-12-27T14:23:22.433Z"
 status: "active"
 ---
 

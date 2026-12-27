@@ -3,9 +3,9 @@ title: "Section 254o - Breach of scholarship contract or loan repayment contract
 usc_title: 42
 usc_section: "254o"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 254o"
-generated_at: "2026-12-27T14:22:34.104Z"
+generated_at: "2026-12-27T14:23:52.076Z"
 status: "active"
 ---
 

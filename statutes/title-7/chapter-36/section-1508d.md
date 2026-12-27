@@ -3,9 +3,9 @@ title: "Section 1508d - Coverage for forage and grazing"
 usc_title: 7
 usc_section: "1508d"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1508d"
-generated_at: "2026-12-27T14:21:49.368Z"
+generated_at: "2026-12-27T14:23:15.659Z"
 status: "active"
 ---
 

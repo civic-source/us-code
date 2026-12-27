@@ -3,9 +3,9 @@ title: "Section 1747 - Purpose of subchapter; authorization; terms and condition
 usc_title: 12
 usc_section: "1747"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1747"
-generated_at: "2026-12-27T14:21:56.909Z"
+generated_at: "2026-12-27T14:23:19.008Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 348a - Extension of trust period for Indians of Klamath River Re
 usc_title: 25
 usc_section: "348a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 348a"
-generated_at: "2026-12-27T14:22:07.136Z"
+generated_at: "2026-12-27T14:23:29.652Z"
 status: "active"
 ---
 

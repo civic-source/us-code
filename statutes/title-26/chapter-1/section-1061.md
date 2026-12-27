@@ -3,9 +3,9 @@ title: "Section 1061 - Partnership interests held in connection with performance
 usc_title: 26
 usc_section: "1061"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1061"
-generated_at: "2026-12-27T14:22:16.329Z"
+generated_at: "2026-12-27T14:23:38.237Z"
 status: "active"
 ---
 

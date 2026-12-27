@@ -3,9 +3,9 @@ title: "Section 1801 - Repealed. Pub. L. 118–31, div. E, title LVII, § 5702(d
 usc_title: 2
 usc_section: "1801"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1801"
-generated_at: "2026-12-27T14:21:45.138Z"
+generated_at: "2026-12-27T14:23:07.360Z"
 status: "repealed"
 ---
 

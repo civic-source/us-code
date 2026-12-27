@@ -3,9 +3,9 @@ title: "Section 5345 - Annotated United States Code for Members of House of Repr
 usc_title: 2
 usc_section: "5345"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 5345"
-generated_at: "2026-12-27T14:21:45.204Z"
+generated_at: "2026-12-27T14:23:07.424Z"
 status: "active"
 ---
 

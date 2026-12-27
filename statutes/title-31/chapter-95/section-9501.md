@@ -3,9 +3,9 @@ title: "Section 9501 - Purpose"
 usc_title: 31
 usc_section: "9501"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 9501"
-generated_at: "2026-12-27T14:22:18.849Z"
+generated_at: "2026-12-27T14:23:42.276Z"
 status: "active"
 ---
 

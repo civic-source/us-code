@@ -3,9 +3,9 @@ title: "Section 76s - Definitions"
 usc_title: 20
 usc_section: "76s"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 76s"
-generated_at: "2026-12-27T14:22:02.902Z"
+generated_at: "2026-12-27T14:23:25.096Z"
 status: "active"
 ---
 

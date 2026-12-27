@@ -3,9 +3,9 @@ title: "Section 3702 - Organization of Commission"
 usc_title: 20
 usc_section: "3702"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3702"
-generated_at: "2026-12-27T14:22:03.234Z"
+generated_at: "2026-12-27T14:23:25.394Z"
 status: "active"
 ---
 

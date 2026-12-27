@@ -3,9 +3,9 @@ title: "Section 689 - Omitted"
 usc_title: 30
 usc_section: "689"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 689"
-generated_at: "2026-12-27T14:22:11.938Z"
+generated_at: "2026-12-27T14:23:33.999Z"
 status: "omitted"
 ---
 

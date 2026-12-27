@@ -3,9 +3,9 @@ title: "Section 2709 - Interim authority to regulate gaming"
 usc_title: 25
 usc_section: "2709"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2709"
-generated_at: "2026-12-27T14:22:07.251Z"
+generated_at: "2026-12-27T14:23:29.763Z"
 status: "active"
 ---
 

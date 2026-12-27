@@ -3,9 +3,9 @@ title: "Section 6304 - Using grant agreements"
 usc_title: 31
 usc_section: "6304"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6304"
-generated_at: "2026-12-27T14:22:18.827Z"
+generated_at: "2026-12-27T14:23:42.253Z"
 status: "active"
 ---
 

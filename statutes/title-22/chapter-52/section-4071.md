@@ -3,9 +3,9 @@ title: "Section 4071 - Establishment; application of Federal Employees’ Retire
 usc_title: 22
 usc_section: "4071"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4071"
-generated_at: "2026-12-27T14:22:10.177Z"
+generated_at: "2026-12-27T14:23:31.572Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 51505 - Annual payments for maintenance and support"
 usc_title: 46
 usc_section: "51505"
 chapter: 515
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51505"
-generated_at: "2026-12-27T14:22:40.284Z"
+generated_at: "2026-12-27T14:24:00.154Z"
 status: "active"
 ---
 

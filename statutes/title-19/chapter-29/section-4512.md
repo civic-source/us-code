@@ -3,9 +3,9 @@ title: "Section 4512 - Relationship of the USMCA to United States and State law"
 usc_title: 19
 usc_section: "4512"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4512"
-generated_at: "2026-12-27T14:22:01.101Z"
+generated_at: "2026-12-27T14:23:23.445Z"
 status: "active"
 ---
 

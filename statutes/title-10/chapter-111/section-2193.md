@@ -3,9 +3,9 @@ title: "Section 2193 - Improvement of education in technical fields: grants for 
 usc_title: 10
 usc_section: "2193"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2193"
-generated_at: "2026-12-27T14:21:53.271Z"
+generated_at: "2026-12-27T14:23:13.493Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 631q - Repealed. Pub. L. 89–702, title IV, § 408(a), Nov. 2, 
 usc_title: 16
 usc_section: "631q"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 631q"
-generated_at: "2026-12-27T14:22:04.895Z"
+generated_at: "2026-12-27T14:23:27.065Z"
 status: "repealed"
 ---
 

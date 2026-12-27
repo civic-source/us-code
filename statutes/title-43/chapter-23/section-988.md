@@ -3,9 +3,9 @@ title: "Section 988 - Act extended to Minnesota and Oregon"
 usc_title: 43
 usc_section: "988"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 988"
-generated_at: "2026-12-27T14:22:28.997Z"
+generated_at: "2026-12-27T14:23:55.767Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1857 - Repealed. Pub. L. 104–127, title II, § 274, Apr. 4, 19
 usc_title: 7
 usc_section: "1857"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1857"
-generated_at: "2026-12-27T14:21:49.423Z"
+generated_at: "2026-12-27T14:23:15.716Z"
 status: "repealed"
 ---
 

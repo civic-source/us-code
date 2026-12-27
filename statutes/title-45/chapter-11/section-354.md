@@ -3,9 +3,9 @@ title: "Section 354 - Disqualifying conditions"
 usc_title: 45
 usc_section: "354"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 354"
-generated_at: "2026-12-27T14:22:29.241Z"
+generated_at: "2026-12-27T14:23:54.872Z"
 status: "active"
 ---
 

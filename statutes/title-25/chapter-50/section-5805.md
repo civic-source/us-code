@@ -3,9 +3,9 @@ title: "Section 5805 - Schools to business incubator pipeline"
 usc_title: 25
 usc_section: "5805"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5805"
-generated_at: "2026-12-27T14:22:07.329Z"
+generated_at: "2026-12-27T14:23:29.837Z"
 status: "active"
 ---
 

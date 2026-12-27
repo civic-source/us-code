@@ -3,9 +3,9 @@ title: "Section 12108 - Enlisted members: discharge or retirement for years of s
 usc_title: 10
 usc_section: "12108"
 chapter: 1203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12108"
-generated_at: "2026-12-27T14:21:53.879Z"
+generated_at: "2026-12-27T14:23:14.114Z"
 status: "active"
 ---
 

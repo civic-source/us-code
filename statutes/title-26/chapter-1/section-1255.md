@@ -3,9 +3,9 @@ title: "Section 1255 - Gain from disposition of section 126 property"
 usc_title: 26
 usc_section: "1255"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1255"
-generated_at: "2026-12-27T14:22:16.350Z"
+generated_at: "2026-12-27T14:23:38.255Z"
 status: "active"
 ---
 

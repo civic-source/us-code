@@ -3,9 +3,9 @@ title: "Section 1872 - International cooperation and coordination with foreign p
 usc_title: 42
 usc_section: "1872"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1872"
-generated_at: "2026-12-27T14:22:35.488Z"
+generated_at: "2026-12-27T14:23:53.364Z"
 status: "active"
 ---
 

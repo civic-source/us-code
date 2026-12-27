@@ -3,9 +3,9 @@ title: "Section 2572 - Documents, historical artifacts, and condemned or obsolet
 usc_title: 10
 usc_section: "2572"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2572"
-generated_at: "2026-12-27T14:21:53.357Z"
+generated_at: "2026-12-27T14:23:13.579Z"
 status: "active"
 ---
 

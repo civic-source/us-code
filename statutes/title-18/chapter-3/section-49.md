@@ -3,9 +3,9 @@ title: "Section 49 - Enforcement of animal fighting prohibitions"
 usc_title: 18
 usc_section: "49"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 49"
-generated_at: "2026-12-27T14:22:01.627Z"
+generated_at: "2026-12-27T14:23:23.900Z"
 status: "active"
 ---
 

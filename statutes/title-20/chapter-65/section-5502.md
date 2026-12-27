@@ -3,9 +3,9 @@ title: "Section 5502 - Definitions"
 usc_title: 20
 usc_section: "5502"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 5502"
-generated_at: "2026-12-27T14:22:03.257Z"
+generated_at: "2026-12-27T14:23:25.417Z"
 status: "active"
 ---
 

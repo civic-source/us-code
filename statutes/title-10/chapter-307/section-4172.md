@@ -3,9 +3,9 @@ title: "Section 4172 - Major systems and munitions programs: survivability testi
 usc_title: 10
 usc_section: "4172"
 chapter: 307
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4172"
-generated_at: "2026-12-27T14:21:53.548Z"
+generated_at: "2026-12-27T14:23:13.774Z"
 status: "active"
 ---
 

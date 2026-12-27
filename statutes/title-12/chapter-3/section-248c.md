@@ -3,9 +3,9 @@ title: "Section 248c - Master account and services database"
 usc_title: 12
 usc_section: "248c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 248c"
-generated_at: "2026-12-27T14:21:56.730Z"
+generated_at: "2026-12-27T14:23:18.827Z"
 status: "active"
 ---
 

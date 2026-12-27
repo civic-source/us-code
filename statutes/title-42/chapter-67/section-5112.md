@@ -3,9 +3,9 @@ title: "Section 5112 - Repealed. Pub. L. 102–295, title IV, § 402, May 28, 19
 usc_title: 42
 usc_section: "5112"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5112"
-generated_at: "2026-12-27T14:22:35.803Z"
+generated_at: "2026-12-27T14:23:53.686Z"
 status: "repealed"
 ---
 

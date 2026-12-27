@@ -3,9 +3,9 @@ title: "Section 695m - Annual percentage payments of net revenues from leases of
 usc_title: 16
 usc_section: "695m"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 695m"
-generated_at: "2026-12-27T14:22:04.921Z"
+generated_at: "2026-12-27T14:23:27.089Z"
 status: "active"
 ---
 

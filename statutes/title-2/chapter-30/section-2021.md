@@ -3,9 +3,9 @@ title: "Section 2021 - Additional Senate office building"
 usc_title: 2
 usc_section: "2021"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2021"
-generated_at: "2026-12-27T14:21:45.161Z"
+generated_at: "2026-12-27T14:23:07.380Z"
 status: "active"
 ---
 

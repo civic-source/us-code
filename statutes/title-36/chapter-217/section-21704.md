@@ -3,9 +3,9 @@ title: "Section 21704 - Powers"
 usc_title: 36
 usc_section: "21704"
 chapter: 217
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21704"
-generated_at: "2026-12-27T14:22:21.697Z"
+generated_at: "2026-12-27T14:23:45.181Z"
 status: "active"
 ---
 

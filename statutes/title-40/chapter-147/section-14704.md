@@ -3,9 +3,9 @@ title: "Section 14704 - Termination"
 usc_title: 40
 usc_section: "14704"
 chapter: 147
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 14704"
-generated_at: "2026-12-27T14:22:24.639Z"
+generated_at: "2026-12-27T14:23:45.760Z"
 status: "active"
 ---
 

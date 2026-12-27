@@ -3,9 +3,9 @@ title: "Section 10364 - Water management improvement"
 usc_title: 42
 usc_section: "10364"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10364"
-generated_at: "2026-12-27T14:22:36.216Z"
+generated_at: "2026-12-27T14:23:54.121Z"
 status: "active"
 ---
 

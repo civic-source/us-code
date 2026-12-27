@@ -3,9 +3,9 @@ title: "Section 2279d - Limitation on construction on United States territory of
 usc_title: 10
 usc_section: "2279d"
 chapter: 135
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2279d"
-generated_at: "2026-12-27T14:21:53.314Z"
+generated_at: "2026-12-27T14:23:13.536Z"
 status: "active"
 ---
 

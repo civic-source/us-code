@@ -3,9 +3,9 @@ title: "Section 3706 - Audits, report requirements, and petition of Attorney Gen
 usc_title: 16
 usc_section: "3706"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3706"
-generated_at: "2026-12-27T14:22:05.226Z"
+generated_at: "2026-12-27T14:23:27.382Z"
 status: "active"
 ---
 

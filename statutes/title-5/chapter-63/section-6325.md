@@ -3,9 +3,9 @@ title: "Section 6325 - Absence resulting from hostile action abroad"
 usc_title: 5
 usc_section: "6325"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6325"
-generated_at: "2026-12-27T14:21:46.307Z"
+generated_at: "2026-12-27T14:23:08.510Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 44736 - Organization designation authorizations"
 usc_title: 49
 usc_section: "44736"
 chapter: 447
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44736"
-generated_at: "2026-12-27T14:22:41.926Z"
+generated_at: "2026-12-27T14:23:59.445Z"
 status: "active"
 ---
 

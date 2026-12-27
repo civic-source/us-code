@@ -3,9 +3,9 @@ title: "Section 51901 - Awards for individual acts or service"
 usc_title: 46
 usc_section: "51901"
 chapter: 519
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51901"
-generated_at: "2026-12-27T14:22:40.287Z"
+generated_at: "2026-12-27T14:24:00.157Z"
 status: "active"
 ---
 

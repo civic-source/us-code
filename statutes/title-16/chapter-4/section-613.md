@@ -3,9 +3,9 @@ title: "Section 613 - Limitations of use of timber taken not to apply to certain
 usc_title: 16
 usc_section: "613"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 613"
-generated_at: "2026-12-27T14:22:04.892Z"
+generated_at: "2026-12-27T14:23:27.061Z"
 status: "active"
 ---
 

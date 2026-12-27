@@ -3,9 +3,9 @@ title: "Section 1118 - Biometrics expansion"
 usc_title: 6
 usc_section: "1118"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 1118"
-generated_at: "2026-12-27T14:21:48.030Z"
+generated_at: "2026-12-27T14:23:10.669Z"
 status: "active"
 ---
 

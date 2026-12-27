@@ -3,9 +3,9 @@ title: "Section 104907 - Limitation on extension or establishment of national pa
 usc_title: 54
 usc_section: "104907"
 chapter: 1049
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 104907"
-generated_at: "2026-12-27T14:22:43.587Z"
+generated_at: "2026-12-27T14:24:02.869Z"
 status: "active"
 ---
 

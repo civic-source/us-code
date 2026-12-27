@@ -3,9 +3,9 @@ title: "Section 619 - Emergency stumpage rate redeterminations in Alaska"
 usc_title: 16
 usc_section: "619"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 619"
-generated_at: "2026-12-27T14:22:04.893Z"
+generated_at: "2026-12-27T14:23:27.062Z"
 status: "active"
 ---
 

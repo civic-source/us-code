@@ -3,9 +3,9 @@ title: "Section 423 - Establishment of pierhead and bulkhead lines in Wilmington
 usc_title: 33
 usc_section: "423"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 423"
-generated_at: "2026-12-27T14:22:19.381Z"
+generated_at: "2026-12-27T14:23:41.465Z"
 status: "active"
 ---
 

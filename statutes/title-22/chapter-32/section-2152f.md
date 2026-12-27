@@ -3,9 +3,9 @@ title: "Section 2152f - Assistance for orphans and other vulnerable children"
 usc_title: 22
 usc_section: "2152f"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2152f"
-generated_at: "2026-12-27T14:22:09.937Z"
+generated_at: "2026-12-27T14:23:31.306Z"
 status: "active"
 ---
 

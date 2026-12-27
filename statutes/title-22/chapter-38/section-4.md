@@ -3,9 +3,9 @@ title: "Section 4 - Periodic briefings from Bureau of Intelligence and Research"
 usc_title: 22
 usc_section: "4"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4"
-generated_at: "2026-12-27T14:22:10.072Z"
+generated_at: "2026-12-27T14:23:31.461Z"
 status: "active"
 ---
 

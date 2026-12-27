@@ -3,9 +3,9 @@ title: "Section 948 - Application to existing and future canals"
 usc_title: 43
 usc_section: "948"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 948"
-generated_at: "2026-12-27T14:22:28.994Z"
+generated_at: "2026-12-27T14:23:55.764Z"
 status: "active"
 ---
 

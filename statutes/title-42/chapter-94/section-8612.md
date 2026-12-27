@@ -3,9 +3,9 @@ title: "Section 8612 - Repealed. Pub. L. 97–35, title XXVI, § 2611, Aug. 13, 
 usc_title: 42
 usc_section: "8612"
 chapter: 94
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8612"
-generated_at: "2026-12-27T14:22:36.124Z"
+generated_at: "2026-12-27T14:23:54.024Z"
 status: "repealed"
 ---
 

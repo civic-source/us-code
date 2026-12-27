@@ -3,9 +3,9 @@ title: "Section 18722 - Energy cyber sense program"
 usc_title: 42
 usc_section: "18722"
 chapter: 162
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18722"
-generated_at: "2026-12-27T14:22:36.499Z"
+generated_at: "2026-12-27T14:23:54.405Z"
 status: "active"
 ---
 

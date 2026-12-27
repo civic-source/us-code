@@ -3,9 +3,9 @@ title: "Section 10704 - Duties of consular officers"
 usc_title: 46
 usc_section: "10704"
 chapter: 107
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 10704"
-generated_at: "2026-12-27T14:22:40.212Z"
+generated_at: "2026-12-27T14:24:00.076Z"
 status: "active"
 ---
 

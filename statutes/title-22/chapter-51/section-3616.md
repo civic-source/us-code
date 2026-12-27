@@ -3,9 +3,9 @@ title: "Section 3616 - Joint Commission on the Environment"
 usc_title: 22
 usc_section: "3616"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3616"
-generated_at: "2026-12-27T14:22:10.140Z"
+generated_at: "2026-12-27T14:23:31.534Z"
 status: "active"
 ---
 

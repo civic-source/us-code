@@ -3,9 +3,9 @@ title: "Section 424 - Establishment of pierhead or bulkhead lines in Newport Har
 usc_title: 33
 usc_section: "424"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 424"
-generated_at: "2026-12-27T14:22:19.381Z"
+generated_at: "2026-12-27T14:23:41.465Z"
 status: "active"
 ---
 

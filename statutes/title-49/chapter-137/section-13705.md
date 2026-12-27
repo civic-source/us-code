@@ -3,9 +3,9 @@ title: "Section 13705 - Requirements for through routes among motor carriers of 
 usc_title: 49
 usc_section: "13705"
 chapter: 137
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13705"
-generated_at: "2026-12-27T14:22:41.612Z"
+generated_at: "2026-12-27T14:23:59.128Z"
 status: "active"
 ---
 

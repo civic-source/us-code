@@ -3,9 +3,9 @@ title: "Section 58 - Transcripts from records of Louisiana"
 usc_title: 43
 usc_section: "58"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 58"
-generated_at: "2026-12-27T14:22:28.907Z"
+generated_at: "2026-12-27T14:23:55.683Z"
 status: "active"
 ---
 

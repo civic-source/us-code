@@ -3,9 +3,9 @@ title: "Section 347c - Advances to individuals, partnerships, and corporations; 
 usc_title: 12
 usc_section: "347c"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 347c"
-generated_at: "2026-12-27T14:21:56.738Z"
+generated_at: "2026-12-27T14:23:18.835Z"
 status: "active"
 ---
 

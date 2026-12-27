@@ -3,9 +3,9 @@ title: "Section 419 - Civilian clothing allowance"
 usc_title: 37
 usc_section: "419"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 419"
-generated_at: "2026-12-27T14:22:22.091Z"
+generated_at: "2026-12-27T14:23:43.627Z"
 status: "active"
 ---
 

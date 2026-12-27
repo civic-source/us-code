@@ -3,9 +3,9 @@ title: "Section 2892 - Repealed. Pub. L. 104–106, div. A, title X, § 1061(b)(
 usc_title: 10
 usc_section: "2892"
 chapter: 171
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2892"
-generated_at: "2026-12-27T14:21:53.455Z"
+generated_at: "2026-12-27T14:23:13.679Z"
 status: "repealed"
 ---
 

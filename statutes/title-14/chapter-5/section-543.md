@@ -3,9 +3,9 @@ title: "Section 543 - Interference with aids to navigation; penalty"
 usc_title: 14
 usc_section: "543"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 543"
-generated_at: "2026-12-27T14:21:55.389Z"
+generated_at: "2026-12-27T14:23:17.804Z"
 status: "active"
 ---
 

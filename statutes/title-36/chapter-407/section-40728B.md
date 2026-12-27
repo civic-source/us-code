@@ -3,9 +3,9 @@ title: "Section 40728B - Recovery of excess rifles, ammunition, and parts grante
 usc_title: 36
 usc_section: "40728B"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40728B"
-generated_at: "2026-12-27T14:22:21.723Z"
+generated_at: "2026-12-27T14:23:45.208Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8415 - Computation of basic annuity"
 usc_title: 5
 usc_section: "8415"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8415"
-generated_at: "2026-12-27T14:21:46.404Z"
+generated_at: "2026-12-27T14:23:08.608Z"
 status: "active"
 ---
 

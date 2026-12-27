@@ -3,9 +3,9 @@ title: "Section 7102 - Single bond in lieu of multiple bonds"
 usc_title: 26
 usc_section: "7102"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7102"
-generated_at: "2026-12-27T14:22:16.789Z"
+generated_at: "2026-12-27T14:23:38.687Z"
 status: "active"
 ---
 

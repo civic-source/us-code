@@ -3,9 +3,9 @@ title: "Section 152 - Dependent defined"
 usc_title: 26
 usc_section: "152"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 152"
-generated_at: "2026-12-27T14:22:15.875Z"
+generated_at: "2026-12-27T14:23:37.805Z"
 status: "active"
 ---
 

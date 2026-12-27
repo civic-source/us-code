@@ -3,9 +3,9 @@ title: "Section 9 - Certificates of votes for President and Vice President"
 usc_title: 3
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "3 U.S.C. § 9"
-generated_at: "2026-12-27T14:21:44.492Z"
+generated_at: "2026-12-27T14:23:06.709Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10211 - Policies and regulations: participation of Reserve offic
 usc_title: 10
 usc_section: "10211"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10211"
-generated_at: "2026-12-27T14:21:53.864Z"
+generated_at: "2026-12-27T14:23:14.099Z"
 status: "active"
 ---
 

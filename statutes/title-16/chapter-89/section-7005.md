@@ -3,9 +3,9 @@ title: "Section 7005 - United States representation on advisory panel"
 usc_title: 16
 usc_section: "7005"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7005"
-generated_at: "2026-12-27T14:22:05.316Z"
+generated_at: "2026-12-27T14:23:27.469Z"
 status: "active"
 ---
 

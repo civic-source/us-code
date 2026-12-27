@@ -3,9 +3,9 @@ title: "Section 1647b - Access to Federal insurance"
 usc_title: 25
 usc_section: "1647b"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1647b"
-generated_at: "2026-12-27T14:22:07.201Z"
+generated_at: "2026-12-27T14:23:29.712Z"
 status: "active"
 ---
 

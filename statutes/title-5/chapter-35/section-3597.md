@@ -3,9 +3,9 @@ title: "Section 3597 - Reemployment following limited appointment in the Foreign
 usc_title: 5
 usc_section: "3597"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 3597"
-generated_at: "2026-12-27T14:21:46.179Z"
+generated_at: "2026-12-27T14:23:08.377Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1734 - Fees, charges, and commissions"
 usc_title: 43
 usc_section: "1734"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1734"
-generated_at: "2026-12-27T14:22:29.060Z"
+generated_at: "2026-12-27T14:23:55.830Z"
 status: "active"
 ---
 

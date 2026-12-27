@@ -3,9 +3,9 @@ title: "Section 181 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "181"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 181"
-generated_at: "2026-12-27T14:22:28.916Z"
+generated_at: "2026-12-27T14:23:55.689Z"
 status: "repealed"
 ---
 

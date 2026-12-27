@@ -3,9 +3,9 @@ title: "Section 396f - Lands excepted from leasing provisions"
 usc_title: 25
 usc_section: "396f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 396f"
-generated_at: "2026-12-27T14:22:07.141Z"
+generated_at: "2026-12-27T14:23:29.657Z"
 status: "active"
 ---
 

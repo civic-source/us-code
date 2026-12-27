@@ -3,9 +3,9 @@ title: "Section 952 - Diplomatic codes and correspondence"
 usc_title: 18
 usc_section: "952"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 952"
-generated_at: "2026-12-27T14:22:01.695Z"
+generated_at: "2026-12-27T14:23:23.969Z"
 status: "active"
 ---
 

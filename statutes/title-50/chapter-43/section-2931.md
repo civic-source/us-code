@@ -3,9 +3,9 @@ title: "Section 2931 - Office of the United States Coordinator for the Preventio
 usc_title: 50
 usc_section: "2931"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 2931"
-generated_at: "2026-12-27T14:22:38.770Z"
+generated_at: "2026-12-27T14:24:01.054Z"
 status: "active"
 ---
 

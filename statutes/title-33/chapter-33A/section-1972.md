@@ -3,9 +3,9 @@ title: "Section 1972 - Genius Prize for Save Our Seas Innovations"
 usc_title: 33
 usc_section: "1972"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1972"
-generated_at: "2026-12-27T14:22:19.566Z"
+generated_at: "2026-12-27T14:23:41.639Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21, 
 usc_title: 43
 usc_section: "17"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 17"
-generated_at: "2026-12-27T14:22:28.919Z"
+generated_at: "2026-12-27T14:23:55.691Z"
 status: "repealed"
 ---
 

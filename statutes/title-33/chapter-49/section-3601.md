@@ -3,9 +3,9 @@ title: "Section 3601 - Purposes"
 usc_title: 33
 usc_section: "3601"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3601"
-generated_at: "2026-12-27T14:22:19.646Z"
+generated_at: "2026-12-27T14:23:41.720Z"
 status: "active"
 ---
 

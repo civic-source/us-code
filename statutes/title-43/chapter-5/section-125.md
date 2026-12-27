@@ -3,9 +3,9 @@ title: "Section 125 - Annexation of discontinued district to adjacent district"
 usc_title: 43
 usc_section: "125"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 125"
-generated_at: "2026-12-27T14:22:28.912Z"
+generated_at: "2026-12-27T14:23:55.687Z"
 status: "active"
 ---
 

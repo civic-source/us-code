@@ -3,9 +3,9 @@ title: "Section 1816a - Design-build contracts"
 usc_title: 2
 usc_section: "1816a"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1816a"
-generated_at: "2026-12-27T14:21:45.143Z"
+generated_at: "2026-12-27T14:23:07.363Z"
 status: "active"
 ---
 

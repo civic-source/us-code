@@ -3,9 +3,9 @@ title: "Section 140 - Diversion of appropriations for employees and supplies"
 usc_title: 25
 usc_section: "140"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 140"
-generated_at: "2026-12-27T14:22:07.119Z"
+generated_at: "2026-12-27T14:23:29.631Z"
 status: "active"
 ---
 

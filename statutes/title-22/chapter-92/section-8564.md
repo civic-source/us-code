@@ -3,9 +3,9 @@ title: "Section 8564 - Report and imposition of sanctions with respect to foreig
 usc_title: 22
 usc_section: "8564"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8564"
-generated_at: "2026-12-27T14:22:10.326Z"
+generated_at: "2026-12-27T14:23:31.722Z"
 status: "active"
 ---
 

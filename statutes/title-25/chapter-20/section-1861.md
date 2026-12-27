@@ -3,9 +3,9 @@ title: "Section 1861 - Definition of tribally controlled postsecondary career an
 usc_title: 25
 usc_section: "1861"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1861"
-generated_at: "2026-12-27T14:22:07.225Z"
+generated_at: "2026-12-27T14:23:29.735Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3519 - Access to information"
 usc_title: 44
 usc_section: "3519"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3519"
-generated_at: "2026-12-27T14:22:29.524Z"
+generated_at: "2026-12-27T14:23:55.278Z"
 status: "active"
 ---
 

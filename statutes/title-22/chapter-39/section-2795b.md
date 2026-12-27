@@ -3,9 +3,9 @@ title: "Section 2795b - Repealed. Pub. L. 104–164, title I, § 145(a), July 21
 usc_title: 22
 usc_section: "2795b"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2795b"
-generated_at: "2026-12-27T14:22:10.116Z"
+generated_at: "2026-12-27T14:23:31.506Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1379 - Transitional rules on enactment"
 usc_title: 26
 usc_section: "1379"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1379"
-generated_at: "2026-12-27T14:22:16.378Z"
+generated_at: "2026-12-27T14:23:38.281Z"
 status: "active"
 ---
 

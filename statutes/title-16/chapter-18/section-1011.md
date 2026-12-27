@@ -3,9 +3,9 @@ title: "Section 1011 - Watershed restoration and enhancement agreements"
 usc_title: 16
 usc_section: "1011"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1011"
-generated_at: "2026-12-27T14:22:05.011Z"
+generated_at: "2026-12-27T14:23:27.178Z"
 status: "active"
 ---
 

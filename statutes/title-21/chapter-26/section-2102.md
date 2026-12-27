@@ -3,9 +3,9 @@ title: "Section 2102 - Ensuring the safety of pet food"
 usc_title: 21
 usc_section: "2102"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 2102"
-generated_at: "2026-12-27T14:22:08.448Z"
+generated_at: "2026-12-27T14:23:32.532Z"
 status: "active"
 ---
 

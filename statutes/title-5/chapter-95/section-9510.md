@@ -3,9 +3,9 @@ title: "Section 9510 - General workforce staffing"
 usc_title: 5
 usc_section: "9510"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9510"
-generated_at: "2026-12-27T14:21:46.456Z"
+generated_at: "2026-12-27T14:23:08.661Z"
 status: "active"
 ---
 

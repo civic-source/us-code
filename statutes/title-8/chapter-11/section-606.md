@@ -3,9 +3,9 @@ title: "Section 606 - Transferred"
 usc_title: 8
 usc_section: "606"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 606"
-generated_at: "2026-12-27T14:21:50.307Z"
+generated_at: "2026-12-27T14:23:10.146Z"
 status: "transferred"
 ---
 

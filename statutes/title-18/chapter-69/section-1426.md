@@ -3,9 +3,9 @@ title: "Section 1426 - Reproduction of naturalization or citizenship papers"
 usc_title: 18
 usc_section: "1426"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1426"
-generated_at: "2026-12-27T14:22:01.725Z"
+generated_at: "2026-12-27T14:23:23.999Z"
 status: "active"
 ---
 

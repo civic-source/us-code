@@ -3,9 +3,9 @@ title: "Section 2352 - Distribution of funds for postsecondary education program
 usc_title: 20
 usc_section: "2352"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2352"
-generated_at: "2026-12-27T14:22:03.205Z"
+generated_at: "2026-12-27T14:23:25.365Z"
 status: "active"
 ---
 

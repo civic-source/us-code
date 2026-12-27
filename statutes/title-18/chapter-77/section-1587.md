@@ -3,9 +3,9 @@ title: "Section 1587 - Possession of slaves aboard vessel"
 usc_title: 18
 usc_section: "1587"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1587"
-generated_at: "2026-12-27T14:22:01.733Z"
+generated_at: "2026-12-27T14:23:24.008Z"
 status: "active"
 ---
 

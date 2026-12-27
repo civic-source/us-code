@@ -3,9 +3,9 @@ title: "Section 40704 - Research program on perceived impact of sonic booms"
 usc_title: 51
 usc_section: "40704"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40704"
-generated_at: "2026-12-27T14:22:43.765Z"
+generated_at: "2026-12-27T14:24:03.046Z"
 status: "active"
 ---
 

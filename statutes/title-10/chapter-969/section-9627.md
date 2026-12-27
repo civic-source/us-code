@@ -3,9 +3,9 @@ title: "Section 9627 - Supplies: educational institutions"
 usc_title: 10
 usc_section: "9627"
 chapter: 969
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9627"
-generated_at: "2026-12-27T14:21:53.851Z"
+generated_at: "2026-12-27T14:23:14.086Z"
 status: "active"
 ---
 

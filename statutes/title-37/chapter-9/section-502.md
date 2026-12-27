@@ -3,9 +3,9 @@ title: "Section 502 - Absences due to sickness, wounds, and certain other causes
 usc_title: 37
 usc_section: "502"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 502"
-generated_at: "2026-12-27T14:22:22.102Z"
+generated_at: "2026-12-27T14:23:43.639Z"
 status: "active"
 ---
 

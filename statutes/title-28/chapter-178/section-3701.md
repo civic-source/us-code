@@ -3,9 +3,9 @@ title: "Section 3701 - Definitions"
 usc_title: 28
 usc_section: "3701"
 chapter: 178
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 3701"
-generated_at: "2026-12-27T14:22:12.507Z"
+generated_at: "2026-12-27T14:23:35.353Z"
 status: "active"
 ---
 

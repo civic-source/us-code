@@ -3,9 +3,9 @@ title: "Section 110 - Qualified lessee construction allowances for short-term le
 usc_title: 26
 usc_section: "110"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 110"
-generated_at: "2026-12-27T14:22:15.827Z"
+generated_at: "2026-12-27T14:23:37.758Z"
 status: "active"
 ---
 

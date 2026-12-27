@@ -3,9 +3,9 @@ title: "Section 419 - Special provisions concerning overseas contingency operati
 usc_title: 5
 usc_section: "419"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 419"
-generated_at: "2026-12-27T14:21:46.059Z"
+generated_at: "2026-12-27T14:23:08.251Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 474b - Repealed. Pub. L. 117–81, div. A, title VI, § 604(a), 
 usc_title: 37
 usc_section: "474b"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 474b"
-generated_at: "2026-12-27T14:22:22.097Z"
+generated_at: "2026-12-27T14:23:43.636Z"
 status: "repealed"
 ---
 

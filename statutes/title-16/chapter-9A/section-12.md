@@ -3,9 +3,9 @@ title: "Section 12 - South Carolina fish hatchery; authorization of appropriatio
 usc_title: 16
 usc_section: "12"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 12"
-generated_at: "2026-12-27T14:22:04.948Z"
+generated_at: "2026-12-27T14:23:27.114Z"
 status: "active"
 ---
 

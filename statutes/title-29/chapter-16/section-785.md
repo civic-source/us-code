@@ -3,9 +3,9 @@ title: "Section 785 - Authorization of appropriations"
 usc_title: 29
 usc_section: "785"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 785"
-generated_at: "2026-12-27T14:22:13.251Z"
+generated_at: "2026-12-27T14:23:34.626Z"
 status: "active"
 ---
 

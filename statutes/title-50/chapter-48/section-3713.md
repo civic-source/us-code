@@ -3,9 +3,9 @@ title: "Section 3713 - Authority for urgent threat reduction activities under De
 usc_title: 50
 usc_section: "3713"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3713"
-generated_at: "2026-12-27T14:22:38.887Z"
+generated_at: "2026-12-27T14:24:01.170Z"
 status: "active"
 ---
 

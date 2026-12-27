@@ -3,9 +3,9 @@ title: "Section 691 - Cheyenne Bottoms Migratory Bird Refuge; location; acquisit
 usc_title: 16
 usc_section: "691"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 691"
-generated_at: "2026-12-27T14:22:04.919Z"
+generated_at: "2026-12-27T14:23:27.088Z"
 status: "active"
 ---
 

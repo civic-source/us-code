@@ -3,9 +3,9 @@ title: "Section 483 - Repealed. Pub. L. 91–173, title V, § 509, Dec. 30, 1969
 usc_title: 30
 usc_section: "483"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 483"
-generated_at: "2026-12-27T14:22:11.930Z"
+generated_at: "2026-12-27T14:23:33.993Z"
 status: "repealed"
 ---
 

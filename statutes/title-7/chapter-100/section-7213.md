@@ -3,9 +3,9 @@ title: "Section 7213 - Amounts available for contract payments"
 usc_title: 7
 usc_section: "7213"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7213"
-generated_at: "2026-12-27T14:21:49.659Z"
+generated_at: "2026-12-27T14:23:15.954Z"
 status: "active"
 ---
 

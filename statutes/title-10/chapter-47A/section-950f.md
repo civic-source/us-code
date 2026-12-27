@@ -3,9 +3,9 @@ title: "Section 950f - Review by United States Court of Military Commission Revi
 usc_title: 10
 usc_section: "950f"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 950f"
-generated_at: "2026-12-27T14:21:53.025Z"
+generated_at: "2026-12-27T14:23:13.233Z"
 status: "active"
 ---
 

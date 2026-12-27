@@ -3,9 +3,9 @@ title: "Section 1741 - Enabling middle mile broadband infrastructure"
 usc_title: 47
 usc_section: "1741"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 1741"
-generated_at: "2026-12-27T14:22:39.442Z"
+generated_at: "2026-12-27T14:23:57.534Z"
 status: "active"
 ---
 

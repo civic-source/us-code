@@ -3,9 +3,9 @@ title: "Section 1405y - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 S
 usc_title: 48
 usc_section: "1405y"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1405y"
-generated_at: "2026-12-27T14:22:39.651Z"
+generated_at: "2026-12-27T14:23:57.736Z"
 status: "repealed"
 ---
 

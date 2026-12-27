@@ -3,9 +3,9 @@ title: "Section 1266 - Hudson River reclamation demonstration proj­ect"
 usc_title: 33
 usc_section: "1266"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1266"
-generated_at: "2026-12-27T14:22:19.473Z"
+generated_at: "2026-12-27T14:23:41.561Z"
 status: "active"
 ---
 

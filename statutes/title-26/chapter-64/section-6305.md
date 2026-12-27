@@ -3,9 +3,9 @@ title: "Section 6305 - Collection of certain liability"
 usc_title: 26
 usc_section: "6305"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6305"
-generated_at: "2026-12-27T14:22:16.702Z"
+generated_at: "2026-12-27T14:23:38.603Z"
 status: "active"
 ---
 

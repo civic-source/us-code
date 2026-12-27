@@ -3,9 +3,9 @@ title: "Section 9204 - Adverse action"
 usc_title: 5
 usc_section: "9204"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 9204"
-generated_at: "2026-12-27T14:21:46.455Z"
+generated_at: "2026-12-27T14:23:08.660Z"
 status: "active"
 ---
 

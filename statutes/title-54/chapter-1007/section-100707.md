@@ -3,9 +3,9 @@ title: "Section 100707 - Confidentiality of information"
 usc_title: 54
 usc_section: "100707"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100707"
-generated_at: "2026-12-27T14:22:43.562Z"
+generated_at: "2026-12-27T14:24:02.841Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1154 - Reference of data to armed services and other Government 
 usc_title: 15
 usc_section: "1154"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1154"
-generated_at: "2026-12-27T14:21:58.596Z"
+generated_at: "2026-12-27T14:23:20.839Z"
 status: "active"
 ---
 

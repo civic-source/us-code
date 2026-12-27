@@ -3,9 +3,9 @@ title: "Section 168 - Repealed. Pub. L. 114–328, div. A, title XII, § 1253(a)
 usc_title: 10
 usc_section: "168"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 168"
-generated_at: "2026-12-27T14:21:52.826Z"
+generated_at: "2026-12-27T14:23:13.033Z"
 status: "repealed"
 ---
 

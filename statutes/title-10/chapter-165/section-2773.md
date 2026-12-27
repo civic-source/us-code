@@ -3,9 +3,9 @@ title: "Section 2773 - Designation, powers, and accountability of deputy disburs
 usc_title: 10
 usc_section: "2773"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2773"
-generated_at: "2026-12-27T14:21:53.419Z"
+generated_at: "2026-12-27T14:23:13.643Z"
 status: "active"
 ---
 

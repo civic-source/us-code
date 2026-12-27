@@ -3,9 +3,9 @@ title: "Section 141 - Enforcement of requirements"
 usc_title: 23
 usc_section: "141"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 141"
-generated_at: "2026-12-27T14:22:07.662Z"
+generated_at: "2026-12-27T14:23:29.135Z"
 status: "active"
 ---
 

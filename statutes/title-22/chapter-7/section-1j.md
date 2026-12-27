@@ -3,9 +3,9 @@ title: "Section 1j - Additional increase in capital stock of Bank; subscription 
 usc_title: 22
 usc_section: "1j"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1j"
-generated_at: "2026-12-27T14:22:09.806Z"
+generated_at: "2026-12-27T14:23:31.159Z"
 status: "active"
 ---
 

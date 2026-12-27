@@ -3,9 +3,9 @@ title: "Section 694a - Hunting, pursuing, capturing, etc., in sanctuaries in nat
 usc_title: 16
 usc_section: "694a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 694a"
-generated_at: "2026-12-27T14:22:04.920Z"
+generated_at: "2026-12-27T14:23:27.089Z"
 status: "active"
 ---
 

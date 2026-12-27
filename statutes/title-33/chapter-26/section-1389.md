@@ -3,9 +3,9 @@ title: "Section 1389 - Clean watersheds needs survey"
 usc_title: 33
 usc_section: "1389"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1389"
-generated_at: "2026-12-27T14:22:19.546Z"
+generated_at: "2026-12-27T14:23:41.617Z"
 status: "active"
 ---
 

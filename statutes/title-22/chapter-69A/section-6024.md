@@ -3,9 +3,9 @@ title: "Section 6024 - Severability"
 usc_title: 22
 usc_section: "6024"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 6024"
-generated_at: "2026-12-27T14:22:10.236Z"
+generated_at: "2026-12-27T14:23:31.635Z"
 status: "active"
 ---
 

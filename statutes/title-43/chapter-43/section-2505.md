@@ -3,9 +3,9 @@ title: "Section 2505 - Suspension of entries for correction of clerical errors; 
 usc_title: 43
 usc_section: "2505"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2505"
-generated_at: "2026-12-27T14:22:29.085Z"
+generated_at: "2026-12-27T14:23:55.855Z"
 status: "active"
 ---
 

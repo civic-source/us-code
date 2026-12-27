@@ -3,9 +3,9 @@ title: "Section 8734 - Repayment of loans"
 usc_title: 7
 usc_section: "8734"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8734"
-generated_at: "2026-12-27T14:21:49.719Z"
+generated_at: "2026-12-27T14:23:16.015Z"
 status: "active"
 ---
 

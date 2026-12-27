@@ -3,9 +3,9 @@ title: "Section 2035 - Adjustments for certain gifts made within 3 years of dece
 usc_title: 26
 usc_section: "2035"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2035"
-generated_at: "2026-12-27T14:22:16.412Z"
+generated_at: "2026-12-27T14:23:38.313Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 302 - Incorporation by reference"
 usc_title: 9
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "9 U.S.C. § 302"
-generated_at: "2026-12-27T14:21:47.610Z"
+generated_at: "2026-12-27T14:23:14.242Z"
 status: "active"
 ---
 

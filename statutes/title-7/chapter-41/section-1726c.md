@@ -3,9 +3,9 @@ title: "Section 1726c - Local and regional food aid procurement projects"
 usc_title: 7
 usc_section: "1726c"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1726c"
-generated_at: "2026-12-27T14:21:49.405Z"
+generated_at: "2026-12-27T14:23:15.698Z"
 status: "active"
 ---
 

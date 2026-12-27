@@ -3,9 +3,9 @@ title: "Section 375c - Sales of small tracts to resident farm owners and entryme
 usc_title: 43
 usc_section: "375c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 375c"
-generated_at: "2026-12-27T14:22:28.928Z"
+generated_at: "2026-12-27T14:23:55.705Z"
 status: "active"
 ---
 

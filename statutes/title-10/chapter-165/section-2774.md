@@ -3,9 +3,9 @@ title: "Section 2774 - Claims for overpayment of pay and allowances and of trave
 usc_title: 10
 usc_section: "2774"
 chapter: 165
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2774"
-generated_at: "2026-12-27T14:21:53.420Z"
+generated_at: "2026-12-27T14:23:13.644Z"
 status: "active"
 ---
 

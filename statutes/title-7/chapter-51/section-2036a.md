@@ -3,9 +3,9 @@ title: "Section 2036a - Nutrition education and obesity prevention grant program
 usc_title: 7
 usc_section: "2036a"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2036a"
-generated_at: "2026-12-27T14:21:49.513Z"
+generated_at: "2026-12-27T14:23:15.806Z"
 status: "active"
 ---
 

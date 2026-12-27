@@ -3,9 +3,9 @@ title: "Section 22503 - Membership"
 usc_title: 36
 usc_section: "22503"
 chapter: 225
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 22503"
-generated_at: "2026-12-27T14:22:21.701Z"
+generated_at: "2026-12-27T14:23:45.185Z"
 status: "active"
 ---
 

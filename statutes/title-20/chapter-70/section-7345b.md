@@ -3,9 +3,9 @@ title: "Section 7345b - Repealed. Pub. L. 114–95, title V, § 5003(3), Dec. 10
 usc_title: 20
 usc_section: "7345b"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7345b"
-generated_at: "2026-12-27T14:22:03.319Z"
+generated_at: "2026-12-27T14:23:25.477Z"
 status: "repealed"
 ---
 

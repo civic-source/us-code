@@ -3,9 +3,9 @@ title: "Section 2164c - Authorization of dual or concurrent enrollment programs 
 usc_title: 10
 usc_section: "2164c"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2164c"
-generated_at: "2026-12-27T14:21:53.267Z"
+generated_at: "2026-12-27T14:23:13.489Z"
 status: "active"
 ---
 

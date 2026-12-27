@@ -3,9 +3,9 @@ title: "Section 8813 - Subcommittee on Quantum Information Science"
 usc_title: 15
 usc_section: "8813"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 8813"
-generated_at: "2026-12-27T14:21:58.851Z"
+generated_at: "2026-12-27T14:23:21.108Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Flag; stripes and stars on"
 usc_title: 4
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 1"
-generated_at: "2026-12-27T14:21:44.451Z"
+generated_at: "2026-12-27T14:23:06.588Z"
 status: "active"
 ---
 

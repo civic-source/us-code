@@ -3,9 +3,9 @@ title: "Section 8431 - Notice of violation; other general provisions"
 usc_title: 42
 usc_section: "8431"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8431"
-generated_at: "2026-12-27T14:22:36.118Z"
+generated_at: "2026-12-27T14:23:54.021Z"
 status: "active"
 ---
 

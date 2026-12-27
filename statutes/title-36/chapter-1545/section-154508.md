@@ -3,9 +3,9 @@ title: "Section 154508 - Duty to maintain corporate and tax-exempt status"
 usc_title: 36
 usc_section: "154508"
 chapter: 1545
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 154508"
-generated_at: "2026-12-27T14:22:21.780Z"
+generated_at: "2026-12-27T14:23:45.267Z"
 status: "active"
 ---
 

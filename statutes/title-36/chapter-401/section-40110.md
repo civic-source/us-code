@@ -3,9 +3,9 @@ title: "Section 40110 - Service of process"
 usc_title: 36
 usc_section: "40110"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40110"
-generated_at: "2026-12-27T14:22:21.714Z"
+generated_at: "2026-12-27T14:23:45.203Z"
 status: "active"
 ---
 

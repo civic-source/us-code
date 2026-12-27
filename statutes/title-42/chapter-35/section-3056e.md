@@ -3,9 +3,9 @@ title: "Section 3056e - Equitable distribution"
 usc_title: 42
 usc_section: "3056e"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3056e"
-generated_at: "2026-12-27T14:22:35.660Z"
+generated_at: "2026-12-27T14:23:53.538Z"
 status: "active"
 ---
 

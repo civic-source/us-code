@@ -3,9 +3,9 @@ title: "Section 7002 - Exemption to preemption"
 usc_title: 15
 usc_section: "7002"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 7002"
-generated_at: "2026-12-27T14:21:58.818Z"
+generated_at: "2026-12-27T14:23:21.073Z"
 status: "active"
 ---
 

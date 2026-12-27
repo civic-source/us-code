@@ -3,9 +3,9 @@ title: "Section 77kkk - Preferential collection of claims against obligor"
 usc_title: 15
 usc_section: "77kkk"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 77kkk"
-generated_at: "2026-12-27T14:21:58.324Z"
+generated_at: "2026-12-27T14:23:20.539Z"
 status: "active"
 ---
 

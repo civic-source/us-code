@@ -3,9 +3,9 @@ title: "Section 4032 - Additional duties on certain agricultural goods"
 usc_title: 19
 usc_section: "4032"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 4032"
-generated_at: "2026-12-27T14:22:01.081Z"
+generated_at: "2026-12-27T14:23:23.425Z"
 status: "active"
 ---
 

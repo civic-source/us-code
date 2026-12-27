@@ -3,9 +3,9 @@ title: "Section 2264 - Repealed. Pub. L. 116–260, div. AA, title III, § 360(a
 usc_title: 33
 usc_section: "2264"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2264"
-generated_at: "2026-12-27T14:22:19.587Z"
+generated_at: "2026-12-27T14:23:41.659Z"
 status: "repealed"
 ---
 

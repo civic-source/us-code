@@ -3,9 +3,9 @@ title: "Section 2294a - Contracts for periodic payments to offset costs of purch
 usc_title: 12
 usc_section: "2294a"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2294a"
-generated_at: "2026-12-27T14:21:57.074Z"
+generated_at: "2026-12-27T14:23:19.177Z"
 status: "active"
 ---
 

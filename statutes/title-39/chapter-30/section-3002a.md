@@ -3,9 +3,9 @@ title: "Section 3002a - Nonmailability of locksmithing devices"
 usc_title: 39
 usc_section: "3002a"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3002a"
-generated_at: "2026-12-27T14:22:24.271Z"
+generated_at: "2026-12-27T14:23:45.435Z"
 status: "active"
 ---
 

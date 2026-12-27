@@ -3,9 +3,9 @@ title: "Section 7503 - Relation to other audit requirements"
 usc_title: 31
 usc_section: "7503"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 7503"
-generated_at: "2026-12-27T14:22:18.840Z"
+generated_at: "2026-12-27T14:23:42.270Z"
 status: "active"
 ---
 

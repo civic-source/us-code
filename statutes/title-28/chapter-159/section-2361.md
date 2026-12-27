@@ -3,9 +3,9 @@ title: "Section 2361 - Process and procedure"
 usc_title: 28
 usc_section: "2361"
 chapter: 159
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2361"
-generated_at: "2026-12-27T14:22:12.486Z"
+generated_at: "2026-12-27T14:23:35.332Z"
 status: "active"
 ---
 

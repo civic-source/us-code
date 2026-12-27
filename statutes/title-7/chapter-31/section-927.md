@@ -3,9 +3,9 @@ title: "Section 927 - General duties and prohibitions"
 usc_title: 7
 usc_section: "927"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 927"
-generated_at: "2026-12-27T14:21:49.285Z"
+generated_at: "2026-12-27T14:23:15.577Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1270b - Transferred"
 usc_title: 48
 usc_section: "1270b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1270b"
-generated_at: "2026-12-27T14:22:39.646Z"
+generated_at: "2026-12-27T14:23:57.731Z"
 status: "transferred"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4815 - Unfunded priorities of the national technology and indust
 usc_title: 10
 usc_section: "4815"
 chapter: 382
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 4815"
-generated_at: "2026-12-27T14:21:53.588Z"
+generated_at: "2026-12-27T14:23:13.816Z"
 status: "active"
 ---
 

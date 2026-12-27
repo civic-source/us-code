@@ -3,9 +3,9 @@ title: "Section 55333 - Exemption from restriction on transporting certain cargo
 usc_title: 46
 usc_section: "55333"
 chapter: 553
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 55333"
-generated_at: "2026-12-27T14:22:40.327Z"
+generated_at: "2026-12-27T14:24:00.198Z"
 status: "active"
 ---
 

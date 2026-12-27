@@ -3,9 +3,9 @@ title: "Section 10502 - Chief of the National Guard Bureau: appointment; adviser
 usc_title: 10
 usc_section: "10502"
 chapter: 1011
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10502"
-generated_at: "2026-12-27T14:21:53.868Z"
+generated_at: "2026-12-27T14:23:14.103Z"
 status: "active"
 ---
 

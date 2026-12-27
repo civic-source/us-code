@@ -3,9 +3,9 @@ title: "Section 343g - Repealed. June 26, 1953, ch. 157, § 2, 67 Stat. 86"
 usc_title: 7
 usc_section: "343g"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 343g"
-generated_at: "2026-12-27T14:21:49.245Z"
+generated_at: "2026-12-27T14:23:15.537Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 8583 - Annuity premium to be paid by monthly installments; gover
 usc_title: 10
 usc_section: "8583"
 chapter: 857
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8583"
-generated_at: "2026-12-27T14:21:53.757Z"
+generated_at: "2026-12-27T14:23:13.989Z"
 status: "active"
 ---
 

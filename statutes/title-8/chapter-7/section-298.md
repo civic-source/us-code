@@ -3,9 +3,9 @@ title: "Section 298 - Omitted"
 usc_title: 8
 usc_section: "298"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 298"
-generated_at: "2026-12-27T14:21:50.306Z"
+generated_at: "2026-12-27T14:23:10.144Z"
 status: "omitted"
 ---
 

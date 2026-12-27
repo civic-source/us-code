@@ -3,9 +3,9 @@ title: "Section 40731 - Issuance or loan of firearms and supplies"
 usc_title: 36
 usc_section: "40731"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 40731"
-generated_at: "2026-12-27T14:22:21.724Z"
+generated_at: "2026-12-27T14:23:45.209Z"
 status: "active"
 ---
 

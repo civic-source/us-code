@@ -3,9 +3,9 @@ title: "Section 66 - Repealed. Pub. L. 93–344, title V, § 505(1), July 12, 19
 usc_title: 2
 usc_section: "66"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 66"
-generated_at: "2026-12-27T14:21:45.041Z"
+generated_at: "2026-12-27T14:23:07.259Z"
 status: "repealed"
 ---
 

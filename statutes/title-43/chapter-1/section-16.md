@@ -3,9 +3,9 @@ title: "Section 16 - Engrossing and recording patents"
 usc_title: 43
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 16"
-generated_at: "2026-12-27T14:22:28.887Z"
+generated_at: "2026-12-27T14:23:55.676Z"
 status: "active"
 ---
 

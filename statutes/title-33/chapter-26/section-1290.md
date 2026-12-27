@@ -3,9 +3,9 @@ title: "Section 1290 - Annual survey"
 usc_title: 33
 usc_section: "1290"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1290"
-generated_at: "2026-12-27T14:22:19.492Z"
+generated_at: "2026-12-27T14:23:41.580Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41719 - Air service termination notice"
 usc_title: 49
 usc_section: "41719"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41719"
-generated_at: "2026-12-27T14:22:41.850Z"
+generated_at: "2026-12-27T14:23:59.368Z"
 status: "active"
 ---
 

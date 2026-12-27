@@ -3,9 +3,9 @@ title: "Section 10159 - Law enforcement training programs"
 usc_title: 34
 usc_section: "10159"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10159"
-generated_at: "2026-12-27T14:22:20.028Z"
+generated_at: "2026-12-27T14:23:40.788Z"
 status: "active"
 ---
 

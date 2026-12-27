@@ -3,9 +3,9 @@ title: "Section 1825 - Payment of fees"
 usc_title: 28
 usc_section: "1825"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1825"
-generated_at: "2026-12-27T14:22:12.456Z"
+generated_at: "2026-12-27T14:23:35.301Z"
 status: "active"
 ---
 

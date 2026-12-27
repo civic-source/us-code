@@ -3,9 +3,9 @@ title: "Section 375b - Disposal of tracts too small to be classed farm units"
 usc_title: 43
 usc_section: "375b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 375b"
-generated_at: "2026-12-27T14:22:28.928Z"
+generated_at: "2026-12-27T14:23:55.705Z"
 status: "active"
 ---
 

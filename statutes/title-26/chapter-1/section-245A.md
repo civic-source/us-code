@@ -3,9 +3,9 @@ title: "Section 245A - Deduction for foreign source-portion of dividends receive
 usc_title: 26
 usc_section: "245A"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 245A"
-generated_at: "2026-12-27T14:22:15.961Z"
+generated_at: "2026-12-27T14:23:37.888Z"
 status: "active"
 ---
 

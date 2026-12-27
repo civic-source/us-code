@@ -3,9 +3,9 @@ title: "Section 955 - Limitation on use of statistical information"
 usc_title: 7
 usc_section: "955"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 955"
-generated_at: "2026-12-27T14:21:49.295Z"
+generated_at: "2026-12-27T14:23:15.587Z"
 status: "active"
 ---
 

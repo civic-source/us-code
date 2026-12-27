@@ -3,9 +3,9 @@ title: "Section 8801 - Congressional findings"
 usc_title: 42
 usc_section: "8801"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8801"
-generated_at: "2026-12-27T14:22:36.129Z"
+generated_at: "2026-12-27T14:23:54.030Z"
 status: "active"
 ---
 

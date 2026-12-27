@@ -3,9 +3,9 @@ title: "Section 14a - Deposit of grant funds received by Bureau from other Feder
 usc_title: 25
 usc_section: "14a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 14a"
-generated_at: "2026-12-27T14:22:07.108Z"
+generated_at: "2026-12-27T14:23:29.625Z"
 status: "active"
 ---
 

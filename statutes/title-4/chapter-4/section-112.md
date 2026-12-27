@@ -3,9 +3,9 @@ title: "Section 112 - Compacts between States for cooperation in prevention of c
 usc_title: 4
 usc_section: "112"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 112"
-generated_at: "2026-12-27T14:21:44.456Z"
+generated_at: "2026-12-27T14:23:06.598Z"
 status: "active"
 ---
 

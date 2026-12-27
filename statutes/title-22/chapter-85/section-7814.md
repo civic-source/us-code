@@ -3,9 +3,9 @@ title: "Section 7814 - Actions to promote freedom of information"
 usc_title: 22
 usc_section: "7814"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7814"
-generated_at: "2026-12-27T14:22:10.306Z"
+generated_at: "2026-12-27T14:23:31.702Z"
 status: "active"
 ---
 

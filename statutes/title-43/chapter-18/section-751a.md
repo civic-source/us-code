@@ -3,9 +3,9 @@ title: "Section 751a - Survey system extended to Alaska"
 usc_title: 43
 usc_section: "751a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 751a"
-generated_at: "2026-12-27T14:22:28.981Z"
+generated_at: "2026-12-27T14:23:55.754Z"
 status: "active"
 ---
 

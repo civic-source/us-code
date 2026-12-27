@@ -3,9 +3,9 @@ title: "Section 3705 - Transparency and accountability for nonpostal services"
 usc_title: 39
 usc_section: "3705"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3705"
-generated_at: "2026-12-27T14:22:24.288Z"
+generated_at: "2026-12-27T14:23:45.448Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 282a - Authorization of appropriations"
 usc_title: 42
 usc_section: "282a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 282a"
-generated_at: "2026-12-27T14:22:34.251Z"
+generated_at: "2026-12-27T14:23:52.142Z"
 status: "active"
 ---
 

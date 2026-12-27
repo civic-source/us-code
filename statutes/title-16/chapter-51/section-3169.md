@@ -3,9 +3,9 @@ title: "Section 3169 - Valid existing right of access"
 usc_title: 16
 usc_section: "3169"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3169"
-generated_at: "2026-12-27T14:22:05.206Z"
+generated_at: "2026-12-27T14:23:27.364Z"
 status: "active"
 ---
 

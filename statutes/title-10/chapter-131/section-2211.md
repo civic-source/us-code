@@ -3,9 +3,9 @@ title: "Section 2211 - Reimbursement for equipment, material, or services furnis
 usc_title: 10
 usc_section: "2211"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2211"
-generated_at: "2026-12-27T14:21:53.278Z"
+generated_at: "2026-12-27T14:23:13.500Z"
 status: "active"
 ---
 

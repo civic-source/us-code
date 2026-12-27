@@ -3,9 +3,9 @@ title: "Section 1022g - General provisions"
 usc_title: 20
 usc_section: "1022g"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1022g"
-generated_at: "2026-12-27T14:22:02.969Z"
+generated_at: "2026-12-27T14:23:25.160Z"
 status: "active"
 ---
 

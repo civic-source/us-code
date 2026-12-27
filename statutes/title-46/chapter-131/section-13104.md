@@ -3,9 +3,9 @@ title: "Section 13104 - Allocations"
 usc_title: 46
 usc_section: "13104"
 chapter: 131
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 13104"
-generated_at: "2026-12-27T14:22:40.230Z"
+generated_at: "2026-12-27T14:24:00.090Z"
 status: "active"
 ---
 

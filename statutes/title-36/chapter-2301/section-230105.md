@@ -3,9 +3,9 @@ title: "Section 230105 - Exclusive right to name, seal, emblems, and badges"
 usc_title: 36
 usc_section: "230105"
 chapter: 2301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 230105"
-generated_at: "2026-12-27T14:22:21.808Z"
+generated_at: "2026-12-27T14:23:45.296Z"
 status: "active"
 ---
 

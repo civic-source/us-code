@@ -3,9 +3,9 @@ title: "Section 13604 - Assisted applications"
 usc_title: 42
 usc_section: "13604"
 chapter: 135
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13604"
-generated_at: "2026-12-27T14:22:36.357Z"
+generated_at: "2026-12-27T14:23:54.260Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 73 - Same; removal from seat of Government"
 usc_title: 4
 usc_section: "73"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "4 U.S.C. § 73"
-generated_at: "2026-12-27T14:21:44.455Z"
+generated_at: "2026-12-27T14:23:06.596Z"
 status: "active"
 ---
 

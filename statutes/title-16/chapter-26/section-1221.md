@@ -3,9 +3,9 @@ title: "Section 1221 - Congressional declaration of policy"
 usc_title: 16
 usc_section: "1221"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1221"
-generated_at: "2026-12-27T14:22:05.040Z"
+generated_at: "2026-12-27T14:23:27.206Z"
 status: "active"
 ---
 

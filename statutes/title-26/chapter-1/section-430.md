@@ -3,9 +3,9 @@ title: "Section 430 - Minimum funding standards for single-employer defined bene
 usc_title: 26
 usc_section: "430"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 430"
-generated_at: "2026-12-27T14:22:16.104Z"
+generated_at: "2026-12-27T14:23:38.022Z"
 status: "active"
 ---
 

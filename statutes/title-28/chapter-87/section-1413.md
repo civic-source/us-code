@@ -3,9 +3,9 @@ title: "Section 1413 - Venue of cases under chapter 5 of title 3"
 usc_title: 28
 usc_section: "1413"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1413"
-generated_at: "2026-12-27T14:22:12.438Z"
+generated_at: "2026-12-27T14:23:35.282Z"
 status: "active"
 ---
 

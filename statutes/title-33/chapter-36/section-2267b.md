@@ -3,9 +3,9 @@ title: "Section 2267b - Post-disaster watershed assessments"
 usc_title: 33
 usc_section: "2267b"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2267b"
-generated_at: "2026-12-27T14:22:19.587Z"
+generated_at: "2026-12-27T14:23:41.660Z"
 status: "active"
 ---
 

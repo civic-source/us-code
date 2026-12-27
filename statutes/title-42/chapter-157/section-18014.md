@@ -3,9 +3,9 @@ title: "Section 18014 - Treatment of expatriate health plans under ACA"
 usc_title: 42
 usc_section: "18014"
 chapter: 157
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18014"
-generated_at: "2026-12-27T14:22:36.474Z"
+generated_at: "2026-12-27T14:23:54.380Z"
 status: "active"
 ---
 

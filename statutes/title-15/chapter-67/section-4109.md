@@ -3,9 +3,9 @@ title: "Section 4109 - Coordination and review of budget requests; Office of Sci
 usc_title: 15
 usc_section: "4109"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 4109"
-generated_at: "2026-12-27T14:21:58.772Z"
+generated_at: "2026-12-27T14:23:21.022Z"
 status: "active"
 ---
 

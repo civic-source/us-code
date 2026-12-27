@@ -3,9 +3,9 @@ title: "Section 503 - Absence without leave or over leave"
 usc_title: 37
 usc_section: "503"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 503"
-generated_at: "2026-12-27T14:22:22.102Z"
+generated_at: "2026-12-27T14:23:43.640Z"
 status: "active"
 ---
 

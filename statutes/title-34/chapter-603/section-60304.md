@@ -3,9 +3,9 @@ title: "Section 60304 - State reports"
 usc_title: 34
 usc_section: "60304"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60304"
-generated_at: "2026-12-27T14:22:20.184Z"
+generated_at: "2026-12-27T14:23:40.961Z"
 status: "active"
 ---
 

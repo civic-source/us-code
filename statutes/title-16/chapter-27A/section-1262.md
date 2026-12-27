@@ -3,9 +3,9 @@ title: "Section 1262 - National Recreational Trails Advisory Committee"
 usc_title: 16
 usc_section: "1262"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1262"
-generated_at: "2026-12-27T14:22:05.048Z"
+generated_at: "2026-12-27T14:23:27.224Z"
 status: "active"
 ---
 

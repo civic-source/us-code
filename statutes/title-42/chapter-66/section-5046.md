@@ -3,9 +3,9 @@ title: "Section 5046 - Labor standards for federally assisted projects, building
 usc_title: 42
 usc_section: "5046"
 chapter: 66
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5046"
-generated_at: "2026-12-27T14:22:35.788Z"
+generated_at: "2026-12-27T14:23:53.670Z"
 status: "active"
 ---
 

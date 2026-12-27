@@ -3,9 +3,9 @@ title: "Section 2244 - Finality of determination"
 usc_title: 28
 usc_section: "2244"
 chapter: 153
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2244"
-generated_at: "2026-12-27T14:22:12.474Z"
+generated_at: "2026-12-27T14:23:35.319Z"
 status: "active"
 ---
 

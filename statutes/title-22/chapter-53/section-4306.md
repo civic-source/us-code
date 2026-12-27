@@ -3,9 +3,9 @@ title: "Section 4306 - Location of foreign missions in the District of Columbia"
 usc_title: 22
 usc_section: "4306"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4306"
-generated_at: "2026-12-27T14:22:10.192Z"
+generated_at: "2026-12-27T14:23:31.587Z"
 status: "active"
 ---
 

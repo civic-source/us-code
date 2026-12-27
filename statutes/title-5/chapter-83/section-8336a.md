@@ -3,9 +3,9 @@ title: "Section 8336a - Phased retirement"
 usc_title: 5
 usc_section: "8336a"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8336a"
-generated_at: "2026-12-27T14:21:46.378Z"
+generated_at: "2026-12-27T14:23:08.581Z"
 status: "active"
 ---
 

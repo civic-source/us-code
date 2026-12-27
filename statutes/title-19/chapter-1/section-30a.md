@@ -3,9 +3,9 @@ title: "Section 30a - Repealed. June 17, 1930, ch. 497, § 651(a)(3), 46 Stat. 7
 usc_title: 19
 usc_section: "30a"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 30a"
-generated_at: "2026-12-27T14:22:00.794Z"
+generated_at: "2026-12-27T14:23:23.132Z"
 status: "repealed"
 ---
 

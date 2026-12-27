@@ -3,9 +3,9 @@ title: "Section 1641e - Filing of claims; notice in Federal Register"
 usc_title: 22
 usc_section: "1641e"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1641e"
-generated_at: "2026-12-27T14:22:09.875Z"
+generated_at: "2026-12-27T14:23:31.239Z"
 status: "active"
 ---
 

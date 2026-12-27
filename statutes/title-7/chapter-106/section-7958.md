@@ -3,9 +3,9 @@ title: "Section 7958 - Miscellaneous provisions"
 usc_title: 7
 usc_section: "7958"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7958"
-generated_at: "2026-12-27T14:21:49.698Z"
+generated_at: "2026-12-27T14:23:15.993Z"
 status: "active"
 ---
 

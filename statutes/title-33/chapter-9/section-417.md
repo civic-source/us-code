@@ -3,9 +3,9 @@ title: "Section 417 - Expenses of investigations by Department of the Army"
 usc_title: 33
 usc_section: "417"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 417"
-generated_at: "2026-12-27T14:22:19.381Z"
+generated_at: "2026-12-27T14:23:41.464Z"
 status: "active"
 ---
 

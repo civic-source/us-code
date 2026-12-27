@@ -3,9 +3,9 @@ title: "Section 2903 - Executive Director"
 usc_title: 10
 usc_section: "2903"
 chapter: 172
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2903"
-generated_at: "2026-12-27T14:21:53.456Z"
+generated_at: "2026-12-27T14:23:13.680Z"
 status: "active"
 ---
 

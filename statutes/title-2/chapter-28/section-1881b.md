@@ -3,9 +3,9 @@ title: "Section 1881b - Regulations and procedures"
 usc_title: 2
 usc_section: "1881b"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1881b"
-generated_at: "2026-12-27T14:21:45.149Z"
+generated_at: "2026-12-27T14:23:07.368Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2303 - Duties related to marine casualty assistance and informat
 usc_title: 46
 usc_section: "2303"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 2303"
-generated_at: "2026-12-27T14:22:40.159Z"
+generated_at: "2026-12-27T14:24:00.019Z"
 status: "active"
 ---
 

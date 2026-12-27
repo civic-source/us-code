@@ -3,9 +3,9 @@ title: "Section 5742 - Transportation of remains, dependents, and effects; death
 usc_title: 5
 usc_section: "5742"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5742"
-generated_at: "2026-12-27T14:21:46.286Z"
+generated_at: "2026-12-27T14:23:08.487Z"
 status: "active"
 ---
 

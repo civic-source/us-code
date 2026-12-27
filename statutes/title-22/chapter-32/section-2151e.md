@@ -3,9 +3,9 @@ title: "Section 2151e - Appropriate technology"
 usc_title: 22
 usc_section: "2151e"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2151e"
-generated_at: "2026-12-27T14:22:09.929Z"
+generated_at: "2026-12-27T14:23:31.295Z"
 status: "active"
 ---
 

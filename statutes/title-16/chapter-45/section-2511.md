@@ -3,9 +3,9 @@ title: "Section 2511 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "2511"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2511"
-generated_at: "2026-12-27T14:22:05.193Z"
+generated_at: "2026-12-27T14:23:27.350Z"
 status: "repealed"
 ---
 

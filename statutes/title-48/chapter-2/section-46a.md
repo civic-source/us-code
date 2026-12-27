@@ -3,9 +3,9 @@ title: "Section 46a - Repealed. July 1, 1944, ch. 373, title VII, § 711, former
 usc_title: 48
 usc_section: "46a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 46a"
-generated_at: "2026-12-27T14:22:39.624Z"
+generated_at: "2026-12-27T14:23:57.709Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2201 - Combat zone-related deaths of members of the Armed Forces
 usc_title: 26
 usc_section: "2201"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2201"
-generated_at: "2026-12-27T14:22:16.424Z"
+generated_at: "2026-12-27T14:23:38.325Z"
 status: "active"
 ---
 

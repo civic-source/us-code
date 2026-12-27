@@ -3,9 +3,9 @@ title: "Section 2007 - Decision of President"
 usc_title: 43
 usc_section: "2007"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 2007"
-generated_at: "2026-12-27T14:22:29.078Z"
+generated_at: "2026-12-27T14:23:55.848Z"
 status: "active"
 ---
 

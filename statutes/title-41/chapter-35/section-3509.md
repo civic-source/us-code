@@ -3,9 +3,9 @@ title: "Section 3509 - Notification of violations of Federal criminal law or ove
 usc_title: 41
 usc_section: "3509"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3509"
-generated_at: "2026-12-27T14:22:28.303Z"
+generated_at: "2026-12-27T14:23:54.685Z"
 status: "active"
 ---
 

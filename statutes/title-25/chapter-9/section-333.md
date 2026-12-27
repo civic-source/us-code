@@ -3,9 +3,9 @@ title: "Section 333 - Repealed. Pub. L. 106–462, title I, § 106(a)(1), Nov. 7
 usc_title: 25
 usc_section: "333"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 333"
-generated_at: "2026-12-27T14:22:07.135Z"
+generated_at: "2026-12-27T14:23:29.651Z"
 status: "repealed"
 ---
 

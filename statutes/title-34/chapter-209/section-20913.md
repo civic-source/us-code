@@ -3,9 +3,9 @@ title: "Section 20913 - Registry requirements for sex offenders"
 usc_title: 34
 usc_section: "20913"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20913"
-generated_at: "2026-12-27T14:22:20.146Z"
+generated_at: "2026-12-27T14:23:40.921Z"
 status: "active"
 ---
 

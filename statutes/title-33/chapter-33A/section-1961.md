@@ -3,9 +3,9 @@ title: "Section 1961 - Establishment and purposes of Foundation"
 usc_title: 33
 usc_section: "1961"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1961"
-generated_at: "2026-12-27T14:22:19.564Z"
+generated_at: "2026-12-27T14:23:41.637Z"
 status: "active"
 ---
 

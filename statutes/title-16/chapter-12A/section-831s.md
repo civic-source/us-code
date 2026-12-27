@@ -3,9 +3,9 @@ title: "Section 831s - Possession by Government in time of war; damages to contr
 usc_title: 16
 usc_section: "831s"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831s"
-generated_at: "2026-12-27T14:22:04.983Z"
+generated_at: "2026-12-27T14:23:27.148Z"
 status: "active"
 ---
 

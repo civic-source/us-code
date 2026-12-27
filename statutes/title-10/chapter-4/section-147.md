@@ -3,9 +3,9 @@ title: "Section 147 - Repealed. Pub. L. 119–60, div. A, title IX, § 901(b), D
 usc_title: 10
 usc_section: "147"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 147"
-generated_at: "2026-12-27T14:21:52.817Z"
+generated_at: "2026-12-27T14:23:13.023Z"
 status: "repealed"
 ---
 

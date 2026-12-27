@@ -3,9 +3,9 @@ title: "Section 1357 - Trade agreements with the Philippines"
 usc_title: 22
 usc_section: "1357"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1357"
-generated_at: "2026-12-27T14:22:09.855Z"
+generated_at: "2026-12-27T14:23:31.215Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7611 - Development of a comprehensive, five-year, global strateg
 usc_title: 22
 usc_section: "7611"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7611"
-generated_at: "2026-12-27T14:22:10.297Z"
+generated_at: "2026-12-27T14:23:31.691Z"
 status: "active"
 ---
 

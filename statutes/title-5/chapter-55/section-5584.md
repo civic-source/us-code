@@ -3,9 +3,9 @@ title: "Section 5584 - Claims for overpayment of pay and allowances, and of trav
 usc_title: 5
 usc_section: "5584"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5584"
-generated_at: "2026-12-27T14:21:46.270Z"
+generated_at: "2026-12-27T14:23:08.472Z"
 status: "active"
 ---
 

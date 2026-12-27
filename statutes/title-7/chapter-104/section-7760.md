@@ -3,9 +3,9 @@ title: "Section 7760 - State terminal inspection; transmission of mailed package
 usc_title: 7
 usc_section: "7760"
 chapter: 104
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7760"
-generated_at: "2026-12-27T14:21:49.689Z"
+generated_at: "2026-12-27T14:23:15.985Z"
 status: "active"
 ---
 

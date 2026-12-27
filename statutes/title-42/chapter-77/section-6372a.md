@@ -3,9 +3,9 @@ title: "Section 6372a - Guidelines"
 usc_title: 42
 usc_section: "6372a"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6372a"
-generated_at: "2026-12-27T14:22:35.931Z"
+generated_at: "2026-12-27T14:23:53.818Z"
 status: "active"
 ---
 

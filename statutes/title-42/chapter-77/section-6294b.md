@@ -3,9 +3,9 @@ title: "Section 6294b - WaterSense program"
 usc_title: 42
 usc_section: "6294b"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6294b"
-generated_at: "2026-12-27T14:22:35.906Z"
+generated_at: "2026-12-27T14:23:53.792Z"
 status: "active"
 ---
 

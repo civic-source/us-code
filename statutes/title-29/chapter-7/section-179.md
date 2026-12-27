@@ -3,9 +3,9 @@ title: "Section 179 - Injunctions during national emergency; adjustment efforts 
 usc_title: 29
 usc_section: "179"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 179"
-generated_at: "2026-12-27T14:22:13.197Z"
+generated_at: "2026-12-27T14:23:34.575Z"
 status: "active"
 ---
 

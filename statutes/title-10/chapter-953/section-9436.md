@@ -3,9 +3,9 @@ title: "Section 9436 - Permanent professors; director of admissions"
 usc_title: 10
 usc_section: "9436"
 chapter: 953
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9436"
-generated_at: "2026-12-27T14:21:53.837Z"
+generated_at: "2026-12-27T14:23:14.069Z"
 status: "active"
 ---
 

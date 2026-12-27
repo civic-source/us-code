@@ -3,9 +3,9 @@ title: "Section 1460 - Possession with intent to sell, and sale, of obscene matt
 usc_title: 18
 usc_section: "1460"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1460"
-generated_at: "2026-12-27T14:22:01.725Z"
+generated_at: "2026-12-27T14:23:23.999Z"
 status: "active"
 ---
 

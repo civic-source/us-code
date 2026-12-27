@@ -3,9 +3,9 @@ title: "Section 6296 - Requirements of manufacturers"
 usc_title: 42
 usc_section: "6296"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6296"
-generated_at: "2026-12-27T14:22:35.915Z"
+generated_at: "2026-12-27T14:23:53.799Z"
 status: "active"
 ---
 

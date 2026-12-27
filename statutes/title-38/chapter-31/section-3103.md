@@ -3,9 +3,9 @@ title: "Section 3103 - Periods of eligibility"
 usc_title: 38
 usc_section: "3103"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3103"
-generated_at: "2026-12-27T14:22:23.203Z"
+generated_at: "2026-12-27T14:23:44.626Z"
 status: "active"
 ---
 

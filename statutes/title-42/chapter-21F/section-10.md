@@ -3,9 +3,9 @@ title: "Section 10 - Regulations"
 usc_title: 42
 usc_section: "10"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10"
-generated_at: "2026-12-27T14:22:35.533Z"
+generated_at: "2026-12-27T14:23:53.412Z"
 status: "active"
 ---
 

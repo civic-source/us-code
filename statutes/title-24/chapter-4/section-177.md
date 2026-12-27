@@ -3,9 +3,9 @@ title: "Section 177 - Repealed. Pub. L. 98–621, § 10(h), Nov. 8, 1984, 98 Sta
 usc_title: 24
 usc_section: "177"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 177"
-generated_at: "2026-12-27T14:22:06.646Z"
+generated_at: "2026-12-27T14:23:28.806Z"
 status: "repealed"
 ---
 

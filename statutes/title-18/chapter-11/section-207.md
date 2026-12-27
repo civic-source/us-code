@@ -3,9 +3,9 @@ title: "Section 207 - Restrictions on former officers, employees, and elected of
 usc_title: 18
 usc_section: "207"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 207"
-generated_at: "2026-12-27T14:22:01.635Z"
+generated_at: "2026-12-27T14:23:23.908Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9629 - Proceeds: disposition"
 usc_title: 10
 usc_section: "9629"
 chapter: 969
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9629"
-generated_at: "2026-12-27T14:21:53.851Z"
+generated_at: "2026-12-27T14:23:14.086Z"
 status: "active"
 ---
 

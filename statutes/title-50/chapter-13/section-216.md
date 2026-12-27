@@ -3,9 +3,9 @@ title: "Section 216 - Preventing transportation of goods to aid insurrection"
 usc_title: 50
 usc_section: "216"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 216"
-generated_at: "2026-12-27T14:22:38.642Z"
+generated_at: "2026-12-27T14:24:00.937Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3095 - Notice to Congress of certain transfers of defense articl
 usc_title: 50
 usc_section: "3095"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3095"
-generated_at: "2026-12-27T14:22:38.813Z"
+generated_at: "2026-12-27T14:24:01.095Z"
 status: "active"
 ---
 

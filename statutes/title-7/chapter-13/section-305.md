@@ -3,9 +3,9 @@ title: "Section 305 - Conditions of grant"
 usc_title: 7
 usc_section: "305"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 305"
-generated_at: "2026-12-27T14:21:49.242Z"
+generated_at: "2026-12-27T14:23:15.533Z"
 status: "active"
 ---
 

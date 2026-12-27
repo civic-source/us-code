@@ -3,9 +3,9 @@ title: "Section 153 - Repealed. Pub. L. 103–325, title VI, § 602(e)(22), (23)
 usc_title: 12
 usc_section: "153"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 153"
-generated_at: "2026-12-27T14:21:56.717Z"
+generated_at: "2026-12-27T14:23:18.818Z"
 status: "repealed"
 ---
 

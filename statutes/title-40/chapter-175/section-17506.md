@@ -3,9 +3,9 @@ title: "Section 17506 - Reduction of storage and disposal costs"
 usc_title: 40
 usc_section: "17506"
 chapter: 175
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 17506"
-generated_at: "2026-12-27T14:22:24.646Z"
+generated_at: "2026-12-27T14:23:45.767Z"
 status: "active"
 ---
 

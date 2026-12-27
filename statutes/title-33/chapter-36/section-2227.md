@@ -3,9 +3,9 @@ title: "Section 2227 - Clarification of impacts to other Federal facilities"
 usc_title: 33
 usc_section: "2227"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2227"
-generated_at: "2026-12-27T14:22:19.579Z"
+generated_at: "2026-12-27T14:23:41.652Z"
 status: "active"
 ---
 

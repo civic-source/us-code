@@ -3,9 +3,9 @@ title: "Section 4823 - Consultation with other agencies on commodity classificat
 usc_title: 50
 usc_section: "4823"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 4823"
-generated_at: "2026-12-27T14:22:38.963Z"
+generated_at: "2026-12-27T14:24:01.243Z"
 status: "active"
 ---
 

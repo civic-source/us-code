@@ -3,9 +3,9 @@ title: "Section 1397aa - Purpose; State child health plans"
 usc_title: 42
 usc_section: "1397aa"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1397aa"
-generated_at: "2026-12-27T14:22:35.295Z"
+generated_at: "2026-12-27T14:23:53.166Z"
 status: "active"
 ---
 

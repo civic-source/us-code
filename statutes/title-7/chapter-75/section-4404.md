@@ -3,9 +3,9 @@ title: "Section 4404 - Duties of Secretary of State"
 usc_title: 7
 usc_section: "4404"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 4404"
-generated_at: "2026-12-27T14:21:49.592Z"
+generated_at: "2026-12-27T14:23:15.886Z"
 status: "active"
 ---
 

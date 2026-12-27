@@ -3,9 +3,9 @@ title: "Section 142l - Disbursing Officer of Library of Congress; disbursements 
 usc_title: 2
 usc_section: "142l"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 142l"
-generated_at: "2026-12-27T14:21:45.053Z"
+generated_at: "2026-12-27T14:23:07.273Z"
 status: "active"
 ---
 

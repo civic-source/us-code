@@ -3,9 +3,9 @@ title: "Section 2655a - Bureau of Oceans and International Environmental and Sci
 usc_title: 22
 usc_section: "2655a"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2655a"
-generated_at: "2026-12-27T14:22:10.059Z"
+generated_at: "2026-12-27T14:23:31.445Z"
 status: "active"
 ---
 

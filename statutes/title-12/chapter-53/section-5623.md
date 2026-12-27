@@ -3,9 +3,9 @@ title: "Section 5623 - Expanded access to mainstream financial institutions"
 usc_title: 12
 usc_section: "5623"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5623"
-generated_at: "2026-12-27T14:21:57.199Z"
+generated_at: "2026-12-27T14:23:19.304Z"
 status: "active"
 ---
 

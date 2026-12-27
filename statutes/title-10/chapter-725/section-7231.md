@@ -3,9 +3,9 @@ title: "Section 7231 - Command: chaplains"
 usc_title: 10
 usc_section: "7231"
 chapter: 725
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7231"
-generated_at: "2026-12-27T14:21:53.657Z"
+generated_at: "2026-12-27T14:23:13.885Z"
 status: "active"
 ---
 

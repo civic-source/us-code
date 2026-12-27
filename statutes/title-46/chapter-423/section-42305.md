@@ -3,9 +3,9 @@ title: "Section 42305 - Refusal of clearance and entry"
 usc_title: 46
 usc_section: "42305"
 chapter: 423
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42305"
-generated_at: "2026-12-27T14:22:40.264Z"
+generated_at: "2026-12-27T14:24:00.129Z"
 status: "active"
 ---
 

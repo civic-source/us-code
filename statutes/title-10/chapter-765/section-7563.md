@@ -3,9 +3,9 @@ title: "Section 7563 - Clothing: replacement when destroyed to prevent contagion
 usc_title: 10
 usc_section: "7563"
 chapter: 765
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7563"
-generated_at: "2026-12-27T14:21:53.688Z"
+generated_at: "2026-12-27T14:23:13.917Z"
 status: "active"
 ---
 

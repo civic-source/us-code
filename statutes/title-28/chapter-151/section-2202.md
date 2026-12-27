@@ -3,9 +3,9 @@ title: "Section 2202 - Further relief"
 usc_title: 28
 usc_section: "2202"
 chapter: 151
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2202"
-generated_at: "2026-12-27T14:22:12.473Z"
+generated_at: "2026-12-27T14:23:35.318Z"
 status: "active"
 ---
 

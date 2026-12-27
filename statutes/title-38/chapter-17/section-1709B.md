@@ -3,9 +3,9 @@ title: "Section 1709B - Evaluations of mental health care and suicide prevention
 usc_title: 38
 usc_section: "1709B"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1709B"
-generated_at: "2026-12-27T14:22:23.092Z"
+generated_at: "2026-12-27T14:23:44.518Z"
 status: "active"
 ---
 

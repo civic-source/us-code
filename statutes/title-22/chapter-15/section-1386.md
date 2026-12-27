@@ -3,9 +3,9 @@ title: "Section 1386 - Definitions"
 usc_title: 22
 usc_section: "1386"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1386"
-generated_at: "2026-12-27T14:22:09.856Z"
+generated_at: "2026-12-27T14:23:31.216Z"
 status: "active"
 ---
 

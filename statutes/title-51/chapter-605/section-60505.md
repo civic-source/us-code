@@ -3,9 +3,9 @@ title: "Section 60505 - Coordination with the National Oceanic and Atmospheric A
 usc_title: 51
 usc_section: "60505"
 chapter: 605
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60505"
-generated_at: "2026-12-27T14:22:43.792Z"
+generated_at: "2026-12-27T14:24:03.068Z"
 status: "active"
 ---
 

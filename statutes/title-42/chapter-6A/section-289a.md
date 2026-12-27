@@ -3,9 +3,9 @@ title: "Section 289a - Peer review requirements"
 usc_title: 42
 usc_section: "289a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 289a"
-generated_at: "2026-12-27T14:22:34.308Z"
+generated_at: "2026-12-27T14:23:52.181Z"
 status: "active"
 ---
 

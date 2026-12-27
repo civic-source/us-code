@@ -3,9 +3,9 @@ title: "Section 407s - Administration and operation of properties; use of funds;
 usc_title: 16
 usc_section: "407s"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 407s"
-generated_at: "2026-12-27T14:22:04.658Z"
+generated_at: "2026-12-27T14:23:26.833Z"
 status: "active"
 ---
 

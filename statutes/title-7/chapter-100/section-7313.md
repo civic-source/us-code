@@ -3,9 +3,9 @@ title: "Section 7313 - Comprehensive review of past and future of production agr
 usc_title: 7
 usc_section: "7313"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 7313"
-generated_at: "2026-12-27T14:21:49.665Z"
+generated_at: "2026-12-27T14:23:15.959Z"
 status: "active"
 ---
 

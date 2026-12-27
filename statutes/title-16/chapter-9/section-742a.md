@@ -3,9 +3,9 @@ title: "Section 742a - Declaration of policy"
 usc_title: 16
 usc_section: "742a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 742a"
-generated_at: "2026-12-27T14:22:04.936Z"
+generated_at: "2026-12-27T14:23:27.105Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4287 - Repealed. Pub. L. 89–44, title III, § 304, June 21, 19
 usc_title: 26
 usc_section: "4287"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4287"
-generated_at: "2026-12-27T14:22:16.533Z"
+generated_at: "2026-12-27T14:23:38.426Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3626 - Reduced rates"
 usc_title: 39
 usc_section: "3626"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3626"
-generated_at: "2026-12-27T14:22:24.279Z"
+generated_at: "2026-12-27T14:23:45.443Z"
 status: "active"
 ---
 

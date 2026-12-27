@@ -3,9 +3,9 @@ title: "Section 3403 - Matter for blind and other handicapped persons"
 usc_title: 39
 usc_section: "3403"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 3403"
-generated_at: "2026-12-27T14:22:24.278Z"
+generated_at: "2026-12-27T14:23:45.442Z"
 status: "active"
 ---
 

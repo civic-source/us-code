@@ -3,9 +3,9 @@ title: "Section 1881g - Savings provision"
 usc_title: 50
 usc_section: "1881g"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1881g"
-generated_at: "2026-12-27T14:22:38.730Z"
+generated_at: "2026-12-27T14:24:01.016Z"
 status: "active"
 ---
 

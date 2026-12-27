@@ -3,9 +3,9 @@ title: "Section 8302 - Necessity for coordination in the development of the Wash
 usc_title: 40
 usc_section: "8302"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 8302"
-generated_at: "2026-12-27T14:22:24.607Z"
+generated_at: "2026-12-27T14:23:45.730Z"
 status: "active"
 ---
 

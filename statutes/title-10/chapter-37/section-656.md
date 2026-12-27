@@ -3,9 +3,9 @@ title: "Section 656 - Repealed. Pub. L. 119–60, div. A, title IX, § 901(c), D
 usc_title: 10
 usc_section: "656"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 656"
-generated_at: "2026-12-27T14:21:52.950Z"
+generated_at: "2026-12-27T14:23:13.158Z"
 status: "repealed"
 ---
 

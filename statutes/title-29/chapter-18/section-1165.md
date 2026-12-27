@@ -3,9 +3,9 @@ title: "Section 1165 - Election"
 usc_title: 29
 usc_section: "1165"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1165"
-generated_at: "2026-12-27T14:22:13.327Z"
+generated_at: "2026-12-27T14:23:34.700Z"
 status: "active"
 ---
 

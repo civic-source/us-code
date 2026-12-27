@@ -3,9 +3,9 @@ title: "Section 4104 - Acquisition of unmanned maritime systems"
 usc_title: 33
 usc_section: "4104"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 4104"
-generated_at: "2026-12-27T14:22:19.658Z"
+generated_at: "2026-12-27T14:23:41.732Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6307 - Furnishing of information, data, or reports by Federal ag
 usc_title: 49
 usc_section: "6307"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 6307"
-generated_at: "2026-12-27T14:22:41.589Z"
+generated_at: "2026-12-27T14:23:59.108Z"
 status: "active"
 ---
 

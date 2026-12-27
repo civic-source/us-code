@@ -3,9 +3,9 @@ title: "Section 23 - Payments to Medicare+Choice organizations"
 usc_title: 42
 usc_section: "23"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 23"
-generated_at: "2026-12-27T14:22:35.013Z"
+generated_at: "2026-12-27T14:23:52.861Z"
 status: "active"
 ---
 

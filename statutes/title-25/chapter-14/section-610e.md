@@ -3,9 +3,9 @@ title: "Section 610e - Omitted"
 usc_title: 25
 usc_section: "610e"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 610e"
-generated_at: "2026-12-27T14:22:07.156Z"
+generated_at: "2026-12-27T14:23:29.668Z"
 status: "omitted"
 ---
 

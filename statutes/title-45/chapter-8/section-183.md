@@ -3,9 +3,9 @@ title: "Section 183 - Disputes within jurisdiction of Mediation Board"
 usc_title: 45
 usc_section: "183"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 183"
-generated_at: "2026-12-27T14:22:29.215Z"
+generated_at: "2026-12-27T14:23:54.848Z"
 status: "active"
 ---
 

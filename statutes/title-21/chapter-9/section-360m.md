@@ -3,9 +3,9 @@ title: "Section 360m - Accredited persons"
 usc_title: 21
 usc_section: "360m"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 360m"
-generated_at: "2026-12-27T14:22:08.300Z"
+generated_at: "2026-12-27T14:23:32.378Z"
 status: "active"
 ---
 

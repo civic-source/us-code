@@ -3,9 +3,9 @@ title: "Section 1139 - Assistance to passengers involved in rail passenger accid
 usc_title: 49
 usc_section: "1139"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 1139"
-generated_at: "2026-12-27T14:22:41.511Z"
+generated_at: "2026-12-27T14:23:58.999Z"
 status: "active"
 ---
 

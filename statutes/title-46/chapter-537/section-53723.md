@@ -3,9 +3,9 @@ title: "Section 53723 - Payments by Secretary or Administrator and issuance of o
 usc_title: 46
 usc_section: "53723"
 chapter: 537
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53723"
-generated_at: "2026-12-27T14:22:40.314Z"
+generated_at: "2026-12-27T14:24:00.185Z"
 status: "active"
 ---
 

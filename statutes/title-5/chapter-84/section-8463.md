@@ -3,9 +3,9 @@ title: "Section 8463 - Rate of benefits"
 usc_title: 5
 usc_section: "8463"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8463"
-generated_at: "2026-12-27T14:21:46.422Z"
+generated_at: "2026-12-27T14:23:08.624Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5550a - Compensatory time off for religious observances"
 usc_title: 5
 usc_section: "5550a"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 5550a"
-generated_at: "2026-12-27T14:21:46.264Z"
+generated_at: "2026-12-27T14:23:08.466Z"
 status: "active"
 ---
 

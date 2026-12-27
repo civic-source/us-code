@@ -3,9 +3,9 @@ title: "Section 135b - Local and regional centers; preference to blind and other
 usc_title: 2
 usc_section: "135b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 135b"
-generated_at: "2026-12-27T14:21:45.050Z"
+generated_at: "2026-12-27T14:23:07.269Z"
 status: "active"
 ---
 

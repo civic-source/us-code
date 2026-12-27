@@ -3,9 +3,9 @@ title: "Section 20304 - Powers"
 usc_title: 36
 usc_section: "20304"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20304"
-generated_at: "2026-12-27T14:22:21.689Z"
+generated_at: "2026-12-27T14:23:45.173Z"
 status: "active"
 ---
 

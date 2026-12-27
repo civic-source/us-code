@@ -3,9 +3,9 @@ title: "Section 454 - Future Years Homeland Security Program"
 usc_title: 6
 usc_section: "454"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 454"
-generated_at: "2026-12-27T14:21:47.977Z"
+generated_at: "2026-12-27T14:23:10.618Z"
 status: "active"
 ---
 

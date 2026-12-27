@@ -3,9 +3,9 @@ title: "Section 2296 - United States assistance to promote reconciliation and re
 usc_title: 22
 usc_section: "2296"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2296"
-generated_at: "2026-12-27T14:22:09.971Z"
+generated_at: "2026-12-27T14:23:31.352Z"
 status: "active"
 ---
 

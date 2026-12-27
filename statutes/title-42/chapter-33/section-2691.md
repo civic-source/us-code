@@ -3,9 +3,9 @@ title: "Section 2691 - Repealed. Pub. L. 94–103, title III, § 302(c), Oct. 4,
 usc_title: 42
 usc_section: "2691"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2691"
-generated_at: "2026-12-27T14:22:35.609Z"
+generated_at: "2026-12-27T14:23:53.487Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20134 - Arrest authority"
 usc_title: 51
 usc_section: "20134"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 20134"
-generated_at: "2026-12-27T14:22:43.746Z"
+generated_at: "2026-12-27T14:24:03.021Z"
 status: "active"
 ---
 

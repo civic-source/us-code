@@ -3,9 +3,9 @@ title: "Section 3301 - Definitions and nonapplication"
 usc_title: 40
 usc_section: "3301"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3301"
-generated_at: "2026-12-27T14:22:24.578Z"
+generated_at: "2026-12-27T14:23:45.703Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 65a - Repealed. Apr. 3, 1944, ch. 155, § 2, 58 Stat. 187"
 usc_title: 48
 usc_section: "65a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 65a"
-generated_at: "2026-12-27T14:22:39.625Z"
+generated_at: "2026-12-27T14:23:57.709Z"
 status: "repealed"
 ---
 

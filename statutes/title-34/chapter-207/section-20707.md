@@ -3,9 +3,9 @@ title: "Section 20707 - Definitions"
 usc_title: 34
 usc_section: "20707"
 chapter: 207
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20707"
-generated_at: "2026-12-27T14:22:20.144Z"
+generated_at: "2026-12-27T14:23:40.919Z"
 status: "active"
 ---
 

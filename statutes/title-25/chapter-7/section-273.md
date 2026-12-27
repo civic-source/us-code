@@ -3,9 +3,9 @@ title: "Section 273 - Repealed. Pub. L. 117–317, § 2(8), Dec. 27, 2022, 136 S
 usc_title: 25
 usc_section: "273"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 273"
-generated_at: "2026-12-27T14:22:07.125Z"
+generated_at: "2026-12-27T14:23:29.636Z"
 status: "repealed"
 ---
 

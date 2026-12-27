@@ -3,9 +3,9 @@ title: "Section 53404 - Effectiveness of operating agreements"
 usc_title: 46
 usc_section: "53404"
 chapter: 534
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53404"
-generated_at: "2026-12-27T14:22:40.301Z"
+generated_at: "2026-12-27T14:24:00.168Z"
 status: "active"
 ---
 

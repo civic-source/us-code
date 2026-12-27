@@ -3,9 +3,9 @@ title: "Section 40120 - Relationship to other laws"
 usc_title: 49
 usc_section: "40120"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 40120"
-generated_at: "2026-12-27T14:22:41.823Z"
+generated_at: "2026-12-27T14:23:59.341Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 522 - Acquisition of lands; advance payments for construction"
 usc_title: 50
 usc_section: "522"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 522"
-generated_at: "2026-12-27T14:22:38.649Z"
+generated_at: "2026-12-27T14:24:00.943Z"
 status: "active"
 ---
 

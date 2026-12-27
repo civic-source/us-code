@@ -3,9 +3,9 @@ title: "Section 8322 - Officers: 30 years"
 usc_title: 10
 usc_section: "8322"
 chapter: 841
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8322"
-generated_at: "2026-12-27T14:21:53.732Z"
+generated_at: "2026-12-27T14:23:13.963Z"
 status: "active"
 ---
 

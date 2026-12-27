@@ -3,9 +3,9 @@ title: "Section 9101 - Congressional declaration of policy"
 usc_title: 42
 usc_section: "9101"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9101"
-generated_at: "2026-12-27T14:22:36.135Z"
+generated_at: "2026-12-27T14:23:54.038Z"
 status: "active"
 ---
 

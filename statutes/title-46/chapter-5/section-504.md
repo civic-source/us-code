@@ -3,9 +3,9 @@ title: "Section 504 - Remission of fees and penalties"
 usc_title: 46
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 504"
-generated_at: "2026-12-27T14:22:40.146Z"
+generated_at: "2026-12-27T14:24:00.012Z"
 status: "active"
 ---
 

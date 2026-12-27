@@ -3,9 +3,9 @@ title: "Section 6136 - Transfer of funds from representation allowance of Majori
 usc_title: 2
 usc_section: "6136"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6136"
-generated_at: "2026-12-27T14:21:45.214Z"
+generated_at: "2026-12-27T14:23:07.432Z"
 status: "active"
 ---
 

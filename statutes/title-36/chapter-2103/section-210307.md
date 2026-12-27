@@ -3,9 +3,9 @@ title: "Section 210307 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "210307"
 chapter: 2103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 210307"
-generated_at: "2026-12-27T14:22:21.794Z"
+generated_at: "2026-12-27T14:23:45.282Z"
 status: "active"
 ---
 

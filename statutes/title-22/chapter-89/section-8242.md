@@ -3,9 +3,9 @@ title: "Section 8242 - Sense of Congress regarding ADVANCE Democracy Award"
 usc_title: 22
 usc_section: "8242"
 chapter: 89
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8242"
-generated_at: "2026-12-27T14:22:10.314Z"
+generated_at: "2026-12-27T14:23:31.711Z"
 status: "active"
 ---
 

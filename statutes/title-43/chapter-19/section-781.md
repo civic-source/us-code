@@ -3,9 +3,9 @@ title: "Section 781 - Repealed. June 29, 1936, ch. 867, title III, § 303, 49 St
 usc_title: 43
 usc_section: "781"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 781"
-generated_at: "2026-12-27T14:22:28.983Z"
+generated_at: "2026-12-27T14:23:55.756Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1301 - Establishment of Board"
 usc_title: 49
 usc_section: "1301"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 1301"
-generated_at: "2026-12-27T14:22:41.514Z"
+generated_at: "2026-12-27T14:23:59.002Z"
 status: "active"
 ---
 

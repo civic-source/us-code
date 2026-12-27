@@ -3,9 +3,9 @@ title: "Section 3805 - Indian dam safety"
 usc_title: 25
 usc_section: "3805"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 3805"
-generated_at: "2026-12-27T14:22:07.280Z"
+generated_at: "2026-12-27T14:23:29.790Z"
 status: "active"
 ---
 

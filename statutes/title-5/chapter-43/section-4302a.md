@@ -3,9 +3,9 @@ title: "Section 4302a - Repealed. Pub. L. 103–89, § 3(b)(1)(B)(i), Sept. 30, 
 usc_title: 5
 usc_section: "4302a"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4302a"
-generated_at: "2026-12-27T14:21:46.187Z"
+generated_at: "2026-12-27T14:23:08.385Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12805 - Sweat equity model program"
 usc_title: 42
 usc_section: "12805"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12805"
-generated_at: "2026-12-27T14:22:36.326Z"
+generated_at: "2026-12-27T14:23:54.231Z"
 status: "active"
 ---
 

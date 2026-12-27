@@ -3,9 +3,9 @@ title: "Section 4855 - Federal implementation and insurance study"
 usc_title: 42
 usc_section: "4855"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4855"
-generated_at: "2026-12-27T14:22:35.775Z"
+generated_at: "2026-12-27T14:23:53.660Z"
 status: "active"
 ---
 

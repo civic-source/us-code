@@ -3,9 +3,9 @@ title: "Section 41106 - Reviews of criminal records of applicants for private se
 usc_title: 34
 usc_section: "41106"
 chapter: 411
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41106"
-generated_at: "2026-12-27T14:22:20.177Z"
+generated_at: "2026-12-27T14:23:40.953Z"
 status: "active"
 ---
 

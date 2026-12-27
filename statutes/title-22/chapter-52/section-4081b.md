@@ -3,9 +3,9 @@ title: "Section 4081b - Presence of chiefs of mission at diplomatic posts"
 usc_title: 22
 usc_section: "4081b"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4081b"
-generated_at: "2026-12-27T14:22:10.182Z"
+generated_at: "2026-12-27T14:23:31.576Z"
 status: "active"
 ---
 

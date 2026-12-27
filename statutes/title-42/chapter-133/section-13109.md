@@ -3,9 +3,9 @@ title: "Section 13109 - Authorization of appropriations"
 usc_title: 42
 usc_section: "13109"
 chapter: 133
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 13109"
-generated_at: "2026-12-27T14:22:36.336Z"
+generated_at: "2026-12-27T14:23:54.241Z"
 status: "active"
 ---
 

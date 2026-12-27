@@ -3,9 +3,9 @@ title: "Section 641 - Public money, property or records"
 usc_title: 18
 usc_section: "641"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 641"
-generated_at: "2026-12-27T14:22:01.661Z"
+generated_at: "2026-12-27T14:23:23.936Z"
 status: "active"
 ---
 

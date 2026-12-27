@@ -3,9 +3,9 @@ title: "Section 942 - Annual report"
 usc_title: 33
 usc_section: "942"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 942"
-generated_at: "2026-12-27T14:22:19.459Z"
+generated_at: "2026-12-27T14:23:41.545Z"
 status: "active"
 ---
 

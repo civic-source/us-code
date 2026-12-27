@@ -3,9 +3,9 @@ title: "Section 62 - Definitions"
 usc_title: 7
 usc_section: "62"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 62"
-generated_at: "2026-12-27T14:21:49.188Z"
+generated_at: "2026-12-27T14:23:15.480Z"
 status: "active"
 ---
 

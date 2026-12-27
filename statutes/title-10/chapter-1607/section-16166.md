@@ -3,9 +3,9 @@ title: "Section 16166 - Administration of program"
 usc_title: 10
 usc_section: "16166"
 chapter: 1607
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 16166"
-generated_at: "2026-12-27T14:21:53.919Z"
+generated_at: "2026-12-27T14:23:14.155Z"
 status: "active"
 ---
 

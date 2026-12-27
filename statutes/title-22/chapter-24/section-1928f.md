@@ -3,9 +3,9 @@ title: "Section 1928f - Limitation on withdrawal from the North Atlantic Treaty 
 usc_title: 22
 usc_section: "1928f"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1928f"
-generated_at: "2026-12-27T14:22:09.893Z"
+generated_at: "2026-12-27T14:23:31.257Z"
 status: "active"
 ---
 

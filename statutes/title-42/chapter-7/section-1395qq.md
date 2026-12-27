@@ -3,9 +3,9 @@ title: "Section 1395qq - Indian Health Service facilities"
 usc_title: 42
 usc_section: "1395qq"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395qq"
-generated_at: "2026-12-27T14:22:35.110Z"
+generated_at: "2026-12-27T14:23:52.978Z"
 status: "active"
 ---
 

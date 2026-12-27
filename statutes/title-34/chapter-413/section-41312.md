@@ -3,9 +3,9 @@ title: "Section 41312 - Report on female genital mutilation"
 usc_title: 34
 usc_section: "41312"
 chapter: 413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 41312"
-generated_at: "2026-12-27T14:22:20.179Z"
+generated_at: "2026-12-27T14:23:40.955Z"
 status: "active"
 ---
 

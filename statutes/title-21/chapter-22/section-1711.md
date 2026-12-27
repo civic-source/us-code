@@ -3,9 +3,9 @@ title: "Section 1711 - Authorization of appropriations"
 usc_title: 21
 usc_section: "1711"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1711"
-generated_at: "2026-12-27T14:22:08.446Z"
+generated_at: "2026-12-27T14:23:32.529Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9908 - Application and plan"
 usc_title: 42
 usc_section: "9908"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9908"
-generated_at: "2026-12-27T14:22:36.197Z"
+generated_at: "2026-12-27T14:23:54.098Z"
 status: "active"
 ---
 

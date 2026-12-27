@@ -3,9 +3,9 @@ title: "Section 411b - Employment of engineers, geologists, appraisers and econo
 usc_title: 43
 usc_section: "411b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 411b"
-generated_at: "2026-12-27T14:22:28.942Z"
+generated_at: "2026-12-27T14:23:55.718Z"
 status: "active"
 ---
 

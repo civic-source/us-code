@@ -3,9 +3,9 @@ title: "Section 922 - Modification of awards"
 usc_title: 33
 usc_section: "922"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 922"
-generated_at: "2026-12-27T14:22:19.453Z"
+generated_at: "2026-12-27T14:23:41.542Z"
 status: "active"
 ---
 

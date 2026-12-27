@@ -3,9 +3,9 @@ title: "Section 12135 - Invalidation of certificates of documentation"
 usc_title: 46
 usc_section: "12135"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12135"
-generated_at: "2026-12-27T14:22:40.223Z"
+generated_at: "2026-12-27T14:24:00.086Z"
 status: "active"
 ---
 

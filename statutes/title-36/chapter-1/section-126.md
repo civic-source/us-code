@@ -3,9 +3,9 @@ title: "Section 126 - National Hispanic Heritage Month"
 usc_title: 36
 usc_section: "126"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 126"
-generated_at: "2026-12-27T14:22:21.668Z"
+generated_at: "2026-12-27T14:23:45.150Z"
 status: "active"
 ---
 

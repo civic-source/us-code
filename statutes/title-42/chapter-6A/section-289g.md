@@ -3,9 +3,9 @@ title: "Section 289g - Fetal research"
 usc_title: 42
 usc_section: "289g"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 289g"
-generated_at: "2026-12-27T14:22:34.311Z"
+generated_at: "2026-12-27T14:23:52.184Z"
 status: "active"
 ---
 

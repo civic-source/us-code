@@ -3,9 +3,9 @@ title: "Section 301 - Voluntary cases"
 usc_title: 11
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 301"
-generated_at: "2026-12-27T14:21:55.680Z"
+generated_at: "2026-12-27T14:23:17.518Z"
 status: "active"
 ---
 

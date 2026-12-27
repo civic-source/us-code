@@ -3,9 +3,9 @@ title: "Section 910 - Recommendations by Board of Trustees to remedy inadequate 
 usc_title: 42
 usc_section: "910"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 910"
-generated_at: "2026-12-27T14:22:34.753Z"
+generated_at: "2026-12-27T14:23:52.624Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20301 - Definition and nonapplication"
 usc_title: 49
 usc_section: "20301"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 20301"
-generated_at: "2026-12-27T14:22:41.647Z"
+generated_at: "2026-12-27T14:23:59.165Z"
 status: "active"
 ---
 

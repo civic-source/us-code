@@ -3,9 +3,9 @@ title: "Section 20 - Hawaii reclamation projects"
 usc_title: 43
 usc_section: "20"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 20"
-generated_at: "2026-12-27T14:22:28.937Z"
+generated_at: "2026-12-27T14:23:55.713Z"
 status: "active"
 ---
 

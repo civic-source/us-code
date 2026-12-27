@@ -3,9 +3,9 @@ title: "Section 440 - Civil action for enforcement by Secretary; jurisdiction"
 usc_title: 29
 usc_section: "440"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 440"
-generated_at: "2026-12-27T14:22:13.214Z"
+generated_at: "2026-12-27T14:23:34.593Z"
 status: "active"
 ---
 

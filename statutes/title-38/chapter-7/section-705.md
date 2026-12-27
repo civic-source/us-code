@@ -3,9 +3,9 @@ title: "Section 705 - Telephone service for medical officers and facility direct
 usc_title: 38
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 705"
-generated_at: "2026-12-27T14:22:23.015Z"
+generated_at: "2026-12-27T14:23:44.446Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10503 - Bilingual election requirements"
 usc_title: 52
 usc_section: "10503"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 10503"
-generated_at: "2026-12-27T14:22:43.876Z"
+generated_at: "2026-12-27T14:24:02.662Z"
 status: "active"
 ---
 

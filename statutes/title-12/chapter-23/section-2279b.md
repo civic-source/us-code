@@ -3,9 +3,9 @@ title: "Section 2279b - Transfer of lending authority"
 usc_title: 12
 usc_section: "2279b"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2279b"
-generated_at: "2026-12-27T14:21:57.067Z"
+generated_at: "2026-12-27T14:23:19.170Z"
 status: "active"
 ---
 

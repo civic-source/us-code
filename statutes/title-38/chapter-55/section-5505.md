@@ -3,9 +3,9 @@ title: "Section 5505 - Repealed. Pub. L. 103–446, title XII, § 1201(g)(4)(A),
 usc_title: 38
 usc_section: "5505"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 5505"
-generated_at: "2026-12-27T14:22:23.324Z"
+generated_at: "2026-12-27T14:23:44.746Z"
 status: "repealed"
 ---
 

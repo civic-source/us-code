@@ -3,9 +3,9 @@ title: "Section 2235 - Investigation authorities"
 usc_title: 15
 usc_section: "2235"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2235"
-generated_at: "2026-12-27T14:21:58.712Z"
+generated_at: "2026-12-27T14:23:20.958Z"
 status: "active"
 ---
 

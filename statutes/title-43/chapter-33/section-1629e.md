@@ -3,9 +3,9 @@ title: "Section 1629e - Settlement Trust option"
 usc_title: 43
 usc_section: "1629e"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1629e"
-generated_at: "2026-12-27T14:22:29.049Z"
+generated_at: "2026-12-27T14:23:55.819Z"
 status: "active"
 ---
 

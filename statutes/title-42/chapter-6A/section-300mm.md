@@ -3,9 +3,9 @@ title: "Section 300mm - Establishment of World Trade Center Health Program"
 usc_title: 42
 usc_section: "300mm"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 300mm"
-generated_at: "2026-12-27T14:22:34.554Z"
+generated_at: "2026-12-27T14:23:52.424Z"
 status: "active"
 ---
 

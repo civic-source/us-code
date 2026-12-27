@@ -3,9 +3,9 @@ title: "Section 3905 - Products of Federal Prison Industries: procedural require
 usc_title: 10
 usc_section: "3905"
 chapter: 287
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3905"
-generated_at: "2026-12-27T14:21:53.519Z"
+generated_at: "2026-12-27T14:23:13.746Z"
 status: "active"
 ---
 

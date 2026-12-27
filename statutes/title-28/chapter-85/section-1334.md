@@ -3,9 +3,9 @@ title: "Section 1334 - Bankruptcy cases and proceedings"
 usc_title: 28
 usc_section: "1334"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1334"
-generated_at: "2026-12-27T14:22:12.428Z"
+generated_at: "2026-12-27T14:23:35.272Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1725b - Forest Service hire authority"
 usc_title: 16
 usc_section: "1725b"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1725b"
-generated_at: "2026-12-27T14:22:05.123Z"
+generated_at: "2026-12-27T14:23:27.297Z"
 status: "active"
 ---
 

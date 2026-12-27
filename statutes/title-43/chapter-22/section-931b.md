@@ -3,9 +3,9 @@ title: "Section 931b - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 43
 usc_section: "931b"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 931b"
-generated_at: "2026-12-27T14:22:28.992Z"
+generated_at: "2026-12-27T14:23:55.762Z"
 status: "repealed"
 ---
 

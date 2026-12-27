@@ -3,9 +3,9 @@ title: "Section 2254 - Assessment of operation and maintenance needs of the Atla
 usc_title: 33
 usc_section: "2254"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2254"
-generated_at: "2026-12-27T14:22:19.586Z"
+generated_at: "2026-12-27T14:23:41.658Z"
 status: "active"
 ---
 

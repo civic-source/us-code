@@ -3,9 +3,9 @@ title: "Section 1343 - Ocean discharge criteria"
 usc_title: 33
 usc_section: "1343"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1343"
-generated_at: "2026-12-27T14:22:19.536Z"
+generated_at: "2026-12-27T14:23:41.608Z"
 status: "active"
 ---
 

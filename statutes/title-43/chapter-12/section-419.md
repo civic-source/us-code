@@ -3,9 +3,9 @@ title: "Section 419 - Contract for irrigation project; notice as to lands irriga
 usc_title: 43
 usc_section: "419"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 419"
-generated_at: "2026-12-27T14:22:28.943Z"
+generated_at: "2026-12-27T14:23:55.719Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12512 - Repealed. Pub. L. 103–82, title I, § 112, Sept. 21, 1
 usc_title: 42
 usc_section: "12512"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12512"
-generated_at: "2026-12-27T14:22:36.280Z"
+generated_at: "2026-12-27T14:23:54.185Z"
 status: "repealed"
 ---
 

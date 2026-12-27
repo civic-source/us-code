@@ -3,9 +3,9 @@ title: "Section 971 - Service credit: officers may not count service performed w
 usc_title: 10
 usc_section: "971"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 971"
-generated_at: "2026-12-27T14:21:53.027Z"
+generated_at: "2026-12-27T14:23:13.236Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 213 - Military benefits"
 usc_title: 42
 usc_section: "213"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 213"
-generated_at: "2026-12-27T14:22:33.950Z"
+generated_at: "2026-12-27T14:23:51.986Z"
 status: "active"
 ---
 

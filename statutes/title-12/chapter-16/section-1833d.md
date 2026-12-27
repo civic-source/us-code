@@ -3,9 +3,9 @@ title: "Section 1833d - Repealed. Pub. L. 102–242, title I, § 121(b), Dec. 19
 usc_title: 12
 usc_section: "1833d"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1833d"
-generated_at: "2026-12-27T14:21:57.019Z"
+generated_at: "2026-12-27T14:23:19.118Z"
 status: "repealed"
 ---
 

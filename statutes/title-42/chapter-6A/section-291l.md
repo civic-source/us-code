@@ -3,9 +3,9 @@ title: "Section 291l - Conference of State agencies"
 usc_title: 42
 usc_section: "291l"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 291l"
-generated_at: "2026-12-27T14:22:34.363Z"
+generated_at: "2026-12-27T14:23:52.232Z"
 status: "active"
 ---
 

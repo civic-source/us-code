@@ -3,9 +3,9 @@ title: "Section 2052 - Senate restaurant deficit fund; deposit of proceeds from 
 usc_title: 2
 usc_section: "2052"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2052"
-generated_at: "2026-12-27T14:21:45.164Z"
+generated_at: "2026-12-27T14:23:07.386Z"
 status: "active"
 ---
 

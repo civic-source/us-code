@@ -3,9 +3,9 @@ title: "Section 754 - Receivers of property in different districts"
 usc_title: 28
 usc_section: "754"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 754"
-generated_at: "2026-12-27T14:22:12.417Z"
+generated_at: "2026-12-27T14:23:35.260Z"
 status: "active"
 ---
 

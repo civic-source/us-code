@@ -3,9 +3,9 @@ title: "Section 40704 - Commission review"
 usc_title: 46
 usc_section: "40704"
 chapter: 407
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 40704"
-generated_at: "2026-12-27T14:22:40.253Z"
+generated_at: "2026-12-27T14:24:00.121Z"
 status: "active"
 ---
 

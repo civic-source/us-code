@@ -3,9 +3,9 @@ title: "Section 92 - Admissions to marine biological station for pursuit of inve
 usc_title: 20
 usc_section: "92"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 92"
-generated_at: "2026-12-27T14:22:02.913Z"
+generated_at: "2026-12-27T14:23:25.104Z"
 status: "active"
 ---
 

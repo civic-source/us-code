@@ -3,9 +3,9 @@ title: "Section 612 - Direct funding and administration by Indian tribes"
 usc_title: 42
 usc_section: "612"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 612"
-generated_at: "2026-12-27T14:22:34.675Z"
+generated_at: "2026-12-27T14:23:52.545Z"
 status: "active"
 ---
 

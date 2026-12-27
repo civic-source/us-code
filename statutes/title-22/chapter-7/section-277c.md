@@ -3,9 +3,9 @@ title: "Section 277c - Agreements with political subdivisions; acquisition of la
 usc_title: 22
 usc_section: "277c"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 277c"
-generated_at: "2026-12-27T14:22:09.790Z"
+generated_at: "2026-12-27T14:23:31.140Z"
 status: "active"
 ---
 

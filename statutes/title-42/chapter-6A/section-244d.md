@@ -3,9 +3,9 @@ title: "Section 244d - Promoting student access to AEDs and CPR"
 usc_title: 42
 usc_section: "244d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 244d"
-generated_at: "2026-12-27T14:22:33.992Z"
+generated_at: "2026-12-27T14:23:52.012Z"
 status: "active"
 ---
 

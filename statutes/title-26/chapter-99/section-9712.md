@@ -3,9 +3,9 @@ title: "Section 9712 - Establishment and coverage of 1992 UMWA Benefit Plan"
 usc_title: 26
 usc_section: "9712"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9712"
-generated_at: "2026-12-27T14:22:16.880Z"
+generated_at: "2026-12-27T14:23:38.777Z"
 status: "active"
 ---
 

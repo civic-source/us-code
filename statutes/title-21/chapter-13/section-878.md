@@ -3,9 +3,9 @@ title: "Section 878 - Powers of enforcement personnel"
 usc_title: 21
 usc_section: "878"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 878"
-generated_at: "2026-12-27T14:22:08.417Z"
+generated_at: "2026-12-27T14:23:32.499Z"
 status: "active"
 ---
 

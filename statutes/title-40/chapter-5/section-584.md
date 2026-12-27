@@ -3,9 +3,9 @@ title: "Section 584 - Assignment and reassignment of space"
 usc_title: 40
 usc_section: "584"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 584"
-generated_at: "2026-12-27T14:22:24.554Z"
+generated_at: "2026-12-27T14:23:45.678Z"
 status: "active"
 ---
 

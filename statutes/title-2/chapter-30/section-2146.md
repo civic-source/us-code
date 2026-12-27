@@ -3,9 +3,9 @@ title: "Section 2146 - National Garden"
 usc_title: 2
 usc_section: "2146"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2146"
-generated_at: "2026-12-27T14:21:45.169Z"
+generated_at: "2026-12-27T14:23:07.390Z"
 status: "active"
 ---
 

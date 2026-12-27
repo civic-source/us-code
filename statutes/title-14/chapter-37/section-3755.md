@@ -3,9 +3,9 @@ title: "Section 3755 - Appointment of a former Navy or Coast Guard officer"
 usc_title: 14
 usc_section: "3755"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3755"
-generated_at: "2026-12-27T14:21:55.446Z"
+generated_at: "2026-12-27T14:23:17.856Z"
 status: "active"
 ---
 

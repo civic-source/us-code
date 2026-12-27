@@ -3,9 +3,9 @@ title: "Section 19040 - Foreign financial support"
 usc_title: 42
 usc_section: "19040"
 chapter: 163
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19040"
-generated_at: "2026-12-27T14:22:36.516Z"
+generated_at: "2026-12-27T14:23:54.420Z"
 status: "active"
 ---
 

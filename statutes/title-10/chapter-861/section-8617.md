@@ -3,9 +3,9 @@ title: "Section 8617 - National Museum of the United States Navy"
 usc_title: 10
 usc_section: "8617"
 chapter: 861
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8617"
-generated_at: "2026-12-27T14:21:53.761Z"
+generated_at: "2026-12-27T14:23:13.993Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9403 - Imposition of additional sanctions in response to Iran’
 usc_title: 22
 usc_section: "9403"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9403"
-generated_at: "2026-12-27T14:22:10.357Z"
+generated_at: "2026-12-27T14:23:31.755Z"
 status: "active"
 ---
 

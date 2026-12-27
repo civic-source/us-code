@@ -3,9 +3,9 @@ title: "Section 1654 - Contracts and grants for determination of unmet health ca
 usc_title: 25
 usc_section: "1654"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1654"
-generated_at: "2026-12-27T14:22:07.202Z"
+generated_at: "2026-12-27T14:23:29.713Z"
 status: "active"
 ---
 

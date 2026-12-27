@@ -3,9 +3,9 @@ title: "Section 777 - Wearing of insignia of higher grade before promotion (froc
 usc_title: 10
 usc_section: "777"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 777"
-generated_at: "2026-12-27T14:21:52.967Z"
+generated_at: "2026-12-27T14:23:13.174Z"
 status: "active"
 ---
 

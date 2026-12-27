@@ -3,9 +3,9 @@ title: "Section 1320 - International pollution abatement"
 usc_title: 33
 usc_section: "1320"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1320"
-generated_at: "2026-12-27T14:22:19.500Z"
+generated_at: "2026-12-27T14:23:41.588Z"
 status: "active"
 ---
 

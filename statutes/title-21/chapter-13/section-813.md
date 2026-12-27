@@ -3,9 +3,9 @@ title: "Section 813 - Treatment of controlled substance analogues"
 usc_title: 21
 usc_section: "813"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 813"
-generated_at: "2026-12-27T14:22:08.398Z"
+generated_at: "2026-12-27T14:23:32.479Z"
 status: "active"
 ---
 

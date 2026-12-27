@@ -3,9 +3,9 @@ title: "Section 60608 - Space weather benchmarks"
 usc_title: 51
 usc_section: "60608"
 chapter: 606
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 60608"
-generated_at: "2026-12-27T14:22:43.794Z"
+generated_at: "2026-12-27T14:24:03.070Z"
 status: "active"
 ---
 

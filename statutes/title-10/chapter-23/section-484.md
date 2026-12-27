@@ -3,9 +3,9 @@ title: "Section 484 - Quarterly cyber operations briefings"
 usc_title: 10
 usc_section: "484"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 484"
-generated_at: "2026-12-27T14:21:52.906Z"
+generated_at: "2026-12-27T14:23:13.105Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 220308 - Restrictions"
 usc_title: 36
 usc_section: "220308"
 chapter: 2203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 220308"
-generated_at: "2026-12-27T14:22:21.797Z"
+generated_at: "2026-12-27T14:23:45.285Z"
 status: "active"
 ---
 

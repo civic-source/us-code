@@ -3,9 +3,9 @@ title: "Section 2653 - Limitation or repeal of other provisions for recovery of 
 usc_title: 42
 usc_section: "2653"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2653"
-generated_at: "2026-12-27T14:22:35.605Z"
+generated_at: "2026-12-27T14:23:53.485Z"
 status: "active"
 ---
 

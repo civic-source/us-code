@@ -3,9 +3,9 @@ title: "Section 34c - Transferred"
 usc_title: 12
 usc_section: "34c"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 34c"
-generated_at: "2026-12-27T14:21:56.708Z"
+generated_at: "2026-12-27T14:23:18.809Z"
 status: "transferred"
 ---
 

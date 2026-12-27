@@ -3,9 +3,9 @@ title: "Section 7207 - Prohibition on United States assistance and financing"
 usc_title: 22
 usc_section: "7207"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7207"
-generated_at: "2026-12-27T14:22:10.290Z"
+generated_at: "2026-12-27T14:23:31.684Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1211 - Prohibition against transportation of refrigerators witho
 usc_title: 15
 usc_section: "1211"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1211"
-generated_at: "2026-12-27T14:21:58.600Z"
+generated_at: "2026-12-27T14:23:20.843Z"
 status: "active"
 ---
 

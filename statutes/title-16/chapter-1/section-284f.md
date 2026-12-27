@@ -3,9 +3,9 @@ title: "Section 284f - Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d
 usc_title: 16
 usc_section: "284f"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 284f"
-generated_at: "2026-12-27T14:22:04.641Z"
+generated_at: "2026-12-27T14:23:26.812Z"
 status: "repealed"
 ---
 

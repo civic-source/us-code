@@ -3,9 +3,9 @@ title: "Section 12144 - Public entity operating a demand responsive system"
 usc_title: 42
 usc_section: "12144"
 chapter: 126
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12144"
-generated_at: "2026-12-27T14:22:36.269Z"
+generated_at: "2026-12-27T14:23:54.173Z"
 status: "active"
 ---
 

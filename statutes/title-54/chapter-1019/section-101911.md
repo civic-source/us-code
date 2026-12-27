@@ -3,9 +3,9 @@ title: "Section 101911 - Definitions"
 usc_title: 54
 usc_section: "101911"
 chapter: 1019
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101911"
-generated_at: "2026-12-27T14:22:43.573Z"
+generated_at: "2026-12-27T14:24:02.860Z"
 status: "active"
 ---
 

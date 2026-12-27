@@ -3,9 +3,9 @@ title: "Section 6153 - Salaries and expenses for Senate Majority and Minority Po
 usc_title: 2
 usc_section: "6153"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6153"
-generated_at: "2026-12-27T14:21:45.215Z"
+generated_at: "2026-12-27T14:23:07.432Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 41903 - Duty to provide certain transportation of mail"
 usc_title: 49
 usc_section: "41903"
 chapter: 419
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41903"
-generated_at: "2026-12-27T14:22:41.861Z"
+generated_at: "2026-12-27T14:23:59.380Z"
 status: "active"
 ---
 

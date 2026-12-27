@@ -3,9 +3,9 @@ title: "Section 55107 - Empty cargo containers and barges"
 usc_title: 46
 usc_section: "55107"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 55107"
-generated_at: "2026-12-27T14:22:40.321Z"
+generated_at: "2026-12-27T14:24:00.192Z"
 status: "active"
 ---
 

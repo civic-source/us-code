@@ -3,9 +3,9 @@ title: "Section 1232f - Records"
 usc_title: 20
 usc_section: "1232f"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1232f"
-generated_at: "2026-12-27T14:22:03.159Z"
+generated_at: "2026-12-27T14:23:25.324Z"
 status: "active"
 ---
 

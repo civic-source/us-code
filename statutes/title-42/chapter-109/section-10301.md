@@ -3,9 +3,9 @@ title: "Section 10301 - Congressional findings and declarations"
 usc_title: 42
 usc_section: "10301"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10301"
-generated_at: "2026-12-27T14:22:36.212Z"
+generated_at: "2026-12-27T14:23:54.116Z"
 status: "active"
 ---
 

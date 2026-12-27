@@ -3,9 +3,9 @@ title: "Section 1235 - Sale or exchange of patents"
 usc_title: 26
 usc_section: "1235"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1235"
-generated_at: "2026-12-27T14:22:16.341Z"
+generated_at: "2026-12-27T14:23:38.247Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 288 - Ruth L. Kirschstein National Research Service Awards"
 usc_title: 42
 usc_section: "288"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 288"
-generated_at: "2026-12-27T14:22:34.306Z"
+generated_at: "2026-12-27T14:23:52.179Z"
 status: "active"
 ---
 

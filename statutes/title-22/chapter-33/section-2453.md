@@ -3,9 +3,9 @@ title: "Section 2453 - Agreements with foreign governments and international org
 usc_title: 22
 usc_section: "2453"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2453"
-generated_at: "2026-12-27T14:22:10.028Z"
+generated_at: "2026-12-27T14:23:31.412Z"
 status: "active"
 ---
 

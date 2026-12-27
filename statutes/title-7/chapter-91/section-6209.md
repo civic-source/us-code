@@ -3,9 +3,9 @@ title: "Section 6209 - Initial referendum"
 usc_title: 7
 usc_section: "6209"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6209"
-generated_at: "2026-12-27T14:21:49.631Z"
+generated_at: "2026-12-27T14:23:15.926Z"
 status: "active"
 ---
 

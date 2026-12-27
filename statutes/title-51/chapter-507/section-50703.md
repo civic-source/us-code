@@ -3,9 +3,9 @@ title: "Section 50703 - Annual report"
 usc_title: 51
 usc_section: "50703"
 chapter: 507
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50703"
-generated_at: "2026-12-27T14:22:43.777Z"
+generated_at: "2026-12-27T14:24:03.053Z"
 status: "active"
 ---
 

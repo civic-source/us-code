@@ -3,9 +3,9 @@ title: "Section 12874 - Homeownership program requirements"
 usc_title: 42
 usc_section: "12874"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12874"
-generated_at: "2026-12-27T14:22:36.330Z"
+generated_at: "2026-12-27T14:23:54.235Z"
 status: "active"
 ---
 

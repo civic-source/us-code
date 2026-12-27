@@ -3,9 +3,9 @@ title: "Section 2200e - Definitions"
 usc_title: 10
 usc_section: "2200e"
 chapter: 112
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2200e"
-generated_at: "2026-12-27T14:21:53.274Z"
+generated_at: "2026-12-27T14:23:13.496Z"
 status: "active"
 ---
 

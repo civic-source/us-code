@@ -3,9 +3,9 @@ title: "Section 8205 - Fish habitat conservation projects"
 usc_title: 16
 usc_section: "8205"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 8205"
-generated_at: "2026-12-27T14:22:05.333Z"
+generated_at: "2026-12-27T14:23:27.483Z"
 status: "active"
 ---
 

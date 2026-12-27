@@ -3,9 +3,9 @@ title: "Section 1807 - Repealed. Pub. L. 110–437, title II, § 204(b)(2), Oct.
 usc_title: 2
 usc_section: "1807"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1807"
-generated_at: "2026-12-27T14:21:45.142Z"
+generated_at: "2026-12-27T14:23:07.361Z"
 status: "repealed"
 ---
 

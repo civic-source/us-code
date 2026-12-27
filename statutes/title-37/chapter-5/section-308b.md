@@ -3,9 +3,9 @@ title: "Section 308b - Special pay: reenlistment bonus for members of the Select
 usc_title: 37
 usc_section: "308b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 308b"
-generated_at: "2026-12-27T14:22:22.056Z"
+generated_at: "2026-12-27T14:23:43.575Z"
 status: "active"
 ---
 

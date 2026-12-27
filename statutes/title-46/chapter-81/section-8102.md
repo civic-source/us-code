@@ -3,9 +3,9 @@ title: "Section 8102 - Watchmen"
 usc_title: 46
 usc_section: "8102"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 8102"
-generated_at: "2026-12-27T14:22:40.199Z"
+generated_at: "2026-12-27T14:24:00.060Z"
 status: "active"
 ---
 

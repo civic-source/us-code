@@ -3,9 +3,9 @@ title: "Section 879 - Tax treatment of certain community income in the case of n
 usc_title: 26
 usc_section: "879"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 879"
-generated_at: "2026-12-27T14:22:16.268Z"
+generated_at: "2026-12-27T14:23:38.177Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 655a - Provision for reimbursement of expenses"
 usc_title: 42
 usc_section: "655a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 655a"
-generated_at: "2026-12-27T14:22:34.702Z"
+generated_at: "2026-12-27T14:23:52.573Z"
 status: "active"
 ---
 

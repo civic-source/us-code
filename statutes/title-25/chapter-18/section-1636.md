@@ -3,9 +3,9 @@ title: "Section 1636 - Grant program for construction, expansion, and modernizat
 usc_title: 25
 usc_section: "1636"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1636"
-generated_at: "2026-12-27T14:22:07.198Z"
+generated_at: "2026-12-27T14:23:29.709Z"
 status: "active"
 ---
 

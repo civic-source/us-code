@@ -3,9 +3,9 @@ title: "Section 2006 - Bureau of Indian Affairs education functions"
 usc_title: 25
 usc_section: "2006"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 2006"
-generated_at: "2026-12-27T14:22:07.230Z"
+generated_at: "2026-12-27T14:23:29.740Z"
 status: "active"
 ---
 

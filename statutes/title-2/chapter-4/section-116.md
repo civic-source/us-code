@@ -3,9 +3,9 @@ title: "Section 116 - Repealed. May 29, 1928, ch. 901, § 1, 45 Stat. 995"
 usc_title: 2
 usc_section: "116"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 116"
-generated_at: "2026-12-27T14:21:45.046Z"
+generated_at: "2026-12-27T14:23:07.265Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1201 - Definition"
 usc_title: 39
 usc_section: "1201"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 1201"
-generated_at: "2026-12-27T14:22:24.264Z"
+generated_at: "2026-12-27T14:23:45.424Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1506 - Repealed. Pub. L. 97–164, title I, § 133(h), Apr. 2, 1
 usc_title: 28
 usc_section: "1506"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1506"
-generated_at: "2026-12-27T14:22:12.444Z"
+generated_at: "2026-12-27T14:23:35.288Z"
 status: "repealed"
 ---
 

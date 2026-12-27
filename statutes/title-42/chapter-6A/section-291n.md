@@ -3,9 +3,9 @@ title: "Section 291n - Repealed. Pub. L. 90–174, § 3(b)(1), Dec. 5, 1967, 81 
 usc_title: 42
 usc_section: "291n"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 291n"
-generated_at: "2026-12-27T14:22:34.363Z"
+generated_at: "2026-12-27T14:23:52.232Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3593 - Special hearing to determine whether a sentence of death 
 usc_title: 18
 usc_section: "3593"
 chapter: 228
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3593"
-generated_at: "2026-12-27T14:22:01.846Z"
+generated_at: "2026-12-27T14:23:24.126Z"
 status: "active"
 ---
 

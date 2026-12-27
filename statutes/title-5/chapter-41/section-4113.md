@@ -3,9 +3,9 @@ title: "Section 4113 - Repealed. Pub. L. 104–66, title II, § 2181(c)(1), Dec.
 usc_title: 5
 usc_section: "4113"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 4113"
-generated_at: "2026-12-27T14:21:46.185Z"
+generated_at: "2026-12-27T14:23:08.383Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6306 - Annual leave; refund of lump-sum payment; recredit of ann
 usc_title: 5
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 6306"
-generated_at: "2026-12-27T14:21:46.304Z"
+generated_at: "2026-12-27T14:23:08.507Z"
 status: "active"
 ---
 

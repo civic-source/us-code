@@ -3,9 +3,9 @@ title: "Section 286v - Membership for Taiwan in Fund"
 usc_title: 22
 usc_section: "286v"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 286v"
-generated_at: "2026-12-27T14:22:09.809Z"
+generated_at: "2026-12-27T14:23:31.166Z"
 status: "active"
 ---
 

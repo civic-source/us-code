@@ -3,9 +3,9 @@ title: "Section 997 - Annual report"
 usc_title: 28
 usc_section: "997"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 997"
-generated_at: "2026-12-27T14:22:12.422Z"
+generated_at: "2026-12-27T14:23:35.266Z"
 status: "active"
 ---
 

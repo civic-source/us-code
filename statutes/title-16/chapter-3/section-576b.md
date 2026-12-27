@@ -3,9 +3,9 @@ title: "Section 576b - Purchasers of national-forest timber; deposits of money i
 usc_title: 16
 usc_section: "576b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 576b"
-generated_at: "2026-12-27T14:22:04.873Z"
+generated_at: "2026-12-27T14:23:27.043Z"
 status: "active"
 ---
 

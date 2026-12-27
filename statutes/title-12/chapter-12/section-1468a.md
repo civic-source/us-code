@@ -3,9 +3,9 @@ title: "Section 1468a - Advertising"
 usc_title: 12
 usc_section: "1468a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1468a"
-generated_at: "2026-12-27T14:21:56.810Z"
+generated_at: "2026-12-27T14:23:18.908Z"
 status: "active"
 ---
 

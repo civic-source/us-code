@@ -3,9 +3,9 @@ title: "Section 1983 - Approval of 2023 Agreement to Amend the U.S.-FSM Compact,
 usc_title: 48
 usc_section: "1983"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1983"
-generated_at: "2026-12-27T14:22:39.733Z"
+generated_at: "2026-12-27T14:23:57.818Z"
 status: "active"
 ---
 

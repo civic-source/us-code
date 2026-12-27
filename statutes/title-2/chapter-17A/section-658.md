@@ -3,9 +3,9 @@ title: "Section 658 - Definitions"
 usc_title: 2
 usc_section: "658"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 658"
-generated_at: "2026-12-27T14:21:45.093Z"
+generated_at: "2026-12-27T14:23:07.315Z"
 status: "active"
 ---
 

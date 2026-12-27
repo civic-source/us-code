@@ -3,9 +3,9 @@ title: "Section 1970 - Eligibility for assistance based on production loss"
 usc_title: 7
 usc_section: "1970"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1970"
-generated_at: "2026-12-27T14:21:49.442Z"
+generated_at: "2026-12-27T14:23:15.736Z"
 status: "active"
 ---
 

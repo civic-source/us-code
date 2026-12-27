@@ -3,9 +3,9 @@ title: "Section 146k - Repealed. Pub. L. 88–131, § 3, Sept. 24, 1963, 77 Stat
 usc_title: 33
 usc_section: "146k"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 146k"
-generated_at: "2026-12-27T14:22:19.374Z"
+generated_at: "2026-12-27T14:23:41.457Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 159a - Provisions applicable to application and regulatory fees"
 usc_title: 47
 usc_section: "159a"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 159a"
-generated_at: "2026-12-27T14:22:39.323Z"
+generated_at: "2026-12-27T14:23:57.417Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1765e - Location of offices"
 usc_title: 7
 usc_section: "1765e"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1765e"
-generated_at: "2026-12-27T14:21:49.420Z"
+generated_at: "2026-12-27T14:23:15.713Z"
 status: "active"
 ---
 

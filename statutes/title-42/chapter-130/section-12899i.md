@@ -3,9 +3,9 @@ title: "Section 12899i - Repealed. Pub. L. 109–281, § 2(e), Sept. 22, 2006, 1
 usc_title: 42
 usc_section: "12899i"
 chapter: 130
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12899i"
-generated_at: "2026-12-27T14:22:36.332Z"
+generated_at: "2026-12-27T14:23:54.237Z"
 status: "repealed"
 ---
 

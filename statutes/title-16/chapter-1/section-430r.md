@@ -3,9 +3,9 @@ title: "Section 430r - Rules and regulations"
 usc_title: 16
 usc_section: "430r"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 430r"
-generated_at: "2026-12-27T14:22:04.731Z"
+generated_at: "2026-12-27T14:23:26.903Z"
 status: "active"
 ---
 

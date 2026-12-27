@@ -3,9 +3,9 @@ title: "Section 303 - Omitted"
 usc_title: 25
 usc_section: "303"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 303"
-generated_at: "2026-12-27T14:22:07.126Z"
+generated_at: "2026-12-27T14:23:29.638Z"
 status: "omitted"
 ---
 

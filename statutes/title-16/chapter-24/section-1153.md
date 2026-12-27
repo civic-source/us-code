@@ -3,9 +3,9 @@ title: "Section 1153 - Sealing permitted by Aleuts, Eskimos, and Indians"
 usc_title: 16
 usc_section: "1153"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1153"
-generated_at: "2026-12-27T14:22:05.036Z"
+generated_at: "2026-12-27T14:23:27.202Z"
 status: "active"
 ---
 

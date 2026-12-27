@@ -3,9 +3,9 @@ title: "Section 9037 - Payments to eligible candidates"
 usc_title: 26
 usc_section: "9037"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9037"
-generated_at: "2026-12-27T14:22:16.863Z"
+generated_at: "2026-12-27T14:23:38.758Z"
 status: "active"
 ---
 

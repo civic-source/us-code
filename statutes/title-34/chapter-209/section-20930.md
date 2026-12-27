@@ -3,9 +3,9 @@ title: "Section 20930 - Registration of sex offenders entering the United States
 usc_title: 34
 usc_section: "20930"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20930"
-generated_at: "2026-12-27T14:22:20.148Z"
+generated_at: "2026-12-27T14:23:40.923Z"
 status: "active"
 ---
 

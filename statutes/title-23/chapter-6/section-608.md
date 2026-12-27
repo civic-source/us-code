@@ -3,9 +3,9 @@ title: "Section 608 - Funding"
 usc_title: 23
 usc_section: "608"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 608"
-generated_at: "2026-12-27T14:22:07.739Z"
+generated_at: "2026-12-27T14:23:29.208Z"
 status: "active"
 ---
 

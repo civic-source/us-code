@@ -3,9 +3,9 @@ title: "Section 2505 - Unified credit against gift tax"
 usc_title: 26
 usc_section: "2505"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2505"
-generated_at: "2026-12-27T14:22:16.428Z"
+generated_at: "2026-12-27T14:23:38.329Z"
 status: "active"
 ---
 

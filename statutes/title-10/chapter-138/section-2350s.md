@@ -3,9 +3,9 @@ title: "Section 2350s - Authority to contribute to innovation fund"
 usc_title: 10
 usc_section: "2350s"
 chapter: 138
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2350s"
-generated_at: "2026-12-27T14:21:53.328Z"
+generated_at: "2026-12-27T14:23:13.552Z"
 status: "active"
 ---
 

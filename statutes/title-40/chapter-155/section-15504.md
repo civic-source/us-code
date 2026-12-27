@@ -3,9 +3,9 @@ title: "Section 15504 - Program development criteria"
 usc_title: 40
 usc_section: "15504"
 chapter: 155
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 15504"
-generated_at: "2026-12-27T14:22:24.641Z"
+generated_at: "2026-12-27T14:23:45.763Z"
 status: "active"
 ---
 

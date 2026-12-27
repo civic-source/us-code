@@ -3,9 +3,9 @@ title: "Section 902 - General authority of Secretary of Agriculture"
 usc_title: 7
 usc_section: "902"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 902"
-generated_at: "2026-12-27T14:21:49.282Z"
+generated_at: "2026-12-27T14:23:15.574Z"
 status: "active"
 ---
 

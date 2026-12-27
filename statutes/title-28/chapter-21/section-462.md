@@ -3,9 +3,9 @@ title: "Section 462 - Court accommodations"
 usc_title: 28
 usc_section: "462"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 462"
-generated_at: "2026-12-27T14:22:12.363Z"
+generated_at: "2026-12-27T14:23:35.210Z"
 status: "active"
 ---
 

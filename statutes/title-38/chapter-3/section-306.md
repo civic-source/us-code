@@ -3,9 +3,9 @@ title: "Section 306 - Under Secretary for Benefits"
 usc_title: 38
 usc_section: "306"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 306"
-generated_at: "2026-12-27T14:22:22.994Z"
+generated_at: "2026-12-27T14:23:44.431Z"
 status: "active"
 ---
 

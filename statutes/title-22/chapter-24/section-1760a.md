@@ -3,9 +3,9 @@ title: "Section 1760a - Omitted"
 usc_title: 22
 usc_section: "1760a"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1760a"
-generated_at: "2026-12-27T14:22:09.885Z"
+generated_at: "2026-12-27T14:23:31.248Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3334 - Coordination of Federal aids with local governments"
 usc_title: 42
 usc_section: "3334"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3334"
-generated_at: "2026-12-27T14:22:35.685Z"
+generated_at: "2026-12-27T14:23:53.564Z"
 status: "active"
 ---
 

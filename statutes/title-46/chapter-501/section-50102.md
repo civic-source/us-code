@@ -3,9 +3,9 @@ title: "Section 50102 - Survey of merchant marine"
 usc_title: 46
 usc_section: "50102"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50102"
-generated_at: "2026-12-27T14:22:40.267Z"
+generated_at: "2026-12-27T14:24:00.133Z"
 status: "active"
 ---
 

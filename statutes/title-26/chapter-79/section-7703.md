@@ -3,9 +3,9 @@ title: "Section 7703 - Determination of marital status"
 usc_title: 26
 usc_section: "7703"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7703"
-generated_at: "2026-12-27T14:22:16.843Z"
+generated_at: "2026-12-27T14:23:38.742Z"
 status: "active"
 ---
 

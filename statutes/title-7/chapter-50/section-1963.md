@@ -3,9 +3,9 @@ title: "Section 1963 - Purpose and extent of loans"
 usc_title: 7
 usc_section: "1963"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1963"
-generated_at: "2026-12-27T14:21:49.441Z"
+generated_at: "2026-12-27T14:23:15.735Z"
 status: "active"
 ---
 

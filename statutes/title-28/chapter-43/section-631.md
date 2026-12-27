@@ -3,9 +3,9 @@ title: "Section 631 - Appointment and tenure"
 usc_title: 28
 usc_section: "631"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 631"
-generated_at: "2026-12-27T14:22:12.409Z"
+generated_at: "2026-12-27T14:23:35.252Z"
 status: "active"
 ---
 

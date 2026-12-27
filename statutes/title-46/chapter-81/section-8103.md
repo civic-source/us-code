@@ -3,9 +3,9 @@ title: "Section 8103 - Citizenship or noncitizen nationality and Navy Reserve re
 usc_title: 46
 usc_section: "8103"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 8103"
-generated_at: "2026-12-27T14:22:40.199Z"
+generated_at: "2026-12-27T14:24:00.060Z"
 status: "active"
 ---
 

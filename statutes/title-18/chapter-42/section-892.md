@@ -3,9 +3,9 @@ title: "Section 892 - Making extortionate extensions of credit"
 usc_title: 18
 usc_section: "892"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 892"
-generated_at: "2026-12-27T14:22:01.681Z"
+generated_at: "2026-12-27T14:23:23.955Z"
 status: "active"
 ---
 

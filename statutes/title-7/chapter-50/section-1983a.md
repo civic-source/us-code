@@ -3,9 +3,9 @@ title: "Section 1983a - Prompt approval of loans and loan guarantees"
 usc_title: 7
 usc_section: "1983a"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1983a"
-generated_at: "2026-12-27T14:21:49.445Z"
+generated_at: "2026-12-27T14:23:15.739Z"
 status: "active"
 ---
 

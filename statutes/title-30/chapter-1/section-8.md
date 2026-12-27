@@ -3,9 +3,9 @@ title: "Section 8 - Additional mining experiment stations and mine safety statio
 usc_title: 30
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 8"
-generated_at: "2026-12-27T14:22:11.907Z"
+generated_at: "2026-12-27T14:23:33.961Z"
 status: "active"
 ---
 

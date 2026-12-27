@@ -3,9 +3,9 @@ title: "Section 17336 - Deployment of international clean and efficient energy t
 usc_title: 42
 usc_section: "17336"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17336"
-generated_at: "2026-12-27T14:22:36.462Z"
+generated_at: "2026-12-27T14:23:54.367Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 618 - Timber contract payment modification"
 usc_title: 16
 usc_section: "618"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 618"
-generated_at: "2026-12-27T14:22:04.892Z"
+generated_at: "2026-12-27T14:23:27.062Z"
 status: "active"
 ---
 

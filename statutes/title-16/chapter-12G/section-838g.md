@@ -3,9 +3,9 @@ title: "Section 838g - Schedules of rates and charges for sale of Federal power 
 usc_title: 16
 usc_section: "838g"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 838g"
-generated_at: "2026-12-27T14:22:04.991Z"
+generated_at: "2026-12-27T14:23:27.159Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6325 - Release of lien or discharge of property"
 usc_title: 26
 usc_section: "6325"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6325"
-generated_at: "2026-12-27T14:22:16.706Z"
+generated_at: "2026-12-27T14:23:38.608Z"
 status: "active"
 ---
 

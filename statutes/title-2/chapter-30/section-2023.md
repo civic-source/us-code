@@ -3,9 +3,9 @@ title: "Section 2023 - Control, care, and supervision of Senate Office Building"
 usc_title: 2
 usc_section: "2023"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2023"
-generated_at: "2026-12-27T14:21:45.161Z"
+generated_at: "2026-12-27T14:23:07.381Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 416 - Advisory Council"
 usc_title: 24
 usc_section: "416"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 416"
-generated_at: "2026-12-27T14:22:06.662Z"
+generated_at: "2026-12-27T14:23:28.824Z"
 status: "active"
 ---
 

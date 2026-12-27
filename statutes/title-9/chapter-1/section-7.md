@@ -3,9 +3,9 @@ title: "Section 7 - Witnesses before arbitrators; fees; compelling attendance"
 usc_title: 9
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "9 U.S.C. § 7"
-generated_at: "2026-12-27T14:21:47.608Z"
+generated_at: "2026-12-27T14:23:14.240Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 747 - Omitted"
 usc_title: 16
 usc_section: "747"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 747"
-generated_at: "2026-12-27T14:22:04.943Z"
+generated_at: "2026-12-27T14:23:27.111Z"
 status: "omitted"
 ---
 

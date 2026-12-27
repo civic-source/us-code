@@ -3,9 +3,9 @@ title: "Section 1536 - Crediting payments from purchases between executive agenc
 usc_title: 31
 usc_section: "1536"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1536"
-generated_at: "2026-12-27T14:22:18.719Z"
+generated_at: "2026-12-27T14:23:42.143Z"
 status: "active"
 ---
 

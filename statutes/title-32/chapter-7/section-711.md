@@ -3,9 +3,9 @@ title: "Section 711 - Disposition of obsolete or condemned property"
 usc_title: 32
 usc_section: "711"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 711"
-generated_at: "2026-12-27T14:22:18.288Z"
+generated_at: "2026-12-27T14:23:40.425Z"
 status: "active"
 ---
 

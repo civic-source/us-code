@@ -3,9 +3,9 @@ title: "Section 4085 - Repealed. Pub. L. 98–473, title II, § 218(a)(3), Oct. 
 usc_title: 18
 usc_section: "4085"
 chapter: 305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4085"
-generated_at: "2026-12-27T14:22:01.866Z"
+generated_at: "2026-12-27T14:23:24.147Z"
 status: "repealed"
 ---
 

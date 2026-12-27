@@ -3,9 +3,9 @@ title: "Section 5702 - Federal funds allocated to States"
 usc_title: 12
 usc_section: "5702"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 5702"
-generated_at: "2026-12-27T14:21:57.200Z"
+generated_at: "2026-12-27T14:23:19.305Z"
 status: "active"
 ---
 

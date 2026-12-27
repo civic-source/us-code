@@ -3,9 +3,9 @@ title: "Section 296 - Duties of Secretary of State with respect to commission an
 usc_title: 22
 usc_section: "296"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 296"
-generated_at: "2026-12-27T14:22:09.838Z"
+generated_at: "2026-12-27T14:23:31.196Z"
 status: "active"
 ---
 

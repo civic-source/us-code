@@ -3,9 +3,9 @@ title: "Section 6934a - Beginning farmer and rancher coordination"
 usc_title: 7
 usc_section: "6934a"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6934a"
-generated_at: "2026-12-27T14:21:49.648Z"
+generated_at: "2026-12-27T14:23:15.943Z"
 status: "active"
 ---
 

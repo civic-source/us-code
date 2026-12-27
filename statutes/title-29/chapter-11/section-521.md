@@ -3,9 +3,9 @@ title: "Section 521 - Investigations by Secretary; applicability of other laws"
 usc_title: 29
 usc_section: "521"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 521"
-generated_at: "2026-12-27T14:22:13.216Z"
+generated_at: "2026-12-27T14:23:34.597Z"
 status: "active"
 ---
 

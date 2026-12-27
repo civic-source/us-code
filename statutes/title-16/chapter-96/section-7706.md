@@ -3,9 +3,9 @@ title: "Section 7706 - Prohibited acts"
 usc_title: 16
 usc_section: "7706"
 chapter: 96
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 7706"
-generated_at: "2026-12-27T14:22:05.326Z"
+generated_at: "2026-12-27T14:23:27.478Z"
 status: "active"
 ---
 

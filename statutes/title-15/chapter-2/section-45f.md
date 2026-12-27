@@ -3,9 +3,9 @@ title: "Section 45f - Collection, verification, and disclosure of information by
 usc_title: 15
 usc_section: "45f"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 45f"
-generated_at: "2026-12-27T14:21:58.295Z"
+generated_at: "2026-12-27T14:23:20.505Z"
 status: "active"
 ---
 

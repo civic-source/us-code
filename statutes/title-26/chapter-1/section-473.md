@@ -3,9 +3,9 @@ title: "Section 473 - Qualified liquidations of LIFO inventories"
 usc_title: 26
 usc_section: "473"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 473"
-generated_at: "2026-12-27T14:22:16.146Z"
+generated_at: "2026-12-27T14:23:38.063Z"
 status: "active"
 ---
 

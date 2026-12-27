@@ -3,9 +3,9 @@ title: "Section 8551 - Development and operation of the Naval Innovation Center 
 usc_title: 10
 usc_section: "8551"
 chapter: 855
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8551"
-generated_at: "2026-12-27T14:21:53.757Z"
+generated_at: "2026-12-27T14:23:13.988Z"
 status: "active"
 ---
 

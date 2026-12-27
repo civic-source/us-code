@@ -3,9 +3,9 @@ title: "Section 7231e - Priority"
 usc_title: 20
 usc_section: "7231e"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7231e"
-generated_at: "2026-12-27T14:22:03.312Z"
+generated_at: "2026-12-27T14:23:25.470Z"
 status: "active"
 ---
 

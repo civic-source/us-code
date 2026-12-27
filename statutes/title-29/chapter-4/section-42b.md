@@ -3,9 +3,9 @@ title: "Section 42b - Repealed. Pub. L. 93–112, title V, § 500(a), Sept. 26, 
 usc_title: 29
 usc_section: "42b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 42b"
-generated_at: "2026-12-27T14:22:13.177Z"
+generated_at: "2026-12-27T14:23:34.563Z"
 status: "repealed"
 ---
 

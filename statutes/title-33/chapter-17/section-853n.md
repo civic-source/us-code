@@ -3,9 +3,9 @@ title: "Section 853n - Repealed. Oct. 12, 1949, ch. 681, title V, § 531(b)(41),
 usc_title: 33
 usc_section: "853n"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 853n"
-generated_at: "2026-12-27T14:22:19.438Z"
+generated_at: "2026-12-27T14:23:41.523Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 14116 - Transferred"
 usc_title: 42
 usc_section: "14116"
 chapter: 136
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 14116"
-generated_at: "2026-12-27T14:22:36.363Z"
+generated_at: "2026-12-27T14:23:54.268Z"
 status: "transferred"
 ---
 

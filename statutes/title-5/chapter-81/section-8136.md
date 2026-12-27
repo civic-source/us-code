@@ -3,9 +3,9 @@ title: "Section 8136 - Initial payments outside the United States"
 usc_title: 5
 usc_section: "8136"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8136"
-generated_at: "2026-12-27T14:21:46.349Z"
+generated_at: "2026-12-27T14:23:08.549Z"
 status: "active"
 ---
 

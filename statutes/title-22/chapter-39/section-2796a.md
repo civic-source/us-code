@@ -3,9 +3,9 @@ title: "Section 2796a - Reports to Congress"
 usc_title: 22
 usc_section: "2796a"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2796a"
-generated_at: "2026-12-27T14:22:10.117Z"
+generated_at: "2026-12-27T14:23:31.507Z"
 status: "active"
 ---
 

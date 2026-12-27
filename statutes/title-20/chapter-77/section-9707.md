@@ -3,9 +3,9 @@ title: "Section 9707 - The national public service multimedia campaign to enhanc
 usc_title: 20
 usc_section: "9707"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9707"
-generated_at: "2026-12-27T14:22:03.376Z"
+generated_at: "2026-12-27T14:23:25.530Z"
 status: "active"
 ---
 

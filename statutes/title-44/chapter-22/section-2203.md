@@ -3,9 +3,9 @@ title: "Section 2203 - Management and custody of Presidential records"
 usc_title: 44
 usc_section: "2203"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 2203"
-generated_at: "2026-12-27T14:22:29.504Z"
+generated_at: "2026-12-27T14:23:55.254Z"
 status: "active"
 ---
 

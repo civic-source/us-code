@@ -3,9 +3,9 @@ title: "Section 177 - Patents for lands in New Mexico held under color of title"
 usc_title: 43
 usc_section: "177"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 177"
-generated_at: "2026-12-27T14:22:28.916Z"
+generated_at: "2026-12-27T14:23:55.689Z"
 status: "active"
 ---
 

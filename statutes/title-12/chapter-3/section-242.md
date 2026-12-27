@@ -3,9 +3,9 @@ title: "Section 242 - Ineligibility to hold office in member banks; qualificatio
 usc_title: 12
 usc_section: "242"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 242"
-generated_at: "2026-12-27T14:21:56.728Z"
+generated_at: "2026-12-27T14:23:18.825Z"
 status: "active"
 ---
 

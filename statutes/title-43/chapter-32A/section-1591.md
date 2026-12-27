@@ -3,9 +3,9 @@ title: "Section 1591 - Salinity control policy"
 usc_title: 43
 usc_section: "1591"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1591"
-generated_at: "2026-12-27T14:22:29.030Z"
+generated_at: "2026-12-27T14:23:55.799Z"
 status: "active"
 ---
 

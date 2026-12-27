@@ -3,9 +3,9 @@ title: "Section 40306 - Space grant college and space grant regional consortium"
 usc_title: 51
 usc_section: "40306"
 chapter: 403
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 40306"
-generated_at: "2026-12-27T14:22:43.764Z"
+generated_at: "2026-12-27T14:24:03.045Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1924 - Conservation loan and loan guarantee program"
 usc_title: 7
 usc_section: "1924"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1924"
-generated_at: "2026-12-27T14:21:49.425Z"
+generated_at: "2026-12-27T14:23:15.718Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 566e - Omitted"
 usc_title: 25
 usc_section: "566e"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 566e"
-generated_at: "2026-12-27T14:22:07.155Z"
+generated_at: "2026-12-27T14:23:29.667Z"
 status: "omitted"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2107 - Savings provisions"
 usc_title: 41
 usc_section: "2107"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 2107"
-generated_at: "2026-12-27T14:22:28.292Z"
+generated_at: "2026-12-27T14:23:54.670Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5623 - Agricultural trade promotion and facilitation"
 usc_title: 7
 usc_section: "5623"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5623"
-generated_at: "2026-12-27T14:21:49.610Z"
+generated_at: "2026-12-27T14:23:15.904Z"
 status: "active"
 ---
 

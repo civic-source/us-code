@@ -3,9 +3,9 @@ title: "Section 50116 - Commercial technology transfer program"
 usc_title: 51
 usc_section: "50116"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50116"
-generated_at: "2026-12-27T14:22:43.775Z"
+generated_at: "2026-12-27T14:24:03.050Z"
 status: "active"
 ---
 

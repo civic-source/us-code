@@ -3,9 +3,9 @@ title: "Section 3928 - Director General of Foreign Service"
 usc_title: 22
 usc_section: "3928"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3928"
-generated_at: "2026-12-27T14:22:10.155Z"
+generated_at: "2026-12-27T14:23:31.548Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9805 - Priority country and regional plans"
 usc_title: 22
 usc_section: "9805"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9805"
-generated_at: "2026-12-27T14:22:10.376Z"
+generated_at: "2026-12-27T14:23:31.776Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5708 - Losses caused by disaster"
 usc_title: 26
 usc_section: "5708"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5708"
-generated_at: "2026-12-27T14:22:16.622Z"
+generated_at: "2026-12-27T14:23:38.523Z"
 status: "active"
 ---
 

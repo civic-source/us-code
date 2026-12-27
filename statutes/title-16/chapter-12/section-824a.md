@@ -3,9 +3,9 @@ title: "Section 824a - Interconnection and coordination of facilities; emergenci
 usc_title: 16
 usc_section: "824a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 824a"
-generated_at: "2026-12-27T14:22:04.966Z"
+generated_at: "2026-12-27T14:23:27.133Z"
 status: "active"
 ---
 

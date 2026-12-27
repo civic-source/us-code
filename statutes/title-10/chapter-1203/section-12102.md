@@ -3,9 +3,9 @@ title: "Section 12102 - Reserve components: qualifications"
 usc_title: 10
 usc_section: "12102"
 chapter: 1203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12102"
-generated_at: "2026-12-27T14:21:53.878Z"
+generated_at: "2026-12-27T14:23:14.113Z"
 status: "active"
 ---
 

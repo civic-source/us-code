@@ -3,9 +3,9 @@ title: "Section 1461b - Indemnification of owners of short-wave radio facilities
 usc_title: 22
 usc_section: "1461b"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1461b"
-generated_at: "2026-12-27T14:22:09.861Z"
+generated_at: "2026-12-27T14:23:31.221Z"
 status: "active"
 ---
 

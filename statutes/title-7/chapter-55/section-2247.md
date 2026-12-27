@@ -3,9 +3,9 @@ title: "Section 2247 - Sale of samples of pure sugars"
 usc_title: 7
 usc_section: "2247"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2247"
-generated_at: "2026-12-27T14:21:49.533Z"
+generated_at: "2026-12-27T14:23:15.827Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6842 - Repealed. Pub. L. 114–95, title III, § 3001(2)(A), Dec
 usc_title: 20
 usc_section: "6842"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6842"
-generated_at: "2026-12-27T14:22:03.301Z"
+generated_at: "2026-12-27T14:23:25.458Z"
 status: "repealed"
 ---
 

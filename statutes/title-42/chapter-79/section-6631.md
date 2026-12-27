@@ -3,9 +3,9 @@ title: "Section 6631 - Establishment of Committee"
 usc_title: 42
 usc_section: "6631"
 chapter: 79
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6631"
-generated_at: "2026-12-27T14:22:35.945Z"
+generated_at: "2026-12-27T14:23:53.832Z"
 status: "active"
 ---
 

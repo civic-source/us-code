@@ -3,9 +3,9 @@ title: "Section 3914 - Materials development and methods research for mathematic
 usc_title: 20
 usc_section: "3914"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3914"
-generated_at: "2026-12-27T14:22:03.237Z"
+generated_at: "2026-12-27T14:23:25.396Z"
 status: "active"
 ---
 

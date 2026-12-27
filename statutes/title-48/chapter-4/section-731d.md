@@ -3,9 +3,9 @@ title: "Section 731d - Ratification of constitution by Congress"
 usc_title: 48
 usc_section: "731d"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 731d"
-generated_at: "2026-12-27T14:22:39.633Z"
+generated_at: "2026-12-27T14:23:57.718Z"
 status: "active"
 ---
 

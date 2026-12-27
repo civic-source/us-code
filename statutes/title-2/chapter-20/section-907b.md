@@ -3,9 +3,9 @@ title: "Section 907b - Modification of Presidential order"
 usc_title: 2
 usc_section: "907b"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 907b"
-generated_at: "2026-12-27T14:21:45.114Z"
+generated_at: "2026-12-27T14:23:07.335Z"
 status: "active"
 ---
 

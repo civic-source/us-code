@@ -3,9 +3,9 @@ title: "Section 7133 - Assistant Secretaries; appointment and confirmation; iden
 usc_title: 42
 usc_section: "7133"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7133"
-generated_at: "2026-12-27T14:22:35.987Z"
+generated_at: "2026-12-27T14:23:53.872Z"
 status: "active"
 ---
 

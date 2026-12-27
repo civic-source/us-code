@@ -3,9 +3,9 @@ title: "Section 883e - Agreements for surveys and investigations; contribution o
 usc_title: 33
 usc_section: "883e"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 883e"
-generated_at: "2026-12-27T14:22:19.443Z"
+generated_at: "2026-12-27T14:23:41.529Z"
 status: "active"
 ---
 

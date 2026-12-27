@@ -3,9 +3,9 @@ title: "Section 20232 - Authority to allow officers to opt out of selection boar
 usc_title: 10
 usc_section: "20232"
 chapter: 2005
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 20232"
-generated_at: "2026-12-27T14:21:53.929Z"
+generated_at: "2026-12-27T14:23:14.164Z"
 status: "active"
 ---
 

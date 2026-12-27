@@ -3,9 +3,9 @@ title: "Section 1471b - Determination of need for assistance"
 usc_title: 7
 usc_section: "1471b"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1471b"
-generated_at: "2026-12-27T14:21:49.355Z"
+generated_at: "2026-12-27T14:23:15.647Z"
 status: "active"
 ---
 

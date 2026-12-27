@@ -3,9 +3,9 @@ title: "Section 8921 - Research and development of agricultural countermeasures"
 usc_title: 7
 usc_section: "8921"
 chapter: 114
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 8921"
-generated_at: "2026-12-27T14:21:49.727Z"
+generated_at: "2026-12-27T14:23:16.024Z"
 status: "active"
 ---
 

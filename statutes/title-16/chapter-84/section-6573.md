@@ -3,9 +3,9 @@ title: "Section 6573 - Restoration plans"
 usc_title: 16
 usc_section: "6573"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6573"
-generated_at: "2026-12-27T14:22:05.300Z"
+generated_at: "2026-12-27T14:23:27.453Z"
 status: "active"
 ---
 

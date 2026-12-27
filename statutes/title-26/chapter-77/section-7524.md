@@ -3,9 +3,9 @@ title: "Section 7524 - Annual notice of tax delinquency"
 usc_title: 26
 usc_section: "7524"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7524"
-generated_at: "2026-12-27T14:22:16.822Z"
+generated_at: "2026-12-27T14:23:38.719Z"
 status: "active"
 ---
 

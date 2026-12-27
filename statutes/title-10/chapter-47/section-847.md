@@ -3,9 +3,9 @@ title: "Section 847 - Art. 47. Refusal of person not subject to chapter to appea
 usc_title: 10
 usc_section: "847"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 847"
-generated_at: "2026-12-27T14:21:52.989Z"
+generated_at: "2026-12-27T14:23:13.198Z"
 status: "active"
 ---
 

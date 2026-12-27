@@ -3,9 +3,9 @@ title: "Section 608e - Repealed. July 3, 1948, ch. 827, title III, § 302(d), 62
 usc_title: 7
 usc_section: "608e"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 608e"
-generated_at: "2026-12-27T14:21:49.271Z"
+generated_at: "2026-12-27T14:23:15.563Z"
 status: "repealed"
 ---
 

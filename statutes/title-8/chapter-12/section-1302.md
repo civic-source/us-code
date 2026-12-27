@@ -3,9 +3,9 @@ title: "Section 1302 - Registration of aliens"
 usc_title: 8
 usc_section: "1302"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1302"
-generated_at: "2026-12-27T14:21:50.422Z"
+generated_at: "2026-12-27T14:23:10.247Z"
 status: "active"
 ---
 

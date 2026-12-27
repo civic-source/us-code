@@ -3,9 +3,9 @@ title: "Section 9565 - Colors, standards, and guidons of demobilized organizatio
 usc_title: 10
 usc_section: "9565"
 chapter: 965
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9565"
-generated_at: "2026-12-27T14:21:53.849Z"
+generated_at: "2026-12-27T14:23:14.083Z"
 status: "active"
 ---
 

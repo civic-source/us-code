@@ -3,9 +3,9 @@ title: "Section 2798 - Renumbered § 456]"
 usc_title: 10
 usc_section: "2798"
 chapter: 167
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2798"
-generated_at: "2026-12-27T14:21:53.423Z"
+generated_at: "2026-12-27T14:23:13.647Z"
 status: "renumbered"
 ---
 

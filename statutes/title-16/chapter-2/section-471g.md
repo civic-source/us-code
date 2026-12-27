@@ -3,9 +3,9 @@ title: "Section 471g - Administration, protection, and development; use of natur
 usc_title: 16
 usc_section: "471g"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 471g"
-generated_at: "2026-12-27T14:22:04.834Z"
+generated_at: "2026-12-27T14:23:27.004Z"
 status: "active"
 ---
 

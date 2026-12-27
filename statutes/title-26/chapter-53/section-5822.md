@@ -3,9 +3,9 @@ title: "Section 5822 - Making"
 usc_title: 26
 usc_section: "5822"
 chapter: 53
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5822"
-generated_at: "2026-12-27T14:22:16.626Z"
+generated_at: "2026-12-27T14:23:38.527Z"
 status: "active"
 ---
 

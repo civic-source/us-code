@@ -3,9 +3,9 @@ title: "Section 1513 - Duties and powers vested in Department"
 usc_title: 15
 usc_section: "1513"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1513"
-generated_at: "2026-12-27T14:21:58.620Z"
+generated_at: "2026-12-27T14:23:20.863Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1864 - Disclosure of financial interests by officers and employe
 usc_title: 43
 usc_section: "1864"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1864"
-generated_at: "2026-12-27T14:22:29.076Z"
+generated_at: "2026-12-27T14:23:55.844Z"
 status: "active"
 ---
 

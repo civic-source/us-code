@@ -3,9 +3,9 @@ title: "Section 301 - Lease or rental arrangements of not less than ten years; a
 usc_title: 22
 usc_section: "301"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 301"
-generated_at: "2026-12-27T14:22:09.839Z"
+generated_at: "2026-12-27T14:23:31.197Z"
 status: "active"
 ---
 

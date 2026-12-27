@@ -3,9 +3,9 @@ title: "Section 16471 - Consumer privacy and unfair trade practices"
 usc_title: 42
 usc_section: "16471"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16471"
-generated_at: "2026-12-27T14:22:36.431Z"
+generated_at: "2026-12-27T14:23:54.336Z"
 status: "active"
 ---
 

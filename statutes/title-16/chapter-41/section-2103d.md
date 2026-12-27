@@ -3,9 +3,9 @@ title: "Section 2103d - Community forest and open space conservation program"
 usc_title: 16
 usc_section: "2103d"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2103d"
-generated_at: "2026-12-27T14:22:05.183Z"
+generated_at: "2026-12-27T14:23:27.339Z"
 status: "active"
 ---
 

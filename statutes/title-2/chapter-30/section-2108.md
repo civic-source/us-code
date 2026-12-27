@@ -3,9 +3,9 @@ title: "Section 2108 - Provisions relating to Senate Commission on Art"
 usc_title: 2
 usc_section: "2108"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2108"
-generated_at: "2026-12-27T14:21:45.167Z"
+generated_at: "2026-12-27T14:23:07.389Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1423 - Misuse of evidence of citizenship or naturalization"
 usc_title: 18
 usc_section: "1423"
 chapter: 69
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1423"
-generated_at: "2026-12-27T14:22:01.724Z"
+generated_at: "2026-12-27T14:23:23.999Z"
 status: "active"
 ---
 

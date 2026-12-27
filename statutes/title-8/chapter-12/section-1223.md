@@ -3,9 +3,9 @@ title: "Section 1223 - Entry through or from foreign territory and adjacent isla
 usc_title: 8
 usc_section: "1223"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1223"
-generated_at: "2026-12-27T14:21:50.394Z"
+generated_at: "2026-12-27T14:23:10.220Z"
 status: "active"
 ---
 

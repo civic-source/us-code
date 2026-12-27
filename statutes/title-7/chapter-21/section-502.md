@@ -3,9 +3,9 @@ title: "Section 502 - Standards for classification; returns and blanks"
 usc_title: 7
 usc_section: "502"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 502"
-generated_at: "2026-12-27T14:21:49.259Z"
+generated_at: "2026-12-27T14:23:15.551Z"
 status: "active"
 ---
 

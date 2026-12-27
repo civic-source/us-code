@@ -3,9 +3,9 @@ title: "Section 1520a - Restrictions on use of human subjects for testing of che
 usc_title: 50
 usc_section: "1520a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 1520a"
-generated_at: "2026-12-27T14:22:38.661Z"
+generated_at: "2026-12-27T14:24:00.954Z"
 status: "active"
 ---
 

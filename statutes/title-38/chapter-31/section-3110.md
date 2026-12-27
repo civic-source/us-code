@@ -3,9 +3,9 @@ title: "Section 3110 - Leaves of absence"
 usc_title: 38
 usc_section: "3110"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3110"
-generated_at: "2026-12-27T14:22:23.206Z"
+generated_at: "2026-12-27T14:23:44.629Z"
 status: "active"
 ---
 

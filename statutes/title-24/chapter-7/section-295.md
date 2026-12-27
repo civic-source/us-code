@@ -3,9 +3,9 @@ title: "Section 295 - Repealed. Pub. L. 86–694, § 2, Sept. 2, 1960, 74 Stat. 
 usc_title: 24
 usc_section: "295"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "24 U.S.C. § 295"
-generated_at: "2026-12-27T14:22:06.651Z"
+generated_at: "2026-12-27T14:23:28.821Z"
 status: "repealed"
 ---
 

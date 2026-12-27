@@ -3,9 +3,9 @@ title: "Section 4312 - Engine cut-off switches"
 usc_title: 46
 usc_section: "4312"
 chapter: 43
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 4312"
-generated_at: "2026-12-27T14:22:40.179Z"
+generated_at: "2026-12-27T14:24:00.044Z"
 status: "active"
 ---
 

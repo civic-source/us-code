@@ -3,9 +3,9 @@ title: "Section 3405 - Wheat Industry Council"
 usc_title: 7
 usc_section: "3405"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3405"
-generated_at: "2026-12-27T14:21:49.584Z"
+generated_at: "2026-12-27T14:23:15.878Z"
 status: "active"
 ---
 

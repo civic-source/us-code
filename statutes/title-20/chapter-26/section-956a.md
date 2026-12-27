@@ -3,9 +3,9 @@ title: "Section 956a - National Capital arts and cultural affairs; grant program
 usc_title: 20
 usc_section: "956a"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 956a"
-generated_at: "2026-12-27T14:22:02.944Z"
+generated_at: "2026-12-27T14:23:25.134Z"
 status: "active"
 ---
 

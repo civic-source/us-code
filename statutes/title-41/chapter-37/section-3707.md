@@ -3,9 +3,9 @@ title: "Section 3707 - Antitrust violations"
 usc_title: 41
 usc_section: "3707"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3707"
-generated_at: "2026-12-27T14:22:28.305Z"
+generated_at: "2026-12-27T14:23:54.688Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3904 - Contract authority for severable services contracts and m
 usc_title: 41
 usc_section: "3904"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3904"
-generated_at: "2026-12-27T14:22:28.306Z"
+generated_at: "2026-12-27T14:23:54.688Z"
 status: "active"
 ---
 

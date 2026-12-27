@@ -3,9 +3,9 @@ title: "Section 5503 - Development and demonstration of solar heating systems fo
 usc_title: 42
 usc_section: "5503"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5503"
-generated_at: "2026-12-27T14:22:35.867Z"
+generated_at: "2026-12-27T14:23:53.752Z"
 status: "active"
 ---
 

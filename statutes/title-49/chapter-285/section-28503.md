@@ -3,9 +3,9 @@ title: "Section 28503 - Surface Transportation Board mediation of rights-of-way 
 usc_title: 49
 usc_section: "28503"
 chapter: 285
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 28503"
-generated_at: "2026-12-27T14:22:41.696Z"
+generated_at: "2026-12-27T14:23:59.216Z"
 status: "active"
 ---
 

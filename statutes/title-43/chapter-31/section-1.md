@@ -3,9 +3,9 @@ title: "Section 1 - Transfer of funds from Natural Resource Damage Assessment an
 usc_title: 43
 usc_section: "1"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1"
-generated_at: "2026-12-27T14:22:29.021Z"
+generated_at: "2026-12-27T14:23:55.793Z"
 status: "active"
 ---
 

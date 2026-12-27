@@ -3,9 +3,9 @@ title: "Section 16413 - National Center for Energy Management and Building Techn
 usc_title: 42
 usc_section: "16413"
 chapter: 149
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16413"
-generated_at: "2026-12-27T14:22:36.428Z"
+generated_at: "2026-12-27T14:23:54.334Z"
 status: "active"
 ---
 

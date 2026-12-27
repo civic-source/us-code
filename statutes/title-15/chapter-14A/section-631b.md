@@ -3,9 +3,9 @@ title: "Section 631b - Reports to Congress; state of small business"
 usc_title: 15
 usc_section: "631b"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 631b"
-generated_at: "2026-12-27T14:21:58.456Z"
+generated_at: "2026-12-27T14:23:20.689Z"
 status: "active"
 ---
 

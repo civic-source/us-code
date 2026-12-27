@@ -3,9 +3,9 @@ title: "Section 3606 - Arrest and return of a probationer"
 usc_title: 18
 usc_section: "3606"
 chapter: 229
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3606"
-generated_at: "2026-12-27T14:22:01.848Z"
+generated_at: "2026-12-27T14:23:24.128Z"
 status: "active"
 ---
 

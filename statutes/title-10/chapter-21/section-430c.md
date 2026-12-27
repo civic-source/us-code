@@ -3,9 +3,9 @@ title: "Section 430c - Senior Intelligence Oversight Official"
 usc_title: 10
 usc_section: "430c"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 430c"
-generated_at: "2026-12-27T14:21:52.899Z"
+generated_at: "2026-12-27T14:23:13.098Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2204 - Repealed. Pub. L. 102–552, title V, § 508, Oct. 28, 19
 usc_title: 12
 usc_section: "2204"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2204"
-generated_at: "2026-12-27T14:21:57.052Z"
+generated_at: "2026-12-27T14:23:19.152Z"
 status: "repealed"
 ---
 

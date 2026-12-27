@@ -3,9 +3,9 @@ title: "Section 1862 - Discrimination prohibited"
 usc_title: 28
 usc_section: "1862"
 chapter: 121
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1862"
-generated_at: "2026-12-27T14:22:12.457Z"
+generated_at: "2026-12-27T14:23:35.302Z"
 status: "active"
 ---
 

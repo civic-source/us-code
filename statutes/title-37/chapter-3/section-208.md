@@ -3,9 +3,9 @@ title: "Section 208 - Repealed. Pub. L. 91–482, § 1(b), Oct. 21, 1970, 84 Sta
 usc_title: 37
 usc_section: "208"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 208"
-generated_at: "2026-12-27T14:22:22.029Z"
+generated_at: "2026-12-27T14:23:43.552Z"
 status: "repealed"
 ---
 

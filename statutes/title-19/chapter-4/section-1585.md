@@ -3,9 +3,9 @@ title: "Section 1585 - Repealed. Pub. L. 103–182, title VI, § 690(b)(10), Dec
 usc_title: 19
 usc_section: "1585"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1585"
-generated_at: "2026-12-27T14:22:00.860Z"
+generated_at: "2026-12-27T14:23:23.205Z"
 status: "repealed"
 ---
 

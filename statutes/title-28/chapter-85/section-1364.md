@@ -3,9 +3,9 @@ title: "Section 1364 - Direct actions against insurers of members of diplomatic 
 usc_title: 28
 usc_section: "1364"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 1364"
-generated_at: "2026-12-27T14:22:12.432Z"
+generated_at: "2026-12-27T14:23:35.278Z"
 status: "active"
 ---
 

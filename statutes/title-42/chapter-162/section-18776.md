@@ -3,9 +3,9 @@ title: "Section 18776 - Expansion of international energy data"
 usc_title: 42
 usc_section: "18776"
 chapter: 162
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 18776"
-generated_at: "2026-12-27T14:22:36.504Z"
+generated_at: "2026-12-27T14:23:54.409Z"
 status: "active"
 ---
 

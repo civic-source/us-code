@@ -3,9 +3,9 @@ title: "Section 925 - Exceptions: Relief from disabilities"
 usc_title: 18
 usc_section: "925"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 925"
-generated_at: "2026-12-27T14:22:01.692Z"
+generated_at: "2026-12-27T14:23:23.965Z"
 status: "active"
 ---
 

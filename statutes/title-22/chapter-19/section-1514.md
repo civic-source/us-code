@@ -3,9 +3,9 @@ title: "Section 1514 - Repealed. Oct. 10, 1951, ch. 479, title V, § 503(b)(1), 
 usc_title: 22
 usc_section: "1514"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1514"
-generated_at: "2026-12-27T14:22:09.868Z"
+generated_at: "2026-12-27T14:23:31.229Z"
 status: "repealed"
 ---
 

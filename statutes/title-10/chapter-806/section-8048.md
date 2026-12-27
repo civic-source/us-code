@@ -3,9 +3,9 @@ title: "Section 8048 - Medical Officer of the Marine Corps"
 usc_title: 10
 usc_section: "8048"
 chapter: 806
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 8048"
-generated_at: "2026-12-27T14:21:53.709Z"
+generated_at: "2026-12-27T14:23:13.939Z"
 status: "active"
 ---
 

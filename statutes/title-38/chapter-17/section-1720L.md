@@ -3,9 +3,9 @@ title: "Section 1720L - Home- and community-based services: programs"
 usc_title: 38
 usc_section: "1720L"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 1720L"
-generated_at: "2026-12-27T14:22:23.129Z"
+generated_at: "2026-12-27T14:23:44.554Z"
 status: "active"
 ---
 

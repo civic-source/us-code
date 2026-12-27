@@ -3,9 +3,9 @@ title: "Section 9241b - Sanctions on foreign persons employing North Korean labo
 usc_title: 22
 usc_section: "9241b"
 chapter: 99
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 9241b"
-generated_at: "2026-12-27T14:22:10.353Z"
+generated_at: "2026-12-27T14:23:31.750Z"
 status: "active"
 ---
 

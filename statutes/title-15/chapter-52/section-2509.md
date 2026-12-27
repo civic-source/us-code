@@ -3,9 +3,9 @@ title: "Section 2509 - Loan guarantees"
 usc_title: 15
 usc_section: "2509"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2509"
-generated_at: "2026-12-27T14:21:58.715Z"
+generated_at: "2026-12-27T14:23:20.962Z"
 status: "active"
 ---
 

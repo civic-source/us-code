@@ -3,9 +3,9 @@ title: "Section 772 - When wearing by persons not on active duty authorized"
 usc_title: 10
 usc_section: "772"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 772"
-generated_at: "2026-12-27T14:21:52.965Z"
+generated_at: "2026-12-27T14:23:13.172Z"
 status: "active"
 ---
 

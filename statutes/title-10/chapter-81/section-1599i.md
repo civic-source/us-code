@@ -3,9 +3,9 @@ title: "Section 1599i - Recruitment incentives for placement at remote locations
 usc_title: 10
 usc_section: "1599i"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1599i"
-generated_at: "2026-12-27T14:21:53.216Z"
+generated_at: "2026-12-27T14:23:13.436Z"
 status: "active"
 ---
 

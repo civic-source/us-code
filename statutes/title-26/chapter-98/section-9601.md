@@ -3,9 +3,9 @@ title: "Section 9601 - Transfer of amounts"
 usc_title: 26
 usc_section: "9601"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9601"
-generated_at: "2026-12-27T14:22:16.878Z"
+generated_at: "2026-12-27T14:23:38.775Z"
 status: "active"
 ---
 

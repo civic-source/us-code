@@ -3,9 +3,9 @@ title: "Section 8 - Repealed. July 16, 1947, ch. 256, § 1, 61 Stat. 327"
 usc_title: 47
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 8"
-generated_at: "2026-12-27T14:22:39.313Z"
+generated_at: "2026-12-27T14:23:57.406Z"
 status: "repealed"
 ---
 

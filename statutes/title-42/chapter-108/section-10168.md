@@ -3,9 +3,9 @@ title: "Section 10168 - Construction authorization"
 usc_title: 42
 usc_section: "10168"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10168"
-generated_at: "2026-12-27T14:22:36.207Z"
+generated_at: "2026-12-27T14:23:54.111Z"
 status: "active"
 ---
 

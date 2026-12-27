@@ -3,9 +3,9 @@ title: "Section 4602 - Studies of effects of privatization of FNMA and FHLMC"
 usc_title: 12
 usc_section: "4602"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4602"
-generated_at: "2026-12-27T14:21:57.134Z"
+generated_at: "2026-12-27T14:23:19.237Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 714o - Dissolution of Delaware corporation"
 usc_title: 15
 usc_section: "714o"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 714o"
-generated_at: "2026-12-27T14:21:58.559Z"
+generated_at: "2026-12-27T14:23:20.800Z"
 status: "active"
 ---
 

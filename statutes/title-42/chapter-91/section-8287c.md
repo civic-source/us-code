@@ -3,9 +3,9 @@ title: "Section 8287c - Definitions"
 usc_title: 42
 usc_section: "8287c"
 chapter: 91
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8287c"
-generated_at: "2026-12-27T14:22:36.112Z"
+generated_at: "2026-12-27T14:23:54.015Z"
 status: "active"
 ---
 

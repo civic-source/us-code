@@ -3,9 +3,9 @@ title: "Section 1505 - Cross references"
 usc_title: 26
 usc_section: "1505"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1505"
-generated_at: "2026-12-27T14:22:16.404Z"
+generated_at: "2026-12-27T14:23:38.305Z"
 status: "active"
 ---
 

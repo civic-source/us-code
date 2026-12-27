@@ -3,9 +3,9 @@ title: "Section 578 - Promotions: how made; effective date"
 usc_title: 10
 usc_section: "578"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 578"
-generated_at: "2026-12-27T14:21:52.930Z"
+generated_at: "2026-12-27T14:23:13.136Z"
 status: "active"
 ---
 

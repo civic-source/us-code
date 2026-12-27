@@ -3,9 +3,9 @@ title: "Section 2414 - Determinations by Trade Representative"
 usc_title: 19
 usc_section: "2414"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 2414"
-generated_at: "2026-12-27T14:22:00.962Z"
+generated_at: "2026-12-27T14:23:23.313Z"
 status: "active"
 ---
 

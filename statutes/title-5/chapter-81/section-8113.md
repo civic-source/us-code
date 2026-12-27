@@ -3,9 +3,9 @@ title: "Section 8113 - Increase or decrease of basic compensation"
 usc_title: 5
 usc_section: "8113"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8113"
-generated_at: "2026-12-27T14:21:46.342Z"
+generated_at: "2026-12-27T14:23:08.544Z"
 status: "active"
 ---
 

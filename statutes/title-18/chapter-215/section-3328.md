@@ -3,9 +3,9 @@ title: "Section 3328 - Repealed. Pub. L. 101–73, title IX, § 964(a), Aug. 9, 
 usc_title: 18
 usc_section: "3328"
 chapter: 215
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3328"
-generated_at: "2026-12-27T14:22:01.830Z"
+generated_at: "2026-12-27T14:23:24.108Z"
 status: "repealed"
 ---
 

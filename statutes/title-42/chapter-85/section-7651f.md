@@ -3,9 +3,9 @@ title: "Section 7651f - Nitrogen oxides emission reduction program"
 usc_title: 42
 usc_section: "7651f"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7651f"
-generated_at: "2026-12-27T14:22:36.077Z"
+generated_at: "2026-12-27T14:23:53.979Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 20101 - Congressional declaration of purpose"
 usc_title: 52
 usc_section: "20101"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 20101"
-generated_at: "2026-12-27T14:22:43.876Z"
+generated_at: "2026-12-27T14:24:02.663Z"
 status: "active"
 ---
 

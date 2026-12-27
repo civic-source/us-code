@@ -3,9 +3,9 @@ title: "Section 3309 - Design-build selection procedures"
 usc_title: 41
 usc_section: "3309"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 3309"
-generated_at: "2026-12-27T14:22:28.301Z"
+generated_at: "2026-12-27T14:23:54.683Z"
 status: "active"
 ---
 

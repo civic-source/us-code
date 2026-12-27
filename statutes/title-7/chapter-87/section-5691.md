@@ -3,9 +3,9 @@ title: "Section 5691 - Repealed. Pub. L. 103–354, title II, § 225(e)(1), Oct.
 usc_title: 7
 usc_section: "5691"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5691"
-generated_at: "2026-12-27T14:21:49.613Z"
+generated_at: "2026-12-27T14:23:15.907Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7491 - Visibility protection for Federal class I areas"
 usc_title: 42
 usc_section: "7491"
 chapter: 85
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7491"
-generated_at: "2026-12-27T14:22:36.040Z"
+generated_at: "2026-12-27T14:23:53.942Z"
 status: "active"
 ---
 

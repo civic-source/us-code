@@ -3,9 +3,9 @@ title: "Section 823 - Art. 23. Who may convene special courts-martial"
 usc_title: 10
 usc_section: "823"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 823"
-generated_at: "2026-12-27T14:21:52.980Z"
+generated_at: "2026-12-27T14:23:13.189Z"
 status: "active"
 ---
 

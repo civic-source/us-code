@@ -3,9 +3,9 @@ title: "Section 1621 - Congressional declaration of purpose; use of existing fac
 usc_title: 7
 usc_section: "1621"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1621"
-generated_at: "2026-12-27T14:21:49.381Z"
+generated_at: "2026-12-27T14:23:15.673Z"
 status: "active"
 ---
 

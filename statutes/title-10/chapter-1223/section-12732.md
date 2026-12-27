@@ -3,9 +3,9 @@ title: "Section 12732 - Entitlement to retired pay: computation of years of serv
 usc_title: 10
 usc_section: "12732"
 chapter: 1223
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12732"
-generated_at: "2026-12-27T14:21:53.898Z"
+generated_at: "2026-12-27T14:23:14.134Z"
 status: "active"
 ---
 

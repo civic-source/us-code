@@ -3,9 +3,9 @@ title: "Section 1903 - Rangelands inventory and management; public availability"
 usc_title: 43
 usc_section: "1903"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1903"
-generated_at: "2026-12-27T14:22:29.077Z"
+generated_at: "2026-12-27T14:23:55.847Z"
 status: "active"
 ---
 

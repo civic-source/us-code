@@ -3,9 +3,9 @@ title: "Section 2209 - Master plans"
 usc_title: 15
 usc_section: "2209"
 chapter: 49
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2209"
-generated_at: "2026-12-27T14:21:58.703Z"
+generated_at: "2026-12-27T14:23:20.951Z"
 status: "active"
 ---
 

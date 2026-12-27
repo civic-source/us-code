@@ -3,9 +3,9 @@ title: "Section 205g - Gifts, donations and bequests to Board"
 usc_title: 15
 usc_section: "205g"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 205g"
-generated_at: "2026-12-27T14:21:58.422Z"
+generated_at: "2026-12-27T14:23:20.645Z"
 status: "active"
 ---
 

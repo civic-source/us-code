@@ -3,9 +3,9 @@ title: "Section 4456 - Transferred"
 usc_title: 42
 usc_section: "4456"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 4456"
-generated_at: "2026-12-27T14:22:35.761Z"
+generated_at: "2026-12-27T14:23:53.643Z"
 status: "transferred"
 ---
 

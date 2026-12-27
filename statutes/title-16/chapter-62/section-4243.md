@@ -3,9 +3,9 @@ title: "Section 4243 - Repealed. Pub. L. 107–111, § 6(a)(3), Jan. 8, 2002, 11
 usc_title: 16
 usc_section: "4243"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 4243"
-generated_at: "2026-12-27T14:22:05.263Z"
+generated_at: "2026-12-27T14:23:27.417Z"
 status: "repealed"
 ---
 

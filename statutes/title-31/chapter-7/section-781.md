@@ -3,9 +3,9 @@ title: "Section 781 - Authority over the General Accounting Office Building"
 usc_title: 31
 usc_section: "781"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 781"
-generated_at: "2026-12-27T14:22:18.686Z"
+generated_at: "2026-12-27T14:23:42.114Z"
 status: "active"
 ---
 

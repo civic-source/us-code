@@ -3,9 +3,9 @@ title: "Section 294a - Contracts requiring payment in foreign currency"
 usc_title: 22
 usc_section: "294a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 294a"
-generated_at: "2026-12-27T14:22:09.837Z"
+generated_at: "2026-12-27T14:23:31.196Z"
 status: "active"
 ---
 

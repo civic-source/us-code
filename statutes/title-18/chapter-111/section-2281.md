@@ -3,9 +3,9 @@ title: "Section 2281 - Violence against maritime fixed platforms"
 usc_title: 18
 usc_section: "2281"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2281"
-generated_at: "2026-12-27T14:22:01.774Z"
+generated_at: "2026-12-27T14:23:24.051Z"
 status: "active"
 ---
 

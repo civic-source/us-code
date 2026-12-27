@@ -3,9 +3,9 @@ title: "Section 5155 - Continuing studies of striped bass populations"
 usc_title: 16
 usc_section: "5155"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5155"
-generated_at: "2026-12-27T14:22:05.281Z"
+generated_at: "2026-12-27T14:23:27.434Z"
 status: "active"
 ---
 

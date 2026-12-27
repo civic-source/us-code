@@ -3,9 +3,9 @@ title: "Section 283d - Children’s Vaccine Initiative"
 usc_title: 42
 usc_section: "283d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 283d"
-generated_at: "2026-12-27T14:22:34.254Z"
+generated_at: "2026-12-27T14:23:52.144Z"
 status: "active"
 ---
 

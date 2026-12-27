@@ -3,9 +3,9 @@ title: "Section 8a - Discontinuance of preliminary examination reports"
 usc_title: 33
 usc_section: "8a"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 8a"
-generated_at: "2026-12-27T14:22:19.423Z"
+generated_at: "2026-12-27T14:23:41.507Z"
 status: "active"
 ---
 

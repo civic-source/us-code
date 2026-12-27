@@ -3,9 +3,9 @@ title: "Section 3838c - Repealed. Pub. L. 115–334, title II, § 2301(c)(1), De
 usc_title: 16
 usc_section: "3838c"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3838c"
-generated_at: "2026-12-27T14:22:05.238Z"
+generated_at: "2026-12-27T14:23:27.393Z"
 status: "repealed"
 ---
 

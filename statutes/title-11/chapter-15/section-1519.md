@@ -3,9 +3,9 @@ title: "Section 1519 - Relief that may be granted upon filing petition for recog
 usc_title: 11
 usc_section: "1519"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 1519"
-generated_at: "2026-12-27T14:21:55.758Z"
+generated_at: "2026-12-27T14:23:17.594Z"
 status: "active"
 ---
 

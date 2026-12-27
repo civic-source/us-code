@@ -3,9 +3,9 @@ title: "Section 1027 - Repealed. Pub. L. 102–567, title VIII, § 814, Oct. 29,
 usc_title: 16
 usc_section: "1027"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1027"
-generated_at: "2026-12-27T14:22:05.013Z"
+generated_at: "2026-12-27T14:23:27.180Z"
 status: "repealed"
 ---
 

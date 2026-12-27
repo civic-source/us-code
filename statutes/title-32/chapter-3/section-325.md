@@ -3,9 +3,9 @@ title: "Section 325 - Relief from National Guard duty when ordered to active dut
 usc_title: 32
 usc_section: "325"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 325"
-generated_at: "2026-12-27T14:22:18.274Z"
+generated_at: "2026-12-27T14:23:40.415Z"
 status: "active"
 ---
 

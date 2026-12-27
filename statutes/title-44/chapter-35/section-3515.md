@@ -3,9 +3,9 @@ title: "Section 3515 - Administrative powers"
 usc_title: 44
 usc_section: "3515"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "44 U.S.C. § 3515"
-generated_at: "2026-12-27T14:22:29.524Z"
+generated_at: "2026-12-27T14:23:55.277Z"
 status: "active"
 ---
 

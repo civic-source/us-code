@@ -3,9 +3,9 @@ title: "Section 2502 - Definitions"
 usc_title: 12
 usc_section: "2502"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2502"
-generated_at: "2026-12-27T14:21:57.075Z"
+generated_at: "2026-12-27T14:23:19.178Z"
 status: "active"
 ---
 

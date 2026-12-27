@@ -3,9 +3,9 @@ title: "Section 742 - Effect of section 362 of this title in this subchapter"
 usc_title: 11
 usc_section: "742"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 742"
-generated_at: "2026-12-27T14:21:55.724Z"
+generated_at: "2026-12-27T14:23:17.561Z"
 status: "active"
 ---
 

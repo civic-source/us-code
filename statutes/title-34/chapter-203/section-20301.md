@@ -3,9 +3,9 @@ title: "Section 20301 - Findings"
 usc_title: 34
 usc_section: "20301"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20301"
-generated_at: "2026-12-27T14:22:20.136Z"
+generated_at: "2026-12-27T14:23:40.911Z"
 status: "active"
 ---
 

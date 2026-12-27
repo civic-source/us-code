@@ -3,9 +3,9 @@ title: "Section 1701 - Cooperation with the Administrator"
 usc_title: 41
 usc_section: "1701"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1701"
-generated_at: "2026-12-27T14:22:28.277Z"
+generated_at: "2026-12-27T14:23:54.660Z"
 status: "active"
 ---
 

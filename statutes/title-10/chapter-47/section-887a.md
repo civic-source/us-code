@@ -3,9 +3,9 @@ title: "Section 887a - Art. 87a. Resistance, flight, breach of arrest, and escap
 usc_title: 10
 usc_section: "887a"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 887a"
-generated_at: "2026-12-27T14:21:53.003Z"
+generated_at: "2026-12-27T14:23:13.212Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1785 - Requirements governing insured credit unions"
 usc_title: 12
 usc_section: "1785"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1785"
-generated_at: "2026-12-27T14:21:56.931Z"
+generated_at: "2026-12-27T14:23:19.030Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3712a - Authority to lease office space"
 usc_title: 22
 usc_section: "3712a"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 3712a"
-generated_at: "2026-12-27T14:22:10.145Z"
+generated_at: "2026-12-27T14:23:31.539Z"
 status: "active"
 ---
 

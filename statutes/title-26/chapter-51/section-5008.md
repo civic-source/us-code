@@ -3,9 +3,9 @@ title: "Section 5008 - Abatement, remission, refund, and allowance for loss or d
 usc_title: 26
 usc_section: "5008"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5008"
-generated_at: "2026-12-27T14:22:16.584Z"
+generated_at: "2026-12-27T14:23:38.472Z"
 status: "active"
 ---
 

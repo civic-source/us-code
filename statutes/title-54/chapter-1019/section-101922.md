@@ -3,9 +3,9 @@ title: "Section 101922 - Use of nonmonetary consideration in concession contract
 usc_title: 54
 usc_section: "101922"
 chapter: 1019
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 101922"
-generated_at: "2026-12-27T14:22:43.575Z"
+generated_at: "2026-12-27T14:24:02.862Z"
 status: "active"
 ---
 

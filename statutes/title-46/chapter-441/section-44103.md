@@ -3,9 +3,9 @@ title: "Section 44103 - Financial responsibility to pay liability for death or i
 usc_title: 46
 usc_section: "44103"
 chapter: 441
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 44103"
-generated_at: "2026-12-27T14:22:40.265Z"
+generated_at: "2026-12-27T14:24:00.130Z"
 status: "active"
 ---
 

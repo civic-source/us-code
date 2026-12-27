@@ -3,9 +3,9 @@ title: "Section 3105 - Agricultural research; authorization of additional approp
 usc_title: 7
 usc_section: "3105"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3105"
-generated_at: "2026-12-27T14:21:49.557Z"
+generated_at: "2026-12-27T14:23:15.851Z"
 status: "active"
 ---
 

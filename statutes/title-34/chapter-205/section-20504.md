@@ -3,9 +3,9 @@ title: "Section 20504 - Grant program for support of AMBER Alert communications 
 usc_title: 34
 usc_section: "20504"
 chapter: 205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20504"
-generated_at: "2026-12-27T14:22:20.141Z"
+generated_at: "2026-12-27T14:23:40.916Z"
 status: "active"
 ---
 

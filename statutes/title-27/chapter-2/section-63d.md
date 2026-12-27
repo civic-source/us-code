@@ -3,9 +3,9 @@ title: "Section 63d - Transferred"
 usc_title: 27
 usc_section: "63d"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "27 U.S.C. § 63d"
-generated_at: "2026-12-27T14:22:11.557Z"
+generated_at: "2026-12-27T14:23:33.739Z"
 status: "transferred"
 ---
 

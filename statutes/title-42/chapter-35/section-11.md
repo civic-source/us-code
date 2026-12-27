@@ -3,9 +3,9 @@ title: "Section 11 - Program"
 usc_title: 42
 usc_section: "11"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11"
-generated_at: "2026-12-27T14:22:35.664Z"
+generated_at: "2026-12-27T14:23:53.545Z"
 status: "active"
 ---
 

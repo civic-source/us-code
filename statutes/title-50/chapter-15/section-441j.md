@@ -3,9 +3,9 @@ title: "Section 441j - Transferred"
 usc_title: 50
 usc_section: "441j"
 chapter: 15
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 441j"
-generated_at: "2026-12-27T14:22:38.648Z"
+generated_at: "2026-12-27T14:24:00.942Z"
 status: "transferred"
 ---
 

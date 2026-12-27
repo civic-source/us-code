@@ -3,9 +3,9 @@ title: "Section 2048 - Repealed. Pub. L. 110–279, § 1(c)(4)(C), July 17, 2008
 usc_title: 2
 usc_section: "2048"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2048"
-generated_at: "2026-12-27T14:21:45.163Z"
+generated_at: "2026-12-27T14:23:07.385Z"
 status: "repealed"
 ---
 

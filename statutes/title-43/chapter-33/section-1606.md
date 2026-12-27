@@ -3,9 +3,9 @@ title: "Section 1606 - Regional Corporations"
 usc_title: 43
 usc_section: "1606"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1606"
-generated_at: "2026-12-27T14:22:29.036Z"
+generated_at: "2026-12-27T14:23:55.804Z"
 status: "active"
 ---
 

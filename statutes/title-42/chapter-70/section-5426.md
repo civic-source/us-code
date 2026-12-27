@@ -3,9 +3,9 @@ title: "Section 5426 - Authorization of appropriations"
 usc_title: 42
 usc_section: "5426"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5426"
-generated_at: "2026-12-27T14:22:35.866Z"
+generated_at: "2026-12-27T14:23:53.752Z"
 status: "active"
 ---
 

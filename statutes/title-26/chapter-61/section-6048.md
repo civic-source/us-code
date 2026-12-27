@@ -3,9 +3,9 @@ title: "Section 6048 - Information with respect to certain foreign trusts"
 usc_title: 26
 usc_section: "6048"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6048"
-generated_at: "2026-12-27T14:22:16.652Z"
+generated_at: "2026-12-27T14:23:38.552Z"
 status: "active"
 ---
 

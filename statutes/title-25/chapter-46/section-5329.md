@@ -3,9 +3,9 @@ title: "Section 5329 - Contract or grant specifications"
 usc_title: 25
 usc_section: "5329"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 5329"
-generated_at: "2026-12-27T14:22:07.313Z"
+generated_at: "2026-12-27T14:23:29.822Z"
 status: "active"
 ---
 

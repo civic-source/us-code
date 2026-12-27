@@ -3,9 +3,9 @@ title: "Section 5809 - Repealed. Pub. L. 115–334, title II, § 2813, Dec. 20, 
 usc_title: 16
 usc_section: "5809"
 chapter: 78
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5809"
-generated_at: "2026-12-27T14:22:05.287Z"
+generated_at: "2026-12-27T14:23:27.440Z"
 status: "repealed"
 ---
 

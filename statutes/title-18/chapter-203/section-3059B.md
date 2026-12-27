@@ -3,9 +3,9 @@ title: "Section 3059B - Repealed. Pub. L. 107–273, div. A, title III, § 301(c
 usc_title: 18
 usc_section: "3059B"
 chapter: 203
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3059B"
-generated_at: "2026-12-27T14:22:01.809Z"
+generated_at: "2026-12-27T14:23:24.088Z"
 status: "repealed"
 ---
 

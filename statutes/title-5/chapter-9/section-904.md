@@ -3,9 +3,9 @@ title: "Section 904 - Additional contents of reorganization plan"
 usc_title: 5
 usc_section: "904"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 904"
-generated_at: "2026-12-27T14:21:46.109Z"
+generated_at: "2026-12-27T14:23:08.298Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 17384a - Smart grid modeling, visualization, architecture, and c
 usc_title: 42
 usc_section: "17384a"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17384a"
-generated_at: "2026-12-27T14:22:36.465Z"
+generated_at: "2026-12-27T14:23:54.371Z"
 status: "active"
 ---
 

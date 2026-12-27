@@ -3,9 +3,9 @@ title: "Section 50313 - Federal Law Enforcement Congressional Badge of Bravery B
 usc_title: 34
 usc_section: "50313"
 chapter: 503
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 50313"
-generated_at: "2026-12-27T14:22:20.181Z"
+generated_at: "2026-12-27T14:23:40.957Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 335 - Repealed. Pub. L. 103–272, § 4(j)(9)(A), July 5, 1994, 
 usc_title: 49
 usc_section: "335"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 335"
-generated_at: "2026-12-27T14:22:41.497Z"
+generated_at: "2026-12-27T14:23:58.984Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 426e - Federal aid in protection of shores"
 usc_title: 33
 usc_section: "426e"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426e"
-generated_at: "2026-12-27T14:22:19.387Z"
+generated_at: "2026-12-27T14:23:41.470Z"
 status: "active"
 ---
 

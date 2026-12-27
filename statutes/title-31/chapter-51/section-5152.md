@@ -3,9 +3,9 @@ title: "Section 5152 - Value of United States money holdings in international in
 usc_title: 31
 usc_section: "5152"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 5152"
-generated_at: "2026-12-27T14:22:18.796Z"
+generated_at: "2026-12-27T14:23:42.224Z"
 status: "active"
 ---
 

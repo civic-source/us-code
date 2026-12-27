@@ -3,9 +3,9 @@ title: "Section 31341 - Persons presumed to have authority to procure necessarie
 usc_title: 46
 usc_section: "31341"
 chapter: 313
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 31341"
-generated_at: "2026-12-27T14:22:40.249Z"
+generated_at: "2026-12-27T14:24:00.115Z"
 status: "active"
 ---
 

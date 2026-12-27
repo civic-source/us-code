@@ -3,9 +3,9 @@ title: "Section 52 - Special rules"
 usc_title: 26
 usc_section: "52"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 52"
-generated_at: "2026-12-27T14:22:15.775Z"
+generated_at: "2026-12-27T14:23:37.707Z"
 status: "active"
 ---
 

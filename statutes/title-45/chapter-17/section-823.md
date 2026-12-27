@@ -3,9 +3,9 @@ title: "Section 823 - Repealed. Pub. L. 117–58, div. B, title I, § 21301(b)(1
 usc_title: 45
 usc_section: "823"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 823"
-generated_at: "2026-12-27T14:22:29.266Z"
+generated_at: "2026-12-27T14:23:54.899Z"
 status: "repealed"
 ---
 

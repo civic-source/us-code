@@ -3,9 +3,9 @@ title: "Section 9001 - Short title"
 usc_title: 26
 usc_section: "9001"
 chapter: 95
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 9001"
-generated_at: "2026-12-27T14:22:16.860Z"
+generated_at: "2026-12-27T14:23:38.755Z"
 status: "active"
 ---
 

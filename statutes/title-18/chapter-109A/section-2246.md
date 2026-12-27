@@ -3,9 +3,9 @@ title: "Section 2246 - Definitions for chapter"
 usc_title: 18
 usc_section: "2246"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2246"
-generated_at: "2026-12-27T14:22:01.763Z"
+generated_at: "2026-12-27T14:23:24.038Z"
 status: "active"
 ---
 

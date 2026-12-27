@@ -3,9 +3,9 @@ title: "Section 12507 - Penalties"
 usc_title: 46
 usc_section: "12507"
 chapter: 125
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12507"
-generated_at: "2026-12-27T14:22:40.229Z"
+generated_at: "2026-12-27T14:24:00.089Z"
 status: "active"
 ---
 

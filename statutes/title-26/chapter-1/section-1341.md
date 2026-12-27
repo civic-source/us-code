@@ -3,9 +3,9 @@ title: "Section 1341 - Computation of tax where taxpayer restores substantial am
 usc_title: 26
 usc_section: "1341"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1341"
-generated_at: "2026-12-27T14:22:16.367Z"
+generated_at: "2026-12-27T14:23:38.271Z"
 status: "active"
 ---
 

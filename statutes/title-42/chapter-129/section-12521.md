@@ -3,9 +3,9 @@ title: "Section 12521 - Purpose"
 usc_title: 42
 usc_section: "12521"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12521"
-generated_at: "2026-12-27T14:22:36.281Z"
+generated_at: "2026-12-27T14:23:54.185Z"
 status: "active"
 ---
 

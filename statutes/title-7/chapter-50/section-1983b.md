@@ -3,9 +3,9 @@ title: "Section 1983b - Beginning farmer and rancher individual development acco
 usc_title: 7
 usc_section: "1983b"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1983b"
-generated_at: "2026-12-27T14:21:49.446Z"
+generated_at: "2026-12-27T14:23:15.739Z"
 status: "active"
 ---
 

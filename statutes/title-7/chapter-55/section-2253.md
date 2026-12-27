@@ -3,9 +3,9 @@ title: "Section 2253 - Adjustment by Secretary of titles to lands acquired by Go
 usc_title: 7
 usc_section: "2253"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2253"
-generated_at: "2026-12-27T14:21:49.534Z"
+generated_at: "2026-12-27T14:23:15.828Z"
 status: "active"
 ---
 

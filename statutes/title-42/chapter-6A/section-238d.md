@@ -3,9 +3,9 @@ title: "Section 238d - Availability of appropriations for grants to Federal inst
 usc_title: 42
 usc_section: "238d"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 238d"
-generated_at: "2026-12-27T14:22:33.968Z"
+generated_at: "2026-12-27T14:23:51.997Z"
 status: "active"
 ---
 

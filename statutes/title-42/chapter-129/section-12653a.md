@@ -3,9 +3,9 @@ title: "Section 12653a - Presidential awards for service"
 usc_title: 42
 usc_section: "12653a"
 chapter: 129
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 12653a"
-generated_at: "2026-12-27T14:22:36.307Z"
+generated_at: "2026-12-27T14:23:54.211Z"
 status: "active"
 ---
 

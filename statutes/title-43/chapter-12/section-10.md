@@ -3,9 +3,9 @@ title: "Section 10 - San Diego area water reclamation program"
 usc_title: 43
 usc_section: "10"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 10"
-generated_at: "2026-12-27T14:22:28.935Z"
+generated_at: "2026-12-27T14:23:55.711Z"
 status: "active"
 ---
 

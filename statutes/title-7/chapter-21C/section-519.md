@@ -3,9 +3,9 @@ title: "Section 519 - Treatment of tobacco loan pool stocks and outstanding loan
 usc_title: 7
 usc_section: "519"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 519"
-generated_at: "2026-12-27T14:21:49.264Z"
+generated_at: "2026-12-27T14:23:15.554Z"
 status: "active"
 ---
 

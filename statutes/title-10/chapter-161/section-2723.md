@@ -3,9 +3,9 @@ title: "Section 2723 - Notice to congressional committees of certain security an
 usc_title: 10
 usc_section: "2723"
 chapter: 161
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2723"
-generated_at: "2026-12-27T14:21:53.414Z"
+generated_at: "2026-12-27T14:23:13.638Z"
 status: "active"
 ---
 

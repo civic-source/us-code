@@ -3,9 +3,9 @@ title: "Section 7311a - Able seamen—fishing industry"
 usc_title: 46
 usc_section: "7311a"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7311a"
-generated_at: "2026-12-27T14:22:40.195Z"
+generated_at: "2026-12-27T14:24:00.055Z"
 status: "active"
 ---
 

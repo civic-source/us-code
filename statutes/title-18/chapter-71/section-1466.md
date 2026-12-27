@@ -3,9 +3,9 @@ title: "Section 1466 - Engaging in the business of selling or transferring obsce
 usc_title: 18
 usc_section: "1466"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 1466"
-generated_at: "2026-12-27T14:22:01.726Z"
+generated_at: "2026-12-27T14:23:24.001Z"
 status: "active"
 ---
 

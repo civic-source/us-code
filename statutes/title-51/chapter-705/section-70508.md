@@ -3,9 +3,9 @@ title: "Section 70508 - Robotic or human servicing of spacecraft"
 usc_title: 51
 usc_section: "70508"
 chapter: 705
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 70508"
-generated_at: "2026-12-27T14:22:43.796Z"
+generated_at: "2026-12-27T14:24:03.072Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3222 - Independent cost estimate required before approval"
 usc_title: 10
 usc_section: "3222"
 chapter: 222
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3222"
-generated_at: "2026-12-27T14:21:53.483Z"
+generated_at: "2026-12-27T14:23:13.707Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 24 - Repealed. Aug. 2, 1956, ch. 887, § 4(a)(8)–(11), (13), 7
 usc_title: 19
 usc_section: "24"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 24"
-generated_at: "2026-12-27T14:22:00.794Z"
+generated_at: "2026-12-27T14:23:23.132Z"
 status: "repealed"
 ---
 

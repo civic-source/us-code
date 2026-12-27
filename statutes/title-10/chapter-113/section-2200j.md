@@ -3,9 +3,9 @@ title: "Section 2200j - Definitions"
 usc_title: 10
 usc_section: "2200j"
 chapter: 113
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2200j"
-generated_at: "2026-12-27T14:21:53.274Z"
+generated_at: "2026-12-27T14:23:13.496Z"
 status: "active"
 ---
 

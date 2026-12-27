@@ -3,9 +3,9 @@ title: "Section 7262 - Repealed. Pub. L. 104–206, title V, § 502, Sept. 30, 1
 usc_title: 42
 usc_section: "7262"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7262"
-generated_at: "2026-12-27T14:22:35.998Z"
+generated_at: "2026-12-27T14:23:53.885Z"
 status: "repealed"
 ---
 

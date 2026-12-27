@@ -3,9 +3,9 @@ title: "Section 16202 - Reserve service: required active duty for training"
 usc_title: 10
 usc_section: "16202"
 chapter: 1608
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 16202"
-generated_at: "2026-12-27T14:21:53.920Z"
+generated_at: "2026-12-27T14:23:14.156Z"
 status: "active"
 ---
 

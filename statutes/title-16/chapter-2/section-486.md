@@ -3,9 +3,9 @@ title: "Section 486 - Exchange of lands in national forests; reservations of tim
 usc_title: 16
 usc_section: "486"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 486"
-generated_at: "2026-12-27T14:22:04.839Z"
+generated_at: "2026-12-27T14:23:27.009Z"
 status: "active"
 ---
 

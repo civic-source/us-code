@@ -3,9 +3,9 @@ title: "Section 657q - Consolidation of contract requirements"
 usc_title: 15
 usc_section: "657q"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 657q"
-generated_at: "2026-12-27T14:21:58.532Z"
+generated_at: "2026-12-27T14:23:20.772Z"
 status: "active"
 ---
 

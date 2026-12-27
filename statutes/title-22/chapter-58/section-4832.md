@@ -3,9 +3,9 @@ title: "Section 4832 - Security Review Committee"
 usc_title: 22
 usc_section: "4832"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4832"
-generated_at: "2026-12-27T14:22:10.202Z"
+generated_at: "2026-12-27T14:23:31.599Z"
 status: "active"
 ---
 

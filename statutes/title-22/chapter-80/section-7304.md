@@ -3,9 +3,9 @@ title: "Section 7304 - Definitions"
 usc_title: 22
 usc_section: "7304"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 7304"
-generated_at: "2026-12-27T14:22:10.291Z"
+generated_at: "2026-12-27T14:23:31.685Z"
 status: "active"
 ---
 

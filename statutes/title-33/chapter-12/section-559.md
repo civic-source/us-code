@@ -3,9 +3,9 @@ title: "Section 559 - Disposition of rentals for Government plants"
 usc_title: 33
 usc_section: "559"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 559"
-generated_at: "2026-12-27T14:22:19.404Z"
+generated_at: "2026-12-27T14:23:41.488Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1747 - Authorization of appropriations; determination of value o
 usc_title: 7
 usc_section: "1747"
 chapter: 42
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1747"
-generated_at: "2026-12-27T14:21:49.419Z"
+generated_at: "2026-12-27T14:23:15.712Z"
 status: "active"
 ---
 

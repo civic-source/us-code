@@ -3,9 +3,9 @@ title: "Section 116 - Inventors"
 usc_title: 35
 usc_section: "116"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 116"
-generated_at: "2026-12-27T14:22:18.162Z"
+generated_at: "2026-12-27T14:23:40.285Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1066c - Limitations on Federal insurance for bonds issued by des
 usc_title: 20
 usc_section: "1066c"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 1066c"
-generated_at: "2026-12-27T14:22:02.980Z"
+generated_at: "2026-12-27T14:23:25.173Z"
 status: "active"
 ---
 

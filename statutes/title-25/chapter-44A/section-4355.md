@@ -3,9 +3,9 @@ title: "Section 4355 - Effect"
 usc_title: 25
 usc_section: "4355"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 4355"
-generated_at: "2026-12-27T14:22:07.300Z"
+generated_at: "2026-12-27T14:23:29.808Z"
 status: "active"
 ---
 

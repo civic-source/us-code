@@ -3,9 +3,9 @@ title: "Section 792 - Architectural and Transportation Barriers Compliance Board
 usc_title: 29
 usc_section: "792"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 792"
-generated_at: "2026-12-27T14:22:13.253Z"
+generated_at: "2026-12-27T14:23:34.628Z"
 status: "active"
 ---
 

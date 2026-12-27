@@ -3,9 +3,9 @@ title: "Section 8007 - United States-India scientific cooperative nuclear nonpro
 usc_title: 22
 usc_section: "8007"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 8007"
-generated_at: "2026-12-27T14:22:10.311Z"
+generated_at: "2026-12-27T14:23:31.708Z"
 status: "active"
 ---
 

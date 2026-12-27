@@ -3,9 +3,9 @@ title: "Section 80505 - Governing body"
 usc_title: 36
 usc_section: "80505"
 chapter: 805
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 80505"
-generated_at: "2026-12-27T14:22:21.737Z"
+generated_at: "2026-12-27T14:23:45.222Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4201 - Fees for certification of invoices"
 usc_title: 22
 usc_section: "4201"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4201"
-generated_at: "2026-12-27T14:22:10.189Z"
+generated_at: "2026-12-27T14:23:31.583Z"
 status: "active"
 ---
 

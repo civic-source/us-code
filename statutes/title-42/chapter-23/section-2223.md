@@ -3,9 +3,9 @@ title: "Section 2223 - Patent application disclosures"
 usc_title: 42
 usc_section: "2223"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2223"
-generated_at: "2026-12-27T14:22:35.581Z"
+generated_at: "2026-12-27T14:23:53.458Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 63 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "63"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 63"
-generated_at: "2026-12-27T14:22:28.907Z"
+generated_at: "2026-12-27T14:23:55.684Z"
 status: "repealed"
 ---
 

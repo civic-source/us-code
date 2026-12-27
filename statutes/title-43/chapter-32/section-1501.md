@@ -3,9 +3,9 @@ title: "Section 1501 - Congressional declaration of purpose and policy"
 usc_title: 43
 usc_section: "1501"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1501"
-generated_at: "2026-12-27T14:22:29.023Z"
+generated_at: "2026-12-27T14:23:55.795Z"
 status: "active"
 ---
 

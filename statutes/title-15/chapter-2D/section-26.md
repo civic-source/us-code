@@ -3,9 +3,9 @@ title: "Section 26 - Unit investment trusts"
 usc_title: 15
 usc_section: "26"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 26"
-generated_at: "2026-12-27T14:21:58.400Z"
+generated_at: "2026-12-27T14:23:20.624Z"
 status: "active"
 ---
 

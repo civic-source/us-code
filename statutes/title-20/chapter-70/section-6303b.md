@@ -3,9 +3,9 @@ title: "Section 6303b - Direct student services"
 usc_title: 20
 usc_section: "6303b"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 6303b"
-generated_at: "2026-12-27T14:22:03.272Z"
+generated_at: "2026-12-27T14:23:25.430Z"
 status: "active"
 ---
 

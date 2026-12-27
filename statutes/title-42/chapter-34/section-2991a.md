@@ -3,9 +3,9 @@ title: "Section 2991a - Congressional statement of purpose"
 usc_title: 42
 usc_section: "2991a"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 2991a"
-generated_at: "2026-12-27T14:22:35.616Z"
+generated_at: "2026-12-27T14:23:53.494Z"
 status: "active"
 ---
 

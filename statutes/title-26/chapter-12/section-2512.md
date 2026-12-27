@@ -3,9 +3,9 @@ title: "Section 2512 - Valuation of gifts"
 usc_title: 26
 usc_section: "2512"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 2512"
-generated_at: "2026-12-27T14:22:16.429Z"
+generated_at: "2026-12-27T14:23:38.329Z"
 status: "active"
 ---
 

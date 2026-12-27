@@ -3,9 +3,9 @@ title: "Section 6154 - Disposition of surplus defense plutonium at Savannah Rive
 usc_title: 10
 usc_section: "6154"
 chapter: 603
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 6154"
-generated_at: "2026-12-27T14:21:53.626Z"
+generated_at: "2026-12-27T14:23:13.854Z"
 status: "active"
 ---
 

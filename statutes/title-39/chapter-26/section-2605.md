@@ -3,9 +3,9 @@ title: "Section 2605 - Suits to recover wrongful or fraudulent payments"
 usc_title: 39
 usc_section: "2605"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "39 U.S.C. § 2605"
-generated_at: "2026-12-27T14:22:24.269Z"
+generated_at: "2026-12-27T14:23:45.428Z"
 status: "active"
 ---
 

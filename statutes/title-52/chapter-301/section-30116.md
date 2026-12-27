@@ -3,9 +3,9 @@ title: "Section 30116 - Limitations on contributions and expenditures"
 usc_title: 52
 usc_section: "30116"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "52 U.S.C. § 30116"
-generated_at: "2026-12-27T14:22:43.903Z"
+generated_at: "2026-12-27T14:24:02.702Z"
 status: "active"
 ---
 

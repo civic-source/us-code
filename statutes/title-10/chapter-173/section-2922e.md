@@ -3,9 +3,9 @@ title: "Section 2922e - Acquisition of certain fuel sources: authority to waive 
 usc_title: 10
 usc_section: "2922e"
 chapter: 173
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2922e"
-generated_at: "2026-12-27T14:21:53.466Z"
+generated_at: "2026-12-27T14:23:13.691Z"
 status: "active"
 ---
 

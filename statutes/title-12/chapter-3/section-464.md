@@ -3,9 +3,9 @@ title: "Section 464 - Checking against and withdrawal of reserve balance"
 usc_title: 12
 usc_section: "464"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 464"
-generated_at: "2026-12-27T14:21:56.749Z"
+generated_at: "2026-12-27T14:23:18.849Z"
 status: "active"
 ---
 

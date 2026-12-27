@@ -3,9 +3,9 @@ title: "Section 4105 - Transfer of offenders serving sentence of imprisonment"
 usc_title: 18
 usc_section: "4105"
 chapter: 306
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 4105"
-generated_at: "2026-12-27T14:22:01.867Z"
+generated_at: "2026-12-27T14:23:24.147Z"
 status: "active"
 ---
 

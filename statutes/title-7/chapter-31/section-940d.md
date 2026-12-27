@@ -3,9 +3,9 @@ title: "Section 940d - Repealed. Pub. L. 115–334, title VI, § 6601(b), Dec. 2
 usc_title: 7
 usc_section: "940d"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 940d"
-generated_at: "2026-12-27T14:21:49.290Z"
+generated_at: "2026-12-27T14:23:15.582Z"
 status: "repealed"
 ---
 

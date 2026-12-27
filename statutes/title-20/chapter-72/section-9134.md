@@ -3,9 +3,9 @@ title: "Section 9134 - State plans"
 usc_title: 20
 usc_section: "9134"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9134"
-generated_at: "2026-12-27T14:22:03.359Z"
+generated_at: "2026-12-27T14:23:25.516Z"
 status: "active"
 ---
 

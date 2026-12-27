@@ -3,9 +3,9 @@ title: "Section 4801 - Incorporated definitions"
 usc_title: 12
 usc_section: "4801"
 chapter: 48
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 4801"
-generated_at: "2026-12-27T14:21:57.150Z"
+generated_at: "2026-12-27T14:23:19.252Z"
 status: "active"
 ---
 

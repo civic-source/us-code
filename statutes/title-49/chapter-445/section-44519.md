@@ -3,9 +3,9 @@ title: "Section 44519 - Certification personnel continuing education and trainin
 usc_title: 49
 usc_section: "44519"
 chapter: 445
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44519"
-generated_at: "2026-12-27T14:22:41.889Z"
+generated_at: "2026-12-27T14:23:59.407Z"
 status: "active"
 ---
 

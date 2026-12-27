@@ -3,9 +3,9 @@ title: "Section 2921 - Definitions"
 usc_title: 15
 usc_section: "2921"
 chapter: 56
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2921"
-generated_at: "2026-12-27T14:21:58.740Z"
+generated_at: "2026-12-27T14:23:20.988Z"
 status: "active"
 ---
 

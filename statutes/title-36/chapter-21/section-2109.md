@@ -3,9 +3,9 @@ title: "Section 2109 - Foreign Currency Fluctuations Account"
 usc_title: 36
 usc_section: "2109"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 2109"
-generated_at: "2026-12-27T14:22:21.676Z"
+generated_at: "2026-12-27T14:23:45.164Z"
 status: "active"
 ---
 

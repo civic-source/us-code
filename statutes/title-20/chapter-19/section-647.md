@@ -3,9 +3,9 @@ title: "Section 647 - Repealed. Pub. L. 103–382, title III, § 331(a), Oct. 20
 usc_title: 20
 usc_section: "647"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 647"
-generated_at: "2026-12-27T14:22:02.926Z"
+generated_at: "2026-12-27T14:23:25.120Z"
 status: "repealed"
 ---
 

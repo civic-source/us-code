@@ -3,9 +3,9 @@ title: "Section 3719 - Prize competitions"
 usc_title: 15
 usc_section: "3719"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3719"
-generated_at: "2026-12-27T14:21:58.761Z"
+generated_at: "2026-12-27T14:23:21.012Z"
 status: "active"
 ---
 

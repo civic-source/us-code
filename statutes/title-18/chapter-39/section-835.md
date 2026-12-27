@@ -3,9 +3,9 @@ title: "Section 835 - Repealed. Pub. L. 96–129, title II, § 216(b), Nov. 30, 
 usc_title: 18
 usc_section: "835"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 835"
-generated_at: "2026-12-27T14:22:01.673Z"
+generated_at: "2026-12-27T14:23:23.950Z"
 status: "repealed"
 ---
 

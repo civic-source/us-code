@@ -3,9 +3,9 @@ title: "Section 306a - Advances for support of old, disabled, or indigent allott
 usc_title: 25
 usc_section: "306a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 306a"
-generated_at: "2026-12-27T14:22:07.128Z"
+generated_at: "2026-12-27T14:23:29.639Z"
 status: "active"
 ---
 

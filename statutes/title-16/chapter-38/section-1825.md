@@ -3,9 +3,9 @@ title: "Section 1825 - Import prohibitions"
 usc_title: 16
 usc_section: "1825"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1825"
-generated_at: "2026-12-27T14:22:05.151Z"
+generated_at: "2026-12-27T14:23:27.308Z"
 status: "active"
 ---
 

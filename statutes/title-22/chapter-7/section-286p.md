@@ -3,9 +3,9 @@ title: "Section 286p - Issuance, purpose, and redemption of Special Drawing Righ
 usc_title: 22
 usc_section: "286p"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 286p"
-generated_at: "2026-12-27T14:22:09.809Z"
+generated_at: "2026-12-27T14:23:31.165Z"
 status: "active"
 ---
 

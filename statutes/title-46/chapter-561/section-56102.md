@@ -3,9 +3,9 @@ title: "Section 56102 - Additional controls during war or national emergency"
 usc_title: 46
 usc_section: "56102"
 chapter: 561
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 56102"
-generated_at: "2026-12-27T14:22:40.329Z"
+generated_at: "2026-12-27T14:24:00.200Z"
 status: "active"
 ---
 

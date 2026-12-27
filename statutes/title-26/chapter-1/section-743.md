@@ -3,9 +3,9 @@ title: "Section 743 - Special rules where section 754 election or substantial bu
 usc_title: 26
 usc_section: "743"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 743"
-generated_at: "2026-12-27T14:22:16.212Z"
+generated_at: "2026-12-27T14:23:38.125Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1703 - Duties and functions of Secretary of the Interior and Sec
 usc_title: 16
 usc_section: "1703"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1703"
-generated_at: "2026-12-27T14:22:05.121Z"
+generated_at: "2026-12-27T14:23:27.295Z"
 status: "active"
 ---
 

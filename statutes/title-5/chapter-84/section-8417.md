@@ -3,9 +3,9 @@ title: "Section 8417 - Survivor reduction for a former spouse"
 usc_title: 5
 usc_section: "8417"
 chapter: 84
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8417"
-generated_at: "2026-12-27T14:21:46.406Z"
+generated_at: "2026-12-27T14:23:08.609Z"
 status: "active"
 ---
 

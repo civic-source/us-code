@@ -3,9 +3,9 @@ title: "Section 6310 - Requirement for agencies to buy domestically made United 
 usc_title: 41
 usc_section: "6310"
 chapter: 63
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 6310"
-generated_at: "2026-12-27T14:22:28.322Z"
+generated_at: "2026-12-27T14:23:54.700Z"
 status: "active"
 ---
 

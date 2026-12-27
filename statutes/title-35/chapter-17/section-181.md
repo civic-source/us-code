@@ -3,9 +3,9 @@ title: "Section 181 - Secrecy of certain inventions and withholding of patent"
 usc_title: 35
 usc_section: "181"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 181"
-generated_at: "2026-12-27T14:22:18.171Z"
+generated_at: "2026-12-27T14:23:40.300Z"
 status: "active"
 ---
 

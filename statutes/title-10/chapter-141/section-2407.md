@@ -3,9 +3,9 @@ title: "Section 2407 - Renumbered § 2350b]"
 usc_title: 10
 usc_section: "2407"
 chapter: 141
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2407"
-generated_at: "2026-12-27T14:21:53.334Z"
+generated_at: "2026-12-27T14:23:13.558Z"
 status: "renumbered"
 ---
 

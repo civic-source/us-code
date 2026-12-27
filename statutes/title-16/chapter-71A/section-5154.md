@@ -3,9 +3,9 @@ title: "Section 5154 - Moratorium"
 usc_title: 16
 usc_section: "5154"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5154"
-generated_at: "2026-12-27T14:22:05.281Z"
+generated_at: "2026-12-27T14:23:27.434Z"
 status: "active"
 ---
 

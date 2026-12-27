@@ -3,9 +3,9 @@ title: "Section 363 - International application designating the United States: E
 usc_title: 35
 usc_section: "363"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 363"
-generated_at: "2026-12-27T14:22:18.184Z"
+generated_at: "2026-12-27T14:23:40.315Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7414 - Compliance with requirements for examining qualifications
 usc_title: 38
 usc_section: "7414"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 7414"
-generated_at: "2026-12-27T14:22:23.365Z"
+generated_at: "2026-12-27T14:23:44.786Z"
 status: "active"
 ---
 

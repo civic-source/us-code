@@ -3,9 +3,9 @@ title: "Section 3384 - Intelligence Community Counterintelligence Office at the 
 usc_title: 50
 usc_section: "3384"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3384"
-generated_at: "2026-12-27T14:22:38.870Z"
+generated_at: "2026-12-27T14:24:01.154Z"
 status: "active"
 ---
 

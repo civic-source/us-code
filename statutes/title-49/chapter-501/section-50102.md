@@ -3,9 +3,9 @@ title: "Section 50102 - Restricting contract awards because of discrimination ag
 usc_title: 49
 usc_section: "50102"
 chapter: 501
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 50102"
-generated_at: "2026-12-27T14:22:42.047Z"
+generated_at: "2026-12-27T14:23:59.569Z"
 status: "active"
 ---
 

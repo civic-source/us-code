@@ -3,9 +3,9 @@ title: "Section 2582 - Severability"
 usc_title: 7
 usc_section: "2582"
 chapter: 57
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2582"
-generated_at: "2026-12-27T14:21:49.547Z"
+generated_at: "2026-12-27T14:23:15.841Z"
 status: "active"
 ---
 

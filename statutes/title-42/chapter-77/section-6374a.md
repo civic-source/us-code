@@ -3,9 +3,9 @@ title: "Section 6374a - Alternative fuels truck commercial application program"
 usc_title: 42
 usc_section: "6374a"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6374a"
-generated_at: "2026-12-27T14:22:35.932Z"
+generated_at: "2026-12-27T14:23:53.820Z"
 status: "active"
 ---
 

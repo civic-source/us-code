@@ -3,9 +3,9 @@ title: "Section 2101 - Civil service; armed forces; uniformed services"
 usc_title: 5
 usc_section: "2101"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 2101"
-generated_at: "2026-12-27T14:21:46.126Z"
+generated_at: "2026-12-27T14:23:08.322Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2374 - Repealed. Pub. L. 108–458, title VII, § 7104(l), Dec. 
 usc_title: 22
 usc_section: "2374"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2374"
-generated_at: "2026-12-27T14:22:10.000Z"
+generated_at: "2026-12-27T14:23:31.383Z"
 status: "repealed"
 ---
 

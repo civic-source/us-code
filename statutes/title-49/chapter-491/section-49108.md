@@ -3,9 +3,9 @@ title: "Section 49108 - Repealed. Pub. L. 112–95, title I, § 150, Feb. 14, 20
 usc_title: 49
 usc_section: "49108"
 chapter: 491
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 49108"
-generated_at: "2026-12-27T14:22:42.045Z"
+generated_at: "2026-12-27T14:23:59.567Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2134 - Valid license for dealers and exhibitors required"
 usc_title: 7
 usc_section: "2134"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2134"
-generated_at: "2026-12-27T14:21:49.518Z"
+generated_at: "2026-12-27T14:23:15.812Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3176 - Administrator of General Services to furnish services in 
 usc_title: 40
 usc_section: "3176"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "40 U.S.C. § 3176"
-generated_at: "2026-12-27T14:22:24.578Z"
+generated_at: "2026-12-27T14:23:45.703Z"
 status: "active"
 ---
 

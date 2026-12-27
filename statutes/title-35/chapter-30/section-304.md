@@ -3,9 +3,9 @@ title: "Section 304 - Reexamination order by Director"
 usc_title: 35
 usc_section: "304"
 chapter: 30
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 304"
-generated_at: "2026-12-27T14:22:18.180Z"
+generated_at: "2026-12-27T14:23:40.311Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1010 - Suspension of operations and production"
 usc_title: 30
 usc_section: "1010"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 1010"
-generated_at: "2026-12-27T14:22:11.957Z"
+generated_at: "2026-12-27T14:23:34.027Z"
 status: "active"
 ---
 

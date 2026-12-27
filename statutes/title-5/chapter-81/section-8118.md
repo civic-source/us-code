@@ -3,9 +3,9 @@ title: "Section 8118 - Continuation of pay; election to use annual or sick leave
 usc_title: 5
 usc_section: "8118"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8118"
-generated_at: "2026-12-27T14:21:46.343Z"
+generated_at: "2026-12-27T14:23:08.545Z"
 status: "active"
 ---
 

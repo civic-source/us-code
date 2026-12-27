@@ -3,9 +3,9 @@ title: "Section 1710a - Requirement for disclosure of Federal sponsorship of all
 usc_title: 21
 usc_section: "1710a"
 chapter: 22
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 1710a"
-generated_at: "2026-12-27T14:22:08.445Z"
+generated_at: "2026-12-27T14:23:32.529Z"
 status: "active"
 ---
 

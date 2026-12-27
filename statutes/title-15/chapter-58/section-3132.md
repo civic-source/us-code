@@ -3,9 +3,9 @@ title: "Section 3132 - Committee review"
 usc_title: 15
 usc_section: "3132"
 chapter: 58
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 3132"
-generated_at: "2026-12-27T14:21:58.745Z"
+generated_at: "2026-12-27T14:23:20.994Z"
 status: "active"
 ---
 

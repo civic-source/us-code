@@ -3,9 +3,9 @@ title: "Section 3517 - Inspector General for Agency"
 usc_title: 50
 usc_section: "3517"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3517"
-generated_at: "2026-12-27T14:22:38.876Z"
+generated_at: "2026-12-27T14:24:01.160Z"
 status: "active"
 ---
 

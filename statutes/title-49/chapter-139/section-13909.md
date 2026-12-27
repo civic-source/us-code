@@ -3,9 +3,9 @@ title: "Section 13909 - Availability of information"
 usc_title: 49
 usc_section: "13909"
 chapter: 139
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 13909"
-generated_at: "2026-12-27T14:22:41.618Z"
+generated_at: "2026-12-27T14:23:59.135Z"
 status: "active"
 ---
 

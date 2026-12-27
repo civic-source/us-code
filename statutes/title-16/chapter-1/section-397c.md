@@ -3,9 +3,9 @@ title: "Section 397c - Acquisition of lands by Governor of the Territory of Hawa
 usc_title: 16
 usc_section: "397c"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 397c"
-generated_at: "2026-12-27T14:22:04.651Z"
+generated_at: "2026-12-27T14:23:26.825Z"
 status: "active"
 ---
 

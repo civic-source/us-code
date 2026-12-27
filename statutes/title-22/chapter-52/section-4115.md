@@ -3,9 +3,9 @@ title: "Section 4115 - Unfair labor practices"
 usc_title: 22
 usc_section: "4115"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4115"
-generated_at: "2026-12-27T14:22:10.184Z"
+generated_at: "2026-12-27T14:23:31.578Z"
 status: "active"
 ---
 

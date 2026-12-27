@@ -3,9 +3,9 @@ title: "Section 2005b - Repealed. Pub. L. 107–171, title II, § 2502(b), May 1
 usc_title: 16
 usc_section: "2005b"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 2005b"
-generated_at: "2026-12-27T14:22:05.180Z"
+generated_at: "2026-12-27T14:23:27.336Z"
 status: "repealed"
 ---
 

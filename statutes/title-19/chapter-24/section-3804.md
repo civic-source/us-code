@@ -3,9 +3,9 @@ title: "Section 3804 - Consultations and assessment"
 usc_title: 19
 usc_section: "3804"
 chapter: 24
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3804"
-generated_at: "2026-12-27T14:22:01.030Z"
+generated_at: "2026-12-27T14:23:23.381Z"
 status: "active"
 ---
 

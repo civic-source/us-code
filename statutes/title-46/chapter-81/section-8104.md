@@ -3,9 +3,9 @@ title: "Section 8104 - Watches"
 usc_title: 46
 usc_section: "8104"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 8104"
-generated_at: "2026-12-27T14:22:40.201Z"
+generated_at: "2026-12-27T14:24:00.061Z"
 status: "active"
 ---
 

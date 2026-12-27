@@ -3,9 +3,9 @@ title: "Section 1030a - Eliminating unnecessary plan requirements related to une
 usc_title: 29
 usc_section: "1030a"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1030a"
-generated_at: "2026-12-27T14:22:13.286Z"
+generated_at: "2026-12-27T14:23:34.658Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1734a - Availability of excess fees"
 usc_title: 43
 usc_section: "1734a"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1734a"
-generated_at: "2026-12-27T14:22:29.062Z"
+generated_at: "2026-12-27T14:23:55.831Z"
 status: "active"
 ---
 

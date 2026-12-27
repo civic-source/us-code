@@ -3,9 +3,9 @@ title: "Section 1421a - Unincorporated territory; capital; powers of government;
 usc_title: 48
 usc_section: "1421a"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1421a"
-generated_at: "2026-12-27T14:22:39.653Z"
+generated_at: "2026-12-27T14:23:57.738Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1 - Nuclear reprocessing transfers, illegal exports for nuclear 
 usc_title: 22
 usc_section: "1"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1"
-generated_at: "2026-12-27T14:22:10.121Z"
+generated_at: "2026-12-27T14:23:31.511Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 505 - Drainage facilities and minor construction in irrigation w
 usc_title: 43
 usc_section: "505"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 505"
-generated_at: "2026-12-27T14:22:28.959Z"
+generated_at: "2026-12-27T14:23:55.730Z"
 status: "active"
 ---
 

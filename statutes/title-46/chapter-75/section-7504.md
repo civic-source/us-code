@@ -3,9 +3,9 @@ title: "Section 7504 - Travel and expense reimbursement"
 usc_title: 46
 usc_section: "7504"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7504"
-generated_at: "2026-12-27T14:22:40.197Z"
+generated_at: "2026-12-27T14:24:00.057Z"
 status: "active"
 ---
 

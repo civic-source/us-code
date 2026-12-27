@@ -3,9 +3,9 @@ title: "Section 9563 - Clothing: replacement when destroyed to prevent contagion
 usc_title: 10
 usc_section: "9563"
 chapter: 965
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9563"
-generated_at: "2026-12-27T14:21:53.849Z"
+generated_at: "2026-12-27T14:23:14.083Z"
 status: "active"
 ---
 

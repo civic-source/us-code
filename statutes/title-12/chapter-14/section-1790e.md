@@ -3,9 +3,9 @@ title: "Section 1790e - Temporary Corporate Credit Union Stabilization Fund"
 usc_title: 12
 usc_section: "1790e"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1790e"
-generated_at: "2026-12-27T14:21:56.957Z"
+generated_at: "2026-12-27T14:23:19.057Z"
 status: "active"
 ---
 

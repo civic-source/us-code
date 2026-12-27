@@ -3,9 +3,9 @@ title: "Section 1457 - Duties of Secretary"
 usc_title: 43
 usc_section: "1457"
 chapter: 31
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1457"
-generated_at: "2026-12-27T14:22:29.016Z"
+generated_at: "2026-12-27T14:23:55.788Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5907a - Small grant program"
 usc_title: 42
 usc_section: "5907a"
 chapter: 74
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5907a"
-generated_at: "2026-12-27T14:22:35.884Z"
+generated_at: "2026-12-27T14:23:53.768Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 615b - Definitions"
 usc_title: 47
 usc_section: "615b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 615b"
-generated_at: "2026-12-27T14:22:39.402Z"
+generated_at: "2026-12-27T14:23:57.495Z"
 status: "active"
 ---
 

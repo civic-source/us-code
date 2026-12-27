@@ -3,9 +3,9 @@ title: "Section 504 - Judicial review"
 usc_title: 42
 usc_section: "504"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 504"
-generated_at: "2026-12-27T14:22:34.656Z"
+generated_at: "2026-12-27T14:23:52.527Z"
 status: "active"
 ---
 

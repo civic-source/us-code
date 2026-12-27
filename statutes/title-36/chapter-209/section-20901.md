@@ -3,9 +3,9 @@ title: "Section 20901 - Definition"
 usc_title: 36
 usc_section: "20901"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 20901"
-generated_at: "2026-12-27T14:22:21.691Z"
+generated_at: "2026-12-27T14:23:45.175Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2709 - Procurement and sale of stores to members and civilian em
 usc_title: 14
 usc_section: "2709"
 chapter: 27
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2709"
-generated_at: "2026-12-27T14:21:55.430Z"
+generated_at: "2026-12-27T14:23:17.843Z"
 status: "active"
 ---
 

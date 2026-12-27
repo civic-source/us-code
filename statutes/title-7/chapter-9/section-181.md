@@ -3,9 +3,9 @@ title: "Section 181 - Short title"
 usc_title: 7
 usc_section: "181"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 181"
-generated_at: "2026-12-27T14:21:49.231Z"
+generated_at: "2026-12-27T14:23:15.521Z"
 status: "active"
 ---
 

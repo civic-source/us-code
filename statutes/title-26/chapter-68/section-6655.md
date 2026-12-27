@@ -3,9 +3,9 @@ title: "Section 6655 - Failure by corporation to pay estimated income tax"
 usc_title: 26
 usc_section: "6655"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6655"
-generated_at: "2026-12-27T14:22:16.763Z"
+generated_at: "2026-12-27T14:23:38.661Z"
 status: "active"
 ---
 

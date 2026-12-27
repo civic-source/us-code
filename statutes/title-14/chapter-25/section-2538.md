@@ -3,9 +3,9 @@ title: "Section 2538 - Inclusion and command review of information on covered mi
 usc_title: 14
 usc_section: "2538"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2538"
-generated_at: "2026-12-27T14:21:55.429Z"
+generated_at: "2026-12-27T14:23:17.842Z"
 status: "active"
 ---
 

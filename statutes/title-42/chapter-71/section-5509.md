@@ -3,9 +3,9 @@ title: "Section 5509 - Supervision of systems and programs by Secretary"
 usc_title: 42
 usc_section: "5509"
 chapter: 71
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5509"
-generated_at: "2026-12-27T14:22:35.868Z"
+generated_at: "2026-12-27T14:23:53.753Z"
 status: "active"
 ---
 

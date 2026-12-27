@@ -3,9 +3,9 @@ title: "Section 30a - Jury duty exemption of elected officials of legislative br
 usc_title: 2
 usc_section: "30a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 30a"
-generated_at: "2026-12-27T14:21:45.027Z"
+generated_at: "2026-12-27T14:23:07.243Z"
 status: "active"
 ---
 

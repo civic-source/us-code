@@ -3,9 +3,9 @@ title: "Section 3125b - National Rural Information Center Clearinghouse"
 usc_title: 7
 usc_section: "3125b"
 chapter: 64
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 3125b"
-generated_at: "2026-12-27T14:21:49.562Z"
+generated_at: "2026-12-27T14:23:15.855Z"
 status: "active"
 ---
 

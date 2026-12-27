@@ -3,9 +3,9 @@ title: "Section 1441b - Plan for elimination of all substandard housing and real
 usc_title: 42
 usc_section: "1441b"
 chapter: 8
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1441b"
-generated_at: "2026-12-27T14:22:35.371Z"
+generated_at: "2026-12-27T14:23:53.244Z"
 status: "active"
 ---
 

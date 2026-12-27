@@ -3,9 +3,9 @@ title: "Section 1445 - Withholding of tax on dispositions of United States real 
 usc_title: 26
 usc_section: "1445"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1445"
-generated_at: "2026-12-27T14:22:16.395Z"
+generated_at: "2026-12-27T14:23:38.300Z"
 status: "active"
 ---
 

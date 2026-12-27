@@ -3,9 +3,9 @@ title: "Section 15108 - Continuation on the Reserve Active-Status List"
 usc_title: 10
 usc_section: "15108"
 chapter: 1413
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 15108"
-generated_at: "2026-12-27T14:21:53.914Z"
+generated_at: "2026-12-27T14:23:14.150Z"
 status: "active"
 ---
 

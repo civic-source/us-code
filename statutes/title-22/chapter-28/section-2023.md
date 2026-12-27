@@ -3,9 +3,9 @@ title: "Section 2023 - Actions and votes of representatives"
 usc_title: 22
 usc_section: "2023"
 chapter: 28
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2023"
-generated_at: "2026-12-27T14:22:09.899Z"
+generated_at: "2026-12-27T14:23:31.263Z"
 status: "active"
 ---
 

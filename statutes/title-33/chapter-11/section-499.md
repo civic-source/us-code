@@ -3,9 +3,9 @@ title: "Section 499 - Regulations for drawbridges"
 usc_title: 33
 usc_section: "499"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 499"
-generated_at: "2026-12-27T14:22:19.398Z"
+generated_at: "2026-12-27T14:23:41.482Z"
 status: "active"
 ---
 

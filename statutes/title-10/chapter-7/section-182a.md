@@ -3,9 +3,9 @@ title: "Section 182a - Center for Excellence in Environmental Security"
 usc_title: 10
 usc_section: "182a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 182a"
-generated_at: "2026-12-27T14:21:52.833Z"
+generated_at: "2026-12-27T14:23:13.042Z"
 status: "active"
 ---
 

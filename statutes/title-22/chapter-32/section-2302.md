@@ -3,9 +3,9 @@ title: "Section 2302 - Utilization of defense articles and defense services"
 usc_title: 22
 usc_section: "2302"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2302"
-generated_at: "2026-12-27T14:22:09.972Z"
+generated_at: "2026-12-27T14:23:31.354Z"
 status: "active"
 ---
 

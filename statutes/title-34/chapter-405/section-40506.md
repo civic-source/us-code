@@ -3,9 +3,9 @@ title: "Section 40506 - Authorization of the National Missing and Unidentified P
 usc_title: 34
 usc_section: "40506"
 chapter: 405
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 40506"
-generated_at: "2026-12-27T14:22:20.169Z"
+generated_at: "2026-12-27T14:23:40.945Z"
 status: "active"
 ---
 

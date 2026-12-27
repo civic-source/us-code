@@ -3,9 +3,9 @@ title: "Section 402 - Exchange of information between Secretary of Labor and Rai
 usc_title: 45
 usc_section: "402"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 402"
-generated_at: "2026-12-27T14:22:29.248Z"
+generated_at: "2026-12-27T14:23:54.879Z"
 status: "active"
 ---
 

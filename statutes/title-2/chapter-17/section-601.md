@@ -3,9 +3,9 @@ title: "Section 601 - Establishment"
 usc_title: 2
 usc_section: "601"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 601"
-generated_at: "2026-12-27T14:21:45.083Z"
+generated_at: "2026-12-27T14:23:07.304Z"
 status: "active"
 ---
 

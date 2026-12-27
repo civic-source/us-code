@@ -3,9 +3,9 @@ title: "Section 55104 - Transportation of passengers between Puerto Rico and oth
 usc_title: 46
 usc_section: "55104"
 chapter: 551
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 55104"
-generated_at: "2026-12-27T14:22:40.321Z"
+generated_at: "2026-12-27T14:24:00.191Z"
 status: "active"
 ---
 

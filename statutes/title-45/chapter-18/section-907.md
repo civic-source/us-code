@@ -3,9 +3,9 @@ title: "Section 907 - Railroad hiring"
 usc_title: 45
 usc_section: "907"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "45 U.S.C. § 907"
-generated_at: "2026-12-27T14:22:29.268Z"
+generated_at: "2026-12-27T14:23:54.901Z"
 status: "active"
 ---
 

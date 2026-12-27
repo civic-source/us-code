@@ -3,9 +3,9 @@ title: "Section 148 - Repealed. Oct. 31, 1951, ch. 654, § 1(l), 65 Stat. 701"
 usc_title: 2
 usc_section: "148"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 148"
-generated_at: "2026-12-27T14:21:45.053Z"
+generated_at: "2026-12-27T14:23:07.273Z"
 status: "repealed"
 ---
 

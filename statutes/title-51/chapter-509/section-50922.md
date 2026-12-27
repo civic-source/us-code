@@ -3,9 +3,9 @@ title: "Section 50922 - Regulations"
 usc_title: 51
 usc_section: "50922"
 chapter: 509
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50922"
-generated_at: "2026-12-27T14:22:43.786Z"
+generated_at: "2026-12-27T14:24:03.061Z"
 status: "active"
 ---
 

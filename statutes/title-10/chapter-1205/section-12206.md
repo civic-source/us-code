@@ -3,9 +3,9 @@ title: "Section 12206 - Commissioned officers: appointment of former commissione
 usc_title: 10
 usc_section: "12206"
 chapter: 1205
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12206"
-generated_at: "2026-12-27T14:21:53.881Z"
+generated_at: "2026-12-27T14:23:14.116Z"
 status: "active"
 ---
 

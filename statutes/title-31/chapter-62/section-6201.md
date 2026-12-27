@@ -3,9 +3,9 @@ title: "Section 6201 - Definitions"
 usc_title: 31
 usc_section: "6201"
 chapter: 62
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 6201"
-generated_at: "2026-12-27T14:22:18.826Z"
+generated_at: "2026-12-27T14:23:42.252Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 7871 - Indian tribal governments treated as States for certain p
 usc_title: 26
 usc_section: "7871"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 7871"
-generated_at: "2026-12-27T14:22:16.856Z"
+generated_at: "2026-12-27T14:23:38.751Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12501 - Establishment of a vessel identification system"
 usc_title: 46
 usc_section: "12501"
 chapter: 125
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 12501"
-generated_at: "2026-12-27T14:22:40.228Z"
+generated_at: "2026-12-27T14:24:00.088Z"
 status: "active"
 ---
 

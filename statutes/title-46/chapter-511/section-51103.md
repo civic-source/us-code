@@ -3,9 +3,9 @@ title: "Section 51103 - General authority of Secretary of Transportation"
 usc_title: 46
 usc_section: "51103"
 chapter: 511
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 51103"
-generated_at: "2026-12-27T14:22:40.275Z"
+generated_at: "2026-12-27T14:24:00.142Z"
 status: "active"
 ---
 

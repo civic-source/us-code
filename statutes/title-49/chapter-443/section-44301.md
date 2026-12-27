@@ -3,9 +3,9 @@ title: "Section 44301 - Definitions"
 usc_title: 49
 usc_section: "44301"
 chapter: 443
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44301"
-generated_at: "2026-12-27T14:22:41.869Z"
+generated_at: "2026-12-27T14:23:59.390Z"
 status: "active"
 ---
 

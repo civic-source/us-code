@@ -3,9 +3,9 @@ title: "Section 903b - Art. 103b. Aiding the enemy"
 usc_title: 10
 usc_section: "903b"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 903b"
-generated_at: "2026-12-27T14:21:53.006Z"
+generated_at: "2026-12-27T14:23:13.216Z"
 status: "active"
 ---
 

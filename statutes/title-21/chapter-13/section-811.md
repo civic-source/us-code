@@ -3,9 +3,9 @@ title: "Section 811 - Authority and criteria for classification of substances"
 usc_title: 21
 usc_section: "811"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 811"
-generated_at: "2026-12-27T14:22:08.395Z"
+generated_at: "2026-12-27T14:23:32.476Z"
 status: "active"
 ---
 

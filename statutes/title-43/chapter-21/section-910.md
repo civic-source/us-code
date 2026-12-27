@@ -3,9 +3,9 @@ title: "Section 910 - Right to extend public surveys over lands granted, and oth
 usc_title: 43
 usc_section: "910"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 910"
-generated_at: "2026-12-27T14:22:28.992Z"
+generated_at: "2026-12-27T14:23:55.762Z"
 status: "active"
 ---
 

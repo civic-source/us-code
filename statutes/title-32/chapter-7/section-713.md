@@ -3,9 +3,9 @@ title: "Section 713 - Official mail: free transmission"
 usc_title: 32
 usc_section: "713"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 713"
-generated_at: "2026-12-27T14:22:18.288Z"
+generated_at: "2026-12-27T14:23:40.425Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2b - Number of Representatives from each State in 78th and subse
 usc_title: 2
 usc_section: "2b"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 2b"
-generated_at: "2026-12-27T14:21:45.024Z"
+generated_at: "2026-12-27T14:23:07.238Z"
 status: "active"
 ---
 

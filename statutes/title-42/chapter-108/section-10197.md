@@ -3,9 +3,9 @@ title: "Section 10197 - Research and development on disposal of high-level radio
 usc_title: 42
 usc_section: "10197"
 chapter: 108
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 10197"
-generated_at: "2026-12-27T14:22:36.208Z"
+generated_at: "2026-12-27T14:23:54.113Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1396o - Use of enrollment fees, premiums, deductions, cost shari
 usc_title: 42
 usc_section: "1396o"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1396o"
-generated_at: "2026-12-27T14:22:35.245Z"
+generated_at: "2026-12-27T14:23:53.116Z"
 status: "active"
 ---
 

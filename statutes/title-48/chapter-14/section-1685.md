@@ -3,9 +3,9 @@ title: "Section 1685 - Transfer of property or money for administration of Trust
 usc_title: 48
 usc_section: "1685"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1685"
-generated_at: "2026-12-27T14:22:39.672Z"
+generated_at: "2026-12-27T14:23:57.758Z"
 status: "active"
 ---
 

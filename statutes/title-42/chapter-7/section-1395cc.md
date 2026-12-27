@@ -3,9 +3,9 @@ title: "Section 1395cc - Agreements with providers of services; enrollment proce
 usc_title: 42
 usc_section: "1395cc"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1395cc"
-generated_at: "2026-12-27T14:22:35.077Z"
+generated_at: "2026-12-27T14:23:52.946Z"
 status: "active"
 ---
 

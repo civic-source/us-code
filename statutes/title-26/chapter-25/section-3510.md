@@ -3,9 +3,9 @@ title: "Section 3510 - Coordination of collection of domestic service employment
 usc_title: 26
 usc_section: "3510"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 3510"
-generated_at: "2026-12-27T14:22:16.499Z"
+generated_at: "2026-12-27T14:23:38.393Z"
 status: "active"
 ---
 

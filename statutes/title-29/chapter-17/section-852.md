@@ -3,9 +3,9 @@ title: "Section 852 - Repealed. Pub. L. 97–300, title I, § 184(a)(1), Oct. 13
 usc_title: 29
 usc_section: "852"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 852"
-generated_at: "2026-12-27T14:22:13.269Z"
+generated_at: "2026-12-27T14:23:34.643Z"
 status: "repealed"
 ---
 

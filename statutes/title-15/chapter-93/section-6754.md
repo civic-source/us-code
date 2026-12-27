@@ -3,9 +3,9 @@ title: "Section 6754 - Board of directors"
 usc_title: 15
 usc_section: "6754"
 chapter: 93
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6754"
-generated_at: "2026-12-27T14:21:58.813Z"
+generated_at: "2026-12-27T14:23:21.068Z"
 status: "active"
 ---
 

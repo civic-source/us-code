@@ -3,9 +3,9 @@ title: "Section 226e - Omitted"
 usc_title: 30
 usc_section: "226e"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 226e"
-generated_at: "2026-12-27T14:22:11.926Z"
+generated_at: "2026-12-27T14:23:33.988Z"
 status: "omitted"
 ---
 

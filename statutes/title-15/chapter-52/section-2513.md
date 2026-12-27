@@ -3,9 +3,9 @@ title: "Section 2513 - Repealed. Pub. L. 104–66, title I, § 1051(o), Dec. 21,
 usc_title: 15
 usc_section: "2513"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2513"
-generated_at: "2026-12-27T14:21:58.716Z"
+generated_at: "2026-12-27T14:23:20.963Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 569b - Contracts; architect and engineering services; surveying 
 usc_title: 33
 usc_section: "569b"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 569b"
-generated_at: "2026-12-27T14:22:19.405Z"
+generated_at: "2026-12-27T14:23:41.490Z"
 status: "active"
 ---
 

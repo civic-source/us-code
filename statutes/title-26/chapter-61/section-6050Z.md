@@ -3,9 +3,9 @@ title: "Section 6050Z - Reports relating to long-term care premium statements"
 usc_title: 26
 usc_section: "6050Z"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6050Z"
-generated_at: "2026-12-27T14:22:16.659Z"
+generated_at: "2026-12-27T14:23:38.559Z"
 status: "active"
 ---
 

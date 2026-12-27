@@ -3,9 +3,9 @@ title: "Section 3014 - Additional special assessment"
 usc_title: 18
 usc_section: "3014"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3014"
-generated_at: "2026-12-27T14:22:01.804Z"
+generated_at: "2026-12-27T14:23:24.083Z"
 status: "active"
 ---
 

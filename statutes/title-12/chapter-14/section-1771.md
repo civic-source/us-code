@@ -3,9 +3,9 @@ title: "Section 1771 - Conversion from Federal to State credit union and from St
 usc_title: 12
 usc_section: "1771"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1771"
-generated_at: "2026-12-27T14:21:56.925Z"
+generated_at: "2026-12-27T14:23:19.026Z"
 status: "active"
 ---
 

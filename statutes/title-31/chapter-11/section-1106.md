@@ -3,9 +3,9 @@ title: "Section 1106 - Supplemental budget estimates and changes"
 usc_title: 31
 usc_section: "1106"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 1106"
-generated_at: "2026-12-27T14:22:18.693Z"
+generated_at: "2026-12-27T14:23:42.121Z"
 status: "active"
 ---
 

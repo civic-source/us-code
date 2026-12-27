@@ -3,9 +3,9 @@ title: "Section 1631h - Hearings on claims; rules and regulations; delegation of
 usc_title: 22
 usc_section: "1631h"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1631h"
-generated_at: "2026-12-27T14:22:09.875Z"
+generated_at: "2026-12-27T14:23:31.238Z"
 status: "active"
 ---
 

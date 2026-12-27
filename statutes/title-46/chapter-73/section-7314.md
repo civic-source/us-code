@@ -3,9 +3,9 @@ title: "Section 7314 - Repealed. Pub. L. 119–60, div. G, title LXXIII, § 7301
 usc_title: 46
 usc_section: "7314"
 chapter: 73
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7314"
-generated_at: "2026-12-27T14:22:40.195Z"
+generated_at: "2026-12-27T14:24:00.056Z"
 status: "repealed"
 ---
 

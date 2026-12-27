@@ -3,9 +3,9 @@ title: "Section 552 - Deputy Secretary; appointment; duties"
 usc_title: 29
 usc_section: "552"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 552"
-generated_at: "2026-12-27T14:22:13.217Z"
+generated_at: "2026-12-27T14:23:34.598Z"
 status: "active"
 ---
 

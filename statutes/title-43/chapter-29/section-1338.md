@@ -3,9 +3,9 @@ title: "Section 1338 - Disposition of revenues"
 usc_title: 43
 usc_section: "1338"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1338"
-generated_at: "2026-12-27T14:22:29.009Z"
+generated_at: "2026-12-27T14:23:55.781Z"
 status: "active"
 ---
 

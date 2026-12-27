@@ -3,9 +3,9 @@ title: "Section 17242 - Commercial insulation demonstration program"
 usc_title: 42
 usc_section: "17242"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17242"
-generated_at: "2026-12-27T14:22:36.458Z"
+generated_at: "2026-12-27T14:23:54.364Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5791 - Transferred"
 usc_title: 42
 usc_section: "5791"
 chapter: 72
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5791"
-generated_at: "2026-12-27T14:22:35.872Z"
+generated_at: "2026-12-27T14:23:53.758Z"
 status: "transferred"
 ---
 

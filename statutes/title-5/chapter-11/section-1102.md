@@ -3,9 +3,9 @@ title: "Section 1102 - Director; Deputy Director; Associate Directors"
 usc_title: 5
 usc_section: "1102"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 1102"
-generated_at: "2026-12-27T14:21:46.117Z"
+generated_at: "2026-12-27T14:23:08.307Z"
 status: "active"
 ---
 

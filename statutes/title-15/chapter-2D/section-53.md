@@ -3,9 +3,9 @@ title: "Section 53 - Election to be regulated as business development company"
 usc_title: 15
 usc_section: "53"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 53"
-generated_at: "2026-12-27T14:21:58.405Z"
+generated_at: "2026-12-27T14:23:20.629Z"
 status: "active"
 ---
 

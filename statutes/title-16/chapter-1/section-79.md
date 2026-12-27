@@ -3,9 +3,9 @@ title: "Section 79 - Federal facilities fee equity"
 usc_title: 16
 usc_section: "79"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 79"
-generated_at: "2026-12-27T14:22:04.691Z"
+generated_at: "2026-12-27T14:23:26.865Z"
 status: "active"
 ---
 

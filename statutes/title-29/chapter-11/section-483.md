@@ -3,9 +3,9 @@ title: "Section 483 - Application of other laws; existing rights and remedies; e
 usc_title: 29
 usc_section: "483"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 483"
-generated_at: "2026-12-27T14:22:13.215Z"
+generated_at: "2026-12-27T14:23:34.596Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3062 - Repealed. Pub. L. 119–60, div. F, title LXIV, § 6405(b
 usc_title: 50
 usc_section: "3062"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3062"
-generated_at: "2026-12-27T14:22:38.808Z"
+generated_at: "2026-12-27T14:24:01.091Z"
 status: "repealed"
 ---
 

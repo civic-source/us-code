@@ -3,9 +3,9 @@ title: "Section 1613 - Relations between courts of United States and courts of V
 usc_title: 48
 usc_section: "1613"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1613"
-generated_at: "2026-12-27T14:22:39.668Z"
+generated_at: "2026-12-27T14:23:57.754Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3401 - Misdemeanors; application of probation laws"
 usc_title: 18
 usc_section: "3401"
 chapter: 219
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3401"
-generated_at: "2026-12-27T14:22:01.830Z"
+generated_at: "2026-12-27T14:23:24.109Z"
 status: "active"
 ---
 

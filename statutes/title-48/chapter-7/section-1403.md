@@ -3,9 +3,9 @@ title: "Section 1403 - Issuance of bonds or other obligations by government or m
 usc_title: 48
 usc_section: "1403"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1403"
-generated_at: "2026-12-27T14:22:39.650Z"
+generated_at: "2026-12-27T14:23:57.735Z"
 status: "active"
 ---
 

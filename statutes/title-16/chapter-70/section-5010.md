@@ -3,9 +3,9 @@ title: "Section 5010 - Additional prohibitions and enforcement"
 usc_title: 16
 usc_section: "5010"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 5010"
-generated_at: "2026-12-27T14:22:05.278Z"
+generated_at: "2026-12-27T14:23:27.432Z"
 status: "active"
 ---
 

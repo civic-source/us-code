@@ -3,9 +3,9 @@ title: "Section 1753 - Federal credit union organization"
 usc_title: 12
 usc_section: "1753"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1753"
-generated_at: "2026-12-27T14:21:56.919Z"
+generated_at: "2026-12-27T14:23:19.020Z"
 status: "active"
 ---
 

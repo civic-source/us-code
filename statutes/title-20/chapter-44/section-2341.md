@@ -3,9 +3,9 @@ title: "Section 2341 - State administration"
 usc_title: 20
 usc_section: "2341"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2341"
-generated_at: "2026-12-27T14:22:03.203Z"
+generated_at: "2026-12-27T14:23:25.363Z"
 status: "active"
 ---
 

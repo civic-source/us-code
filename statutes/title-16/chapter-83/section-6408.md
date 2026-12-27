@@ -3,9 +3,9 @@ title: "Section 6408 - Emergency assistance"
 usc_title: 16
 usc_section: "6408"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6408"
-generated_at: "2026-12-27T14:22:05.294Z"
+generated_at: "2026-12-27T14:23:27.447Z"
 status: "active"
 ---
 

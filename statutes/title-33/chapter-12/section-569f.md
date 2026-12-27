@@ -3,9 +3,9 @@ title: "Section 569f - Debarment of persons convicted of fraudulent use of “Ma
 usc_title: 33
 usc_section: "569f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 569f"
-generated_at: "2026-12-27T14:22:19.405Z"
+generated_at: "2026-12-27T14:23:41.490Z"
 status: "active"
 ---
 

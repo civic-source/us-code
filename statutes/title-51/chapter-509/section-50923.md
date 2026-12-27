@@ -3,9 +3,9 @@ title: "Section 50923 - Report to Congress"
 usc_title: 51
 usc_section: "50923"
 chapter: 509
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50923"
-generated_at: "2026-12-27T14:22:43.786Z"
+generated_at: "2026-12-27T14:24:03.061Z"
 status: "active"
 ---
 

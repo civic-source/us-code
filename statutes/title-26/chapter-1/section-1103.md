@@ -3,9 +3,9 @@ title: "Section 1103 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(34), N
 usc_title: 26
 usc_section: "1103"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 1103"
-generated_at: "2026-12-27T14:22:16.334Z"
+generated_at: "2026-12-27T14:23:38.239Z"
 status: "repealed"
 ---
 

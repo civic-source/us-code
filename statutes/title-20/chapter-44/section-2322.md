@@ -3,9 +3,9 @@ title: "Section 2322 - Within State allocation"
 usc_title: 20
 usc_section: "2322"
 chapter: 44
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 2322"
-generated_at: "2026-12-27T14:22:03.199Z"
+generated_at: "2026-12-27T14:23:25.360Z"
 status: "active"
 ---
 

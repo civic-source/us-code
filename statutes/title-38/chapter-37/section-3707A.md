@@ -3,9 +3,9 @@ title: "Section 3707A - Hybrid adjustable rate mortgages"
 usc_title: 38
 usc_section: "3707A"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3707A"
-generated_at: "2026-12-27T14:22:23.265Z"
+generated_at: "2026-12-27T14:23:44.686Z"
 status: "active"
 ---
 

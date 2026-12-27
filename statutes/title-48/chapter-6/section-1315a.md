@@ -3,9 +3,9 @@ title: "Section 1315a - Omitted"
 usc_title: 48
 usc_section: "1315a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1315a"
-generated_at: "2026-12-27T14:22:39.647Z"
+generated_at: "2026-12-27T14:23:57.732Z"
 status: "omitted"
 ---
 

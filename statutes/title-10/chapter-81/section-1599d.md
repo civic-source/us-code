@@ -3,9 +3,9 @@ title: "Section 1599d - Financial management positions: authority to prescribe p
 usc_title: 10
 usc_section: "1599d"
 chapter: 81
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1599d"
-generated_at: "2026-12-27T14:21:53.214Z"
+generated_at: "2026-12-27T14:23:13.434Z"
 status: "active"
 ---
 

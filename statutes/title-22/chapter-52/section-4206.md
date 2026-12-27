@@ -3,9 +3,9 @@ title: "Section 4206 - Fees for services to American vessels or seamen prohibite
 usc_title: 22
 usc_section: "4206"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4206"
-generated_at: "2026-12-27T14:22:10.189Z"
+generated_at: "2026-12-27T14:23:31.583Z"
 status: "active"
 ---
 

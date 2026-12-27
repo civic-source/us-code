@@ -3,9 +3,9 @@ title: "Section 1431 - Disposition of commodities to prevent waste"
 usc_title: 7
 usc_section: "1431"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 1431"
-generated_at: "2026-12-27T14:21:49.336Z"
+generated_at: "2026-12-27T14:23:15.628Z"
 status: "active"
 ---
 

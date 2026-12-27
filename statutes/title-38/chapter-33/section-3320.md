@@ -3,9 +3,9 @@ title: "Section 3320 - Edith Nourse Rogers STEM Scholarship"
 usc_title: 38
 usc_section: "3320"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "38 U.S.C. § 3320"
-generated_at: "2026-12-27T14:22:23.220Z"
+generated_at: "2026-12-27T14:23:44.641Z"
 status: "active"
 ---
 

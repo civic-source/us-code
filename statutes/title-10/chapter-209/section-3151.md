@@ -3,9 +3,9 @@ title: "Section 3151 - Joint policy requirement"
 usc_title: 10
 usc_section: "3151"
 chapter: 209
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3151"
-generated_at: "2026-12-27T14:21:53.476Z"
+generated_at: "2026-12-27T14:23:13.702Z"
 status: "active"
 ---
 

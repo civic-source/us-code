@@ -3,9 +3,9 @@ title: "Section 361 - Establishment; supply of water; free baths for indigent; d
 usc_title: 16
 usc_section: "361"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 361"
-generated_at: "2026-12-27T14:22:04.645Z"
+generated_at: "2026-12-27T14:23:26.820Z"
 status: "active"
 ---
 

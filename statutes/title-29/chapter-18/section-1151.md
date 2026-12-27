@@ -3,9 +3,9 @@ title: "Section 1151 - Administrative summary cease and desist orders and summar
 usc_title: 29
 usc_section: "1151"
 chapter: 18
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 1151"
-generated_at: "2026-12-27T14:22:13.326Z"
+generated_at: "2026-12-27T14:23:34.696Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3332 - Required direct deposit"
 usc_title: 31
 usc_section: "3332"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "31 U.S.C. § 3332"
-generated_at: "2026-12-27T14:22:18.740Z"
+generated_at: "2026-12-27T14:23:42.165Z"
 status: "active"
 ---
 

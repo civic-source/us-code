@@ -3,9 +3,9 @@ title: "Section 10906 - Exception"
 usc_title: 49
 usc_section: "10906"
 chapter: 109
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 10906"
-generated_at: "2026-12-27T14:22:41.598Z"
+generated_at: "2026-12-27T14:23:59.118Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 46 - Disclosure to enrollees of individual market coverage"
 usc_title: 42
 usc_section: "46"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 46"
-generated_at: "2026-12-27T14:22:34.531Z"
+generated_at: "2026-12-27T14:23:52.401Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2092 - Board of directors"
 usc_title: 12
 usc_section: "2092"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 2092"
-generated_at: "2026-12-27T14:21:57.041Z"
+generated_at: "2026-12-27T14:23:19.143Z"
 status: "active"
 ---
 

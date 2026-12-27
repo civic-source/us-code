@@ -3,9 +3,9 @@ title: "Section 3377 - Inapplicability to Coast Guard and National Aeronautics a
 usc_title: 10
 usc_section: "3377"
 chapter: 244
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 3377"
-generated_at: "2026-12-27T14:21:53.491Z"
+generated_at: "2026-12-27T14:23:13.716Z"
 status: "active"
 ---
 

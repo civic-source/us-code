@@ -3,9 +3,9 @@ title: "Section 57a - Unfair or deceptive acts or practices rulemaking proceedin
 usc_title: 15
 usc_section: "57a"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 57a"
-generated_at: "2026-12-27T14:21:58.298Z"
+generated_at: "2026-12-27T14:23:20.513Z"
 status: "active"
 ---
 

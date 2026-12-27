@@ -3,9 +3,9 @@ title: "Section 236a - Lands in naval petroleum reserves and naval oil-shale res
 usc_title: 30
 usc_section: "236a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 236a"
-generated_at: "2026-12-27T14:22:11.926Z"
+generated_at: "2026-12-27T14:23:33.989Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 414 - Appropriation for projects essential"
 usc_title: 43
 usc_section: "414"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 414"
-generated_at: "2026-12-27T14:22:28.943Z"
+generated_at: "2026-12-27T14:23:55.719Z"
 status: "active"
 ---
 

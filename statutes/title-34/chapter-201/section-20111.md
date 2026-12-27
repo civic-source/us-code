@@ -3,9 +3,9 @@ title: "Section 20111 - Establishment of Office for Victims of Crime"
 usc_title: 34
 usc_section: "20111"
 chapter: 201
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 20111"
-generated_at: "2026-12-27T14:22:20.130Z"
+generated_at: "2026-12-27T14:23:40.902Z"
 status: "active"
 ---
 

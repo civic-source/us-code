@@ -3,9 +3,9 @@ title: "Section 5692 - Administrator of Foreign Agricultural Service"
 usc_title: 7
 usc_section: "5692"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 5692"
-generated_at: "2026-12-27T14:21:49.613Z"
+generated_at: "2026-12-27T14:23:15.907Z"
 status: "active"
 ---
 

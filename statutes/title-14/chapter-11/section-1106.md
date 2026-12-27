@@ -3,9 +3,9 @@ title: "Section 1106 - Required contract terms"
 usc_title: 14
 usc_section: "1106"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1106"
-generated_at: "2026-12-27T14:21:55.404Z"
+generated_at: "2026-12-27T14:23:17.815Z"
 status: "active"
 ---
 

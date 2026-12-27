@@ -3,9 +3,9 @@ title: "Section 758 - High speed flight from immigration checkpoint"
 usc_title: 18
 usc_section: "758"
 chapter: 35
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 758"
-generated_at: "2026-12-27T14:22:01.670Z"
+generated_at: "2026-12-27T14:23:23.945Z"
 status: "active"
 ---
 

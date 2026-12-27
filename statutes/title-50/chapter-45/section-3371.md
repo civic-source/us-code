@@ -3,9 +3,9 @@ title: "Section 3371 - Required counterintelligence assessments, briefings, noti
 usc_title: 50
 usc_section: "3371"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3371"
-generated_at: "2026-12-27T14:22:38.866Z"
+generated_at: "2026-12-27T14:24:01.144Z"
 status: "active"
 ---
 

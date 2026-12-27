@@ -3,9 +3,9 @@ title: "Section 17386 - Federal matching fund for smart grid investment costs"
 usc_title: 42
 usc_section: "17386"
 chapter: 152
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 17386"
-generated_at: "2026-12-27T14:22:36.466Z"
+generated_at: "2026-12-27T14:23:54.372Z"
 status: "active"
 ---
 

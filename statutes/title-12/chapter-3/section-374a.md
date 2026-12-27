@@ -3,9 +3,9 @@ title: "Section 374a - Acting as agent for nonbanking borrower in making loans o
 usc_title: 12
 usc_section: "374a"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 374a"
-generated_at: "2026-12-27T14:21:56.744Z"
+generated_at: "2026-12-27T14:23:18.844Z"
 status: "active"
 ---
 

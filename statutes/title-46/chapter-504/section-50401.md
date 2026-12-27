@@ -3,9 +3,9 @@ title: "Section 50401 - United States Committee on the Marine Transportation Sys
 usc_title: 46
 usc_section: "50401"
 chapter: 504
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 50401"
-generated_at: "2026-12-27T14:22:40.273Z"
+generated_at: "2026-12-27T14:24:00.140Z"
 status: "active"
 ---
 

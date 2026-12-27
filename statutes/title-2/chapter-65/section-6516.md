@@ -3,9 +3,9 @@ title: "Section 6516 - Sale of waste paper and condemned furniture"
 usc_title: 2
 usc_section: "6516"
 chapter: 65
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6516"
-generated_at: "2026-12-27T14:21:45.222Z"
+generated_at: "2026-12-27T14:23:07.438Z"
 status: "active"
 ---
 

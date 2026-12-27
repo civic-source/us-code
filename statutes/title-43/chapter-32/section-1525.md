@@ -3,9 +3,9 @@ title: "Section 1525 - Cost of main stream water of Colorado River"
 usc_title: 43
 usc_section: "1525"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1525"
-generated_at: "2026-12-27T14:22:29.027Z"
+generated_at: "2026-12-27T14:23:55.796Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 637a - Continuation on active duty: officers in certain military
 usc_title: 10
 usc_section: "637a"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 637a"
-generated_at: "2026-12-27T14:21:52.946Z"
+generated_at: "2026-12-27T14:23:13.153Z"
 status: "active"
 ---
 

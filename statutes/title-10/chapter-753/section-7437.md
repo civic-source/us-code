@@ -3,9 +3,9 @@ title: "Section 7437 - Chaplain"
 usc_title: 10
 usc_section: "7437"
 chapter: 753
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7437"
-generated_at: "2026-12-27T14:21:53.676Z"
+generated_at: "2026-12-27T14:23:13.903Z"
 status: "active"
 ---
 

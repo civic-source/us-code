@@ -3,9 +3,9 @@ title: "Section 332 - Consumer privacy ombudsman"
 usc_title: 11
 usc_section: "332"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "11 U.S.C. § 332"
-generated_at: "2026-12-27T14:21:55.685Z"
+generated_at: "2026-12-27T14:23:17.523Z"
 status: "active"
 ---
 

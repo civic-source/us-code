@@ -3,9 +3,9 @@ title: "Section 155 - Temporary transfer of bankruptcy judges"
 usc_title: 28
 usc_section: "155"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 155"
-generated_at: "2026-12-27T14:22:12.344Z"
+generated_at: "2026-12-27T14:23:35.187Z"
 status: "active"
 ---
 

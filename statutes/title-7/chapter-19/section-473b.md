@@ -3,9 +3,9 @@ title: "Section 473b - Market supply, demand, condition and prices; collection a
 usc_title: 7
 usc_section: "473b"
 chapter: 19
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 473b"
-generated_at: "2026-12-27T14:21:49.255Z"
+generated_at: "2026-12-27T14:23:15.546Z"
 status: "active"
 ---
 

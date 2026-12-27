@@ -3,9 +3,9 @@ title: "Section 525 - Construction and operation of bridges"
 usc_title: 33
 usc_section: "525"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 525"
-generated_at: "2026-12-27T14:22:19.400Z"
+generated_at: "2026-12-27T14:23:41.484Z"
 status: "active"
 ---
 

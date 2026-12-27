@@ -3,9 +3,9 @@ title: "Section 3510 - Authorization of appropriations"
 usc_title: 16
 usc_section: "3510"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3510"
-generated_at: "2026-12-27T14:22:05.222Z"
+generated_at: "2026-12-27T14:23:27.377Z"
 status: "active"
 ---
 

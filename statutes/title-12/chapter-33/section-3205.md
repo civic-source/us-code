@@ -3,9 +3,9 @@ title: "Section 3205 - Management official in position prior to November 10, 197
 usc_title: 12
 usc_section: "3205"
 chapter: 33
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3205"
-generated_at: "2026-12-27T14:21:57.093Z"
+generated_at: "2026-12-27T14:23:19.196Z"
 status: "active"
 ---
 

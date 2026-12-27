@@ -3,9 +3,9 @@ title: "Section 1792 - Promoting Federal food donation"
 usc_title: 42
 usc_section: "1792"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1792"
-generated_at: "2026-12-27T14:22:35.462Z"
+generated_at: "2026-12-27T14:23:53.340Z"
 status: "active"
 ---
 

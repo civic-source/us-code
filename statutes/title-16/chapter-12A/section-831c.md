@@ -3,9 +3,9 @@ title: "Section 831c - Corporate powers generally; eminent domain; construction 
 usc_title: 16
 usc_section: "831c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831c"
-generated_at: "2026-12-27T14:22:04.977Z"
+generated_at: "2026-12-27T14:23:27.144Z"
 status: "active"
 ---
 

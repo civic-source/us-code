@@ -3,9 +3,9 @@ title: "Section 42108 - Penalty for operating under suspended tariff or service 
 usc_title: 46
 usc_section: "42108"
 chapter: 421
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42108"
-generated_at: "2026-12-27T14:22:40.259Z"
+generated_at: "2026-12-27T14:24:00.128Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6962 - Transferred"
 usc_title: 7
 usc_section: "6962"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6962"
-generated_at: "2026-12-27T14:21:49.651Z"
+generated_at: "2026-12-27T14:23:15.945Z"
 status: "transferred"
 ---
 

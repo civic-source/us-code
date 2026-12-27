@@ -3,9 +3,9 @@ title: "Section 171 - Congressional declaration of findings and purpose as to Ce
 usc_title: 2
 usc_section: "171"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 171"
-generated_at: "2026-12-27T14:21:45.058Z"
+generated_at: "2026-12-27T14:23:07.282Z"
 status: "active"
 ---
 

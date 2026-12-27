@@ -3,9 +3,9 @@ title: "Section 84 - Transfer of appreciated property to political organizations
 usc_title: 26
 usc_section: "84"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 84"
-generated_at: "2026-12-27T14:22:15.809Z"
+generated_at: "2026-12-27T14:23:37.740Z"
 status: "active"
 ---
 

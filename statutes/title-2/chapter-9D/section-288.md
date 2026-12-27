@@ -3,9 +3,9 @@ title: "Section 288 - Office of Senate Legal Counsel"
 usc_title: 2
 usc_section: "288"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 288"
-generated_at: "2026-12-27T14:21:45.071Z"
+generated_at: "2026-12-27T14:23:07.292Z"
 status: "active"
 ---
 

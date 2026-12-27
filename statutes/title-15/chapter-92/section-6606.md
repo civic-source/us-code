@@ -3,9 +3,9 @@ title: "Section 6606 - Prelitigation notice"
 usc_title: 15
 usc_section: "6606"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 6606"
-generated_at: "2026-12-27T14:21:58.807Z"
+generated_at: "2026-12-27T14:23:21.059Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6917 - Repealed. Pub. L. 115–334, title XII, § 12414(a)(4), D
 usc_title: 7
 usc_section: "6917"
 chapter: 98
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 6917"
-generated_at: "2026-12-27T14:21:49.645Z"
+generated_at: "2026-12-27T14:23:15.940Z"
 status: "repealed"
 ---
 

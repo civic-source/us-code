@@ -3,9 +3,9 @@ title: "Section 769 - Definitions"
 usc_title: 47
 usc_section: "769"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 769"
-generated_at: "2026-12-27T14:22:39.411Z"
+generated_at: "2026-12-27T14:23:57.501Z"
 status: "active"
 ---
 

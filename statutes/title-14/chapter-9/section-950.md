@@ -3,9 +3,9 @@ title: "Section 950 - Designation, powers, and accountability of deputy disbursi
 usc_title: 14
 usc_section: "950"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 950"
-generated_at: "2026-12-27T14:21:55.402Z"
+generated_at: "2026-12-27T14:23:17.814Z"
 status: "active"
 ---
 

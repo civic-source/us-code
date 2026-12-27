@@ -3,9 +3,9 @@ title: "Section 26 - Commodity whistleblower incentives and protection"
 usc_title: 7
 usc_section: "26"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 26"
-generated_at: "2026-12-27T14:21:49.186Z"
+generated_at: "2026-12-27T14:23:15.477Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1675b - Special rules for injury investigations for certain sect
 usc_title: 19
 usc_section: "1675b"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1675b"
-generated_at: "2026-12-27T14:22:00.884Z"
+generated_at: "2026-12-27T14:23:23.231Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2104 - Advanced training; eligibility for"
 usc_title: 10
 usc_section: "2104"
 chapter: 103
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 2104"
-generated_at: "2026-12-27T14:21:53.254Z"
+generated_at: "2026-12-27T14:23:13.473Z"
 status: "active"
 ---
 

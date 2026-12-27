@@ -3,9 +3,9 @@ title: "Section 501 - Advertising practice; restrictions"
 usc_title: 5
 usc_section: "501"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 501"
-generated_at: "2026-12-27T14:21:46.068Z"
+generated_at: "2026-12-27T14:23:08.257Z"
 status: "active"
 ---
 

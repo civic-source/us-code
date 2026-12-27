@@ -3,9 +3,9 @@ title: "Section 356 - Furnishing description of lands and title documents; recor
 usc_title: 30
 usc_section: "356"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 356"
-generated_at: "2026-12-27T14:22:11.929Z"
+generated_at: "2026-12-27T14:23:33.992Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11002 - Substances and facilities covered and notification"
 usc_title: 42
 usc_section: "11002"
 chapter: 116
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 11002"
-generated_at: "2026-12-27T14:22:36.230Z"
+generated_at: "2026-12-27T14:23:54.135Z"
 status: "active"
 ---
 

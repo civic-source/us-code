@@ -3,9 +3,9 @@ title: "Section 3349 - Violations in obtaining and performing appraisals in fede
 usc_title: 12
 usc_section: "3349"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 3349"
-generated_at: "2026-12-27T14:21:57.097Z"
+generated_at: "2026-12-27T14:23:19.200Z"
 status: "active"
 ---
 

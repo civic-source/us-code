@@ -3,9 +3,9 @@ title: "Section 2174 - American schools, libraries, and hospital centers abroad"
 usc_title: 22
 usc_section: "2174"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2174"
-generated_at: "2026-12-27T14:22:09.942Z"
+generated_at: "2026-12-27T14:23:31.322Z"
 status: "active"
 ---
 

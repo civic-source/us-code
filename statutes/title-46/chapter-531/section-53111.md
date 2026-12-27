@@ -3,9 +3,9 @@ title: "Section 53111 - Authorization of appropriations"
 usc_title: 46
 usc_section: "53111"
 chapter: 531
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53111"
-generated_at: "2026-12-27T14:22:40.294Z"
+generated_at: "2026-12-27T14:24:00.164Z"
 status: "active"
 ---
 

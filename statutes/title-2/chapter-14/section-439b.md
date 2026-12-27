@@ -3,9 +3,9 @@ title: "Section 439b - Repealed. Pub. L. 96–187, title I, § 105(1), Jan. 8, 1
 usc_title: 2
 usc_section: "439b"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 439b"
-generated_at: "2026-12-27T14:21:45.079Z"
+generated_at: "2026-12-27T14:23:07.300Z"
 status: "repealed"
 ---
 

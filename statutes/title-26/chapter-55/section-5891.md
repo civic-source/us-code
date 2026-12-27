@@ -3,9 +3,9 @@ title: "Section 5891 - Structured settlement factoring transactions"
 usc_title: 26
 usc_section: "5891"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 5891"
-generated_at: "2026-12-27T14:22:16.628Z"
+generated_at: "2026-12-27T14:23:38.529Z"
 status: "active"
 ---
 

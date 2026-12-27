@@ -3,9 +3,9 @@ title: "Section 856 - Selection of school lands on ceded Indian reservations"
 usc_title: 43
 usc_section: "856"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 856"
-generated_at: "2026-12-27T14:22:28.984Z"
+generated_at: "2026-12-27T14:23:55.758Z"
 status: "active"
 ---
 

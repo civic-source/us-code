@@ -3,9 +3,9 @@ title: "Section 5114 - Study and report of unlicensed or unregulated adoption pl
 usc_title: 42
 usc_section: "5114"
 chapter: 67
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5114"
-generated_at: "2026-12-27T14:22:35.804Z"
+generated_at: "2026-12-27T14:23:53.687Z"
 status: "active"
 ---
 

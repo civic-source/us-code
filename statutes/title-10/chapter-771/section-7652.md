@@ -3,9 +3,9 @@ title: "Section 7652 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "7652"
 chapter: 771
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 7652"
-generated_at: "2026-12-27T14:21:53.691Z"
+generated_at: "2026-12-27T14:23:13.921Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1453 - Requirements of labeling; placement, form, and contents o
 usc_title: 15
 usc_section: "1453"
 chapter: 39
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1453"
-generated_at: "2026-12-27T14:21:58.614Z"
+generated_at: "2026-12-27T14:23:20.856Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 31106 - Information systems"
 usc_title: 49
 usc_section: "31106"
 chapter: 311
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 31106"
-generated_at: "2026-12-27T14:22:41.731Z"
+generated_at: "2026-12-27T14:23:59.252Z"
 status: "active"
 ---
 

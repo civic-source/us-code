@@ -3,9 +3,9 @@ title: "Section 2310 - Remedies in consumer disputes"
 usc_title: 15
 usc_section: "2310"
 chapter: 50
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2310"
-generated_at: "2026-12-27T14:21:58.713Z"
+generated_at: "2026-12-27T14:23:20.959Z"
 status: "active"
 ---
 

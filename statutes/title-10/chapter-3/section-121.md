@@ -3,9 +3,9 @@ title: "Section 121 - Regulations"
 usc_title: 10
 usc_section: "121"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 121"
-generated_at: "2026-12-27T14:21:52.789Z"
+generated_at: "2026-12-27T14:23:12.994Z"
 status: "active"
 ---
 

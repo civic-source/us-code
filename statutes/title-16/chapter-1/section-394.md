@@ -3,9 +3,9 @@ title: "Section 394 - Control; rules and regulations; leases; appropriations"
 usc_title: 16
 usc_section: "394"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 394"
-generated_at: "2026-12-27T14:22:04.649Z"
+generated_at: "2026-12-27T14:23:26.823Z"
 status: "active"
 ---
 

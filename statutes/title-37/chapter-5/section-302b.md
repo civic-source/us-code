@@ -3,9 +3,9 @@ title: "Section 302b - Special pay: dental officers of the armed forces"
 usc_title: 37
 usc_section: "302b"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "37 U.S.C. § 302b"
-generated_at: "2026-12-27T14:22:22.044Z"
+generated_at: "2026-12-27T14:23:43.563Z"
 status: "active"
 ---
 

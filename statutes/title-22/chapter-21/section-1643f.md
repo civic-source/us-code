@@ -3,9 +3,9 @@ title: "Section 1643f - Action of Commission with respect to claims"
 usc_title: 22
 usc_section: "1643f"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1643f"
-generated_at: "2026-12-27T14:22:09.878Z"
+generated_at: "2026-12-27T14:23:31.242Z"
 status: "active"
 ---
 

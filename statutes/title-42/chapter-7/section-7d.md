@@ -3,9 +3,9 @@ title: "Section 7d - Guidance regarding application of health care fraud and abu
 usc_title: 42
 usc_section: "7d"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 7d"
-generated_at: "2026-12-27T14:22:34.792Z"
+generated_at: "2026-12-27T14:23:52.663Z"
 status: "active"
 ---
 

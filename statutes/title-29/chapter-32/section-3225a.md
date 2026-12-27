@@ -3,9 +3,9 @@ title: "Section 3225a - Addressing economic and workforce impacts of the opioid 
 usc_title: 29
 usc_section: "3225a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "29 U.S.C. § 3225a"
-generated_at: "2026-12-27T14:22:13.433Z"
+generated_at: "2026-12-27T14:23:34.787Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 103102 - Appropriations authorized and available for certain pur
 usc_title: 54
 usc_section: "103102"
 chapter: 1031
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 103102"
-generated_at: "2026-12-27T14:22:43.585Z"
+generated_at: "2026-12-27T14:24:02.867Z"
 status: "active"
 ---
 

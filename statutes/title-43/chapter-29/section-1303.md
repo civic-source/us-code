@@ -3,9 +3,9 @@ title: "Section 1303 - Amendment, modification, or repeal of other laws"
 usc_title: 43
 usc_section: "1303"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1303"
-generated_at: "2026-12-27T14:22:29.002Z"
+generated_at: "2026-12-27T14:23:55.771Z"
 status: "active"
 ---
 

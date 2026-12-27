@@ -3,9 +3,9 @@ title: "Section 1564b - Security vetting for foreign nationals"
 usc_title: 10
 usc_section: "1564b"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1564b"
-generated_at: "2026-12-27T14:21:53.207Z"
+generated_at: "2026-12-27T14:23:13.426Z"
 status: "active"
 ---
 

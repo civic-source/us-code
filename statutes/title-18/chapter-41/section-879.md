@@ -3,9 +3,9 @@ title: "Section 879 - Threats against former Presidents and certain other person
 usc_title: 18
 usc_section: "879"
 chapter: 41
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 879"
-generated_at: "2026-12-27T14:22:01.681Z"
+generated_at: "2026-12-27T14:23:23.954Z"
 status: "active"
 ---
 

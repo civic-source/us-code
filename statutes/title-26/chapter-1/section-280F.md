@@ -3,9 +3,9 @@ title: "Section 280F - Limitation on depreciation for luxury automobiles; limita
 usc_title: 26
 usc_section: "280F"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 280F"
-generated_at: "2026-12-27T14:22:15.983Z"
+generated_at: "2026-12-27T14:23:37.909Z"
 status: "active"
 ---
 

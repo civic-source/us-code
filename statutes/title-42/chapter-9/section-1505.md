@@ -3,9 +3,9 @@ title: "Section 1505 - Funds of Secretary of Housing and Urban Development"
 usc_title: 42
 usc_section: "1505"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1505"
-generated_at: "2026-12-27T14:22:35.394Z"
+generated_at: "2026-12-27T14:23:53.270Z"
 status: "active"
 ---
 

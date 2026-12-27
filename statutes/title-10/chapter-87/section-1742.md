@@ -3,9 +3,9 @@ title: "Section 1742 - Internship, cooperative education, and scholarship progra
 usc_title: 10
 usc_section: "1742"
 chapter: 87
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 1742"
-generated_at: "2026-12-27T14:21:53.229Z"
+generated_at: "2026-12-27T14:23:13.448Z"
 status: "active"
 ---
 

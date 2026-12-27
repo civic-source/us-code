@@ -3,9 +3,9 @@ title: "Section 1382a - Income; earned and unearned income defined; exclusions f
 usc_title: 42
 usc_section: "1382a"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1382a"
-generated_at: "2026-12-27T14:22:34.837Z"
+generated_at: "2026-12-27T14:23:52.708Z"
 status: "active"
 ---
 

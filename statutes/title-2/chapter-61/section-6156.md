@@ -3,9 +3,9 @@ title: "Section 6156 - Appointment and compensation of employees by Secretary of
 usc_title: 2
 usc_section: "6156"
 chapter: 61
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 6156"
-generated_at: "2026-12-27T14:21:45.216Z"
+generated_at: "2026-12-27T14:23:07.433Z"
 status: "active"
 ---
 

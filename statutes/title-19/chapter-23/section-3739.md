@@ -3,9 +3,9 @@ title: "Section 3739 - Sense of the Congress relating to HIV/AIDS crisis in sub-
 usc_title: 19
 usc_section: "3739"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3739"
-generated_at: "2026-12-27T14:22:01.028Z"
+generated_at: "2026-12-27T14:23:23.380Z"
 status: "active"
 ---
 

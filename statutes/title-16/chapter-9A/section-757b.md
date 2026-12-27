@@ -3,9 +3,9 @@ title: "Section 757b - Authority of the Secretary with regards to Anadromous and
 usc_title: 16
 usc_section: "757b"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 757b"
-generated_at: "2026-12-27T14:22:04.944Z"
+generated_at: "2026-12-27T14:23:27.112Z"
 status: "active"
 ---
 

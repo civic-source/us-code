@@ -3,9 +3,9 @@ title: "Section 9685 - Obsolete ordnance: loan to educational institutions and S
 usc_title: 10
 usc_section: "9685"
 chapter: 973
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9685"
-generated_at: "2026-12-27T14:21:53.852Z"
+generated_at: "2026-12-27T14:23:14.087Z"
 status: "active"
 ---
 

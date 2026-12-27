@@ -3,9 +3,9 @@ title: "Section 681 - Erection of fence by South Dakota for game animal and bird
 usc_title: 16
 usc_section: "681"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 681"
-generated_at: "2026-12-27T14:22:04.918Z"
+generated_at: "2026-12-27T14:23:27.087Z"
 status: "active"
 ---
 

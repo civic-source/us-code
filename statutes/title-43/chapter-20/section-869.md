@@ -3,9 +3,9 @@ title: "Section 869 - Disposal of lands for public or recreational purposes"
 usc_title: 43
 usc_section: "869"
 chapter: 20
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 869"
-generated_at: "2026-12-27T14:22:28.985Z"
+generated_at: "2026-12-27T14:23:55.759Z"
 status: "active"
 ---
 

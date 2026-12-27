@@ -3,9 +3,9 @@ title: "Section 5105 - Inventory of real property"
 usc_title: 14
 usc_section: "5105"
 chapter: 51
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 5105"
-generated_at: "2026-12-27T14:21:55.451Z"
+generated_at: "2026-12-27T14:23:17.861Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10141 - Establishment of Bureau of Justice Assistance"
 usc_title: 34
 usc_section: "10141"
 chapter: 101
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10141"
-generated_at: "2026-12-27T14:22:20.025Z"
+generated_at: "2026-12-27T14:23:40.785Z"
 status: "active"
 ---
 

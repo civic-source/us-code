@@ -3,9 +3,9 @@ title: "Section 2372 - Repealed. Pub. L. 97–113, title VII, § 725(a), Dec. 29
 usc_title: 22
 usc_section: "2372"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2372"
-generated_at: "2026-12-27T14:22:09.999Z"
+generated_at: "2026-12-27T14:23:31.381Z"
 status: "repealed"
 ---
 

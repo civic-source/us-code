@@ -3,9 +3,9 @@ title: "Section 1607 - Seizure; value $500,000 or less, prohibited merchandise, 
 usc_title: 19
 usc_section: "1607"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1607"
-generated_at: "2026-12-27T14:22:00.866Z"
+generated_at: "2026-12-27T14:23:23.211Z"
 status: "active"
 ---
 

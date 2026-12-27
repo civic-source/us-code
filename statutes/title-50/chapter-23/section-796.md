@@ -3,9 +3,9 @@ title: "Section 796 - Effect of subchapter on other criminal laws"
 usc_title: 50
 usc_section: "796"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 796"
-generated_at: "2026-12-27T14:22:38.652Z"
+generated_at: "2026-12-27T14:24:00.946Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1592 - Authority of Secretary"
 usc_title: 42
 usc_section: "1592"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 1592"
-generated_at: "2026-12-27T14:22:35.404Z"
+generated_at: "2026-12-27T14:23:53.278Z"
 status: "active"
 ---
 

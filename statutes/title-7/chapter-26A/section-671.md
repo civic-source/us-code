@@ -3,9 +3,9 @@ title: "Section 671 - Arbitration of disputes concerning milk"
 usc_title: 7
 usc_section: "671"
 chapter: 26
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 671"
-generated_at: "2026-12-27T14:21:49.280Z"
+generated_at: "2026-12-27T14:23:15.572Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 713 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 1180
 usc_title: 33
 usc_section: "713"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 713"
-generated_at: "2026-12-27T14:22:19.433Z"
+generated_at: "2026-12-27T14:23:41.518Z"
 status: "repealed"
 ---
 

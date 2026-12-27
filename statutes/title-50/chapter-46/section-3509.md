@@ -3,9 +3,9 @@ title: "Section 3509 - Repealed. Sept. 1, 1954, ch. 1208, title VI, § 601(b), 6
 usc_title: 50
 usc_section: "3509"
 chapter: 46
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3509"
-generated_at: "2026-12-27T14:22:38.874Z"
+generated_at: "2026-12-27T14:24:01.157Z"
 status: "repealed"
 ---
 

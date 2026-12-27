@@ -3,9 +3,9 @@ title: "Section 345 - Irregular Warfare Center and Regional Defense Fellowship P
 usc_title: 10
 usc_section: "345"
 chapter: 16
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 345"
-generated_at: "2026-12-27T14:21:52.880Z"
+generated_at: "2026-12-27T14:23:13.080Z"
 status: "active"
 ---
 

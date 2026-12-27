@@ -3,9 +3,9 @@ title: "Section 70910 - Headquarters and principal office"
 usc_title: 36
 usc_section: "70910"
 chapter: 709
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 70910"
-generated_at: "2026-12-27T14:22:21.734Z"
+generated_at: "2026-12-27T14:23:45.220Z"
 status: "active"
 ---
 

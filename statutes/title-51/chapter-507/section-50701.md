@@ -3,9 +3,9 @@ title: "Section 50701 - Definition of Office"
 usc_title: 51
 usc_section: "50701"
 chapter: 507
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50701"
-generated_at: "2026-12-27T14:22:43.777Z"
+generated_at: "2026-12-27T14:24:03.052Z"
 status: "active"
 ---
 

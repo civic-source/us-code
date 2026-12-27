@@ -3,9 +3,9 @@ title: "Section 245a - Repealed. Pub. L. 94–484, title V, § 503(b), Oct. 12, 
 usc_title: 42
 usc_section: "245a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 245a"
-generated_at: "2026-12-27T14:22:33.992Z"
+generated_at: "2026-12-27T14:23:52.012Z"
 status: "repealed"
 ---
 

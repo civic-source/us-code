@@ -3,9 +3,9 @@ title: "Section 50e - USGS energy and minerals research facility"
 usc_title: 43
 usc_section: "50e"
 chapter: 2
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 50e"
-generated_at: "2026-12-27T14:22:28.906Z"
+generated_at: "2026-12-27T14:23:55.683Z"
 status: "active"
 ---
 

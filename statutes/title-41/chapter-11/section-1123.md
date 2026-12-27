@@ -3,9 +3,9 @@ title: "Section 1123 - Small business concerns"
 usc_title: 41
 usc_section: "1123"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "41 U.S.C. § 1123"
-generated_at: "2026-12-27T14:22:28.270Z"
+generated_at: "2026-12-27T14:23:54.653Z"
 status: "active"
 ---
 

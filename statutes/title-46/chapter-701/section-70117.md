@@ -3,9 +3,9 @@ title: "Section 70117 - Repealed. Pub. L. 111–281, title II, § 208(b), Oct. 1
 usc_title: 46
 usc_section: "70117"
 chapter: 701
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 70117"
-generated_at: "2026-12-27T14:22:40.360Z"
+generated_at: "2026-12-27T14:24:00.230Z"
 status: "repealed"
 ---
 

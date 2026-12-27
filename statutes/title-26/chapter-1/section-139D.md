@@ -3,9 +3,9 @@ title: "Section 139D - Indian health care benefits"
 usc_title: 26
 usc_section: "139D"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 139D"
-generated_at: "2026-12-27T14:22:15.845Z"
+generated_at: "2026-12-27T14:23:37.776Z"
 status: "active"
 ---
 

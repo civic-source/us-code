@@ -3,9 +3,9 @@ title: "Section 1131 - National Wilderness Preservation System"
 usc_title: 16
 usc_section: "1131"
 chapter: 23
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 1131"
-generated_at: "2026-12-27T14:22:05.017Z"
+generated_at: "2026-12-27T14:23:27.181Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2512 - Manufacture, distribution, possession, and advertising of
 usc_title: 18
 usc_section: "2512"
 chapter: 119
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2512"
-generated_at: "2026-12-27T14:22:01.793Z"
+generated_at: "2026-12-27T14:23:24.070Z"
 status: "active"
 ---
 

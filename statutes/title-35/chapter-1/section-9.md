@@ -3,9 +3,9 @@ title: "Section 9 - Certified copies of records"
 usc_title: 35
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 9"
-generated_at: "2026-12-27T14:22:18.146Z"
+generated_at: "2026-12-27T14:23:40.274Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 40117 - Passenger facility charges"
 usc_title: 49
 usc_section: "40117"
 chapter: 401
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 40117"
-generated_at: "2026-12-27T14:22:41.820Z"
+generated_at: "2026-12-27T14:23:59.338Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 10173 - Marine Forces Reserve"
 usc_title: 10
 usc_section: "10173"
 chapter: 1006
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10173"
-generated_at: "2026-12-27T14:21:53.863Z"
+generated_at: "2026-12-27T14:23:14.098Z"
 status: "active"
 ---
 

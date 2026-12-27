@@ -3,9 +3,9 @@ title: "Section 2292 - Imparting or conveying false information"
 usc_title: 18
 usc_section: "2292"
 chapter: 111
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 2292"
-generated_at: "2026-12-27T14:22:01.775Z"
+generated_at: "2026-12-27T14:23:24.053Z"
 status: "active"
 ---
 

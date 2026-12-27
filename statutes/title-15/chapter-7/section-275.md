@@ -3,9 +3,9 @@ title: "Section 275 - Hiring critical technical experts"
 usc_title: 15
 usc_section: "275"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 275"
-generated_at: "2026-12-27T14:21:58.428Z"
+generated_at: "2026-12-27T14:23:20.655Z"
 status: "active"
 ---
 

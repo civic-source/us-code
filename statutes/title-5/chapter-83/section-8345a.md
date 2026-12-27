@@ -3,9 +3,9 @@ title: "Section 8345a - Embezzlement or conversion of payments"
 usc_title: 5
 usc_section: "8345a"
 chapter: 83
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "5 U.S.C. § 8345a"
-generated_at: "2026-12-27T14:21:46.394Z"
+generated_at: "2026-12-27T14:23:08.597Z"
 status: "active"
 ---
 

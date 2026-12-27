@@ -3,9 +3,9 @@ title: "Section 41 - Number and composition of circuits"
 usc_title: 28
 usc_section: "41"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 41"
-generated_at: "2026-12-27T14:22:12.312Z"
+generated_at: "2026-12-27T14:23:35.152Z"
 status: "active"
 ---
 

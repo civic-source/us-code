@@ -3,9 +3,9 @@ title: "Section 9812a - Interest rates payable on certain rural development loan
 usc_title: 42
 usc_section: "9812a"
 chapter: 105
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9812a"
-generated_at: "2026-12-27T14:22:36.167Z"
+generated_at: "2026-12-27T14:23:54.071Z"
 status: "active"
 ---
 

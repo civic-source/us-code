@@ -3,9 +3,9 @@ title: "Section 375a - Jurisdiction of Secretary of the Interior over probate an
 usc_title: 25
 usc_section: "375a"
 chapter: 10
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 375a"
-generated_at: "2026-12-27T14:22:07.138Z"
+generated_at: "2026-12-27T14:23:29.654Z"
 status: "active"
 ---
 

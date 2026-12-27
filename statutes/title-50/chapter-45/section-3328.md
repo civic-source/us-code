@@ -3,9 +3,9 @@ title: "Section 3328 - Study or plan of surrender; use of appropriations"
 usc_title: 50
 usc_section: "3328"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3328"
-generated_at: "2026-12-27T14:22:38.847Z"
+generated_at: "2026-12-27T14:24:01.128Z"
 status: "active"
 ---
 

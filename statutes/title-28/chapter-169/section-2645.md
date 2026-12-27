@@ -3,9 +3,9 @@ title: "Section 2645 - Decisions"
 usc_title: 28
 usc_section: "2645"
 chapter: 169
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 2645"
-generated_at: "2026-12-27T14:22:12.498Z"
+generated_at: "2026-12-27T14:23:35.344Z"
 status: "active"
 ---
 

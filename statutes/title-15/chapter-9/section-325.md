@@ -3,9 +3,9 @@ title: "Section 325 - Authority for certain functions and activities"
 usc_title: 15
 usc_section: "325"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 325"
-generated_at: "2026-12-27T14:21:58.445Z"
+generated_at: "2026-12-27T14:23:20.677Z"
 status: "active"
 ---
 

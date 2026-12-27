@@ -3,9 +3,9 @@ title: "Section 9110 - Regular Air Force: strength in grade; general officers"
 usc_title: 10
 usc_section: "9110"
 chapter: 911
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 9110"
-generated_at: "2026-12-27T14:21:53.816Z"
+generated_at: "2026-12-27T14:23:14.050Z"
 status: "active"
 ---
 

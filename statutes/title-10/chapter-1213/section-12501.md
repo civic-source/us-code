@@ -3,9 +3,9 @@ title: "Section 12501 - Reserve components: detail of members of regular and res
 usc_title: 10
 usc_section: "12501"
 chapter: 1213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 12501"
-generated_at: "2026-12-27T14:21:53.891Z"
+generated_at: "2026-12-27T14:23:14.127Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 286l - British loan; authorization to Secretary of the Treasury 
 usc_title: 22
 usc_section: "286l"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 286l"
-generated_at: "2026-12-27T14:22:09.808Z"
+generated_at: "2026-12-27T14:23:31.164Z"
 status: "active"
 ---
 

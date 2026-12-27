@@ -3,9 +3,9 @@ title: "Section 1462a - Administrative provisions"
 usc_title: 12
 usc_section: "1462a"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1462a"
-generated_at: "2026-12-27T14:21:56.796Z"
+generated_at: "2026-12-27T14:23:18.894Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 21304 - Annual meeting"
 usc_title: 36
 usc_section: "21304"
 chapter: 213
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 21304"
-generated_at: "2026-12-27T14:22:21.695Z"
+generated_at: "2026-12-27T14:23:45.179Z"
 status: "active"
 ---
 

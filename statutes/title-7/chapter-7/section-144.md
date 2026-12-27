@@ -3,9 +3,9 @@ title: "Section 144 - Repealed. Pub. L. 85–36, title I, § 111, May 23, 1957, 
 usc_title: 7
 usc_section: "144"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 144"
-generated_at: "2026-12-27T14:21:49.226Z"
+generated_at: "2026-12-27T14:23:15.518Z"
 status: "repealed"
 ---
 

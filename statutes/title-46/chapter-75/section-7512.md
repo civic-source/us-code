@@ -3,9 +3,9 @@ title: "Section 7512 - Requirements of electronic merchant mariner credentialing
 usc_title: 46
 usc_section: "7512"
 chapter: 75
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 7512"
-generated_at: "2026-12-27T14:22:40.198Z"
+generated_at: "2026-12-27T14:24:00.058Z"
 status: "active"
 ---
 

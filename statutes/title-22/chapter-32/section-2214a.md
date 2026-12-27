@@ -3,9 +3,9 @@ title: "Section 2214a - Definitions"
 usc_title: 22
 usc_section: "2214a"
 chapter: 32
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2214a"
-generated_at: "2026-12-27T14:22:09.950Z"
+generated_at: "2026-12-27T14:23:31.330Z"
 status: "active"
 ---
 

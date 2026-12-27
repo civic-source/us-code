@@ -3,9 +3,9 @@ title: "Section 824n - Repealed. Pub. L. 109–58, title XII, § 1232(e)(3), Aug
 usc_title: 16
 usc_section: "824n"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 824n"
-generated_at: "2026-12-27T14:22:04.970Z"
+generated_at: "2026-12-27T14:23:27.138Z"
 status: "repealed"
 ---
 

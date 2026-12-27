@@ -3,9 +3,9 @@ title: "Section 3267 - Definitions"
 usc_title: 18
 usc_section: "3267"
 chapter: 212
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "18 U.S.C. § 3267"
-generated_at: "2026-12-27T14:22:01.827Z"
+generated_at: "2026-12-27T14:23:24.106Z"
 status: "active"
 ---
 

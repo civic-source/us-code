@@ -3,9 +3,9 @@ title: "Section 2521 - Advisory Board on Women in the Coast Guard"
 usc_title: 14
 usc_section: "2521"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2521"
-generated_at: "2026-12-27T14:21:55.428Z"
+generated_at: "2026-12-27T14:23:17.840Z"
 status: "active"
 ---
 

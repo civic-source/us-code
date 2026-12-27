@@ -3,9 +3,9 @@ title: "Section 242 - Studies and investigations on use and misuse of narcotic d
 usc_title: 42
 usc_section: "242"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 242"
-generated_at: "2026-12-27T14:22:33.979Z"
+generated_at: "2026-12-27T14:23:52.004Z"
 status: "active"
 ---
 

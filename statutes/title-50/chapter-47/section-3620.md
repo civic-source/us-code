@@ -3,9 +3,9 @@ title: "Section 3620 - Congressional notification of intelligence collection adj
 usc_title: 50
 usc_section: "3620"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "50 U.S.C. § 3620"
-generated_at: "2026-12-27T14:22:38.887Z"
+generated_at: "2026-12-27T14:24:01.170Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 594 - Exemption of minimum quantities"
 usc_title: 7
 usc_section: "594"
 chapter: 25
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 594"
-generated_at: "2026-12-27T14:21:49.265Z"
+generated_at: "2026-12-27T14:23:15.556Z"
 status: "active"
 ---
 

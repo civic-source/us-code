@@ -3,9 +3,9 @@ title: "Section 710a - Parental leave for members of certain reserve components 
 usc_title: 10
 usc_section: "710a"
 chapter: 40
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 710a"
-generated_at: "2026-12-27T14:21:52.961Z"
+generated_at: "2026-12-27T14:23:13.168Z"
 status: "active"
 ---
 

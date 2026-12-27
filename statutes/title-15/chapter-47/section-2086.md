@@ -3,9 +3,9 @@ title: "Section 2086 - Prohibition on industry-sponsored travel"
 usc_title: 15
 usc_section: "2086"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2086"
-generated_at: "2026-12-27T14:21:58.698Z"
+generated_at: "2026-12-27T14:23:20.946Z"
 status: "active"
 ---
 

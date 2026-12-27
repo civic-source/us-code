@@ -3,9 +3,9 @@ title: "Section 6312 - Purposes and coverage"
 usc_title: 42
 usc_section: "6312"
 chapter: 77
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6312"
-generated_at: "2026-12-27T14:22:35.919Z"
+generated_at: "2026-12-27T14:23:53.803Z"
 status: "active"
 ---
 

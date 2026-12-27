@@ -3,9 +3,9 @@ title: "Section 44510 - Repealed. Pub. L. 118–63, title IV, § 401(a), May 16,
 usc_title: 49
 usc_section: "44510"
 chapter: 445
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44510"
-generated_at: "2026-12-27T14:22:41.887Z"
+generated_at: "2026-12-27T14:23:59.405Z"
 status: "repealed"
 ---
 

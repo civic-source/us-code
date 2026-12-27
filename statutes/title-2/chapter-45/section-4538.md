@@ -3,9 +3,9 @@ title: "Section 4538 - Reimbursement of residential telecommunications expenses 
 usc_title: 2
 usc_section: "4538"
 chapter: 45
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 4538"
-generated_at: "2026-12-27T14:21:45.185Z"
+generated_at: "2026-12-27T14:23:07.404Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 2266b - Eligibility for operators on heirs property land to obta
 usc_title: 7
 usc_section: "2266b"
 chapter: 55
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 2266b"
-generated_at: "2026-12-27T14:21:49.535Z"
+generated_at: "2026-12-27T14:23:15.830Z"
 status: "active"
 ---
 

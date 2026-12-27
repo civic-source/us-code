@@ -3,9 +3,9 @@ title: "Section 2166 - Continuation on active duty; Coast Guard officers with ce
 usc_title: 14
 usc_section: "2166"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 2166"
-generated_at: "2026-12-27T14:21:55.421Z"
+generated_at: "2026-12-27T14:23:17.832Z"
 status: "active"
 ---
 

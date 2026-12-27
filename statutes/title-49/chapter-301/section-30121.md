@@ -3,9 +3,9 @@ title: "Section 30121 - Provisional notification and civil actions to enforce"
 usc_title: 49
 usc_section: "30121"
 chapter: 301
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 30121"
-generated_at: "2026-12-27T14:22:41.709Z"
+generated_at: "2026-12-27T14:23:59.227Z"
 status: "active"
 ---
 

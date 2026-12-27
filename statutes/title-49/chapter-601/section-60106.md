@@ -3,9 +3,9 @@ title: "Section 60106 - State pipeline safety agreements"
 usc_title: 49
 usc_section: "60106"
 chapter: 601
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 60106"
-generated_at: "2026-12-27T14:22:42.055Z"
+generated_at: "2026-12-27T14:23:59.578Z"
 status: "active"
 ---
 

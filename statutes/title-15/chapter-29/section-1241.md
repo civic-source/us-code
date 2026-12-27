@@ -3,9 +3,9 @@ title: "Section 1241 - Definitions"
 usc_title: 15
 usc_section: "1241"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1241"
-generated_at: "2026-12-27T14:21:58.601Z"
+generated_at: "2026-12-27T14:23:20.844Z"
 status: "active"
 ---
 

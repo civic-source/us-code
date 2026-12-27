@@ -3,9 +3,9 @@ title: "Section 6735 - Program studies and recommendations; evaluation; counterc
 usc_title: 42
 usc_section: "6735"
 chapter: 80
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 6735"
-generated_at: "2026-12-27T14:22:35.951Z"
+generated_at: "2026-12-27T14:23:53.836Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 608 - Separability"
 usc_title: 47
 usc_section: "608"
 chapter: 5
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "47 U.S.C. § 608"
-generated_at: "2026-12-27T14:22:39.398Z"
+generated_at: "2026-12-27T14:23:57.490Z"
 status: "active"
 ---
 

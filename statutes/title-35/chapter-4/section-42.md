@@ -3,9 +3,9 @@ title: "Section 42 - Patent and Trademark Office funding"
 usc_title: 35
 usc_section: "42"
 chapter: 4
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 42"
-generated_at: "2026-12-27T14:22:18.158Z"
+generated_at: "2026-12-27T14:23:40.281Z"
 status: "active"
 ---
 

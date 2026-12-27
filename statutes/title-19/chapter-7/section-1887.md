@@ -3,9 +3,9 @@ title: "Section 1887 - Limitation on imports under section 624 of title 7"
 usc_title: 19
 usc_section: "1887"
 chapter: 7
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 1887"
-generated_at: "2026-12-27T14:22:00.901Z"
+generated_at: "2026-12-27T14:23:23.248Z"
 status: "active"
 ---
 

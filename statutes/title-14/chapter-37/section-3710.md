@@ -3,9 +3,9 @@ title: "Section 3710 - Reserve student pre-commissioning assistance program"
 usc_title: 14
 usc_section: "3710"
 chapter: 37
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 3710"
-generated_at: "2026-12-27T14:21:55.442Z"
+generated_at: "2026-12-27T14:23:17.852Z"
 status: "active"
 ---
 

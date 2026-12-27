@@ -3,9 +3,9 @@ title: "Section 453 - Oaths of justices and judges"
 usc_title: 28
 usc_section: "453"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 453"
-generated_at: "2026-12-27T14:22:12.361Z"
+generated_at: "2026-12-27T14:23:35.205Z"
 status: "active"
 ---
 

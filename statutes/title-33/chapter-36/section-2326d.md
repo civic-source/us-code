@@ -3,9 +3,9 @@ title: "Section 2326d - Alternative projects to maintenance dredging"
 usc_title: 33
 usc_section: "2326d"
 chapter: 36
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 2326d"
-generated_at: "2026-12-27T14:22:19.605Z"
+generated_at: "2026-12-27T14:23:41.680Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 422 - Omitted"
 usc_title: 7
 usc_section: "422"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 422"
-generated_at: "2026-12-27T14:21:49.251Z"
+generated_at: "2026-12-27T14:23:15.543Z"
 status: "omitted"
 ---
 

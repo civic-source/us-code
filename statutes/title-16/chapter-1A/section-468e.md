@@ -3,9 +3,9 @@ title: "Section 468e - Repealed. Pub. L. 86–533, § 1(19), June 29, 1960, 74 S
 usc_title: 16
 usc_section: "468e"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 468e"
-generated_at: "2026-12-27T14:22:04.828Z"
+generated_at: "2026-12-27T14:23:26.998Z"
 status: "repealed"
 ---
 

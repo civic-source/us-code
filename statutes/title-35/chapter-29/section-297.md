@@ -3,9 +3,9 @@ title: "Section 297 - Improper and deceptive invention promotion"
 usc_title: 35
 usc_section: "297"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "35 U.S.C. § 297"
-generated_at: "2026-12-27T14:22:18.179Z"
+generated_at: "2026-12-27T14:23:40.310Z"
 status: "active"
 ---
 

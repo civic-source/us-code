@@ -3,9 +3,9 @@ title: "Section 2090 - Grant program for carbon monoxide poisoning prevention"
 usc_title: 15
 usc_section: "2090"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2090"
-generated_at: "2026-12-27T14:21:58.699Z"
+generated_at: "2026-12-27T14:23:20.946Z"
 status: "active"
 ---
 

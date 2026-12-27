@@ -3,9 +3,9 @@ title: "Section 7703c - Plan and authority to assist local educational agencies 
 usc_title: 20
 usc_section: "7703c"
 chapter: 70
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 7703c"
-generated_at: "2026-12-27T14:22:03.337Z"
+generated_at: "2026-12-27T14:23:25.492Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 991 - Repealed. Pub. L. 95–6, § 4, Feb. 21, 1977, 91 Stat. 16
 usc_title: 16
 usc_section: "991"
 chapter: 17
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 991"
-generated_at: "2026-12-27T14:22:05.008Z"
+generated_at: "2026-12-27T14:23:27.175Z"
 status: "repealed"
 ---
 

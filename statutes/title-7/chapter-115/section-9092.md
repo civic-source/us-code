@@ -3,9 +3,9 @@ title: "Section 9092 - Suspension of permanent price support authority"
 usc_title: 7
 usc_section: "9092"
 chapter: 115
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 9092"
-generated_at: "2026-12-27T14:21:49.738Z"
+generated_at: "2026-12-27T14:23:16.037Z"
 status: "active"
 ---
 

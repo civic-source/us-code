@@ -3,9 +3,9 @@ title: "Section 16134 - Termination of assistance"
 usc_title: 10
 usc_section: "16134"
 chapter: 1606
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 16134"
-generated_at: "2026-12-27T14:21:53.917Z"
+generated_at: "2026-12-27T14:23:14.153Z"
 status: "active"
 ---
 

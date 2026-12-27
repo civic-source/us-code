@@ -3,9 +3,9 @@ title: "Section 322 - Discharge of enlisted members"
 usc_title: 32
 usc_section: "322"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "32 U.S.C. § 322"
-generated_at: "2026-12-27T14:22:18.273Z"
+generated_at: "2026-12-27T14:23:40.414Z"
 status: "active"
 ---
 

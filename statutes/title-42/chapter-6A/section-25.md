@@ -3,9 +3,9 @@ title: "Section 25 - Standards relating to benefits for mothers and newborns"
 usc_title: 42
 usc_section: "25"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 25"
-generated_at: "2026-12-27T14:22:34.528Z"
+generated_at: "2026-12-27T14:23:52.395Z"
 status: "active"
 ---
 

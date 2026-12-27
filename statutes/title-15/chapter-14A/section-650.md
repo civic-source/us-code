@@ -3,9 +3,9 @@ title: "Section 650 - Supervisory and enforcement authority for small business l
 usc_title: 15
 usc_section: "650"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 650"
-generated_at: "2026-12-27T14:21:58.522Z"
+generated_at: "2026-12-27T14:23:20.760Z"
 status: "active"
 ---
 

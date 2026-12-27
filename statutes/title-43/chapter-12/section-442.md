@@ -3,9 +3,9 @@ title: "Section 442 - Assignment between June 23, 1910, and January 1, 1913, con
 usc_title: 43
 usc_section: "442"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 442"
-generated_at: "2026-12-27T14:22:28.952Z"
+generated_at: "2026-12-27T14:23:55.724Z"
 status: "active"
 ---
 

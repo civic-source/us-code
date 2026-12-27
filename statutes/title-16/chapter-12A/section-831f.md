@@ -3,9 +3,9 @@ title: "Section 831f - Control of plants and property vested in Corporation; tra
 usc_title: 16
 usc_section: "831f"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 831f"
-generated_at: "2026-12-27T14:22:04.978Z"
+generated_at: "2026-12-27T14:23:27.145Z"
 status: "active"
 ---
 

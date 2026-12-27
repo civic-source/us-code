@@ -3,9 +3,9 @@ title: "Section 469j - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Sta
 usc_title: 16
 usc_section: "469j"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 469j"
-generated_at: "2026-12-27T14:22:04.829Z"
+generated_at: "2026-12-27T14:23:26.999Z"
 status: "repealed"
 ---
 

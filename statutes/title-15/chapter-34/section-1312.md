@@ -3,9 +3,9 @@ title: "Section 1312 - Civil investigative demands"
 usc_title: 15
 usc_section: "1312"
 chapter: 34
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1312"
-generated_at: "2026-12-27T14:21:58.609Z"
+generated_at: "2026-12-27T14:23:20.851Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 60908 - Withholding information"
 usc_title: 34
 usc_section: "60908"
 chapter: 609
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 60908"
-generated_at: "2026-12-27T14:22:20.190Z"
+generated_at: "2026-12-27T14:23:40.965Z"
 status: "active"
 ---
 

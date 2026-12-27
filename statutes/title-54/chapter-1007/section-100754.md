@@ -3,9 +3,9 @@ title: "Section 100754 - Relinquishment of legislative jurisdiction"
 usc_title: 54
 usc_section: "100754"
 chapter: 1007
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "54 U.S.C. § 100754"
-generated_at: "2026-12-27T14:22:43.564Z"
+generated_at: "2026-12-27T14:24:02.843Z"
 status: "active"
 ---
 

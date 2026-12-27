@@ -3,9 +3,9 @@ title: "Section 204 - Codes and Supplements as evidence of the laws of United St
 usc_title: 1
 usc_section: "204"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "1 U.S.C. § 204"
-generated_at: "2026-12-27T14:21:44.551Z"
+generated_at: "2026-12-27T14:23:06.633Z"
 status: "active"
 ---
 

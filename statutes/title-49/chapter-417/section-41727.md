@@ -3,9 +3,9 @@ title: "Section 41727 - Passenger Rights 1 1 So in original. Probably should not
 usc_title: 49
 usc_section: "41727"
 chapter: 417
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 41727"
-generated_at: "2026-12-27T14:22:41.851Z"
+generated_at: "2026-12-27T14:23:59.369Z"
 status: "active"
 ---
 

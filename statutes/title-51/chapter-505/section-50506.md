@@ -3,9 +3,9 @@ title: "Section 50506 - Commercial Space Achievement Award"
 usc_title: 51
 usc_section: "50506"
 chapter: 505
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "51 U.S.C. § 50506"
-generated_at: "2026-12-27T14:22:43.777Z"
+generated_at: "2026-12-27T14:24:03.052Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 53505 - Ceiling on deposits"
 usc_title: 46
 usc_section: "53505"
 chapter: 535
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 53505"
-generated_at: "2026-12-27T14:22:40.303Z"
+generated_at: "2026-12-27T14:24:00.170Z"
 status: "active"
 ---
 

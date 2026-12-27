@@ -3,9 +3,9 @@ title: "Section 43 - Records and reports of cotton ginners"
 usc_title: 13
 usc_section: "43"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "13 U.S.C. § 43"
-generated_at: "2026-12-27T14:21:55.501Z"
+generated_at: "2026-12-27T14:23:17.275Z"
 status: "active"
 ---
 

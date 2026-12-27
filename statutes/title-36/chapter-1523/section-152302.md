@@ -3,9 +3,9 @@ title: "Section 152302 - Purposes"
 usc_title: 36
 usc_section: "152302"
 chapter: 1523
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 152302"
-generated_at: "2026-12-27T14:22:21.768Z"
+generated_at: "2026-12-27T14:23:45.255Z"
 status: "active"
 ---
 

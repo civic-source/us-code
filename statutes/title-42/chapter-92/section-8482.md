@@ -3,9 +3,9 @@ title: "Section 8482 - Repealed. Pub. L. 104–66, title I, § 1051(e), Dec. 21,
 usc_title: 42
 usc_section: "8482"
 chapter: 92
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 8482"
-generated_at: "2026-12-27T14:22:36.122Z"
+generated_at: "2026-12-27T14:23:54.023Z"
 status: "repealed"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5134 - Interagency task force"
 usc_title: 42
 usc_section: "5134"
 chapter: 68
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 5134"
-generated_at: "2026-12-27T14:22:35.809Z"
+generated_at: "2026-12-27T14:23:53.693Z"
 status: "active"
 ---
 

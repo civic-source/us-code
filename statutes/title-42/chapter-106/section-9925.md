@@ -3,9 +3,9 @@ title: "Section 9925 - Demonstration partnership agreements addressing needs of 
 usc_title: 42
 usc_section: "9925"
 chapter: 106
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9925"
-generated_at: "2026-12-27T14:22:36.199Z"
+generated_at: "2026-12-27T14:23:54.104Z"
 status: "active"
 ---
 

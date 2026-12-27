@@ -3,9 +3,9 @@ title: "Section 1156 - Limitation on unmanned aircraft systems"
 usc_title: 14
 usc_section: "1156"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "14 U.S.C. § 1156"
-generated_at: "2026-12-27T14:21:55.407Z"
+generated_at: "2026-12-27T14:23:17.818Z"
 status: "active"
 ---
 

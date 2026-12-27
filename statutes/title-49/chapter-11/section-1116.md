@@ -3,9 +3,9 @@ title: "Section 1116 - Reports, studies, and retrospective reviews"
 usc_title: 49
 usc_section: "1116"
 chapter: 11
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 1116"
-generated_at: "2026-12-27T14:22:41.507Z"
+generated_at: "2026-12-27T14:23:58.994Z"
 status: "active"
 ---
 

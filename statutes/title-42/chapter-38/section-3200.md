@@ -3,9 +3,9 @@ title: "Section 3200 - Technical Assistance Liaisons"
 usc_title: 42
 usc_section: "3200"
 chapter: 38
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 3200"
-generated_at: "2026-12-27T14:22:35.681Z"
+generated_at: "2026-12-27T14:23:53.561Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1717a - Prohibition against sale of obligations by Federal depar
 usc_title: 12
 usc_section: "1717a"
 chapter: 13
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1717a"
-generated_at: "2026-12-27T14:21:56.892Z"
+generated_at: "2026-12-27T14:23:18.994Z"
 status: "active"
 ---
 

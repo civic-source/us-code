@@ -3,9 +3,9 @@ title: "Section 426a - Additional investigations concerning erosion of shores of
 usc_title: 33
 usc_section: "426a"
 chapter: 9
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 426a"
-generated_at: "2026-12-27T14:22:19.387Z"
+generated_at: "2026-12-27T14:23:41.470Z"
 status: "active"
 ---
 

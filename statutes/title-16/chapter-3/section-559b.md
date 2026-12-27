@@ -3,9 +3,9 @@ title: "Section 559b - Prevention of manufacture, etc., of marijuana and other c
 usc_title: 16
 usc_section: "559b"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 559b"
-generated_at: "2026-12-27T14:22:04.870Z"
+generated_at: "2026-12-27T14:23:27.040Z"
 status: "active"
 ---
 

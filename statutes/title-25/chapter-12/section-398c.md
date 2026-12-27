@@ -3,9 +3,9 @@ title: "Section 398c - Taxes"
 usc_title: 25
 usc_section: "398c"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 398c"
-generated_at: "2026-12-27T14:22:07.141Z"
+generated_at: "2026-12-27T14:23:29.657Z"
 status: "active"
 ---
 

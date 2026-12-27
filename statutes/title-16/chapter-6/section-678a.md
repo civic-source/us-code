@@ -3,9 +3,9 @@ title: "Section 678a - Mining locations in Norbeck Wildlife Preserve; rules and 
 usc_title: 16
 usc_section: "678a"
 chapter: 6
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 678a"
-generated_at: "2026-12-27T14:22:04.918Z"
+generated_at: "2026-12-27T14:23:27.086Z"
 status: "active"
 ---
 

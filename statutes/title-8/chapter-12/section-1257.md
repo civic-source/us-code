@@ -3,9 +3,9 @@ title: "Section 1257 - Adjustment of status of certain resident aliens to nonimm
 usc_title: 8
 usc_section: "1257"
 chapter: 12
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "8 U.S.C. § 1257"
-generated_at: "2026-12-27T14:21:50.420Z"
+generated_at: "2026-12-27T14:23:10.244Z"
 status: "active"
 ---
 

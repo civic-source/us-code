@@ -3,9 +3,9 @@ title: "Section 900 - Suits to cancel patents to lands erroneously issued under 
 usc_title: 43
 usc_section: "900"
 chapter: 21
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 900"
-generated_at: "2026-12-27T14:22:28.991Z"
+generated_at: "2026-12-27T14:23:55.761Z"
 status: "active"
 ---
 

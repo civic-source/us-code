@@ -3,9 +3,9 @@ title: "Section 1961 - Policing of Capitol Buildings and Grounds"
 usc_title: 2
 usc_section: "1961"
 chapter: 29
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 1961"
-generated_at: "2026-12-27T14:21:45.155Z"
+generated_at: "2026-12-27T14:23:07.375Z"
 status: "active"
 ---
 

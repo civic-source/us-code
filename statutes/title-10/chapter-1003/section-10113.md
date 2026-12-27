@@ -3,9 +3,9 @@ title: "Section 10113 - Air National Guard of the United States: status when not
 usc_title: 10
 usc_section: "10113"
 chapter: 1003
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 10113"
-generated_at: "2026-12-27T14:21:53.861Z"
+generated_at: "2026-12-27T14:23:14.096Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 860c - Art. 60c. Entry of judgment"
 usc_title: 10
 usc_section: "860c"
 chapter: 47
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "10 U.S.C. § 860c"
-generated_at: "2026-12-27T14:21:52.996Z"
+generated_at: "2026-12-27T14:23:13.204Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 302 - State transportation department"
 usc_title: 23
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "23 U.S.C. § 302"
-generated_at: "2026-12-27T14:22:07.696Z"
+generated_at: "2026-12-27T14:23:29.168Z"
 status: "active"
 ---
 

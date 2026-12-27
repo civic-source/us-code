@@ -3,9 +3,9 @@ title: "Section 1787 - Payment of insurance"
 usc_title: 12
 usc_section: "1787"
 chapter: 14
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 1787"
-generated_at: "2026-12-27T14:21:56.951Z"
+generated_at: "2026-12-27T14:23:19.050Z"
 status: "active"
 ---
 

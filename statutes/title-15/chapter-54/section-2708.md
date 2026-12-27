@@ -3,9 +3,9 @@ title: "Section 2708 - Comptroller General audit and examination of books, etc.;
 usc_title: 15
 usc_section: "2708"
 chapter: 54
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 2708"
-generated_at: "2026-12-27T14:21:58.735Z"
+generated_at: "2026-12-27T14:23:20.984Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 12 - Purpose and objectives of Cooperative Management and Protec
 usc_title: 16
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 12"
-generated_at: "2026-12-27T14:22:04.816Z"
+generated_at: "2026-12-27T14:23:26.986Z"
 status: "active"
 ---
 

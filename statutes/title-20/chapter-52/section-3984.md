@@ -3,9 +3,9 @@ title: "Section 3984 - Authorized activities"
 usc_title: 20
 usc_section: "3984"
 chapter: 52
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 3984"
-generated_at: "2026-12-27T14:22:03.238Z"
+generated_at: "2026-12-27T14:23:25.397Z"
 status: "active"
 ---
 

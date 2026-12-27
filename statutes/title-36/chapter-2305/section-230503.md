@@ -3,9 +3,9 @@ title: "Section 230503 - Purposes"
 usc_title: 36
 usc_section: "230503"
 chapter: 2305
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 230503"
-generated_at: "2026-12-27T14:22:21.810Z"
+generated_at: "2026-12-27T14:23:45.298Z"
 status: "active"
 ---
 

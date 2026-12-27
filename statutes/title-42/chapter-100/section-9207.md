@@ -3,9 +3,9 @@ title: "Section 9207 - Criteria for program selection"
 usc_title: 42
 usc_section: "9207"
 chapter: 100
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 9207"
-generated_at: "2026-12-27T14:22:36.139Z"
+generated_at: "2026-12-27T14:23:54.043Z"
 status: "active"
 ---
 

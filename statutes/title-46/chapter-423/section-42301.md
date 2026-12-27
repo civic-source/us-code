@@ -3,9 +3,9 @@ title: "Section 42301 - Definitions"
 usc_title: 46
 usc_section: "42301"
 chapter: 423
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "46 U.S.C. § 42301"
-generated_at: "2026-12-27T14:22:40.259Z"
+generated_at: "2026-12-27T14:24:00.129Z"
 status: "active"
 ---
 

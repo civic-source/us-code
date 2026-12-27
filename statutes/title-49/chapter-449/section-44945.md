@@ -3,9 +3,9 @@ title: "Section 44945 - Disposition of unclaimed money and clothing"
 usc_title: 49
 usc_section: "44945"
 chapter: 449
-current_through: "PL 119-154"
+current_through: "PL 119-162not155"
 classification: "49 U.S.C. § 44945"
-generated_at: "2026-12-27T14:22:41.972Z"
+generated_at: "2026-12-27T14:23:59.493Z"
 status: "active"
 ---
 
