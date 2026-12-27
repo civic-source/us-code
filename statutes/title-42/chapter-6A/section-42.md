@@ -3,9 +3,9 @@ title: "Section 42 - Administrative arrangement authority"
 usc_title: 42
 usc_section: "42"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 42"
-generated_at: "2026-11-23T21:26:30.966Z"
+generated_at: "2026-12-27T14:21:13.271Z"
 status: "active"
 ---
 

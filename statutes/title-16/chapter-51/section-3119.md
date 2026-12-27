@@ -3,9 +3,9 @@ title: "Section 3119 - Cooperative agreements"
 usc_title: 16
 usc_section: "3119"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3119"
-generated_at: "2026-11-23T21:25:51.959Z"
+generated_at: "2026-12-27T14:20:45.988Z"
 status: "active"
 ---
 

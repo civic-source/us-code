@@ -3,9 +3,9 @@ title: "Section 8 - Additional roads; construction by United States"
 usc_title: 33
 usc_section: "8"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 8"
-generated_at: "2026-11-23T21:26:11.333Z"
+generated_at: "2026-12-27T14:21:00.740Z"
 status: "active"
 ---
 

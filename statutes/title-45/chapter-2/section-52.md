@@ -3,9 +3,9 @@ title: "Section 52 - Carriers in Territories or other possessions of United Stat
 usc_title: 45
 usc_section: "52"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 52"
-generated_at: "2026-11-23T21:26:19.181Z"
+generated_at: "2026-12-27T14:21:16.313Z"
 status: "active"
 ---
 

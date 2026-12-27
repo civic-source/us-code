@@ -3,9 +3,9 @@ title: "Section 2289 - Urban and rural flood control frequency"
 usc_title: 33
 usc_section: "2289"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2289"
-generated_at: "2026-11-23T21:26:11.438Z"
+generated_at: "2026-12-27T14:21:00.887Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 413 - Postal services at diplomatic posts"
 usc_title: 39
 usc_section: "413"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 413"
-generated_at: "2026-11-23T21:26:12.769Z"
+generated_at: "2026-12-27T14:21:05.291Z"
 status: "active"
 ---
 

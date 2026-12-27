@@ -3,9 +3,9 @@ title: "Section 649k - Regulations"
 usc_title: 10
 usc_section: "649k"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 649k"
-generated_at: "2026-11-23T21:25:32.307Z"
+generated_at: "2026-12-27T14:20:34.927Z"
 status: "active"
 ---
 

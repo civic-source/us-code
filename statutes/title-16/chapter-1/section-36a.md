@@ -3,9 +3,9 @@ title: "Section 36a - Disposition of surplus elk"
 usc_title: 16
 usc_section: "36a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 36a"
-generated_at: "2026-11-23T21:25:51.366Z"
+generated_at: "2026-12-27T14:20:45.418Z"
 status: "active"
 ---
 

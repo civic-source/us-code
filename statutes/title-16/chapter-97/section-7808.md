@@ -3,9 +3,9 @@ title: "Section 7808 - Territorial participation"
 usc_title: 16
 usc_section: "7808"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7808"
-generated_at: "2026-11-23T21:25:52.071Z"
+generated_at: "2026-12-27T14:20:46.114Z"
 status: "active"
 ---
 

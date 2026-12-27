@@ -3,9 +3,9 @@ title: "Section 590b - Lands on which preventive measures may be taken"
 usc_title: 16
 usc_section: "590b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 590b"
-generated_at: "2026-11-23T21:25:51.685Z"
+generated_at: "2026-12-27T14:20:45.693Z"
 status: "active"
 ---
 

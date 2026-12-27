@@ -3,9 +3,9 @@ title: "Section 9906 - Improving awareness of United States Government tools and
 usc_title: 22
 usc_section: "9906"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9906"
-generated_at: "2026-11-23T21:25:58.791Z"
+generated_at: "2026-12-27T14:20:52.533Z"
 status: "active"
 ---
 

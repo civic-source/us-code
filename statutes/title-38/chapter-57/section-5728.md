@@ -3,9 +3,9 @@ title: "Section 5728 - Authorization of appropriations"
 usc_title: 38
 usc_section: "5728"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5728"
-generated_at: "2026-11-23T21:26:16.826Z"
+generated_at: "2026-12-27T14:21:05.046Z"
 status: "active"
 ---
 

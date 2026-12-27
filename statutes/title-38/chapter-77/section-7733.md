@@ -3,9 +3,9 @@ title: "Section 7733 - Personnel"
 usc_title: 38
 usc_section: "7733"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7733"
-generated_at: "2026-11-23T21:26:16.893Z"
+generated_at: "2026-12-27T14:21:05.098Z"
 status: "active"
 ---
 

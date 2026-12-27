@@ -3,9 +3,9 @@ title: "Section 4859 - Protection of public entrances of United States diplomati
 usc_title: 22
 usc_section: "4859"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4859"
-generated_at: "2026-11-23T21:25:58.653Z"
+generated_at: "2026-12-27T14:20:52.356Z"
 status: "active"
 ---
 

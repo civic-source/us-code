@@ -3,9 +3,9 @@ title: "Section 2010 - Negotiations with Government of Canada"
 usc_title: 43
 usc_section: "2010"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2010"
-generated_at: "2026-11-23T21:26:19.890Z"
+generated_at: "2026-12-27T14:21:16.018Z"
 status: "active"
 ---
 
