@@ -3,9 +3,9 @@ title: "Section 9901 - Purpose"
 usc_title: 20
 usc_section: "9901"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 9901"
-generated_at: "2026-11-23T21:25:47.682Z"
+generated_at: "2026-12-27T14:23:25.534Z"
 status: "active"
 ---
 

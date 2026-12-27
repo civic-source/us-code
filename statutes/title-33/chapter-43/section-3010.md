@@ -3,9 +3,9 @@ title: "Section 3010 - Awards and decorations"
 usc_title: 33
 usc_section: "3010"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 3010"
-generated_at: "2026-11-23T21:26:11.475Z"
+generated_at: "2026-12-27T14:23:41.706Z"
 status: "active"
 ---
 

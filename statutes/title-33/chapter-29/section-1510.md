@@ -3,9 +3,9 @@ title: "Section 1510 - International agreements"
 usc_title: 33
 usc_section: "1510"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 1510"
-generated_at: "2026-11-23T21:26:11.409Z"
+generated_at: "2026-12-27T14:23:41.628Z"
 status: "active"
 ---
 

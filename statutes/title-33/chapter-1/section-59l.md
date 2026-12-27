@@ -3,9 +3,9 @@ title: "Section 59l - Nonapplicability of prohibitions and provisions for review
 usc_title: 33
 usc_section: "59l"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 59l"
-generated_at: "2026-11-23T21:26:11.284Z"
+generated_at: "2026-12-27T14:23:41.453Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3472 - Conservation tillage; Congressional findings, etc."
 usc_title: 16
 usc_section: "3472"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 3472"
-generated_at: "2026-11-23T21:25:51.975Z"
+generated_at: "2026-12-27T14:23:27.374Z"
 status: "active"
 ---
 

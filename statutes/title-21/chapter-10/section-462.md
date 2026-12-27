@@ -3,9 +3,9 @@ title: "Section 462 - Reporting of violations; notice; opportunity to present vi
 usc_title: 21
 usc_section: "462"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 462"
-generated_at: "2026-11-23T21:25:56.202Z"
+generated_at: "2026-12-27T14:23:32.459Z"
 status: "active"
 ---
 

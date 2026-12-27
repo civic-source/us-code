@@ -3,9 +3,9 @@ title: "Section 82 - Aid in acquisition of collections"
 usc_title: 20
 usc_section: "82"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 82"
-generated_at: "2026-11-23T21:25:46.945Z"
+generated_at: "2026-12-27T14:23:25.104Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 299 - Short title"
 usc_title: 22
 usc_section: "299"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 299"
-generated_at: "2026-11-23T21:25:58.382Z"
+generated_at: "2026-12-27T14:23:31.197Z"
 status: "active"
 ---
 

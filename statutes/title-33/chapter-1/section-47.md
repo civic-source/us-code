@@ -3,9 +3,9 @@ title: "Section 47 - Eagle Lake, Louisiana-Mississippi"
 usc_title: 33
 usc_section: "47"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 47"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-27T14:23:41.451Z"
 status: "active"
 ---
 

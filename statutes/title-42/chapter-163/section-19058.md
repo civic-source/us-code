@@ -3,9 +3,9 @@ title: "Section 19058 - Biological field stations and marine laboratories"
 usc_title: 42
 usc_section: "19058"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 19058"
-generated_at: "2026-11-23T21:26:33.865Z"
+generated_at: "2026-12-27T14:23:54.422Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6908 - Territorial participation"
 usc_title: 16
 usc_section: "6908"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6908"
-generated_at: "2026-11-23T21:25:52.057Z"
+generated_at: "2026-12-27T14:23:27.468Z"
 status: "active"
 ---
 

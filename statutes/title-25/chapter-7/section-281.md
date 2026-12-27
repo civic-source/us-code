@@ -3,9 +3,9 @@ title: "Section 281 - Children taking lands in severalty not excluded"
 usc_title: 25
 usc_section: "281"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 281"
-generated_at: "2026-11-23T21:25:54.552Z"
+generated_at: "2026-12-27T14:23:29.637Z"
 status: "active"
 ---
 

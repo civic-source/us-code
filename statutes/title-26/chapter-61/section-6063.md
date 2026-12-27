@@ -3,9 +3,9 @@ title: "Section 6063 - Signing of partnership returns"
 usc_title: 26
 usc_section: "6063"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 6063"
-generated_at: "2026-11-23T21:26:06.794Z"
+generated_at: "2026-12-27T14:23:38.563Z"
 status: "active"
 ---
 

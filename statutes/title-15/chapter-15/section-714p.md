@@ -3,9 +3,9 @@ title: "Section 714p - Release of innocent purchasers of converted goods"
 usc_title: 15
 usc_section: "714p"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 714p"
-generated_at: "2026-11-23T21:25:39.743Z"
+generated_at: "2026-12-27T14:23:20.800Z"
 status: "active"
 ---
 

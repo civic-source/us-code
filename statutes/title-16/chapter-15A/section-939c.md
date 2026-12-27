@@ -3,9 +3,9 @@ title: "Section 939c - Authorization of appropriations"
 usc_title: 16
 usc_section: "939c"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 939c"
-generated_at: "2026-11-23T21:25:51.794Z"
+generated_at: "2026-12-27T14:23:27.167Z"
 status: "active"
 ---
 

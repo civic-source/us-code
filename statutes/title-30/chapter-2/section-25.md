@@ -3,9 +3,9 @@ title: "Section 25 - Affidavit of citizenship"
 usc_title: 30
 usc_section: "25"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 25"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-12-27T14:23:33.962Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 5826 - Policy on combatting tied aid practices"
 usc_title: 22
 usc_section: "5826"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5826"
-generated_at: "2026-11-23T21:25:58.669Z"
+generated_at: "2026-12-27T14:23:31.626Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 18 - Suspension of importation of adulterated articles"
 usc_title: 21
 usc_section: "18"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "21 U.S.C. § 18"
-generated_at: "2026-11-23T21:25:55.947Z"
+generated_at: "2026-12-27T14:23:32.259Z"
 status: "active"
 ---
 

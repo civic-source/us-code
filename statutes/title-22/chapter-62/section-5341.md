@@ -3,9 +3,9 @@ title: "Section 5341 - Short title"
 usc_title: 22
 usc_section: "5341"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 5341"
-generated_at: "2026-11-23T21:25:58.657Z"
+generated_at: "2026-12-27T14:23:31.608Z"
 status: "active"
 ---
 

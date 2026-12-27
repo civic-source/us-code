@@ -3,9 +3,9 @@ title: "Section 3809 - Committee staff"
 usc_title: 19
 usc_section: "3809"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "19 U.S.C. § 3809"
-generated_at: "2026-11-23T21:25:42.868Z"
+generated_at: "2026-12-27T14:23:23.422Z"
 status: "active"
 ---
 

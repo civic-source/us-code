@@ -3,9 +3,9 @@ title: "Section 460a - Licenses or permits for right-of-way over parkway lands"
 usc_title: 16
 usc_section: "460a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 460a"
-generated_at: "2026-11-23T21:25:51.557Z"
+generated_at: "2026-12-27T14:23:26.933Z"
 status: "active"
 ---
 

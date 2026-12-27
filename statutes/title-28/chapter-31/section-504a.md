@@ -3,9 +3,9 @@ title: "Section 504a - Associate Attorney General"
 usc_title: 28
 usc_section: "504a"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "28 U.S.C. § 504a"
-generated_at: "2026-11-23T21:26:01.045Z"
+generated_at: "2026-12-27T14:23:35.212Z"
 status: "active"
 ---
 

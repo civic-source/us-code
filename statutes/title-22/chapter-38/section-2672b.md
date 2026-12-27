@@ -3,9 +3,9 @@ title: "Section 2672b - Compensation of Alternate United States Commissioners; t
 usc_title: 22
 usc_section: "2672b"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 2672b"
-generated_at: "2026-11-23T21:25:58.525Z"
+generated_at: "2026-12-27T14:23:31.459Z"
 status: "active"
 ---
 

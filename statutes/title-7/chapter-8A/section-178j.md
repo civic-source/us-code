@@ -3,9 +3,9 @@ title: "Section 178j - Laws governing inventions under this subchapter"
 usc_title: 7
 usc_section: "178j"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 178j"
-generated_at: "2026-11-23T21:25:27.923Z"
+generated_at: "2026-12-27T14:23:15.521Z"
 status: "active"
 ---
 

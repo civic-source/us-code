@@ -3,9 +3,9 @@ title: "Section 1 - Sale or partition by owners of interests in allotted lands i
 usc_title: 25
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "25 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:54.574Z"
+generated_at: "2026-12-27T14:23:29.658Z"
 status: "active"
 ---
 

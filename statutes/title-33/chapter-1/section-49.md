@@ -3,9 +3,9 @@ title: "Section 49 - Bayou Saint John in New Orleans"
 usc_title: 33
 usc_section: "49"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 49"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-27T14:23:41.452Z"
 status: "active"
 ---
 

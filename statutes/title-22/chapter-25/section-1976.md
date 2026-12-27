@@ -3,9 +3,9 @@ title: "Section 1976 - Authorization of appropriations"
 usc_title: 22
 usc_section: "1976"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 1976"
-generated_at: "2026-11-23T21:25:58.419Z"
+generated_at: "2026-12-27T14:23:31.260Z"
 status: "active"
 ---
 

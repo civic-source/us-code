@@ -3,9 +3,9 @@ title: "Section 8413 - Recreation budget crosscut"
 usc_title: 16
 usc_section: "8413"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 8413"
-generated_at: "2026-11-23T21:25:52.077Z"
+generated_at: "2026-12-27T14:23:27.486Z"
 status: "active"
 ---
 

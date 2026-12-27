@@ -3,9 +3,9 @@ title: "Section 4705 - Authority to enter into agreements"
 usc_title: 22
 usc_section: "4705"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4705"
-generated_at: "2026-11-23T21:25:58.648Z"
+generated_at: "2026-12-27T14:23:31.594Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 760 - Establishment of rearing ponds and fish hatchery in Kentuc
 usc_title: 16
 usc_section: "760"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 760"
-generated_at: "2026-11-23T21:25:51.747Z"
+generated_at: "2026-12-27T14:23:27.114Z"
 status: "active"
 ---
 

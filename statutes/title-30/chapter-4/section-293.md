@@ -3,9 +3,9 @@ title: "Section 293 - Duties of Secretary of the Interior"
 usc_title: 30
 usc_section: "293"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "30 U.S.C. § 293"
-generated_at: "2026-11-23T21:26:00.380Z"
+generated_at: "2026-12-27T14:23:33.991Z"
 status: "active"
 ---
 

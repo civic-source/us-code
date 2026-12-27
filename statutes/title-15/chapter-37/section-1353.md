@@ -3,9 +3,9 @@ title: "Section 1353 - Selection of designated agency"
 usc_title: 15
 usc_section: "1353"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "15 U.S.C. § 1353"
-generated_at: "2026-11-23T21:25:39.818Z"
+generated_at: "2026-12-27T14:23:20.854Z"
 status: "active"
 ---
 

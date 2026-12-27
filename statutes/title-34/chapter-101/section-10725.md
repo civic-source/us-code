@@ -3,9 +3,9 @@ title: "Section 10725 - Eligibility"
 usc_title: 34
 usc_section: "10725"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "34 U.S.C. § 10725"
-generated_at: "2026-11-23T21:26:09.691Z"
+generated_at: "2026-12-27T14:23:40.844Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 51 - Scajaquada Creek, New York"
 usc_title: 33
 usc_section: "51"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "33 U.S.C. § 51"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-27T14:23:41.452Z"
 status: "active"
 ---
 

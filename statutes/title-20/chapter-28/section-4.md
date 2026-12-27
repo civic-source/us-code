@@ -3,9 +3,9 @@ title: "Section 4 - Authorization of appropriations"
 usc_title: 20
 usc_section: "4"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 4"
-generated_at: "2026-11-23T21:25:47.282Z"
+generated_at: "2026-12-27T14:23:25.313Z"
 status: "active"
 ---
 

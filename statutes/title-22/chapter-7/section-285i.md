@@ -3,9 +3,9 @@ title: "Section 285i - Authorization for payment of United States contribution; 
 usc_title: 22
 usc_section: "285i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 285i"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-12-27T14:23:31.155Z"
 status: "active"
 ---
 

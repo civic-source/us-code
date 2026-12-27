@@ -3,9 +3,9 @@ title: "Section 16159 - Disclosure"
 usc_title: 42
 usc_section: "16159"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16159"
-generated_at: "2026-11-23T21:26:33.701Z"
+generated_at: "2026-12-27T14:23:54.307Z"
 status: "active"
 ---
 

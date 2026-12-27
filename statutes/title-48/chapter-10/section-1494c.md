@@ -3,9 +3,9 @@ title: "Section 1494c - Drug Enforcement Agency personnel assignments"
 usc_title: 48
 usc_section: "1494c"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "48 U.S.C. § 1494c"
-generated_at: "2026-11-23T21:26:38.007Z"
+generated_at: "2026-12-27T14:23:57.748Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 282 - Legislative Counsel"
 usc_title: 2
 usc_section: "282"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "2 U.S.C. § 282"
-generated_at: "2026-11-23T21:25:21.152Z"
+generated_at: "2026-12-27T14:23:07.291Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 9206 - Effect on other authorities"
 usc_title: 7
 usc_section: "9206"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 9206"
-generated_at: "2026-11-23T21:25:28.499Z"
+generated_at: "2026-12-27T14:23:16.039Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 6 - United States release from liability"
 usc_title: 16
 usc_section: "6"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "16 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:51.684Z"
+generated_at: "2026-12-27T14:23:27.052Z"
 status: "active"
 ---
 

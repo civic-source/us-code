@@ -3,9 +3,9 @@ title: "Section 53a - Authorization of appropriations"
 usc_title: 20
 usc_section: "53a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "20 U.S.C. § 53a"
-generated_at: "2026-11-23T21:25:46.914Z"
+generated_at: "2026-12-27T14:23:25.090Z"
 status: "active"
 ---
 

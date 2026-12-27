@@ -3,9 +3,9 @@ title: "Section 563e - Consistency with the Federal Acquisition Regulation and d
 usc_title: 6
 usc_section: "563e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "6 U.S.C. § 563e"
-generated_at: "2026-11-23T21:25:25.805Z"
+generated_at: "2026-12-27T14:23:10.630Z"
 status: "active"
 ---
 

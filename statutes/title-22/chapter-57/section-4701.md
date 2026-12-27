@@ -3,9 +3,9 @@ title: "Section 4701 - Statement of purpose"
 usc_title: 22
 usc_section: "4701"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "22 U.S.C. § 4701"
-generated_at: "2026-11-23T21:25:58.648Z"
+generated_at: "2026-12-27T14:23:31.593Z"
 status: "active"
 ---
 

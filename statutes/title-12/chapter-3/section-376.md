@@ -3,9 +3,9 @@ title: "Section 376 - Rate of interest paid to directors, etc."
 usc_title: 12
 usc_section: "376"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "12 U.S.C. § 376"
-generated_at: "2026-11-23T21:25:36.792Z"
+generated_at: "2026-12-27T14:23:18.845Z"
 status: "active"
 ---
 

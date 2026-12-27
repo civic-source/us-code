@@ -3,9 +3,9 @@ title: "Section 851 - Declaration of policy"
 usc_title: 7
 usc_section: "851"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "7 U.S.C. § 851"
-generated_at: "2026-11-23T21:25:27.995Z"
+generated_at: "2026-12-27T14:23:15.573Z"
 status: "active"
 ---
 

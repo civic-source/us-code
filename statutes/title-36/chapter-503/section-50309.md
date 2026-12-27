@@ -3,9 +3,9 @@ title: "Section 50309 - Dissolution"
 usc_title: 36
 usc_section: "50309"
 chapter: 503
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "36 U.S.C. § 50309"
-generated_at: "2026-11-23T21:26:13.580Z"
+generated_at: "2026-12-27T14:23:45.212Z"
 status: "active"
 ---
 

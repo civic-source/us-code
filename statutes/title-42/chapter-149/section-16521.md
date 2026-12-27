@@ -3,9 +3,9 @@ title: "Section 16521 - Report on energy integration with Latin America"
 usc_title: 42
 usc_section: "16521"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "42 U.S.C. § 16521"
-generated_at: "2026-11-23T21:26:33.747Z"
+generated_at: "2026-12-27T14:23:54.339Z"
 status: "active"
 ---
 

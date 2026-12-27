@@ -3,9 +3,9 @@ title: "Section 4414 - Cross references"
 usc_title: 26
 usc_section: "4414"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "26 U.S.C. § 4414"
-generated_at: "2026-11-23T21:26:06.622Z"
+generated_at: "2026-12-27T14:23:38.428Z"
 status: "active"
 ---
 

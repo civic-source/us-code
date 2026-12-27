@@ -3,9 +3,9 @@ title: "Section 1471e - Reimbursement of employee license costs and certificatio
 usc_title: 43
 usc_section: "1471e"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-162not155"
 classification: "43 U.S.C. § 1471e"
-generated_at: "2026-11-23T21:26:19.840Z"
+generated_at: "2026-12-27T14:23:55.791Z"
 status: "active"
 ---
 
